@@ -1,0 +1,188 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 9,
+  "status": "draft",
+  "overview": "The genealogies close with a summary: all Israel was registered, the records are in the book of the kings of Israel and Judah, and Judah was carried to Babylon for its unfaithfulness. Then comes the roll of those who lived in Jerusalem after the return: family heads of Judah, Benjamin, Ephraim, and Manasseh; 1,760 priests; Levites of the singers' families; and the gatekeepers, 212 men, whose duties fill most of the chapter. They guard four sides of the house, come in from their villages for seven-day turns, keep the chambers and treasuries, open the doors each morning, and look after vessels, flour, spices, and the showbread. Saul's family at Gibeon is listed again (vv. 35–44), leading into his death in chapter 10.\n\nVerse 3 names Ephraim and Manasseh among Jerusalem's residents. The parallel roll in Nehemiah 11:4 has only Judah and Benjamin. Chronicles makes room for the northern tribes in the restored city.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its genealogies run past the return from exile (3:17–24; 9:1–34), so it is later than 539 BC; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "After the return from Babylon that began under Cyrus, about 538 BC (Ezra 1:1–4). The gatekeepers' offices are traced back to David and “Samuel the seer” (v. 22) and to Phinehas (v. 20)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem and the gates, chambers, and storerooms of the house of God, with the Levites' villages around the city, among them those of the Netophathites (v. 16)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Nehemiah 11:3–19 (the same roll with different figures: 468 of Judah, 928 of Benjamin, 1,192 priests, 172 gatekeepers); vv. 35–44 repeat 8:29–38."
+    }
+  ],
+  "hermeneutics": "Jerusalem was small when these lists were made. Excavation of the Persian-period city finds a settlement on the City of David ridge of only about two to two and a half hectares, and estimates of its people run from a few hundred to perhaps three thousand; the whole province of Yehud may have held around thirty thousand. Against that, the roll in vv. 3–34 is not a census of a crowded capital. Its family heads, 1,760 priests, and 212 gatekeepers would have made up much of the town, and many of the Levites lived in villages outside it (vv. 16, 22, 25). Nehemiah says the city “was large and great: but the people were few therein” (Nehemiah 7:4), and that lots were cast to move one family in ten inside the walls (Nehemiah 11:1). The Jerusalem of this chapter is a temple with a town around it.\n\nUnder Persian rule, who lodged in a temple and who controlled its rooms was a matter for officials. Udjahorresnet, an Egyptian who served Cambyses and Darius, records on his statue (set up about 519 BC, now in the Vatican) that he persuaded Cambyses to drive out the people who had settled in the temple of Neith at Sais and to restore its worship. Nehemiah faced the same problem: a priest gave Tobiah a temple chamber that had held offerings, vessels, and the tithes for “the Levites, and the singers, and the porters,” and Nehemiah threw out Tobiah's goods and had the rooms cleansed (Nehemiah 13:4–9). Verses 26–29 put Levite gatekeepers over exactly those chambers, treasuries, and vessels, and have them sleep around the house. For the Chronicler's readers that was a safeguard they had seen fail.",
+  "breakdown": [
+    {
+      "range": "9:1",
+      "label": "All Israel registered; Judah exiled for unfaithfulness"
+    },
+    {
+      "range": "9:2-9",
+      "label": "First settlers; family heads of Judah, Benjamin, Ephraim, Manasseh"
+    },
+    {
+      "range": "9:10-13",
+      "label": "Priests: 1,760 able men for the house of God"
+    },
+    {
+      "range": "9:14-16",
+      "label": "Levites of Merari, Asaph, and Jeduthun"
+    },
+    {
+      "range": "9:17-27",
+      "label": "Gatekeepers: 212, posted on four sides, serving weekly turns"
+    },
+    {
+      "range": "9:28-34",
+      "label": "Vessels, spices, baking, showbread; singers on duty day and night"
+    },
+    {
+      "range": "9:35-44",
+      "label": "Saul's family at Gibeon, repeated from chapter 8"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "A simple inclusio: “in Jerusalem dwelt” (v. 3) and “these dwelt at Jerusalem” (v. 34) frame the roll. Verse 1 and Saul's genealogy (vv. 35–44) stand outside it.",
+    "frame": {
+      "open": {
+        "ref": "9:3",
+        "text": "In Jerusalem dwelt"
+      },
+      "close": {
+        "ref": "9:34",
+        "text": "These dwelt at Jerusalem"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "9:3-9",
+        "text": "Family heads of the tribes"
+      },
+      {
+        "label": "2",
+        "ref": "9:10-13",
+        "text": "Priests"
+      },
+      {
+        "label": "3",
+        "ref": "9:14-16",
+        "text": "Levites"
+      },
+      {
+        "label": "4",
+        "ref": "9:17-32",
+        "text": "Gatekeepers and other Levite duties"
+      },
+      {
+        "label": "5",
+        "ref": "9:33",
+        "text": "Singers"
+      }
+    ],
+    "notes": [
+      "**Weight on the gates:** Nehemiah 11:19 gives the gatekeepers one verse. Here they take sixteen (vv. 17–32), and the Hebrew word for gatekeeper (*sho'er*, KJV “porter”) comes six times (vv. 17, 18, 21, 22, 24, 26). Their office is traced back three times: to Phinehas (v. 20), to the tabernacle (vv. 19, 21, 23), and to David and Samuel (v. 22).",
+      "**Same order as Nehemiah:** laymen, priests, Levites, gatekeepers. The figures differ throughout, and only Chronicles adds Ephraim and Manasseh (v. 3).",
+      "**A bridge:** vv. 35–44 repeat Saul's line from 8:29–38 so that the story of his death (ch. 10) starts from his family at Gibeon."
+    ]
+  },
+  "unit": {
+    "current": "returned",
+    "notes": [
+      "Verse 1 closes the genealogies of chapters 1–9 with the formula “all Israel were reckoned by genealogies” and names the exile. The rest of the chapter shows the same Israel back in its cities, so the list that began with Adam (1:1) ends in Jerusalem after Babylon. Vv. 35–44 then turn back to Saul and open the story of David (chs. 10–29).",
+      "**Backward and forward:** Nehemiah 11:3–19 gives the same roll, and Ezra 2 the list of returnees behind it. The gatekeepers' divisions under David come in 26:1–19."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 85",
+      "date": "1832",
+      "text": "A thematic link, made explicit in the revelation itself. Writing about members in Zion who had not received their inheritances lawfully, Joseph Smith says their genealogy is not to be kept, and their names “shall not be found” in the book of the law of God. It shall be done to them, he writes, as to the priests' sons “recorded in the second chapter and sixty-first and second verses of Ezra,” who sought their register among those reckoned by genealogy and were put from the priesthood. Chronicles opens this chapter with the same register (v. 1).",
+      "cite": "D&C 85:3–5, 11–12; Ezra 2:61–62"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, 1 Nephi 5",
+      "date": "c. 600 BC; published 1830",
+      "text": "The Church's footnote to v. 1 points to the brass plates. Lehi's family carried away from Jerusalem, just before the exile v. 1 describes, a record of the Jews down to Zedekiah's reign, and on it Lehi found “a genealogy of his fathers.” Nephi adds that Laban's family had kept the records because they too descended from Joseph. Chronicles says Israel's registers survived in written books; the Book of Mormon tells of one such register carried out before the fall.",
+      "cite": "1 Nephi 5:12–16; 1 Chronicles 9:1 footnote b"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak",
+      "date": "c. 1200",
+      "text": "David Kimhi reads v. 1 as an admission that the lists are partial: the rest of the genealogies were in the book of the kings of Israel, which, like the Book of Jashar, is no longer in our hands. On vv. 2–3 he explains how Ephraim and Manasseh came to be in Jerusalem. The ten tribes did not return, but a minority from Ephraim, Manasseh, Issachar, and Zebulun had joined Judah's kings, went into exile with Judah, and came back with it (2 Chronicles 30:18).",
+      "cite": "Radak on 1 Chronicles 9:1–2"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Against Apion",
+      "date": "c. AD 97",
+      "text": "Josephus describes the practice behind this chapter's priestly roll. A priest must check his bride's genealogy “from the ancient tables,” and priests in Egypt, Babylon, and elsewhere send their families' names to Jerusalem in writing. After each war, from Antiochus to his own day, the surviving priests compose new genealogies from the old records. He calls this proof of how carefully the Jews kept their records.",
+      "cite": "Against Apion 1.7 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Taanit",
+      "date": "c. AD 500",
+      "text": "Verse 22 says David and “Samuel the seer” set the gatekeepers in office, though Samuel died before David reigned. A baraita cites the verse: Moses set up eight priestly courses, and David and Samuel raised them to twenty-four. Rav says Samuel made them sixteen and David twenty-four, and the Talmud reconciles the two: the courses grew in stages under both men. The same passage explains how lay Israelites kept parallel watches so that the people stood beside their own offerings.",
+      "cite": "b. Taanit 27a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed); Leviticus Rabbah",
+      "date": "11th–12th century; c. AD 500",
+      "text": "Verse 20 says Phinehas was ruler over the gatekeepers “in time past, and the LORD was with him.” Rashi notes the past tense and repeats the sages' reading: the divine presence left Phinehas because he did not release Jephthah from his vow (Judges 11:30–39). Leviticus Rabbah quotes this verse for exactly that point, after describing Jephthah and Phinehas each too proud to go to the other.",
+      "cite": "Rashi on 1 Chronicles 9:20; Leviticus Rabbah 37:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Maimonides, Mishneh Torah",
+      "date": "c. 1180",
+      "text": "Maimonides turns these verses into law. The Levites' service was to guard the temple, and among them were gatekeepers who opened its gates and shut its doors, and singers who sang over the offerings each day. Citing Samuel the seer and King David, he writes that the Levites were divided into twenty-four watches, each serving a week in turn, which is the seven-day turn of v. 25.",
+      "cite": "Mishneh Torah, Vessels of the Sanctuary 3:2, 9"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed); Radak; Targum",
+      "date": "11th–13th century",
+      "text": "On v. 33 the singers are said to be “free” while they stay in the chambers. Rashi explains that they were exempt from every other task except singing, and Radak that they were free of other duties because they were at their music day and night. The Targum places them in a temple chamber and keeps the day-and-night service. On v. 25 Rashi reads the village Levites' coming “after seven days” as each watch serving its week.",
+      "cite": "Rashi on 1 Chronicles 9:25, 33; Radak and Targum on 9:33"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Chr; KJV/LDS text via scripts/tools/showv.py",
+      "churchofjesuschrist.org chapter footnotes, 1 Chronicles 9",
+      "Wikipedia, “Yehud Medinata” (Jerusalem c. 2–2.5 ha in the City of David; population estimates from a few hundred to 1,500–3,000; province around 30,000); Wikipedia, “Udjahorresnet” (Persian squatters driven out of Neith's temple; statue Year 3 of Darius I, c. 519 BC, Vatican)",
+      "sefaria.org: Radak on 1 Chr 9:1–2, 9:33 (Berger); Rashi on 1 Chr 9:20, 25, 33 (Rosenberg); Targum of Chronicles 9:33; b. Taanit 27a; Leviticus Rabbah 37:4; Mishneh Torah, Kelei HaMikdash 3:2, 3:9 (Touger); Josephus, Against Apion 1.7 (Whiston)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): sho'er (7778) 6x in 9:1–34 (vv. 17, 18, 21, 22, 24, 26); Yerushalayim (3389) in 9:1–34 only at vv. 3 and 34 (the inclusio); yashab (3427) at vv. 2, 3, 16, 34, 35, 38. Hebrew and KJV verse numbers agree in ch. 9.",
+      "VERIFIED (KJV text, figures): 1 Chr 9:6 690; 9:9 956; 9:13 1,760; 9:22 212. Nehemiah 11:6 468; 11:8 928; priests 11:12–14 822 + 242 + 128 = 1,192; Levites 11:18 284; porters 11:19 172. Nehemiah 11:4 names only Judah and Benjamin.",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 9:1–44; 8:29–38; 1:1; 26:1–19; Ezra 1:1–4; 2:61–62; 7:24; Nehemiah 7:4; 11:1–19; 13:4–9; Judges 11:30–39; 2 Chronicles 30:18; 1 Nephi 5:12–16; D&C 85:3–5, 11–12.",
+      "VERIFIED (churchofjesuschrist.org footnotes): 9:1a TG Genealogy and Temple Work; 9:1b 1 Nephi 5:12 (11–14); 9:2a Ezra 2:43; 7:24; 8:20; 9:3a Alma 10:3 (not used: joshua-017 already makes the Manasseh-in-Jerusalem point with it); 9:22a TG Seer.",
+      "VERIFIED (sefaria.org, paraphrased): Radak 9:1 (book of the kings of Israel not in our possession, like Jashar and the Wars of the LORD); Radak 9:2 (minority of Ephraim, Manasseh, Issachar, Zebulun with Judah's kings, exiled and returned; 2 Chr 30:18); Rashi 9:20 (prophesied in time past; Shekhinah left him for not annulling Jephthah's vow); Leviticus Rabbah 37:4 (Jephthah: “shall I go to Pinhas?”; Pinhas: “shall I go to this ignoramus?”; divine spirit left Pinhas, citing 1 Chr 9:20); b. Taanit 27a (baraita: Moses eight, David and Samuel twenty-four, citing 1 Chr 9:22; Rav: Samuel sixteen, David twenty-four; reconciled; ma'amadot of Israelites); Mishneh Torah Kelei HaMikdash 3:2 (Levites guard; gatekeepers open gates and close doors; singers daily) and 3:9 (Samuel the seer and David divided the Levites into 24 watches; each week a different watch); Rashi 9:25 (seven to seven, each watch its week), 9:33 (exempt from all work except song); Radak 9:33 (free of other duties, day and night); Targum 9:33 (singers in the chamber, exempt, day and night). Against Apion 1.7 (Whiston: wife's genealogy “from the ancient tables”; Egypt and Babylon send names to Jerusalem; after Antiochus, Pompey, Varus and recent wars new tables from old records).",
+      "VERIFIED (secondary): Persian-period Jerusalem 2–2.5 ha; population few hundred to 1,500–3,000; Yehud c. 30,000 (Wikipedia, “Yehud Medinata,” summarizing Lipschits, Finkelstein and others); Udjahorresnet persuaded Cambyses to drive out Persians squatting in Neith's temple at Sais; statue c. 519 BC, Vatican (Wikipedia). REVIEWER NOTE: the Hermeneutics says “the people who had settled in the temple” without naming them Persians; check against Lichtheim, Ancient Egyptian Literature 3:36–41.",
+      "NOTE: Pesachim 62b's Azel-to-Azel saying (8:38 and 9:44) is used in 1-chronicles-008, so it is not repeated here.",
+      "CLASH CHECK (Dec 2026): 1-chronicles-026 uses Babylonian temple prebends for doorkeepers and m. Middot 1:1–2 (Levite night watches); both were dropped from this chapter. 1-chronicles-002 uses the Yehud/Idumea border; this chapter uses Jerusalem's size and population, a different fact. leviticus-027 uses Leviticus Rabbah 37:4 for Jephthah's vow and Phinehas; here it is cited only for its use of v. 20. joshua-018 uses D&C 85 for inheritances by lot; this chapter uses its explicit citation of Ezra 2:61–62. 1 Nephi 5:14 is used in Genesis chapters for Joseph's preservation; here the point is a genealogy carried out before the exile. b. Taanit 27a may also suit a future 1-chronicles-024 (priestly courses); if so, that chapter should use a different part of the page or a different source."
+    ]
+  }
+}
