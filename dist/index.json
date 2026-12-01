@@ -117,20 +117,24 @@
           "slug": "2-samuel",
           "unit": "chapter",
           "chapters": 24,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/2-samuel.json",
+          "chaptersWithContent": 24,
+          "complete": true,
+          "status": {
+            "draft": 24
+          }
         },
         {
           "name": "1 Kings",
           "slug": "1-kings",
           "unit": "chapter",
           "chapters": 22,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/1-kings.json",
+          "chaptersWithContent": 22,
+          "complete": true,
+          "status": {
+            "draft": 22
+          }
         },
         {
           "name": "2 Kings",
