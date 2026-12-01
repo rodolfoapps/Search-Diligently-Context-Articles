@@ -2,7 +2,7 @@
   "book": "2 Chronicles",
   "chapter": 25,
   "status": "draft",
-  "overview": "Amaziah does right, “but not with a perfect heart.” He executes his father's killers and spares their children, as Moses' law requires. Mustering Judah, he also hires a hundred thousand Israelites for a hundred talents, but a man of God tells him the LORD is not with Ephraim, so he sends them home, and they raid Judah's towns in anger. He defeats Edom in the valley of salt and throws ten thousand captives from a cliff. Then he sets up Edom's gods and worships them. When a prophet rebukes him he cuts him off, and he challenges Joash of Israel, who answers with the fable of the thistle and the cedar. Judah is routed, Jerusalem's wall broken, and Amaziah later killed at Lachish.\n\nListen for “counsel” in vv. 16–17. The king asks, “Art thou made of the king's counsel?” The prophet answers that God has counselled to destroy him, and Amaziah goes and takes counsel to start the war that does it.",
+  "overview": "Amaziah does right, “but not with a perfect heart.” He executes his father's killers and spares their children, as Moses' law requires. Mustering Judah, he also hires a hundred thousand Israelites for a hundred talents, but a man of God tells him the LORD is not with Ephraim, so he sends them home, and they raid Judah's towns in anger. He defeats Edom and throws ten thousand captives from a cliff. Then he sets up Edom's gods and worships them. He cuts off a prophet's rebuke and challenges Joash of Israel, who answers with the fable of the thistle and the cedar. Judah is routed, Jerusalem's wall broken, and Amaziah later killed at Lachish.\n\nListen for “counsel” in vv. 16–17. The king asks, “Art thou made of the king's counsel?” The prophet answers that God has counselled to destroy him, and Amaziah goes and takes counsel to start the war that does it.",
   "historicalContext": [
     {
       "label": "Author",
@@ -22,29 +22,63 @@
     },
     {
       "label": "Parallel accounts",
-      "text": "2 Kings 14:1–20. Kings has Amaziah take Selah and rename it Joktheel (14:7); Chronicles has the captives thrown from “the top of the rock” (v. 12). Kings compares him to Joash and David (14:3); Chronicles says “not with a perfect heart” (v. 2)."
+      "text": "2 Kings 14:1–20. Kings has Amaziah take Selah, a name meaning rock (14:7); Chronicles has captives thrown from the top of the rock (v. 12). Where Kings compares him with Joash and David (14:3), Chronicles says “not with a perfect heart.”"
     }
   ],
   "hermeneutics": "Edom's chief god was Qos (also written Qaus). Assyrian records name Edomite kings after him: Qaus-malaka (“Qos is king”), who paid tribute to Tiglath-pileser III about 734 BC, and Qaus-gabri, a vassal of Esarhaddon in the 670s, whose seal impression was found at Umm el-Biyara, the rock above Petra. In the Negev south of Arad, a shrine at Horvat Qitmit from the 7th–6th centuries BC held Edomite cult figures and inscriptions naming Qos, inside the land Judah claimed. “The gods of the children of Seir” (v. 14) were not distant abstractions. They had names, worshippers and a sanctuary within a few days' walk of Judah's southern towns. That makes the prophet's question pointed: why seek gods “which could not deliver their own people out of thine hand?” (v. 15).\n\nKings says Amaziah “took Selah by war” (2 Kings 14:7), using a place name meaning “rock.” Chronicles uses the same word for the cliff from which the captives are thrown (v. 12). Edom was known for such strongholds. Obadiah taunts Edom as “thou that dwellest in the clefts of the rock” (Obadiah 3). At as-Sela, a cliff-top fortress in southern Jordan, the Babylonian king Nabonidus carved his image and a cuneiform inscription high on the rock face, most likely after his campaign against Edom about 552 BC. By the Chronicler's day Edom's rock fortresses had fallen to Babylon, and the rock of v. 12 would have called up that whole history of pride and fall.",
   "breakdown": [
-    { "range": "25:1-4", "label": "Amaziah's reign; his father's killers executed, their children spared" },
-    { "range": "25:5-10", "label": "Army mustered; Israelite mercenaries hired and sent home" },
-    { "range": "25:11-13", "label": "Edom defeated; captives thrown from the rock; Judah's towns raided" },
-    { "range": "25:14-16", "label": "Edom's gods worshiped; the prophet silenced" },
-    { "range": "25:17-24", "label": "Challenge to Joash; the thistle fable; defeat and plunder" },
-    { "range": "25:25-28", "label": "Conspiracy, flight, and death at Lachish" }
+    {
+      "range": "25:1-4",
+      "label": "Amaziah's reign; his father's killers executed, their children spared"
+    },
+    {
+      "range": "25:5-10",
+      "label": "Army mustered; Israelite mercenaries hired and sent home"
+    },
+    {
+      "range": "25:11-13",
+      "label": "Edom defeated; captives thrown from the rock; Judah's towns raided"
+    },
+    {
+      "range": "25:14-16",
+      "label": "Edom's gods worshiped; the prophet silenced"
+    },
+    {
+      "range": "25:17-24",
+      "label": "Challenge to Joash; the thistle fable; defeat and plunder"
+    },
+    {
+      "range": "25:25-28",
+      "label": "Conspiracy, flight, and death at Lachish"
+    }
   ],
   "structure": {
     "type": "parallel-panels",
     "summary": "Two halves, each turning on a prophet's word: heeded, then refused. Not a chiasm.",
     "rows": [
       {
-        "left": { "label": "A", "ref": "25:7-10", "text": "A man of God warns; the king obeys" },
-        "right": { "label": "A′", "ref": "25:15-16", "text": "A prophet warns; the king silences him" }
+        "left": {
+          "label": "A",
+          "ref": "25:7-10",
+          "text": "A man of God warns; the king obeys"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "25:15-16",
+          "text": "A prophet warns; the king silences him"
+        }
       },
       {
-        "left": { "label": "B", "ref": "25:11-12", "text": "Victory over Edom" },
-        "right": { "label": "B′", "ref": "25:21-24", "text": "Defeat by Israel" }
+        "left": {
+          "label": "B",
+          "ref": "25:11-12",
+          "text": "Victory over Edom"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "25:21-24",
+          "text": "Defeat by Israel"
+        }
       }
     ],
     "notes": [
@@ -72,7 +106,7 @@
       "group": "restoration",
       "source": "Church footnote on v. 15",
       "date": "LDS edition, 1979 (current)",
-      "text": "At the LORD's anger over Amaziah's new gods, the footnote cites Jacob's warning in 2 Nephi 9:37: “wo unto those that worship idols.” Jacob places it in a list of woes on the proud, the liars and the murderers, much as Amaziah's idolatry here leads to pride (v. 19).",
+      "text": "At the LORD's anger over Amaziah's new gods, the footnote cites Jacob's warning in 2 Nephi 9:37: “wo unto those that worship idols.” Jacob sets it in a list of woes on the liar, the murderer and the unchaste, and adds that the devil delights in idol worshippers. The prophet of v. 15 makes a narrower point, that these gods could not even save their own people.",
       "cite": "2 Chronicles 25:15 footnote a; 2 Nephi 9:37"
     },
     {
@@ -121,21 +155,21 @@
       "group": "jewish",
       "source": "Rashi (attributed) and Radak on the hostages",
       "date": "11th–12th century; c. 1200",
-      "text": "Who were the hostages of v. 24? The commentary under Rashi's name, following Targum Jonathan on Kings, says they were children of Judah's officers, given so the officers would not rebel against Amaziah again, and it rejects Rabbi Joseph Kara's view that they were hostages Amaziah himself held. Radak explains them as officers' sons that kings exchange as pledges of peace, using the Old French word for hostage.",
+      "text": "Who were the hostages of v. 24? The commentary under Rashi's name, following Targum Jonathan on Kings, says they were children of Judah's officers, given so the officers would not rebel against Amaziah again, and it rejects Rabbi Joseph Kara's view that they were hostages Judah had taken from others, since Judah never had such power. Radak explains them as officers' sons that kings exchange as pledges of peace, using the Old French word for hostage.",
       "cite": "Rashi and Radak on 2 Chronicles 25:24"
     },
     {
       "group": "jewish",
       "source": "Rashi (attributed) on vv. 27–28",
       "date": "11th–12th century",
-      "text": "Amaziah outlived Joash fifteen years (v. 25). The commentary says he spent them in Lachish, a fortified city, with his wife Jecoliah ruling in his place, and rejects Joseph Kara's view that his son Uzziah reigned then, since Uzziah was crowned at sixteen (26:1). Rashi's own commentary on 2 Kings 14 had made the opposite choice, that Azariah ruled those years in his father's lifetime.",
+      "text": "Amaziah outlived Joash fifteen years (v. 25). The commentary says he spent them in Lachish, a fortified city, with Uzziah's mother Jecoliah ruling in his place, and rejects Joseph Kara's view that his son Uzziah reigned then, since Uzziah was crowned at sixteen (26:1). Rashi's own commentary on 2 Kings 14 had made the opposite choice, that Azariah ruled those years in his father's lifetime.",
       "cite": "Rashi on 2 Chronicles 25:27; Rashi on 2 Kings 14:17–22"
     },
     {
       "group": "early-christian",
       "source": "Sulpicius Severus, Sacred History",
       "date": "c. AD 403",
-      "text": "Sulpicius says Amaziah's defeat by Israel was punishment because, after conquering the Idumaeans, “he had adopted the idols of that nation,” the Chronicler's explanation. He notes that his copy of Kings gives Amaziah nine years while Chronicles and Eusebius give twenty-nine, checks the synchronism with Jeroboam's reign, and decides to accept “the authority of the Chronicles.”",
+      "text": "Sulpicius says Amaziah's defeat by Israel was punishment because, after conquering the Idumaeans, “he had adopted the idols of that nation,” the Chronicler's explanation. He notes that his copy of Kings gives Amaziah nine years while Chronicles and Eusebius give twenty-nine, checks the synchronism with Jeroboam's reign, and decides to follow Chronicles.",
       "cite": "Sacred History 1.46"
     }
   ],
@@ -153,7 +187,7 @@
       "VERIFIED (WLC, heb.py --book 2Chr): ya‘ats (3289) 25:16, 16, 17 and ‘etsah (6098) 25:16 = 4; elohim (430) 12x: 25:7, 8, 8, 9, 9, 14, 14, 15, 16, 20, 20, 24 (gods: 14, 14, 15, 20b); darash (1875) 25:15, 20. Hebrew and KJV number ch. 25 the same (28 verses).",
       "VERIFIED (KJV/LDS text): 2 Chronicles 25:1–28; 26:1, 5; 28:23; 2 Kings 14:1–20; Deuteronomy 24:16; Obadiah 1:3; Isaiah 1:1; Proverbs 29:9; D&C 60:4; 2 Nephi 9:37.",
       "VERIFIED (Church footnotes, Dec 2026): 2a OR wholeheartedly; 4a TG Accountability; 8a D&C 60:4; 11a IE by the Dead Sea; 15a 2 Ne 9:37; 16a HEB Have we made you a royal counselor?; 17a IE face each other on the battlefield, 2 Sam 2:12–16; 23a 2 Chr 32:5. No JST.",
-      "VERIFIED (online texts, Dec 2026): Seder Olam 20 (‘ובימי אמציה ואיש האלהים בא אליו… ובאחרונה אמר לו ידעתי כי יעץ… אמרו זה היה אמוץ אחיו’); b. Megillah 10b (R. Levi: Amoz father of Isaiah and Amaziah were brothers); Radak 25:7 (Avot de-Rabbi Natan B 37: Amoz); Eikhah Rabbah Petichta 14 (Prov 29:9; Pekah 2 Chr 28:6; Amaziah 25:11–12; decreed death for Noahides only by sword; ‘let them be exiled’); b. Sanhedrin 103a (smiled on Amaziah, delivered Edom's kings, he bowed to their gods; Rav Pappa's proverb); Targum 25:14 (טעוות בני גבל); Rashi 25:7 (Jeroboam of Ephraim; calves), 25:8, 25:13 (direction Samaria to Beth-horon), 25:18–19 (thistle short, cedar greatest prince; two tribes), 25:24 (officers' children; Targum Jonathan; rejects R. Joseph Kara), 25:27 (fifteen years at Lachish; Jecoliah reigned; rejects Kara's Uzziah view, sixteen at accession); Radak 25:24 (outagi); Sulpicius 1.46 (‘he had adopted the idols of that nation’; nine years in Kings vs twenty-nine; ‘have accepted the authority of the Chronicles’).",
+      "VERIFIED (online texts, Dec 2026): Seder Olam 20 (‘ובימי אמציה ואיש האלהים בא אליו… ובאחרונה אמר לו ידעתי כי יעץ… אמרו זה היה אמוץ אחיו’); b. Megillah 10b (R. Levi: Amoz father of Isaiah and Amaziah were brothers); Radak 25:7 (Avot de-Rabbi Natan B 37: Amoz); Eikhah Rabbah Petichta 14 (Prov 29:9; Pekah 2 Chr 28:6; Amaziah 25:11–12; decreed death for Noahides only by sword; ‘let them be exiled’); b. Sanhedrin 103a (smiled on Amaziah, delivered Edom's kings, he bowed to their gods; Rav Pappa's proverb); Targum 25:14 (טעוות בני גבל); Rashi 25:7 (Jeroboam of Ephraim; calves), 25:8, 25:13 (direction Samaria to Beth-horon), 25:18–19 (thistle short, cedar greatest prince; two tribes), 25:24 (officers' children; Targum Jonathan; rejects R. Joseph Kara), 25:27 (fifteen years at Lachish; Jecoliah reigned; rejects Kara's Uzziah view, sixteen at accession); Radak 25:24 (outagi); Sulpicius 1.46 (‘he had adopted the idols of that nation’; nine years in Kings vs twenty-nine; ‘we… have accepted the authority of the Chronicles’).",
       "VERIFIED (secondary): Qaus-malaka tributary of Tiglath-pileser III c. 734 BC; Qaus-gabri vassal of Esarhaddon c. 673 BC; seal ‘Qaus-gabar, king of Edom’ from Umm el-Biyara; Horvat Qitmit Edomite shrine, 7th–6th c. BC, Qos inscriptions; Nabonidus relief and inscription at as-Sela, Edom campaign c. 552/551 BC.",
       "CHRONICLER ANGLE: 2-kings-014 (Jeroboam II's lull, Samaria ostraca, Megiddo seal, Josephus 9.9.1–3, Rashi on Kings for the fable and the fifteen years, Talmud and Jerome on Jonah, footnotes to 2 Kgs 14:6, 10) is not repeated. Rashi on Chronicles is used here for different readings and the contrast with Rashi on Kings is noted.",
       "CLASH CHECK (Dec 2026): 1-chronicles-002 uses Qos for Persian-period Idumean names; here the Assyrian-era kings' names and Qitmit, a different point. genesis-036 uses Bozrah for the date of Edom's kings; not used here. isaiah-037 uses captured gods (‘godnapping’); not used here. as-Sela, Nabonidus at Sela, Petichta 14, Sanhedrin 103a on Amaziah, Megillah 10b on Amoz and Sulpicius 1.46 are not used elsewhere in content/ (Megillah 10b appears in exodus-014 for a different passage; Sanhedrin 103a in 2-kings-021 for Manasseh)."

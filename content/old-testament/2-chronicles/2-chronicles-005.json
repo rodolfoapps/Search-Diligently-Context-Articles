@@ -1,0 +1,189 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "With the work finished, Solomon stores David’s dedicated silver, gold and vessels in the temple treasuries. At the feast of the seventh month he gathers the elders and heads of Israel, and the Levites carry the ark up from the city of David, with the tent of meeting and its holy vessels, while king and people sacrifice more sheep and oxen than can be counted. The priests set the ark under the cherubim’s wings; it holds only the two tablets from Horeb. As the priests come out, the Levite singers in white linen and 120 priests with trumpets praise the LORD, “For he is good; for his mercy endureth for ever,” and a cloud fills the house.\n\nIn Kings the cloud comes as soon as the priests leave the holy place (1 Kings 8:10). Chronicles holds that sentence open for the music (vv. 11–13) and sends the cloud when singers and trumpeters are “as one, to make one sound.” The glory comes with the praise.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It ends with Cyrus’s decree of 538 BC (36:22–23) and its genealogies run later still, so it is post-exilic; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The feast of the seventh month (v. 3), after the house was finished in Solomon’s 11th year (1 Kings 6:38): about 959 BC on Thiele’s chronology; others differ by a few years."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem, from the city of David, “which is Zion” (v. 2), up to the new temple; the singers stand at the east end of the altar (v. 12)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Kings 7:51–8:11. Chronicles drops the month’s old name, Ethanim (1 Kings 8:2), notes that every priest present was sanctified without regard to the courses (v. 11), and names the three singers’ families, their white linen, and the 120 trumpeters (v. 12)."
+    }
+  ],
+  "hermeneutics": "The Chronicler’s readers had sung this refrain themselves. When the returned exiles laid the second temple’s foundation, priests with trumpets and Levites of the sons of Asaph with cymbals praised the LORD, singing “because he is good, for his mercy endureth for ever toward Israel” (Ezra 3:10–11). Jeremiah had promised that the same words would be heard again in the house of the LORD when the captivity returned (Jeremiah 33:11), and they are the refrain of every verse of Psalm 136. Chronicles puts the line in the mouths of the same Levite families, with the same instruments, at the moment the first house was filled (vv. 12–13). The praise of the restored community is shown at its source.\n\nThose readers also knew what their own house lacked. At that foundation-laying, old men who had seen the first temple wept aloud (Ezra 3:12). On the twenty-first day of the seventh month in 520 BC, during the same feast at which Solomon brought in the ark (v. 3), Haggai asked who remembered “this house in her first glory” and promised that God would fill it with glory again (Haggai 2:1, 3, 7, 9). Ezra’s account of the second temple’s dedication reports sacrifices and the priests set in their courses, and no cloud (Ezra 6:16–18). For readers still waiting on Haggai’s promise, vv. 13–14 showed what its fulfilment would look like: priests unable to stand to minister because the glory of the LORD filled the house.",
+  "breakdown": [
+    {
+      "range": "5:1",
+      "label": "The work finished; David’s dedicated treasures stored"
+    },
+    {
+      "range": "5:2-3",
+      "label": "Elders and heads gathered at the seventh-month feast"
+    },
+    {
+      "range": "5:4-6",
+      "label": "Levites carry up the ark; sacrifices beyond counting"
+    },
+    {
+      "range": "5:7-10",
+      "label": "The ark under the cherubim, holding only the two tablets"
+    },
+    {
+      "range": "5:11-12",
+      "label": "Priests sanctified; Levite singers and 120 trumpeters"
+    },
+    {
+      "range": "5:13-14",
+      "label": "One sound of praise; the cloud fills the house"
+    },
+    {
+      "range": "6:1-2",
+      "label": "Solomon: the LORD dwells in thick darkness",
+      "overflow": true
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: Kings’ sentence about the priests and the cloud (vv. 11a, 13b–14) is held open around the musicians (vv. 11b–13a). Not a chiasm.",
+    "frame": {
+      "open": {
+        "ref": "5:11",
+        "text": "When the priests came out of the holy place"
+      },
+      "close": {
+        "ref": "5:13-14",
+        "text": "The house filled with a cloud; the priests cannot stand"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "5:11",
+        "text": "All the priests sanctified, not by courses"
+      },
+      {
+        "label": "2",
+        "ref": "5:12",
+        "text": "Levite singers and 120 priests with trumpets"
+      },
+      {
+        "label": "3",
+        "ref": "5:13",
+        "text": "One sound: “For he is good”"
+      }
+    ],
+    "notes": [
+      "**Ark:** *aron* comes 9 times in vv. 2–10 and not again. After v. 10 the chapter turns from the ark to the music and the cloud.",
+      "**One:** *echad* comes twice in v. 13: the trumpeters and singers were “as one” to make “one sound.”",
+      "**Who carries:** the Levites take up the ark (v. 4), priests and Levites bring up the tent and vessels (v. 5), and the priests alone bring the ark into the most holy place (v. 7)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "temple-build",
+      "dedication"
+    ],
+    "notes": [
+      "Verse 1 closes the building subsection (2:1–5:1), and v. 2 opens the dedication (5:2–7:22), which runs from the ark’s arrival through Solomon’s prayer and the fire from heaven to the LORD’s answer by night. Solomon’s first words (6:1–2) answer the cloud, so the chapter break falls in the middle of the scene.",
+      "**Back:** David first appointed Heman and Jeduthun “to give thanks to the LORD, because his mercy endureth for ever” (1 Chronicles 16:41). **Forward:** when fire falls after Solomon’s prayer, the glory fills the house again and all Israel sings the same words (7:1–3)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "3 Nephi 18",
+      "date": "published 1830",
+      "text": "At the cloud that kept the priests from ministering (v. 14), the Church’s footnote points to the end of the risen Jesus’ first day among the Nephites. After he had touched each of the disciples, a cloud overshadowed the multitude so that they could not see him, and while they were overshadowed he ascended into heaven. In both texts a cloud marks the Lord’s presence and at the same moment hides it from the people standing nearest.",
+      "cite": "2 Chronicles 5:14 footnote a; 3 Nephi 18:38–39"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 77",
+      "date": "revealed 1832",
+      "text": "Where the cherubim spread their wings over the ark (v. 8), the Church’s footnote cites a revelation answering questions on the book of Revelation. The wings of the living creatures John saw, it says, are “a representation of power, to move, to act,” and their eyes stand for light and knowledge. The footnote invites the reader to see the outspread wings over the ark and its tablets in the same terms, as a figure of power.",
+      "cite": "2 Chronicles 5:8 footnote b; D&C 77:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak; Babylonian Talmud, Yevamot",
+      "date": "c. 1200; c. AD 500",
+      "text": "Kings says “the priests took up the ark” (1 Kings 8:3); Chronicles says the Levites did (v. 4). Kimhi answers that the Levites here are the priests, since priests are also of Levi, and he cites Rabbi Joshua ben Levi’s saying that the Bible calls the priests Levites in twenty-four places, among them “the priests the Levites, the sons of Zadok” (Ezekiel 44:15). The commentary under Rashi’s name makes the same point on v. 5.",
+      "cite": "Radak on 2 Chronicles 5:4; b. Yevamot 86b; Rashi on 2 Chronicles 5:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Tosefta, Sotah; Rashi (attributed)",
+      "date": "c. AD 250; 11th–12th century",
+      "text": "What became of the tent of meeting that was brought up with the ark (v. 5)? The commentary under Rashi’s name says Solomon stored it in the temple treasuries with the dedicated things, since it was no longer needed, citing the Tosefta: once the temple was built, the tent was hidden away with its boards, clasps, bars, pillars and sockets. The Tosefta adds that the priests still used only the table and the lampstand Moses had made.",
+      "cite": "Rashi on 2 Chronicles 5:5; Tosefta Sotah 13:1; Radak on 2 Chronicles 5:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma",
+      "date": "c. AD 500",
+      "text": "The staves were drawn out so that their ends were seen from the holy place but not outside (v. 9). How could they be seen and not seen? The rabbis answer that they pressed out against the curtain without piercing it, showing through it like a woman’s breasts beneath her garment, and they read Song of Solomon 1:13 of the ark: “he shall lie all night betwixt my breasts.” The Presence, on this reading, rests between the staves like a beloved.",
+      "cite": "b. Yoma 54a; Solomon’s Song 1:13"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Babylonian Talmud, Arakhin",
+      "date": "c. AD 200; c. AD 500",
+      "text": "The Mishnah rules that no fewer than two trumpets are sounded in the temple and that the number may be increased. How far? The Talmud answers, in the name of Rav Huna, up to 120, citing this chapter’s “hundred and twenty priests sounding with trumpets” (v. 12). The dedication of Solomon’s house thus sets the upper limit for temple music.",
+      "cite": "m. Arakhin 2:3; b. Arakhin 13b"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed), on the priests’ courses",
+      "date": "11th–12th century",
+      "text": "Verse 11 says the priests present “did not then wait by course.” The commentary explains that the twenty-four divisions of priests and of Levites, which David had set up to serve by turns, were set aside for the day, and every priest present had sanctified himself for it. Kimhi gives the practical reason: there were so many sacrifices and so great a gathering that every priest and Levite was needed to serve or to sing.",
+      "cite": "Rashi and Radak on 2 Chronicles 5:11; 1 Chronicles 24:1–19"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma",
+      "date": "c. AD 500",
+      "text": "The rabbis counted what the second temple lacked. Reading Haggai 1:8, where God says he will be glorified in the rebuilt house and the Hebrew word lacks the letter he, worth five, they list five things absent from the second temple: the ark with its cover and cherubim, the fire from heaven, the Divine Presence, the holy spirit, and the Urim and Thummim. The cloud and glory of vv. 13–14 belong to the first house only.",
+      "cite": "b. Yoma 21b; Haggai 1:8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Revelation 15",
+      "date": "c. AD 95",
+      "text": "John’s vision repeats the end of this chapter in heaven. The temple of the tabernacle of the testimony is opened, and it is “filled with smoke from the glory of God, and from his power,” so that no one can enter until the seven plagues are finished. As in v. 14, the glory that fills the house keeps even its ministers outside.",
+      "cite": "Revelation 15:5–8"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 2Chr",
+      "churchofjesuschrist.org, 2 Chronicles 5 footnotes (study API: 2a–b, 5a, 7a, 8a–b, 12a–b, 13a, 14a–b)",
+      "Rashi (attributed) on II Chronicles, trans. Rosenberg, and Radak on II Chronicles, trans. Berger, sefaria.org",
+      "b. Yevamot 86b, b. Yoma 21b, 54a, m. Arakhin 2:3, b. Arakhin 13b (William Davidson edition); Tosefta Sotah 13:1 (Sefaria Community Translation), sefaria.org",
+      "Brenton, Septuagint 2 Chronicles 5 (ebible.org), consulted"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): aron (727) 9x, vv. 2, 4, 5, 6, 7, 8 twice, 9, 10, none after; echad (259) 2x, both v. 13; kohen (3548) 6x (vv. 5, 7, 11 twice, 12, 14); levi (3881) 3x (vv. 4, 5, 12). Hebrew and KJV number ch. 5 the same.",
+      "VERIFIED (KJV/LDS text): 2 Chronicles 5:1–14; 6:1–2; 7:1–3; 1 Kings 6:38; 7:51–8:11 (8:2 Ethanim; 8:3 priests took up the ark; 8:10 cloud); 1 Chronicles 16:41; 24:1–19; Ezra 3:10–12; 6:16–18; Jeremiah 33:11; Psalm 136:1–2; Haggai 1:8; 2:1, 3, 7, 9; Ezekiel 44:15; Solomon’s Song 1:13; Revelation 15:5–8; 3 Nephi 18:38–39; D&C 77:4.",
+      "VERIFIED (Church footnotes, Dec 2026): 5:8b wings → D&C 77:4; 5:13a thanking → 1 Chr 16:41; Ezra 3:11; D&C 97:13; 136:28; 5:14a cloud → 3 Ne 18:38; D&C 84:5; 5:14b glory → Num 9:15; 2 Chr 7:2; D&C 97:15. D&C 84:5 (exodus-040), D&C 97:15 (1-kings-009, exodus-040) and D&C 136:28 (2-samuel-006, 1-chronicles-023, 025) are already used for the same points and are left out.",
+      "VERIFIED (online texts): Radak 5:4 (Levites = priests; b. Yevamot 86b), 5:5 (ark from Zion, tent from Gibeon, tent hidden), 5:11 (all needed); b. Yevamot 86b (R. Joshua b. Levi: 24 places; Ezek 44:15); Rashi 5:5 (Tosefta Sotah 13:1), 5:11 (24 divisions set aside), 5:13; Tosefta Sotah 13:1 (tent hidden with boards, clasps, bars, pillars, sockets; Moses’ table and lampstand still used); b. Yoma 54a (staves pressed the curtain like breasts; Song 1:13); m. Arakhin 2:3 and b. Arakhin 13b (Rav Huna: up to 120, citing 2 Chr 5:12); b. Yoma 21b (Haggai 1:8, missing he; five things).",
+      "CLASH CHECK (Dec 2026): 1-kings-008 uses Nabonidus’ Ur cylinder, the Greek text’s book of the song, D&C 109, 2 Maccabees 2:9–12, Josephus 8.4.1–5, b. Shabbat 30a, Moed Katan 9a, Berakhot, Justin and Eusebius; none is repeated. Its Parallel accounts bullet lists the Levites, the singers and trumpeters, the platform, Psalm 132, the fire and the dismissal, so this bullet adds Ethanim, the courses and the singers’ details. 1-chronicles-015 uses Ezra 3:10 for David’s ordinance and 1-chronicles-016 the empty Holy of Holies (Tacitus, Josephus, Mishnah); this chapter uses Ezra 3:11’s refrain and Haggai 2 instead and does not discuss the ark’s absence. 1-chronicles-004 cites Yoma 54a for Ulla’s ‘to this day’ argument; this chapter uses only the staves passage. leviticus-006 cites Yoma 21b for heavenly fire; this entry uses the Divine Presence. numbers-010 uses Tutankhamun’s trumpets; not used. Haggai 2 appears in 1-kings-008 and 1-chronicles-003 only as passing references (checked).",
+      "PENDING: none."
+    ]
+  }
+}
