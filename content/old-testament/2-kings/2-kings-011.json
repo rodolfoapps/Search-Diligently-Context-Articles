@@ -1,0 +1,169 @@
+{
+  "book": "2 Kings",
+  "chapter": 11,
+  "status": "draft",
+  "overview": "When Athaliah, Ahab’s daughter and the mother of Ahaziah, learns that her son is dead, she kills the royal family and takes the throne of Judah. Ahaziah’s sister Jehosheba saves one infant, Joash, and hides him in the temple for six years. In the seventh year Jehoiada the priest puts the guard under oath, arms the captains with King David’s spears and shields, and rings the temple with them. He brings out the boy, crowns him, gives him the testimony and anoints him, and the people clap and shout “God save the king.” Athaliah runs in crying “Treason,” is taken out, and is killed at the horses’ entry to the palace. Jehoiada makes a covenant, the people tear down Baal’s house, and Joash, seven years old, takes the throne.\n\nAthaliah gets no regnal formula. Every other ruler of Judah has an accession date, an age, a length of reign and a verdict; she has only “Athaliah did reign over the land” (v. 3).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Jeremiah; many scholars see Kings as the last part of a larger history compiled in the 7th–6th century BC from older sources it names, such as “the book of the chronicles of the kings of Judah.”"
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The last event falls in 561 BC (25:27), so the finished book is later than that; many scholars posit an earlier edition under Josiah (late 7th century BC)."
+    },
+    {
+      "label": "Date of events",
+      "text": "Athaliah ruled about 841–835 BC and Joash was crowned about 835 BC on Thiele’s chronology; others differ by a few years. Her six years run alongside the first years of Jehu (12:1)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The temple and palace in Jerusalem, joined by the gate of the guard (v. 19), with the horses’ entry to the palace where Athaliah dies (v. 16)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Chronicles 22:10–23:21 makes Jehosheba the wife of Jehoiada, names five captains, and has Levites gathered from Judah do the guarding, with only priests and Levites entering the temple (23:6). Kings has the captains and the guard, and no singers."
+    }
+  ],
+  "hermeneutics": "Athaliah is the only woman Kings shows ruling Israel or Judah in her own right, but royal women did hold power in her world. A generation later in Assyria, Sammu-ramat, widow of Shamshi-Adad V and mother of the young Adad-nirari III (reigned 811–783 BC), set up her own stele at Assur, was named beside her son in dedications to the god Nabu at Nimrud, and appears on a boundary stele from Pazarcık in Turkey as going on campaign with him, the only Assyrian queen known to have done so. Greek writers later turned her into the legendary Semiramis. Her power, though, ran through a living son. Athaliah killed the heirs through whom a queen mother ordinarily ruled, so nothing but force held her throne, and Jehoiada could undo it by showing the captains “the king’s son” (v. 4).\n\nThe men who make the coup are “the captains and the guard” (v. 4), in Hebrew the *kari* and the runners. Many scholars take the *kari* as Carians, a people of southwestern Anatolia who later served kings as hired soldiers; others see a variant of David’s Cherethites (2 Samuel 8:18). Herodotus says the Egyptian king Psammetichus I won his throne with Ionian and Carian mercenaries, and that Amasis later settled them at Memphis, “making them into a guard for himself against the Egyptians” (*Histories* 2.152, 154). If that is the setting, Athaliah fell when the palace’s professional guard changed sides, and Jehoiada armed it from the temple’s store of David’s spears and shields (v. 10).",
+  "breakdown": [
+    {
+      "range": "11:1-3",
+      "label": "Athaliah kills the royal seed; Joash hidden six years"
+    },
+    {
+      "range": "11:4-8",
+      "label": "Jehoiada puts the captains under oath and posts the guard"
+    },
+    {
+      "range": "11:9-12",
+      "label": "Joash crowned, given the testimony, and anointed"
+    },
+    {
+      "range": "11:13-16",
+      "label": "Athaliah cries treason and is killed"
+    },
+    {
+      "range": "11:17-20",
+      "label": "Covenant made; Baal’s house destroyed; the king enthroned"
+    },
+    {
+      "range": "11:21",
+      "label": "Joash seven years old at his accession"
+    },
+    {
+      "range": "12:1-3",
+      "label": "Joash’s regnal notice continues",
+      "overflow": true
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence from the queen’s purge to the boy’s enthronement.",
+    "rows": [
+      { "label": "1", "ref": "11:1-3", "text": "Athaliah’s purge; the child hidden" },
+      { "label": "2", "ref": "11:4-12", "text": "Jehoiada’s plan and the coronation" },
+      { "label": "3", "ref": "11:13-16", "text": "Athaliah’s fall" },
+      { "label": "4", "ref": "11:17-21", "text": "Covenant and enthronement" }
+    ],
+    "notes": [
+      "**Two houses:** “the house of the LORD” comes 9 times and “the king’s house” 4 times (vv. 5, 16, 19, 20). The boy is hidden, crowned and guarded in the first and brought down to rule in the second (v. 19).",
+      "**Covenant:** *berit* comes twice and frames the plot: Jehoiada’s covenant with the captains (v. 4), and the covenant between the LORD, the king and the people (v. 17).",
+      "**Athaliah:** named 6 times (vv. 1, 2, 3, 13, 14, 20), and her death is reported twice (vv. 16, 20). The word “king” comes 20 times in vv. 1–20, never for her."
+    ]
+  },
+  "unit": {
+    "current": "athaliah-joash",
+    "notes": [
+      "Chapters 11–12 form one unit on Judah, picking up from Ahaziah’s death (9:27–29) and running through the years of Jehu’s reign; Joash’s accession is dated by Jehu (12:1). The KJV ends this chapter one verse later than the Hebrew, whose 12:1 is KJV 11:21.",
+      "**Back:** David’s line nearly ends, though the LORD had promised David a light in Jerusalem (8:19; 1 Kings 11:36). **Forward:** Josiah too stands “by a pillar” to make a covenant (23:3)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Josephus on the rescue",
+      "date": "c. AD 93",
+      "text": "Josephus adds from Chronicles that Jehosheba was married to the high priest Jehoiada, which explains how she could hide the child in the temple. He says Joash was “not above a year old” when she found him, concealed with his nurse among the slain, and that she and her husband raised him in secret for six years.",
+      "cite": "Antiquities 9.7.1 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus on the coronation",
+      "date": "c. AD 93",
+      "text": "Josephus pictures the armed men set round the temple “so as to touch one anothers hands,” and has Athaliah come out of the palace with her own soldiers, who are held back at the gate. He reads v. 14 as the child standing upon the pillar with the crown on his head, and says she was led toward the Kidron valley and killed at the gate of the king’s mules.",
+      "cite": "Antiquities 9.7.2–3 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus on the covenant",
+      "date": "c. AD 93",
+      "text": "In Josephus the covenant of v. 17 runs both ways: the people swear to obey the king and guard his safety, and the king gives security on oath that he will worship God and not transgress the laws of Moses. He adds that Jehoiada restored the twice-daily burnt offerings and set Levites as gatekeepers so that no one defiled could enter.",
+      "cite": "Antiquities 9.7.4 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Seder Olam and Rashi on the hiding place",
+      "date": "c. 2nd century AD; 11th century",
+      "text": "Rashi puts the hiding place of vv. 2–3 in the upper chamber above the Holy of Holies, and with Seder Olam he applies to Joash the psalm “in the secret of his tabernacle shall he hide me” (Psalm 27:5). He explains the odd word “bedchamber” by the Song of Songs, where the beloved lodges between the breasts (Song 1:13).",
+      "cite": "Rashi on 2 Kings 11:2; Seder Olam Rabbah 18"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 500",
+      "text": "The Talmud reads Athaliah’s massacre as the payment of an old debt. David had admitted causing the death of the priests of Nob (1 Samuel 22:22), and when offered a choice of punishment the line of his descendants was put at risk; v. 1 is where it nearly ends. As one priest, Abiathar, escaped Nob, so one king’s son, Joash, escaped Athaliah, and Rav says that without Abiathar’s survival no remnant of David’s house would have been left.",
+      "cite": "b. Sanhedrin 95a–b"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi and the Talmud on “the testimony”",
+      "date": "c. AD 500; 11th century",
+      "text": "What was the testimony put on the boy with the crown (v. 12)? Rashi says a Torah scroll, which the king must keep with him and read all his days (Deuteronomy 17:19). The Talmud, on the parallel in 2 Chronicles 23:11, says the crown itself was the testimony: it fitted any son of David fit to reign and no one else, so placing it on Joash proved him the heir.",
+      "cite": "Rashi on 2 Kings 11:12; b. Avodah Zarah 44a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi on the Sabbath watches",
+      "date": "11th century",
+      "text": "Rashi explains Jehoiada’s plan by the priestly rota. The courses of priests and Levites changed on the Sabbath, one coming in and one going out, so on that day he could hold both shifts at once and divide them among the palace, the gates and the king (vv. 5–9). Rashi thinks all this was needed only for that first Sabbath, until Athaliah was dead and her allies had fled.",
+      "cite": "Rashi on 2 Kings 11:5, 7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome and Hilary on Matthew 1:8",
+      "date": "AD 398; c. AD 355",
+      "text": "Matthew writes that “Joram begat Ozias,” and Jerome points out that Kings has three kings between them: Ahaziah, the rescued Joash, and Amaziah. He explains the gap by Matthew’s count of fourteen generations and by Joram’s marriage into “Jezebel’s most impious race,” so that his descendants to the third generation were left out. Hilary of Poitiers adds that the royal line is taken up again in the fourth generation, once the stain of the Gentile alliance had been purged.",
+      "cite": "Jerome, Commentary on Matthew 1:8; Hilary, Commentary on Matthew 1; both in Aquinas, Catena Aurea on Matthew 1:8–11"
+    },
+    {
+      "group": "early-christian",
+      "source": "Questions on the Old and New Testaments",
+      "date": "c. AD 370–384",
+      "text": "A collection of questions once credited to Augustine, now usually to the writer called Ambrosiaster, gives another reason for the gap. Solomon kept the throne for his father’s sake and Rehoboam for his son’s, but Ahaziah, Joash and Amaziah did evil one after another without a break, and a line wicked in unbroken succession is cut off.",
+      "cite": "Ambrosiaster, Questions on the Old and New Testaments 85, in Aquinas, Catena Aurea on Matthew 1:8–11"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 2Kgs",
+      "churchofjesuschrist.org, 2 Kings 11 footnotes (1a 2 Chr. 22:10; 5a 1 Chr. 9:25; 10a 2 Sam. 8:7; 12a Ex. 25:16; 12b HEB May the king live!; 14a 2 Kgs. 23:3; no JST, no Restoration-scripture references)",
+      "Sammu-ramat: Wikipedia ‘Shammuramat’ (Pazarcık stele, Assur stele, Nimrud Nabu statues, Semiramis)",
+      "Herodotus, Histories 2.152, 154, trans. G. C. Macaulay (1890), Wikisource",
+      "Josephus, Antiquities 9.7.1–4, trans. Whiston (penelope.uchicago.edu)",
+      "Sefaria: Rashi on II Kings 11 (Metsudah); Seder Olam Rabbah 18 (Hebrew); b. Sanhedrin 95a–b; b. Avodah Zarah 44a",
+      "Aquinas, Catena Aurea on Matthew 1:8–11 (ccel.org, 1841 translation)"
+    ],
+    "checks": [
+      "VERSE OFFSET: KJV 11:21 = Hebrew 12:1; KJV 12:1–21 = Hebrew 12:2–22. Verified with heb.py (Hebrew 12:1 ‘seven years old was Jehoash’; Hebrew 12:22 Jozachar and Jehozabad). The text uses KJV numbering; Hebrew counts for ch. 11 use Hebrew 11:1–20 = KJV 11:1–20.",
+      "VERIFIED (WLC, heb.py): beit YHWH 9x: vv. 3, 4, 4, 7, 10, 13, 15, 18, 19; beit hammelek 4x: vv. 5, 16, 19, 20; berit (1285) 2x: vv. 4, 17; Athaliah (6271) 6x: vv. 1, 2, 3, 13, 14, 20; melek (4428) 20x in vv. 1–20; kari (3746) vv. 4, 19; qesher (7195) v. 14 twice.",
+      "VERIFIED (KJV/LDS text): 2 Kings 11:1–21; 12:1; 8:19; 23:3; 1 Kings 11:36; 2 Chronicles 22:10–23:21; 2 Samuel 8:7, 18; 1 Samuel 22:20–22; Psalms 27:5; Deuteronomy 17:18–19; Exodus 25:16; Matthew 1:8, 17.",
+      "VERIFIED (Church footnotes, Dec 2026): no JST or Restoration-scripture footnotes on 2 Kings 11, so the Restoration group is left out.",
+      "VERIFIED (online texts, Dec 2026): Josephus 9.7.1 (Jehosheba married to Jehoiada; ‘not above a year old’), 9.7.2 (‘so as to touch one anothers hands’), 9.7.3 (her army; ‘standing upon a pillar’; valley of Cedron; gate of the King’s mules), 9.7.4 (people’s oath to the king; king’s oath to worship God and not transgress the laws of Moses; burnt offerings twice a day; Levites with porters); Rashi 11:2 (attic of the Holy of Holies; Ps 27:5; Song 1:13), 11:5–9 (Sabbath watches; first Shabbos only), 11:12 (Torah scroll, Deut 17:19; AZ 44a); Seder Olam 18 (Ps 27:5 applied to Joash); b. Sanhedrin 95a (Nob; choice of punishment), 95b (Athaliah destroyed the royal seed; Joash as Abiathar; Rav Yehuda in Rav’s name: no remnant without Abiathar); b. Avodah Zarah 44a (Rav Yehuda in Rav’s name on 2 Chr 23:11: crown fits one fit for kingship); Catena Aurea Mt 1:8–11 (Jerome; Hilary; ‘Aug.’ = Quaestiones V. et N. Test. q. 85).",
+      "VERIFIED (secondary): Sammu-ramat: Pazarcık stele names her with her son on campaign (against Kummuh), only known Assyrian woman to take part in a campaign; own stele at Assur; Nimrud Nabu statues dedicated for the life of Adad-nirari and Sammu-ramat. Herodotus 2.152 and 2.154 checked in Macaulay.",
+      "REVIEWER NOTE: The Carian identification of kari is a common scholarly view, not certain; stated as such. The Sanhedrin 95 entry compresses the Abishai story; per the Talmud, Abishai persuaded David to choose that his descendants cease rather than he fall to the enemy. Ambrosiaster’s date is approximate.",
+      "CLASH CHECK (Dec 2026): 1-samuel-022 uses Sanhedrin 95a for the Nob cause of the Ishbi-benob attack and 2-samuel-021 for the rescue tale; this chapter uses only 95b on Athaliah and Joash. 2-samuel-015 uses Avodah Zarah 44a for Ittai and the Ammonite crown, 1-kings-015 for Asa; the crown-fits passage on Joash is new. 1-samuel-030 uses the Cherethites as Aegean settlers; the Carian guard and Herodotus are new. 1-kings-015 uses the gebirah and Hittite tawananna; Sammu-ramat is not used elsewhere. ruth-004 uses the Catena on Matthew 1 for Ambrose and Jerome on the women; 2-kings-010 uses Pseudo-Chrysostom on the same verse for Jehu’s four generations."
+    ]
+  }
+}
