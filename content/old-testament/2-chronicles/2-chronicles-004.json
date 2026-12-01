@@ -1,0 +1,173 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 4,
+  "status": "draft",
+  "overview": "Solomon makes a bronze altar twenty cubits square and ten high, and the molten sea, ten cubits across, with two rows of oxen cast under its brim, set on twelve bronze oxen facing the four directions and holding three thousand baths. He makes ten lavers for rinsing the burnt offerings, while the sea is for the priests to wash in, then ten golden lampstands and ten tables, five on each side, and a hundred gold basins. He builds the priests’ court and the great court. Huram finishes the pillars, bases, pots and shovels in polished bronze, cast in the clay of the Jordan plain, and Solomon makes the golden vessels of the house.\n\nThe list opens with the altar, which 1 Kings 7 never describes. In chapter 1 Solomon worshiped at Bezaleel’s bronze altar at Gibeon (1:5–6). Now he makes its successor, four times as long and four times as wide as the tabernacle’s altar of five cubits (Exodus 27:1).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It ends with Cyrus’s decree of 538 BC (36:22–23) and its genealogies run later still, so it is post-exilic; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "During the building, which Kings dates to Solomon’s 4th through 11th years (1 Kings 6:37–38): about 967–960 BC on Thiele’s chronology; others differ by a few years."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The courts of the temple in Jerusalem; the bronze was cast in the Jordan plain, in the clay ground between Succoth and Zeredathah (v. 17)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Kings 7:23–50. Chronicles alone says what the lavers and the sea were for (v. 6), adds ten tables, a hundred gold basins and the two courts (vv. 8–9), and puts oxen under the sea’s brim where Kings has gourds (v. 3; 1 Kings 7:24)."
+    }
+  ],
+  "hermeneutics": "The altar of v. 1 had a counterpart its first readers could see. Josephus quotes a description of Jerusalem attributed to Hecataeus of Abdera, a Greek writer at the court of Ptolemy I around 300 BC. In the temple court, it says, stood “a square altar, not made of hewn stone,” built of white stones gathered together, twenty cubits on each side and ten cubits high (Against Apion 1.22). Many scholars think the passage comes from a later Jewish writer using Hecataeus’s name; either way it describes the altar of the second temple. Kings never gives the size of Solomon’s bronze altar. Chronicles gives exactly the size of the altar its own readers sacrificed on.\n\nInside the house, Chronicles gives Solomon ten golden lampstands and ten tables (vv. 7–8, 19–20). The second temple had one of each. The same description attributed to Hecataeus mentions a single golden altar and lampstand inside the building, with a light never put out, night or day. When Rome built its arch for Titus after the city fell in AD 70, the relief of the triumph showed one seven-branched lampstand and one table of shewbread carried through the streets, with the sacred trumpets. Readers who knew a temple with one lampstand and one table read here of a house furnished ten times over.",
+  "breakdown": [
+    {
+      "range": "4:1",
+      "label": "The bronze altar, twenty cubits square"
+    },
+    {
+      "range": "4:2-5",
+      "label": "The molten sea on twelve oxen"
+    },
+    {
+      "range": "4:6",
+      "label": "Ten lavers for the offerings; the sea for the priests"
+    },
+    {
+      "range": "4:7-8",
+      "label": "Ten lampstands, ten tables, a hundred gold basins"
+    },
+    {
+      "range": "4:9-10",
+      "label": "The priests’ court, the great court, the sea’s place"
+    },
+    {
+      "range": "4:11-18",
+      "label": "Huram’s bronze work, cast in the Jordan plain"
+    },
+    {
+      "range": "4:19-22",
+      "label": "Solomon’s gold: altar, tables, lampstands, vessels, doors"
+    },
+    {
+      "range": "5:1",
+      "label": "All the work finished; David’s dedicated things stored",
+      "overflow": true
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from the bronze of the courts (vv. 1–18) to the gold of the house (vv. 19–22).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "4:1-10",
+        "text": "Solomon’s furnishings, altar to courts"
+      },
+      {
+        "label": "2",
+        "ref": "4:11-18",
+        "text": "Huram’s bronze work"
+      },
+      {
+        "label": "3",
+        "ref": "4:19-22",
+        "text": "The gold vessels of the house"
+      }
+    ],
+    "notes": [
+      "**Made:** *asah* comes 15 times. Solomon is the maker in vv. 1–9, Huram in vv. 11–16, and Solomon again in vv. 18–19.",
+      "**Ten and five:** “ten” comes 6 times in vv. 1–8, and “five on the right … five on the left” three verses running (vv. 6, 7, 8).",
+      "**Bronze to gold:** bronze (*nechoshet*) comes 4 times and gold 8, six of them in the last four verses, as the list moves from the court into the house."
+    ]
+  },
+  "unit": {
+    "current": "temple-build",
+    "notes": [
+      "Chapters 3 and 4 move from the house to its furniture. The subsection ends at 5:1, where the work is finished and David’s dedicated treasures are stored, so that verse belongs with this chapter though the chapter break falls before it.",
+      "**Back:** the bronze came from Hadarezer’s cities, taken by David, “wherewith Solomon made the brasen sea, and the pillars” (1 Chronicles 18:8). **Forward:** at the dedication the new altar proves too small for the offerings (7:7)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus multiplies the furnishings and then brings them back to one. Solomon, he says, made ten thousand tables but one large golden table for the loaves, and “ten thousand candlesticks, according to the command of Moses,” of which one was dedicated for the temple to burn by day as the law required. He adds two hundred thousand trumpets and two hundred thousand linen garments for the Levite singers. His temple has the vast stores Chronicles implies and the single lampstand and table of the law.",
+      "cite": "Antiquities 8.3.7–8 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Menachot; Radak",
+      "date": "c. AD 500; c. 1200",
+      "text": "Five tables on the right and five on the left (v. 8) seemed to break the law that the table stands on the north side (Exodus 26:35). The rabbis answer that Moses’ table stood in the middle of the north side, with five of Solomon’s on each side of it, and that Moses’ lampstand stood likewise in the middle of the south side among Solomon’s ten. Kimhi adopts this reading for the lavers, lampstands and tables alike. Solomon’s furniture was added to Moses’ furniture, not put in its place.",
+      "cite": "b. Menachot 98b; Radak on 2 Chronicles 4:6–8; Exodus 26:35"
+    },
+    {
+      "group": "jewish",
+      "source": "Jerusalem Talmud, in Radak",
+      "date": "c. AD 400; c. 1200",
+      "text": "Chronicles says the sea was “for the priests to wash in” (v. 6), and Kimhi takes this as full immersion. That raised a legal problem the Jerusalem Talmud put directly: immersion in a vessel does not purify, and the sea was a vessel. Rabbi Joshua ben Levi answered that a channel ran to it from the spring of Etam, and the hollow feet of the oxen had openings the size of pomegranates, so that spring water rose into the sea from below.",
+      "cite": "Radak on 2 Chronicles 4:6, citing the Jerusalem Talmud, Yoma"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed), on the lavers",
+      "date": "11th–12th century",
+      "text": "The commentary reads v. 6 as dividing the work of the water. The ten lavers were for rinsing the entrails of the burnt offering, and only the burnt offering, since peace offerings were eaten by their owners throughout the city. The lavers sanctified hands and feet; the sea was for immersion. It counts the ten lavers as additions to Moses’ laver, five on either side of it.",
+      "cite": "Rashi on 2 Chronicles 4:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed), on the sea’s place",
+      "date": "11th–12th century",
+      "text": "Verse 10 sets the sea on the right side of the east end, toward the south. The commentary explains why it was not placed in front of the entrance. Priests immersed themselves in it, and it was neither respectful nor fitting for them to do so facing the doorway of the porch, so it was moved off to the south of the court.",
+      "cite": "Rashi on 2 Chronicles 4:10"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi), on the pomegranates",
+      "date": "c. 1200",
+      "text": "Chapter 3 gives the pillars a hundred pomegranates (3:16), and v. 13 gives four hundred. Kimhi offers two answers. Each row held a hundred and there were four rows, two on each wreath; or the hundred on the chainwork were separate from those on the networks. The commentary under Rashi’s name gives the first answer, so both medieval readers worked to keep Chronicles consistent with itself.",
+      "cite": "Radak and Rashi on 2 Chronicles 4:13; 2 Chronicles 3:16"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi), on “Huram his father”",
+      "date": "c. 1200",
+      "text": "Verse 16 calls the craftsman “Huram his father,” an odd title for a man Solomon hired. Kimhi reads a dropped preposition: Huram made the vessels “as his father would have,” as well as the famous craftsman who taught him, the father of 2:14. He compares other verses where a “like” must be supplied, such as Proverbs 17:22, where a merry heart does good “like a medicine.”",
+      "cite": "Radak on 2 Chronicles 4:16; 2 Chronicles 2:14; Proverbs 17:22"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Menachot, in Radak",
+      "date": "c. AD 500; c. 1200",
+      "text": "On the “perfect gold” of v. 21 Kimhi records two meanings, gold vessels or highly refined gold, and supports the second from the Talmud. Solomon made ten lampstands, it says, and for each he brought a thousand talents of gold and passed it through the furnace a thousand times until it was reduced to a single talent. The tradition explains the chapter’s refrain of “pure gold” (vv. 20–22) as a matter of refining, not only of quantity.",
+      "cite": "Radak on 2 Chronicles 4:21; b. Menachot 29a"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 2Chr",
+      "churchofjesuschrist.org, 2 Chronicles 4 footnotes (study API: 1a, 2a–b, 5a, 6a–c, 7a, 10a, 14a, 15a, 16a)",
+      "Josephus, Against Apion 1.22 and Antiquities 8.3.7–8, trans. Whiston (1737)",
+      "Wikipedia, “Hecataeus of Abdera” (Josephus, Apion 1.183–205; Pseudo-Hecataeus debate) and “Arch of Titus” (south panel: menorah, table of shewbread, trumpets)",
+      "Rashi (attributed) on II Chronicles, trans. Rosenberg, and Radak on II Chronicles, trans. Berger, sefaria.org; b. Menachot 98b (William Davidson Talmud), sefaria.org"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): asah (6213) 15x (vv. 1, 2, 6, 7, 8 twice, 9, 11 three times, 14 twice, 16, 18, 19); eser (6235) 6x (vv. 1, 2, 3, 6, 7, 8); yamin (3225) and semol (8040) 3x each (vv. 6, 7, 8); nechoshet (5178) 4x (vv. 1, 9, 16, 18); zahav (2091) 8x (vv. 7, 8, 19, 20, 21 twice, 22 twice). Hebrew and KJV number ch. 4 the same.",
+      "VERIFIED (KJV/LDS text): 2 Chronicles 4:1–22; 1:5–6; 2:14; 3:16; 5:1; 7:7; 1 Kings 6:37–38; 7:23–50 (7:24 knops; 7:26 two thousand baths); Exodus 26:35; 27:1; 1 Chronicles 18:8; Proverbs 17:22.",
+      "VERIFIED (Church footnotes, Dec 2026): 4:1a → 1 Kgs 8:64; 4:2a → TG Baptism; Temple; 4:6b → TG Wash; 4:6c → Ezek 40:38; 4:15a → 1 Chr 18:8. No Restoration scripture is cited beyond Topical Guide entries; the sea-as-font link is already made in 1-kings-007 (D&C 124:29–30), so the Restoration group is left out.",
+      "VERIFIED (online texts): Against Apion 1.22 (Whiston): square altar of unhewn white stones, each side twenty cubits, ten high; golden altar and candlestick of two talents, light never extinguished; Antiquities 8.3.7–8 (ten thousand tables, one golden; ten thousand candlesticks, one for the temple; 200,000 trumpets; 200,000 linen garments for Levite singers); b. Menachot 98b (Moses’ table and lampstand central; Solomon’s five on each side); Radak 4:6 (y. Yoma: stream from Etam, oxen’s feet open like pomegranates), 4:13, 4:16, 4:21 (b. Menachot 29a, as Radak quotes it); Rashi 4:6, 4:10, 4:13.",
+      "VERIFIED (secondary): Hecataeus fragment in Apion 1.183–205; authenticity debated (Pseudo-Hecataeus), stated as such. Arch of Titus south panel: menorah, table of shewbread, trumpets (Wikipedia).",
+      "CLASH CHECK (Dec 2026): 1-kings-007 uses Tell Tayinat, Herodotus/Menander on Tyrian pillars, Cypriot wheeled stands, LDS temple fonts, Josephus 8.3.4–5 and 8.5.1–2, Rashi and Radak on Hiram, b. Eruvin 14a–b (sea’s volume, 2,000/3,000 baths, Rashi on immersion), Eupolemus, Galatians/Revelation and Theophilus; this chapter avoids the volume and the reconciliation of baths, and its y. Yoma entry adds only the water supply. exodus-027 and others use Arad’s altar; not used. exodus-025 uses Menachot 29a for heavenly models of the vessels, a different passage from the refining tradition here. Hecataeus of Abdera and the Arch of Titus appear nowhere else (1-chronicles-001 cites Hecataeus of Miletus, a different writer)."
+    ]
+  }
+}
