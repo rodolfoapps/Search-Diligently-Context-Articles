@@ -96,7 +96,7 @@
       }
     ],
     "notes": [
-      "**Military refrain:** “mighty men of valour” (Hebrew *gibbore hayil*) comes six times (vv. 2, 5, 7, 9, 11, 40; KJV “valiant men of might” in vv. 2, 5), and “reckoned by genealogy” four times (vv. 5, 7, 9, 40). The tribes are counted as a muster roll, and the totals frame the chapter: Issachar's at the start, Asher's at the end.",
+      "**Military refrain:** “mighty men of valour” (*gibbore hayil*) comes six times (vv. 2, 5, 7, 9, 11, 40; KJV “valiant men of might” in vv. 2, 5), and “reckoned by genealogy” four times (vv. 5, 7, 9, 40). The tribes are counted as a muster roll, with Issachar's totals at the start and Asher's at the end.",
       "**The one story:** Ephraim's list breaks into narrative only for the slain sons (vv. 21–23), and the new son's name answers it: *Beriah*, “because it went evil” (*be-ra'ah*) with his house. Beriah is also a son of Asher (v. 30) and a Benjaminite (8:13).",
       "**Down to Joshua:** the line of vv. 25–27 runs from Rephah to “Non his son, Jehoshua his son,” the spy Moses renamed (Numbers 13:16), and stops there."
     ]
@@ -146,16 +146,23 @@
     },
     {
       "group": "jewish",
+      "source": "Mekhilta de-Rabbi Ishmael",
+      "date": "c. 3rd century AD",
+      "text": "Links this chapter to the Song of the Sea. When Exodus 15:14 says sorrow seized “the inhabitants of Palestina,” the Mekhilta explains that the Philistines heard Israel was coming and feared revenge for the sons of Ephraim they had killed, citing vv. 20–21 with Psalm 78:9. It blames the Ephraimites for breaking the set time and the oath. The early exodus of the Targum and Pirkei de-Rabbi Eliezer is here already assumed, and the men of Gath are taken to be Philistines.",
+      "cite": "Mekhilta, Shirah 9 (on Exodus 15:14); Psalm 78:9–10"
+    },
+    {
+      "group": "jewish",
       "source": "Rashi (attributed)",
       "date": "11th–12th century",
-      "text": "Reads v. 21 plainly. Ephraim's sons did not know the roads and the ways out of the land, and the men of Gath, natives who knew it, killed them. On v. 24 he notes that Sherah built Beth-horon herself and named Uzzen-sherah after herself, which the Targum's survivor story explains in its own way.",
+      "text": "Reads v. 21 plainly. Ephraim's sons did not know the roads and the ways out of the land, and the men of Gath, natives who knew it, killed them. On v. 24 he notes that Sherah built Beth-horon herself and named Uzzen-sherah after herself. The Targum's survivor story and Rashi's plain note answer the same question: how a daughter in a list of sons came to found towns.",
       "cite": "Rashi on 1 Chronicles 7:21, 24"
     },
     {
       "group": "jewish",
       "source": "Babylonian Talmud, Eruvin",
       "date": "c. AD 500",
-      "text": "Takes the abrupt end of Ephraim's line, “Non his son, Jehoshua his son” (v. 27), to mean that Joshua had no sons. Rabbi Levi traces it to Joshua's protest “My lord Moses, forbid them” (Numbers 11:28): whoever rules on a matter in his teacher's presence goes down childless. Rabbi Abba bar Pappa gives another cause, a night before Jericho when Joshua kept Israel from family life while the ark was out of its place.",
+      "text": "Takes the abrupt end of Ephraim's line, “Non his son, Jehoshua his son” (v. 27), to mean that Joshua had no sons. Rabbi Levi traces it to the day young Joshua urged Moses to stop Eldad and Medad from prophesying (Numbers 11:28): whoever decides a matter in his teacher's presence goes down childless. Rabbi Abba bar Pappa gives another cause, a night before Jericho when Joshua kept Israel from family life while the ark was out of its place. Either way, the Talmud reads silence in a genealogy as a fact about the man.",
       "cite": "b. Eruvin 63a–b; Joshua 5:13–14"
     },
     {
@@ -178,15 +185,15 @@
       "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Chr; KJV/LDS text via scripts/tools/showv.py",
       "churchofjesuschrist.org chapter footnotes, 1 Chronicles 7",
       "Wikipedia, “Gath (city)” (Amarna Gimti/Gintu, Shuwardata, Gath-Carmel, Gath-Rimmon, Gittaim); Wikipedia, “Lady of the Lions” (EA 273–274)",
-      "sefaria.org: Rashi on 1 Chronicles 7 (Rosenberg); Targum of Chronicles (Aramaic, Wikisource text); Pirkei de-Rabbi Eliezer 48 (Friedlander 1916); b. Sanhedrin 92b; b. Eruvin 63a–b; b. Kiddushin 76b; Genesis Rabbah 71:10; Rashi on Deuteronomy 33:24"
+      "sefaria.org: Rashi on 1 Chronicles 7 (Rosenberg); Targum of Chronicles (Aramaic, Wikisource text); Pirkei de-Rabbi Eliezer 48 (Friedlander 1916); b. Sanhedrin 92b; b. Eruvin 63a–b; b. Kiddushin 76b; Genesis Rabbah 71:10; Rashi on Deuteronomy 33:24; Mekhilta de-Rabbi Ishmael, Shirah 9 (Silverstein)"
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): gibbore hayil (1368 + 2428) 6x in 7:1–40 (vv. 2, 5, 7, 9, 11, 40); yachas (3187) 4x (vv. 5, 7, 9, 40); 7:23 beri'ah (1283) with be-ra'ah (7451). Hebrew and KJV verse numbers agree in ch. 7.",
       "VERIFIED (KJV text, arithmetic): Ephraim's line Rephah, Telah, Tahan, Laadan, Ammihud, Elishama, Non, Jehoshua (vv. 25–27; Resheph sits beside Rephah); no generation count is claimed. Issachar 22,600 + 36,000; 87,000 (v. 5); Asher 26,000 (v. 40).",
       "VERIFIED (KJV text): no Zebulun or Dan genealogy in 1 Chronicles 2–8 (Zebulun appears only as a source of Levite towns, 6:63, 77); Genesis 46:23 “the sons of Dan; Hushim.”",
-      "VERIFIED (KJV/LDS text): 1 Chronicles 7:1–40; 5:26; 6:63, 77; 8:13; 9:1; 21:1–6; Genesis 15:13; 46:13, 17, 20–24; Numbers 11:28; 13:16; 26:23–51; 27:1–11; Joshua 5:13–14; 16:1–10; 17:1–11; Judges 1:35; 2 Samuel 24:9; Psalm 78:9; Ezekiel 37:1–14; Deuteronomy 33:24; Alma 10:2–3.",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 7:1–40; 5:26; 6:63, 77; 8:13; 9:1; 21:1–6; Genesis 15:13; 46:13, 17, 20–24; Numbers 11:28; 13:16; 26:23–51; 27:1–11; Joshua 5:13–14; 16:1–10; 17:1–11; Judges 1:35; 2 Samuel 24:9; Psalm 78:9–10; Exodus 15:14; Ezekiel 37:1–14; Deuteronomy 33:24; Alma 10:2–3.",
       "VERIFIED (churchofjesuschrist.org footnotes): 7:14a cites Numbers 26:29 and Alma 10:3; 7:24a “HEB below”; 7:27a Numbers 11:28; 13:16.",
-      "VERIFIED (sefaria.org, paraphrased): Rashi on 1 Chr 7:12 (Ezra did not know if they were Benjamin's), 7:13 (three books; Naphtali; ten tribes' records exiled to Halah and Habor; 9:1), 7:21 (natives knew the roads), 7:24 (Sherah built it; named the city after herself); Targum 7:21 (Ezer and Elead officers; counted from the covenant between the pieces instead of Isaac's birth; left thirty years early; 200,000 armed men; men of Gath born in the land of the Philistines), 7:24 (Sherah survived the slain); PRE 48 (Ganoon; 200,000; Ps 78:9); b. Sanhedrin 92b (Rav: Ephraimites who miscalculated, 1 Chr 7:20–22; Shmuel: deniers of resurrection); b. Eruvin 63a–b (R. Levi, Num 11:28; 1 Chr 7:27; R. Abba bar Pappa, Jericho); b. Kiddushin 76b (army list; Rav Yosef cites 1 Chr 7:40; merit of fathers; Zelek, Uriah); Genesis Rabbah 71:10 (Birzayit; R. Levi priests, R. Simon kings); Rashi on Deut 33:24.",
+      "VERIFIED (sefaria.org, paraphrased): Rashi on 1 Chr 7:12 (Ezra did not know if they were Benjamin's), 7:13 (three books; Naphtali; ten tribes' records exiled to Halah and Habor; 9:1), 7:21 (natives knew the roads), 7:24 (Sherah built it; named the city after herself); Targum 7:21 (Ezer and Elead officers; counted from the covenant between the pieces instead of Isaac's birth; left thirty years early; 200,000 armed men; men of Gath born in the land of the Philistines), 7:24 (Sherah survived the slain); PRE 48 (Ganoon; 200,000; Ps 78:9); b. Sanhedrin 92b (Rav: Ephraimites who miscalculated, 1 Chr 7:20–22; Shmuel: deniers of resurrection); b. Eruvin 63a–b (R. Levi, Num 11:28; 1 Chr 7:27; R. Abba bar Pappa, Jericho); b. Kiddushin 76b (army list; Rav Yosef cites 1 Chr 7:40; merit of fathers; Zelek, Uriah); Genesis Rabbah 71:10 (Birzayit; R. Levi priests, R. Simon kings); Rashi on Deut 33:24. Mekhilta Shirah 9:13 (Silverstein; Plasheth dwellers feared revenge for the sons of Ephraim, 1 Chr 7:20, Ps 78:9–10; violated the term and the oath). exodus-015 does not use this passage.",
       "VERIFIED (secondary): Gath as Amarna Gimti/Gintu, rulers Shuwardata and 'Abdi-Ashtarti, destroyed probably at the Philistine arrival; Gath-Carmel in Amarna; Gath-Rimmon and Gittaim near Ramla (Wikipedia, “Gath (city)”). EA 273–274, the “Lady of the Lions,” 'Apiru writing to Ayyaluna (Aijalon) and Sarha (Zorah), generally thought to rule Beth-shemesh (Wikipedia). REVIEWER NOTE: identification of Gath in 7:21 as a non-Philistine Gath is a common view, phrased as “need not be.”",
       "CLASH CHECK (Dec 2026): exodus-013 uses b. Sanhedrin 92b and the Mekhilta for the Ephraimites' miscalculation; this chapter uses 92b only for its different point (Ezekiel's dry bones) and takes the early-exodus story from the Targum of Chronicles and PRE 48, which exodus-013 does not use. joshua-002 uses b. Megillah 14b (Joshua had daughters, no sons); not used here, Eruvin 63a–b gives different reasons. joshua-016 and -017 use Beth-horon's modern sites, Gezer, Thutmose III, and the Samaria ostraca; none repeated. numbers-036 uses 7:15 for Zelophehad; not developed here. numbers-001 uses the elef = clan thesis; not repeated. Alma 10:3 is used in genesis-048 and joshua-017 for other points (multitude; Lehi from Jerusalem); here it is the footnote to 7:14 for genealogy as standing."
     ]

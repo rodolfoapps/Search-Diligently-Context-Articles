@@ -1,0 +1,229 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Fifty-four verses cover the ground of Genesis 1–36 with almost no story. Adam to Noah's three sons is a bare row of names (vv. 1–4). Then come the nations descended from Japheth, Ham, and Shem, the ten generations from Shem to Abram, the sons of Ishmael and of Keturah, Isaac's two sons, Esau's line with the clans of Seir, the kings who reigned in Edom before Israel had a king, and Edom's chiefs. Only two short notes survive from the Genesis narratives: Nimrod's might and the division in Peleg's day.\n\nWatch the name of Isaac's younger son. Verse 34 reads “Esau and Israel,” and the name Jacob never appears. Chronicles uses “Jacob” for the patriarch only twice, both inside a psalm it quotes (16:13, 17). From his first mention the father of the tribes carries the name of the people the book is about.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its genealogies run past the return from exile (3:17–24; 9:1–34), so it is later than 539 BC; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "From Adam (about 4000 BC in biblical chronology) to the kings of Edom who reigned “before any king reigned over the children of Israel” (v. 43), that is, before Saul, about 1050 BC."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew. In Hebrew Bibles 1 and 2 Chronicles are one book, *Divre ha-yamim*, “the events of the days,” placed last in the Jewish canon (Bava Batra 14b). The Septuagint divided it in two and called it *Paraleipomena*, “things left out.”"
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Genesis 5; 10; 11:10–26; 25:1–4, 12–16; 36:10–43. Moses 6:10–25 and 8:1–12 run parallel to vv. 1–4; Luke 3:34–38 gives the line from Abraham back to Adam."
+    }
+  ],
+  "hermeneutics": "Lists of bare names were a known way to tie a living house to its remote founders. A tablet from the last years of Hammurabi's dynasty in Babylon (BM 80328, published by J. J. Finkelstein in 1966) names the dynasty's forebears, beginning with Amorite tribal ancestors and running down to King Ammi-ditana, and was used when offerings of food and drink were made to the spirits of the dead. The Assyrian King List likewise opens with seventeen kings “who lived in tents” before any city appears. No stories, no ages: the line itself is the claim. Chronicles uses the form for something larger than a dynasty. Its line starts with Adam, passes through the nations, and narrows to one family, so the people returned from exile are set at the end of humanity's whole history.\n\nThe Chronicler was not alone in his century in writing history as genealogy. Greek writers of the 6th and 5th centuries BC did the same. The poem known as the Hesiodic *Catalogue of Women* made Hellen the father of Dorus, Xuthus, and Aeolus, the ancestors of the Greek peoples, and Hecataeus of Miletus (about 500 BC) wrote a prose work called simply *Genealogies*. In that world a family tree was a map of who belonged together and who stood apart. Readers of the Persian period would have heard 1 Chronicles 1 the same way: Edom, Ishmael, and the coastland peoples are kin, set out in full, before the list turns to Israel.",
+  "breakdown": [
+    {
+      "range": "1:1-4",
+      "label": "Adam to Noah and his three sons: names only"
+    },
+    {
+      "range": "1:5-7",
+      "label": "The sons of Japheth"
+    },
+    {
+      "range": "1:8-16",
+      "label": "The sons of Ham, with Nimrod and Canaan's peoples"
+    },
+    {
+      "range": "1:17-23",
+      "label": "The sons of Shem; Eber, Peleg, and Joktan"
+    },
+    {
+      "range": "1:24-27",
+      "label": "Shem to Abram: “the same is Abraham”"
+    },
+    {
+      "range": "1:28-33",
+      "label": "Abraham's sons: Ishmael's twelve and Keturah's six"
+    },
+    {
+      "range": "1:34-42",
+      "label": "Isaac's sons; Esau's line and the clans of Seir"
+    },
+    {
+      "range": "1:43-50",
+      "label": "Kings who reigned in Edom before Israel's kings"
+    },
+    {
+      "range": "1:51-54",
+      "label": "The chiefs of Edom"
+    }
+  ],
+  "structure": {
+    "type": "alternating",
+    "summary": "Alternating: three times a side line is listed first, then the chosen line.",
+    "frame": {
+      "open": {
+        "ref": "1:1-4",
+        "text": "Adam to Noah's sons: thirteen names"
+      },
+      "close": {
+        "ref": "2:1-2",
+        "text": "The sons of Israel (next chapter)"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "1:5-16",
+        "text": "Japheth and Ham: the other nations"
+      },
+      {
+        "label": "B",
+        "ref": "1:17-27",
+        "text": "Shem, narrowing to Abram"
+      },
+      {
+        "label": "A′",
+        "ref": "1:28-33",
+        "text": "Ishmael's and Keturah's sons"
+      },
+      {
+        "label": "B′",
+        "ref": "1:34",
+        "text": "Isaac's sons: Esau and Israel"
+      },
+      {
+        "label": "A″",
+        "ref": "1:35-54",
+        "text": "Esau, Seir, Edom's kings and chiefs"
+      }
+    ],
+    "notes": [
+      "**Side line first:** the order is Genesis's own, where Ishmael's line (25:12–18) comes before Isaac's story and Esau's (ch. 36) before Jacob's (37:2). The last B, Israel's sons, waits until 2:1.",
+      "**Thirteen names:** vv. 1–4 are 13 Hebrew words, all names, with a single “and” before Japheth. There is no “begat” and no age.",
+      "**Two tens:** Adam to Noah (vv. 1–4) and Shem to Abram (vv. 24–27) are ten generations each.",
+      "**Edom's kings:** “died” occurs 8 times in vv. 44–51. Chronicles adds “Hadad died also” (v. 51), which Genesis 36:39 lacks, so the chiefs follow the last king."
+    ]
+  },
+  "unit": {
+    "current": "adam-israel",
+    "notes": [
+      "Chapters 1–9 are the book's genealogical prologue, “all Israel” in names, before the narrative opens with Saul's death in ch. 10. Chapter 1 is the outer ring: humanity from Adam, the nations, and Abraham's wider family. It closes with Edom so that 2:1 can begin with “the sons of Israel.”",
+      "**Links:** Every name comes from Genesis 5, 10, 11, 25 and 36. The book that begins with Adam ends, in 2 Chronicles 36:22–23, with Cyrus's decree to build the LORD a house in Jerusalem."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Abraham 1",
+      "date": "published 1842",
+      "text": "Abraham says the records of the fathers, the patriarchs, came into his hands, and that he will write “the chronology running back from myself to the beginning of the creation.” That is the span of vv. 1–27, Adam to Abram, kept as a record by Abraham himself. The Book of Abraham also ties the record to priesthood: the records he holds concern the right of priesthood (1:31).",
+      "cite": "Abraham 1:28, 31"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 128 (labelled thematic link)",
+      "date": "September 1842",
+      "text": "Joseph Smith's letter on baptism for the dead speaks of “a welding link” between the fathers and the children, and of a welding together of dispensations revealed “from the days of Adam even to the present time.” Chronicles makes a similar chain on the page, linking a community after the exile back through every generation to Adam. The link is thematic; the letter does not cite Chronicles.",
+      "cite": "D&C 128:18"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "A baraita on who wrote the books of the Bible says Ezra wrote his own book and the genealogy of Chronicles down to his own time, and Nehemiah son of Hachaliah finished it. Rav adds that Ezra would not go up from Babylon until he had set his own lineage in order, and that this lineage is what Chronicles records. The tradition makes the genealogies a returnee's proof of belonging.",
+      "cite": "Bava Batra 15a"
+    },
+    {
+      "group": "jewish",
+      "source": "Commentary attributed to Rashi",
+      "date": "11th–12th century",
+      "text": "The commentary on Chronicles printed under Rashi's name says the whole book exists to trace the lineage of David's house and of the Levites, the gatekeepers, singers, and priestly watches David set in place. That is why it begins with Adam. It lists the nations so readers know how Abraham came to inherit Canaan's land, and it skips Cain and Abel because their lines produced no lasting generations.",
+      "cite": "Rashi on 1 Chronicles 1:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tanhuma",
+      "date": "c. AD 500–800",
+      "text": "God treated the early generations briefly so that a child could read the ten from Adam to Noah, and the ten from Shem to Abraham, at one sitting, citing vv. 1–2 and 24. When the reader reaches the “pearls,” Abraham, Isaac, and Jacob, he has to slow down. Rashi turns the same idea into a parable of a king who sifts sand for a dropped pearl.",
+      "cite": "Midrash Tanhuma, Vayeshev 1; Rashi on 1 Chronicles 1:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Verse 27, “Abram; the same is Abraham,” is read as a change of status. At first he was father only to Aram, so he was Abram, and later he became father of the whole world, Abraham, as Genesis 17:5 says. Bar Kappara draws a rule from it: calling him Abram after the change is a fault.",
+      "cite": "Berakhot 13a"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Chronicles",
+      "date": "early medieval (date debated)",
+      "text": "The Aramaic paraphrase of Chronicles fills the list with comment. Nimrod is the chief of those who shed innocent blood and “rebelled” (v. 10), a play on his name. Joktan's name means human years were cut short in his day (v. 19), and Bela son of Beor, Edom's first king, is Balaam, who is also Laban (v. 43).",
+      "cite": "Targum of Chronicles 1:10, 19, 43"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi notes that vv. 1–4 do not all work the same way. Adam, Seth, Enosh and the rest are one generation after another, but “Noah, Shem, Ham, and Japheth” ends with three brothers, listed side by side like Jacob's sons in Exodus 1:2. The reader has to know Genesis to read the list correctly.",
+      "cite": "Radak on 1 Chronicles 1:1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Luke 3",
+      "date": "1st century AD",
+      "text": "Luke's genealogy of Jesus runs the same line in the opposite direction, upward from Joseph to Abraham and on to “Adam, which was the son of God.” Chronicles descends from Adam to Israel; Luke climbs from Jesus to Adam. Both carry a family line past Abraham to the first man.",
+      "cite": "Luke 3:34–38"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter 53",
+      "date": "AD 394",
+      "text": "In a letter surveying the books of the Bible, Jerome calls Chronicles the “epitome of the old dispensation” and says anyone who claims to know the scriptures without it makes himself a laughing stock. His reason fits this chapter: every name in it, even the joining of the words, throws light on stories passed over in Kings and on questions raised by the gospel.",
+      "cite": "Jerome, Letter 53.8 (NPNF II.6)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, preface to Samuel and Kings",
+      "date": "c. AD 391",
+      "text": "Listing the Hebrew books, Jerome gives this one's Hebrew title, *Dabre Aiamim*, “Words of Days,” and says it might better be called “a chronicle of the whole of the sacred history.” The English name Chronicles comes from that suggestion. Latin Bibles kept the Greek title, First and Second *Paralipomenon*.",
+      "cite": "Preface to Samuel and Kings (the “Helmeted Preface”), NPNF II.6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, preface to Chronicles",
+      "date": "c. AD 395",
+      "text": "Jerome says he translated Chronicles afresh from Hebrew because its forest of names had been tangled by copyists in the Greek and Latin copies. The Hebrew shows the same hazard: Genesis 10:3–4 has Riphath and Dodanim, while vv. 6–7 here read Diphath and Rodanim, the look-alike letters *d* and *r* exchanged. The KJV prints the Genesis forms in both places.",
+      "cite": "Jerome, Prologue to Chronicles (paraphrased); Genesis 10:3–4"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Japhet, I and II Chronicles (OTL, 1993); Williamson, 1 and 2 Chronicles (NCB, 1982); Knoppers, I Chronicles 1–9 (AB, 2004)",
+      "Finkelstein, “The Genealogy of the Hammurapi Dynasty,” JCS 20 (1966) 95–118 (BM 80328); Assyrian King List (ANET 564–566)",
+      "Hesiodic Catalogue of Women fr. 9 (Merkelbach–West); Hecataeus of Miletus, Genealogiai (FGrHist 1)",
+      "Abraham 1; D&C 128; Luke 3",
+      "Sefaria: Bava Batra 14b, 15a; Berakhot 13a; Midrash Tanhuma Vayeshev 1:7 (Berman); Rashi on I Chronicles 1:1 (Rosenberg); Radak on I Chronicles 1:1 (Berger 2007); Targum of I Chronicles (Sefaria community translation and Wikisource Aramaic)",
+      "Jerome, Letter 53 (NPNF II.6, newadvent.org); Preface to Samuel and Kings (NPNF II.6, tertullian.org); Prologue to Chronicles (trans. Edgecomb 2006, ccel.org)",
+      "Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py; Church footnotes to 1 Chronicles 1 (churchofjesuschrist.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): 1:1–4 = 3+3+3+4 = 13 words, all names, one waw (וָיָפֶת); 4191 “died” = 8 in 1:44–51; Jacob (3290) occurs in 1 Chr only at 16:13, 17; 1:34 reads עֵשָׂו וְיִשְׂרָאֵל; 1:6 דיפת and 1:7 רודנים (vs Riphath/Dodanim, Gen 10:3–4); 1:27 אַבְרָם הוּא אַבְרָהָם.",
+      "VERIFIED (KJV/LDS text, showv.py): 1 Chronicles 1:1–54; 16:13, 17; Genesis 10:3–4; 36:39 (no death notice for Hadar); 2 Chronicles 36:22–23; Luke 3:34–38; Abraham 1:28, 31; D&C 128:18; Moses 8:2.",
+      "VERIFIED (counts by reading KJV): Adam–Noah 10 names (vv. 1–4); Shem–Abram 10 names (vv. 24–27).",
+      "VERIFIED (sefaria.org, paraphrased): Bava Batra 14b (order of Writings ends “Ezra and Chronicles”); Bava Batra 15a (Ezra wrote genealogy of Chronicles to his time; Rav: Ezra did not go up until he established his lineage; Nehemiah completed it); Berakhot 13a (Abram father of Aram, Abraham father of the world; 1 Chr 1:27; Bar Kappara); Tanhuma Vayeshev 1:7 (child reads ten generations at one sitting; pearls; Eliphaz); Rashi on 1 Chr 1:1 (purpose: David's lineage and Levites; nations to show Abraham's inheritance; pearl parable; Cain and Abel omitted); Radak on 1:1 (generation after generation vs. three brothers, like Exod 1:2); Targum 1:10, 1:19, 1:43.",
+      "VERIFIED (newadvent.org/tertullian.org/ccel.org): Jerome, Letter 53.8 (“epitome of the old dispensation”; laughing stock; every name throws light); Helmeted Preface (Dabre Aiamim, Words of Days, “a chronicle of the whole of the sacred history,” called First and Second Paralipomenon); Prologue to Chronicles (forest of names confused by scribes; modern translation, paraphrased only).",
+      "VERIFIED (secondary): BM 80328 lists the Hammurabi dynasty's genealogy to Ammi-ditana with Amorite tribal ancestors, for offerings to the spirits of the dead (British Museum description; Finkelstein 1966 bibliographic record). Assyrian King List “17 kings who lived in tents” (ANET) from standard reference; not re-checked online.",
+      "LABEL: Church footnotes to 1 Chr 1 point to Moses 8:2, 8:12, Abraham 2:1 and Ether 2:1; Moses 8:12 (Noah's sons' ages) is already used in genesis-005 and Ether 2:1 (Nimrod) in genesis-010, so neither is repeated here. D&C 128:24 is used in leviticus-002; this chapter uses 128:18 for a different point.",
+      "CLASH CHECK (Dec 2026): genesis-005 (Sumerian King List), genesis-010 (Table of Nations identifications), genesis-025 (Ishmael's tribes), genesis-036 (Edom archaeology) not repeated. Jerome Letter 53.8 is used in ruth-004 for Ruth; here a different sentence about Chronicles. GHD, Assyrian King List, Hecataeus, Abraham 1:28/31, Bava Batra 15a on Chronicles, Berakhot 13a, Tanhuma Vayeshev 1:7 and the Helmeted Preface not used elsewhere.",
+      "SINGLE-BOOK NOTE: stated once, in Historical Context (Language), per the addendum; Bava Batra 14b cited for its place last in the canon."
+    ]
+  }
+}

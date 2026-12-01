@@ -2,7 +2,7 @@
   "book": "1 Chronicles",
   "chapter": 15,
   "status": "draft",
-  "overview": "David builds houses for himself in Jerusalem, prepares a place for the ark and pitches a tent for it. This time, he says, none but the Levites may carry it. He gathers all Israel, calls the heads of six Levite clans with the priests Zadok and Abiathar, and tells them to sanctify themselves. The Levites bear the ark on their shoulders with its staves, as Moses commanded. David has their chiefs appoint singers with cymbals, psalteries and harps, doorkeepers, and priests with trumpets, and the ark comes up from Obed-edom’s house with sacrifice and shouting. From a window Michal sees David dancing and despises him.\n\nSamuel never says what went wrong at Perez-uzza. Here David says it plainly: “we sought him not after the due order” (v. 13). The verb is *darash*, to seek or inquire, the Chronicler’s word for faithfulness. Saul died because he “inquired not of the LORD” (10:14), and the ark had not been inquired at in his days (13:3).",
+  "overview": "David builds himself houses, prepares a place for the ark and pitches a tent for it. This time, he says, none but the Levites may carry it. He gathers all Israel, calls the heads of six Levite clans and the priests, and tells them to sanctify themselves. The Levites bear the ark on their shoulders with its staves, as Moses commanded. David has their chiefs appoint singers with cymbals, psalteries and harps, doorkeepers, and priests with trumpets, and the ark comes up from Obed-edom’s house with sacrifice and shouting. From a window Michal sees David dancing and despises him.\n\nSamuel never says what went wrong at Perez-uzza. Here David says it plainly: “we sought him not after the due order” (v. 13). The verb is *darash*, to seek or inquire, the Chronicler’s word for faithfulness. Saul died because he “inquired not of the LORD” (10:14), and the ark had not been inquired at in his days (13:3).",
   "historicalContext": [
     {
       "label": "Author",
@@ -121,7 +121,7 @@
       "group": "jewish",
       "source": "Rashi (attributed)",
       "date": "11th–12th century",
-      "text": "The same men appear as porters in v. 18 and as players in vv. 20–21. The commentary explains that a moving ark needed few gatekeepers, so on the road the porters became singers, all except Berechiah and Elkanah (v. 23). When the ark came to rest in David’s tent, the singers went back to the gates.",
+      "text": "The same men appear as porters in v. 18 and as players in vv. 20–21, and the commentary explains the overlap. A moving ark needed few gatekeepers, so on the road the porters became singers, all except Berechiah and Elkanah, who stayed doorkeepers (v. 23). When the ark came to rest in David’s tent, the singers went back to guarding the gates, On this reading Obed-edom can play the harp in v. 21 and keep the door in v. 24.",
       "cite": "Rashi on 1 Chronicles 15:18–20"
     },
     {
@@ -140,9 +140,16 @@
     },
     {
       "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "On v. 2 the commentary spells out the contrast the Chronicler leaves implicit. The LORD chose the Levites to carry the ark, not a cart, and Uzza was struck because the ark had been put on one (13:7). The commentary then reads v. 13 as David’s own confession: the breach came because we placed it in a cart and did not seek him properly. Radak, below, puts the blame instead on the Levites’ absence.",
+      "cite": "Rashi on 1 Chronicles 15:2, 13; 1 Chronicles 13:7"
+    },
+    {
+      "group": "jewish",
       "source": "Radak (David Kimhi)",
       "date": "c. 1200",
-      "text": "Kimhi reads v. 13 as “you were not there the first time.” When the ark left Abinadab’s house on a cart, the Levites had not been called, and the LORD broke out against Israel because they had not sought it according to the law, which gives the ark to Levites to bear on their shoulders (Numbers 7:9). The fault lay in leaving out the men the law named.",
+      "text": "Kimhi reads v. 13 as “you were not there the first time.” When the ark left Abinadab’s house on a cart, the Levites had not even been called, and the LORD broke out against Israel because Israel had not sought the ark according to the law. That law gives the ark to Levites to bear on their own shoulders (Numbers 7:9), so for Kimhi the fault lay in leaving out the very men the law named.",
       "cite": "Radak on 1 Chronicles 15:13; Numbers 7:9"
     },
     {
@@ -165,7 +172,7 @@
       "KJV text and Restoration scripture via scripts/tools/showv.py",
       "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Chr, --book 2Sam, --book Ps",
       "churchofjesuschrist.org, 1 Chronicles 15 footnotes (study API: 1a, 2a–c, 4a, 5a, 13a–b, 15a, 16a, 24a, 26a–b)",
-      "Ugarit: R. P. Franklin (John Curtis Franklin), Kinyras: The Divine Lyre, ch. 7 “Kinnaru of Ugarit” (Center for Hellenic Studies online); Koitabashi, “Music in the Texts from Ugarit,” Orient 28 (1992), via J-STAGE abstract",
+      "Ugarit: John C. Franklin, Kinyras: The Divine Lyre (2015), ch. 7 “Kinnaru of Ugarit” (Center for Hellenic Studies online edition)",
       "Rashi (attributed) on I Chronicles, trans. A. J. Rosenberg (Judaica Press), and Radak on I Chronicles, trans. Yitzhak Berger (2007), sefaria.org",
       "b. Arakhin 11a (William Davidson Talmud, sefaria.org)"
     ],
