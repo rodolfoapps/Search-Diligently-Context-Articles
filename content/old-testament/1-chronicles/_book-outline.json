@@ -1,0 +1,34 @@
+{
+  "book": "1 Chronicles",
+  "sections": [
+    {
+      "id": "genealogies",
+      "title": "All Israel: the genealogies",
+      "range": "1:1-9:44",
+      "subsections": [
+        { "id": "adam-israel", "title": "From Adam to Israel and Edom", "range": "1:1-1:54" },
+        { "id": "judah", "title": "Judah and the line of David", "range": "2:1-4:23" },
+        { "id": "simeon-east", "title": "Simeon and the tribes east of the Jordan", "range": "4:24-5:26" },
+        { "id": "levi", "title": "Levi: priests, singers, and cities", "range": "6:1-6:81" },
+        { "id": "north-benjamin", "title": "The northern tribes; Benjamin and Saul's house", "range": "7:1-8:40" },
+        { "id": "returned", "title": "Those who returned to Jerusalem", "range": "9:1-9:44" }
+      ]
+    },
+    {
+      "id": "david",
+      "title": "David",
+      "range": "10:1-29:30",
+      "subsections": [
+        { "id": "saul-death", "title": "Saul's death", "range": "10:1-10:14" },
+        { "id": "david-king", "title": "David made king; his mighty men and supporters", "range": "11:1-12:40" },
+        { "id": "ark", "title": "The ark brought to Jerusalem", "range": "13:1-16:43" },
+        { "id": "covenant", "title": "The covenant with David", "range": "17:1-17:27" },
+        { "id": "wars", "title": "David's wars", "range": "18:1-20:8" },
+        { "id": "census", "title": "The census and the threshing floor", "range": "21:1-22:1" },
+        { "id": "temple-charge", "title": "David prepares and charges Solomon", "range": "22:2-22:19" },
+        { "id": "orders", "title": "Levites, priests, singers, gatekeepers, and officers", "range": "23:1-27:34" },
+        { "id": "last-assembly", "title": "David's last assembly and death", "range": "28:1-29:30" }
+      ]
+    }
+  ]
+}
