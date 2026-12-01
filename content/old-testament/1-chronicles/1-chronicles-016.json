@@ -1,0 +1,204 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 16,
+  "status": "draft",
+  "overview": "The ark is set inside David’s tent, and after the offerings David blesses the people and gives every man and woman bread, meat and wine. He appoints Levites to minister before the ark, with Asaph at their head on the cymbals and two priests with trumpets. That day he gives Asaph a psalm of thanks: remember the covenant made with Abraham, Isaac and Jacob; let all the earth sing, for the LORD reigns; give thanks, and pray to be saved. All the people answer Amen. Asaph’s group stays before the ark in Jerusalem, while Zadok and the priests, with Heman and Jeduthun, serve at Moses’ tabernacle at Gibeon.\n\nThe psalm is not new. It joins pieces of three psalms in the Psalter (105, 96 and 106), and it closes with a prayer to be gathered from among the nations. David sings it on the day the ark comes home, in words that suit the scattered descendants who first read Chronicles.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its genealogies run past the return from exile (3:17–24; 9:1–34), so it is later than 539 BC; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The day the ark arrives (v. 7), traditionally about 1000 BC. The two-site arrangement lasts until Solomon worships at Gibeon (2 Chronicles 1:3–6)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "David’s tent for the ark in the city of David, and the tabernacle of Moses at the high place of Gibeon, about six miles northwest of Jerusalem (vv. 39–40)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Samuel 6:17–20 for vv. 1–3 and 43, without Michal’s rebuke. The psalm of vv. 8–36 is Psalms 105:1–15; 96:1–13; 106:1, 47–48, with small changes."
+    }
+  ],
+  "hermeneutics": "The Chronicler’s readers worshiped in a temple that had no ark. It vanished when Babylon burned Solomon’s temple in 586 BC and was never replaced. When Pompey entered the sanctuary in 63 BC, Tacitus writes, it became known that the place was empty, with no image of a god inside. Josephus, who served in the second temple, says of the Holy of Holies, “In this there was nothing at all,” and the Mishnah says the high priest set his incense on a bare stone that had stood there since the days of the first prophets. Read against that, this chapter gives the ark’s arrival a single verse (v. 1) and spends the rest on the Levites appointed “before the ark” to record, to thank and to praise (v. 4). The ark was gone by the Chronicler’s day; the singing ordered around it was still done.\n\nMany of those readers’ kin had never come home. Cuneiform tablets from a village in Babylonia called Al-Yahudu, “Judahtown,” dated from 572 to 477 BC, record Judean families with names built on Yahweh holding land, paying dues and taking loans, generation after generation and well after Cyrus allowed the exiles to return in 538 BC. Others lived in Egypt. Psalm 106, from which the psalm’s ending is taken, has just told how Israel was handed to the nations and pitied by its captors (106:41–46). Sung in Persian-period Jerusalem, “gather us together” (v. 35) asked for relatives who were still abroad.",
+  "breakdown": [
+    {
+      "range": "16:1-3",
+      "label": "The ark in its tent; offerings, blessing, food for all"
+    },
+    {
+      "range": "16:4-6",
+      "label": "Asaph and the Levites appointed before the ark"
+    },
+    {
+      "range": "16:7-22",
+      "label": "The psalm begins: remember the covenant with the fathers"
+    },
+    {
+      "range": "16:23-33",
+      "label": "All the earth, sing: the LORD reigneth"
+    },
+    {
+      "range": "16:34-36",
+      "label": "Give thanks, save us; the people’s Amen"
+    },
+    {
+      "range": "16:37-38",
+      "label": "Asaph and Obed-edom left before the ark"
+    },
+    {
+      "range": "16:39-42",
+      "label": "Zadok, Heman and Jeduthun at the tabernacle in Gibeon"
+    },
+    {
+      "range": "16:43",
+      "label": "The people go home; David blesses his house"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: the appointment of Levites before the ark (vv. 4–6, 37–42) frames a psalm in three parts.",
+    "frame": {
+      "open": {
+        "ref": "16:4-6",
+        "text": "Levites appointed before the ark to thank and praise"
+      },
+      "close": {
+        "ref": "16:37-42",
+        "text": "Levites left before the ark and at Gibeon to give thanks"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "16:8-22",
+        "text": "Psalm 105:1–15: remember the covenant"
+      },
+      {
+        "label": "B",
+        "ref": "16:23-33",
+        "text": "Psalm 96: the LORD reigneth"
+      },
+      {
+        "label": "C",
+        "ref": "16:34-36",
+        "text": "Psalm 106:1, 47–48: give thanks, save us"
+      }
+    ],
+    "notes": [
+      "**Changes:** “seed of Abraham” becomes “seed of Israel” (v. 13), “He hath remembered his covenant” becomes “Be ye mindful” (v. 15), and “when they were” becomes “when ye were” (v. 19). Psalm 96’s “sanctuary” and “courts” become “his place” and “before him” (vv. 27, 29), as no temple yet stood.",
+      "**Continually:** *tamid* comes 4 times, for the trumpets (v. 6), seeking God’s face (v. 11), Asaph’s ministry (v. 37) and Gibeon’s offerings (v. 40). The psalm’s command matches the duty around it.",
+      "**Amen:** Psalm 106:48 ends “let all the people say, Amen”; here “all the people said, Amen” (v. 36). The prayer becomes a scene."
+    ]
+  },
+  "unit": {
+    "current": "ark",
+    "notes": [
+      "Chapter 16 closes the ark subsection (13:1–16:43). Its last verse matches 2 Samuel 6:20, where David goes home to bless his house and Michal meets him; Chronicles stops before she speaks. The next chapter opens with David sitting in that house.",
+      "**Back:** the psalm’s first command, “Seek the LORD” (v. 11), uses the verb of 15:13. **Forward:** its refrain, “for he is good; for his mercy endureth for ever” (v. 34), is sung when the cloud fills Solomon’s temple (2 Chronicles 5:13), and Solomon goes to the altar at Gibeon (2 Chronicles 1:3–6)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 65",
+      "date": "revealed October 1831",
+      "text": "A revelation on prayer takes up the opening of David’s psalm: “Pray unto the Lord, call upon his holy name, make known his wonderful works among the people.” The Church’s footnotes to vv. 8 and 24 point to it. Like the psalm, D&C 65 moves from the people’s praise to the whole earth receiving God’s kingdom, and it ends with a doxology to God for ever and ever, Amen, the close v. 36 gives.",
+      "cite": "D&C 65:4–6; 1 Chronicles 16:8 footnote b; 16:24 footnote b"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes on thanks and song",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnotes gather Restoration passages beside the psalm’s calls to give thanks and sing. At v. 8 they cite King Benjamin on thanking the heavenly King (Mosiah 2:19–21), Alma’s counsel to rise with a heart full of thanks (Alma 37:37), and the Jaredites who sang praises all day (Ether 6:9). At v. 9 they cite the Lord’s words to Emma Smith that “the song of the righteous is a prayer unto me,” and at v. 34 the command to give thanks in everything (D&C 98:1).",
+      "cite": "1 Chronicles 16:8 footnote a; 16:9 footnote a; 16:34 footnote a; D&C 25:12; 98:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Seder Olam Rabbah",
+      "date": "2nd century AD",
+      "text": "This early rabbinic chronicle divides David’s psalm between the two daily services. In the morning the Levites sang from “Give thanks unto the LORD” to “do my prophets no harm” (vv. 8–22); at the evening offering, from “Sing unto the LORD, all the earth” to the people’s Amen (vv. 23–36). They sang it before the ark for forty-three years, it says, until Solomon brought the ark into the temple, while the tabernacle, the bronze altar and the fire from Moses’ day stayed at Gibeon.",
+      "cite": "Seder Olam Rabbah 14"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "The commentary asks the obvious question: when were Israel exiled in David’s time, that he should pray, “gather us … from the heathen” (v. 35)? It answers that Psalms 105 and 106 were one song, and 106 had just told how God made Israel pitied by its captors, so the prayer asks him to do it again. Why these psalms at the ark? Following Genesis Rabbah, it says the cows that drew the ark home from the Philistines sang them, so David appointed them for morning and evening.",
+      "cite": "Rashi on 1 Chronicles 16:12, 34–35; Genesis Rabbah 54:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi reads the psalm on two levels. It celebrates the ark’s return, when the Philistines sent it back against their will and the nations learned that their gods were idols. It also looks to “the present exile,” when God will gather Israel and all the families of the nations will give him glory. On v. 35 he concludes that Israel should say “Deliver us” every day, praying for the ingathering of the exiles.",
+      "cite": "Radak on 1 Chronicles 16:23, 28, 35"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "Verse 4 gives the Levites three tasks, to record, to thank and to praise, and the commentary matches each with psalms. “To record” (*lehazkir*) means the psalms headed “to bring to remembrance,” Psalms 38 and 70; “to thank” means Psalm 105, which opens “Give thanks”; “to praise” means the psalms that begin “Hallelujah.” Asaph led, and his brethren answered after him, as Mattaniah son of Asaph did after the exile (Nehemiah 11:17).",
+      "cite": "Rashi on 1 Chronicles 16:4, 7; Psalms 38:1; 70:1 (Hebrew headings)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed) and Radak",
+      "date": "11th–13th century",
+      "text": "“Seek the LORD and his strength” (v. 11) is read as an instruction about the ark. Both commentators take “his strength” as the ark itself, citing Psalm 78:61, where God delivered “his strength into captivity,” and Psalm 132:8, “the ark of thy strength.” The attributed Rashi adds a pun: Uzza, who guarded the ark, carried a name from the same word, *oz*.",
+      "cite": "Rashi on 1 Chronicles 16:11; Radak on 1 Chronicles 16:11"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Why did David leave the Levites, and no priests, before the ark, and send Zadok to Gibeon? Kimhi answers with the rabbinic law of high places. A non-priest could bring an offering on a small shrine like David’s tent, but the great altar at Gibeon, where the tabernacle stood, required priests. So the singing stayed in Jerusalem and the daily burnt offerings went to Gibeon.",
+      "cite": "Radak on 1 Chronicles 16:37–39"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "c. AD 500",
+      "text": "Rav reads v. 22 as a warning about children and scholars. “Touch not mine anointed” means the schoolchildren, and “do my prophets no harm” means the students of Torah. The same passage teaches that schoolchildren may not be taken from their study even to build the temple, a striking claim beside a chapter about preparing for one.",
+      "cite": "b. Shabbat 119b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, First Apology",
+      "date": "c. AD 155",
+      "text": "Justin quotes the middle of David’s psalm as a prophecy that Christ would reign after his crucifixion. His text opens as v. 23 does, “Sing to the Lord, all the earth,” without Psalm 96’s opening call to a new song. It ends with a line found in no Hebrew text, “The Lord has reigned from the tree,” which he takes as a reference to the cross.",
+      "cite": "First Apology 41"
+    },
+    {
+      "group": "early-christian",
+      "source": "Luke 1",
+      "date": "1st century AD",
+      "text": "Zacharias’ song after John’s birth opens as the psalm closes, “Blessed be the Lord God of Israel” (v. 36). It praises God for remembering “his holy covenant” and the oath sworn to Abraham, the pairing of covenant and oath that vv. 15–16 make. The salvation it celebrates comes in the house of David.",
+      "cite": "Luke 1:68–73"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Chr and --book Ps",
+      "churchofjesuschrist.org, 1 Chronicles 16 footnotes (study API)",
+      "Josephus, Jewish War 5.5.5, trans. Whiston (penelope.uchicago.edu); Mishnah Yoma 5:2 (sefaria.org); Tacitus, Histories 5.9 (Latin, thelatinlibrary.com; English, Church and Brodribb, perseus.tufts.edu)",
+      "Al-Yahudu tablets: L. E. Pearce and C. Wunsch, Documents of Judean Exiles and West Semites in Babylonia (CUSAS 28, 2014), as summarized by Tyndale House, Ancient Jew Review and Cornell University",
+      "Seder Olam Rabbah 14 (Hebrew, sefaria.org); Rashi (attributed) on I Chronicles, trans. Rosenberg, and Radak on I Chronicles, trans. Berger (sefaria.org); b. Shabbat 119b (sefaria.org)",
+      "Justin Martyr, First Apology 41 (newadvent.org, ANF)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): 16:13 zera‘ Yisra’el vs Ps 105:6 zera‘ Avraham; 16:15 zikhru vs Ps 105:8 zakhar; 16:19 bihyotkhem vs Ps 105:12 bihyotam; 16:27 bimqomo vs Ps 96:6 bemiqdasho; 16:29 lefanav vs Ps 96:8 lehatsrotav; 16:36 vayyomeru kol ha‘am vs Ps 106:48 ve’amar kol ha‘am; 16:35 adds ve’imru. tamid (8548) 4x: 16:6, 11, 37, 40. darash (1875) at 16:11 and 15:13. Ps 38:1 and 70:1 headings lehazkir. Hebrew and KJV number ch. 16 the same.",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 16:1–43; 15:13; 2 Samuel 6:17–20; Psalms 105:1–15; 96:1–13; 106:1, 41–48; 78:61; 132:8; 2 Chronicles 1:3–6; 5:13; Nehemiah 11:17; Luke 1:68–73; D&C 65:4–6; 25:12; 98:1; Mosiah 2:19–21; Alma 37:37; Ether 6:9. Psalm 96 lines not in Chronicles: 96:1a (‘a new song’), 96:10c, 96:13b–c.",
+      "VERIFIED (Church footnotes, Dec 2026): 16:8a Mosiah 2:19 (19–21); Alma 37:37; Ether 6:9; D&C 46:32; 109:1; 16:8b Gen. 4:26; Ps. 116:17; D&C 65:4; 16:9a Ps. 95:1; D&C 25:12; 16:24b D&C 65:4; 16:34a D&C 98:1; 16:39b 1 Chr. 21:29. No JST change is footnoted.",
+      "VERIFIED (online texts, Dec 2026): Seder Olam Rabbah 14 Hebrew (morning 16:8–22, evening 16:23–36; 43 years before the ark until Solomon brought it to the eternal house; tent of meeting, bronze altar, menorah, table and the fire of Moses’ days at the high place in Gibeon); Rashi (attributed) 16:4 (lehazkir = Ps 38, 70; thank = Ps 105; praise = Hallelujah; Asaph begins, Neh 11:17), 16:11 (‘his might’ = ark, Ps 78:61, 132:8; Uzza named for guarding it), 16:12 and 16:35 (Seder Olam; how could David pray ‘save us from the nations’; Ps 105–106 one psalm; 106:46; Genesis Rabbah 54:4, the cows sang these psalms; David instituted them morning and evening; attributed to R. Eleazar b. Meshullam); Radak 16:11 (‘His might’ = ark, Ps 78:61), 16:23, 28, 35 (ark episode; also the present exile; pray daily for the ingathering), 16:37 (non-priest may offer on a small bamah; Zadok to Gibeon, the great bamah, priests only); b. Shabbat 119b (Rav Yehuda in Rav’s name on 1 Chr 16:22: schoolchildren and Torah scholars; Reish Lakish: not interrupted even to build the Temple); Justin, 1 Apol. 41 (‘Sing to the Lord, all the earth, and day by day declare His salvation … The Lord has reigned from the tree’); Josephus, War 5.5.5 (‘In this there was nothing at all’); m. Yoma 5:2 (after the ark was taken, a stone from the days of the first prophets, shetiyah, three fingerbreadths high; Sefaria’s gloss ‘David and Samuel’ is not in the Mishnah and is not used); Tacitus, Hist. 5.9 (Pompey; vacuam sedem et inania arcana).",
+      "VERIFIED (secondary): Al-Yahudu (‘Judahtown’), Pearce and Wunsch 2014 publish 103 texts dated c. 572–477 BC; Judeans identified by Yahwistic names; land held under a state scheme; several generations of one family. REVIEWER NOTE: the ark’s fate is not stated in Kings; ‘vanished’ is used deliberately.",
+      "CLASH CHECK (Dec 2026): Elephantine (joshua-022 and others) is not used. 2-samuel-009 uses Babylonian ration tablets for Jehoiachin; Al-Yahudu appears nowhere else. No chapter uses Josephus War 5.5.5, m. Yoma 5:2 or Tacitus Hist. 5.9 for the empty Holy of Holies (Tacitus appears elsewhere for other passages). 1-samuel-006 uses b. Avodah Zarah 24b for the singing cows; here Rashi’s use of that tradition (Genesis Rabbah 54:4) is a different point, why David chose these psalms. 1-chronicles-006 (same batch) cites Rashi on 6:31 for Asaph before the ark while the tabernacle stood at Gibeon; here Radak’s legal reason (small and great high places) is used instead. No chapter uses Seder Olam 14, b. Shabbat 119b or Justin 1 Apol. 41."
+    ]
+  }
+}

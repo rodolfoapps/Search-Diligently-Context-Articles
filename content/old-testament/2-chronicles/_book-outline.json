@@ -1,0 +1,32 @@
+{
+  "book": "2 Chronicles",
+  "sections": [
+    {
+      "id": "solomon",
+      "title": "Solomon and the temple",
+      "range": "1:1-9:31",
+      "subsections": [
+        { "id": "wisdom", "title": "Solomon asks for wisdom", "range": "1:1-1:17" },
+        { "id": "temple-build", "title": "Building the temple", "range": "2:1-5:1" },
+        { "id": "dedication", "title": "The ark, the prayer, and the fire from heaven", "range": "5:2-7:22" },
+        { "id": "glory", "title": "Solomon's works, the queen of Sheba, and his death", "range": "8:1-9:31" }
+      ]
+    },
+    {
+      "id": "judah",
+      "title": "The kings of Judah",
+      "range": "10:1-36:23",
+      "subsections": [
+        { "id": "rehoboam", "title": "The division; Rehoboam", "range": "10:1-12:16" },
+        { "id": "abijah-asa", "title": "Abijah and Asa", "range": "13:1-16:14" },
+        { "id": "jehoshaphat", "title": "Jehoshaphat", "range": "17:1-20:37" },
+        { "id": "jehoram-joash", "title": "Jehoram, Ahaziah, Athaliah, and Joash", "range": "21:1-24:27" },
+        { "id": "amaziah-ahaz", "title": "Amaziah, Uzziah, Jotham, and Ahaz", "range": "25:1-28:27" },
+        { "id": "hezekiah", "title": "Hezekiah's reform and Passover; Sennacherib", "range": "29:1-32:33" },
+        { "id": "manasseh", "title": "Manasseh's captivity and repentance; Amon", "range": "33:1-33:25" },
+        { "id": "josiah", "title": "Josiah", "range": "34:1-35:27" },
+        { "id": "exile", "title": "The last kings, the exile, and Cyrus's decree", "range": "36:1-36:23" }
+      ]
+    }
+  ]
+}
