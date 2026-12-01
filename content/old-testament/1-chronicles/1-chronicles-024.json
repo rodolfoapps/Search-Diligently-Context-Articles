@@ -1,0 +1,194 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 24,
+  "status": "draft",
+  "overview": "The priests, Aaron’s descendants through Eleazar and Ithamar, are divided into twenty-four divisions. Eleazar’s house has more leading men, so it receives sixteen and Ithamar’s eight. Their order is set by lot and written down by the Levite scribe Shemaiah before David, Zadok, Ahimelech and the heads of the families, and the lots are listed from the first, Jehoiarib, to the twenty-fourth, Maaziah. Then the remaining Levite houses of Kohath and Merari are named, and they too cast lots before the same witnesses.\n\nThe lot decides, not rank. The divisions are drawn “one sort with another” (v. 5), Eleazar’s houses mixed with Ithamar’s, and among the Levites the principal fathers draw “over against their younger brethren” (v. 31). Which family served first in the house of the LORD was left to the lot, not to the largest or oldest house.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the ‘Chronicler’) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its genealogies run past the return from exile (3:17–24; 9:1–34), so it is later than 539 BC; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The end of David’s reign, while Zadok and Ahimelech son of Abiathar serve together (vv. 3, 6); traditionally about 970 BC."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem, before the king, the two leading priests, and the heads of the priestly and Levite houses (vv. 6, 31)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "None in Samuel or Kings. Nehemiah 12:1–7 lists priestly houses of the return, among them Joiarib, Jedaiah, Abijah and Bilgah; vv. 20–30 extend the Levite list of 23:12–23."
+    }
+  ],
+  "hermeneutics": "The twenty-four courses outlived the temple. In 1962 excavators at Caesarea found three fragments of a Hebrew inscription, from a synagogue of the 3rd to 5th centuries AD, that listed the courses in order together with the Galilean town where each priestly family had settled after the wars with Rome. The eighteenth course, Happizzez (KJV “Aphses,” v. 15), is placed at Nazareth. Long after any of them had stood at the altar, priestly families still knew themselves by the lots drawn in vv. 7–18, and a synagogue kept the list on its wall.\n\nSome Jews of the late Second Temple period built a calendar on this list. Among the Dead Sea Scrolls are calendrical texts (4Q320–330) that schedule the twenty-four courses, each serving a week, across a solar year of 364 days. Because the year’s 52 weeks do not divide evenly by 24, the rotation takes six years to bring the first course back to the first week of the year, and festivals are dated by the course on duty. The order of service in this chapter had become a way of telling time. The scrolls also show how much weight the order of lots carried: a fixed sequence could be projected years ahead.",
+  "breakdown": [
+    {
+      "range": "24:1-2",
+      "label": "Aaron’s sons: Nadab and Abihu die childless"
+    },
+    {
+      "range": "24:3-6",
+      "label": "Sixteen houses of Eleazar, eight of Ithamar, written down"
+    },
+    {
+      "range": "24:7-12",
+      "label": "Lots one to twelve: Jehoiarib to Jakim"
+    },
+    {
+      "range": "24:13-18",
+      "label": "Lots thirteen to twenty-four: Huppah to Maaziah"
+    },
+    {
+      "range": "24:19",
+      "label": "Their order of service under Aaron their father"
+    },
+    {
+      "range": "24:20-30",
+      "label": "The remaining Levite houses of Kohath and Merari"
+    },
+    {
+      "range": "24:31",
+      "label": "The Levites also cast lots before the king"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: the same witnesses, David, Zadok, Ahimelech and the heads of the fathers, stand at the writing of the priests’ lots (v. 6) and at the Levites’ lots (v. 31).",
+    "frame": {
+      "open": {
+        "ref": "24:1-6",
+        "text": "Priests divided and written down before David, Zadok, Ahimelech"
+      },
+      "close": {
+        "ref": "24:31",
+        "text": "Levites cast lots before David, Zadok, Ahimelech"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "24:7-18",
+        "text": "Twenty-four lots, two to a verse"
+      },
+      {
+        "label": "2",
+        "ref": "24:19",
+        "text": "Their order of service"
+      },
+      {
+        "label": "3",
+        "ref": "24:20-30",
+        "text": "The rest of the Levite houses"
+      }
+    ],
+    "notes": [
+      "**Lot:** *goral* comes 3 times (vv. 5, 7, 31): the decision to divide by lot, the first lot drawn, and the Levites’ drawing.",
+      "**Twelve verses, twenty-four lots:** vv. 7–18 give two lots per verse, first to twenty-fourth, with only an ordinal number and a family name.",
+      "**Sixteen and eight:** the larger house receives twice as many divisions (v. 4), but the drawing mixes the two houses, so neither line is guaranteed the first turns."
+    ]
+  },
+  "unit": {
+    "current": "orders",
+    "notes": [
+      "Chapter 24 turns from the Levites (23) to the priests, then returns to the Levite houses of 23:12–23, carrying several lines one generation further. Chapter 25 uses the same method for the singers, “ward against ward, as well the small as the great” (25:8).",
+      "**Back:** the deaths of Nadab and Abihu (v. 2) recall Leviticus 10:1–2 and Numbers 3:4. **Forward:** the courses are still at work in Jehoiada’s day, coming in and going out on the sabbath (2 Chronicles 23:8), and Hezekiah restores them (2 Chronicles 31:2)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 27; 84",
+      "date": "revealed 1830; 1832",
+      "text": "A thematic link through the eighth lot, Abijah (v. 10). Luke places Zacharias, John the Baptist’s father, in that course. The Doctrine and Covenants says Elias visited Zacharias with the promise of a son (D&C 27:7), and that the lesser priesthood continued with the house of Aaron until John, who was ordained by an angel when eight days old (D&C 84:27–28). The Church’s footnote on Abijah points to Luke 1:5.",
+      "cite": "1 Chronicles 24:10 footnote a; Luke 1:5; D&C 27:7; 84:27–28"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus describes the courses as a living institution. Each course, he says, served God for eight days, “from sabbath to sabbath,” and the order was fixed by lot in the presence of David, Zadok, Abiathar and the rulers. He adds that the arrangement “hath remained to this day,” and that David divided the Levites into twenty-four parts by lot in the same way.",
+      "cite": "Antiquities 7.14.7 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "1 Maccabees; Josephus, Life",
+      "date": "late 2nd century BC; c. AD 100",
+      "text": "The first lot fell to Jehoiarib (v. 7), and two famous priestly families traced themselves to it. 1 Maccabees introduces Mattathias, father of the Maccabees, as “a priest of the sons of Joarib.” Josephus opens his autobiography by claiming descent from “the first of the twenty four courses,” and from its chief family, with Hasmonean blood on his mother’s side.",
+      "cite": "1 Maccabees 2:1; Josephus, Life 1"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Taanit",
+      "date": "c. AD 500",
+      "text": "The rabbis disputed how old the courses were. One view held that Moses set up eight, which Samuel and David raised to sixteen and then twenty-four. Rav Hama bar Gurya’s view that Moses made eight is tested against vv. 4 and 6, which the Talmud reads as doubling Eleazar’s houses while leaving Ithamar’s eight as they were. The Mishnah credits Samuel and David with the twenty-four, following 9:22.",
+      "cite": "b. Taanit 27a; m. Taanit 4:2; 1 Chronicles 9:22"
+    },
+    {
+      "group": "jewish",
+      "source": "Tosefta and Talmud, Taanit",
+      "date": "c. AD 250; c. AD 500",
+      "text": "Only four courses came back from Babylon: Jedaiah, Harim, Pashhur and Immer (Ezra 2:36–39). The prophets of the return, the tradition says, divided them into twenty-four again by lot, writing the names, mixing them in an urn, and letting each of the four draw five more. They added a condition: if Jehoiarib’s family ever returned, Jedaiah would keep first place and Jehoiarib would serve under it.",
+      "cite": "Tosefta Taanit 2:1; b. Taanit 27a–b"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Talmud, Sukkah",
+      "date": "c. AD 200; c. AD 500",
+      "text": "The fifteenth lot fell to Bilgah (v. 14). The Mishnah records that Bilgah’s course was permanently penalized: its ring for slaughtering was fixed in place and its niche for knives sealed, and it always divided the shewbread on the side of the outgoing course. The Talmud explains why: Miriam of Bilgah’s house married a Greek soldier and, when the Greeks entered the sanctuary, kicked the altar and mocked it.",
+      "cite": "m. Sukkah 5:8; b. Sukkah 56b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Taanit, on Jehoiarib",
+      "date": "c. AD 500",
+      "text": "A baraita remembers that when the first temple was destroyed on the ninth of Av, it was the week of Jehoiarib’s course, and the Levites were on their platform singing Psalm 94. The same, it says, happened at the second destruction. The first lot of v. 7 becomes, in this tradition, the course on duty when the house fell.",
+      "cite": "b. Taanit 29a; Psalm 94:23"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum to Chronicles",
+      "date": "Aramaic, date uncertain (late antiquity or early medieval)",
+      "text": "In the Aramaic paraphrase of v. 6 the scribe who wrote the lots is Moses the great scribe, who is called Shemaiah son of Nethaneel. Identifying a Levite clerk with Moses gives David’s list the authority of the lawgiver himself. Radak, by contrast, keeps Shemaiah an ordinary scribe who wrote the twenty-four names, put them into an urn, and drew Jehoiarib first.",
+      "cite": "Targum to 1 Chronicles 24:6; Radak on 1 Chronicles 24:5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Luke 1",
+      "date": "1st century AD",
+      "text": "Luke opens his gospel with this chapter’s system at work. Zacharias is “of the course of Abia” (v. 10), and while his course serves, the lot falls to him to burn incense in the temple, where the angel Gabriel appears to him. The eighth lot of David’s list frames the first scene of the New Testament story.",
+      "cite": "Luke 1:5, 8–11"
+    },
+    {
+      "group": "early-christian",
+      "source": "Bede, quoted in the Catena Aurea",
+      "date": "early 8th century",
+      "text": "Bede, as gathered in Aquinas’s chain of comments on Luke, explains that David divided the priests into twenty-four lots, and that Abijah’s family, Zacharias’s, drew the eighth. He finds meaning in the number. The old covenant is often marked by seven, for the sabbath, and the new by eight, for the resurrection, so the first preacher of the new covenant was fittingly born “with the rights of the eighth lot.”",
+      "cite": "Catena Aurea on Luke 1:5 (Newman ed., 1841)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Japhet, I & II Chronicles (OTL, 1993); Williamson, 1 and 2 Chronicles (NCB, 1982); Klein, 1 Chronicles (Hermeneia, 2006)",
+      "Avi-Yonah, “A List of Priestly Courses from Caesarea,” IEJ 12 (1962) 137–39; “The Caesarean Inscription of the 24 Priestly Courses,” Eretz-Israel 7 (1964); CIIP Caesarea entries",
+      "Talmon, “Calendars and Mishmarot,” Encyclopedia of the Dead Sea Scrolls (2000) 108–17; Ratzon and Johnson on 4Q320 (Revue de Qumran 2024)",
+      "Josephus, Antiquities 7.14.7 and Life 1, trans. Whiston (penelope.uchicago.edu); 1 Maccabees 2:1 (Brenton, via sefaria.org)",
+      "m. Taanit 4:2; b. Taanit 27a–b, 29a; Tosefta Taanit 2:1; m. Sukkah 5:8; b. Sukkah 56b; Targum to Chronicles; Radak on 1 Chronicles 24 (sefaria.org)",
+      "Catena Aurea on Luke 1, ed. Newman (1841), via sermonindex.net",
+      "Church footnotes, 1 Chronicles 24 (churchofjesuschrist.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC): goral (1486) 3 times in ch. 24 (vv. 5, 7, 31). vv. 7–18 hold the 24 ordinals, two per verse (KJV and WLC).",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 24:1–31; 9:22; 23:12–23; 25:8; Leviticus 10:1–2; Numbers 3:4; 2 Chronicles 23:8; 31:2; Nehemiah 12:1–7; Ezra 2:36–39; Psalm 94:23; Luke 1:5, 8–11; D&C 27:7; 84:27–28.",
+      "VERIFIED (online texts, Dec 2026): Church footnote 24:10a (Abijah → Luke 1:5); no JST change in ch. 24. Josephus Ant. 7.14.7 (eight days, sabbath to sabbath; partition remained to this day; Levites in 24 parts by lot) and Life 1 (first of the twenty four courses; chief family; Asamoneus on his mother’s side). 1 Maccabees 2:1 (Brenton: a priest of the sons of Joarib). b. Taanit 27a (Moses eight, Samuel and David; Rav Hama bar Gurya; verses 24:4, 6) and 27b with Tosefta Taanit 2:1 (four courses returned, lots in an urn, Jedaiah keeps precedence over Jehoiarib). m. Sukkah 5:8 and b. Sukkah 56b (Bilgah; Miriam). b. Taanit 29a (Jehoiarib’s week, Psalm 94). Targum Chr 24:6 read in Aramaic (Moshe safra rabba di-mitqeri Shemaiah bar Netanel). Radak on 24:5. Catena Aurea on Luke 1:5 (passage on the eighth lot; attribution to Bede per catenabible.com and the Catena’s Bede sigla).",
+      "VERIFIED (secondary): Caesarea priestly-course inscription found 1962, three fragments, published by Avi-Yonah, dated 3rd–5th century AD, 18th course Happizzez at Nazareth. Qumran 4Q320–330 schedule the 24 courses over a 364-day calendar in a six-year cycle (52 × 6 = 312 = 24 × 13).",
+      "PENDING (minor): m. Taanit 4:2 wording (Samuel and David instituted twenty-four) is taken from the mishna as quoted in b. Taanit 27a, not separately opened. The Catena passage’s Bede attribution rests on the Catena sigla and a secondary source; Bede’s Latin homily 2.19 was not opened.",
+      "CLASH CHECK (Dec 2026): numbers-026/034 use the Yahali lot die, so not used here. numbers-028 uses b. Taanit 27b for the reading of the offerings; this chapter uses the lots and the returned courses, a different passage. No other chapter uses the Caesarea courses inscription, the Qumran mishmarot, Bilgah, or Josephus Life 1."
+    ]
+  }
+}
