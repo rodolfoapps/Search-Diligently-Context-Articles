@@ -1,0 +1,181 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 15,
+  "status": "draft",
+  "overview": "David builds houses for himself in Jerusalem, prepares a place for the ark and pitches a tent for it. This time, he says, none but the Levites may carry it. He gathers all Israel, calls the heads of six Levite clans with the priests Zadok and Abiathar, and tells them to sanctify themselves. The Levites bear the ark on their shoulders with its staves, as Moses commanded. David has their chiefs appoint singers with cymbals, psalteries and harps, doorkeepers, and priests with trumpets, and the ark comes up from Obed-edom’s house with sacrifice and shouting. From a window Michal sees David dancing and despises him.\n\nSamuel never says what went wrong at Perez-uzza. Here David says it plainly: “we sought him not after the due order” (v. 13). The verb is *darash*, to seek or inquire, the Chronicler’s word for faithfulness. Saul died because he “inquired not of the LORD” (10:14), and the ark had not been inquired at in his days (13:3).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its genealogies run past the return from exile (3:17–24; 9:1–34), so it is later than 539 BC; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "Early in David’s reign at Jerusalem, traditionally about 1000 BC, after the ark had stayed three months with Obed-edom (13:14)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Samuel 6:12–16 tells this in five verses. Only Chronicles has the six Levite clans and their numbers (vv. 4–10), David’s reason for the failure (v. 13), the singers and doorkeepers (vv. 16–24), and David’s robe of fine linen (v. 27)."
+    }
+  ],
+  "hermeneutics": "At Ugarit on the Syrian coast, in the 14th and 13th centuries BC, the palace counted among the “king’s men” (*bnš mlk*) a range of officiants it supported with land and distributions. Beside the priests (*khnm*) stood guilds of singers (*šrm*) and of cymbalists (*mṣlm*), a word from the same root as the Hebrew for the cymbals of vv. 16 and 19. Such professional guilds were often styled “sons of” a founder, whether or not by blood. Temple music in that world was a royal institution staffed by trained groups, and this chapter has the same shape. The king orders the singers appointed (v. 16), the three cymbalists Heman, Asaph and Ethan lead (v. 19), and the others are ranked behind them by instrument, the way their descendants are later called “the sons of Asaph, and of Heman, and of Jeduthun” (25:1).\n\nThe Chronicler’s first readers had such Levites in their own temple. When the foundation of the second temple was laid, the sons of Asaph stood with cymbals “after the ordinance of David king of Israel” (Ezra 3:10). At the dedication of Jerusalem’s wall the Levites played “the musical instruments of David the man of God” (Nehemiah 12:36), and singers and porters kept their watches “according to the commandment of David” (12:45), because singers had been appointed in his day (12:46). This chapter shows that ordinance being made. Its lists of singers by family and instrument, gatekeepers and trumpeting priests describe offices its readers still saw filled.",
+  "breakdown": [
+    {
+      "range": "15:1-3",
+      "label": "A place prepared; only Levites may carry the ark"
+    },
+    {
+      "range": "15:4-10",
+      "label": "Six Levite clans and their numbers"
+    },
+    {
+      "range": "15:11-15",
+      "label": "Priests and Levites sanctified; the ark on their shoulders"
+    },
+    {
+      "range": "15:16-22",
+      "label": "Singers appointed with cymbals, psalteries and harps"
+    },
+    {
+      "range": "15:23-24",
+      "label": "Doorkeepers for the ark and priests with trumpets"
+    },
+    {
+      "range": "15:25-28",
+      "label": "The ark brought up with sacrifice, linen robes and music"
+    },
+    {
+      "range": "15:29",
+      "label": "Michal sees David dancing and despises him"
+    },
+    {
+      "range": "16:1-3",
+      "label": "The ark set in the tent; offerings and gifts",
+      "overflow": true
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from preparation (vv. 1–24) to procession (vv. 25–29).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "15:1-3",
+        "text": "A place prepared"
+      },
+      {
+        "label": "2",
+        "ref": "15:4-15",
+        "text": "The bearers: priests and Levites"
+      },
+      {
+        "label": "3",
+        "ref": "15:16-24",
+        "text": "The singers, doorkeepers and trumpeters"
+      },
+      {
+        "label": "4",
+        "ref": "15:25-29",
+        "text": "The procession and Michal"
+      }
+    ],
+    "notes": [
+      "**Levites:** the word comes 11 times here (vv. 2–27) and not once in the parallel, 2 Samuel 6.",
+      "**Carry:** the verb *nasa’* comes 5 times (vv. 2 twice, 15, 26, 27), always for the Levites who bear the ark. Chenaniah’s office in vv. 22 and 27 is *massa*, a noun from the same root, so readers asked whether he led the carrying or the singing (see Traditions).",
+      "**Prepared:** David “prepared” (*kun*) a place for the ark three times (vv. 1, 3, 12). The same verb returns when he prepares materials for the temple (22:3, 5, 14)."
+    ]
+  },
+  "unit": {
+    "current": "ark",
+    "notes": [
+      "Chapter 15 takes up the ark story left at 13:14. Between the two attempts Chronicles sets ch. 14, Hiram’s cedar, David’s sons and his Philistine victories, so the ark comes home after David is established. The procession ends when the ark is set in its tent (16:1), and the subsection closes at 16:43.",
+      "**Back:** the law gave the bearing of the ark to Levi (Numbers 4:15; Deuteronomy 10:8). **Forward:** the singers named here are organized by families in ch. 25, and at the temple’s dedication “the Levites took up the ark” again (2 Chronicles 5:4)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnote on “due order”",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "At David’s explanation in v. 13 the Church’s footnote points to D&C 107, the revelation on priesthood. There the offices are set so that all things may be done “in order and in solemnity before him” (107:84), and every man is to learn his duty and act in his own office in all diligence (107:99). The pairing reads David’s lesson as one about assigned offices: the ark moved safely when the men appointed to carry it did their work.",
+      "cite": "1 Chronicles 15:13 footnote b; D&C 107:84, 99"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "Michal gets one verse here. She sees David dancing and despises him, but her words to him in 2 Samuel 6:20–22 are gone. The commentary on Chronicles that circulates under Rashi’s name gives the reason: the book is written for David’s honor, and it was a disgrace that a woman spoke to him so. It gives the same reason for other omissions in these chapters.",
+      "cite": "Rashi on 1 Chronicles 15:29"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "Why is David clothed in a robe of fine linen like the Levites (v. 27)? Because, the commentary says, David was a singer as they were, so he wore what they wore. It adds that heathen kings and princes put on their priests’ garments when they dined with them, and it describes David’s linen ephod as two cloths, front and back, reaching to the loins.",
+      "cite": "Rashi on 1 Chronicles 15:27"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "The same men appear as porters in v. 18 and as players in vv. 20–21. The commentary explains that a moving ark needed few gatekeepers, so on the road the porters became singers, all except Berechiah and Elkanah (v. 23). When the ark came to rest in David’s tent, the singers went back to the gates.",
+      "cite": "Rashi on 1 Chronicles 15:18–20"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "The commentary reads the strange terms of vv. 20–21 as the names of instruments for particular psalms. “On Alamoth” is the setting for psalms headed “To the chief Musician … upon Alamoth,” such as Psalm 46, and “on the Sheminith” for those headed “upon Sheminith,” such as Psalms 6 and 12. David’s appointments thus become the origin of the directions in the Psalter’s titles.",
+      "cite": "Rashi on 1 Chronicles 15:20–21; Psalms 6:1; 12:1; 46:1 (Hebrew headings)"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Among the second-rank Levites in v. 18 is “Zechariah, Ben,” and Kimhi takes Ben as a name, not “son.” His father, Joseph Kimhi, had explained the puzzling heading of Psalm 9, *al muth labben*, the same way: the psalm was played by this musician Ben, and David composed it on Goliath’s death and the defeat of the Philistines. A name in a Levite list becomes a key to a psalm title.",
+      "cite": "Radak on 1 Chronicles 15:18"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi reads v. 13 as “you were not there the first time.” When the ark left Abinadab’s house on a cart, the Levites had not been called, and the LORD broke out against Israel because they had not sought it according to the law, which gives the ark to Levites to bear on their shoulders (Numbers 7:9). The fault lay in leaving out the men the law named.",
+      "cite": "Radak on 1 Chronicles 15:13; Numbers 7:9"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Arakhin",
+      "date": "c. AD 500",
+      "text": "The Talmud asks where Scripture requires the Levites’ song to accompany the offerings. One answer, given in the name of Hizkiyya, comes from v. 22: Chenaniah was chief of the Levites in *massa*. Read not that he “instructed” (*yasor*) in it, the rabbis say, but that he would “sing” (*yashir*) with the lifting up of his voice. The word for carrying becomes the word for raising a song.",
+      "cite": "b. Arakhin 11a"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi gives Chenaniah’s *massa* a third sense. Besides his musical gift, he says, Chenaniah was a leader in prophetic inspiration, since *massa* is also the word for a prophet’s burden. He records the other view, that it means the power of his voice. His reading fits 25:1, where Asaph, Heman and Jeduthun “prophesy” with harps, psalteries and cymbals.",
+      "cite": "Radak on 1 Chronicles 15:22, 27; 1 Chronicles 25:1"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Chr, --book 2Sam, --book Ps",
+      "churchofjesuschrist.org, 1 Chronicles 15 footnotes (study API: 1a, 2a–c, 4a, 5a, 13a–b, 15a, 16a, 24a, 26a–b)",
+      "Ugarit: R. P. Franklin (John Curtis Franklin), Kinyras: The Divine Lyre, ch. 7 “Kinnaru of Ugarit” (Center for Hellenic Studies online); Koitabashi, “Music in the Texts from Ugarit,” Orient 28 (1992), via J-STAGE abstract",
+      "Rashi (attributed) on I Chronicles, trans. A. J. Rosenberg (Judaica Press), and Radak on I Chronicles, trans. Yitzhak Berger (2007), sefaria.org",
+      "b. Arakhin 11a (William Davidson Talmud, sefaria.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): Levites (3881) 11x in 1 Chr 15: vv. 2, 4, 11, 12, 14, 15, 16, 17, 22, 26, 27; 0x in 2 Sam 6. nasa’ (5375) 5x: 15:2 twice, 15, 26, 27; massa (4853) 3x: 15:22 twice, 27. kun (3559) 3x: 15:1, 3, 12; in ch. 22 at vv. 3, 5 twice, 10, 14 twice (v. 10 is ‘establish his throne’, so the note cites 22:3, 5, 14). darash (1875): 15:13; 13:3; 10:13, 14 (v. 13 is Saul inquiring of the medium; v. 14 ‘inquired not of the LORD’). Headings: Ps 46:1 ‘al alamot’; Ps 6:1 and 12:1 ‘al hasheminit’; Ps 9:1 ‘almut labben’. Hebrew and KJV number ch. 15 the same.",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 15:1–29; 16:1–3; 10:13–14; 13:3, 9–14; 22:3, 5, 14; 25:1; 2 Samuel 6:12–16, 20–22; Numbers 4:15; 7:9; Deuteronomy 10:8; Ezra 3:10; Nehemiah 12:36, 45–46; 2 Chronicles 5:4; D&C 107:84, 99.",
+      "VERIFIED (Church footnotes, Dec 2026): 15:13b ‘D&C 107:84 (84, 99)’; 15:2a Num. 4:15; Deut. 10:8; 15:13a 1 Chr. 13:11; 15:26b Num. 23:1. No JST change is footnoted. The only Restoration reference is D&C 107.",
+      "VERIFIED (sefaria.org, paraphrased): Rashi (attributed) on 15:29 (Chronicles is for David’s honor; omits Michal’s words), 15:27 (David a singer like the Levites; heathen kings wear priests’ garb when dining with them; ephod two cloths to the loins), 15:18–20 (porters became singers on the road except Berechiah and Elkanah; back to gates when the ark rested), 15:20–21 (alamoth and sheminith as instruments for psalms so titled); Radak 15:18 (Ben a name; his father in Sefer ha-Galuy on Ps 9:1 la-Ben; psalm on Goliath’s death), 15:13 (‘you were not there the first time’; Num 7:9), 15:22, 27 (sar ba-massa: prophetic inspiration; alternative, power of voice); b. Arakhin 11a (Hizkiyya: 1 Chr 15:22, read not yasor but yashir).",
+      "VERIFIED (secondary): Franklin, Kinyras ch. 7: singers (šrm) and cymbalists (mṣlm) among the king’s men (bnš mlk) with priests (khnm) and qdšm, supported by the palace with land and distributions; guilds styled bn ‘sons of’, heredity sometimes but often metaphorical (the bn šrm reading is uncertain, so the text says only that guilds were often so styled). Ugarit’s archives date mainly to the 14th–13th centuries BC.",
+      "CLASH CHECK (Dec 2026): 1-chronicles-006 (written at the same time) uses Uruk kalû families and Ezra 2:41 for the singers’ pedigree; this chapter avoids Ezra 2:41 and the kalû and uses Ugarit’s palace-supported guilds and Ezra 3:10 / Nehemiah 12:36, 45–46 (David’s ordinance) instead. 2-samuel-006 uses the Opet festival, LXX and 4QSam-a, Josephus 7.4.2–3, b. Sotah 35a–b, Rashi and Radak on Samuel, and Gregory’s Moralia; none is repeated. numbers-004 uses Sotah 35a for the ark carrying its bearers, so Rashi on 15:26 is not used. No other chapter uses Arakhin 11a for Chenaniah (judges-009 cites Arakhin 11a for a different point, wine and song). No chapter uses Ugarit’s šrm or mṣlm."
+    ]
+  }
+}

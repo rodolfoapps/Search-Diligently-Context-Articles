@@ -141,20 +141,24 @@
           "slug": "2-kings",
           "unit": "chapter",
           "chapters": 25,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/2-kings.json",
+          "chaptersWithContent": 25,
+          "complete": true,
+          "status": {
+            "draft": 25
+          }
         },
         {
           "name": "1 Chronicles",
           "slug": "1-chronicles",
           "unit": "chapter",
           "chapters": 29,
-          "file": null,
-          "chaptersWithContent": 0,
+          "file": "old-testament/1-chronicles.json",
+          "chaptersWithContent": 5,
           "complete": false,
-          "status": {}
+          "status": {
+            "draft": 5
+          }
         },
         {
           "name": "2 Chronicles",
