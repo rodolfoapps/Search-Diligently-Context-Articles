@@ -1,0 +1,233 @@
+{
+  "book": "2 Samuel",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "All the tribes come to Hebron, call David their bone and flesh, and remind him of the LORD’s word that he would feed Israel. The elders make a covenant with him and anoint him king over Israel; he is thirty and will reign forty years. He marches on Jerusalem, whose Jebusite defenders say even the blind and lame could keep him out, and takes “the strong hold of Zion,” naming it the city of David. Hiram of Tyre sends cedar and craftsmen to build him a house, and more sons are born to him. Twice the Philistines spread out in the valley of Rephaim, twice David asks the LORD, and twice he wins, the second time at the signal of a sound in the treetops.\n\nThis is the first time the Bible uses the name Zion (v. 7). It begins as the name of a Jebusite stronghold that David takes and renames after himself.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud assigns the books of Samuel to Samuel, completed by Gad and Nathan (1 Chronicles 29:29); many scholars see it as part of a larger history compiled in the 7th–6th century BC from older sources, including a court history of David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition places it soon after the events (10th century BC); many scholars date its final form to the 7th–6th century BC, drawing on older court and prophetic sources."
+    },
+    {
+      "label": "Date of events",
+      "text": "David becomes king over all Israel after seven and a half years at Hebron (v. 5), traditionally about 1003 BC."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Hebron; Jebus (Jerusalem), the ridge above the Gihon spring later called the city of David; the valley of Rephaim south-west of the city; Baal-perazim."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Chronicles 11:1–9; 14:1–17; 3:5–9. Chronicles credits Joab with the capture, omits the blind and lame, places Hiram and the Philistine wars after the first ark journey (ch. 13), and lists two more sons, Elpalet and Nogah."
+    }
+  ],
+  "hermeneutics": "The Jebusites’ taunt (v. 6) has long puzzled readers. Yigael Yadin pointed to the Hittite soldiers’ oath, a ritual known from tablets found at Hattusa: a blind woman and a deaf man are led before the troops, and the officiant declares that whoever harms the king will be struck blind and deaf like them. If the Jebusites set the blind and lame on their wall in a rite of this kind, their words were a curse on any attacker, and David’s promise of command to the first man up (v. 8) answered it. Yadin’s reading remains a proposal.\n\nNo one knows exactly what the *tsinnor* was (v. 8, KJV “gutter”). In 1867 Charles Warren found a vertical shaft above the Gihon spring, and for a century many took it to be the way David’s men got in. Ronny Reich and Eli Shukron, digging there from the 1990s, showed that the tunnel was cut down to reach the shaft only in the 8th century BC. The earlier town reached its water through a tunnel and a massive tower over the spring, which they dated to the Middle Bronze Age, though radiocarbon samples published in 2017 point to a later date for part of it.\n\nOn the ridge above, Eilat Mazar uncovered massive walls in 2005, the Large Stone Structure, and proposed that they belonged to David’s palace, the house Hiram’s carpenters and masons built (v. 11). Israel Finkelstein and others answered that the walls do not form one building and date later; Amihai Mazar and others defend a 10th-century date. The debate is open.",
+  "breakdown": [
+    {
+      "range": "5:1-3",
+      "label": "All the tribes anoint David king at Hebron"
+    },
+    {
+      "range": "5:4-5",
+      "label": "David’s age and the length of his reign"
+    },
+    {
+      "range": "5:6-10",
+      "label": "Jerusalem taken: the stronghold of Zion becomes the city of David"
+    },
+    {
+      "range": "5:11-12",
+      "label": "Hiram of Tyre builds David a house"
+    },
+    {
+      "range": "5:13-16",
+      "label": "Sons born to David in Jerusalem"
+    },
+    {
+      "range": "5:17-21",
+      "label": "First Philistine attack: victory at Baal-perazim"
+    },
+    {
+      "range": "5:22-25",
+      "label": "Second attack: the sound in the mulberry trees"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern for the chapter as a whole; it moves in sequence, but the two Philistine battles at the end are told as parallel panels.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "5:1-5",
+        "text": "King over all Israel"
+      },
+      {
+        "label": "2",
+        "ref": "5:6-12",
+        "text": "Jerusalem taken and built"
+      },
+      {
+        "label": "3",
+        "ref": "5:13-16",
+        "text": "Sons born in Jerusalem"
+      },
+      {
+        "label": "4",
+        "ref": "5:17-25",
+        "text": "Two Philistine battles"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Two Philistine battles (vv. 17–25)",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "5:18",
+              "text": "The Philistines spread out in the valley of Rephaim"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "5:22",
+              "text": "They spread out in the valley of Rephaim again"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "5:19",
+              "text": "David inquires; “Go up”"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "5:23",
+              "text": "David inquires; “Thou shalt not go up”"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "5:20-21",
+              "text": "The LORD breaks through; Baal-perazim"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "5:24-25",
+              "text": "The LORD goes out before David; Geba to Gazer"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Inquired:** *sha’al* comes 2 times (vv. 19, 23), once before each battle. The answers differ, “Go up” and then “Thou shalt not go up,” so the second victory depends on asking again.",
+      "**Go up:** *alah* comes 5 times in vv. 17–23, for the Philistines coming up and for David’s question whether he should go up.",
+      "**Breach:** v. 20 sounds the root *p-r-ts* four times: Baal-perazim twice, the LORD “hath broken forth,” and “the breach of waters.” The place is named for what the LORD did there."
+    ]
+  },
+  "unit": {
+    "current": "jerusalem",
+    "notes": [
+      "Verses 1–5 close the Hebron years. David, king of Judah since 2:4, is now king of Israel, and vv. 4–5 give the formula for his whole reign. The capture of Jerusalem opens the outline’s next subsection, which brings the ark to the new city in ch. 6.",
+      "**Back:** Jerusalem had stayed Jebusite since the days of Joshua and the judges (Joshua 15:63; Judges 1:21). **Forward:** the tribes recall the LORD’s word, “Thou shalt feed my people Israel” (v. 2), and in 7:7–8 the LORD himself speaks of those he commanded to feed his people and of taking David from the sheepcote."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Bible Dictionary (labelled thematic link)",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The Church’s footnote to v. 7 points to the Topical Guide entry “Zion.” The Bible Dictionary’s entry, which cites this chapter, says the word is defined in latter-day revelation as “the pure in heart” (D&C 97:21), and it lists other uses: Enoch’s city (Moses 7:18–19), the hill of Solomon’s temple, and Jackson County, Missouri. The name of a captured fortress becomes, in Restoration scripture, the name of a people and a city still to be built.",
+      "cite": "2 Samuel 5:7 footnote a; Bible Dictionary, “Zion”; D&C 97:21; Moses 7:18–19"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes on Baal-perazim",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnote to v. 20 links the victory to Isaiah 28:21, where the LORD will rise up “as in mount Perazim” to do “his strange work.” Isaiah’s footnotes in turn point to D&C 95:4 and 101:95, where the Lord uses the same words, “my strange act,” for his latter-day work. The chain runs from David’s breakthrough to the Restoration.",
+      "cite": "2 Samuel 5:20 footnote a; Isaiah 28:21 footnote c; D&C 95:4; 101:95"
+    },
+    {
+      "group": "restoration",
+      "source": "Bible Dictionary, “Jerusalem”",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The Bible Dictionary says Jerusalem was a Jebusite city until David captured it (vv. 6–9), lying on the border between Judah and Benjamin, and that David chose it for his capital. Until then it had been a mountain fortress with deep valleys on every side but the north. In David’s reign, the entry adds, the city was little more than a fortress, the king living in a wooden palace and the ark still dwelling “in curtains,” and its chief defense was a tower called the Millo.",
+      "cite": "Bible Dictionary, “Jerusalem”; “Jebus”"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus says the Jebusites set their blind, lame and maimed on the wall in derision of David, trusting their walls. David promised the chief command of the army to whoever first got over the ditches beneath the citadel and climbed into it, and Joab got there first, as in Chronicles. Josephus counts 515 years from Joshua’s war to this conquest, and says Hiram made a league of friendship and sent cedar and builders.",
+      "cite": "Antiquities 7.3.1–2 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "3rd–2nd century BC",
+      "text": "The Greek translators took the *tsinnor* as a weapon: whoever strikes the Jebusite, “let him attack with the dagger” the lame and the blind. They also made the proverb at the end of v. 8 a rule of worship: the lame and the blind shall not enter the house of the Lord. That reading ties the verse to the priestly law that kept the blind and lame from serving at the altar (Leviticus 21:18).",
+      "cite": "2 Kingdoms 5:8 LXX (Brenton, 1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan",
+      "date": "c. 2nd–5th century AD",
+      "text": "The Aramaic Targum removes the blind and the lame from the story. In its v. 6 the Jebusites tell David to take away the sinners and the guilty, and in v. 8 it is the sinners and the guilty whom David’s soul rejects and who shall not enter the house. In v. 24 the sound in the treetops is the angel of the LORD going out before David, and Rashi likewise speaks of angels stepping on the tops of the trees.",
+      "cite": "Targum Jonathan on 2 Samuel 5:6, 8, 24; Rashi on 5:24"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Avodah Zarah",
+      "date": "c. AD 500",
+      "text": "The Talmud notices that v. 21 says David and his men “carried away” the Philistine images (the KJV’s “burned” follows Chronicles), while 1 Chronicles 14:12 says they were burned. Rav Huna reconciles the two: at first David ordered them burned, but when Ittai the Gittite came, a Gentile who could annul their status as idols, they were simply taken away. The Church’s footnote to v. 21 gives the same Hebrew sense, “carried them away.”",
+      "cite": "b. Avodah Zarah 44a; 2 Samuel 5:21 footnote b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 500",
+      "text": "Verse 5 gives seven years and six months at Hebron, while 1 Kings 2:11 gives seven years and a total of forty. The Talmud reasons that the extra six months were not counted because David was then afflicted with leprosy, a punishment it draws from Psalm 51, David’s psalm after Bathsheba, with its plea to be purged with hyssop. A verse about the length of a reign becomes evidence of his repentance.",
+      "cite": "b. Sanhedrin 107a–b"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Talmud, Sanhedrin",
+      "date": "c. AD 200–500",
+      "text": "The Mishnah limits a king to eighteen wives, deriving the number from the six named at Hebron (3:2–5) and Nathan’s “such and such things” (12:8). Verse 13, with its further wives and concubines in Jerusalem, raises the obvious question, and the Talmud answers that they only completed the count of eighteen. Rav defines the difference: wives received a marriage contract and betrothal, concubines neither.",
+      "cite": "m. Sanhedrin 2:4; b. Sanhedrin 21a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi explains the Millo (v. 9) as a low wall around the stronghold, filled with earth so that the ground sloped up to the summit, with houses built upon it. The Church’s footnote gives a similar sense, a fill, terrace, or elevation forming part of the defenses.",
+      "cite": "Rashi on 2 Samuel 5:9; 5:9 footnote b"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py; Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py --book 2Sam",
+      "churchofjesuschrist.org, 2 Samuel 5 footnotes (7a TG Zion; 9b Millo; 13a; 20a–b; 21b); Isaiah 28:21 footnotes; Bible Dictionary “Zion,” “Jerusalem,” “Jebus”",
+      "Hittite soldiers’ oath (KBo 6.34; KUB 7.59) and Yadin, The Art of Warfare in Biblical Lands (1963), as summarized by the Armstrong Institute article “Who Were the ‘Blind and Lame’ Defenders of Jebusite Jerusalem?”",
+      "Warren’s Shaft: Wikipedia ‘Warren’s Shaft’; BAS library articles (Shanks 1999; Faust 2003); Regev, Uziel, Szanton and Boaretto, ‘Absolute Dating of the Gihon Spring Fortifications, Jerusalem,’ Radiocarbon 59.4 (2017), abstract and press reports",
+      "Large Stone Structure: Wikipedia ‘Large Stone Structure’ (Eilat Mazar 2005; Finkelstein, Herzog, Singer-Avitz and Ussishkin 2007; Amihai Mazar, Faust, Dever)",
+      "Josephus, Antiquities 7.3.1–2, Whiston (archive.org OCR; section numbers checked at penelope.uchicago.edu)",
+      "Septuagint 2 Kingdoms 5 (Brenton, ellopos.net)",
+      "Targum Jonathan on 2 Samuel 5; b. Avodah Zarah 44a; b. Sanhedrin 21a, 107b; Rashi on 2 Samuel 5 (sefaria.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py; Hebrew and KJV verse numbers agree in ch. 5): sha’al (7592) 2x: 5:19, 23; alah (5927) 5x: 5:17, 19 twice, 22, 23; Philistines (6430) 8x (not used); 5:20 contains ba‘al perazim twice (1188), parats (6555) and perets (6556): root p-r-ts four times; 5:8 batstsinnor (6794); 5:21 vayyissa’em (5375, ‘carried them away’).",
+      "VERIFIED (KJV/LDS text): 2 Samuel 5:1–25; 2:4; 3:2–5; 6; 7:7–8; 12:8; 1 Chronicles 3:5–9; 11:1–9; 14:1–17; 1 Kings 2:10–11; Joshua 15:63; Judges 1:21; Leviticus 21:18; Isaiah 28:21; D&C 95:4; 101:95; 97:21; Moses 7:18–19. First KJV occurrence of ‘Zion’ is 2 Samuel 5:7 (search of the KJV text).",
+      "VERIFIED (Church, Nov 2026): footnotes 5:7a TG Zion, 7b 1 Kgs 2:10; 9b ‘The Hebrew root word suggests a fill, terrace, or elevation as part of the defense bastion’; 13a Deut 17:17, Jacob 2:24, D&C 132:38 (not used: 1-samuel-025, 027 and 030 already use these for David’s wives); 20a 1 Chr 14:11, Isa 28:21; 21b ‘HEB carried them away’. Isaiah 28:21 footnotes: 21a 2 Sam 5:20; 21c D&C 95:4; 101:95. Bible Dictionary ‘Jerusalem’ (Jebusite city until captured by David, 2 Sam 5:6–9; frontier of Judah and Benjamin; mountain fortress with deep valleys except on the north; under David ‘little more than a fortress’, wooden palace, ark ‘in curtains’; tower called the Millo) and ‘Jebus’ (hill fortress independent until stormed by David). Bible Dictionary ‘Zion’ (D&C 97:21 ‘the pure in heart’; Moses 7:18–19; Solomon’s temple on Mount Zion, 1 Kgs 8:1, see 2 Sam 5:6–7; Jackson County). Labelled as a thematic link through the Topical Guide and Bible Dictionary. No JST change.",
+      "VERIFIED (online texts, Nov 2026): Josephus Ant. 7.3.1 (blind, lame and maimed on the wall in derision; first over the ditches beneath the citadel; Joab) and 7.3.2 (Hiram’s league, cedar, builders; 515 years); LXX 2 Kgdms 5:8 (‘let him attack with the dagger’; ‘shall not enter into the house of the Lord’); Targum 5:6, 8 (sinners and guilty), 5:24 (angel of the LORD); Rashi 5:9 (Millo: low wall filled with earth, houses built on it), 5:24 (angels on the treetops); b. Avodah Zarah 44a (vayyissa’em vs 1 Chr 14:12 burned; Rav Huna: Ittai the Gittite); b. Sanhedrin 107a–b (Rav: six months of leprosy, from Psalm 51:9; six months of 5:5 not counted, 1 Kgs 2:11); m. Sanhedrin 2:4 and b. Sanhedrin 21a (eighteen wives; 5:13 completes the tally; wives with ketubah and betrothal, concubines without).",
+      "VERIFIED (secondary): Yadin’s Hittite-oath reading and the oath’s blind woman and deaf man (Armstrong Institute summary of Yadin 1963 and the tablets); Warren 1867; Reich–Shukron: upper tunnel reached the shaft only in the 8th century BC, spring tower Middle Bronze; Regev et al. 2017 radiocarbon dates of 9th–8th century BC from sediments near a cornerstone (disputed in a published response); Large Stone Structure as summarized. Josephus’s phrase ‘first go over the ditches’ is his reading of the tsinnor and is reported, not endorsed.",
+      "CLASH CHECK (Dec 2026): joshua-015 already uses Pirkei de-Rabbi Eliezer 36 (the blind and lame as bronze images bearing Abraham’s oath), so that midrash and Rashi’s use of it on 5:6 are not repeated here. deuteronomy-027 uses the Hittite military oath (CTH 427) for the soldiers’ ‘so be it’; this chapter uses its blind woman and deaf man for the Jebusite taunt, a different detail. No other chapter uses Warren’s Shaft, the Large Stone Structure, the Targum’s ‘sinners and guilty’, the LXX ‘house of the Lord’ reading, or b. Sanhedrin 107b. deuteronomy-015 uses Moses 7:18 for ‘no poor among them’; here it is cited only through the Bible Dictionary’s list of Zion’s meanings. The Tel Dan stele is left for ch. 7 or 8."
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "book": "1 Kings",
+  "chapter": 8,
+  "status": "draft",
+  "overview": "At the feast of the seventh month the priests carry the ark from the city of David into the inner room, under the cherubim’s wings; it holds nothing but the two tablets from Horeb. When the priests come out, a cloud fills the house and they cannot stand to minister. Solomon blesses the people, then spreads his hands toward heaven and prays: whoever prays toward this house, in a lawsuit, defeat, drought, famine, battle or exile, or a foreigner from far away, may God hear in heaven and forgive. He blesses the people again, offers 22,000 oxen and 120,000 sheep, and keeps the feast fourteen days.\n\nThe prayer places God in heaven. Solomon has just called the house “a settled place for thee to abide in for ever” (v. 13), yet he asks, “will God indeed dwell on the earth?” (v. 27), and every petition asks God to hear from heaven. The temple is where prayer is aimed.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Jeremiah; many scholars see Kings as the last part of a larger history compiled in the 7th–6th century BC from older sources it names, such as “the book of the acts of Solomon” (11:41)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The last event in 2 Kings falls in 561 BC (2 Kings 25:27), so the finished book is later than that; many scholars posit an earlier edition under Josiah (late 7th century BC)."
+    },
+    {
+      "label": "Date of events",
+      "text": "The month Ethanim, the seventh (v. 2), after the house was finished in Solomon’s 11th year (6:38): about 959 BC on Thiele’s dates, others differing by a few years. The Greek text sets it after twenty years of building."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem, from the city of David up to the temple court, with a crowd gathered “from the entering in of Hamath unto the river of Egypt” (v. 65)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Chronicles 5:2–7:10 has Levites lift the ark, adds singers and trumpeters, a bronze platform, a close from Psalm 132 and fire from heaven, omits the second blessing (vv. 54–61), and dismisses the people on the 23rd day."
+    }
+  ],
+  "hermeneutics": "Kings opened their great buildings with feasts on a staggering scale. When Ashurnasirpal II of Assyria finished his palace at Kalhu in 879 BC, a stele recorded the menu: a thousand fattened cattle, a thousand calves, ten thousand sheep, fifteen thousand lambs and much else, served for ten days to 69,574 guests from home and abroad. He had invited the god Ashur into the palace, and at the end he sent the guests home healthy and happy. Solomon’s 22,000 oxen and 120,000 sheep (v. 63) and a crowd from Hamath to Egypt belong to the same kind of record, and so does the ending, with the people going home “joyful and glad of heart” (v. 66).\n\nTemple-building kings closed their inscriptions with a prayer. When Nabonidus of Babylon rebuilt the ziggurat of the moon god Sin at Ur in the 6th century BC, his cylinder asked Sin to keep him from sinning against his godhead, to grant him long life, to speak well of the temples, and to put reverence in the heart of his son Belshazzar so that he would not sin. Solomon prays for a king, a dynasty and a house too (vv. 25–30), but most of his prayer is for other people: the wronged neighbor, the beaten army, the farmer in drought, the foreigner, the exile. And he starts from “there is no man that sinneth not” (v. 46).\n\nThe Greek text moves vv. 12–13 to the end of the prayer in a longer form: the LORD set the sun in the heavens yet said he would dwell in darkness, and the lines close, “is not this written in the book of the song?” Many scholars think “song” (*shir*) is a slip for *yashar*, the book of Jasher quoted in Joshua 10:13 and 2 Samuel 1:18, which would make Solomon’s couplet an old poem.",
+  "breakdown": [
+    {
+      "range": "8:1-11",
+      "label": "The ark brought in; the cloud fills the house"
+    },
+    {
+      "range": "8:12-21",
+      "label": "Solomon’s words and blessing: the promise to David kept"
+    },
+    {
+      "range": "8:22-30",
+      "label": "The prayer begins: will God indeed dwell on earth?"
+    },
+    {
+      "range": "8:31-40",
+      "label": "Petitions: oath, defeat, drought, famine and plague"
+    },
+    {
+      "range": "8:41-43",
+      "label": "The foreigner who prays toward this house"
+    },
+    {
+      "range": "8:44-53",
+      "label": "Battle and exile: praying toward the land, city and house"
+    },
+    {
+      "range": "8:54-61",
+      "label": "Solomon rises and blesses the congregation"
+    },
+    {
+      "range": "8:62-66",
+      "label": "Peace offerings, the court hallowed, fourteen days of feasting"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: the assembly and the feast frame a blessing, a prayer, and a second blessing. Not a chiasm.",
+    "frame": {
+      "open": {
+        "ref": "8:1-13",
+        "text": "Israel assembles; the ark brought in; the cloud"
+      },
+      "close": {
+        "ref": "8:62-66",
+        "text": "Sacrifices, the feast, the people sent home"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "8:14-21",
+        "text": "Blessing: God has kept his word to David"
+      },
+      {
+        "label": "2",
+        "ref": "8:22-53",
+        "text": "Prayer: hear thou in heaven"
+      },
+      {
+        "label": "3",
+        "ref": "8:54-61",
+        "text": "Blessing: not one word has failed"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Seven petitions (vv. 31–51)",
+        "type": "sequence",
+        "rows": [
+          { "label": "1", "ref": "8:31-32", "text": "An oath at the altar" },
+          { "label": "2", "ref": "8:33-34", "text": "Defeat by an enemy" },
+          { "label": "3", "ref": "8:35-36", "text": "Drought" },
+          { "label": "4", "ref": "8:37-40", "text": "Famine, plague, siege" },
+          { "label": "5", "ref": "8:41-43", "text": "The foreigner" },
+          { "label": "6", "ref": "8:44-45", "text": "Battle" },
+          { "label": "7", "ref": "8:46-51", "text": "Captivity" }
+        ]
+      }
+    ],
+    "notes": [
+      "**Hear in heaven:** “hear thou in heaven” closes the prayer’s opening and each petition, 8 times in all (vv. 30, 32, 34, 36, 39, 43, 45, 49). “Forgive” comes 5 times and “name” 14.",
+      "**Captive and return:** the last petition plays on two Hebrew verbs. *Shavah*, to take captive, comes 6 times in vv. 46–50, and *shuv*, to turn or return, 3 times: the captives “bethink themselves,” literally turn it back to their heart, repent, and return to God.",
+      "**The two blessings** match. Verse 15 praises a God who spoke with his mouth and fulfilled it with his hand; v. 56 says not one word of his promise has failed."
+    ]
+  },
+  "unit": {
+    "current": "dedication",
+    "notes": [
+      "The dedication unit runs from 8:1 to 9:9: the house is filled and prayed over here, and the LORD answers in 9:1–9, “I have heard thy prayer” (9:3). Verses 10–11 repeat the end of the tabernacle story, where the cloud filled the tent and Moses could not enter (Exodus 40:34–35).",
+      "**Forward:** the captivity Solomon imagines in vv. 46–50 comes in 2 Kings 25. In Babylon, Daniel prays three times a day with his windows open toward Jerusalem (Daniel 6:10), as v. 48 asks."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 109",
+      "date": "Kirtland Temple dedication, March 27, 1836",
+      "text": "The Church’s footnotes to v. 23 and v. 54 cite the whole Kirtland Temple dedicatory prayer. It opens with Solomon’s words, thanking the Lord God of Israel, “who keepest covenant and showest mercy unto thy servants” who walk before him with all their hearts (compare v. 23). It closes with the lines Chronicles places at the end of Solomon’s prayer, asking that the Lord’s anointed be clothed with salvation and his saints shout for joy (2 Chronicles 6:41).",
+      "cite": "1 Kings 8:23 footnote a; 8:54 footnote a; D&C 109:1, 80"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 109",
+      "date": "Kirtland Temple dedication, March 27, 1836",
+      "text": "A labelled comparison of the petitions. The footnotes to vv. 17 and 29 cite the prayer’s call for “a house of prayer” (109:8). Like Solomon, Joseph Smith asks that when the Lord’s people transgress they may repent, return and find favor (109:21; compare vv. 33–34, 47–50), and he too looks outward, asking mercy for all the nations of the earth (109:54–57; compare the foreigner of vv. 41–43). Where Solomon prays for exiles in their captors’ land, the Kirtland prayer asks that the children of Judah begin to return to the lands given to Abraham (109:61–64).",
+      "cite": "1 Kings 8:17 footnote a; 8:29 footnote d; D&C 109:8, 21, 54–57, 61–64"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Maccabees",
+      "date": "2nd–1st century BC",
+      "text": "The letter that opens 2 Maccabees, sent from Jerusalem to the Jews of Egypt, says that Solomon in his wisdom offered the sacrifice of dedication, and that fire came down from heaven at his prayer as it had at Moses’, consuming the offerings. “So Solomon kept those eight days,” it says, and it urges its readers to keep the days of the temple’s purification in the same way. The eight days of Hanukkah are tied here to Solomon’s feast; the fire comes from Chronicles (2 Chronicles 7:1), not Kings.",
+      "cite": "2 Maccabees 2:9–12, 16 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus says the people gathered in Tishri at the feast of tabernacles and brought the ark up with incense, hymns and dancing. The cloud was gentle, not a winter rain-cloud, and so dark that one priest could not see another. His Solomon tells God that heaven, air, earth and sea are his eternal house and do not contain him, and asks that some portion of his spirit come down to dwell in the temple; then, as in Chronicles, fire falls from the air on the sacrifices.",
+      "cite": "Antiquities 8.4.1–5 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "c. AD 500",
+      "text": "Rav says that when Solomon brought the ark to the inner room, the gates clung together and would not open. Solomon recited twenty-four songs of praise and then Psalm 24, “Lift up your heads, O ye gates,” with no result; only when he asked God to remember the mercies of David his servant (2 Chronicles 6:42) did they open. All Israel then knew that David’s sin with Bathsheba was forgiven, and the rabbis read the goodness done “for David” in v. 66 this way.",
+      "cite": "b. Shabbat 30a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Moed Katan",
+      "date": "c. AD 500",
+      "text": "The rabbis read “seven days and seven days, even fourteen days” (v. 65) as two separate celebrations, the dedication and then the feast of tabernacles, and drew the rule that one joy may not be merged with another. Rabbi Yohanan adds that the dedication week ran through the Day of Atonement, so Israel feasted instead of fasting that year and feared it had sinned, until a heavenly voice promised them the world to come. The Talmud finds the pardon in v. 66, in the goodness the LORD had done for Israel his people.",
+      "cite": "b. Moed Katan 9a"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Talmud, Berakhot",
+      "date": "c. AD 200; c. AD 500",
+      "text": "The Mishnah tells one who prays while riding or on a ship to turn toward the Holy of Holies, or at least to direct the heart toward it. A baraita in the Talmud builds the rule from this chapter: abroad one faces the land of Israel (v. 48), in the land Jerusalem (v. 44), in Jerusalem the temple, and in the temple the inner room, so that all Israel prays toward one place. Daniel does this in Babylon (Daniel 6:10), a verse the Church’s footnote to v. 48 also cites.",
+      "cite": "m. Berakhot 4:5–6; b. Berakhot 30a; 1 Kings 8:48 footnote b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, Dialogue with Trypho",
+      "date": "c. AD 155",
+      "text": "Justin tells Trypho that Jewish teachers wrongly apply Psalm 24 to Solomon bringing the ark into the temple he built. No keeper of the temple gates, he argues, would ask of Solomon or the ark, “Who is this King of glory?” He reads the psalm as Christ’s ascension, when the rulers of heaven are told to open its gates. The Talmud’s story of the stuck gates keeps the reading Justin rejected.",
+      "cite": "Dialogue with Trypho 36"
+    },
+    {
+      "group": "early-christian",
+      "source": "Eusebius, Church History",
+      "date": "c. AD 315–325",
+      "text": "When the churches were rebuilt after the last great persecution, Eusebius describes feasts of dedication in city after city, with bishops assembling and visitors from abroad. At the dedication of the great church of Tyre, Hiram’s city, the speaker hailed its bishop Paulinus as a new Bezaleel and a Solomon, “king of a new and much better Jerusalem.” He applied Haggai 2:9 to the building: the glory of the latter house would be greater than the former.",
+      "cite": "Church History 10.3.1; 10.4.3, 45"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Kgs",
+      "churchofjesuschrist.org study API, 1 Kings 8 footnotes",
+      "Septuagint 3 Kingdoms 8 (Brenton, ebible.org/eng-Brenton/1KI08.htm); Wikipedia ‘Book of Jasher (biblical book)’ and ‘1 Kings 8’ for the shir/yashar proposal",
+      "Ashurnasirpal II Banquet Stele: translation at sites.uwm.edu/carlin (after Oppenheim, ANET 558–560); worldhistory.org; CDLI",
+      "Nabonidus Cylinder from Ur, trans. Beaulieu (livius.org); ORACC RIBO Nabonidus 32–33",
+      "2 Maccabees 2 KJV (ebible.org/kjv)",
+      "Josephus, Antiquities 8.4.1–5, trans. Whiston (penelope.uchicago.edu)",
+      "b. Shabbat 30a; b. Moed Katan 9a; m. Berakhot 4:5–6; b. Berakhot 30a (sefaria.org)",
+      "Justin, Dialogue 36; Eusebius, Church History 10.3–4 (newadvent.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): shama‘ (8085) 14x in ch. 8; ‘hear thou in heaven’ (8085 with shamayim 8064) in vv. 30, 32, 34, 36, 39, 43, 45, 49 = 8x; salach ‘forgive’ (5545) 5x (vv. 30, 34, 36, 39, 50); shem ‘name’ (8034) 14x; bayit (1004) 21x; shavah (7617) 6x in vv. 46–50 (46 twice, 47 twice, 48, 50); shuv (7725) 3x in vv. 46–50 (47 twice, 48) and 6x in ch. 8. Hebrew and KJV number ch. 8 the same.",
+      "VERIFIED (KJV/LDS text): 1 Kings 8:1–66; 6:38; 9:3; 11:41; 2 Kings 25:27; 2 Chronicles 5:2–7:10 (5:4 Levites; 5:12–13 singers and trumpeters; 6:13 brasen scaffold; 6:41–42 Psalm 132; 7:1 fire; 7:10 twenty-third day); Psalm 24:7; 132:8–9; Exodus 40:34–35; Daniel 6:10; Joshua 10:13; 2 Samuel 1:18; Haggai 2:9; D&C 109:1, 8, 21, 54–57, 61–64, 80.",
+      "VERIFIED (Church footnotes, Dec 2026): 8:17a = D&C 109:8; 8:23a = 2 Chr. 6:14 (12–42); D&C 109:1 (1–80); 8:29d = D&C 109:8; 8:48b = Ps. 5:7; Dan. 6:10; 8:54a = 2 Chr. 7:1 (1–3); D&C 109:4 (1–80).",
+      "VERIFIED (Septuagint, Brenton): 3 Kgdms 8:1 ‘after twenty years’; MT 8:12–13 absent at that point and given after v. 53 (‘He manifested the sun in the heaven: the Lord said he would dwell in darkness ... is not this written in the book of the song?’); 8:16 includes ‘I chose Jerusalem that my name should be there’; 8:65 seven days. Only the 8:53a material and the 8:1 date are used in the text.",
+      "VERIFIED (Thiele): eleventh year c. 960/959 BC; seventh month following = c. 959 BC.",
+      "VERIFIED (online texts, Dec 2026): 2 Macc 2:9–12, 16 KJV (‘So Solomon kept those eight days’); Josephus Ant. 8.4.1 (seventh month Thisri, feast of tabernacles; incense, hymns, dancing), 8.4.2 (cloud diffused and temperate, not like winter rain; one priest could not discern another; ‘nor art thou contained within their limits’), 8.4.3 (‘some portion of thy spirit come down and inhabit in this temple’), 8.4.4 (fire running out of the air), 8.4.5 (twice seven days); b. Shabbat 30a (Rav Yehuda in the name of Rav: gates clung; twenty-four songs of praise; Ps 24; 2 Chr 6:42; David forgiven; 1 Kgs 8:66); b. Moed Katan 9a (one joy not mixed with another from ‘seven days and seven days’; R. Parnakh in the name of R. Yohanan: Yom Kippur not kept; Divine Voice; 1 Kgs 8:66); m. Berakhot 4:5–6; b. Berakhot 30a baraita (1 Kgs 8:44, 48, 35; 2 Chr 6:32); Justin, Dial. 36; Eusebius HE 10.3.1, 10.4.3 (‘a new Beseleel ... or Solomon, king of a new and much better Jerusalem’), 10.4.45 (Haggai 2:9).",
+      "VERIFIED (secondary): Banquet Stele (Kalhu, 879 BC): 1,000 fattened head of cattle, 1,000 calves, 10,000 stable sheep, 15,000 lambs; Ashur invited into the palace; 69,574 guests for ten days; sent back healthy and happy. Nabonidus Ur cylinder (Beaulieu): asks Sin to save him from sinning, for long life, good words for the temples, and reverence in Belshazzar’s heart so that he not sin. Shir/yashar metathesis: a scholarly proposal, stated as such.",
+      "CLASH CHECK (Dec 2026): deuteronomy-012 uses Abdi-Heba’s ‘set his name’ (EA 287), so this chapter does not use name theology from Amarna; leviticus-009 and exodus-017 use the shu-ila ‘lifting of the hand’ prayers, so the gesture of vv. 22, 54 is not used; exodus-040 uses Gudea’s temple entry. The Banquet Stele and the Nabonidus Ur cylinder appear nowhere else in content/. D&C 109 appears in exodus-040 and leviticus-009 (109:12, 37 and 110:7, glory filling the house), deuteronomy-012 (109:2, 26 and 110:7, the name) and judges-005 (109:74); this chapter uses 109:1, 8, 21, 54–64, 80 for the prayer’s wording and petitions, and leaves D&C 110 and the name to ch. 9. exodus-025/-035/-036 use Acts 7:44–48 for ‘temples made with hands,’ so Acts 7:47–49 is not used here. numbers-029 uses Mosiah 2:1–6 (tents facing the temple), so it is not used for v. 66. 1-kings-009 uses D&C 97 and 124. Justin Dial. 36, Shabbat 30a, Moed Katan 9a, Berakhot 30a’s direction-of-prayer baraita, 2 Macc 2:9–12 and Eusebius HE 10.4 appear nowhere else."
+    ]
+  }
+}
