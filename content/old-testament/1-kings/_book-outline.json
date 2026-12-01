@@ -1,0 +1,41 @@
+{
+  "book": "1 Kings",
+  "sections": [
+    {
+      "id": "solomon",
+      "title": "Solomon",
+      "range": "1:1-11:43",
+      "subsections": [
+        { "id": "succession", "title": "Solomon takes the throne", "range": "1:1-2:46" },
+        { "id": "wisdom", "title": "Wisdom at Gibeon; the judgment; Solomon's court", "range": "3:1-4:34" },
+        { "id": "temple", "title": "Building the temple and the palace", "range": "5:1-7:51" },
+        { "id": "dedication", "title": "The temple dedicated; the LORD answers", "range": "8:1-9:9" },
+        { "id": "glory", "title": "Solomon's trade, wealth, and the queen of Sheba", "range": "9:10-10:29" },
+        { "id": "decline", "title": "Solomon's wives and adversaries", "range": "11:1-11:43" }
+      ]
+    },
+    {
+      "id": "divided",
+      "title": "The kingdom divided",
+      "range": "12:1-16:34",
+      "subsections": [
+        { "id": "schism", "title": "Rehoboam and Jeroboam; the golden calves", "range": "12:1-12:33" },
+        { "id": "man-of-god", "title": "The man of God from Judah; Ahijah's word against Jeroboam", "range": "13:1-14:20" },
+        { "id": "kings", "title": "Kings of Judah and Israel down to Ahab", "range": "14:21-16:34" }
+      ]
+    },
+    {
+      "id": "elijah",
+      "title": "Elijah and Ahab",
+      "range": "17:1-22:53",
+      "subsections": [
+        { "id": "drought", "title": "Elijah, the drought, and the widow of Zarephath", "range": "17:1-17:24" },
+        { "id": "carmel", "title": "Mount Carmel", "range": "18:1-18:46" },
+        { "id": "horeb", "title": "Elijah at Horeb; Elisha called", "range": "19:1-19:21" },
+        { "id": "aram-wars", "title": "Ahab's wars with Aram", "range": "20:1-20:43" },
+        { "id": "naboth", "title": "Naboth's vineyard", "range": "21:1-21:29" },
+        { "id": "micaiah", "title": "Micaiah and Ahab's death; Jehoshaphat and Ahaziah", "range": "22:1-22:53" }
+      ]
+    }
+  ]
+}
