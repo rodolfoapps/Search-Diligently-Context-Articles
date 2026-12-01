@@ -1,0 +1,39 @@
+{
+  "book": "2 Kings",
+  "sections": [
+    {
+      "id": "elisha",
+      "title": "Elijah's departure and Elisha's ministry",
+      "range": "1:1-8:29",
+      "subsections": [
+        { "id": "ahaziah-fire", "title": "Ahaziah and the fire from heaven", "range": "1:1-1:18" },
+        { "id": "ascension", "title": "Elijah taken up; Elisha's first signs", "range": "2:1-2:25" },
+        { "id": "moab", "title": "War with Moab", "range": "3:1-3:27" },
+        { "id": "miracles", "title": "Elisha's miracles: the oil, the Shunammite, Naaman, the axe head", "range": "4:1-6:7" },
+        { "id": "aram", "title": "Elisha and Aram; the siege of Samaria; Hazael", "range": "6:8-8:29" }
+      ]
+    },
+    {
+      "id": "to-samaria-fall",
+      "title": "From Jehu to the fall of Samaria",
+      "range": "9:1-17:41",
+      "subsections": [
+        { "id": "jehu", "title": "Jehu's revolt", "range": "9:1-10:36" },
+        { "id": "athaliah-joash", "title": "Athaliah and Joash", "range": "11:1-12:21" },
+        { "id": "kings", "title": "Kings of Israel and Judah; Elisha's death", "range": "13:1-16:20" },
+        { "id": "samaria-falls", "title": "The fall of Samaria", "range": "17:1-17:41" }
+      ]
+    },
+    {
+      "id": "judah-alone",
+      "title": "Judah alone",
+      "range": "18:1-25:30",
+      "subsections": [
+        { "id": "hezekiah", "title": "Hezekiah and Sennacherib", "range": "18:1-20:21" },
+        { "id": "manasseh", "title": "Manasseh and Amon", "range": "21:1-21:26" },
+        { "id": "josiah", "title": "Josiah's reform", "range": "22:1-23:30" },
+        { "id": "jerusalem-falls", "title": "The last kings and the fall of Jerusalem", "range": "23:31-25:30" }
+      ]
+    }
+  ]
+}
