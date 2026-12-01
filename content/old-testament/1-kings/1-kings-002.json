@@ -1,0 +1,201 @@
+{
+  "book": "1 Kings",
+  "chapter": 2,
+  "status": "draft",
+  "overview": "Dying, David charges Solomon to keep the law of Moses so that his line will not fail, then tells him to deal with Joab, reward Barzillai's sons, and not hold Shimei guiltless. David dies after forty years as king. Adonijah asks Bathsheba to win him Abishag as a wife; Solomon hears a claim to the throne and has Benaiah kill him. Abiathar is banished to his fields at Anathoth. Joab flees to the altar and is struck down there. Shimei is confined to Jerusalem, leaves after three years to fetch runaway slaves from Gath, and is executed.\n\nThe narrator twice says the kingdom was “established” (vv. 12, 46). Between those two notices the two men David marked for judgment, the rival brother, and his priest are all removed, so the security of Solomon's throne is told as a series of deaths.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Jeremiah; many scholars see Kings as the last part of a larger history compiled in the 7th–6th century BC from older sources it names, such as “the book of the acts of Solomon” (11:41)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The last event in 2 Kings falls in 561 BC (2 Kings 25:27), so the finished book is later than that; many scholars posit an earlier edition under Josiah (late 7th century BC)."
+    },
+    {
+      "label": "Date of events",
+      "text": "David's death and Solomon's first years, about 970 BC by Thiele's chronology (others differ by a few years); Shimei dies after three years in Jerusalem (v. 39)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem and the tent of the LORD with its altar (v. 28); Anathoth, a priestly town in Benjamin north-east of the city; the brook Kidron; and Gath of the Philistines (v. 39)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Chronicles 29:26–28 gives David's death and reign. Its charges to Solomon concern building the temple (1 Chronicles 22:6–16; 28:9–10, 20), and it has none of the instructions about Joab and Shimei or the executions."
+    }
+  ],
+  "hermeneutics": "Egyptian scribes copied a famous royal testament for centuries. In the Instruction of Amenemhat I, the founder of Egypt's 12th Dynasty (about 1990 BC) speaks to his son Senusret I after being attacked by his own guards as he lay in bed, and warns him to trust no brother and make no friends. Copies survive on scribal exercise tablets from about 1500 BC. David's last words fit the same setting: a king handing power to his son with a warning about whom to fear. But David names names. Joab shed “the blood of war in peace” (v. 5), and Shimei is protected only by David's own oath (v. 8). David leaves the method to the son, “according to thy wisdom” (vv. 6, 9), so the purge that follows becomes the first public use of the wisdom Solomon will ask for in ch. 3.\n\nA queen mother could carry weight in a disputed succession. At Ugarit in the 13th century BC, Ahatmilku, widow of King Niqmepa, backed her youngest son Ammistamru II for the throne; when two older sons contested it, she banished them to Alashiya (Cyprus), making sure they had supplies. Bathsheba holds a similar place. Adonijah, the elder brother, sends his request through her (vv. 13–18), and Solomon rises, bows, and seats her at his right hand (v. 19). But Solomon hears a request for his father's last companion as a request for “the kingdom also” (v. 22), and the rival brother is executed, not exiled.",
+  "breakdown": [
+    {
+      "range": "2:1-4",
+      "label": "David's charge: keep the law of Moses"
+    },
+    {
+      "range": "2:5-9",
+      "label": "Unfinished business: Joab, Barzillai, Shimei"
+    },
+    {
+      "range": "2:10-12",
+      "label": "David dies; Solomon's kingdom established"
+    },
+    {
+      "range": "2:13-25",
+      "label": "Adonijah asks for Abishag and is killed"
+    },
+    {
+      "range": "2:26-27",
+      "label": "Abiathar banished to Anathoth"
+    },
+    {
+      "range": "2:28-35",
+      "label": "Joab killed at the altar; Benaiah and Zadok promoted"
+    },
+    {
+      "range": "2:36-46",
+      "label": "Shimei confined, goes to Gath, and dies"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the kingdom is “established” at v. 12 and again at v. 46, framing four judgments.",
+    "frame": {
+      "open": {
+        "ref": "2:12",
+        "text": "Solomon on David's throne; his kingdom established greatly"
+      },
+      "close": {
+        "ref": "2:46",
+        "text": "The kingdom established in the hand of Solomon"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "2:13-25",
+        "text": "Adonijah: executed"
+      },
+      {
+        "label": "2",
+        "ref": "2:26-27",
+        "text": "Abiathar: banished"
+      },
+      {
+        "label": "3",
+        "ref": "2:28-35",
+        "text": "Joab: executed at the altar"
+      },
+      {
+        "label": "4",
+        "ref": "2:36-46",
+        "text": "Shimei: confined, then executed"
+      }
+    ],
+    "notes": [
+      "**Established:** the verb *kun* comes 4 times (vv. 12, 24, 45, 46). Solomon swears by the LORD who “established me” before ordering Adonijah's death (v. 24), and declares David's throne established as he sentences Shimei (v. 45).",
+      "**Fell upon:** *paga'* comes 6 times (vv. 25, 29, 31, 32, 34, 46), for Benaiah's blows and for Joab's past killings (v. 32). Each sentence is carried out in the same words.",
+      "**Blood on the head:** “blood” comes 7 times and “head” 5. David's charge speaks of blood (vv. 5, 9); the judgments return it on Joab's head (vv. 32–33) and Shimei's (vv. 37, 44).",
+      "David's charge (vv. 1–9) names Joab and Shimei; Adonijah and Abiathar fall for their own choice, made at Adonijah's feast (1:7, 25)."
+    ]
+  },
+  "unit": {
+    "current": "succession",
+    "notes": [
+      "Chapter 2 completes the succession unit begun in 1:1. David's charge is his last speech, and the second half of the chapter carries out its instructions one by one, so the unit closes with the rivals gone and the kingdom secure (v. 46). Chapter 3 then turns from the throne to the king's wisdom.",
+      "**Back:** v. 27 points to the man of God's word against Eli's house (1 Samuel 2:27–36); Shimei's curse and David's oath are in 2 Samuel 16:5–13 and 19:23. **Forward:** Anathoth, where Abiathar is sent (v. 26), is the home town of the priest Jeremiah (Jeremiah 1:1)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnote on Psalm 72",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The Church's footnote to v. 1 directs readers to Psalm 72 as a poetic version of David's prayer for Solomon “on this occasion.” The psalm opens by asking God to give the king his judgments and the king's son his righteousness. Read beside this chapter, the dying king's charge has a second, praying form, which asks for justice for the poor and a reign as lasting as the sun and moon.",
+      "cite": "1 Kings 2:1 footnote a; Psalm 72:1"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 1",
+      "date": "Book of Mormon, published 1830",
+      "text": "The footnotes to v. 2 tie David's last words to Lehi's. Lehi, near death, tells his sons that in a few more days he will go the way of all the earth (2 Nephi 1:14), David's phrase, and urges them to arise from the dust “and be men” (2 Nephi 1:21), close to David's charge to show himself a man. Both fathers make the family's future depend on keeping God's commandments, and both speak to sons who will soon be divided.",
+      "cite": "1 Kings 2:2 footnotes a–b; 2 Nephi 1:14, 21"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants",
+      "date": "revealed 1831–1832",
+      "text": "At v. 4, where the promise depends on walking before the LORD with all the heart and all the soul, the footnotes cite D&C 64:34, “the Lord requireth the heart and a willing mind,” and D&C 84:43–44, on giving diligent heed to every word from the mouth of God. The condition laid on David's line is read as the standard for any covenant people, not a rule for kings alone.",
+      "cite": "1 Kings 2:4 footnotes b–c; D&C 64:34; 84:43–44"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, on David's charge and tomb",
+      "date": "c. AD 93",
+      "text": "Josephus has David explain why he never punished Joab: Joab had been too strong for him, “more potent than my self.” He adds that David was buried with immense wealth, and that centuries later the high priest Hyrcanus, besieged by Antiochus, opened one room of the tomb and took out three thousand talents, and Herod later opened another, yet neither reached the royal coffins.",
+      "cite": "Antiquities 7.15.1–3 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, on Abiathar and Zadok",
+      "date": "c. AD 93",
+      "text": "On v. 27 Josephus spells out what the narrator implies: with Abiathar's removal the high priesthood passed from the house of Ithamar, to which Eli belonged, back to the family of Phinehas. He then lists Zadok's ancestors who lived privately while Eli's house held the office, from Bukki son of Abishua down to Ahitub, father of Zadok. In his account of Joab's end, Solomon first summons Joab to make his defense before the judgment seat.",
+      "cite": "Antiquities 8.1.3–4 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint (3 Kingdoms)",
+      "date": "Greek translation, before the 1st century BC",
+      "text": "The Greek text adds two long summaries to this chapter, after v. 35 and after v. 46. They gather notices found later in the Hebrew (Solomon's wisdom, Pharaoh's daughter, the building works, the daily provision, the officials, the horses) and repeat David's charge about Shimei, said to have been given “when David was yet living.” In the Greek, the account of the reign thus opens with a summary of Solomon's glory.",
+      "cite": "3 Kingdoms 2:35a–o, 46a–l (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 500",
+      "text": "The rabbis hear an argument in Joab's reply at the altar (v. 30): if Solomon kills him, Solomon must accept the curses David laid on Joab's house (2 Samuel 3:29). Solomon accepts, and the Talmud traces those curses into his descendants, such as Rehoboam and Uzziah. Joab's burial “in his own house in the wilderness” (v. 34) is read in his favor: his house was open to the poor like the wilderness, and as free of theft and immorality.",
+      "cite": "b. Sanhedrin 48b–49a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot, and Rashi",
+      "date": "c. AD 500; 11th century",
+      "text": "The Talmud calls Shimei a great scholar and Solomon's teacher, and says that while he lived Solomon did not marry Pharaoh's daughter; the marriage follows his death at once (3:1). The lesson drawn is to live near one's teacher. Rashi on v. 8 reads the Hebrew word for “grievous” as an acronym for five insults Shimei hurled at David, among them adulterer and murderer.",
+      "cite": "b. Berakhot 8a; Rashi on 1 Kings 2:8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Acts 2",
+      "date": "1st century AD",
+      "text": "Peter cites this burial at Pentecost: David is “dead and buried, and his sepulchre is with us.” The Church's footnote to v. 10 points to the verse. Peter argues that since David's tomb still held him, the psalm about the Holy One not seeing corruption spoke of the risen Christ, whom David foresaw. Josephus, above, shows that the tomb was still known and entered in Peter's century.",
+      "cite": "Acts 2:29 (1 Kings 2:10 footnote a)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Acts 13",
+      "date": "1st century AD",
+      "text": "Paul, preaching at Pisidian Antioch, echoes v. 10's “slept with his fathers.” David, he says, served his own generation by the will of God, then fell on sleep, was laid with his fathers, and “saw corruption.” Like Peter, he contrasts the king who stayed in the grave with the one God raised, who saw no corruption.",
+      "cite": "Acts 13:36"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS text via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Kgs",
+      "churchofjesuschrist.org: 1 Kings 2 footnotes (1a, 2a–b, 4b–c, 10a)",
+      "Instructions of Amenemhat: Wikipedia summary; Lichtheim, Ancient Egyptian Literature I, 135–138 (bibliographic)",
+      "Ahatmilku of Ugarit: Wikipedia “Ahatmilku” (citing Marsman, Women in Ugarit and Israel, 2003); encyclopedia.com “Akhat-milki”",
+      "Josephus, Antiquities 7.15.1–3; 8.1.3, trans. Whiston (penelope.uchicago.edu)",
+      "Septuagint 3 Kingdoms 2, Brenton translation (ebible.org/eng-Brenton)",
+      "b. Sanhedrin 48b–49a; b. Berakhot 8a; Rashi on 1 Kings 2:8 (sefaria.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): kun (3559) 4x: vv. 12, 24, 45, 46; paga' (6293) 6x: vv. 25, 29, 31, 32, 34, 46; dam (1818) 7x: vv. 5 twice, 9, 31, 32, 33, 37; rosh (7218) 5x: vv. 32, 33 twice, 37, 44. Hebrew and KJV number ch. 2 the same.",
+      "VERIFIED (KJV/LDS text): 1 Kings 2:1–46; 3:1; 11:41; 2 Kings 25:27; 1 Chronicles 22:6–16; 28:9–10, 20; 29:26–28; 1 Samuel 2:27–36; 2 Samuel 3:29; 16:5–13; 19:23; Jeremiah 1:1; Psalm 72:1; 2 Nephi 1:14, 21; D&C 64:34; 84:43–44; Acts 2:29; 13:36.",
+      "VERIFIED (Church position, Dec 2026): footnote 1a reads “See a poetic version of David’s prayer for Solomon on this occasion in Psalm 72.” 2a Josh. 23:14; 2 Ne. 1:14. 2b 2 Ne. 1:21; Alma 48:17. 4b D&C 84:43 (43–44). 4c D&C 64:34. 10a Acts 2:29. No JST change in this chapter.",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 7.15.1 (Joab ‘too hard for me, and more potent than my self’), 7.15.3 (wealth buried; Hyrcanus besieged by Antiochus took 3,000 talents from one room; Herod opened another; coffins not reached); 8.1.3 (house of Ithamar deprived; transferred to family of Phineas; Bukki son of Abishua … Ahitub, Zadok); LXX 3 Kgdms 2:35a–o and 2:46a–l in Brenton (wisdom, Pharaoh's daughter, works, Shimei charge ‘when David was yet living’, provisions, officials, 40,000 mares); b. Sanhedrin 48b–49a (Joab: two actions; Solomon accepts curses; Rehoboam, Uzziah; house like wilderness, open to the poor, clean of theft and immorality); b. Berakhot 8a (Shimei Solomon's teacher; no marriage to Pharaoh's daughter while he lived); Rashi 2:8 (nimretzet acronym: adulterer, Moabite, murderer, oppressor, abomination).",
+      "VERIFIED (secondary): Instructions of Amenemhat: monologue of the murdered Amenemhat I to Senusret I; attacked by bodyguards in bed; ‘trust no brother, know no friend’; 18th-dynasty exercise tablet (c. 1514–1493 BC). Ahatmilku: queen of Niqmepa, fl. c. 1265 BC; supported youngest son Ammittamru II; banished two sons who contested it to Alashiya with sufficient supplies (Wikipedia, citing Marsman 2003). REVIEWER NOTE: the primary Ugarit legal texts (Akkadian, from the royal archive) were not consulted directly.",
+      "GREEK NOTE: the Septuagint date is given loosely (the Greek Kingdoms books are generally placed in the 2nd century BC); the miscellanies' content is checked against Brenton, whose verse numbering of the additions is continuous rather than lettered.",
+      "CLASH CHECK (Dec 2026): Amenemhat appears only in genesis-016 for his border forts, not the Instruction; Ahatmilku is unused elsewhere. b. Sanhedrin 49a is used in joshua-001 for Amasa's delay and Joab's killing of him (Joshua 1:18), a different point from Joab's plea and burial here. The fugitive-slave treaty clauses (deuteronomy-023) are deliberately not used for Shimei. No 2 Samuel chapter files exist yet."
+    ]
+  }
+}

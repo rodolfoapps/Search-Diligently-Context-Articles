@@ -36,7 +36,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 ## Historical Context
 
 4–6 bullets. Use this exact wording unless a chapter has its own evidence:
-- Author: "Not named in the text. The Talmud assigns the books of Samuel to Samuel, completed by Gad and Nathan (1 Chronicles 29:29); many scholars see it as part of a larger history compiled in the 7th–6th century BC from older sources, including a court history of David."
+- Author: "Not named in the text. The Talmud credits Samuel, completed by Gad and Nathan (1 Chronicles 29:29); many scholars see it as part of a larger history compiled in the 7th–6th century BC, drawing on a court history of David."
 - Date written: "Unknown. Tradition places it soon after the events (10th century BC); many scholars date its final form to the 7th–6th century BC, drawing on older court and prophetic sources."
 - In Hebrew Bibles 1 and 2 Samuel are one book; `1-samuel-001.json` already says so. Don't repeat it.
 

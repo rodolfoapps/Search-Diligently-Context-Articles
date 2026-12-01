@@ -6,7 +6,7 @@
   "historicalContext": [
     {
       "label": "Author",
-      "text": "Not named in the text. The Talmud assigns the books of Samuel to Samuel, completed by Gad and Nathan (1 Chronicles 29:29); many scholars see it as part of a larger history compiled in the 7th–6th century BC from older sources, including a court history of David."
+      "text": "Not named in the text. The Talmud credits Samuel, completed by Gad and Nathan (1 Chronicles 29:29); many scholars see it as part of a larger history compiled in the 7th–6th century BC, drawing on a court history of David."
     },
     {
       "label": "Date written",
@@ -108,7 +108,7 @@
       "group": "jewish",
       "source": "Josephus, Antiquities",
       "date": "c. AD 93",
-      "text": "On v. 21 Josephus says David was grieved but did not punish Amnon, because he loved him greatly, “for he was his eldest son.” That is the reason found in the Septuagint and the Qumran scroll but missing from the Hebrew text. Josephus also has the princes flee on horseback rather than mules.",
+      "text": "On v. 21 Josephus says David was grieved but did not punish Amnon, because he loved him greatly, “for he was his eldest son.” That is the reason found in the Septuagint and the Qumran scroll but missing from the Hebrew text. When the false report comes, Josephus adds, David did not stop to ask how it could be true, but tore his clothes and lay lamenting all his sons and the son who had killed them.",
       "cite": "Antiquities 7.8.2–3 (Whiston)"
     },
     {
@@ -129,7 +129,7 @@
       "group": "jewish",
       "source": "Mishnah, Avot",
       "date": "c. AD 200",
-      "text": "The sayings of the fathers use Amnon as the type of love that depends on something. When the thing is gone, the love is gone, as v. 15 shows. Its opposite, love that depends on nothing and never ends, is the love of David and Jonathan.",
+      "text": "The sayings of the fathers use Amnon as the type of love that depends on something. When the thing is gone, the love is gone, and v. 15 shows it turning to a hatred greater than the love had been. Its opposite, love that depends on nothing and never ends, is the love of David and Jonathan, so the mishnah sets the father’s friendship against the son’s crime.",
       "cite": "m. Avot 5:16"
     },
     {
@@ -143,7 +143,7 @@
       "group": "jewish",
       "source": "Rashi",
       "date": "c. 1100",
-      "text": "On v. 2 Rashi explains that Tamar, as a modest virgin, stayed at home, so Amnon could find no excuse to be alone with her. On v. 16 he paraphrases her: sending her away was a second evil added to the first. On v. 23 he notes that it was the custom to hold a feast at sheep-shearing, which gave Absalom his occasion.",
+      "text": "On v. 2 Rashi explains that Tamar, as a modest virgin, stayed at home, so Amnon could find no excuse to be alone with her. On v. 16 he paraphrases her: sending her away was a second evil added to the first. On v. 23 he notes that it was the custom to hold a feast at sheep-shearing, which gave Absalom his occasion; Nabal’s shearing feast (1 Samuel 25) is the same custom.",
       "cite": "Rashi on 2 Samuel 13:2, 16, 23"
     },
     {
@@ -169,14 +169,15 @@
       "Septuagint 2 Kingdoms 13:21, 27 (Brenton, ebible.org); 4QSam-a support for 13:21 per Wikipedia “2 Samuel 13” and NRSVue text",
       "Baal cycle, KTU 1.5 VI (El’s mourning), via published translations summarized online; Ahiram sarcophagus short sides (Wikipedia; Biblical Archaeology Society image notes)",
       "Josephus, Antiquities 7.8.1–3, trans. Whiston (penelope.uchicago.edu)",
-      "b. Sanhedrin 21a–b; m. Avot 5:16; Rashi on 2 Samuel 13 (sefaria.org)",
+      "b. Sanhedrin 21a–b; m. Avot 5:16; Rashi, Targum Jonathan and Malbim on 2 Samuel 13 (sefaria.org)",
       "Pseudo-Clement, Two Epistles Concerning Virginity 2.11; Jerome, Letter 22.12 (newadvent.org)"
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): achot (269) 9x: vv. 1, 2, 4, 5, 6, 11, 20, 22, 32; ach (251) 12x: vv. 3, 4, 7, 8, 10, 12, 20 (4x), 26, 32; ahav (157) vv. 1, 4, 15; ahavah (160) v. 15; sane’ (8130) vv. 15 (2x), 22; sin’ah (8135) v. 15 (2x); shama‘ (8085) vv. 14, 16, 21; Jonadab (3122) vv. 3 (2x), 32, 35; ketonet passim (6446) 13:18–19 and Genesis 37:3, 23, 32. v. 21 Hebrew ends at “was very wroth.” Hebrew and KJV number ch. 13 the same.",
       "VERIFIED (KJV/LDS text): 2 Samuel 13:1–39; 3:2–3; 12:10–11; 14:33; 1 Chronicles 3:9; Leviticus 18:9; D&C 63:16; Deuteronomy 21:10–14; Jeremiah 2:37; Genesis 37:3.",
       "VERIFIED (Church footnotes, Dec 2026): the cross-reference block for ch. 13 includes Lev 18:9 (6–22), D&C 63:16, TG Sensuality, TG Sexual Immorality, TG Shame; the page did not show which marker each belongs to, so no footnote letters are cited. Labelled as cross-references, not a doctrinal statement.",
-      "VERIFIED (online texts, Dec 2026): Josephus Ant. 7.8.1 (Tamar’s speech; loose coats tied at the hands, let down to the ankles; sent away in daylight), 7.8.2 (“for he was his eldest son,” compelled not to afflict him), 7.8.3 (horseback); b. Sanhedrin 21a (Rav: daughter of a yefat to’ar, from v. 13; Jonadab wise for wickedness), 21a–b (R. Joshua b. Korha, great fence; decree against seclusion with an unmarried woman); m. Avot 5:16; Rashi 13:2, 3, 13, 16, 23; Pseudo-Clement 2 Ep. Virg. 11; Jerome Ep. 22.12 (“near relationship is no safeguard”).",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 7.8.1 (Tamar’s speech; loose coats tied at the hands, let down to the ankles; sent away in daylight), 7.8.2 (“for he was his eldest son,” compelled not to afflict him), 7.8.3 (horseback); b. Sanhedrin 21a (Rav: daughter of a yefat to’ar, from v. 13; Jonadab wise for wickedness), 21a–b (R. Joshua b. Korha, great fence; decree against seclusion with an unmarried woman); m. Avot 5:16; Rashi 13:2, 3, 13, 16, 23; Targum Jonathan 13:18 (tunic to the soles, with sleeves) and 13:39 (longed to go forth against Absalom); Malbim 13:20 (three reasons answering vv. 12–13; Tamar stayed indoors) and 13:21 (angry but did not rebuke Amnon; stirred Absalom’s hatred), Sefaria English, paraphrased; Pseudo-Clement 2 Ep. Virg. 11; Jerome Ep. 22.12 (“near relationship is no safeguard”).",
+      "VERIFIED (KJV): 2 Samuel 15:8 calls Geshur “Geshur in Syria” (Aram), basis for “Aramean kingdom.” 1 Samuel 25:2–4 (Nabal’s shearing).",
       "VERIFIED (secondary): LXX 13:21 “he did not grieve the spirit of his son Amnon, because he loved him, for he was his firstborn” and 13:27 “a banquet like the banquet of the king” (Brenton); 4QSam-a supports the 13:21 plus (secondary sources; NRSVue adopts it). El pours dust of mourning on his head (KTU 1.5 VI), translations vary. Ahiram sarcophagus: four mourning women on each short side, dresses torn, hair loose; c. 1000 BC with later dates proposed.",
       "CLASH CHECK (Dec 2026): Ahiram’s sarcophagus is used in exodus-025/026/037 for its sphinx throne; here only for the mourning women. Baal cycle appears in several chapters for other scenes; El’s mourning is not used elsewhere. deuteronomy-022 uses Middle Assyrian Laws A §55 on rape, so it is not used here. m. Avot 5:16 appears in 1-samuel-018 for David and Jonathan; here it is used for Amnon. Sanhedrin 21a appears in deuteronomy-017/031 for the king’s wives; the Tamar passages are new. Jerome Letter 22.12 is also cited in 2-samuel-011 for David, a different sentence."
     ]

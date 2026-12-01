@@ -1,0 +1,200 @@
+{
+  "book": "2 Samuel",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Two days after David returns to Ziklag from his raid on the Amalekites, a man arrives from Saul’s camp with his clothes torn and earth on his head. He reports that Israel has fled and that Saul and Jonathan are dead. He says he found Saul leaning on his spear and finished him off at the king’s own request, and he hands David Saul’s crown and bracelet. David and his men tear their clothes, weep, and fast until evening. Then David asks how the man dared to destroy the LORD’s anointed and has him put to death. The chapter ends with David’s lament for Saul and Jonathan, copied from the book of Jasher.\n\nThe Amalekite’s story does not match 1 Samuel 31, where Saul falls on his own sword and his armourbearer sees that he is dead. The narrator lets both accounts stand, and David judges the man by his own words: “thy mouth hath testified against thee” (v. 16).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Samuel, completed by Gad and Nathan (1 Chronicles 29:29); many scholars see it as part of a larger history compiled in the 7th–6th century BC, drawing on a court history of David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition places it soon after the events (10th century BC); many scholars date its final form to the 7th–6th century BC, drawing on older court and prophetic sources."
+    },
+    {
+      "label": "Date of events",
+      "text": "Three days after Saul’s death on Gilboa (vv. 1–2), traditionally dated about 1010 BC."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Ziklag in the south, the town Achish of Gath gave David (1 Samuel 27:6); the battle had been fought far to the north on Mount Gilboa."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Samuel 31:3–6 and 1 Chronicles 10:3–6 have Saul fall on his own sword, with no Amalekite. Chronicles does not include the lament."
+    }
+  ],
+  "hermeneutics": "In the Ugaritic tale of Aqhat (13th century BC), the young hero is murdered and drought follows. His father Danel lays a curse on the land: for seven years may Baal fail, for eight the Rider of the Clouds, with no dew and no showers (KTU 1.19 i). Later he curses the place where his son was murdered. H. L. Ginsberg pointed out in 1938 that the same formula lies behind David’s words, “let there be no dew, neither let there be rain” upon Gilboa (v. 21). The mourner curses the ground where the hero fell. Read this way, v. 21 is grief in a traditional form, the way a bereaved father in Israel’s world spoke, more than a wish about the weather.\n\nThe narrator also names a written source: the lament “is written in the book of Jasher” (v. 18), the lost collection quoted in Joshua 10:13. The Septuagint of 1 Kings 8:53 quotes a short poem of Solomon’s from “the book of the song,” and several scholars think the Hebrew behind that phrase, *sefer hashir*, is a copyist’s variant of *sefer hayashar*. If so, Jasher was a book of songs, and the lament was sung before it was copied into Samuel. The Greek of v. 18 also lacks the word “bow.” Some take the Hebrew “the bow” as the poem’s title, drawn from Jonathan’s bow in v. 22, in a note telling Judah to learn it.",
+  "breakdown": [
+    {
+      "range": "1:1-4",
+      "label": "A messenger from Gilboa: Israel fled, Saul and Jonathan dead"
+    },
+    {
+      "range": "1:5-10",
+      "label": "The Amalekite’s story: he killed Saul and took the crown"
+    },
+    {
+      "range": "1:11-12",
+      "label": "David and his men mourn and fast"
+    },
+    {
+      "range": "1:13-16",
+      "label": "David has the Amalekite put to death"
+    },
+    {
+      "range": "1:17-18",
+      "label": "Heading: teach it to Judah, from the book of Jasher"
+    },
+    {
+      "range": "1:19-24",
+      "label": "Lament for Saul: Gilboa cursed, daughters called to weep"
+    },
+    {
+      "range": "1:25-27",
+      "label": "Lament for Jonathan: “How are the mighty fallen”"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: the lament (vv. 19–27) opens and closes with “How are the mighty fallen,” and the refrain returns once in the middle (v. 25).",
+    "frame": {
+      "open": {
+        "ref": "1:19",
+        "text": "“How are the mighty fallen!”"
+      },
+      "close": {
+        "ref": "1:27",
+        "text": "“How are the mighty fallen, and the weapons of war perished!”"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "1:20",
+        "text": "Tell it not in Gath"
+      },
+      {
+        "label": "B",
+        "ref": "1:21-22",
+        "text": "Gilboa cursed; the shield, the bow, the sword"
+      },
+      {
+        "label": "C",
+        "ref": "1:23-24",
+        "text": "Saul and Jonathan together; daughters of Israel, weep"
+      },
+      {
+        "label": "D",
+        "ref": "1:25-26",
+        "text": "The refrain again; “my brother Jonathan”"
+      }
+    ],
+    "notes": [
+      "**Fallen:** *naphal* comes 7 times in the chapter (vv. 2, 4, 10, 12, 19, 25, 27). The messenger falls before David, the people and Saul have fallen, and the lament uses the word three times as its refrain.",
+      "**Mighty:** *gibborim* comes 5 times, all in the lament (vv. 19, 21, 22, 25, 27).",
+      "**Anointed:** *mashiach* comes 3 times (vv. 14, 16, 21). David executes the man who killed “the LORD’s anointed,” then mourns a shield left “as though he had not been anointed with oil.” The Hebrew of v. 21 can refer to the shield or to Saul."
+    ]
+  },
+  "unit": {
+    "current": "lament",
+    "notes": [
+      "The Hebrew Bible makes no break between 1 Samuel 31 and this chapter; the news simply travels south to Ziklag. The outline gives the chapter a subsection of its own, ending with the lament. Chapter 2 opens a new scene with “after this” and David’s inquiry of the LORD.",
+      "**Back:** David had spared Saul twice because he was the LORD’s anointed (1 Samuel 24:6; 26:9), the reason he gives here (v. 14). **Forward:** he cites this execution when Ish-bosheth’s murderers bring him a head (4:10)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 135 (Church footnote)",
+      "date": "1844; footnote in the LDS edition of the King James Bible, 1979",
+      "text": "The Church’s footnote to v. 23 points to D&C 135:3, the announcement of the martyrdom of Joseph and Hyrum Smith at Carthage in 1844. Its closing line echoes David’s words about Saul and Jonathan: Joseph and Hyrum were not divided in life, and “in death they were not separated.” A lament for a father and son who died in one battle supplies the words for two brothers who died together.",
+      "cite": "2 Samuel 1:23 footnote a; D&C 135:3"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes on Jonathan’s love",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "At v. 26, where David says Jonathan’s love passed “the love of women,” the footnote points to two Restoration passages. In Alma 20:26 Lamoni’s father is astonished at the great love Ammon has for his son Lamoni. In D&C 88:133 the members of the School of the Prophets greet one another, pledging to be friend and brother in a covenant of love.",
+      "cite": "2 Samuel 1:26 footnote a; Alma 20:26; D&C 88:133"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes and Bible Dictionary on Jasher",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnotes to v. 18 say the verse appears to be a superscription like the heading of Psalm 60, and list it in the Topical Guide under “Scriptures, Lost.” The Bible Dictionary describes the book of Jasher as an early collection of national songs and stories of valor, put together about the time of Solomon. It adds that books called Jasher available today do not appear to be the one the Bible quotes.",
+      "cite": "2 Samuel 1:18 footnotes a–b; Bible Dictionary, “Jasher, Book of”"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus believes the Amalekite. In his retelling Saul really could not drive his own sword through, and David, seeing “most evident marks that Saul was dead,” mourns all day and then has the man killed as his own accuser. Josephus adds that David wrote laments and funeral praises for Saul and Jonathan, which had survived to Josephus’s own day.",
+      "cite": "Antiquities 7.1.1 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan",
+      "date": "c. 2nd–5th century AD",
+      "text": "The Aramaic Targum makes the bracelet on Saul’s arm (v. 10) his phylactery, so that the king died wearing the sign of the commandments. It calls the book of Jasher the book of the Torah (v. 18), says Saul and Jonathan were not set apart from their people in death (v. 23), and has Jonathan’s love surpass “the love of my two wives” (v. 26).",
+      "cite": "Targum Jonathan on 2 Samuel 1:10, 18, 23, 26 (van Staalduine-Sulman)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Avodah Zarah",
+      "date": "c. AD 500",
+      "text": "The Talmud asks what the book of the upright, Jasher, is, and where it teaches Judah the bow. Rabbi Yohanan answers Genesis, the book of the upright patriarchs: Jacob told Judah his hand would be “in the neck of thine enemies” (Genesis 49:8), and an archer draws the string back to his neck. Rabbi Elazar says Deuteronomy and Rabbi Shmuel bar Nahmani says Judges, each finding a hint of archery there. The same page reads Joshua’s book of Jasher the same way, and Rashi follows Rabbi Yohanan here.",
+      "cite": "b. Avodah Zarah 25a; Rashi on 2 Samuel 1:18"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reports a tradition from the Pesikta that the messenger was Doeg the Edomite, who had killed the priests of Nob, but says the explanation does not sit right with him. He also cites a midrash that Saul’s agony (v. 9) repaid that same slaughter: the rare word for it, *shavats*, shares its letters with the checkered tunic, *tashbets*, that priests wore (Exodus 28:4).",
+      "cite": "Rashi on 2 Samuel 1:2, 9"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi explains the shield “vilely cast away” (v. 21) from the practice of rubbing leather shields with oil so that blows would slide off, as in Isaiah’s “anoint the shield” (Isaiah 21:5). On Gilboa, he says, Saul’s shield rejected its oil and lay as if it had never been anointed. The Targum reads the same line the other way, a shield anointed as if with the holy anointing oil, and both readings play on the word that names Saul the LORD’s anointed.",
+      "cite": "Rashi on 2 Samuel 1:21; Targum Jonathan on 1:21"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi, after the Mishnah",
+      "date": "11th century; Mishnah c. AD 200",
+      "text": "On “swifter than eagles, stronger than lions” (v. 23), Rashi adds only a few words: they were swift and strong to do the will of their Creator. He is drawing on the Mishnah, where Judah ben Tema urges a person to be swift as an eagle and brave as a lion to do the will of the Father in heaven. A war poem about two soldiers becomes, in the rabbinic reading, praise for zeal in serving God.",
+      "cite": "Rashi on 2 Samuel 1:23; m. Avot 5:20"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ambrose, On the Duties of the Clergy",
+      "date": "c. AD 391",
+      "text": "Ambrose quotes the whole lament to show that sparing Saul was the lesser half of David’s goodness; he also grieved for him. He asks what mother could weep so for an only son “as he wept here for his enemy.” The mountains dried up at the prophet’s curse, he adds, so that the elements paid the penalty for witnessing the king’s death. Later in the same book he quotes v. 23 as the fruit of friendship.",
+      "cite": "On the Duties of the Clergy 3.9.61–62; 3.22.132"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 2Sam",
+      "churchofjesuschrist.org, 2 Samuel 1 chapter heading and footnotes (10a, 14a–b, 18a–b, 23a, 24a, 26a, 27a); Bible Dictionary “Jasher, Book of”",
+      "Aqhat, KTU 1.19 i (Danel’s curse: seven years Baal fails, no dew, no showers), via intertextual.bible summary citing Wyatt, Religious Texts from Ugarit (2nd ed. 2006), p. 296, and Ginsberg 1938",
+      "Septuagint 2 Kingdoms 1 and 3 Kingdoms 8:53a, Greek and Brenton (ellopos.net)",
+      "Josephus, Antiquities 7.1.1, Whiston (archive.org OCR, Antiquities vol. 1)",
+      "Targum Jonathan on 2 Samuel 1 (van Staalduine-Sulman), b. Avodah Zarah 25a, Rashi on 2 Samuel 1 (sefaria.org)",
+      "Ambrose, On the Duties of the Clergy 3.9.61–62 and 3.22.132 (NPNF II.10, newadvent.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py; Hebrew and KJV verse numbers agree in ch. 1): naphal (5307) 7x: 1:2, 4, 10, 12, 19, 25, 27; gibbor (1368) 5x: 1:19, 21, 22, 25, 27; mashiach (4899) 3x: 1:14, 16, 21 (v. 21 beli mashiach bashshemen); chalal (2491) 3x: 1:19, 22, 25 (not used in text). 1:18 lelammed bene-Yehudah qeshet; Psalm 60:1 (Hebrew heading) also has lelammed.",
+      "VERIFIED (KJV/LDS text): 2 Samuel 1:1–27; 4:10; 1 Samuel 24:6; 26:9; 27:6; 31:3–6; 1 Chronicles 10:3–6; 29:29; Joshua 10:13; Genesis 49:8; Isaiah 21:5; Exodus 28:4 (via Rashi); D&C 135:3; Alma 20:26; D&C 88:133.",
+      "VERIFIED (Church, Nov 2026): footnotes 1:10a 1 Sam 31:4, 1 Chr 10:4; 14a 2 Sam 4:10; 18a “This verse appears to be a superscription like the one appearing at the beginning of Psalm 60”; 18b TG Scriptures, Lost; 23a D&C 135:3; 26a Alma 20:26, D&C 88:133. Bible Dictionary “Jasher, Book of”: early collection of Jewish national songs and stories of deeds of valor, put together about the time of Solomon; other collections available today do not appear to be the one spoken of in the Bible. No JST change in ch. 1.",
+      "VERIFIED (online texts, Nov 2026): Josephus Ant. 7.1.1 (‘most evident marks that Saul was dead’; killed as his own accuser; laments and funeral commendations ‘which have continued to my own age’); Targum Jonathan 1:10 phylactery, 1:18 book of the Torah, 1:21 anointed as if with anointing oil, 1:23 not distinguished from their people, 1:26 love of my two wives; b. Avodah Zarah 25a (R. Yohanan: Genesis, Gen 49:8 hand at the neck = bow; R. Elazar: Deuteronomy 33:7; R. Shmuel b. Nahmani: Judges 3:2; same page on Joshua 10:13); Rashi 1:2 (Pesikta: Doeg; ‘indefensible in my heart’), 1:9 (Tanchuma: shavats/tashbets, priests of Nob), 1:18 (follows R. Yohanan), 1:21 (shields of skin smeared with oil; Isaiah 21:5), 1:23 (to do the will of their Creator); m. Avot 5:20 (Judah ben Tema: swift as an eagle, brave as a lion, to do the will of your Father in heaven); Ambrose De officiis 3.9.61–62 (quotes lament; ‘What mother could weep thus…’; mountains dried up at the prophet’s curse; elements paid the penalty) and 3.22.132 (v. 23 as the fruit of friendship).",
+      "VERIFIED (Septuagint, ellopos.net): 2 Kgdms 1:18 reads ‘to teach the sons of Juda; behold it is written in the book of the upright’ with no word for bow; 3 Kgdms 8:53a ends ‘is not this written in the book of the song?’ (en biblio tes odes). The sefer hashir / sefer hayashar link is a scholarly proposal and is presented as such.",
+      "VERIFIED (secondary): Aqhat curse by Danel, KTU 1.19 i (seven years Baal fails, eight the Rider of the Clouds; no dew, no showers), and his later curse on the place where Aqhat was murdered (lex.dk, “Aqhat-digtet”); Ginsberg (1938) on its light on 2 Samuel 1:21, per Wyatt RTU p. 296 as summarized at intertextual.bible.",
+      "CLASH CHECK (Dec 2026): deuteronomy-011 uses the same Aqhat curse for a different point (Baal as rain-giver in Deuteronomy 11:13–17); here it is used for the mourner’s curse on the place of death, a different fact. joshua-010 uses b. Avodah Zarah 25a for Joshua’s book of Jasher; this entry uses the 2 Samuel 1:18 portion (the bow). 1-samuel-010 uses TG ‘Scriptures, Lost’ for 1 Samuel 10:25; here it is the 1:18 footnote with the Bible Dictionary entry. 1-samuel-031 uses Josephus Ant. 6.14.7 and Pseudo-Philo 65 for the Amalekite at Gilboa and Radak on whether he lied; this chapter uses Ant. 7.1.1 for David’s response and the surviving laments, and does not repeat Pseudo-Philo or Radak. 1-samuel-026 uses Ambrose De officiis 3.5; this chapter uses 3.9.61–62. D&C 135:3 and Alma 20:26 are not used elsewhere."
+    ]
+  }
+}
