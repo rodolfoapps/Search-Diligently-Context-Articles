@@ -44,7 +44,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 ## Historical Context
 
 4–6 bullets. Use this exact wording unless a chapter has its own evidence:
-- Author: "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the 'Chronicler') writing in the Persian period, using Samuel, Kings, and other sources."
+- Author: "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
 - Date written: "Unknown. It ends with Cyrus's decree of 538 BC (36:22–23) and its genealogies run later still, so it is post-exilic; most scholars place it in the 4th century BC."
 - `1-chronicles-001.json` already explains that Chronicles was one book; don't repeat it.
 
