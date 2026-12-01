@@ -117,13 +117,6 @@
     },
     {
       "group": "jewish",
-      "source": "Sirach (Ecclesiasticus)",
-      "date": "c. 180 BC",
-      "text": "Ben Sira's praise of Israel's famous men addresses Solomon directly: wise in his youth, “filled with understanding” like a flood, his soul covering the whole earth. The countries, he says, marvelled at his songs, proverbs, parables and interpretations, the same works counted in v. 32. He adds that Solomon gathered gold like tin and silver like lead, and then turns to the women who brought him into subjection.",
-      "cite": "Sirach 47:14–19 (KJV Apocrypha)"
-    },
-    {
-      "group": "jewish",
       "source": "Septuagint (3 Kingdoms)",
       "date": "Greek translation, before the 1st century BC",
       "text": "The Greek gives Solomon five thousand songs (v. 32), not a thousand and five. It also moves verses: the people “as the sand” (v. 20), his dominion (v. 21), the vine and fig tree (v. 25) and the forty thousand horses (v. 26) appear in its long summary after 2:46 instead of here. Hippolytus, below, follows the Greek number.",
@@ -144,6 +137,13 @@
       "cite": "b. Sanhedrin 20b; b. Bava Metzia 86b"
     },
     {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi notices the conflict between the forty thousand stalls of v. 26 and the four thousand of 2 Chronicles 9:25, and passes on the rabbis' harmony: forty thousand stables with four thousand stalls each, or the reverse. On v. 33 he says Solomon taught what remedy each tree gives and what each animal needs. A midrash he cites asks why the leper is cleansed with both the cedar, tallest of trees, and the hyssop, lowest (Leviticus 14:4).",
+      "cite": "Rashi on 1 Kings 5:6, 13 (KJV 4:26, 33)"
+    },
+    {
       "group": "early-christian",
       "source": "Hippolytus, On the Song of Songs",
       "date": "early 3rd century AD",
@@ -160,24 +160,24 @@
   ],
   "review": {
     "sources": [
-      "KJV and LDS text via scripts/tools/showv.py; KJV Apocrypha (ebible.org/eng-kjv) for Wisdom 7 and Sirach 47",
+      "KJV and LDS text via scripts/tools/showv.py; KJV Apocrypha (ebible.org/eng-kjv) for Wisdom 7",
       "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Kgs (KJV 4:21–34 = Hebrew 5:1–14)",
       "churchofjesuschrist.org: 1 Kings 4 footnotes (3b, 7b, 20a, 21a, 26b)",
       "Ur III bala system: Sharlach, Provincial Taxation and the Ur III State (2004), as described in search summaries; Wikipedia “Bala taxation”",
       "Onomasticon of Amenope: Wikipedia (citing Gardiner, Ancient Egyptian Onomastica, 1947); A. Alt, “Die Weisheit Salomos,” Theologische Literaturzeitung 76 (1951)",
       "Josephus, Antiquities 8.2.5, trans. Whiston (penelope.uchicago.edu)",
       "Septuagint 3 Kingdoms 2, 4, 5, Brenton translation (ebible.org/eng-Brenton)",
-      "b. Bava Batra 15a; b. Sanhedrin 20b; b. Bava Metzia 86b; m. Pesachim 4:9; Rashi on 1 Kings 5:11 (sefaria.org)",
+      "b. Bava Batra 15a; b. Sanhedrin 20b; b. Bava Metzia 86b; m. Pesachim 4:9; Rashi on 1 Kings 5:6, 11, 13 (sefaria.org)",
       "Hippolytus, On the Song of Songs fr. 2 (ANF 5); Augustine, City of God 17.20 (newadvent.org)"
     ],
     "checks": [
       "VERSE OFFSET: KJV 4:21–34 = Hebrew 5:1–14 (Hebrew ch. 4 ends at 4:20). Text uses KJV numbering; Hebrew references in these checks use Hebrew numbering. Rashi's ‘5:11’ = KJV 4:31; Bava Metzia's ‘5:2–3’ = KJV 4:22–23; Sanhedrin 20b's ‘5:4’ = KJV 4:24.",
       "VERIFIED (WLC, heb.py): chol (2344) at 4:20 and 5:9 (= KJV 4:29), once each; chokhmah (2451) 6x in Heb 5:9–14 (= KJV 4:29–34); 5:12 (= KJV 4:32) ‘three thousand proverbs … his songs five and a thousand’; 5:6 (= KJV 4:26) ‘forty thousand stalls of horses’; nitsav (5324) at 4:5, 4:7. Sons-of names at 4:8, 9, 10, 11, 13 checked in KJV.",
-      "VERIFIED (KJV/LDS text): 1 Kings 4:1–34; 3:12–13; 5:1; 12:4; 11:41; 2 Kings 25:27; 2 Chronicles 9:25–26; 1:14; 1 Kings 10:26; Genesis 22:17; 1 Nephi 12:1–3; Sirach 47:18 (KJV Apocrypha); D&C 127:6; 128:2; Proverbs 25:1.",
+      "VERIFIED (KJV/LDS text): 1 Kings 4:1–34; 3:12–13; 5:1; 12:4; 11:41; 2 Kings 25:27; 2 Chronicles 9:25–26; 1:14; 1 Kings 10:26; Genesis 22:17; 1 Nephi 12:1–3;  D&C 127:6; 128:2; Proverbs 25:1; Leviticus 14:4.",
       "VERIFIED (Church position, Dec 2026): footnotes 3b D&C 127:6; 128:2; 7b 1 Kgs 12:4; 20a Gen 22:17 (17–18); 1 Ne 12:1; 21a 2 Chr 9:26; 26b Deut 17:16; 2 Chr 9:25. No JST change in this chapter.",
-      "VERIFIED (online texts, Dec 2026): Josephus Ant. 8.2.5 (books of odes and songs 1,005, parables 3,000; plants and animals ‘like a philosopher’; skill that expels demons; Eleazar before Vespasian, ring with a root, nostrils, basin of water); Wisdom 7:17–21; Sirach 47:14–17, 19; LXX (Brenton) 3 Kgdms 5:12 ‘his songs were five thousand’; 2:46 addition contains the sand (v. 20), dominion (v. 21), vine and fig tree (v. 25), 40,000 mares (v. 26), and LXX ch. 4 ends at v. 19; b. Bava Batra 15a (Rav: Ethan the Ezrahite = Abraham; Heman = Moses); Rashi on 5:11 (Pesikta: Ethan Abraham, Heman Moses, Calcol Joseph, Darda generation of the wilderness, Mahol forgiven for the calf; plain sense sons of Zerah); b. Sanhedrin 20b (Resh Lakish; Tiphsah to Gaza; Rav and Shmuel); b. Bava Metzia 86b (Solomon's provision vs Abraham's three calves; Abraham's proportionately greater); Hippolytus On the Song fr. 2 (3,000 parables, 5,000 songs; only Proverbs, Wisdom, Ecclesiastes, Song extant; Hezekiah's friends selected; Hezekiah did away with books on plants, animals, cures); m. Pesachim 4:9 (Hezekiah suppressed the Book of Cures); Augustine City of God 17.20.",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 8.2.5 (books of odes and songs 1,005, parables 3,000; plants and animals ‘like a philosopher’; skill that expels demons; Eleazar before Vespasian, ring with a root, nostrils, basin of water); Wisdom 7:17–21; LXX (Brenton) 3 Kgdms 5:12 ‘his songs were five thousand’; 2:46 addition contains the sand (v. 20), dominion (v. 21), vine and fig tree (v. 25), 40,000 mares (v. 26), and LXX ch. 4 ends at v. 19; b. Bava Batra 15a (Rav: Ethan the Ezrahite = Abraham; Heman = Moses); Rashi on 5:11 (Pesikta: Ethan Abraham, Heman Moses, Calcol Joseph, Darda generation of the wilderness, Mahol forgiven for the calf; plain sense sons of Zerah); b. Sanhedrin 20b (Resh Lakish; Tiphsah to Gaza; Rav and Shmuel); b. Bava Metzia 86b (Solomon's provision vs Abraham's three calves; Abraham's proportionately greater); Hippolytus On the Song fr. 2 (3,000 parables, 5,000 songs; only Proverbs, Wisdom, Ecclesiastes, Song extant; Hezekiah's friends selected; Hezekiah did away with books on plants, animals, cures); m. Pesachim 4:9 (Hezekiah suppressed the Book of Cures); Augustine City of God 17.20; Rashi on 5:6 (40,000 vs 2 Chr 9:25's 4,000; stables and partitions; Sanhedrin 21b) and 5:13 (remedies of trees, needs of animals; midrash on cedar and hyssop for the leper).",
       "VERIFIED (secondary): bala = ‘rotation,’ provinces' payments rotating month by month through the year to central depots incl. Puzrish-Dagan (Sharlach 2004, Sallaberger). Onomasticon of Amenope: late 20th Dynasty; c. 610 entries; Gardiner's categories; opening ‘teaching … for learning all things that exist.’ REVIEWER NOTE: Alt's 1951 article is cited from standard knowledge (the TLZ volume was located but the article not read); Mesopotamian lexical lists of trees, animals, birds and fish (e.g. Urra = hubullu) are standard background, not checked this session.",
-      "CLASH CHECK (Dec 2026): the bala system and the Onomasticon of Amenope are unused elsewhere (‘Onomasticon’ hits in joshua etc. are Eusebius'; ‘Amenemope’ hits in deuteronomy are the Instruction of Amenemope). b. Sanhedrin 20b is used in 1-samuel-008 and deuteronomy-025 for other portions of the page; b. Bava Metzia 86b in genesis-018 for Abraham's calves, so this entry uses Solomon's side of the comparison; Bava Batra 15a's authorship passage is used across books, but its Ethan/Heman identification is new. City of God 17.20 is also cited in 1-kings-001 for a different sentence (Solomon reigning in his father's lifetime). The Megiddo stables and horses from Egypt are left for 1 Kings 9–10. No 2 Samuel chapter files exist yet."
+      "CLASH CHECK (Dec 2026): the bala system and the Onomasticon of Amenope are unused elsewhere (‘Onomasticon’ hits in joshua etc. are Eusebius'; ‘Amenemope’ hits in deuteronomy are the Instruction of Amenemope). b. Sanhedrin 20b is used in 1-samuel-008 and deuteronomy-025 for other portions of the page; b. Bava Metzia 86b in genesis-018 for Abraham's calves, so this entry uses Solomon's side of the comparison; Bava Batra 15a's authorship passage is used across books, but its Ethan/Heman identification is new. City of God 17.20 is also cited in 1-kings-001 for a different sentence (Solomon reigning in his father's lifetime). The Megiddo stables and horses from Egypt are left for 1 Kings 9–10. No 2 Samuel chapter files exist yet. Late check: 1-kings-010 uses Sirach 47:14–18 for the same songs-and-proverbs praise, so Sirach was dropped here; 1-kings-011 uses City of God 17.20 for ‘good beginnings, bad end,’ while this entry uses the different sentences on which of Solomon's books survive. deuteronomy-017 cites b. Sanhedrin 21b on Solomon's horses for the king's law; the Rashi entry here uses only Rashi's harmonization of 40,000 and 4,000."
     ]
   }
 }

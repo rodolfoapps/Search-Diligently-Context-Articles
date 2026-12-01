@@ -1,0 +1,187 @@
+{
+  "book": "2 Samuel",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "The war between the houses of Saul and David drags on, and David grows stronger. Six sons are born to him at Hebron by six wives. Ish-bosheth accuses Abner of going in to Saul’s concubine Rizpah, and Abner, furious, swears to hand the kingdom to David. David makes one condition: the return of his wife Michal, who is taken from her husband Phaltiel as he follows her, weeping. Abner wins over Israel’s elders and Benjamin, feasts with David at Hebron, and leaves in peace. Joab, back from a raid, calls him back and stabs him in the gate to avenge Asahel. David curses Joab’s house, walks behind the bier, laments, and fasts until sunset.\n\nThree times in vv. 21–23 Abner goes “in peace,” and the narrator later insists that all Israel knew the killing “was not of the king” (v. 37). The chapter works hard to clear David of a death that opened his way to the throne.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud assigns the books of Samuel to Samuel, completed by Gad and Nathan (1 Chronicles 29:29); many scholars see it as part of a larger history compiled in the 7th–6th century BC from older sources, including a court history of David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition places it soon after the events (10th century BC); many scholars date its final form to the 7th–6th century BC, drawing on older court and prophetic sources."
+    },
+    {
+      "label": "Date of events",
+      "text": "During David’s seven and a half years at Hebron, traditionally about 1010–1003 BC."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Hebron, where Abner is killed in the gate; Mahanaim across the Jordan; Bahurim in Benjamin, where Phaltiel turns back; the well of Sirah near Hebron."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Chronicles 3:1–4 lists the six sons born at Hebron but names Abigail’s son Daniel where v. 3 has Chileab. Chronicles does not tell Abner’s story."
+    }
+  ],
+  "hermeneutics": "A dead king’s wives and concubines went with his throne, and taking them was a claim to it. Herodotus (5th century BC) reports that the Magian who seized the Persian throne after Cambyses’ death kept Cambyses’ wives as his own, and that Darius, once he was king, married two daughters of Cyrus and a granddaughter. Israel knew the same rule. Absalom goes in to his father’s concubines “in the sight of all Israel” (16:22), and Solomon hears Adonijah’s request for Abishag as a request for “the kingdom also” (1 Kings 2:22). Ish-bosheth’s question about Rizpah (v. 7) is therefore a charge of plotting for the throne, and Abner answers it as one.\n\nThe Laws of Hammurabi (18th century BC) take up a case like Michal’s. If a man is captured in war and his wife, with nothing to live on, goes to another man’s house and bears children, she returns to her first husband when he comes home, and the children stay with their father (§135). A man who runs away from his city and abandons it loses that right (§136). David had fled from Saul, but under threat of death, and Saul had given Michal to Phaltiel (1 Samuel 25:44). David bases his claim on the bride-price he paid, “an hundred foreskins of the Philistines” (v. 14). Deuteronomy 24:1–4 forbids taking back a wife who has married another after a divorce, but David had never divorced her. Phaltiel weeping behind her as far as Bahurim (v. 16) shows what such a claim cost the second husband.",
+  "breakdown": [
+    {
+      "range": "3:1-5",
+      "label": "Long war; six sons born to David at Hebron"
+    },
+    {
+      "range": "3:6-11",
+      "label": "Ish-bosheth accuses Abner over Rizpah; Abner turns"
+    },
+    {
+      "range": "3:12-16",
+      "label": "Abner’s offer; Michal taken from Phaltiel"
+    },
+    {
+      "range": "3:17-21",
+      "label": "Abner wins the elders and Benjamin; feast at Hebron"
+    },
+    {
+      "range": "3:22-27",
+      "label": "Joab returns and kills Abner in the gate"
+    },
+    {
+      "range": "3:28-30",
+      "label": "David declares himself guiltless and curses Joab’s house"
+    },
+    {
+      "range": "3:31-39",
+      "label": "Abner mourned and buried; David’s lament and fast"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from Abner’s quarrel to his burial, with key words that keep David’s innocence in view.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "3:1-5",
+        "text": "The war and David’s house"
+      },
+      {
+        "label": "2",
+        "ref": "3:6-21",
+        "text": "Abner changes sides"
+      },
+      {
+        "label": "3",
+        "ref": "3:22-30",
+        "text": "Joab kills Abner"
+      },
+      {
+        "label": "4",
+        "ref": "3:31-39",
+        "text": "David mourns Abner"
+      }
+    ],
+    "notes": [
+      "**In peace:** *shalom* comes 3 times, all in vv. 21–23, each time of Abner leaving David. Joab’s messengers bring him back at once (v. 26).",
+      "**House:** *bayit* comes 11 times (vv. 1 three times, 6 three times, 8, 10, 19, 29 twice). The chapter is about two houses, Saul’s and David’s, and it ends with a curse on a third, Joab’s.",
+      "**Two names:** Abner and David are each named 28 times. The chapter is as much Abner’s as David’s."
+    ]
+  },
+  "unit": {
+    "current": "civil-war",
+    "notes": [
+      "Chapter 3 is the middle of the outline’s war with Saul’s house (2:1–4:12). Verse 1 sums up the war, and the list of sons born at Hebron (vv. 2–5) is matched by the sons born in Jerusalem (5:13–16), which frame the Hebron years.",
+      "**Forward:** David leaves Joab to the LORD (v. 39), but on his deathbed he names Abner’s murder to Solomon (1 Kings 2:5–6), and Solomon has Joab killed (2:31–34). Michal’s return sets up her quarrel with David over the ark (6:16–23)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes and Bible Dictionary",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnotes follow the murder to its end. At v. 27 they point to 1 Kings 2:5 and 2:32, where David and then Solomon name Joab’s killing of Abner, and at v. 29 to Solomon’s sentence that the blood return on Joab’s head (1 Kings 2:32–33). The Bible Dictionary says Joab was generally faithful to his master and was put to death by Solomon for backing Adonijah.",
+      "cite": "2 Samuel 3:27 footnote a; 3:29 footnote a; Bible Dictionary, “Joab”"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus doubts Joab’s stated motive. Joab claimed to be avenging Asahel, but the truth, Josephus says, was fear that so able a man as Abner would take his command and his rank. He stops the story to reflect on how far men will go to gain power, and further still to keep it. He also says the messengers overtook Abner twenty furlongs from Hebron, at the place the text calls the well of Sirah.",
+      "cite": "Antiquities 7.1.5 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus describes David’s mourning in full: sackcloth for the people, David behind the bier with the elders, funeral elegies at the grave, and an oath to eat nothing before sunset. Then he says plainly that David “principally intended to gain a good reputation,” and that it worked: no one suspected him of the murder. He keeps both David’s grief and his politics in view, and lets readers judge which weighed more.",
+      "cite": "Antiquities 7.1.6 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah",
+      "date": "c. 5th century AD",
+      "text": "The midrash asks why Abner was killed. Besides the answer drawn from ch. 2, Resh Lakish says Abner put his own name before David’s in his letter, which the midrash reads into v. 12, “Whose is the land?” The Rabbis say Saul could have made peace with David when David showed him the corner of his robe (1 Samuel 24:11), and Abner blocked it by saying the robe had caught on a thorn.",
+      "cite": "Leviticus Rabbah 26:2; Rashi on 2 Samuel 3:12"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 500",
+      "text": "Rabbi Abba bar Kahana hears the same complaint in the place name Bor-sirah (v. 26), “well and thorn”: Abner dismissed the cut robe as torn by a thorn and the water jug taken from Saul’s head as taken by his own men (1 Samuel 24; 26). Rabbi Yohanan says Joab took Abner “in the gate” because courts sat in the gate, and tried him there for Asahel’s blood before he struck.",
+      "cite": "b. Sanhedrin 49a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 500",
+      "text": "The Talmud says David’s curse on Joab’s house (v. 29) came true in David’s own line. When Solomon ordered Joab killed, Joab warned that the curses would pass to Solomon’s descendants, and Rav lists them: a discharge in Rehoboam, leprosy in Uzziah, a staff for Asa’s diseased feet, the sword for Josiah, and hunger for Jeconiah.",
+      "cite": "b. Sanhedrin 48b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud and Mishnah, Sanhedrin",
+      "date": "c. AD 200–500",
+      "text": "The Mishnah debates whether a king may follow a bier. Rabbi Yehuda says yes, because David followed Abner’s (v. 31); the Sages answer that David did it only to appease the people. The Gemara notes that the written text of v. 35 can be read “to destroy David,” though it is read “to comfort David”: the people first came suspecting him, and comforted him once they saw his grief.",
+      "cite": "m. Sanhedrin 2:3; b. Sanhedrin 20a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 500",
+      "text": "Rabbi Yohanan explains Paltiel’s longer name (v. 15) as “God rescued”: he knew Michal was still David’s wife, so he set a sword in the bed between them and never touched her. He wept as he followed her (v. 16), the Talmud says, for the commandment he could no longer keep, and the name Bahurim, “young men,” shows that both stayed as chaste as the unmarried.",
+      "cite": "b. Sanhedrin 19b–20a; Rashi on 2 Samuel 3:16"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tanhuma",
+      "date": "c. 5th–9th century AD",
+      "text": "The midrash ties v. 3 to the law of the captive woman in Deuteronomy 21. It says David desired Maacah, daughter of Talmai king of Geshur, while he was at war, and that Absalom, born of that union, later rose against him and lay with his wives before all Israel; myriads died in that revolt, and Ahithophel and Sheba son of Bichri died in its wake. The list of Hebron sons is read as the beginning of the trouble that fills chs. 13–18.",
+      "cite": "Midrash Tanhuma (Buber), Ki Tetze 1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ambrose, On the Duties of the Clergy",
+      "date": "c. AD 391",
+      "text": "Ambrose holds David up as a ruler who won love by justice even toward enemies. David admired Abner, the bravest champion of the other side, honored him with a banquet when he sued for peace, and when Abner was killed by treachery “mourned and wept for him.” Ambrose adds that David passed the duty of vengeance to his son, wanting the death of an innocent man not to go unavenged.",
+      "cite": "On the Duties of the Clergy 2.7.33"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text via scripts/tools/showv.py; Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py --book 2Sam",
+      "churchofjesuschrist.org, 2 Samuel 3 footnotes; Bible Dictionary “Joab,” “Abner”",
+      "Herodotus 3.68, 3.88, trans. G. C. Macaulay (1890), en.wikisource.org",
+      "Laws of Hammurabi §§135–136, trans. L. W. King (avalon.law.yale.edu)",
+      "Josephus, Antiquities 7.1.5–6, Whiston (archive.org OCR)",
+      "Leviticus Rabbah 26:2; b. Sanhedrin 19b, 20a, 48b, 49a; Midrash Tanhuma Buber, Ki Tetze 1; Rashi on 2 Samuel 3 (sefaria.org)",
+      "Ambrose, On the Duties of the Clergy 2.7.33 (NPNF II.10, newadvent.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py; Hebrew and KJV verse numbers agree in ch. 3): shalom (7965) 3x: 3:21, 22, 23; bayit (1004) 11x: 3:1 three times, 3:6 three times, 3:8, 10, 19, 29 twice; Abner (74) 28x and David (1732) 28x in ch. 3; berit (1285) 3x: 3:12, 13, 21 (not used). 3:35: the tool shows the qere lehavrot (‘to cause to eat/comfort’); the Talmud’s ketiv reading lehakhrot is cited from b. Sanhedrin 20a. 3:8 ha-rosh kelev.",
+      "VERIFIED (KJV/LDS text): 2 Samuel 3:1–39; 6:16–23; 16:21–22; 1 Samuel 18:27; 24:11; 25:44; 1 Kings 2:5–6, 22, 31–34; 1 Chronicles 3:1–4; Deuteronomy 24:1–4.",
+      "VERIFIED (Church, Nov 2026): footnotes 3:27a 1 Kgs 2:5, 32; 27b 2 Sam 2:23; 29a 1 Kgs 2:33 (32–33); 39a TG Reward; 12a ‘OR covenant’. Bible Dictionary ‘Joab’: generally faithful to his master; for favoring Adonijah put to death by Solomon. No JST change; no Restoration scripture is footnoted, so the group is limited to footnotes and the Bible Dictionary.",
+      "VERIFIED (online texts, Nov 2026): Herodotus 3.68 (the Magian keeping Phaidyme ‘as his wife’, ‘as with all the rest also of the wives of Cambyses’) and 3.88 (Darius married Atossa and Artystone, daughters of Cyrus, and Parmys, daughter of Smerdis son of Cyrus); LH §135 (captured, no sustenance, wife goes to another house and bears children; she returns, children follow their father), §136 (runaway loses wife); Josephus Ant. 7.1.5 (Bisera in the OCR, Besira at penelope.uchicago.edu, twenty furlongs; true motive fear of losing command; reflection on power) and 7.1.6 (bier, elegies, oath till sunset; ‘David principally intended to gain a good reputation’); Leviticus Rabbah 26:2 (Resh Lakish: name before David’s, 3:12; the Rabbis: robe ‘severed on a thorn’); b. Sanhedrin 49a (Bor Sirah = well and thorn; jug and spear; judged ‘in the gate’ as a Sanhedrin); 48b (curses fulfilled: Rehoboam zav, Uzziah leper, Asa staff/gout, Josiah sword, Jeconiah bread); m. Sanhedrin 2:3 and b. Sanhedrin 20a (R. Yehuda; to appease the people; Rava on lehakhrot/lehavrot); 19b–20a (Palti/Paltiel, sword in the bed, wept for the mitzvah, Bahurim); Tanhuma Buber Ki Tetze 1 (Maacah, Absalom, Deut 21); Ambrose De officiis 2.7.33.",
+      "CLASH CHECK (Dec 2026): 1-samuel-024 uses the Lachish letters’ self-abasing ‘dog’, so Abner’s ‘dog’s head’ (v. 8) is not given an ancient parallel here. deuteronomy-024 uses Hammurabi §§137–141 and MAL A §37 for divorce; this chapter uses §§135–136 on the returning captive, a different law. numbers-012 uses Esarhaddon’s treaty curses of leprosy; not used for v. 29. Leviticus Rabbah 26:2 is split with 2-samuel-002 (different reasons); b. Sanhedrin 49a is used in 2-samuel-002 for the Solomon–Joab trial (pursuer, fifth rib) and here for Bor-sirah and the gate. 1-samuel-020 uses Ambrose De officiis 2.7.36; this chapter uses 2.7.33. Herodotus is not used elsewhere for royal wives."
+    ]
+  }
+}
