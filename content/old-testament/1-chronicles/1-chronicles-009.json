@@ -114,7 +114,7 @@
       "group": "restoration",
       "source": "Doctrine and Covenants 85",
       "date": "1832",
-      "text": "A thematic link, made explicit in the revelation itself. Writing about members in Zion who had not received their inheritances lawfully, Joseph Smith says their genealogy is not to be kept, and their names “shall not be found” in the book of the law of God. It shall be done to them, he writes, as to the priests' sons “recorded in the second chapter and sixty-first and second verses of Ezra,” who sought their register among those reckoned by genealogy and were put from the priesthood. Chronicles opens this chapter with the same register (v. 1).",
+      "text": "A thematic link, made explicit in the revelation itself. Writing about members in Zion who had not received their inheritances lawfully, Joseph Smith says their genealogy is not to be kept, and their names will not be found written in the book of the law of God. It shall be done to them, he writes, as to the priests' sons “recorded in the second chapter and sixty-first and second verses of Ezra,” who sought their register among those reckoned by genealogy and were put from the priesthood. Chronicles opens this chapter with the same register (v. 1).",
       "cite": "D&C 85:3–5, 11–12; Ezra 2:61–62"
     },
     {
@@ -140,10 +140,10 @@
     },
     {
       "group": "jewish",
-      "source": "Babylonian Talmud, Taanit",
-      "date": "c. AD 500",
-      "text": "Verse 22 says David and “Samuel the seer” set the gatekeepers in office, though Samuel died before David reigned. A baraita cites the verse: Moses set up eight priestly courses, and David and Samuel raised them to twenty-four. Rav says Samuel made them sixteen and David twenty-four, and the Talmud reconciles the two: the courses grew in stages under both men. The same passage explains how lay Israelites kept parallel watches so that the people stood beside their own offerings.",
-      "cite": "b. Taanit 27a"
+      "source": "Midrash Tanhuma",
+      "date": "c. AD 500–800",
+      "text": "Asks how many strings the Levites' harp had, and Rabbi Judah answers seven, reading Psalm 16:11's “fulness” (*sova'*) as “seven” (*sheva'*); in the days of the Messiah it will have eight and in the world to come ten (Psalm 144:9). The players, the midrash says, were appointed by Samuel and David, quoting v. 22, and the same two set up the divisions of the singers. A verse about gatekeepers becomes the charter for the temple's whole Levitical staff, its music included.",
+      "cite": "Tanhuma, Beha'alotcha 7 (Townsend); Psalms 16:11; 144:9"
     },
     {
       "group": "jewish",
@@ -165,6 +165,13 @@
       "date": "11th–13th century",
       "text": "On v. 33 the singers are said to be “free” while they stay in the chambers. Rashi explains that they were exempt from every other task except singing, and Radak that they were free of other duties because they were at their music day and night. The Targum places them in a temple chamber and keeps the day-and-night service. On v. 25 Rashi reads the village Levites' coming “after seven days” as each watch serving its week.",
       "cite": "Rashi on 1 Chronicles 9:25, 33; Radak and Targum on 9:33"
+    },
+    {
+      "group": "early-christian",
+      "source": "Julius Africanus, in Eusebius",
+      "date": "early 3rd century AD",
+      "text": "Africanus, explaining Jesus' two genealogies, says the Hebrew families had been registered in the public archives, as this chapter's opening verse assumes. Herod, ashamed of his own descent, “burned all the genealogical records,” and only a few careful families kept private copies, among them the Lord's relatives from the villages of Nazareth and Cochaba. They rebuilt their lines from memory and from a “book of daily records,” a phrase that matches the Hebrew name of Chronicles, “the words of the days,” though he may mean family registers.",
+      "cite": "Eusebius, Church History 1.7.13–14"
     }
   ],
   "review": {
@@ -172,17 +179,19 @@
       "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Chr; KJV/LDS text via scripts/tools/showv.py",
       "churchofjesuschrist.org chapter footnotes, 1 Chronicles 9",
       "Wikipedia, “Yehud Medinata” (Jerusalem c. 2–2.5 ha in the City of David; population estimates from a few hundred to 1,500–3,000; province around 30,000); Wikipedia, “Udjahorresnet” (Persian squatters driven out of Neith's temple; statue Year 3 of Darius I, c. 519 BC, Vatican)",
-      "sefaria.org: Radak on 1 Chr 9:1–2, 9:33 (Berger); Rashi on 1 Chr 9:20, 25, 33 (Rosenberg); Targum of Chronicles 9:33; b. Taanit 27a; Leviticus Rabbah 37:4; Mishneh Torah, Kelei HaMikdash 3:2, 3:9 (Touger); Josephus, Against Apion 1.7 (Whiston)"
+      "sefaria.org: Radak on 1 Chr 9:1–2, 9:33 (Berger); Rashi on 1 Chr 9:20, 25, 33 (Rosenberg); Targum of Chronicles 9:33; b. Taanit 27a; Leviticus Rabbah 37:4; Mishneh Torah, Kelei HaMikdash 3:2, 3:9 (Touger); Josephus, Against Apion 1.7 (Whiston); Tanhuma Beha'alotcha 7 (Townsend 1989)",
+      "Eusebius, Church History 1.7 (newadvent.org, NPNF), quoting Julius Africanus, Letter to Aristides"
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): sho'er (7778) 6x in 9:1–34 (vv. 17, 18, 21, 22, 24, 26); Yerushalayim (3389) in 9:1–34 only at vv. 3 and 34 (the inclusio); yashab (3427) at vv. 2, 3, 16, 34, 35, 38. Hebrew and KJV verse numbers agree in ch. 9.",
       "VERIFIED (KJV text, figures): 1 Chr 9:6 690; 9:9 956; 9:13 1,760; 9:22 212. Nehemiah 11:6 468; 11:8 928; priests 11:12–14 822 + 242 + 128 = 1,192; Levites 11:18 284; porters 11:19 172. Nehemiah 11:4 names only Judah and Benjamin.",
-      "VERIFIED (KJV/LDS text): 1 Chronicles 9:1–44; 8:29–38; 1:1; 26:1–19; Ezra 1:1–4; 2:61–62; 7:24; Nehemiah 7:4; 11:1–19; 13:4–9; Judges 11:30–39; 2 Chronicles 30:18; 1 Nephi 5:12–16; D&C 85:3–5, 11–12.",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 9:1–44; 8:29–38; 1:1; 26:1–19; Ezra 1:1–4; 2:61–62; 7:24; Nehemiah 7:4; 11:1–19; 13:4–9; Judges 11:30–39; 2 Chronicles 30:18; 1 Nephi 5:12–16; D&C 85:3–5, 11–12; Psalms 16:11; 144:9.",
       "VERIFIED (churchofjesuschrist.org footnotes): 9:1a TG Genealogy and Temple Work; 9:1b 1 Nephi 5:12 (11–14); 9:2a Ezra 2:43; 7:24; 8:20; 9:3a Alma 10:3 (not used: joshua-017 already makes the Manasseh-in-Jerusalem point with it); 9:22a TG Seer.",
-      "VERIFIED (sefaria.org, paraphrased): Radak 9:1 (book of the kings of Israel not in our possession, like Jashar and the Wars of the LORD); Radak 9:2 (minority of Ephraim, Manasseh, Issachar, Zebulun with Judah's kings, exiled and returned; 2 Chr 30:18); Rashi 9:20 (prophesied in time past; Shekhinah left him for not annulling Jephthah's vow); Leviticus Rabbah 37:4 (Jephthah: “shall I go to Pinhas?”; Pinhas: “shall I go to this ignoramus?”; divine spirit left Pinhas, citing 1 Chr 9:20); b. Taanit 27a (baraita: Moses eight, David and Samuel twenty-four, citing 1 Chr 9:22; Rav: Samuel sixteen, David twenty-four; reconciled; ma'amadot of Israelites); Mishneh Torah Kelei HaMikdash 3:2 (Levites guard; gatekeepers open gates and close doors; singers daily) and 3:9 (Samuel the seer and David divided the Levites into 24 watches; each week a different watch); Rashi 9:25 (seven to seven, each watch its week), 9:33 (exempt from all work except song); Radak 9:33 (free of other duties, day and night); Targum 9:33 (singers in the chamber, exempt, day and night). Against Apion 1.7 (Whiston: wife's genealogy “from the ancient tables”; Egypt and Babylon send names to Jerusalem; after Antiochus, Pompey, Varus and recent wars new tables from old records).",
+      "VERIFIED (sefaria.org, paraphrased): Radak 9:1 (book of the kings of Israel not in our possession, like Jashar and the Wars of the LORD); Radak 9:2 (minority of Ephraim, Manasseh, Issachar, Zebulun with Judah's kings, exiled and returned; 2 Chr 30:18); Rashi 9:20 (prophesied in time past; Shekhinah left him for not annulling Jephthah's vow); Leviticus Rabbah 37:4 (Jephthah: “shall I go to Pinhas?”; Pinhas: “shall I go to this ignoramus?”; divine spirit left Pinhas, citing 1 Chr 9:20); Mishneh Torah Kelei HaMikdash 3:2 (Levites guard; gatekeepers open gates and close doors; singers daily) and 3:9 (Samuel the seer and David divided the Levites into 24 watches; each week a different watch); Rashi 9:25 (seven to seven, each watch its week), 9:33 (exempt from all work except song); Radak 9:33 (free of other duties, day and night); Targum 9:33 (singers in the chamber, exempt, day and night). Against Apion 1.7 (Whiston: wife's genealogy “from the ancient tables”; Egypt and Babylon send names to Jerusalem; after Antiochus, Pompey, Varus and recent wars new tables from old records). Tanhuma Beha'alotcha 7 (Townsend: R. Judah seven strings, Ps 16:11 sova'/sheva'; eight in messianic days, Ps 6:1; ten in the future, Ps 144:9; Samuel and David ordained them, 1 Chr 9:22; divisions for singing).",
       "VERIFIED (secondary): Persian-period Jerusalem 2–2.5 ha; population few hundred to 1,500–3,000; Yehud c. 30,000 (Wikipedia, “Yehud Medinata,” summarizing Lipschits, Finkelstein and others); Udjahorresnet persuaded Cambyses to drive out Persians squatting in Neith's temple at Sais; statue c. 519 BC, Vatican (Wikipedia). REVIEWER NOTE: the Hermeneutics says “the people who had settled in the temple” without naming them Persians; check against Lichtheim, Ancient Egyptian Literature 3:36–41.",
+      "VERIFIED (newadvent.org, NPNF): Eusebius HE 1.7.13 (genealogies in the archives; Herod “burned all the genealogical records”), 1.7.14 (a few kept private records; Desposyni; Nazara and Cochaba; “from memory and from the book of daily records”). The link to the Hebrew title divre hayyamim is our observation, phrased with “though he may mean.”",
       "NOTE: Pesachim 62b's Azel-to-Azel saying (8:38 and 9:44) is used in 1-chronicles-008, so it is not repeated here.",
-      "CLASH CHECK (Dec 2026): 1-chronicles-026 uses Babylonian temple prebends for doorkeepers and m. Middot 1:1–2 (Levite night watches); both were dropped from this chapter. 1-chronicles-002 uses the Yehud/Idumea border; this chapter uses Jerusalem's size and population, a different fact. leviticus-027 uses Leviticus Rabbah 37:4 for Jephthah's vow and Phinehas; here it is cited only for its use of v. 20. joshua-018 uses D&C 85 for inheritances by lot; this chapter uses its explicit citation of Ezra 2:61–62. 1 Nephi 5:14 is used in Genesis chapters for Joseph's preservation; here the point is a genealogy carried out before the exile. b. Taanit 27a may also suit a future 1-chronicles-024 (priestly courses); if so, that chapter should use a different part of the page or a different source."
+      "CLASH CHECK (Dec 2026): 1-chronicles-026 uses Babylonian temple prebends for doorkeepers and m. Middot 1:1–2 (Levite night watches); both were dropped from this chapter. 1-chronicles-002 uses the Yehud/Idumea border; this chapter uses Jerusalem's size and population, a different fact. leviticus-027 uses Leviticus Rabbah 37:4 for Jephthah's vow and Phinehas; here it is cited only for its use of v. 20. joshua-018 uses D&C 85 for inheritances by lot; this chapter uses its explicit citation of Ezra 2:61–62. 1 Nephi 5:14 is used in Genesis chapters for Joseph's preservation; here the point is a genealogy carried out before the exile. LATE CLASH (Dec 2026): 1-chronicles-024 uses b. Taanit 27a with 9:22 for David and Samuel's courses, so the Taanit entry was dropped here; the Tanhuma entry uses 9:22 for a different point (the harp and the singers), and Maimonides is cited for gatekeeping law. numbers-036 uses Eusebius HE 1.7.17 (Mary's tribe); this chapter uses 1.7.13–14 (Herod burning the registers), a different passage."
     ]
   }
 }
