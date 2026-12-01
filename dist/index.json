@@ -165,10 +165,12 @@
           "slug": "2-chronicles",
           "unit": "chapter",
           "chapters": 36,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/2-chronicles.json",
+          "chaptersWithContent": 36,
+          "complete": true,
+          "status": {
+            "draft": 36
+          }
         },
         {
           "name": "Ezra",
