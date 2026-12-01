@@ -142,11 +142,11 @@
       "cite": "D&C 97:15–17; 124:45–48"
     },
     {
-      "group": "restoration",
-      "source": "1 Nephi 19",
-      "date": "Book of Mormon, published 1830",
-      "text": "The Church’s footnote on “byword” (v. 7) points to Nephi’s quotation of the prophet Zenos from the brass plates. Because those at Jerusalem turn their hearts aside and despise the Holy One of Israel, Zenos says, they will wander and “become a hiss and a byword,” the two words of vv. 7–8. Nephi applies the warning to the Jews after the crucifixion, so the threat spoken over Solomon’s temple reaches forward to the people of Jesus’ day.",
-      "cite": "1 Kings 9:7 footnote c; 1 Nephi 19:12–14"
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus makes the second appearance a dream in Solomon’s sleep. He narrows the promise of v. 5 to the tribe of Judah, whose kings would reign for ever if Solomon kept his father’s counsel, and he spells out the threat: God would deliver the temple “to be burnt and spoiled by their enemies” and overthrow the city. Writing some twenty years after Rome burned the second temple, he lets the warning name the fire outright.",
+      "cite": "Antiquities 8.4.6 (Whiston)"
     },
     {
       "group": "jewish",
@@ -214,17 +214,17 @@
       "Encyclopaedia Judaica, “Corvée” (encyclopedia.com): mas from Canaanite massu, attested at Alalakh and El-Amarna",
       "Tell Qasile ostraca (Israel Museum): Maisler (Mazar), JNES 10 (1951); Wikipedia “Tel Qasile ostraca”",
       "Thiele, The Mysterious Numbers of the Hebrew Kings (1983) for regnal dates",
-      "Josephus, Antiquities 8.5.3; 8.6.1, 4 (Whiston, penelope.uchicago.edu); b. Shabbat 54a, Rashi on 1 Kings 9:13, Radak on 2 Chronicles 8:2 (sefaria.org); Eusebius, Praeparatio Evangelica 9.30–34 (Gifford 1903, tertullian.org); Augustine, City of God 17.8 and Sulpicius Severus, Sacred History 1.40 (newadvent.org)"
+      "Josephus, Antiquities 8.4.6; 8.5.3; 8.6.1, 4 (Whiston, penelope.uchicago.edu); b. Shabbat 54a, Rashi on 1 Kings 9:13, Radak on 2 Chronicles 8:2 (sefaria.org); Eusebius, Praeparatio Evangelica 9.30–34 (Gifford 1903, tertullian.org); Augustine, City of God 17.8 and Sulpicius Severus, Sacred History 1.40 (newadvent.org)"
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): banah (1129) 9x in ch. 9 (vv. 1, 3, 10, 15, 17, 19, 24 twice, 25); bayit (1004) 13x; olam (5769) 2x (vv. 3, 5); v. 4 singular (ve-attah, telekh), v. 6 plural (teshuvun attem u-veneikhem); v. 13 ’achi “my brother.” Hebrew and KJV verse numbers agree in ch. 9.",
-      "VERIFIED (KJV/LDS text): 1 Kings 9:1–28; 3:1, 5; 5:12–14; 8:29; 12:4; 2 Kings 25:9, 27; Jeremiah 22:8–9; 2 Chronicles 7:11–22; 8:1–18 (8:2 Huram’s cities, 8:11 reason for the move, 8:18 450 talents); D&C 97:15–17; 124:45–48; 1 Nephi 19:10–14 (Zenos named in v. 12).",
-      "VERIFIED (Church footnotes, Dec 2026): 9:7c byword → 1 Ne. 19:14 (13–14); 9:1b → 2 Ne. 5:16, D&C 109:4 (left to ch. 8); no footnote cites D&C 97 or 124 (entry labelled thematic).",
+      "VERIFIED (KJV/LDS text): 1 Kings 9:1–28; 3:1, 5; 5:12–14; 8:29; 12:4; 2 Kings 25:9, 27; Jeremiah 22:8–9; 2 Chronicles 7:11–22; 8:1–18 (8:2 Huram’s cities, 8:11 reason for the move, 8:18 450 talents); D&C 97:15–17; 124:45–48.",
+      "VERIFIED (Church footnotes, Dec 2026): 9:7c byword → 1 Ne. 19:14 (13–14), not used because deuteronomy-028 already uses 1 Nephi 19:13–16 for “hiss and a byword”; 9:1b → 2 Ne. 5:16, D&C 109:4 (left to chs. 6–8); no footnote cites D&C 97 or 124 (entry labelled thematic).",
       "VERIFIED (Septuagint, Brenton): 9:9a Pharaoh’s daughter brought up to her house; ch. 9 runs v. 14 directly into v. 26; vv. 15–22 material appears at 10:22a–c; v. 13 “Boundary” for Cabul; v. 28 Sophira, 120 talents.",
       "VERIFIED (secondary): EA 7, Burna-Buriash: of 40 minas put into the furnace barely anything of value remained; EA 365, Biridiya of Megiddo alone cultivates at Shunama and furnishes corvée workers, neighbors do not; Hebrew mas from Canaanite massu, corvée worker (Alalakh, Amarna; EJ “Corvée”); Tell Qasile ostracon “gold of Ophir to Beth-horon, 30 shekels,” late 8th–early 7th century BC.",
-      "VERIFIED (online texts, Dec 2026): b. Bava Batra 15a (Jeremiah wrote Kings); Josephus Ant. 8.5.3 (corn, wine, oil; Cabul = “what does not please”; Menander, Dius, Abdemon, fines); Ant. 8.6.1 (Tadmor = Palmyra, one day from Euphrates, water) and 8.6.4 (Ophir = Aurea Chersonesus in India; four hundred talents); b. Shabbat 54a (Rav Huna; Rava’s objection; Rav Nahman bar Yitzhak, sand, ankle); Rashi on 9:13; Radak on 2 Chr 8:2 (Berger translation); Eusebius PE 9.30 (David builds ships at Aelan, miners to the island Urphe, Gifford’s OCR “Drphe”), 9.33–34 (Solomon–Suron letters); Augustine COG 17.8; Sulpicius 1.40 (quotation verbatim).",
+      "VERIFIED (online texts, Dec 2026): b. Bava Batra 15a (Jeremiah wrote Kings); Josephus Ant. 8.4.6 (dream in his sleep; posterity kings of the tribe of Judah for ever; temple “to be burnt and spoiled by their enemies,” quotation verbatim); Ant. 8.5.3 (corn, wine, oil; Cabul = “what does not please”; Menander, Dius, Abdemon, fines); Ant. 8.6.1 (Tadmor = Palmyra, one day from Euphrates, water) and 8.6.4 (Ophir = Aurea Chersonesus in India; four hundred talents); b. Shabbat 54a (Rav Huna; Rava’s objection; Rav Nahman bar Yitzhak, sand, ankle); Rashi on 9:13; Radak on 2 Chr 8:2 (Berger translation); Eusebius PE 9.30 (David builds ships at Aelan, miners to the island Urphe, Gifford’s OCR “Drphe”), 9.33–34 (Solomon–Suron letters); Augustine COG 17.8; Sulpicius 1.40 (quotation verbatim).",
       "VERIFIED (sefaria.org, Dec 2026): Targum Jonathan on 9:8 (“this house, which was exalted, shall be desolate”; astonished, shake [his head]); Rashi on 9:8 (will be most high so long as you have not sinned; once you sin every passer-by will be astounded and hiss).",
-      "CLASH CHECK (Dec 2026): joshua-016 uses Gezer’s six-chambered gate (Yadin/Finkelstein) for 9:15–16, so this chapter does not; deuteronomy-029 uses Ashurbanipal’s Arab oath-curse (“why has such evil befallen”) for the passer-by question, so this chapter does not; judges-016 uses Tell Qasile for the Philistine temple, a different find from the ostracon. EA 7, EA 365 and the mas term appear nowhere else in content/. Josephus Ant. 8 is also used in chs. 10–12 for different passages."
+      "CLASH CHECK (Dec 2026): joshua-016 uses Gezer’s six-chambered gate (Yadin/Finkelstein) for 9:15–16, so this chapter does not; deuteronomy-029 uses Ashurbanipal’s Arab oath-curse (“why has such evil befallen”) for the passer-by question, so this chapter does not; judges-016 uses Tell Qasile for the Philistine temple, a different find from the ostracon. EA 7, EA 365 and the mas term appear nowhere else in content/. Josephus Ant. 8 is also used in chs. 10–12 for different passages. 2-samuel-007 defers City of God 17.8 to this chapter; 1-kings-005 defers EA 365, the mas term and Eupolemus’ gold voyage to this chapter and uses other parts of Eupolemus and Josephus 8.5.3. D&C 97:10–12 appears in 1-kings-005 for the command to build; this chapter uses D&C 97:15–17 for the condition. Josephus Ant. 8.4.6 may also suit ch. 8; here it is used only for the second appearance and its threat."
     ]
   }
 }
