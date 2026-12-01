@@ -1,0 +1,230 @@
+{
+  "book": "1 Kings",
+  "chapter": 9,
+  "status": "draft",
+  "overview": "Once the temple and the palace are finished, the LORD appears to Solomon a second time, as he had at Gibeon. He has heard the prayer and hallowed the house, and he promises the throne for ever if Solomon walks as David did. If Israel turns to other gods, the land will be lost and the high house will become a ruin that makes passers-by hiss. The rest of the chapter reads like a ledger of the reign: twenty Galilean towns that Hiram scorns as “Cabul,” the levy and the cities it built, Canaanites held to forced labor, Pharaoh’s daughter moved to her own house, sacrifices three times a year, and a fleet that brings gold from Ophir.\n\nThe promise changes number partway through. Verse 4 speaks to Solomon alone, “thou,” but v. 6 turns plural, “ye or your children,” and its threat reaches past the king to the whole people and the house itself.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Jeremiah; many scholars see Kings as the last part of a larger history compiled in the 7th–6th century BC from older sources it names, such as “the book of the acts of Solomon” (11:41)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The last event in 2 Kings falls in 561 BC (2 Kings 25:27), so the finished book is later than that; many scholars posit an earlier edition under Josiah (late 7th century BC)."
+    },
+    {
+      "label": "Date of events",
+      "text": "Twenty years into the reign (v. 10), after seven years on the temple and thirteen on the palace: about 946 BC on Thiele’s dates for Solomon (c. 971–931 BC). Other chronologies differ by a few years."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem; the Galilean border with Tyre; fortified towns from Hazor to Gezer; Tadmor in the Syrian desert; Ezion-geber at the head of the Gulf of Aqaba."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Chronicles 7:11–8:18. Chronicles adds a promise to heal the land if the people humble themselves (7:13–14), has Huram give cities to Solomon (8:2), explains Pharaoh’s daughter’s move (8:11), and counts 450 talents from Ophir."
+    }
+  ],
+  "hermeneutics": "Kings of equal rank called one another “brother” and haggled openly over what they sent. In the Amarna letters (14th century BC) Burna-Buriash of Babylon complains to Pharaoh that of forty minas of gold he received, barely anything of value came out of the furnace. Hiram’s “my brother” (v. 13) is the language of a treaty between equals (5:12), and his protest belongs to the same world: the payment for his cedar and gold was not what he expected. The 120 talents he then sends (v. 14) look like more of the bargaining, though the text does not say what they bought.\n\nThe word behind “levy” (v. 15) and “tribute of bondservice” (v. 21) is *mas*, from a Canaanite term for corvée workers known at Alalakh and in the Amarna letters. One of those letters (EA 365) comes from Biridiya, ruler of Megiddo, who tells Pharaoh that he alone sends corvée workers to farm at Shunem while the neighboring rulers send none. Megiddo is one of the cities the levy built (v. 15). Labor owed to the crown was old in this valley, and that background sharpens a tension inside Kings: v. 22 says no Israelite was made a bondman, yet 5:13 has a levy “out of all Israel,” and 12:4 shows how Israel remembered it.\n\nOphir was a real name for gold in Israel. An ostracon from Tell Qasile, inside modern Tel Aviv, from about the late 8th century BC, reads “gold of Ophir to Beth-horon, 30 shekels,” naming a town Solomon fortified (v. 17). The Greek text arranges the chapter differently. It adds Pharaoh’s daughter’s move after v. 9, runs v. 14 straight into the fleet of v. 26, places the levy and labor notices after 10:22, and brings 120 talents from Ophir.",
+  "breakdown": [
+    {
+      "range": "9:1-2",
+      "label": "The LORD appears to Solomon a second time"
+    },
+    {
+      "range": "9:3-5",
+      "label": "The house hallowed; the throne promised if Solomon walks as David"
+    },
+    {
+      "range": "9:6-9",
+      "label": "If Israel turns away: exile, a ruined house, a byword"
+    },
+    {
+      "range": "9:10-14",
+      "label": "Twenty Galilean towns for Hiram: the land of Cabul"
+    },
+    {
+      "range": "9:15-19",
+      "label": "The levy and Solomon’s building, from Jerusalem to Tadmor"
+    },
+    {
+      "range": "9:20-23",
+      "label": "Canaanites in bondservice; Israelites as soldiers and officers"
+    },
+    {
+      "range": "9:24-25",
+      "label": "Pharaoh’s daughter moves; sacrifices three times a year"
+    },
+    {
+      "range": "9:26-28",
+      "label": "The fleet from Ezion-geber brings gold from Ophir"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from the LORD’s answer (vv. 1–9) to a list of the reign’s works (vv. 10–28).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "9:1-9",
+        "text": "The LORD’s answer: promise and warning"
+      },
+      {
+        "label": "2",
+        "ref": "9:10-14",
+        "text": "Hiram and the twenty towns"
+      },
+      {
+        "label": "3",
+        "ref": "9:15-25",
+        "text": "Levy, building, and labor"
+      },
+      {
+        "label": "4",
+        "ref": "9:26-28",
+        "text": "Ships to Ophir"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Two conditions in vv. 4–9",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "9:4",
+              "text": "If thou wilt walk before me"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "9:6",
+              "text": "If ye shall at all turn"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "9:5",
+              "text": "The throne established for ever"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "9:7-9",
+              "text": "Israel cut off; the house cast out"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Build:** the verb *banah* comes 9 times (vv. 1, 3, 10, 15, 17, 19, 24 twice, 25), and “house” 13 times. The LORD’s house and the king’s house are paired in v. 1 and again in v. 10, so the building frames both halves of the chapter.",
+      "**For ever:** *ad olam* comes twice, for the name placed in the house (v. 3) and for the throne (v. 5). The condition of v. 4 stands between them, and v. 7 says the same house can be cast out of the LORD’s sight.",
+      "The list in vv. 10–28 has no speech and no verdict. The reader is left to set the forced labor and the gold beside the warning just given."
+    ]
+  },
+  "unit": {
+    "current": [
+      "dedication",
+      "glory"
+    ],
+    "notes": [
+      "Verses 1–9 close the dedication unit that began at 8:1 with the LORD’s answer to Solomon’s prayer. Verse 10 restarts the clock, “at the end of twenty years,” and opens a survey of trade and wealth that runs to the end of ch. 10, so the chapter breaks across two subsections.",
+      "**Back:** v. 2 recalls Gibeon (3:5), and v. 3 answers 8:29, where Solomon asked that God’s eyes be open toward the house. **Forward:** the warning of vv. 7–8 comes true when Babylon burns the temple (2 Kings 25:9), and Jeremiah repeats the passer-by’s question about Jerusalem (Jeremiah 22:8–9)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 97 and 124",
+      "date": "revealed 1833 and 1841",
+      "text": "A thematic link; the Church’s footnotes to this chapter do not cite these sections. Two revelations about Latter-day Saint temples carry the same condition as vv. 3–9. In 1833 the Lord promised that his glory would rest on a house built to him if nothing unclean entered it, but “if it be defiled I will not come into it.” In 1841 he warned the Saints in Nauvoo that if they built a house to his name and did not do what he said, he would not perform his oath.",
+      "cite": "D&C 97:15–17; 124:45–48"
+    },
+    {
+      "group": "restoration",
+      "source": "1 Nephi 19",
+      "date": "Book of Mormon, published 1830",
+      "text": "The Church’s footnote on “byword” (v. 7) points to Nephi’s quotation of the prophet Zenos from the brass plates. Because those at Jerusalem turn their hearts aside and despise the Holy One of Israel, Zenos says, they will wander and “become a hiss and a byword,” the two words of vv. 7–8. Nephi applies the warning to the Jews after the crucifixion, so the threat spoken over Solomon’s temple reaches forward to the people of Jesus’ day.",
+      "cite": "1 Kings 9:7 footnote c; 1 Nephi 19:12–14"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus says Solomon paid Hiram yearly in grain, wine and oil as well as the towns, and that “Cabul” in the Phoenician tongue means “what does not please.” He then adds a contest the Bible lacks: the two kings sent each other riddles, and he cites two Greek historians of Tyre, Menander and Dius. In Dius the loser paid a fine, and Hiram, after paying, won his money back with the help of a young Tyrian named Abdemon.",
+      "cite": "Antiquities 8.5.3 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud; Rashi",
+      "date": "c. AD 500; 11th century",
+      "text": "The rabbis argued over Hiram’s name for the towns. Rav Huna said the people there were “bound” in silver and gold, so wealthy and soft that they would not work, and Hiram wanted laborers for the king’s service. Rav Nahman bar Yitzhak said it was sandy ground where the foot sinks to the ankle, and the Talmud adds a saying that poor land is land “bound” shut. Rashi on v. 13 gives both readings.",
+      "cite": "b. Shabbat 54a; Rashi on 1 Kings 9:13"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi noticed that Chronicles reverses the gift: there the cities are ones Huram gave to Solomon, who then built them and settled Israelites in them. He proposes that both happened. Each king gave the other towns to secure the treaty between them, and each book reports one side of the exchange.",
+      "cite": "Radak on 2 Chronicles 8:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus places Tadmor (v. 18) far out in the desert, a day’s journey from the Euphrates, and says it is the city “the Greeks name Palmyra,” built there because only there could water be found. Ophir, he says, is the land now called the Golden Chersonese, which belongs to India. His figure for the gold the ships brought back is four hundred talents.",
+      "cite": "Antiquities 8.6.1, 4 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Eupolemus",
+      "date": "c. 158 BC",
+      "text": "A Jewish historian whose work survives only in quotations, chiefly in Eusebius. He gives the gold voyage to David rather than Solomon: David built ships at Elath and sent miners to Urphe, an island in the Red Sea with gold mines, to gather gold for the temple his son would build. He also prints letters, plainly his own composition, between Solomon and “Suron,” his name for Hiram of Tyre.",
+      "cite": "Eusebius, Preparation for the Gospel 9.30, 33–34 (Gifford)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan; Rashi",
+      "date": "c. 4th–5th century AD; 11th century",
+      "text": "The Hebrew of v. 8 reads oddly, saying this house shall be high, as if the curse were a blessing. The Aramaic Targum resolves it in translation: “this house, which was exalted, shall be desolate,” and every passer-by will be astonished and shake his head. Rashi keeps the plain words but reads them as a condition. The house will stand most high as long as Israel does not sin, and once they sin, everyone who passes will be appalled and whistle at the ruin.",
+      "cite": "Targum Jonathan on 1 Kings 9:8; Rashi on 1 Kings 9:8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "c. AD 420",
+      "text": "Augustine argues that the promise of an everlasting throne to David’s son was never fulfilled in Solomon. Whoever thinks it was, he writes, should look at Solomon’s house, full of foreign women worshipping false gods. Solomon built the temple and was a shadow of the one to come, but the throne set up for evermore belongs to Christ, who builds a house of believers rather than of wood and stone.",
+      "cite": "City of God 17.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Sulpicius Severus, Sacred History",
+      "date": "c. AD 403",
+      "text": "A Gallic writer who compressed the Bible’s history into a short chronicle. He sums up vv. 6–9 as God’s word that the temple would be razed to the ground if the people forsook him, and comments, “We see that this has a long time ago been fulfilled.” He then passes straight to Solomon’s wealth and his foreign marriages, so the warning becomes the hinge of the reign.",
+      "cite": "Sacred History 1.40"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py; Hebrew via scripts/tools/heb.py --book 1Kgs (Westminster Leningrad Codex)",
+      "churchofjesuschrist.org, 1 Kings 9 footnotes (1b, 3a, 7c, 8a, 13a, 15a, 21b, 28a) and Bible Dictionary “Ophir”",
+      "Brenton, Septuagint 3 Kingdoms 9–10 (ebible.org, public domain)",
+      "Amarna letters EA 7 (Burna-Buriash, forty minas in the furnace) and EA 365 (Biridiya, corvée workers at Shunem): Moran, The Amarna Letters (1992), via Wikipedia summaries of Moran and Rainey",
+      "Encyclopaedia Judaica, “Corvée” (encyclopedia.com): mas from Canaanite massu, attested at Alalakh and El-Amarna",
+      "Tell Qasile ostraca (Israel Museum): Maisler (Mazar), JNES 10 (1951); Wikipedia “Tel Qasile ostraca”",
+      "Thiele, The Mysterious Numbers of the Hebrew Kings (1983) for regnal dates",
+      "Josephus, Antiquities 8.5.3; 8.6.1, 4 (Whiston, penelope.uchicago.edu); b. Shabbat 54a, Rashi on 1 Kings 9:13, Radak on 2 Chronicles 8:2 (sefaria.org); Eusebius, Praeparatio Evangelica 9.30–34 (Gifford 1903, tertullian.org); Augustine, City of God 17.8 and Sulpicius Severus, Sacred History 1.40 (newadvent.org)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): banah (1129) 9x in ch. 9 (vv. 1, 3, 10, 15, 17, 19, 24 twice, 25); bayit (1004) 13x; olam (5769) 2x (vv. 3, 5); v. 4 singular (ve-attah, telekh), v. 6 plural (teshuvun attem u-veneikhem); v. 13 ’achi “my brother.” Hebrew and KJV verse numbers agree in ch. 9.",
+      "VERIFIED (KJV/LDS text): 1 Kings 9:1–28; 3:1, 5; 5:12–14; 8:29; 12:4; 2 Kings 25:9, 27; Jeremiah 22:8–9; 2 Chronicles 7:11–22; 8:1–18 (8:2 Huram’s cities, 8:11 reason for the move, 8:18 450 talents); D&C 97:15–17; 124:45–48; 1 Nephi 19:10–14 (Zenos named in v. 12).",
+      "VERIFIED (Church footnotes, Dec 2026): 9:7c byword → 1 Ne. 19:14 (13–14); 9:1b → 2 Ne. 5:16, D&C 109:4 (left to ch. 8); no footnote cites D&C 97 or 124 (entry labelled thematic).",
+      "VERIFIED (Septuagint, Brenton): 9:9a Pharaoh’s daughter brought up to her house; ch. 9 runs v. 14 directly into v. 26; vv. 15–22 material appears at 10:22a–c; v. 13 “Boundary” for Cabul; v. 28 Sophira, 120 talents.",
+      "VERIFIED (secondary): EA 7, Burna-Buriash: of 40 minas put into the furnace barely anything of value remained; EA 365, Biridiya of Megiddo alone cultivates at Shunama and furnishes corvée workers, neighbors do not; Hebrew mas from Canaanite massu, corvée worker (Alalakh, Amarna; EJ “Corvée”); Tell Qasile ostracon “gold of Ophir to Beth-horon, 30 shekels,” late 8th–early 7th century BC.",
+      "VERIFIED (online texts, Dec 2026): b. Bava Batra 15a (Jeremiah wrote Kings); Josephus Ant. 8.5.3 (corn, wine, oil; Cabul = “what does not please”; Menander, Dius, Abdemon, fines); Ant. 8.6.1 (Tadmor = Palmyra, one day from Euphrates, water) and 8.6.4 (Ophir = Aurea Chersonesus in India; four hundred talents); b. Shabbat 54a (Rav Huna; Rava’s objection; Rav Nahman bar Yitzhak, sand, ankle); Rashi on 9:13; Radak on 2 Chr 8:2 (Berger translation); Eusebius PE 9.30 (David builds ships at Aelan, miners to the island Urphe, Gifford’s OCR “Drphe”), 9.33–34 (Solomon–Suron letters); Augustine COG 17.8; Sulpicius 1.40 (quotation verbatim).",
+      "VERIFIED (sefaria.org, Dec 2026): Targum Jonathan on 9:8 (“this house, which was exalted, shall be desolate”; astonished, shake [his head]); Rashi on 9:8 (will be most high so long as you have not sinned; once you sin every passer-by will be astounded and hiss).",
+      "CLASH CHECK (Dec 2026): joshua-016 uses Gezer’s six-chambered gate (Yadin/Finkelstein) for 9:15–16, so this chapter does not; deuteronomy-029 uses Ashurbanipal’s Arab oath-curse (“why has such evil befallen”) for the passer-by question, so this chapter does not; judges-016 uses Tell Qasile for the Philistine temple, a different find from the ostracon. EA 7, EA 365 and the mas term appear nowhere else in content/. Josephus Ant. 8 is also used in chs. 10–12 for different passages."
+    ]
+  }
+}
