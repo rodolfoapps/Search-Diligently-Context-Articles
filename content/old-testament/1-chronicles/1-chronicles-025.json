@@ -89,8 +89,8 @@
   "unit": {
     "current": "orders",
     "notes": [
-      "Chapters 23–27 sit inside a frame. In 23:1–2 David, old, makes Solomon king and gathers the princes, priests and Levites; in 28:1 that assembly meets and David speaks. Between, the Levites (ch. 23), priests (ch. 24), singers (ch. 25), gatekeepers and treasurers (ch. 26), and army and officials (ch. 27) are put in order. The singers already served the ark (15:16–22; 16:4–7); here they are organized for the temple.",
-      "**Forward:** the three families are singing when the cloud fills the house (2 Chronicles 5:12–14), and the returned exiles restore their courses “after the ordinance of David” (Ezra 3:10; Nehemiah 12:24, 45–46)."
+      "Chapter 25 is the third of the five rosters in chs. 23–27, and the only one devoted to music. The singers' story runs through the whole of Chronicles: appointed when the ark comes to Jerusalem (15:16–22; 16:4–7, 37–42), ordered here in twenty-four courses, and restored by later kings “according to the commandment of David” (2 Chronicles 29:25; 35:15).",
+      "**Forward:** the three families are singing when the cloud fills the house (2 Chronicles 5:12–14), and the returned exiles set the sons of Asaph to praise “after the ordinance of David” (Ezra 3:10; Nehemiah 12:24, 45–46)."
     ]
   },
   "traditions": [
@@ -109,18 +109,18 @@
       "cite": "1 Chronicles 25:5 footnote a; Topical Guide, “Seer”; Mosiah 8:16"
     },
     {
-      "group": "restoration",
-      "source": "D&C 25",
-      "date": "revealed July 1830",
-      "text": "A thematic link. In the revelation to Emma Smith at Harmony, Pennsylvania, the Lord told her to make a selection of sacred hymns for his church and added, “the song of the righteous is a prayer unto me.” Chronicles calls the Levites' song prophecy; the revelation calls the Saints' song prayer, which will be answered with a blessing on the singers' heads.",
-      "cite": "D&C 25:11–12"
-    },
-    {
       "group": "jewish",
       "source": "Commentary attributed to Rashi",
       "date": "11th–12th century",
       "text": "On v. 1 the commentary explains how the singers could prophesy: as they played, prophecy came on them, as it came on Elisha when the minstrel played (2 Kings 3:15). On v. 3 it says they sang songs of “Give thanks” and “Hallelujah” to the harp, and prophesied with them. It also counts the leaders, four plus six plus fourteen, as twenty-four watches to match the priests' twenty-four.",
       "cite": "Rashi on 1 Chronicles 25:1, 3"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum to Chronicles",
+      "date": "medieval",
+      "text": "The Aramaic translation makes Heman “the king's prophet” rather than seer, speaking words of prophecy from before the LORD (v. 5). It reads “to lift up the horn” literally, as blowing the shofar, where Rashi's commentary takes the horn as a figure for prophecy raised up on the king's behalf (compare 1 Samuel 2:10). In v. 1 it keeps the verb: the three families prophesied with lyres, harps and cymbals.",
+      "cite": "Targum to 1 Chronicles 25:1, 5; Rashi on 25:5"
     },
     {
       "group": "jewish",
@@ -176,10 +176,10 @@
     "sources": [
       "KJV and LDS text via scripts/tools/showv.py",
       "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 1Chr and --book Ps",
-      "churchofjesuschrist.org: 1 Chronicles 25 footnotes (study API); Topical Guide “Setting Apart,” “Seer”; D&C 25 heading",
+      "churchofjesuschrist.org: 1 Chronicles 25 footnotes (study API); Topical Guide “Setting Apart,” “Seer”",
       "J. C. Franklin, Kinyras: The Divine Lyre (CHS, 2016), ch. 7 “Kinnaru of Ugarit”; Koitabashi, “Singers in Ugaritic Ritual” (Orient 1985/1992, abstract)",
       "Cambridge Bible for Schools and Colleges and Ellicott on 1 Chronicles 25:4 (biblehub.com)",
-      "Rashi on I Chronicles 25; m. Arakhin 2:6; b. Bava Batra 14b–15a (sefaria.org)",
+      "Rashi on I Chronicles 25; Targum of I Chronicles 25:1, 5 (Aramaic, translated by us); m. Arakhin 2:6; b. Bava Batra 14b–15a (sefaria.org)",
       "Josephus, Antiquities 7.14.7, trans. Whiston (Perseus)",
       "Hippolytus, Argument to the Commentary on the Psalms (ANF 5); Augustine, Expositions on the Psalms 39 and 73 (NPNF 1st series vol. 8) (newadvent.org)"
     ],
@@ -187,12 +187,12 @@
       "VERSE OFFSETS: none in ch. 25; Hebrew and KJV numbering match.",
       "VERIFIED (WLC, heb.py): naba (5012) 3x in ch. 25: vv. 1, 2, 3. goral (1486) 2x: vv. 8, 9. Cymbals in v. 1 = metsiltayim (4700). Psalm titles (Hebrew v. 1): Asaph (623) in Pss 50, 73–83; Jeduthun (3038) in Pss 39, 62, 77 (77 also Asaph); Heman (1968) in Ps 88.",
       "VERIFIED (KJV, showv.py): “were twelve” 23x in 25:9–31 (every lot except the first); 24 x 12 = 288 (v. 7). Lot order: Asaph's sons at lots 1, 3, 5, 7; Jeduthun's at 2, 4, 8, 10, 12, 14; Heman's at 6, 9, 11, 13, 15–24. Variant spellings: Izri = Zeri, Jesharelah = Asarelah, Azareel = Uzziel, Shubael = Shebuel, Jeremoth = Jerimoth.",
-      "VERIFIED (KJV/LDS text): 1 Chronicles 25:1–31; 6:33; 15:16–22; 16:4–7, 37–42; 23:1–2; 24:7–18; 26:31; 28:1; 2 Chronicles 5:12–14; 29:30; 35:15; 1 Samuel 10:5; 2 Kings 3:15; 1 Kings 4:31; Psalms 50:7; 81:6; 82:6; Ezra 3:10; Nehemiah 12:24, 45–46; Numbers 8:14; Acts 13:2; D&C 25:11–12; 42:31; 68:14; 107:17; Mosiah 8:16.",
-      "VERIFIED (Church footnotes, Dec 2026): 25:1a TG Setting Apart; 1b Num 3:8; 1c 1 Chr 6:39; 5a TG Seer; 6a 1 Chr 6:31; 9:33; 7a 2 Chr 23:13; 7b TG Talents; 8a 1 Chr 24:31; 26:13. TG Setting Apart lists 1 Chr 25:1, Num 8:14, Acts 13:2, D&C 42:31, 68:14, 107:17; TG Seer lists 1 Chr 25:5, 2 Chr 29:30, 35:15, Mosiah 8:16. D&C 25 heading: Harmony, Pennsylvania, July 1830. No JST change in ch. 25.",
-      "VERIFIED (online texts, Dec 2026): Rashi on 25:1 (Elisha, 2 Kgs 3:15; 4+6+14 = 24 watches matching the priests), 25:3 (six but five named; wife pregnant with Shimei; holy spirit; v. 17), 25:3 (Hodu and Hallelujah songs), 25:8–9 (small like great; twelve per watch, 288/24; first Levite watch with Jehoiarib, second with Jedaiah); m. Arakhin 2:6 (no fewer than twelve Levites on the platform; minors sing, not lyre or harp); b. Bava Batra 14b (David wrote Psalms by means of ten elders incl. Heman, Jeduthun, Asaph), 15a (two Hemans; the other a Temple singer descended from Samuel); Josephus Ant. 7.14.7 (four thousand singers to David's instruments; 24 parts of Levi by lot, eight days, sabbath to sabbath); Hippolytus, Argument 1 (“new style of psalmody”; Asaph, Idithum, sons of Core; Esdra collected after the captivity); Augustine on Ps 39.1–2 (Idithun = over-leaping them; ascending) and Ps 73.4 (“Asaph is interpreted Synagogue”).",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 25:1–31; 6:33; 15:16–22; 16:4–7, 37–42; 24:7–18; 26:31; 2 Chronicles 5:12–14; 29:25, 30; 35:15; 1 Samuel 2:10; 10:5; 2 Kings 3:15; 1 Kings 4:31; Psalms 50:7; 81:6; 82:6; Ezra 3:10; Nehemiah 12:24, 45–46; Numbers 8:14; Acts 13:2; 42:31; 68:14; 107:17; Mosiah 8:16.",
+      "VERIFIED (Church footnotes, Dec 2026): 25:1a TG Setting Apart; 1b Num 3:8; 1c 1 Chr 6:39; 5a TG Seer; 6a 1 Chr 6:31; 9:33; 7a 2 Chr 23:13; 7b TG Talents; 8a 1 Chr 24:31; 26:13. TG Setting Apart lists 1 Chr 25:1, Num 8:14, Acts 13:2, D&C 42:31, 68:14, 107:17; TG Seer lists 1 Chr 25:5, 2 Chr 29:30, 35:15, Mosiah 8:16. No JST change in ch. 25.",
+      "VERIFIED (online texts, Dec 2026): Targum 25:1 (demitnabbe'in bekinnarin, benivlin uvetseltselin), 25:5 (nevi'a demalka, befitgamei nevu'ah, lemitqa beshofara); Rashi 25:5 (horn of prophecy; 1 Sam 2:10); Rashi on 25:1 (Elisha, 2 Kgs 3:15; 4+6+14 = 24 watches matching the priests), 25:3 (six but five named; wife pregnant with Shimei; holy spirit; v. 17), 25:3 (Hodu and Hallelujah songs), 25:8–9 (small like great; twelve per watch, 288/24; first Levite watch with Jehoiarib, second with Jedaiah); m. Arakhin 2:6 (no fewer than twelve Levites on the platform; minors sing, not lyre or harp); b. Bava Batra 14b (David wrote Psalms by means of ten elders incl. Heman, Jeduthun, Asaph), 15a (two Hemans; the other a Temple singer descended from Samuel); Josephus Ant. 7.14.7 (four thousand singers to David's instruments; 24 parts of Levi by lot, eight days, sabbath to sabbath); Hippolytus, Argument 1 (“new style of psalmody”; Asaph, Idithum, sons of Core; Esdra collected after the captivity); Augustine on Ps 39.1–2 (Idithun = over-leaping them; ascending) and Ps 73.4 (“Asaph is interpreted Synagogue”).",
       "VERIFIED (secondary, Dec 2026): Ugarit šrm (singers) and mṣlm (cymbalists) among the bnš mlk (“king's men”) with khnm; corporate tax under a treaty with the Hittites; an archer for the city guard (Franklin, Kinyras ch. 7); royal administrative control and patronage (Koitabashi abstract). Heman's names as poem: Cambridge Bible (prayer “Have mercy upon me, O Lord”), Ellicott (poetical couplet), via biblehub.com; rendering in Structure is our own approximate gloss.",
       "REVIEWER NOTE: the commentary on Chronicles printed as Rashi's is usually regarded as by a later scholar of his school; labelled “attributed.” The Hippolytus Argument's authorship is also debated; labelled “attributed.”",
-      "CLASH CHECK (Dec 2026): Bava Batra 15a's Ethan = Abraham / Heman = Moses identification is used in 1-kings-004; this entry uses the ten-elders list and the second, Levite Heman. TG Seer and Mosiah 8 are used in 1-samuel-009 for Samuel's office; here only as a closing clause on the three singers. D&C 136:28 is used in 2-samuel-006 and is not used here. Ugarit šrm/mṣlm, Psalm-title singers, Arakhin 2:6, Hippolytus and Augustine on Pss 39 and 73 appear nowhere else in content/."
+      "CLASH CHECK (Dec 2026): Bava Batra 15a's Ethan = Abraham / Heman = Moses identification is used in 1-kings-004; this entry uses the ten-elders list and the second, Levite Heman. TG Seer and Mosiah 8 are used in 1-samuel-009 for Samuel's office; here only as a closing clause on the three singers. D&C 136:28 is used in 2-samuel-006, and D&C 25:11–12 in 1-chronicles-013 and -016 (footnoted there); a thematic D&C 25 entry was dropped from this chapter for that reason. Ugarit šrm/mṣlm, Psalm-title singers, Arakhin 2:6, Hippolytus and Augustine on Pss 39 and 73 appear nowhere else in content/. 1-chronicles-023 already sets out the 23:1–2 / 28:1 frame of chs. 23–27 in its Unit notes, so this chapter's Unit notes trace the singers through Chronicles instead."
     ]
   }
 }

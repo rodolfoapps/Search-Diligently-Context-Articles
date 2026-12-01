@@ -99,7 +99,7 @@
     "current": "last-assembly",
     "notes": [
       "Chapters 28–29 are one scene, an assembly that opens when David gathers the leaders (28:1) and closes with Solomon enthroned and David dead (29:22–30). It picks up the gathering announced in 23:2, after the lists of chs. 23–27.",
-      "**Back:** v. 20 repeats Moses' charge to Joshua “in the sight of all Israel”: be strong and of good courage, fear not, he will not fail thee nor forsake thee (Deuteronomy 31:7–8). Solomon is to finish the temple as Joshua finished the conquest. **Forward:** Solomon builds on Mount Moriah, at Ornan's threshing floor (2 Chronicles 3:1)."
+      "**Back:** the “house of rest” for the ark and God's “footstool” (v. 2) are the words of Psalm 132:7–8, the psalm of David's vow to find the ark a place. **Forward:** Solomon closes his dedication prayer with the same psalm, “arise, O LORD God, into thy resting place” (2 Chronicles 6:41), and builds on Mount Moriah, at Ornan's threshing floor (2 Chronicles 3:1)."
     ]
   },
   "traditions": [
@@ -146,11 +146,11 @@
       "cite": "Targum to 1 Chronicles 28:2, 12, 19"
     },
     {
-      "group": "early-christian",
-      "source": "Acts 7",
-      "date": "c. AD 60–90",
-      "text": "Stephen's speech, footnoted at v. 19, runs through the same history: the tabernacle made according to the fashion Moses had seen, carried into the land until the days of David, who desired to find a dwelling for the God of Jacob. Then comes the turn: Solomon built him a house, and yet the Most High does not dwell in temples made with hands (Isaiah 66:1–2). The prophecy Stephen quotes uses the very words of v. 2, God's footstool and the place of his rest, so David's “house of rest” is answered by the question, “what house will ye build me?”",
-      "cite": "Acts 7:44–50"
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "The Talmud treats v. 19 as a rule that the temple's plan was fixed. When it describes the balcony built around the Women's Court so that women could watch the water-drawing celebration from above, it objects that no one may alter a house whose every work came “in writing” from the LORD's hand. Rav answers that the sages found warrant in scripture, Zechariah 12:12, where men and women mourn apart, and built from that verse. The plan could be supplemented only by another word of God.",
+      "cite": "b. Sukkah 51b–52a; Zechariah 12:12"
     },
     {
       "group": "early-christian",
@@ -168,17 +168,17 @@
       "Testament of Hattusili I (CTH 6): Wikipedia “Hattusili I”; abstract of “Hattusili I and the Problems of the Royal Succession in the Hittite Kingdom,” Anatolian Studies; secondary summaries (bilingual; later copy)",
       "Edfu and Dendera building texts: A. Vitussi, “Le origini celesti della Fondazione Templare: il ‘libro caduto dal Cielo’,” Mediterraneo Antico (2017), citing J. de Rougé, Inscriptions et notices recueillies à Edfou; Wikipedia “Temple of Edfu” (237–57 BC)",
       "Josephus, Antiquities 7.14.9–10, trans. Whiston (Perseus)",
-      "Rashi on I Chronicles 28; Targum of I Chronicles 28 (sefaria.org; Aramaic translated by us)"
+      "Rashi on I Chronicles 28; b. Sukkah 51b–52a; Targum of I Chronicles 28 (sefaria.org; Aramaic translated by us)"
     ],
     "checks": [
       "VERSE OFFSETS: none in ch. 28; Hebrew and KJV numbering match.",
       "VERIFIED (WLC, heb.py): tabnit (8403) 4x in ch. 28: vv. 11, 12, 18, 19. bachar (977) 5x in ch. 28: vv. 4 twice, 5, 6, 10; 1x in ch. 29: v. 1. chazaq (2388) 3x: vv. 7, 10, 20; asah (6213) 3x: vv. 7, 10, 20. lev/levav: 28:2 levav, 28:9 lev (shalem) and levavot.",
-      "VERIFIED (KJV/LDS text): 1 Chronicles 28:1–21; 17:11–14; 22:6–16; 23:2; 27:1–34; 29:1; 1 Kings 2:1–9; 8:61; 2 Chronicles 3:1; Deuteronomy 31:7–8; Exodus 25:9, 40; 27:18; Numbers 8:4; Acts 7:44–50 (7:49 quotes Isaiah 66:1: footstool, place of my rest); Isaiah 66:1–2; Hebrews 8:5; Lamentations 2:7; 1 Nephi 2:20; 17:8; 18:1–2; D&C 6:16; 88:63.",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 28:1–21; 17:11–14; 22:6–16; 23:2; 27:1–34; 29:1; 1 Kings 2:1–9; 8:61; 2 Chronicles 3:1; Deuteronomy 31:7–8; Exodus 25:9, 40; 27:18; Numbers 8:4; Hebrews 8:5; Lamentations 2:7; Psalm 132:7–8; 2 Chronicles 6:41; Zechariah 12:12; 1 Nephi 2:20; 17:8; 18:1–2; D&C 6:16; 88:63.",
       "VERIFIED (Church footnotes, Dec 2026): 28:1a 1 Chr 27:16; 1b 27:1; 1c 27:25; 2a 2 Chr 6:41; 2b Ps 99:5; Lam 2:1; 3a 2 Ne 13:2; 4a TG Israel, Judah, People of; 4b 1 Sam 16:1; 6a TG Temple; 8a 1 Ne 2:20; Moses 7:17; 9a 1 Kgs 8:61; 9b TG God, Omniscience of; 9c D&C 6:16; 9d D&C 88:63; 12a 1 Ne 17:8 (8, 18); 15a Ex 25:37; 19a Num 8:4; Acts 7:44; 20a TG Courage. No JST change.",
-      "VERIFIED (online texts, Dec 2026): Josephus Ant. 7.14.9 (high pulpit; prohibited because of wars and right hand polluted; sons not seditious; not grievous to obey even a foreigner), 7.14.10 (description and pattern given in sight of all; chambers; height and breadth; weight of vessels); Rashi 28:9 (lev shalem, one heart not two; 1 Kgs 8:61; yaznichakha harsher than ya'azvekha; Lam 2:7), 28:12 (as Samuel showed him; Zevachim 54b; Naioth; Midrash Samuel), 28:19 (writing from Samuel; derived from Torah by holy spirit; Middot 2:1; Exod 27:18); Rashi 28:8 (all Israel: the stranger like the native); Targum 28:2 (giyorayya di veqirveihon), 28:12 (beruach nevu'ah), 28:19 (miyda da-YY).",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 7.14.9 (high pulpit; prohibited because of wars and right hand polluted; sons not seditious; not grievous to obey even a foreigner), 7.14.10 (description and pattern given in sight of all; chambers; height and breadth; weight of vessels); Rashi 28:9 (lev shalem, one heart not two; 1 Kgs 8:61; yaznichakha harsher than ya'azvekha; Lam 2:7), 28:12 (as Samuel showed him; Zevachim 54b; Naioth; Midrash Samuel), 28:19 (writing from Samuel; derived from Torah by holy spirit; Middot 2:1; Exod 27:18); Rashi 28:8 (all Israel: the stranger like the native); b. Sukkah 51b–52a (balcony in the Women's Court; objection from 1 Chr 28:19; Rav: they found a verse, Zech 12:12); Targum 28:2 (giyorayya di veqirveihon), 28:12 (beruach nevu'ah), 28:19 (miyda da-YY).",
       "VERIFIED (secondary, Dec 2026): Hattusili I's Testament: speech while ill at Kussara to assembled dignitaries and fighting men; nephew rejected; grandson Mursili designated; army and officials urged to obey; heir urged to be kind, moderate and pious; bilingual; survives in a later copy. Edfu: inner enclosure wall text, Horus on the work of Ptolemy X: “come è nel grande piano di questo libro, disceso dal cielo a nord di Jneb-Hedj (Memphis)” (Vitussi, translating de Rougé); Dendera crypt: foundation found in ancient writings on a leather roll from the time of the Followers of Horus, in a chest of the royal palace (at Memphis) in the time of Pepi. Edfu temple begun 237 BC, completed 57 BC (Wikipedia). The English rendering of the Edfu phrase is ours, from the Italian.",
       "REVIEWER NOTE: Rashi on Chronicles is usually regarded as by a later scholar; labelled “attributed.” The Targum to Chronicles is late (Gottlieb 2020: 12th–13th century); dated “medieval.” The Hattusili paragraph relies on secondary summaries, not a first-hand translation; check against Goedegebuure or Beckman before approval.",
-      "CLASH CHECK (Dec 2026): Gudea's temple-plan dream is used in exodus-035 (and Gudea in exodus-033, -040, 1-samuel-003), so it is avoided; cherub throne and footstool imagery (exodus-025, -037, 2-samuel-006) avoided; Esarhaddon's succession treaty (deuteronomy-031) avoided; Amenemhat's instruction (1-kings-002) avoided. D&C 94/95/97 temple pattern is used in exodus-025, so the Restoration entries use the footnoted 1 Nephi 17–18 and D&C 6:16, 88:63 instead. b. Zevachim 54b is used in 1-samuel-019 for the Temple site in Benjamin; here only as a cross-reference inside Rashi's different point (the written plan from Samuel). Josephus 7.4.4 on the blood-stained hand is used in 2-samuel-007; this chapter uses 7.14.9–10, with David's appeal to his sons as the new point. Hattusili I's Testament, Edfu and Dendera appear nowhere else in content/."
+      "CLASH CHECK (Dec 2026): Gudea's temple-plan dream is used in exodus-035 (and Gudea in exodus-033, -040, 1-samuel-003), so it is avoided; cherub throne and footstool imagery (exodus-025, -037, 2-samuel-006) avoided; Esarhaddon's succession treaty (deuteronomy-031) avoided; Amenemhat's instruction (1-kings-002) avoided. D&C 94/95/97 temple pattern is used in exodus-025, so the Restoration entries use the footnoted 1 Nephi 17–18 and D&C 6:16, 88:63 instead. b. Zevachim 54b is used in 1-samuel-019 for the Temple site in Benjamin; here only as a cross-reference inside Rashi's different point (the written plan from Samuel). Josephus 7.4.4 on the blood-stained hand is used in 2-samuel-007; this chapter uses 7.14.9–10, with David's appeal to his sons as the new point. 1-chronicles-022 uses Acts 7:45–50 with Isaiah 66:1 and the Deuteronomy 31 / Joshua 1 “be strong” link; a draft Acts 7 entry and the Deuteronomy 31 unit note were replaced here (Sukkah 51b; Psalm 132). Hattusili I's Testament, Edfu, Dendera and Sukkah 51b appear nowhere else in content/."
     ]
   }
 }
