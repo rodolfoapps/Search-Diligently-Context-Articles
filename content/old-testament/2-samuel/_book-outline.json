@@ -1,0 +1,39 @@
+{
+  "book": "2 Samuel",
+  "sections": [
+    {
+      "id": "kingdom",
+      "title": "David's kingdom established",
+      "range": "1:1-10:19",
+      "subsections": [
+        { "id": "lament", "title": "News of Saul's death; David's lament", "range": "1:1-1:27" },
+        { "id": "civil-war", "title": "King over Judah; war with Saul's house", "range": "2:1-4:12" },
+        { "id": "jerusalem", "title": "King over all Israel; Jerusalem and the ark", "range": "5:1-6:23" },
+        { "id": "covenant", "title": "The covenant with David", "range": "7:1-7:29" },
+        { "id": "victories", "title": "Victories, Mephibosheth, and the Ammonite war", "range": "8:1-10:19" }
+      ]
+    },
+    {
+      "id": "consequences",
+      "title": "Sin and its consequences",
+      "range": "11:1-20:26",
+      "subsections": [
+        { "id": "bathsheba", "title": "David, Bathsheba, and Uriah; Nathan's parable", "range": "11:1-12:31" },
+        { "id": "amnon-absalom", "title": "Amnon, Tamar, and Absalom's return", "range": "13:1-14:33" },
+        { "id": "absalom-revolt", "title": "Absalom's revolt and death; the king returns", "range": "15:1-19:43" },
+        { "id": "sheba", "title": "Sheba's revolt", "range": "20:1-20:26" }
+      ]
+    },
+    {
+      "id": "appendix",
+      "title": "David's last words and deeds",
+      "range": "21:1-24:25",
+      "subsections": [
+        { "id": "gibeonites", "title": "The Gibeonites avenged; the giants of Gath", "range": "21:1-21:22" },
+        { "id": "song", "title": "David's song of deliverance", "range": "22:1-22:51" },
+        { "id": "last-words", "title": "David's last words; his mighty men", "range": "23:1-23:39" },
+        { "id": "census", "title": "The census, the plague, and Araunah's threshing floor", "range": "24:1-24:25" }
+      ]
+    }
+  ]
+}
