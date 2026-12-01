@@ -1,0 +1,192 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 6,
+  "status": "draft",
+  "overview": "Solomon turns to the congregation and blesses them: the God who once chose no city and no ruler has now chosen Jerusalem and David, and the house David longed to build is finished. Then, on a bronze platform in the middle of the court, Solomon kneels, spreads his hands toward heaven and prays. He asks God to keep his word to David, admits that the heaven of heavens cannot contain him, and names the times Israel will pray toward this house: a disputed oath, defeat, drought, plague, a stranger's request, war and captivity.\n\nThe ending is new. In Kings the prayer closes by recalling Moses and the iron furnace of Egypt (1 Kings 8:51–53). Here Solomon instead calls on the LORD to arise into his resting place with the ark and to remember the mercies of David, words taken from Psalm 132. A prayer that opens with the exodus (v. 5) ends with David.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It ends with Cyrus's decree of 538 BC (36:22–23) and its genealogies run later still, so it is post-exilic; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The feast of the seventh month (5:3) after the temple was finished, about 959 BC on Thiele's dates; other chronologies differ by a few years."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The temple court in Jerusalem. Solomon prays from a bronze stand five cubits square and three cubits high, set in the middle of the court (v. 13)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Kings 8:12–50a, almost word for word. Chronicles adds vv. 5b–6a and 13, and in place of 1 Kings 8:50b–53 closes with vv. 40–42, adapted from Psalm 132:8–10."
+    }
+  ],
+  "hermeneutics": "The extra lines about Jerusalem in vv. 5–6 may be older than they look. In the standard Hebrew of 1 Kings 8:16, God says he chose no city to build a house “that my name might be therein,” and then that he chose David; the choice of Jerusalem is missing. Chronicles has the full pair: no man chosen as ruler, but Jerusalem chosen “that my name might be there,” and David chosen to rule. A fragment of Kings from Qumran Cave 4 (4Q54, about 50–25 BC) contains this verse, and scholars who have studied it report the longer reading. Many textual critics think a scribe of Kings let his eye jump from the first “that my name might be there” to the second. If so, the Chronicler did not invent the double choice of city and king. He copied it from a fuller Kings, and it is the hinge of the whole prayer.\n\nSolomon's last words (vv. 41–42) come from Psalm 132, one of the fifteen “songs of degrees” (Psalms 120–134) that pilgrims sang going up to the temple. The Mishnah, describing the water-drawing celebration of the feast of tabernacles in the second temple, says the Levites stood with their instruments on fifteen steps between the court of Israel and the court of the women, steps that matched the fifteen songs (m. Sukkah 5:4). Chronicles sets this prayer at the same feast, in the seventh month (5:3; 7:8–10). The Chronicler's readers would have recognized the close of Solomon's prayer as a festival song they still sang on the way up to the temple.",
+  "breakdown": [
+    {
+      "range": "6:1-2",
+      "label": "God in thick darkness; a house for him for ever"
+    },
+    {
+      "range": "6:3-11",
+      "label": "The blessing: Jerusalem and David chosen, the promise kept"
+    },
+    {
+      "range": "6:12-17",
+      "label": "Kneeling on a bronze stand: keep thy word to David"
+    },
+    {
+      "range": "6:18-21",
+      "label": "Will God dwell with men? Hear from thy dwelling place"
+    },
+    {
+      "range": "6:22-31",
+      "label": "Petitions: an oath, defeat, drought, famine and plague"
+    },
+    {
+      "range": "6:32-33",
+      "label": "The stranger from a far country"
+    },
+    {
+      "range": "6:34-39",
+      "label": "War and captivity: praying toward land, city and house"
+    },
+    {
+      "range": "6:40-42",
+      "label": "Arise into thy resting place; remember David"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the prayer moves in sequence from blessing to petitions to a closing psalm, in the order Kings gives it.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "6:1-11",
+        "text": "Solomon's words and blessing"
+      },
+      {
+        "label": "2",
+        "ref": "6:12-21",
+        "text": "The prayer opens: will God dwell with men?"
+      },
+      {
+        "label": "3",
+        "ref": "6:22-39",
+        "text": "Seven petitions"
+      },
+      {
+        "label": "4",
+        "ref": "6:40-42",
+        "text": "Eyes open, ears attent; arise, remember David"
+      }
+    ],
+    "notes": [
+      "**From heaven:** where Kings asks God to hear “in heaven,” Chronicles adds the preposition *min*, so that God hears “from heaven” 7 times (vv. 21, 23, 25, 30, 33, 35, 39). Only v. 27 keeps Kings' wording.",
+      "**Egypt and David:** Egypt is named 4 times in Kings' version of the prayer (1 Kings 8:16, 21, 51, 53) and once here (v. 5). David is named 9 times, and the prayer's last words are “David thy servant.”",
+      "**The psalm adjusted:** Psalm 132:9 clothes the priests with righteousness; v. 41 clothes them with salvation, the word of Psalm 132:16. The psalm's “for thy servant David's sake” becomes “remember the mercies of David,” the phrase of Isaiah 55:3."
+    ]
+  },
+  "unit": {
+    "current": "dedication",
+    "notes": [
+      "The dedication subsection runs from the ark's entry (5:2) to the LORD's night answer (7:22). This chapter stands at its center: the blessing and prayer that the fire of 7:1 and the vision of 7:12–22 answer.",
+      "**Back:** “arise... into thy resting place” fulfills David's wish to build “an house of rest for the ark” (1 Chronicles 28:2). **Forward:** fire falls the moment Solomon stops praying (7:1), and the LORD's reply repeats v. 40 almost word for word (7:15)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 133",
+      "date": "revealed November 1831",
+      "text": "The Church's footnote to v. 6, where God says “I have chosen Jerusalem,” points to D&C 133:21–24. That revelation looks ahead to the Lord's coming, when he will utter his voice out of Zion and “speak from Jerusalem,” and the land of Jerusalem and the land of Zion will be turned back into their own place. The city Solomon calls chosen stands beside a second Zion, and the Lord speaks from both.",
+      "cite": "2 Chronicles 6:6 footnote a; D&C 133:21–24"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 109",
+      "date": "Kirtland Temple dedication, March 27, 1836",
+      "text": "The Kirtland Temple prayer ends with the lines of v. 41, but it changes the number. Solomon asks God not to turn away the face of “thine anointed,” the king; the 1836 prayer asks that “these, thine anointed ones,” be clothed with salvation. Earlier it had asked that the anointing of the Lord's ministers be sealed upon them with power from on high, so the anointed of the closing line are the church's ministers rather than a single king.",
+      "cite": "D&C 109:35, 80"
+    },
+    {
+      "group": "jewish",
+      "source": "Nehemiah 1; Ezra 9",
+      "date": "5th century BC",
+      "text": "The word for God's “attent” ear in v. 40 (*qashshuv*) occurs only five times in the Hebrew Bible: here, in God's answer (7:15), in Psalm 130:2, and twice in Nehemiah's prayer. Nehemiah, a captive serving the Persian king at Susa, prays as v. 37 pictures: he confesses that he and his father's house have sinned, recalls the promise to gather the scattered to the place chosen for God's name, and asks that God's ear be attentive and his eyes open. Ezra likewise falls on his knees and spreads out his hands to confess, as Solomon does in v. 13.",
+      "cite": "Nehemiah 1:6–9, 11; Ezra 9:5–6"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed) and Radak",
+      "date": "11th–13th century",
+      "text": "Both commentators ask why v. 13 breaks off the prayer to describe a bronze stand. Their answer is practical: Solomon had to stand higher than the crowd so that all Israel could see him and hear him, and once the verse had paused to say so, it had to repeat that he spread his hands toward heaven. Radak keeps the ordinary meaning of the Hebrew *kiyyor*, a copper laver, the word used for the temple's basins (4:6), and has Solomon stand on it.",
+      "cite": "Rashi on 2 Chronicles 6:12–13; Radak on 2 Chronicles 6:13"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak takes the question of v. 18 at face value. God cannot have a place that contains him, because the world is contained in God, not God in the world, so the temple is his house only in a figure of speech. What Solomon asks, he says, is that prayers offered there be heard sooner than prayers elsewhere, as though the temple were a mediating angel, even though God hears a sincere heart anywhere.",
+      "cite": "Radak on 2 Chronicles 6:18"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "Besides the plain sense, a dispute settled by an oath, Rashi records an older reading from the Tosefta that applies vv. 22–23 to the wife accused of adultery in Numbers 5. The oath “before thine altar” is the priest setting her before the LORD, repaying the wicked is the curse of the bitter water, and justifying the righteous is her vindication. As the water tests her, the reading adds, so it tests the man.",
+      "cite": "Rashi on 2 Chronicles 6:22–23 (Tosefta Sotah)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "Rashi notices that the stranger's petition has no condition. For Israel, Solomon asks God to render to every man according to his ways (v. 30), but for the foreigner, to do “according to all that the stranger calleth” (v. 33). An Israelite whose prayer goes unanswered blames his own sins and searches his deeds, Rashi explains, while a stranger who has walked many roads to pray here would go home saying this God is no more real than the others.",
+      "cite": "Rashi on 2 Chronicles 6:30–33"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "Rashi reads “arise... into thy resting place” (v. 41) as the end of the ark's travels, from Shiloh to Nob to Gibeon and now no further. It is the ark of God's strength, he says, because of the wonders it did among the Philistines, when even the cows that drew it home sang. The priests' “salvation” is that they will no longer wander from place to place.",
+      "cite": "Rashi on 2 Chronicles 6:41; b. Avodah Zarah 24b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "Augustine's sermon on Psalm 132 (131 in his Latin Bible) reads the lines Solomon prays in vv. 41–42 as a prophecy of Easter. “Arise” is spoken to the Lord who slept in death, and the ark of his sanctification is his Church, which will rise because its Head rose first; some, he notes, took the ark to be the body born of Mary. The priests clothed with righteousness are the royal priesthood clothed with faith.",
+      "cite": "Exposition on Psalm 132, 8–10 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Revelation 21",
+      "date": "late 1st century AD",
+      "text": "A labelled link, not a citation. Chronicles words Solomon's question differently from Kings: will God dwell with men on the earth (v. 18), where 1 Kings 8:27 lacks “with men.” The Greek of Chronicles has the phrase *meta anthrōpōn* that John hears from heaven at the end of Revelation, “the tabernacle of God is with men,” in a new Jerusalem that has no temple at all (21:22).",
+      "cite": "Revelation 21:3, 22; 2 Chronicles 6:18 (Septuagint)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py; Hebrew via scripts/tools/heb.py --book 2Chr, 1Kgs, Ps, Isa, Neh (Westminster Leningrad Codex); whole-Bible lemma search of .cache/heb for 7183",
+      "churchofjesuschrist.org study API, 2 Chronicles 6 footnotes",
+      "1-kings-008.json read first; its Parallel accounts, Hermeneutics (Nabonidus, LXX shir/yashar), D&C 109 entries, Josephus, Shabbat 30a, Moed Katan 9a, Berakhot 30a, Justin and Eusebius are not repeated",
+      "4Q54 (4QKings): Trebolle Barrera, preliminary edition (1992); DSS English Bible transcription (dssenglishbible.com/scroll4Q54.htm); secondary summaries of the 1 Kings 8:16 plus and its loss by homoioteleuton (Halpern–Lemaire, The Books of Kings, 2010; BIOSCS 19)",
+      "Mishnah Sukkah 5:4 (sefaria.org, Davidson ed.)",
+      "Rashi (attributed) on II Chronicles, trans. Rosenberg, and Radak on Chronicles, trans. Berger (sefaria.org)",
+      "Augustine, Exposition on Psalm 132 (newadvent.org, NPNF 1.8); Septuagint 2 Chronicles 6:18 (ebible.org grcbrent)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): min ha-shamayim in 2 Chr 6 at vv. 21, 23, 25, 30, 33, 35, 39 (7x; lemma 4480 also at 6:5 in min ha-yom); v. 27 ha-shamayim without min; 1 Kgs 8:30, 32 el/ha-shamayim, 1 Kgs 8 has min only at 8:8, 10, 16. Mitsrayim (4714) 4x in 1 Kgs 8:12–53 (16, 21, 51, 53), 1x in 2 Chr 6 (v. 5). David (1732) 9x in 2 Chr 6 (4, 6, 7, 8, 10, 15, 16, 17, 42); v. 42 ends zekhor le-chasdei David avdekha. Qashshuv (7183) in the whole Hebrew Bible only at 2 Chr 6:40; 7:15; Neh 1:6, 11; Ps 130:2. 6:16 be-torati vs 1 Kgs 8:25 lefanai; 6:18 adds et-ha'adam vs 1 Kgs 8:27. 6:5–6 vs 1 Kgs 8:16: Chronicles has ve-lo vacharti ve-ish ... va-evchar bi-Yerushalayim lihyot shemi sham. Ps 132:9 tsedeq vs 6:41 teshu'ah; Ps 132:16 yesha'; Ps 132:10 ba'avur David vs 6:42 chasdei David; Isa 55:3 chasdei David. 6:13 kiyyor (3595), as 4:6. Hebrew and KJV verse numbers agree in ch. 6.",
+      "VERIFIED (KJV/LDS text): 2 Chronicles 6:1–42; 4:6; 5:3; 7:1, 8–10, 15; 1 Kings 8:16, 21, 27, 50–53; 1 Chronicles 28:2; Psalms 132:1, 8–10, 16; Isaiah 55:3; Nehemiah 1:4–11; Ezra 9:5–6; Revelation 21:3, 22; D&C 109:35, 78–80; D&C 133:21–24.",
+      "VERIFIED (Church footnotes, Dec 2026): 6:1a 1 Kgs 8:12 (12–52); 6:6a 2 Chr 12:13, D&C 133:21 (21–24); 6:14a 1 Kgs 8:23; 6:41a 1 Chr 28:2; 6:42a Ps 132:1. No JST change.",
+      "VERIFIED (secondary): 4Q54 dated 50–25 BC, contains 1 Kgs 8:16–18; the plus matching 2 Chr 6:5b–6a reported in 4QKgs and explained as homoioteleuton in MT (Halpern–Lemaire 2010 excerpt; BIOSCS 19). REVIEWER NOTE: the reading was checked through secondary reports, not the DJD plate; the text says “scholars ... report.”",
+      "VERIFIED (online texts, Dec 2026): m. Sukkah 5:4 (fifteen steps, fifteen Songs of Ascents, Levites with instruments, water libation); Rashi on 2 Chr 6:12–13 (stand so all could see and hear; repetition of spread hands), 6:22–23 (Tosefta Sotah: oath of the sotah, water tests him as her), 6:30–33 (Israelite blames his sins; stranger would complain), 6:41 (Shiloh, Nob, Gibeon; ark of might for wonders among Philistines; Avodah Zarah 24b cows sang; priests no longer wander); Radak 6:13 (copper laver, stood on it so all could see), 6:18 (world contained in God; temple like a mediating angel; prayers heard more quickly); Augustine Exp. Ps. 132 §§8–10 (Arise to the Lord who slept; ark = Church, or the body born of Mary; priests clothed with faith); LXX 2 Chr 6:18 katoikēsei Theos meta anthrōpōn.",
+      "CLASH CHECK (Dec 2026): 1-kings-008 uses the Nabonidus Ur cylinder and the LXX of 1 Kgs 8:12–13, 16, 65; this chapter's 4Q54 point is a different witness and a different claim (the line lost from MT, not the Greek's choice of Jerusalem). It also uses D&C 109:1, 8, 21, 54–57, 61–62, 80; here 109:80 is used only for the change to “anointed ones” with 109:35, a new point. leviticus-021 uses m. Middot 2:5; no chapter uses m. Sukkah 5:4 or the Songs of Ascents. Acts 7:47–49 (exodus-025/-035/-036) avoided for v. 18. D&C 133:21, Nehemiah 1, Ezra 9:5, Radak 6:13 and 6:18, Rashi 6:22–23, 6:33, 6:41, Augustine on Psalm 132 and Revelation 21:3 appear nowhere else in content/. Rashi's citation of Avodah Zarah 24b (singing cows) is used in 1-samuel-006 and 1-chronicles-016 for other points; here it is only Rashi's reason for “ark of thy strength.”"
+    ]
+  }
+}

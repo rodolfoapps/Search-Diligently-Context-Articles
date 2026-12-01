@@ -1,0 +1,219 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 24,
+  "status": "draft",
+  "overview": "Joash, king at seven, reigns forty years and does right all the days of Jehoiada the priest. He orders the temple repaired, and when the Levites are slow he has a chest set at the gate for the collection Moses laid on Israel. The people give gladly and the work is finished. Jehoiada dies at 130 and is buried among the kings. Then the princes bow to Joash, he listens, and Judah turns to idols. The Spirit comes on Jehoiada's son Zechariah, who warns them, and at the king's order they stone him in the temple court. Dying, he says, “The LORD look upon it, and require it.” Within the year a small Aramean force routs Judah, and Joash's servants kill him.\n\nFollow the verb “forsake.” Zechariah says, “Because ye have forsaken the LORD, he hath also forsaken you” (v. 20); the narrator repeats the charge (v. 24), and the Arameans leave, literally forsake, Joash in his wounds (v. 25).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the ‘Chronicler’) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It ends with Cyrus's decree of 538 BC (36:22–23) and its genealogies run later still, so it is post-exilic; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "Joash reigned about 835–796 BC on Thiele's chronology; others differ slightly. Zechariah's death and the Aramean raid fall in his last years."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The temple in Jerusalem: the chest at the gate (v. 8) and the court where Zechariah was stoned (v. 21); Judah overrun by an army from Damascus (vv. 23–24)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Kings 12. Jesus refers to the killing of Zacharias “between the temple and the altar” in Matthew 23:35 and Luke 11:51."
+    }
+  ],
+  "hermeneutics": "In Kings the repairs are paid from money already coming into the temple (2 Kings 12:4). Chronicles calls it “the collection of Moses” (vv. 6, 9), the half shekel of Exodus 30:12–16, gathered from every city “from year to year” (v. 5). The Chronicler's readers knew such a levy. In Nehemiah's covenant the people bind themselves to a third of a shekel yearly “for the service of the house of our God” (Nehemiah 10:32). At Elephantine on the Nile, a papyrus list of about 400 BC records more than a hundred members of the Jewish garrison, men and women, each of whom gave two shekels for the god YHW; the total was then divided among YHW and two other deities (Cowley 22). A per-head temple contribution, collected and written down by officials, was ordinary in the Persian period. The chest at the gate and the daily count by the king's scribe and the high priest's officer (vv. 8–11) describe a system those readers would recognize.\n\nJehoiada is buried “among the kings” (v. 16), and Joash is not (v. 25). Readers of the 4th century BC knew priests with near-royal standing. A small silver coin of the province of Yehud from that century carries the name “Yohanan the priest,” beside coins struck for governors; scholars debate whether he was the high priest Johanan of Nehemiah 12:22 or a later holder of the office. A priest whose name could appear on the province's money makes Jehoiada's burial among the kings less surprising. What stands out is the king who “remembered not the kindness” of the priest who had made him king (v. 22).",
+  "breakdown": [
+    {
+      "range": "24:1-3",
+      "label": "Joash's reign under Jehoiada; two wives and children"
+    },
+    {
+      "range": "24:4-7",
+      "label": "Repairs ordered; the Levites delay; Athaliah's damage"
+    },
+    {
+      "range": "24:8-14",
+      "label": "The chest at the gate; the temple restored; vessels made"
+    },
+    {
+      "range": "24:15-16",
+      "label": "Jehoiada dies at 130, buried among the kings"
+    },
+    {
+      "range": "24:17-19",
+      "label": "The princes' homage; idols; the prophets ignored"
+    },
+    {
+      "range": "24:20-22",
+      "label": "Zechariah's warning, stoning, and dying words"
+    },
+    {
+      "range": "24:23-27",
+      "label": "Aramean defeat; Joash murdered and buried outside the royal tombs"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two contrasting halves, before and after Jehoiada's death (a diptych). Not a chiasm.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "24:2",
+          "text": "Right all the days of Jehoiada"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "24:17",
+          "text": "After Jehoiada, the king hearkens to the princes"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "24:4-14",
+          "text": "The house of the LORD repaired"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "24:18-21",
+          "text": "The house of the LORD left; a prophet stoned in its court"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "24:15-16",
+          "text": "The priest buried among the kings"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "24:25",
+          "text": "The king not buried in the kings' tombs"
+        }
+      }
+    ],
+    "notes": [
+      "**Forsake:** *‘azav* comes 5 times, all after Jehoiada's death (vv. 18, 20 twice, 24, 25). Judah forsakes the LORD's house, Zechariah turns the verb back on them, and the Arameans “left” Joash wounded.",
+      "**Jehoiada:** named 11 times. The last two are in the king's guilt: he forgot what “Jehoiada his father” had done (v. 22) and died for “the blood of the sons of Jehoiada” (v. 25).",
+      "**Burial:** *qavar* comes 3 times, once for the priest among the kings (v. 16) and twice for the king outside their tombs (v. 25)."
+    ]
+  },
+  "unit": {
+    "current": "jehoram-joash",
+    "notes": [
+      "The chapter closes the unit of chs. 21–24. The child saved in the temple (22:12) grows into the king who has a man killed in its court, and the unit ends, as it began with Jehoram, with a king denied the royal tombs.",
+      "**Back:** “the LORD look upon it, and require it” (v. 22) recalls Abel's blood crying from the ground (Genesis 4:10). **Forward:** Jesus joins the two deaths, “from the blood of Abel unto the blood of Zacharias,” and in Luke it “shall be required of this generation” (Luke 11:51)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Bible Dictionary and the Times and Seasons",
+      "date": "1842; LDS Bible Dictionary (current)",
+      "text": "The Church's Bible Dictionary lists two men named Zacharias: the father of John the Baptist, and the one slain between the temple and the altar, for whom it cites Matthew 23:35, Luke 11:51 and this chapter (vv. 20–22). An unsigned 1842 editorial in the Nauvoo *Times and Seasons*, published while Joseph Smith was its editor, took another view: John's father, it said, was “slain by Herod's order, between the porch and the altar,” as Jesus had said. The two readings answer Matthew's question differently.",
+      "cite": "Bible Dictionary, “Zacharias”; Times and Seasons 3 (1 September 1842), “Persecution of the Prophets”"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes on vv. 19–20",
+      "date": "LDS edition, 1979 (current)",
+      "text": "At the prophets the LORD sent (v. 19) the footnote cites Nephi's warning that “ye have rejected the prophets” (2 Nephi 27:5). At Zechariah's question why they cannot prosper (v. 20) it cites Mosiah 7:29, where the Lord will not succor his people in their transgression but will hedge up their ways so that they prosper not. Both link Zechariah's sentence to the Book of Mormon's teaching that rejecting the prophets ends a people's prosperity.",
+      "cite": "2 Chronicles 24:19 footnote b; 24:20 footnote b; 2 Nephi 27:5; Mosiah 7:29"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Chronicles",
+      "date": "c. 4th–8th century",
+      "text": "The Aramaic Targum says what Zechariah saw: the king and people offering incense to an idol on the altar of the temple on the Day of Atonement, while the priests were kept from the day's sacrifices. The “Spirit of God” of v. 20 becomes the spirit of prophecy. The Day of Atonement setting reappears in the midrash and in the Targum to Lamentations.",
+      "cite": "Targum of Chronicles 24:20"
+    },
+    {
+      "group": "jewish",
+      "source": "Ecclesiastes Rabbah and Lamentations Rabbah",
+      "date": "c. 6th–8th century (older material)",
+      "text": "These midrashim read “stood above the people” (v. 20) as pride: Zechariah thought himself above them, being priest, prophet, judge and kin of the king, and spoke down to them. Rabbi Yudan counts seven sins in the one killing: they killed a priest, a prophet and a judge, shed innocent blood, defiled the temple court, and did it on a Sabbath that was the Day of Atonement. Rabbi Aha places the stoning in the priests' court, and his blood was left uncovered, as in Ezekiel 24:7–8.",
+      "cite": "Ecclesiastes Rabbah 10:4; Lamentations Rabbah, Petichta 23"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Gittin and Sanhedrin",
+      "date": "c. AD 500",
+      "text": "The Talmud takes “require it” literally. When Nebuzaradan entered the temple in 586 BC he found Zechariah's blood still seething, and the priests at last admitted it was a prophet's blood. He killed sages, young priests and schoolchildren over it until the blood rested, then, fearing his own guilt, fled and became a convert.",
+      "cite": "b. Gittin 57b; b. Sanhedrin 96b"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Lamentations",
+      "date": "c. 5th–7th century",
+      "text": "Lamentations 2:20 asks whether priest and prophet should be slain in the sanctuary of the Lord. The Aramaic Targum answers with this story, but calls the victim Zechariah son of Iddo, the high priest and faithful prophet, killed on the Day of Atonement. That joins him to the family of the later prophet, “Zechariah, the son of Berechiah, the son of Iddo” (Zechariah 1:1), as Matthew's son of Barachias seems to do.",
+      "cite": "Targum Lamentations 2:20; Zechariah 1:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed), Radak and Seder Olam",
+      "date": "c. 2nd–12th century",
+      "text": "Why did a temple built by Solomon need repair so soon? The commentary under Rashi's name counts 125 years from its completion to Joash and argues it would have lasted to Josiah if Athaliah's sons had not broken it up (v. 7). Radak and Seder Olam count 155 years. Seder Olam adds that when corruption was born in Solomon's day, Jehoiada the repairer was born, which fits his 130 years (v. 15).",
+      "cite": "Rashi and Radak on 2 Chronicles 24:7; Seder Olam Rabbah 18"
+    },
+    {
+      "group": "jewish",
+      "source": "Maimonides, Guide for the Perplexed",
+      "date": "c. 1190",
+      "text": "Maimonides ranks degrees of prophecy. The second is speaking by the holy spirit, when a man feels a new power that moves him to speak while fully awake. His examples include Jahaziel (20:14), Azariah son of Oded (15:1), and “Zechariah, son of Jehoiada the priest.”",
+      "cite": "Guide for the Perplexed 2.45 (Friedländer)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Matthew and Luke",
+      "date": "1st century AD",
+      "text": "Jesus warns that all the righteous blood shed on the earth will come on his generation, from righteous Abel “unto the blood of Zacharias son of Barachias,” slain between the temple and the altar. Luke names no father and adds that the blood shall be required, the verb of v. 22. Since the Talmud's order of books ends with Chronicles (Bava Batra 14b), many read the pair as the first and last murders in the Hebrew Bible. A few manuscripts of Matthew, Codex Sinaiticus among them, and Eusebius lack the words son of Barachias.",
+      "cite": "Matthew 23:35; Luke 11:50–51; Genesis 4:8–10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Commentary on Matthew",
+      "date": "AD 398",
+      "text": "Jerome weighs the options. The minor prophet Zechariah has the right father but no recorded murder, and the temple lay in ruins in his day. Jerome prefers the son of Jehoiada, killed in the temple court, and explains “Barachias” as Hebrew for “blessed of the Lord,” a title for Jehoiada. He adds that the Gospel used by the Nazarenes reads “son of Joiada.”",
+      "cite": "Jerome on Matthew 23:35, in Aquinas, Catena Aurea (Newman, 1841)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Protevangelium of James",
+      "date": "2nd century AD",
+      "text": "This early infancy story makes Matthew's Zacharias the father of John the Baptist. Herod demands to know where John is hidden, Zacharias refuses, and he is murdered at the temple at daybreak. A voice says “his blood shall not be wiped up until his avenger come,” and the priests find it turned to stone, a motif close to the rabbis' blood that would not rest.",
+      "cite": "Protevangelium of James 23–24 (ANF 8)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen and Chrysostom",
+      "date": "3rd century; c. AD 390",
+      "text": "Origen passes on a tradition that John's father was killed for letting Mary, after the birth, stand in the place of the temple reserved for virgins; Jerome dismissed it as lacking Scripture's authority. Chrysostom lists three candidates, John's father, the prophet, and a priest with two names whom Scripture calls the son of Jehoiada, without choosing. He stresses the double outrage: holy men slain in a holy place.",
+      "cite": "Origen on Matthew 23:35, in Catena Aurea; Chrysostom, Homilies on Matthew 74"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Japhet, I and II Chronicles (OTL, 1993); Williamson, 1 and 2 Chronicles (NCB, 1982); Klein, 2 Chronicles (Hermeneia, 2012)",
+      "Elephantine collection list (Cowley 22; TAD C3.15): Berlin papyrus record, Posen Library, JWA encyclopedia; Yehud coin of Yohanan the priest: Barag, INJ 9 (1986–87), and summaries",
+      "Church footnotes to 2 Chronicles 24, Matthew 23 and Luke 11; Bible Dictionary ‘Zacharias’ (churchofjesuschrist.org); Times and Seasons 1 September 1842 (Joseph Smith Papers); L. H. Wilson, ‘The Confusing Case of Zacharias,’ Religious Educator 14/2 (2013)",
+      "Targum of II Chronicles 24 (Aramaic, Sefaria); Targum Lamentations 2:20 (Brady, Sefaria); Kohelet Rabbah 10:4 and Eikhah Rabbah Petichta 23 (Sefaria Midrash Rabbah 2022); b. Gittin 57b, b. Sanhedrin 96b, b. Bava Batra 14b (Davidson); Rashi (attributed) and Radak on II Chronicles 24; Seder Olam Rabbah 18 (Hebrew); Guide 2.45 (Friedländer 1903, Sefaria)",
+      "Catena Aurea on Matthew 23 (Newman 1841, ccel.org); Protevangelium of James 23–24 (ANF 8); Chrysostom, Homily 74 on Matthew (NPNF 1.10)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book 2Chr"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book 2Chr): ‘azav (5800) 5x: 24:18, 20, 20, 24, 25; Jehoiada (3077) 11x: vv. 2, 3, 6, 12, 14, 14, 15, 17, 20, 22, 25; qavar (6912) 3x: 24:16, 25, 25. Hebrew and KJV number ch. 24 the same (27 verses).",
+      "VERIFIED (KJV/LDS text): 2 Chronicles 24:1–27; 15:1; 20:14; 22:12; 2 Kings 12:4; Exodus 30:12–16; Nehemiah 10:32; 12:22; Genesis 4:8–10; Lamentations 2:20; Ezekiel 24:7–8; Zechariah 1:1; Matthew 23:35; Luke 11:50–51; 2 Nephi 27:5; Mosiah 7:29.",
+      "VERIFIED (Church footnotes, Dec 2026): 6a Ex 30:16; 6b Num 1:53; 11a 2 Kgs 12:10; 14a 2 Kgs 12:13; 18a 1 Kgs 14:23; 19a TG Authority; 19b 2 Ne 27:5; 19c TG Preaching; 20a TG God, Spirit of; 20b Mosiah 7:29 (29–31); 21a TG Martyrdom, Prophets, Rejection of; 25a IE severely wounded; 25b 2 Chr 28:27; 26a OR Jozachar. Matt 23:35 footnotes: TG Martyrdom; TG Righteousness; Luke 11:51; Luke 11:51a Matt 23:35. Bible Dictionary ‘Zacharias’ (1) father of John, (2) ‘Slain between the temple and the altar (Matt. 23:35; Luke 11:51; see also 2 Chr. 24:20–22).’ No JST on this chapter.",
+      "VERIFIED (Joseph Smith Papers, Times and Seasons 1 Sept 1842): ‘Persecution of the Prophets’: ‘When his father refused to discover his hiding place, … was slain by Herod's order, between the porch and the altar, as Jesus said.’ JSP introduction: unclear how involved JS was in this issue, though he took editorial responsibility. Wilson (2013) argues JS did not write it; TPJS 261 attributes it to him. Both points are stated in the entry without taking sides.",
+      "VERIFIED (online texts, Dec 2026): Targum 24:20 (רוח נבואה; incense to an idol on the altar on Yom Kippur; priests prevented from the offerings); Kohelet Rabbah 10:4 and Petichta 23 (‘above the people’ = considered himself greater; son-in-law of the king, priest, prophet, judge; R. Yudan's seven transgressions; R. Aha: priests' court; Ezek 24:7–8); b. Gittin 57b and Sanhedrin 96b (blood seething; Nebuzaradan; sages, schoolchildren, young priests; converted); Targum Lam 2:20 (‘Zechariah son of Iddo, the High Priest and faithful prophet… on the Day of Atonement’); Rashi 24:7 (125 years; would have lasted to Josiah); Radak 24:7 (155 years); Seder Olam 18 (קנ״ה שנה; ‘משנולדה קלקלה בימי שלמה, נולד יהוידע המתקן’); Guide 2.45 second degree (Zechariah son of Jehoiada, 2 Chr 24:20); b. Bava Batra 14b (Writings end with Ezra and Chronicles); Catena Aurea Mt 23:35 (Jerome: eleventh of the Twelve, temple in ruins; Barachias = ‘Blessed of the Lord’; Nazarene gospel ‘son of Joiada’; Origen: virgins' place tradition; Jerome: ‘no Scripture authority’); Protevangelium 23–24 (‘his blood shall not be wiped up until his avenger come’; blood turned into stone); Chrysostom Hom. 74 (‘Some say, the father of John; some, the prophet; some, a priest with two different names’; outrage twofold).",
+      "VERIFIED (secondary): Cowley 22 lists 100+ contributors at two shekels each to YHW, total divided with Eshembethel and Anathbethel, dated c. 419/400 BC (Porten–Yardeni; JWA gives 400 BC); Yohanan the priest coin, mid-4th century BC, identity debated (Barag); Matt 23:35 ‘son of Barachias’ omitted by Sinaiticus (first hand) and Eusebius per standard apparatus summaries (Wikipedia ‘Codex Sinaiticus’; older commentary).",
+      "CHRONICLER ANGLE: 2-kings-012 (Gath trench, Hazael booty inscriptions, Josephus 9.8.2–4 including Zechariah's stoning, Rashi on Kings with Exodus Rabbah 8:2 on Joash deified, Mishnah Shekalim, Bava Batra 9a, Ketubot 106b on the vessels, Rashi with the Sifre/Mekhilta on the Ammonite and Moabite assassins) is not repeated. 2-kings-012 left out early Christian sources on Matthew 23:35 because they belong to this chapter; they are used here.",
+      "CLASH CHECK (Dec 2026): 2-kings-025 uses b. Sanhedrin 96b for Nebuzaradan's pride (‘a nation already dead’), and 2-kings-005, 2-kings-019 and isaiah-037 use Gittin 57b for Naaman and Sennacherib's descendants; Zechariah's seething blood is used nowhere else. 1-chronicles-012 cites ‘the spirit clothed’ (labesh) for Amasai only. Cowley 22, the Yohanan coin (1-chronicles-017 uses the Yehezqiyah governor coins for another point), Targum Lamentations, Kohelet Rabbah 10:4, Petichta 23, Guide 2.45, the Protevangelium's Zacharias and the Times and Seasons editorial are not used elsewhere. Guide 2.45 also names Jahaziel (ch. 20) and Azariah (ch. 15): the writers of those chapters should not reuse it for the same point."
+    ]
+  }
+}

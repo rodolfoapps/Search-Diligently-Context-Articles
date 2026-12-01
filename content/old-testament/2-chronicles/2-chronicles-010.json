@@ -1,0 +1,171 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 10,
+  "status": "draft",
+  "overview": "Rehoboam goes to Shechem to be made king, and Jeroboam, called back from Egypt, comes with all Israel to ask that the heavy yoke Solomon laid on them be eased. The old men who served Solomon advise kindness and good words; the young men he grew up with tell him to promise scorpions. On the third day he answers roughly. Israel cries “every man to your tents,” stones Hadoram, the officer over the tribute, and Rehoboam escapes to Jerusalem in his chariot.\n\nVerse 15 says the turn came from God, to fulfil what Ahijah the Shilonite had told Jeroboam. Chronicles never tells that story. Ahijah’s torn garment and Solomon’s idolatry are in Kings (1 Kings 11), and the Chronicler leaves them out while pointing to them, trusting his readers to know the older book.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the “Chronicler”) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It ends with Cyrus’s decree of 538 BC (36:22–23) and its genealogies run later still, so it is post-exilic; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "Just after Solomon’s death. The kingdom divides about 931/930 BC on Thiele’s chronology; other reckonings differ by a few years."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Kings 12:1–19, almost word for word. In v. 7 Chronicles drops the old men’s advice that the king “be a servant unto this people,” and has him be kind and please them instead."
+    }
+  ],
+  "hermeneutics": "The word for yoke (*‘ol*) comes seven times in vv. 4–14, and in the ancient Near East it was the language of conquest. Assyrian kings used it for subject peoples. Tukulti-Ninurta I says that after defeated rulers swore by the great gods he laid on them the yoke of his lordship and sent them home, and Sennacherib and his successors tell of kings who bowed to their yoke and then paid tribute. Israel’s spokesmen reach for that word to describe what Solomon, their own king, had done to them (v. 4), and Rehoboam answers in the same terms: he will add to it. To the northern tribes the house of David had begun to look like a foreign overlord, and the cry “What portion have we in David?” (v. 16) follows from that.\n\n“Unto this day” (v. 19) was still true when Chronicles was written. In the Persian period the old northern kingdom was the province of Samaria, with its own governors. In 407 BC the Jewish garrison at Elephantine in Egypt, whose temple of Yahu had been destroyed, petitioned Bagohi, governor of Judah, for help to rebuild it, and added that it had written the same request to Delaiah and Shelemiah, sons of Sanballat the governor of Samaria. Both provinces worshiped the God of Israel, and each was governed apart from the other. The Chronicler’s first readers lived beside that second Israel. He calls the split a rebellion against the house of David, yet in the next chapter the prophet still calls the northerners “your brethren” (11:4).",
+  "breakdown": [
+    {
+      "range": "10:1-5",
+      "label": "At Shechem, Israel asks Rehoboam to ease the yoke"
+    },
+    {
+      "range": "10:6-7",
+      "label": "The old men: be kind and speak good words"
+    },
+    {
+      "range": "10:8-11",
+      "label": "The young men: whips become scorpions"
+    },
+    {
+      "range": "10:12-15",
+      "label": "The rough answer, a turn brought about by God"
+    },
+    {
+      "range": "10:16-17",
+      "label": "“To your tents, O Israel”; Judah’s cities stay with Rehoboam"
+    },
+    {
+      "range": "10:18-19",
+      "label": "Hadoram stoned; Israel in rebellion unto this day"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from the request at Shechem through two counsels to the break.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "10:1-5",
+        "text": "The request and a three-day delay"
+      },
+      {
+        "label": "2",
+        "ref": "10:6-11",
+        "text": "Two counsels"
+      },
+      {
+        "label": "3",
+        "ref": "10:12-15",
+        "text": "The answer on the third day"
+      },
+      {
+        "label": "4",
+        "ref": "10:16-19",
+        "text": "The break"
+      }
+    ],
+    "notes": [
+      "**Yoke:** *‘ol* comes 7 times (vv. 4 twice, 9, 10, 11 twice, 14). The people ask that it be eased; the young men’s answer repeats it three times and adds to it.",
+      "**Hard:** one root, *q-sh-h*, makes the yoke “grievous” twice in v. 4 and the king’s answer “roughly” in v. 13. Israel asks to be spared hardness and is answered with it.",
+      "**Good:** the old men use the word twice in v. 7, be for good to this people and speak good words to them. It is the only advice in the chapter that Rehoboam forsakes, and v. 13 says so again."
+    ]
+  },
+  "unit": {
+    "current": "rehoboam",
+    "notes": [
+      "Chapter 10 opens the second half of the book, the kings of Judah (10:1–36:23), and its first subsection, Rehoboam’s reign (10:1–12:16). Solomon’s section ends with his burial (9:31) and no account of his decline, so the kingdom divides here without the reason Kings gives.",
+      "**Back:** Chronicles has said that Solomon made no servants of the children of Israel for his work (8:9), which sits uneasily beside their complaint in v. 4. **Forward:** Abijah answers v. 16 from Mount Zemaraim, insisting that the kingdom was given to David and his sons by a covenant of salt (13:5)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus gives the old men a politician’s reason for their advice: Rehoboam should speak in a way more popular than suited the grandeur of a king, since subjects like a king who is almost on their level. When Rehoboam turns it down, Josephus adds, “God himself, I suppose,” caused the useful counsel to be condemned, and neither the young men’s age nor God let them see what was best. Like v. 15, he puts God behind a choice that is still Rehoboam’s own.",
+      "cite": "Antiquities 8.8.2 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "The commentary asks why v. 3 has Jeroboam come with all Israel to speak to Rehoboam. Its answer: Jeroboam himself had come to make Rehoboam king, and God turned his intention around until Jeroboam reigned instead. It notes that Shechem lay in Ephraim, Jeroboam’s own tribe, so the coronation was held on his ground, and that the whole affair was brought about to fulfil the word that the kingdom would be torn away.",
+      "cite": "Rashi on 2 Chronicles 10:1, 3; 1 Kings 11:11"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "On v. 15 the same commentary reads Jacob’s blessing of Judah as a prophecy of this day: “The sceptre shall not depart from Judah … until Shiloh come.” Judah’s rule over all the tribes, it says, would last until they gathered near Shiloh to crown Rehoboam. Shechem was a town close to Shiloh where the tribes used to assemble in honor of the tabernacle there, and at that gathering the ten tribes were lost.",
+      "cite": "Rashi on 2 Chronicles 10:15; Genesis 49:10; Judges 21:19"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi compares the wording of v. 15 with Kings, where the cause is *sibbah*, a noun for something brought about (1 Kings 12:15). Chronicles has *nesibbah*, a passive form that he reads almost as an adjective, so the verse means there was a decree from God, already set in motion, that Rehoboam would listen to the young men. The small change of form makes the divine cause sound fixed in advance, while the choice itself still belongs to the king.",
+      "cite": "Radak on 2 Chronicles 10:15"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "Israel’s cry in v. 16 is read as two halves that answer each other. The question about David’s portion goes with the call to their tents: why should we leave our homes to follow him? The words “see to thine own house, David” go with having no inheritance in Jesse’s son, since Israel’s real share was the temple in Jerusalem, where they sacrificed and appeared at the three pilgrim feasts. Now they give that up as well and leave the house to David alone.",
+      "cite": "Rashi on 2 Chronicles 10:16"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "The commentary identifies Hadoram (v. 18) with Adoniram, Solomon’s officer over the levy (1 Kings 4:6), and explains the shorter name: he was great under Solomon and was cut down under Rehoboam. Rehoboam sent him, it says, because he still did not understand why the people had revolted. He sent the man who collected Solomon’s levy to ask for it again, and the man was killed.",
+      "cite": "Rashi on 2 Chronicles 10:18"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "A teaching of Rabbi Shimon ben Elazar turns the chapter into a rule of thumb for anyone taking advice. If old men tell you to tear down and children tell you to build, tear down, for the tearing down of elders is building and the building of children is tearing down. The proof offered is Rehoboam son of Solomon, who passed over the elders, would not lower himself before his people, and lost them.",
+      "cite": "b. Megillah 31b"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "2nd century BC",
+      "text": "The Greek translator read v. 15 as a change in the people, not in the king. Where the Hebrew says the cause was of God, the Greek has “a change of their minds from God,” and it adds that the Lord confirmed his word concerning Jeroboam and concerning all Israel. It names the stoned officer Adoniram, as Kings does at 4:6, and in v. 17 says the Israelites living in Judah’s cities stayed and made Rehoboam king.",
+      "cite": "2 Chronicles (Paralipomenon) 10:15–18 LXX (Brenton, 1844)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, On Grace and Free Will",
+      "date": "c. AD 426",
+      "text": "Augustine makes Rehoboam a test case for how God works in human wills. Rehoboam rejected the old men’s counsel by his own will, he says, and yet the turn was from the Lord, so that what God had foretold came to pass. Both statements are true: God, who wills nothing unjust, moves even the hearts of the wicked to do through them what he intends. He quotes the verse from Kings, which Chronicles repeats word for word, and sets it beside Absalom’s rejection of Ahithophel’s good counsel as a second case of the same kind.",
+      "cite": "On Grace and Free Will 41–42 (NPNF 1.5); 1 Kings 12:15"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration text via scripts/tools/showv.py; Hebrew via scripts/tools/heb.py --book 2Chr (WLC)",
+      "churchofjesuschrist.org, 2 Chronicles 10 footnotes (study API): only 1a → 1 Kgs. 12:1",
+      "Tukulti-Ninurta I and Sennacherib yoke idioms: Oracc RIAO and RINAP translations (via search excerpts)",
+      "Elephantine petition to Bagohi, 407 BC: Cowley 30 / TAD A4.7–8 (ANET 491–492; BAS library; DEAPS catalogue)",
+      "Josephus, Antiquities 8.8.2, trans. Whiston; Rashi (attributed) on II Chronicles, trans. Rosenberg, and Radak on II Chronicles, trans. Berger (sefaria.org); b. Megillah 31b (sefaria.org, Davidson); Brenton LXX 2 Chronicles 10 (ebible.org); Augustine, On Grace and Free Will 42 (newadvent.org, NPNF 1.5)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): ‘ol (5923) 7x: 10:4 twice, 9, 10, 11 twice, 14; q-sh-h: qasheh (7186) 10:4, 13 and hiqshah (7185) 10:4; tov (2896) 2x in 10:7 (letov, devarim tovim); 2 Chr 10:7 has tihyeh letov la‘am ... urtsitam where 1 Kgs 12:7 has ‘eved. Hebrew and KJV verse numbers agree in ch. 10.",
+      "VERIFIED (KJV/LDS text): 2 Chronicles 10:1–19; 8:9; 9:31; 11:4; 13:5; 1 Kings 12:7, 15; 11:11; 4:6; Genesis 49:10; Judges 21:19.",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 8.8.2 (‘more popular, than suited the grandeur of a King’; ‘God himself, I suppose, causing what was most advantagious to be condemned’; ‘neither their youth, nor God himself suffered them to discern what was best’); Rashi (attributed) on 2 Chr 10:1, 3 (Jeroboam came to crown Rehoboam; God reversed his intention), 10:15 (Gen 49:10, Shiloh; Shechem adjoining Shiloh), 10:16 (two halves; Temple and three festivals), 10:18 (Hadoram = Adoniram, humbled; did not know the cause of the rebellion); Radak 10:15 (sibbah vs nesibbah, gezerah nesibbah); b. Megillah 31b (R. Shimon ben Elazar; Rehoboam as the proof); Brenton LXX 10:15 (‘there was a change of their minds from God’), 10:17 (remained and made Roboam king), 10:18 (Adoniram); Augustine, De gratia et libero arbitrio 42 (ch. 21).",
+      "VERIFIED (secondary): Tukulti-Ninurta I made rulers swear by the great gods, imposed the yoke of his lordship (nīr bēlūtiya) and released them; Sennacherib and Ashurbanipal speak of kings bowing to ‘my yoke’ (Oracc RIAO/RINAP excerpts; paraphrased, no quotation). Elephantine petition of 25 Nov 407 BC to Bagohi; copy of the appeal sent to Delaiah and Shelemiah sons of Sanballat governor of Samaria (ANET; BAS; DEAPS).",
+      "REVIEWER NOTE: Thiele date 931/930 BC as used in 1-kings-012. The Sefaria Rashi on Chronicles is not by Rashi; labelled ‘attributed’ as in 1-chronicles files.",
+      "CLASH CHECK (Dec 2026): 1-kings-012 uses Gilgamesh and Agga, the LXX doublet, Josephus Ant. 8.8.3–4, b. Sanhedrin 101b–102a, Augustine City of God 17.21–22, Sulpicius, Tobit, Sirach, Alma 1:26, Ether 10, Mosiah 11; none repeated. Josephus is used here only for 8.8.2. b. Megillah 31b appears in deuteronomy-028, leviticus-026 and numbers-028 for the reading of the curses; here a different passage (elders and children). Elephantine appears in 1-chronicles-003 (Johanan/Anani) and elsewhere for other points; the Sanballat sons are not used elsewhere. No chapter uses the Assyrian yoke idiom."
+    ]
+  }
+}
