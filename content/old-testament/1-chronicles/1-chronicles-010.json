@@ -1,0 +1,179 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 10,
+  "status": "draft",
+  "overview": "The Philistines rout Israel on Mount Gilboa. Saul’s sons Jonathan, Abinadab and Malchi-shua are killed, Saul is wounded by archers, and when his armourbearer will not kill him he falls on his own sword. “All his house died together” (v. 6), and the Israelites of the valley abandon their cities to the Philistines. Next day the enemy strips the dead, sends the news to their idols and their people, and fastens Saul’s head in the temple of Dagon. The men of Jabesh-gilead carry off the bodies, bury the bones under the oak, and fast seven days.\n\nThis is where the Chronicler’s story begins. Of Saul’s reign he tells nothing but its end, and he closes with a verdict that 1 Samuel 31 does not have: Saul died for his transgression and for seeking a medium, and because he “inquired not of the LORD,” the LORD “slew him, and turned the kingdom unto David” (v. 14).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits Ezra; many scholars see a single author or school (the ‘Chronicler’) writing in the Persian period, using Samuel, Kings, and other sources."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its genealogies run past the return from exile (3:17–24; 9:1–34), so it is later than 539 BC; most scholars place it in the 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "Saul’s death, traditionally about 1010 BC."
+    },
+    {
+      "label": "First audience",
+      "text": "Jews of Jerusalem and Judah after the return, a small province of the Persian empire with a temple but no king."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Samuel 31:1–13, followed closely in vv. 1–12. Chronicles has Saul’s “house” die, puts his head in Dagon’s temple, omits the burning of the bodies, and adds the verdict of vv. 13–14."
+    }
+  ],
+  "hermeneutics": "Babylonian scribes also wrote history as a verdict on kings. The Weidner Chronicle, composed as a letter from a king of Isin to a king of Babylon, runs through the rulers of Akkad and Ur and asks one question of each: did he honor Esagila, Marduk’s temple in Babylon? Those who kept its offerings prospered. Naram-Sin harmed Babylon, so Marduk raised the Gutians against him and gave them the kingship; the Gutians lost it in turn over a fish offering they took before it reached the god. Verses 13–14 judge Saul the same way. The Chronicler passes over his whole reign and keeps a single reason for his fall: he did not seek the LORD, so the LORD “turned the kingdom unto David.”\n\nThe Chronicler wrote for Jews back from exile, living in the small Persian province of Judah without a king of their own. The word he uses for Saul’s sin, *ma’al* (“transgression,” v. 13), is the word on which the genealogies close: Judah was “carried away to Babylon for their transgression” (9:1). It returns when Jerusalem falls (2 Chronicles 36:14). Verse 7 adds a scene those readers knew: Israelites abandon their cities and foreigners move in. Told this way, the death of the first king is a small exile, heard by people who had lived through the large one. The next chapter shows what comes after the disaster, all Israel gathering to the king God has chosen.",
+  "breakdown": [
+    {
+      "range": "10:1-3",
+      "label": "Battle on Gilboa: Saul’s sons slain, Saul wounded"
+    },
+    {
+      "range": "10:4-5",
+      "label": "Saul falls on his sword; his armourbearer follows"
+    },
+    {
+      "range": "10:6-7",
+      "label": "All his house dead; Israel abandons its cities"
+    },
+    {
+      "range": "10:8-10",
+      "label": "The Philistines strip Saul; head fastened in Dagon’s temple"
+    },
+    {
+      "range": "10:11-12",
+      "label": "Jabesh-gilead buries the bones and fasts"
+    },
+    {
+      "range": "10:13-14",
+      "label": "Verdict: Saul’s transgression; the kingdom turned to David"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence from battle to burial, then steps back to judge.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "10:1-7",
+        "text": "Saul and his house die"
+      },
+      {
+        "label": "2",
+        "ref": "10:8-12",
+        "text": "The body shamed and buried"
+      },
+      {
+        "label": "3",
+        "ref": "10:13-14",
+        "text": "Why Saul died"
+      }
+    ],
+    "notes": [
+      "**Died:** the verb *mut* comes 7 times: “dead” and “died” in vv. 5, 6 (twice each) and 7, “died” again in v. 13, and finally “he slew him” in v. 14. The last time, the LORD is its subject.",
+      "**Seek and ask:** Saul goes “to inquire” (*darash*) of a medium, and he “inquired not” (*darash*) of the LORD (vv. 13–14). The Hebrew for “asking counsel” in v. 13, *lish’ol*, sounds like Saul’s own name, *Sha’ul*.",
+      "**Transgression:** v. 13 uses the root *ma’al* twice, “his transgression which he committed.”"
+    ]
+  },
+  "unit": {
+    "current": "saul-death",
+    "notes": [
+      "Chapter 10 is the hinge of the book. The genealogies end with Saul’s family (9:35–44, repeating 8:29–38), and the narrative of David starts with Saul’s death. Verse 14 hands the story on: the kingdom is “turned” to David, and ch. 11 opens with all Israel coming to him at Hebron.",
+      "**Forward:** the verdict sets the terms for what follows. David’s first plan is to bring back the ark, “for we inquired not at it in the days of Saul” (13:3), and after Uzza’s death he admits that “we sought him not after the due order” (15:13)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "The commentary on Chronicles printed under Rashi’s name asks why the book starts with Saul’s death. Of Saul, it says, the writer tells only his downfall, and of David he tells no disgrace, only his heroism and greatness, because the book belongs to David and the kings of Judah. That is an early statement of what readers still notice: Chronicles leaves out the story of Bathsheba and Absalom.",
+      "cite": "Rashi on 1 Chronicles 10:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Chronicles",
+      "date": "c. 4th–8th century AD",
+      "text": "The Aramaic Targum names each charge. Saul died for his “falsehood” against the word of the LORD, for not keeping it in his war against Amalek, and for asking a necromancer for instruction. He did not seek instruction from the LORD by the Urim and Thummim, it adds, because he had killed the priests of Nob (1 Samuel 22:18–19), the men who could have asked for him.",
+      "cite": "Targum of Chronicles 10:13–14"
+    },
+    {
+      "group": "jewish",
+      "source": "Numbers Rabbah",
+      "date": "c. 12th century (older material)",
+      "text": "Explaining the law of the trespass offering, the midrash says that *ma’al* everywhere means nothing other than lying, and lists its proof texts: Israel’s trespass in 5:25, Achan’s in Joshua 7:1, Uzziah’s in 2 Chronicles 26:18, and “Saul died for his transgression.” The Targum’s rendering of v. 13 as Saul’s “falsehood” reads the word the same way.",
+      "cite": "Numbers Rabbah 8:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah",
+      "date": "c. 5th century AD",
+      "text": "The rabbis count five sins behind “Saul died for his transgression”: he killed the priests of Nob, spared Agag, did not wait seven days for Samuel (1 Samuel 10:8), consulted a medium, and did not inquire of the LORD. The same passage says God showed Moses each generation and its kings, and when Moses saw Saul and his sons fall by the sword and protested, God told him to speak to the priests whom Saul had killed.",
+      "cite": "Leviticus Rabbah 26:7"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi reads “the word of the LORD, which he kept not” (v. 13) as the command about Amalek (1 Samuel 15). He then meets the obvious objection to v. 14: 1 Samuel 28:6 says Saul did inquire of the LORD, who did not answer. Because Saul then went to the medium, Kimhi explains, he treated the two inquiries as equal, so it is counted as if he never inquired at all; he should have sought the LORD again and repented fully instead of adding a new sin.",
+      "cite": "Radak on 1 Chronicles 10:13–14"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi on Ecclesiastes",
+      "date": "11th century",
+      "text": "Ecclesiastes 7:17 warns, “Be not over much wicked… why shouldest thou die before thy time?” Rashi reads it as advice not to go on sinning after a first wrong, and gives Saul as the example, citing v. 13. For him Saul’s transgression was the slaughter at Nob, the city of the priests, and the sparing of Amalek, so the Chronicler’s verdict becomes a lesson about a king who kept adding to his guilt.",
+      "cite": "Rashi on Ecclesiastes 7:17"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. 5th century AD",
+      "text": "Jacob’s blessing calls Benjamin a wolf that devours the prey in the morning and divides the spoil at night (Genesis 49:27). One reading applies it to Saul, the Benjamite king: in his morning he fought his enemies on every side (1 Samuel 14:47), and in his evening he himself became the spoil, as v. 13 says, “Saul died for his transgression.”",
+      "cite": "Genesis Rabbah 99:3"
+    },
+    {
+      "group": "jewish",
+      "source": "Pirkei de-Rabbi Eliezer",
+      "date": "c. 8th century AD",
+      "text": "Rabbi Yohanan says Samuel prophesied even after death. At Endor he told Saul that if he accepted death by the sword it would atone for him, and his lot would be with Samuel. Saul listened and fell by the sword with his sons, and “with me” (1 Samuel 28:19) means in Samuel’s own division in heaven. Here the end that Chronicles calls a judgment is also a way back.",
+      "cite": "Pirkei de-Rabbi Eliezer 33 (Friedlander, 1916)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus also closes Saul’s life with a verdict: Saul came to “this his end” as Samuel had foretold, because he disobeyed God about the Amalekites and destroyed Ahimelech the high priest, his family, and the city of the priests. Unlike v. 13 he does not list the medium, though he has told the Endor story at length, and he had praised Saul’s courage only a few sections earlier. He gives Saul eighteen years while Samuel lived and twenty-two after, forty in all.",
+      "cite": "Antiquities 6.14.9 (Whiston)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Sulpicius Severus, Sacred History",
+      "date": "c. AD 403",
+      "text": "Sulpicius, a Gallic writer who compressed sacred history into two short books, has Saul slip down from his horse before falling on his sword, a detail neither Samuel nor Chronicles gives. He then admits he cannot fix the length of the reign. Paul’s forty years (Acts 13:21), he suggests, must include Samuel’s time, and he rejects the common figure of thirty because the ark stayed only twenty years at Kirjath-jearim, from before Saul began to reign until David moved it.",
+      "cite": "Sacred History 1.36 (NPNF 2/11)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Japhet, I and II Chronicles (OTL, 1993); Klein, 1 Chronicles (Hermeneia, 2006); Williamson, 1 and 2 Chronicles (NCB, 1982)",
+      "Weidner Chronicle (ABC 19 / Esagila Chronicle): Livius.org introduction and translation summary (Grayson, Glassner)",
+      "Targum of Chronicles 10:13–14 (Aramaic, Sefaria); Rashi on 1 Chronicles 10:1 (Rosenberg, Judaica Press, Sefaria); Radak on 1 Chronicles 10:13–14 (Berger 2007, Sefaria); Numbers Rabbah 8:5, Leviticus Rabbah 26:7, Genesis Rabbah 99:3 (Sefaria Midrash Rabbah 2022); Pirkei de-Rabbi Eliezer 33 (Friedlander 1916, Sefaria)",
+      "Josephus, Antiquities 6.14.9, trans. Whiston (Perseus)",
+      "Sulpicius Severus, Sacred History 1.36 (NPNF 2/11, newadvent.org 35051)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book 1Chr): mut (4191) 7x: 10:5 twice, 6 twice, 7, 13, 14 (v. 14 vayemitehu, “he slew him”); darash (1875) 10:13, 14 (and 13:3); v. 13 lish’ol (7592) and ma’al noun 4604 + verb 4603; ma’al in 1 Chr: verb 2:7, 5:25, 10:13; noun 9:1, 10:13; 2 Chr 36:14 verb. Hebrew and KJV number ch. 10 the same.",
+      "VERIFIED (KJV/LDS text): 1 Chronicles 10:1–14; 9:1, 35–44; 8:29–38; 13:3; 15:13; 5:25; 1 Samuel 31:1–13; 28:6, 19; 22:18–19; 10:8; 14:47; Joshua 7:1; 2 Chronicles 26:18; 36:14; Genesis 49:27; Acts 13:21.",
+      "VERIFIED (Church footnotes, Dec 2026): 10:1a 1 Sam 31:1; 4a 2 Sam 1:10; 10a 1 Sam 31:10; 13a 2 Sam 4:10; 13b TG Transgress; 13c TG Spirits, Evil or Unclean; Superstitions; 14a 1 Sam 13:14. No JST; no Restoration scripture speaks to the chapter, so the Restoration group is omitted.",
+      "VERIFIED (online texts, Dec 2026): Rashi 10:1 (only Saul’s downfall; of David only heroism and greatness; book pertains to him and the kings of Judah); Targum 10:13 (shiqreih, falsehood; war with house of Amalek; asked of necromancy for instruction) and 10:14 (did not seek instruction by Urim and Thummim because he killed the priests of Nob); Numbers Rabbah 8:5 (trespass everywhere is lying; 1 Chr 5:25, Josh 7:1, 1 Chr 10:13, 2 Chr 26:18); Leviticus Rabbah 26:7 closing (Moses shown generations and kings; Saul and sons by the sword; ‘speak to the priests whom he killed’; five sins with 1 Chr 10:13–14); Radak 10:14 (1 Sam 28:6; equated inquiries; should have sought again and repented); Genesis Rabbah 99:3 (wolf = Saul’s kingdom; 1 Sam 14:47; evening = 1 Chr 10:13); PRE 33 (R. Yohanan; atonement; lot with Samuel; ‘with me’ = my division in heaven); Josephus Ant. 6.14.9 (end per Samuel’s prophecy; Amalekites; Ahimelech and the city of priests; 18 years with Samuel, 22 after); Sulpicius 1.36 (sunk down from his horse; Acts forty years includes Samuel; most say thirty, rejected).",
+      "VERIFIED (secondary): Weidner Chronicle presented as a letter of Damiq-ilishu of Isin to Apil-Sin of Babylon; Marduk raised the Gutians against Naram-Sin and gave them the kingship; Gutians lost it over a fish offering (Utu-hegal); kings judged by care for Esagila (Livius.org).",
+      "CHRONICLER ANGLE: 1-samuel-031 compares the two accounts on Beth-shan temples, the Teumman relief and the burning; this chapter instead reads the Chronicler’s added verdict (vv. 13–14) and his exile framing, and does not repeat those points.",
+      "CLASH CHECK (Dec 2026): no other chapter uses the Weidner Chronicle. 1-samuel-031 uses Leviticus Rabbah 26:7 (Reish Lakish, angels), PRE 17, Radak on 1 Sam 31 (Dagon head, seven days), Josephus 6.14.4 and 6.14.7–8; here other passages: LR 26:7 closing (five sins), PRE 33, Radak on 1 Chr 10:14, Josephus 6.14.9. 1-samuel-028 uses LR 26:7 for the necromancy rules. Sulpicius Severus appears elsewhere only for 1.30–31 and Kings chapters. Rashi and Radak on 1 Chr 10:10, 12 (Dagon, Jabesh kin, seven days) left out as too close to 1-samuel-031 and 1-samuel-011. Acts 13:21 is used in 1-samuel-010/011/013; here it appears only inside Sulpicius’s argument."
+    ]
+  }
+}
