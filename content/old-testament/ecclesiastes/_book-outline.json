@@ -1,0 +1,59 @@
+{
+  "book": "Ecclesiastes",
+  "sections": [
+    {
+      "id": "search",
+      "title": "The Preacher's search",
+      "range": "1:1-6:9",
+      "subsections": [
+        {
+          "id": "prologue",
+          "title": "Vanity of vanities",
+          "range": "1:1-1:11"
+        },
+        {
+          "id": "experiment",
+          "title": "The king's experiment",
+          "range": "1:12-2:26"
+        },
+        {
+          "id": "times",
+          "title": "A time for everything",
+          "range": "3:1-4:16"
+        },
+        {
+          "id": "counsel",
+          "title": "Words, wealth and enough",
+          "range": "5:1-6:9"
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What no one can know",
+      "range": "6:10-12:14",
+      "subsections": [
+        {
+          "id": "who-knows",
+          "title": "Who knows what is good?",
+          "range": "6:10-8:17"
+        },
+        {
+          "id": "no-one-knows",
+          "title": "Live while you can",
+          "range": "9:1-11:6"
+        },
+        {
+          "id": "youth-age",
+          "title": "Youth, age and the end",
+          "range": "11:7-12:8"
+        },
+        {
+          "id": "epilogue",
+          "title": "The end of the matter",
+          "range": "12:9-12:14"
+        }
+      ]
+    }
+  ]
+}

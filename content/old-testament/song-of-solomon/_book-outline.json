@@ -1,0 +1,49 @@
+{
+  "book": "Song of Solomon",
+  "sections": [
+    {
+      "id": "first-half",
+      "title": "Longing and union",
+      "range": "1:1-5:1",
+      "subsections": [
+        {
+          "id": "longing",
+          "title": "The bride's longing",
+          "range": "1:1-2:7"
+        },
+        {
+          "id": "spring",
+          "title": "Spring and the night search",
+          "range": "2:8-3:5"
+        },
+        {
+          "id": "wedding",
+          "title": "The procession and the wedding",
+          "range": "3:6-5:1"
+        }
+      ]
+    },
+    {
+      "id": "second-half",
+      "title": "Loss, search and the seal",
+      "range": "5:2-8:14",
+      "subsections": [
+        {
+          "id": "second-search",
+          "title": "The second night search",
+          "range": "5:2-6:3"
+        },
+        {
+          "id": "praise",
+          "title": "Praise of the beloved",
+          "range": "6:4-8:4"
+        },
+        {
+          "id": "seal",
+          "title": "Love strong as death",
+          "range": "8:5-8:14"
+        }
+      ]
+    }
+  ]
+}
