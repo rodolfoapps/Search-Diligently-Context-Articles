@@ -1,0 +1,2310 @@
+{
+  "book": "Nehemiah",
+  "outline": {
+    "sections": [
+      {
+        "id": "wall-built",
+        "title": "The wall rebuilt",
+        "range": "1:1-7:73",
+        "subsections": [
+          {
+            "id": "commission",
+            "title": "Nehemiah's prayer and commission",
+            "range": "1:1-2:20"
+          },
+          {
+            "id": "wall",
+            "title": "The wall built against opposition",
+            "range": "3:1-6:19"
+          },
+          {
+            "id": "register",
+            "title": "The city guarded; the register of returnees",
+            "range": "7:1-7:73"
+          }
+        ]
+      },
+      {
+        "id": "renewal",
+        "title": "The people renewed",
+        "range": "8:1-13:31",
+        "subsections": [
+          {
+            "id": "law-covenant",
+            "title": "The law read; confession; the covenant",
+            "range": "8:1-10:39"
+          },
+          {
+            "id": "dedication",
+            "title": "Jerusalem resettled; the wall dedicated",
+            "range": "11:1-12:47"
+          },
+          {
+            "id": "reforms",
+            "title": "Nehemiah's last reforms",
+            "range": "13:1-13:31"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "In the month Chislev, in the twentieth year of Artaxerxes, Nehemiah is at the palace in Susa when his brother Hanani arrives from Judah. The survivors there are in great affliction, the wall of Jerusalem is broken down, and its gates are burned. Nehemiah sits down and weeps, then mourns, fasts and prays for days. His prayer praises the God who keeps covenant, confesses Israel’s sins and his own family’s, recalls the promise to Moses that a scattered people who return will be gathered, and asks for success that day before “this man.”\n\nOnly the last line says who that man is. Nehemiah was “the king’s cupbearer” (v. 11), so the prayer comes from a servant of the throne who can stand near the king. Whatever answer comes to Jerusalem will be carried into the palace by someone already inside it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Chislev (November–December) in the twentieth year of Artaxerxes I, usually reckoned as late 446 BC. Chapter 2 puts the following Nisan in the same twentieth year (see Traditions)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Shushan (Susa) the palace, a Persian royal residence in Elam, in southwestern Iran. The news concerns Jerusalem and the survivors in the province of Judah (v. 3)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None in the Bible. Josephus retells the scene and sets it under Xerxes (Antiquities 11.5.6)."
+        }
+      ],
+      "hermeneutics": "A cupbearer was more than a waiter. Herodotus mentions in passing that the son of Prexaspes was cup-bearer to the Persian king Cambyses, “and this too was no small honour” (3.34). Xenophon’s *Cyropaedia*, in a scene at the Median court of Astyages, describes the job. The king’s cupbearer Sacas decided who could come in to see the king and could keep them out if the time was wrong, and before handing over the cup he poured a little wine into his palm and tasted it, so that any poison would harm him first (1.3.8–9). The story is a romance, but Greek writers plainly took such a man to be trusted with the king’s life and with access to him. That is why the last line of the chapter changes how the prayer reads. The request for mercy “in the sight of this man” comes from someone who stands where requests are heard.\n\nVerse 1 dates the news by a Babylonian month and the king’s year, as documents of the Persian period did. An Aramaic deed from the Jewish garrison at Elephantine in Egypt is dated “on the 18th of Chisleu, that is the 7th day of Thoth,” in year 21, “the beginning of the reign when King Artaxerxes sat on his throne” (Cowley no. 6). Its editor dated it to 465 BC. It settles a land dispute in which a Jewish soldier, Mahseiah, had sworn by Ya’u, the garrison’s name for its God, before Persian judges. The deed shows Jews in Persian service far from Judah keeping the same calendar as Nehemiah, and it marks the accession from which his “twentieth year” was counted. Reckoned from there, Hanani’s visit falls in 446 or 445 BC.",
+      "breakdown": [
+        {
+          "range": "1:1-3",
+          "label": "Hanani’s report from Jerusalem reaches Susa"
+        },
+        {
+          "range": "1:4",
+          "label": "Nehemiah weeps, mourns, fasts and prays"
+        },
+        {
+          "range": "1:5-7",
+          "label": "Confession: we have sinned against the covenant God"
+        },
+        {
+          "range": "1:8-10",
+          "label": "Remember your word to Moses: scattering and gathering"
+        },
+        {
+          "range": "1:11",
+          "label": "Prosper thy servant today before this man"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "An inclusio: the same request for God’s attentive ear opens and closes the prayer, with confession, promise and plea inside.",
+        "frame": {
+          "open": {
+            "ref": "1:6",
+            "text": "Let thine ear now be attentive… to hear the prayer of thy servant"
+          },
+          "close": {
+            "ref": "1:11",
+            "text": "Let now thine ear be attentive to the prayer of thy servant"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:6-7",
+            "text": "Confession: we have sinned"
+          },
+          {
+            "label": "2",
+            "ref": "1:8-9",
+            "text": "Remember the word to Moses"
+          },
+          {
+            "label": "3",
+            "ref": "1:10",
+            "text": "These are thy servants, whom thou hast redeemed"
+          }
+        ],
+        "notes": [
+          "**Servant:** *‘eved* comes 8 times in vv. 6–11. Nehemiah is “thy servant,” Israel are “thy servants,” and Moses is “thy servant.” Verse 11 has the word three times, and then Nehemiah names his other master: “I was the king’s cupbearer.”",
+          "**Moses’ word:** vv. 8–9 are not one quotation but a summary of Deuteronomy 30:1–4. Israel is scattered for transgression and gathered, even from the “outmost parts of heaven,” if it returns, to the place God chose."
+        ]
+      },
+      "unit": {
+        "current": "commission",
+        "notes": [
+          "Chapters 1–2 form the commission: the report and prayer at Susa, the king’s permission, and the night inspection, ending with Nehemiah’s answer to his opponents (2:20). Chapter 1 is all prayer; nothing is built until the king says yes.",
+          "**Back:** Ezra 4:7–23 tells how an earlier attempt to rebuild Jerusalem’s walls was stopped by Artaxerxes’ order, which may be the damage Hanani reports. **Forward:** Daniel’s prayer opens almost the same way (Daniel 9:4), and the long confession of chapter 9 widens this one to the whole people."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 8–9",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the scattering of v. 8 the footnotes cite Nephi’s prophecy that the Jews “shall be scattered among all nations” (2 Nephi 25:15) and the Lord’s warning in 1831 that a people would be destroyed and scattered (D&C 45:19). At the gathering of v. 9 they cite D&C 45:25, which says the scattered will be gathered again. Read with them, the promise Nehemiah holds up to God is one stage in a longer pattern of scattering and gathering that Latter-day Saint scripture expects to continue.",
+          "cite": "Nehemiah 1:8 footnote a; 1:9 footnote a; 2 Nephi 25:15; D&C 45:19, 25"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 10",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Where Nehemiah reminds God that Israel is the people he redeemed, the footnote points first to Moses’ plea that God consider that the nation is his people (Exodus 33:13). It then cites the Book of Mormon’s name for the Jews, “mine ancient covenant people,” in a chapter that asks whether the Gentiles remember the Jews’ labors in bringing them the Bible (2 Nephi 29:4). A revelation of 1832 is also cited, which calls priesthood holders to be a savior to Israel (D&C 86:11).",
+          "cite": "Nehemiah 1:10 footnote a; Exodus 33:13; 2 Nephi 29:4; D&C 86:11"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93–94",
+          "text": "Josephus sets the story under Xerxes rather than Artaxerxes. Nehemiah, the king’s cupbearer, is walking outside Susa when he hears travelers speaking Hebrew; they tell him the neighboring nations plunder Judea by day and do mischief by night, and that the roads are full of dead men. He weeps and asks, “How long, O Lord, wilt thou overlook our nation,” and when he hears the king is sitting down to supper he goes in to serve just as he is. His Nehemiah grieves for a nation under attack; the confession of vv. 5–7 has no place in the retelling.",
+          "cite": "Antiquities 11.5.6 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Rosh Hashanah",
+          "date": "c. 500–600 AD",
+          "text": "The Talmud notices that v. 1 puts Chislev in the twentieth year and 2:1 puts the following Nisan in the same twentieth year. Rav Ḥisda concludes that the reigns of foreign kings were counted from Tishrei, in the autumn, so Nisan did not begin a new regnal year for Artaxerxes. A teaching quoted alongside adds that the words Hanani spoke in Chislev were the same ones Nehemiah brought before the king in Nisan. The discussion belongs to the Talmud’s larger question of how documents dated by a king’s years are to be read.",
+          "cite": "b. Rosh Hashanah 3a–b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin",
+          "date": "c. 500–600 AD",
+          "text": "In a passage on the descendants of Jeconiah, the Talmud explains the name Zerubbabel as meaning he was conceived in Babylon, and then asks what his real name was. Its answer is Nehemiah son of Hachaliah, the man of v. 1. On that view the leader of the first return (Ezra 2:2) and the cupbearer of this chapter are one person, though some ninety years separate the two stories.",
+          "cite": "b. Sanhedrin 38a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "commentary printed under Rashi’s name, medieval",
+          "text": "The commentary reads Hanani’s answer as taking Nehemiah’s two questions in order, first the people and then the city. The survivors are in reproach because the gentiles around them plunder them. The wall and gates are still broken, it explains, because the returned exiles had built only the temple and never the city’s wall. The grief of the chapter, on this reading, is for a city left open after its temple was finished.",
+          "cite": "Rashi on Nehemiah 1:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim",
+          "date": "1809–1879",
+          "text": "Malbim takes the doubled verb of v. 7, “we have dealt very corruptly,” as a word for a pledge. Israel had given God collateral, he says, and when it failed to pay its debt of obedience God seized what it held dear, the temple and the land, to be returned once the debt is paid. He supports the reading with the rabbinic saying that the tabernacle (*mishkan*) was so named because it was taken as a pledge (*mashkon*) for Israel’s sins. Read that way, the confession of v. 7 already holds the hope of v. 9.",
+          "cite": "Malbim on Nehemiah 1:7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Apostolic Constitutions",
+          "date": "late 4th century",
+          "text": "A prayer in this church order recalls the prayers God has accepted, from Noah’s sacrifice after the flood down through Ezra at the return and Daniel in the lions’ den. Near the end it names Nehemiah “at the rebuilding of the walls,” listing him separately from Zerubbabel. The list does not say which of Nehemiah’s prayers it means; the walls point to the prayer in Susa and to the short prayers that run through his memoir (2:4; 4:4–5). The list is offered so that the church may expect its own prayers to be received, and Nehemiah’s prayer in Susa stands among the answered ones.",
+          "cite": "Apostolic Constitutions 7.37 (ANF 7)"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Four months later, in Nisan, Nehemiah serves wine to Artaxerxes and cannot hide his sorrow. The king asks why, Nehemiah prays silently and asks to be sent to rebuild the city of his fathers’ graves, and with the queen beside him the king agrees. Nehemiah leaves with letters to the governors beyond the river, a letter for timber from the royal forest, and an armed escort. In Jerusalem he rides out by night to see the broken walls, then calls the leaders to build. Sanballat, Tobiah and Geshem mock, and Nehemiah tells them they have no portion in Jerusalem.\n\nBefore the king, Nehemiah never says “Jerusalem.” He speaks of “the city, the place of my fathers’ sepulchres” (vv. 3, 5), a family’s grief rather than a city with a record of revolt. Only among his own people does he name it (v. 17).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Nisan (March–April) in Artaxerxes I’s twentieth year, 445 BC, about four months after chapter 1. The journey and the night inspection follow in the same year."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Susa, at the king’s wine; the province “beyond the river” west of the Euphrates; Jerusalem’s south and east, by the valley gate, dragon well, dung gate, fountain gate, king’s pool and the brook (vv. 13–15)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None in the Bible. Josephus retells it under Xerxes (Antiquities 11.5.6–7)."
+        }
+      ],
+      "hermeneutics": "Asaph is “the keeper of the king’s forest” (v. 8), and the word for forest, *pardes*, is a Persian loanword; Greek borrowed the same word as *paradeisos*. It occurs only three times in the Hebrew Bible, here and as an orchard in Ecclesiastes 2:5 and Song of Solomon 4:13. Xenophon has Socrates say that wherever the Persian king lives or travels he sees to it that there are “parks and ‘paradises,’ as they are called,” full of everything the earth produces (*Oeconomicus* 4.13). On the march inland Xenophon passed the palace of Belesys, ruler of Syria, and its park, “a very large and beautiful one” (*Anabasis* 1.4.10). Such estates belonged to the crown and were run by royal stewards. Nehemiah needed beams for the temple fortress gates, the city wall and his own house, and in the Persian system the way to get them was a written order to the steward.\n\nOn the east side of the city Nehemiah’s animal could go no farther (v. 14). Kathleen Kenyon’s excavations on the eastern slope of the City of David (1961–67) found that the town of the monarchy had spread down the slope on stone terraces, well outside the line of the later wall. After the Babylonian destruction of 586 BC the terraces were never rebuilt, and their collapse buried the slope under fallen stone. No wall went back down there; on Kenyon’s reading Nehemiah’s ran along the top of the ridge (see chapter 3). A slope covered in rubble fits the night ride: the rider could pass through the valley on the west but found “no place for the beast” in the Kidron on the east, and went up along the brook to view the wall (v. 15).",
+      "breakdown": [
+        {
+          "range": "2:1-3",
+          "label": "The cupbearer’s sad face and his answer"
+        },
+        {
+          "range": "2:4-6",
+          "label": "A silent prayer, a request and a set time"
+        },
+        {
+          "range": "2:7-8",
+          "label": "Letters to the governors and the forest keeper"
+        },
+        {
+          "range": "2:9-10",
+          "label": "An armed escort; Sanballat and Tobiah are grieved"
+        },
+        {
+          "range": "2:11-16",
+          "label": "The night inspection of the broken walls"
+        },
+        {
+          "range": "2:17-18",
+          "label": "Let us rise up and build"
+        },
+        {
+          "range": "2:19-20",
+          "label": "Mockery answered: no portion in Jerusalem"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: what Nehemiah says to the king in Susa (vv. 1–10) he says again to the people in Jerusalem (vv. 11–20), in the same order, and the opponents close each panel.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "2:3",
+              "text": "The city lieth waste; its gates consumed with fire"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "2:17",
+              "text": "Jerusalem lieth waste; its gates burned with fire"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "2:5",
+              "text": "Send me… that I may build it"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "2:18",
+              "text": "Let us rise up and build"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "2:8",
+              "text": "The good hand of my God upon me"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "2:18",
+              "text": "The hand of my God which was good upon me"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "2:10",
+              "text": "Sanballat and Tobiah are grieved"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "2:19-20",
+              "text": "Sanballat, Tobiah and Geshem mock; no portion"
+            }
+          }
+        ],
+        "notes": [
+          "**Good and evil:** *tov* and *ra‘* each come 4 times. The king sees a “sad” (*ra‘*) face (vv. 1–2), and the city’s “distress” is the same word (v. 17). Sanballat and Tobiah take it as a great evil that a man has come “to seek the welfare” (*tovah*) of Israel (v. 10). Against both stands the “good” hand of God (vv. 8, 18).",
+          "**Build:** *banah* comes 4 times (vv. 5, 17, 18, 20): asked for in Susa, proposed and agreed in Jerusalem, and announced to the mockers."
+        ]
+      },
+      "unit": {
+        "current": "commission",
+        "notes": [
+          "Chapter 2 completes the commission. The prayer of chapter 1 is answered in Nisan, and the plan is laid before the people in Jerusalem. The chapter ends with “the God of heaven,” the title Nehemiah used when he first prayed (1:4–5; 2:4, 20).",
+          "**Back:** Artaxerxes had ordered the city’s rebuilding stopped “until another commandment shall be given from me” (Ezra 4:21); these letters are that commandment. **Forward:** the gates of the night ride are rebuilt in 3:13–15, and the processions of 12:31–37 walk the finished wall."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 19",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Where the three opponents laugh the builders to scorn, the footnote points to Lehi’s dream, in which the crowd in the great and spacious building points “the finger of scorn” at those eating the fruit, and they heed them not (1 Nephi 8:33). It also cites Ammon’s memory of the Nephites who laughed his brothers to scorn when they set out to preach (Alma 26:23), and the psalm of those filled with the contempt of the proud (Psalm 123:4). In Lehi’s dream the faithful neither argue nor stop, which is how Nehemiah answers in v. 20.",
+          "cite": "Nehemiah 2:19 footnote b; 1 Nephi 8:33; Alma 26:23; Psalm 123:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93–94",
+          "text": "In Josephus the king, cheerful after supper, asks why Nehemiah looks sad, and Nehemiah, praying inwardly for persuasive words, asks leave to build the wall “and to finish the building of the temple.” The king tells him to stop grieving and gives him a letter to Adeus, governor of Syria, Phoenicia and Samaria. Nehemiah gathers volunteers in Babylon and reaches Jerusalem in the twenty-fifth year of Xerxes, where he warns the people that the neighbors will try to obstruct them and urges them to build night and day.",
+          "cite": "Antiquities 11.5.6–7 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "commentary printed under Rashi’s name, medieval",
+          "text": "The commentary hears a threat in the king’s words of v. 2: “sorrow of heart” means the king suspects his cupbearer of planning to poison the cup, and that is why Nehemiah is afraid. On the night ride it says the few men went on foot while Nehemiah alone rode, and that they broke down more of the burned wall, which crumbled easily. Its explanation is that the leaders would see wider breaches in the morning and agree at once to build, though it admits this is inferred from the text. The “reproach” of v. 17 it takes as the plundering the builders suffered from their neighbors.",
+          "cite": "Rashi on Nehemiah 2:2, 12–15"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Arakhin",
+          "date": "c. 500–600 AD",
+          "text": "A teaching holds that nothing is accepted from gentiles for the beginning of temple building. Rav Yosef objects with v. 8, where Nehemiah asks the Persian king for timber for the gates of the temple fortress. Abaye answers that a government is different because it does not retract its decisions; as Shmuel said, if the government says it will uproot mountains, it uproots them. Nehemiah’s timber becomes a test case: a gift from a king who cannot take it back may go into the house of God.",
+          "cite": "b. Arakhin 6a"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "8th–9th century",
+          "text": "This midrash says the Samaritans fought the temple builders and sought to kill Nehemiah (6:2), and that Ezra, Zerubbabel and Jeshua banned them before 800 priests, 800 children and 800 Torah scrolls, with trumpets and the songs of the Levites. Their exclusion from Israel’s inheritance is proved from v. 20: “ye have no portion, nor right, nor memorial, in Jerusalem.” Nehemiah’s answer to three named men becomes a ruling on a whole community.",
+          "cite": "Pirkei de-Rabbi Eliezer 38 (Friedlander 1916)"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim",
+          "date": "1809–1879",
+          "text": "Malbim asks how Nehemiah could pray while standing before the king, and why no prayer is recorded. His answer is that while Nehemiah said “If it please the king” aloud, he directed the words in his heart to the King above. At v. 6 he notes the Sages’ view that this king was Darius, son of Esther, and suggests that the queen beside him was Esther herself, pressing the request out of love for her people. He reads the verse as two speakers, king and consort, as Abimelech and Phicol speak together in Genesis.",
+          "cite": "Malbim on Nehemiah 2:4, 6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Julius Africanus; Eusebius",
+          "date": "c. 221; c. 314–318",
+          "text": "Julius Africanus counted Daniel’s seventy weeks from the twentieth year of Artaxerxes, when the king’s cupbearer Nehemiah made his request and was sent to build Jerusalem. Earlier returns, he argued, had been prevented from walling the city, so the commandment “to restore and to build Jerusalem” (Daniel 9:25) is the permission of this chapter. On this reckoning the weeks run from Nehemiah’s commission to the time of Christ. Eusebius copied the reckoning into his *Demonstration of the Gospel*.",
+          "cite": "Africanus, Chronography fragment 16 (ANF 6); Eusebius, Demonstratio Evangelica 8.2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. 730–734",
+          "text": "Bede reads the night inspection of vv. 11–15 as a figure of the church’s teacher. Like Nehemiah rising in the dark, the teacher examines the state of the church and repairs whatever the warfare of sins has defiled or destroyed. Bede wrote for a Northumbrian church he believed needed reform, and the governor’s survey of the ruins became a pattern for its pastors. He returns to Nehemiah as a model of reform at 5:1–4.",
+          "cite": "Bede, In Ezram et Neemiam on Neh 2:11 (paraphrased from DeGregorio’s translation)"
+        }
+      ]
+    },
+    "3": {
+      "overview": "The high priest Eliashib and his fellow priests begin at the sheep gate, and the list walks once around Jerusalem, section by section, until it returns there. Each stretch of wall or gate has its builders: priests and Levites, district rulers, men from Jericho, Gibeon, Tekoa and Zanoah, goldsmiths, perfumers and merchants, and Shallum with his daughters. Many repair the wall opposite their own houses. Only one group refuses: the nobles of Tekoa would not put their necks to the work, though the men of Tekoa built two sections.\n\nThe chapter reads like a ledger, and that is its point. Nehemiah records who did the work and where, by name, so that the wall belonged to the people who built it. The one note of blame is just as specific.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "445 BC, during the fifty-two days of building that ended on the twenty-fifth of Elul (6:15)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The circuit of Jerusalem’s wall, with its gates and towers; builders came from Jericho, Gibeon, Mizpah, Beth-haccerem, Beth-zur, Keilah, Tekoa and Zanoah, and from the districts of Jerusalem itself."
+        }
+      ],
+      "hermeneutics": "The chapter names gates, towers and houses but gives almost no distances, and archaeologists have argued over its line for a century. Kathleen Kenyon’s excavations on the eastern slope of the City of David (1961–67) found that the city of the kings had reached far down toward the spring, and that this lower wall was never rebuilt. In Nehemiah’s rebuilding, she concluded, “the wall followed the crest” of the ridge, a shorter and partly new line. Verse 8 may mark such a cut. Its verb, rendered “fortified” in the KJV, usually means “leave,” and some scholars read it as saying the builders left part of the old city outside the wall, as far as the broad wall.\n\nThe date of the remains is still disputed. In 2007 Eilat Mazar announced that a tower on the eastern slope, long assigned to the 2nd century BC, was built in the 5th, on the basis of pottery and arrowheads found beneath it, and she linked it to Nehemiah; Ephraim Stern agreed. Israel Finkelstein replied that the finds were not securely tied to the structure, and in 2008 he argued that no Persian-period city wall had yet been found in Jerusalem. He proposed that the list of Nehemiah 3 may reflect the later Hasmonean wall. Most scholars still read it as a 5th-century record, but the stones themselves have not settled the question.",
+      "breakdown": [
+        {
+          "range": "3:1-2",
+          "label": "The high priest builds and sanctifies the sheep gate"
+        },
+        {
+          "range": "3:3-5",
+          "label": "The fish gate; Tekoa’s nobles refuse the work"
+        },
+        {
+          "range": "3:6-12",
+          "label": "The old gate to the broad wall and furnaces"
+        },
+        {
+          "range": "3:13-14",
+          "label": "The valley gate and the dung gate"
+        },
+        {
+          "range": "3:15-19",
+          "label": "Fountain gate, Siloah, David’s tombs, the armoury"
+        },
+        {
+          "range": "3:20-27",
+          "label": "The high priest’s house to Ophel and the water gate"
+        },
+        {
+          "range": "3:28-32",
+          "label": "Horse gate and east gate, back to the sheep gate"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "An inclusio: the circuit starts and ends at the sheep gate, so the list walks once around the city, counterclockwise from the north-east.",
+        "frame": {
+          "open": {
+            "ref": "3:1",
+            "text": "Eliashib and the priests build the sheep gate"
+          },
+          "close": {
+            "ref": "3:32",
+            "text": "Goldsmiths and merchants repair unto the sheep gate"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-12",
+            "text": "North and west: towers, fish gate, old gate, broad wall"
+          },
+          {
+            "label": "2",
+            "ref": "3:13-19",
+            "text": "South: valley, dung and fountain gates"
+          },
+          {
+            "label": "3",
+            "ref": "3:20-32",
+            "text": "East: houses of priests, Ophel, horse and east gates"
+          }
+        ],
+        "notes": [
+          "**Strengthened:** the verb *ḥazaq*, “make strong,” comes 35 times, behind most of the KJV’s “repaired” (vv. 4–32). It returns in 4:17, where the builders “held” their weapons.",
+          "**Next and after:** the list moves by “next unto him” until v. 16, then mostly by “after him” (*’aḥar*, 16 times in vv. 16–31).",
+          "**Gates:** five gates receive the full formula of doors, locks and bars (vv. 3, 6, 13, 14, 15). The sheep gate, named first, has doors only, and it alone is sanctified (v. 1)."
+        ]
+      },
+      "unit": {
+        "current": "wall",
+        "notes": [
+          "Chapters 3–6 tell the building of the wall. Chapter 3 lays out the plan of work before the opposition of chapters 4 and 6 and the debt crisis of chapter 5 interrupt it; 6:15 reports the end.",
+          "**Back:** the gates of the night ride (2:13–15) are rebuilt here in the same order: valley, dung, fountain. **Forward:** at the dedication two companies walk this wall in opposite directions and meet at the temple (12:31–40), fulfilling Jeremiah’s promise of a city built from the tower of Hananeel to the corner gate (Jeremiah 31:38)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 1, 15",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At Eliashib the high priest, who builds and sanctifies the first gate, the footnote sends readers to the Topical Guide on the Aaronic Priesthood. A revelation of 1835 describes that priesthood as conferred on Aaron and his seed and as having power in administering outward ordinances (D&C 107:13–14), which places the priests’ labor on the sheep gate within the work of temple service. At the pool of Siloah (v. 15) another footnote points to the pool where Jesus sent a blind man to wash and see (John 9:7), and to Isaiah’s “waters of Shiloah that go softly” (Isaiah 8:6).",
+          "cite": "Nehemiah 3:1 footnote a (TG Priesthood, Aaronic); 3:15 footnote b; D&C 107:13–14; John 9:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93–94",
+          "text": "Josephus sums up the chapter in a sentence: Nehemiah had the rulers measure the wall and divide the work among the people by villages and cities, as each one’s ability allowed, and promised that he and his servants would help. He then explains that the builders were called Jews from the day they came up from Babylon, after the tribe of Judah, which came first to the land. The names are gone, but the principle of work assigned by town remains.",
+          "cite": "Antiquities 11.5.7 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ralbag (Gersonides)",
+          "date": "1288–1344",
+          "text": "Gersonides reads the list as a record of who stood where and under whom. The men of Gibeon and Mizpah, he suggests, belonged to the seat of the governor beyond the river rather than to Judah’s governor, and still joined the work (v. 7). Where the KJV says the Tekoite nobles “put not their necks to the work of their Lord,” he takes the lords to be human masters, not God. For Shallum’s daughters in v. 12 he offers two readings: women who helped him build, or the towns of his district, since great cities had daughter towns.",
+          "cite": "Ralbag on Nehemiah 3:5, 7, 12"
+        },
+        {
+          "group": "jewish",
+          "source": "2 Maccabees",
+          "date": "2nd century BC",
+          "text": "A letter at the start of 2 Maccabees invites Egyptian Jews to keep the purification of the temple in Chislev, and connects that feast with the fire given when Nehemiah offered sacrifice, “after that he had builded the temple and the altar.” Nehemiah 3 gives the temple area only the high priest’s gate, and Ezra 6:15 dates the temple’s completion about seventy years before Nehemiah. Josephus too has Nehemiah ask to finish the temple (Antiquities 11.5.6), so the builder of the walls was remembered as a builder of the sanctuary as well.",
+          "cite": "2 Maccabees 1:18 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "commentary printed under Rashi’s name, medieval",
+          "text": "The commentary explains that “they sanctified it” (v. 1) means the gate was hallowed with the sanctity of the city. Each crew, it says, built until its measured share was done, and men built opposite their own houses where their lot fell. The nobles of Tekoa were its wealthy men, and “the work of their Lord” they refused was the service of God himself. In v. 8 it reads the puzzling verb as filling Jerusalem with earth up to the broad wall to strengthen it.",
+          "cite": "Rashi on Nehemiah 3:1, 5, 8, 10"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim",
+          "date": "1809–1879",
+          "text": "Malbim traces the route. The sheep gate stood at the middle of the eastern wall, opposite the temple, and the builders went north, then west, then east along the south side back to their starting point. He explains the sanctifying of v. 1 by that position facing the temple, pointing to the two thanksgiving companies of chapter 12, which met there and went on into the house of God. He also separates the two verbs of the list: “built” is used where a stretch had fallen and was raised again, “repaired” where standing wall was only strengthened.",
+          "cite": "Malbim on Nehemiah 3:1"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria, Stromata",
+          "date": "c. 198–203",
+          "text": "In his chronology of the Hebrew past, written to show that the Hebrew scriptures are older than Greek wisdom, Clement places Nehemiah after Haggai and Zechariah. He calls him “the chief cup-bearer of Artaxerxes” and says he built the city of Jerusalem and restored the temple, and he gives his father’s name in the Greek form Acheli. Like 2 Maccabees and Josephus, Clement credits the builder of the walls with the temple too.",
+          "cite": "Stromata 1.21 (ANF 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Vulgate",
+          "date": "c. AD 394",
+          "text": "Jerome translated Ezra and Nehemiah from the Hebrew in the 390s. In v. 8 he kept the common sense of the disputed verb, saying the builders left (*dimiserunt*) Jerusalem as far as the wall of the broader street. The KJV says they “fortified” it, and the commentary under Rashi’s name has them fill it with earth. Jerome’s Latin thus stands closest to the modern scholars who see part of the old city left outside the new wall.",
+          "cite": "Vulgate Nehemiah 3:8"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Sanballat mocks the “feeble Jews” before the army of Samaria, and Tobiah jokes that a fox would knock their wall down. Nehemiah prays, and the wall rises to half its height, “for the people had a mind to work.” Then enemies on every side plot an attack. Judah’s carriers are worn out and the rubble is endless, and Jews from nearby towns warn again and again that the enemy is coming. Nehemiah posts families with swords, spears and bows, tells them to remember the Lord and fight for their homes, and the plot comes to nothing. From then on half work and half stand guard, builders wear swords, a trumpeter stays beside Nehemiah, and no one takes off his clothes.\n\nVerse 17 gives the picture the chapter is remembered by: one hand doing the work, the other holding a weapon.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "445 BC, while the wall was rising toward half its height (v. 6), within the fifty-two days of building (6:15)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Hebrew Bibles number vv. 1–6 as 3:33–38 and vv. 7–23 as 4:1–17."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem’s wall, its low open places and its heights (v. 13). The enemies surround it: Samaria to the north, Arabians to the south, Ammonites to the east and Ashdodites to the west (vv. 2, 7)."
+        }
+      ],
+      "hermeneutics": "Sanballat speaks “before his brethren and the army of Samaria” (v. 2), and documents outside the Bible show why he could. In 407 BC the Jewish garrison at Elephantine in Egypt sent word of its petition to “Delaiah and Shelemiah, sons of Sanballat governor of Samaria.” Sanballat headed the province to the north, with troops at his call, and both sons bear names built on *Yah*, the name of Israel’s God. Nehemiah never once calls him governor; in the memoir he is only “the Horonite.”\n\nTobiah’s family lasted even longer. Among the papyri of Zenon, an agent of the Egyptian finance minister Apollonius, are letters of 259 BC from a Toubias who commanded a military colony at Birta in Ammonitis, east of the Jordan, writing to Apollonius and to King Ptolemy II himself. At ‘Iraq al-Amir in Jordan the name Tobiah is cut in Aramaic letters beside the entrances of two rock-cut halls. Many scholars trace this family of Transjordanian grandees back to “Tobiah the Ammonite” of v. 3, an official with a Judean name whose base lay east of the river. If so, the man who joked about a fox on the wall was no outsider. He had kin and allies inside Jerusalem (6:17–19; 13:4–7), which explains why his mockery stung and why his threats had to be taken seriously.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "Sanballat and Tobiah mock the feeble Jews"
+        },
+        {
+          "range": "4:4-5",
+          "label": "Nehemiah’s prayer against the mockers"
+        },
+        {
+          "range": "4:6",
+          "label": "Half the wall joined: a mind to work"
+        },
+        {
+          "range": "4:7-9",
+          "label": "A coalition conspires; prayer and a watch"
+        },
+        {
+          "range": "4:10-12",
+          "label": "Weary carriers, rubble, and warnings of attack"
+        },
+        {
+          "range": "4:13-15",
+          "label": "Families armed; remember the Lord; the plot fails"
+        },
+        {
+          "range": "4:16-18",
+          "label": "Half guard, half build, with swords girded"
+        },
+        {
+          "range": "4:19-23",
+          "label": "The trumpet, the night watch, clothes never off"
+        }
+      ],
+      "structure": {
+        "type": "alternating",
+        "summary": "Alternating panels (A B A′ B′ A″ B″): each threat is answered by prayer and more building, and the answers grow longer as the threats come closer.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "4:1-3",
+            "text": "Mockery from Sanballat and Tobiah"
+          },
+          {
+            "label": "B",
+            "ref": "4:4-6",
+            "text": "Prayer; the wall joined to half its height"
+          },
+          {
+            "label": "A′",
+            "ref": "4:7-8",
+            "text": "A coalition conspires to fight"
+          },
+          {
+            "label": "B′",
+            "ref": "4:9",
+            "text": "Prayer and a watch day and night"
+          },
+          {
+            "label": "A″",
+            "ref": "4:10-12",
+            "text": "Exhaustion within, threats without"
+          },
+          {
+            "label": "B″",
+            "ref": "4:13-23",
+            "text": "Armed families; work in one hand, weapon in the other"
+          }
+        ],
+        "notes": [
+          "**Build and work:** *banah* comes 8 times and *mela’khah*, “work,” 7 times (Hebrew 3:33–4:17). The enemies mean to “cause the work to cease” (v. 11); by the end everyone is at it, day and night.",
+          "**Held:** in v. 17 each builder “held” a weapon with his other hand. The verb is *ḥazaq*, the word chapter 3 uses for repairing the wall, so strengthening the wall and gripping a weapon are one word.",
+          "**Ten times:** the neighbors’ warning comes “ten times” (v. 12), a way of saying over and over."
+        ]
+      },
+      "unit": {
+        "current": "wall",
+        "notes": [
+          "The opposition of chapter 4 breaks into the building plan of chapter 3 at its halfway point (v. 6). The same pattern of ridicule, threat and countermeasure returns in chapter 6, once the wall is nearly finished.",
+          "**Back:** Nehemiah’s curse in vv. 4–5 takes up Jeremiah’s prayer against his persecutors, “neither blot out their sin” (Jeremiah 18:23). **Forward:** the Ashdodites of v. 7 return at the end of the book, when children of mixed marriages speak “half in the speech of Ashdod” (13:23–24)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 14",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At Nehemiah’s command not to be afraid, the footnote cites the Lord’s word to the Saints in 1833 not to fear their enemies, because he will prove them, whether they will abide in his covenant even unto death (D&C 98:14). It also cites the word to Joseph Smith in Liberty Jail in 1839 that his enemies’ bounds are set and they cannot pass, so “fear not what man can do” (D&C 122:9). In both, as in Nehemiah’s speech, the command not to fear rests on God rather than on the height of a wall.",
+          "cite": "Nehemiah 4:14 footnote a; D&C 98:14; 122:9"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 6",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Where the wall is half built because the people had a mind to work, the footnotes cite the Topical Guide on common consent and three revelations about labor. Elders are to labor with their own hands (D&C 52:39), missionaries are neither to be idle nor to tarry but to labor with their might (D&C 75:3), and in 1838 the Saints at Far West are told to “labor diligently to build a house” to the Lord’s name (D&C 115:10). The last is the closest match: a people building together because they have agreed to it.",
+          "cite": "Nehemiah 4:6 footnotes a, b; D&C 52:39; 75:3; 115:10"
+        },
+        {
+          "group": "restoration",
+          "source": "Alma 48",
+          "date": "Book of Mormon (translated 1829)",
+          "text": "Labelled here as a thematic link. While Amalickiah gained power by fraud, Moroni was “preparing the minds of the people” to be faithful to God, and also building small forts, banks of earth and walls of stone round about the Nephite cities (Alma 48:7–8). Nehemiah’s answer to the threat has the same two parts, prayer and a watch set day and night (v. 9).",
+          "cite": "Alma 48:7–8"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93–94",
+          "text": "Josephus names the enemies as Ammonites, Moabites, Samaritans and all of Coelesyria, says they killed many Jews and hired foreigners to murder Nehemiah, and has them spread rumors of invading nations until the builders nearly stopped. Nehemiah keeps a bodyguard, has masons and carriers wear swords with shields close by, and posts trumpeters every five hundred feet. He goes round the city by night, never discouraged, using food and sleep only out of necessity. He kept himself safe, Josephus adds, not from fear of death but from the conviction that if he died the walls would never be raised.",
+          "cite": "Antiquities 11.5.8 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Berakhot and Megillah",
+          "date": "c. 500–600 AD",
+          "text": "The Talmud uses vv. 21–22 to fix the edges of day and night. Because half the people held spears “from the rising of the morning till the stars appeared,” and the night was for guarding while the day was for work, Berakhot finds an allusion that night begins when the stars come out, for reciting the evening Shema, though it admits this is an allusion rather than a proof. Megillah draws the other half of the rule from the same verses: the day begins at dawn.",
+          "cite": "b. Berakhot 2b; b. Megillah 20b (Hebrew Nehemiah 4:15–16 = KJV 4:21–22)"
+        },
+        {
+          "group": "jewish",
+          "source": "Eikhah Rabbah",
+          "date": "c. 5th century",
+          "text": "Commenting on Lamentations 1:14, “he hath made my strength to fall,” Rabbi Tanḥum ben Rabbi Yirmeya lists four things that exhaust a person’s strength: fasting, the road, sin, and the kingdom. For the kingdom he quotes v. 10, Judah’s complaint that the carriers’ strength is failing and the rubble too great to build. Oppressive enemies, not the stones alone, wore the builders down, and the midrash sets them beside the exiles of Lamentations, worn out by the same kind of power.",
+          "cite": "Eikhah Rabbah 1:43 (Hebrew Nehemiah 4:4 = KJV 4:10)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "commentary printed under Rashi’s name, medieval",
+          "text": "The commentary hears Sanballat’s questions in v. 2 as jeers: will the heathens let them build, and will they finish in a day? The stones, it explains, had been burnt in the fire when Jerusalem fell and had turned to dust, so the mockers laughed at a wall built from scorched rubble. The brethren and army before whom Sanballat spoke were, it says, the adversaries of Judea. At v. 23 it says no one undressed to sleep or even to wash his clothes, because all were zealous in keeping guard.",
+          "cite": "Rashi on Nehemiah 3:34; 4:17 (Hebrew numbering = KJV 4:2, 23)"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim",
+          "date": "1809–1879",
+          "text": "Malbim asks how a carrier could lift a load with only one free hand (v. 17). His answer is that the carriers did not shoulder their own burdens: each man set the load on his fellow’s shoulder, because no one could lift it onto himself one-handed. He finds this in the word for the load in v. 17, which he takes to mean a burden placed on the carrier by someone else. The work went on, but only by each depending on the next.",
+          "cite": "Malbim on Nehemiah 4:11 (Hebrew numbering = KJV 4:17)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "Families cry out against their own countrymen. In a time of famine some have pledged fields, vineyards and houses to buy grain, others have borrowed to pay the king’s tax, and some have already handed sons and daughters into bondage, with no means of buying them back. Nehemiah is angry. He rebukes the nobles and rulers before a great assembly, demands that they stop lending at interest, and has them restore the land and the interest that same day. They swear before the priests, and he shakes out the fold of his garment as a curse on anyone who breaks the oath. He adds that in twelve years as governor he never drew the governor’s allowance, though he fed a hundred and fifty at his table, and asks God to remember him for good.\n\nThe wall waits for a chapter while Nehemiah repairs how the builders treat one another, and the word “brethren” runs through it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "445 BC, while the wall was being built (v. 16). Verses 14–18 look back over Nehemiah’s twelve years as governor, from Artaxerxes’ twentieth to his thirty-second year (445–433 BC)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Judah in a time of dearth (v. 3), with fields, vineyards, olive groves and houses under pledge; a great assembly in Jerusalem (v. 7); the governor’s table (vv. 17–18)."
+        }
+      ],
+      "hermeneutics": "Loan documents of the period show how fast such debts could grow. In December 456 BC, at Elephantine in Egypt, a woman named Yahohen borrowed four shekels of silver from Meshullam at two hallurs per shekel a month. A hallur was a fortieth of a shekel, so the rate was five percent a month, and unpaid interest was to be added to the capital and bear interest in its turn. If she failed to repay, Meshullam could take her house, slaves, grain or anything else of hers, and her children were bound to pay after her (Cowley no. 10). The law of Moses forbade any interest from a poor brother (Exodus 22:25; Leviticus 25:36–37). Verse 11 asks the lenders to give back “the hundredth part” of the money and produce, which many scholars read as interest of one percent a month, far below the Elephantine rate. Nehemiah’s complaint is not the size of the rate but that it was charged to a brother at all.\n\nVerse 15 sets Nehemiah against “the former governors,” who took bread, wine and forty shekels of silver from the people. Herodotus shows how a Persian governor lived off his province. Apart from the regular tribute, he says, the land was divided to feed the king and his army, and when Tritantaichmes governed Babylon an artaba full of silver came in to him every day. He kept eight hundred stallions and sixteen thousand mares, and four villages were freed from other dues so that they could feed his Indian hounds (1.192). The governor of small Judah lived on a far humbler scale, but by the same rule his table was the province’s charge. Nehemiah fed a hundred and fifty men and visiting foreigners daily without that charge (vv. 17–18), which is the substance of his claim.",
+      "breakdown": [
+        {
+          "range": "5:1-5",
+          "label": "The outcry: famine, mortgages, tax debts, children enslaved"
+        },
+        {
+          "range": "5:6-8",
+          "label": "Nehemiah rebukes the nobles: will ye sell your brethren"
+        },
+        {
+          "range": "5:9-11",
+          "label": "Leave off this usury; restore it this day"
+        },
+        {
+          "range": "5:12-13",
+          "label": "An oath before the priests; the garment shaken out"
+        },
+        {
+          "range": "5:14-18",
+          "label": "Twelve years without the governor’s bread"
+        },
+        {
+          "range": "5:19",
+          "label": "Think upon me, my God, for good"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A sequence from complaint to remedy: the people’s cry, Nehemiah’s rebuke and demand, an oath sealed with a sign, then his own record as governor, closed by a one-line prayer.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1-5",
+            "text": "The cry against their brethren"
+          },
+          {
+            "label": "2",
+            "ref": "5:6-11",
+            "text": "Rebuke in a great assembly; restore this day"
+          },
+          {
+            "label": "3",
+            "ref": "5:12-13",
+            "text": "Oath and the shaken lap; Amen"
+          },
+          {
+            "label": "4",
+            "ref": "5:14-18",
+            "text": "The governor who took no allowance"
+          },
+          {
+            "label": "5",
+            "ref": "5:19",
+            "text": "Remember me for good"
+          }
+        ],
+        "notes": [
+          "**Brethren:** *’aḥ* comes 7 times (vv. 1, 5, 7, 8 twice, 10, 14). “Our flesh is as the flesh of our brethren” (v. 5): lenders and debtors are one family, which is what makes the bondage intolerable.",
+          "**Shaken:** the verb *na‘ar* comes three times in v. 13. Nehemiah shakes his lap, and so may God shake out the oath-breaker, “shaken out, and emptied.”",
+          "**Remember:** *zakar* comes 9 times in the book. Verse 19 is the first of Nehemiah’s prayers to be remembered, and “remember me, O my God, for good,” the same Hebrew, is the book’s last line (13:31)."
+        ]
+      },
+      "unit": {
+        "current": "wall",
+        "notes": [
+          "Chapter 5 stands between the armed watch of chapter 4 and the plots of chapter 6. The danger here is inside the walls: the builders’ debts. Verses 14–18 step outside the story to the end of Nehemiah’s first term in 433 BC.",
+          "**Back:** the law forbade interest from a poor brother “but fear thy God” (Leviticus 25:36), the reason Nehemiah gives in v. 9. **Forward:** the covenant commits the people to leave the seventh year “and the exaction of every debt” (10:31), and Nehemiah’s prayer returns at 13:14, 22 and 31."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 14",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Where Nehemiah refuses the governor’s allowance, the footnotes cite the Nephite rule that priests and teachers labor with their own hands for their support, except in sickness or much want (Mosiah 27:5). They also cite King Benjamin, who labored with his own hands so that his people would not be laden with taxes (Mosiah 2:14). In Mosiah 27 the result is a people who “did abound in the grace of God,” and Nehemiah closes the same section by asking God to remember him for good.",
+          "cite": "Nehemiah 5:14 footnotes a, b; Mosiah 27:5; 2:12–14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin",
+          "date": "c. 500–600 AD",
+          "text": "The Talmud asks why no book is named after Nehemiah, when he said and wrote most of the book of Ezra. Rabbi Yirmeya bar Abba says it is because he took credit for himself, praying “Remember me, O my God, for good” (13:31, the same Hebrew as v. 19). Rav Yosef says it is because he disparaged the governors before him in v. 15, and among them was Daniel, who was greater than he. The proof of Daniel’s greatness is Daniel 10:7, where Daniel alone saw the vision and the men with him did not.",
+          "cite": "b. Sanhedrin 93b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Rosh Hashanah; Maimonides",
+          "date": "c. 500–600 AD; 12th century",
+          "text": "Among the verses of remembrance said in the New Year prayers, the Talmud rules out any verse about the remembrance of an individual, even for good, and gives v. 19 as its example alongside Psalm 106:4. Maimonides codifies the rule with the same two verses. The day of judgment is for the people as a whole, so Nehemiah’s personal prayer stays out of the liturgy. An individual’s remembrance is allowed only where, like Sarah’s, it stands for the whole people.",
+          "cite": "b. Rosh Hashanah 32b; Mishneh Torah, Shofar, Sukkah and Lulav 3:9"
+        },
+        {
+          "group": "jewish",
+          "source": "Numbers Rabbah",
+          "date": "c. 12th century (compiling older material)",
+          "text": "Explaining why God speaks of “my bread” in the offerings (Numbers 28:2), the midrash contrasts two tables. Solomon’s daily provision of flour, oxen and sheep was huge, and each of his thousand wives prepared it every day; Nehemiah’s table of one ox and six sheep (v. 18) was more than the nation could afford, so he did not ask them for it. God’s point is that he needs no food at all: he asks for offerings only so that Israel will do his will and be pleasing to him.",
+          "cite": "Bamidbar Rabbah 21:19"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "commentary printed under Rashi’s name, medieval",
+          "text": "The commentary identifies the crying people of v. 1 as the poor and their “brethren the Jews” as the rich. On v. 16 it explains that neither Nehemiah nor his men bought the fields of the poor builders, who were too busy at the wall to work their land. Instead, it says, Nehemiah paid them to keep building, so his conduct in v. 16 answers the abuse of vv. 1–5.",
+          "cite": "Rashi on Nehemiah 5:1, 16"
+        },
+        {
+          "group": "jewish",
+          "source": "Ibn Ezra; Ralbag",
+          "date": "12th century; 1288–1344",
+          "text": "The medieval commentators did not read v. 11 as a rate of interest. Ibn Ezra takes it as a hundred shekels of silver: whoever lent a hundred shekels, or grain, wine and oil, is not to demand it back. Ralbag (Gersonides) adds that the hundred is only an example, so the debt is to be released whether it was more or less than that. On their reading Nehemiah asked the lenders to give up the loans themselves, not only the interest.",
+          "cite": "Ibn Ezra and Ralbag on Nehemiah 5:11 (Hebrew, paraphrased)"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim",
+          "date": "1809–1879",
+          "text": "Malbim notes that Nehemiah’s costs were heavy because of everyone who ate at his table, so that an ox and the rest had to be prepared daily. He reads “once in ten days” as a tithe of days: every tenth day Nehemiah fasted and drank no wine, and only on the other days was wine served in plenty, many kinds and each in abundance. Even with such expenses and no income from the office, he did not claim the governor’s allowance.",
+          "cite": "Malbim on Nehemiah 5:18"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. 730–734",
+          "text": "Bede explains vv. 1–4 historically first: the people wanted to build the wall but were held back by famine, caused not only by poor harvests but by rulers’ greed in demanding more tax than the people could pay. He then says the same happens in his own day, when people who want to obey God are hindered by poverty and by the bad example of men in religious dress. He ends with a wish that some Nehemiah would come in his time, check its errors and turn its hands from their own pleasures to strengthening Christ’s city. DeGregorio ties the passage to Bede’s letter of 734 to Bishop Ecgberht, which attacks bishops who collect dues from villages they never visit.",
+          "cite": "Bede, In Ezram et Neemiam on Neh 5:1–4 (paraphrased from DeGregorio’s translation)"
+        }
+      ]
+    },
+    "6": {
+      "overview": "With the wall closed and only the doors still missing, the opponents go after Nehemiah himself. Four times Sanballat and Geshem invite him to a meeting in the plain of Ono, meaning him harm, and four times he answers that he is doing a great work and cannot come down. A fifth messenger brings an open letter reporting rumors that Nehemiah plans to rebel and be made king, with prophets to proclaim it. Then Shemaiah, a hired prophet, urges him to hide in the temple from assassins, and Nehemiah refuses. The wall is finished on the twenty-fifth of Elul, in fifty-two days, and the surrounding nations lose heart. Yet the nobles of Judah keep writing to Tobiah, who is tied to them by marriage.\n\nEvery plot in the chapter is aimed at the builder rather than the wall: draw him away, frighten him, or make him sin.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "445 BC. The wall was finished on the twenty-fifth of Elul (v. 15), the sixth month, which falls in September or October, fifty-two days after work began."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem; the plain of Ono near Lod (v. 2; 11:35), in the coastal lowland north-west of Jerusalem; the house of Shemaiah and the temple he proposes as a hiding place (v. 10)."
+        }
+      ],
+      "hermeneutics": "Official letters in the Persian empire were sealed. The Aramaic letters of Arsames, satrap of Egypt in the late 5th century BC, were written on leather and kept in a leather bag that still held clay sealings bearing his seal; a document was tied and sealed so that only the person addressed would open it. Sanballat’s fifth message came “with an open letter in his hand” (v. 5). An unsealed letter could be read by the servant who carried it and by anyone he met on the road, which suited its contents: rumors that Nehemiah meant to rebel and make himself king, and the threat that “now shall it be reported to the king.” The charge was dangerous because it had worked before. A letter calling Jerusalem “the rebellious and the bad city” had once brought the rebuilding to a stop by royal order (Ezra 4:12–23).\n\nGreek history tells of another city wall built against the clock while neighbors tried to talk it to a halt. After the Persian wars, Thucydides says, Sparta urged Athens not to rebuild its walls. Themistocles went to Sparta and made excuses for delay, while at home “the Athenians, their wives, and their children” built, pulling down any building that would serve. When reports reached Sparta, he had its inspectors detained in Athens until the wall could be defended. The city was walled “in a little while,” and its foundations long showed the haste, with unworked stones and even columns from tombs (1.90–93). In Jerusalem the delay was the enemies’ tactic: repeated invitations to talk, meant to draw the builder off the wall (vv. 2–4). Nehemiah refused to come down, and the wall was finished in fifty-two days.",
+      "breakdown": [
+        {
+          "range": "6:1-4",
+          "label": "Four invitations to Ono: I cannot come down"
+        },
+        {
+          "range": "6:5-9",
+          "label": "An open letter: rumors of rebellion and kingship"
+        },
+        {
+          "range": "6:10-14",
+          "label": "Shemaiah’s hired prophecy: hide in the temple"
+        },
+        {
+          "range": "6:15-16",
+          "label": "The wall finished in fifty-two days"
+        },
+        {
+          "range": "6:17-19",
+          "label": "Tobiah’s letters and his kin among the nobles"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A sequence of three plots, each answered in a line, then the wall finished, with Tobiah’s letters running on as a coda.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-4",
+            "text": "Invitation to Ono, four times: “I cannot come down”"
+          },
+          {
+            "label": "2",
+            "ref": "6:5-9",
+            "text": "Open letter: “thou feignest them”; strengthen my hands"
+          },
+          {
+            "label": "3",
+            "ref": "6:10-14",
+            "text": "Hired prophet: “Should such a man as I flee?”"
+          },
+          {
+            "label": "4",
+            "ref": "6:15-16",
+            "text": "The wall finished; the nations cast down"
+          },
+          {
+            "label": "5",
+            "ref": "6:17-19",
+            "text": "Tobiah’s letters keep coming"
+          }
+        ],
+        "notes": [
+          "**Sent:** *shalaḥ* comes 7 times (vv. 2, 3, 4, 5, 8, 12, 19). The enemies keep sending and Nehemiah sends back, and the last sending is Tobiah’s letters “to put me in fear.”",
+          "**Fear:** *yare’* comes 4 times (vv. 9, 13, 14, 19). Every plot aims to make Nehemiah afraid; v. 16 turns it round, as the nations are cast down.",
+          "**Messengers and work:** v. 3 plays on *mal’akhim*, “messengers,” and *mela’khah*, “work”: Nehemiah sends messengers to say he cannot leave the work. *Mela’khah* comes 4 times (vv. 3 twice, 9, 16), ending with work “wrought of our God.”"
+        ]
+      },
+      "unit": {
+        "current": "wall",
+        "notes": [
+          "Chapter 6 closes the building story that began in chapter 3. The wall with no breach in v. 1 is finished in v. 15, and the doors still missing in v. 1 are hung in 7:1.",
+          "**Back:** the charge of rebellion repeats the letter that once stopped the work (Ezra 4:12–16), and Tobiah’s son married the daughter of Meshullam son of Berechiah, who repaired two sections of the wall (3:4, 30). **Forward:** the same ties lead the priest Eliashib to give Tobiah a room in the temple courts (13:4–8)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Dieter F. Uchtdorf, general conference",
+          "date": "April 2009",
+          "text": "Elder Uchtdorf, then a counselor in the First Presidency, took the words of v. 3 as the title of an address to the priesthood: “We Are Doing a Great Work and Cannot Come Down.” He retold Nehemiah’s refusal to leave the wall for the meeting at Ono and applied it to the duties of priesthood holders, urging them not to be drawn away from what matters most.",
+          "cite": "Dieter F. Uchtdorf, “We Are Doing a Great Work and Cannot Come Down,” Ensign, May 2009"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, v. 11",
+          "date": "1830–1833",
+          "text": "The JST footnote rewords the second question of v. 11, which in the KJV asks who, being as Nehemiah is, would go into the temple. In the JST it becomes a challenge addressed to the plotter: “mine enemy, that such a man as I would go” into the temple to save his life. The change keeps Nehemiah’s refusal but turns it toward the man who set the trap.",
+          "cite": "Nehemiah 6:11 footnote a (JST Neh. 6:11)"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 2, 8, 13",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the plot of v. 2 the footnote cites the Lord’s words about the men who altered Joseph Smith’s lost manuscript: the adversary “has laid a cunning plan, thinking to destroy the work of God” (D&C 10:23). At v. 8, Nehemiah’s answer to the false letter is paired with Moroni’s anger at Ammoron’s letter, whose fraud he saw through (Alma 55:1). At v. 13, where the hired prophet tries to frighten Nehemiah into sin, the footnote cites the rebuke to Joseph that he should not have feared man more than God (D&C 3:7).",
+          "cite": "Nehemiah 6:2 footnote a; 6:8 footnote a; 6:13 footnote a; D&C 10:22–28; 3:7–8; Alma 55:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93–94",
+          "text": "Josephus says the wall took two years and four months and was finished in the ninth month of the twenty-eighth year of Xerxes, where v. 15 gives fifty-two days. He leaves out the meetings at Ono, the open letter and Shemaiah; in his telling the enemies hire foreigners to kill Nehemiah and spread rumors of invading nations. When the wall is done, Nehemiah and the people offer sacrifices and feast for eight days. With the building stretched over years, the point of v. 16, that the speed showed the work was God’s, has no place in his version.",
+          "cite": "Antiquities 11.5.8 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "commentary printed under Rashi’s name, medieval",
+          "text": "The commentary calls Shemaiah a false prophet bribed by Sanballat and his allies to frighten Nehemiah and stop the work. He proposed the temple, it explains, because the city gates had no doors yet (v. 1). Nehemiah refused for two reasons: a man of his standing should not flee, and a layman who was not a priest could not enter the temple without breaking God’s command, so he saw that the prophecy was meant to make him sin. Each of the plotters, it adds, had paid Shemaiah his share.",
+          "cite": "Rashi on Nehemiah 6:10–12"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim",
+          "date": "1809–1879",
+          "text": "Malbim connects Shemaiah with the prophets of v. 7 who were said to proclaim Nehemiah king. Nehemiah went to Shemaiah’s house to investigate that prophecy, and when Shemaiah urged him into the temple he realized that this was the same man and that Tobiah and Sanballat had hired him for both. The plan was double: the enemies could claim that Nehemiah had hired a prophet to announce his kingship, and they could catch him trespassing in the sanctuary. Malbim notes that Shemaiah never says “Thus saith the LORD,” which is why Nehemiah had to work out for himself that God had not sent him.",
+          "cite": "Malbim on Nehemiah 6:10–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Kiddushin",
+          "date": "c. 500–600 AD",
+          "text": "The Mishnah says that people of flawed lineage came up from Babylon among the returnees, and the Talmud first seeks proof in Tobiah. He is called “the servant, the Ammonite” (2:19), yet v. 18 says he and his son married into the families of Shechaniah and Meshullam. On the view that a gentile’s child by a Jewish woman is of flawed lineage, Tobiah’s marriages are the evidence, though the Talmud then turns to another verse for its proof. That verse is 7:61, whose place names Tel-melah and Tel-harsha it reads as hints of such families.",
+          "cite": "b. Kiddushin 70a"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. 6th century (first part)",
+          "text": "When Haman cast lots for the month to destroy the Jews (Esther 3:7), the midrash says, each month in turn was protected by some merit. Elul was spared because the wall of Jerusalem was completed in it, as v. 15 says, and because it opens the year for the tithe of animals. The same passage gives Tishrei the merit of its festivals and Marheshvan the death of Sarah, so Nehemiah’s fifty-two days stand among the great merits of Israel’s calendar.",
+          "cite": "Esther Rabbah 7:11"
+        }
+      ]
+    },
+    "7": {
+      "overview": "With the wall built and the doors hung, Nehemiah puts his brother Hanani and Hananiah, commander of the fortress, in charge of Jerusalem. The gates are to stay shut until the sun is hot, and residents are to keep watch near their own houses. The city is large but nearly empty, its houses unbuilt. Moved by God to register the people by family, Nehemiah finds the register of those who came up first and copies it out: the leaders, the families and towns, priests, Levites, singers, gatekeepers and temple servants, those who could not prove their descent, the total of 42,360, servants and animals, and the gifts given for the work.\n\nThe register is nearly the same as Ezra 2. Read side by side, the two copies differ in names, in eighteen of their figures and in the gifts, and those differences are this chapter’s own contribution.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Autumn 445 BC, after the wall was finished in Elul (6:15). The register Nehemiah copies (v. 5) describes the returns that began about 538 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. KJV v. 68 (horses and mules) is not in the Leningrad Codex or most Hebrew manuscripts; the KJV took it from Ezra 2:66, so KJV vv. 69–73 are Hebrew vv. 68–72."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezra 2:1–70 gives the same list, with eighteen figures and the gifts different; 1 Esdras 5:7–46 (Greek) gives a third version."
+        }
+      ],
+      "hermeneutics": "How could two copies of one list disagree in eighteen of forty figures? Aramaic documents of the Persian period wrote numbers with signs rather than words: single strokes for units, set in groups of three, and separate signs for ten, twenty and a hundred. Such signs were easy to misread. Arthur Cowley, editing the Elephantine papyri in 1923, says of one date that the numeral is “a very carelessly written” twenty, which cannot be ten; the reading decides whether the document belongs to Darius I or Darius II, and he settles on 495 BC. Elsewhere he restores a figure by the rule that units are “always arranged in threes.” A common explanation of the two lists is that they passed through copies written with such signs before the numbers were spelled out in Hebrew words.\n\nThe differences fit that explanation. In twelve of the eighteen disputed figures only one digit differs: seven by a few units (Pahath-moab 2,818 against 2,812, Binnui 648 against Bani’s 642), three in the hundreds place (Zattu, Beth-el and Ai, Senaah) and two in the tens (the singers, 148 against 128). Only Arah’s family differs throughout, 652 against 775. Nehemiah’s figure is the larger twelve times and Ezra’s six, and Nehemiah lacks the 156 men of Magbish, so his items add up to 31,089 against Ezra’s 29,818. The gifts differ more widely. Ezra has the chiefs alone give 61,000 drams of gold, 5,000 pounds of silver and 100 garments (Ezra 2:69), while Nehemiah divides 41,000 drams, 4,200 pounds and 597 garments among the governor, the chiefs and the people (vv. 70–72). Those look less like copying slips than like a fuller record of who gave.",
+      "breakdown": [
+        {
+          "range": "7:1-3",
+          "label": "Gates shut till the sun is hot; guards appointed"
+        },
+        {
+          "range": "7:4-5",
+          "label": "An empty city; the register of the first returnees"
+        },
+        {
+          "range": "7:6-7",
+          "label": "Those who came with Zerubbabel: twelve leaders"
+        },
+        {
+          "range": "7:8-38",
+          "label": "The people by families and by towns"
+        },
+        {
+          "range": "7:39-42",
+          "label": "The priests: four families"
+        },
+        {
+          "range": "7:43-60",
+          "label": "Levites, singers, porters, Nethinims, Solomon’s servants"
+        },
+        {
+          "range": "7:61-65",
+          "label": "Unproven descent: priests barred until Urim and Thummim"
+        },
+        {
+          "range": "7:66-69",
+          "label": "The total, servants, singers and animals"
+        },
+        {
+          "range": "7:70-72",
+          "label": "Gifts from the governor, the chiefs and the people"
+        },
+        {
+          "range": "7:73",
+          "label": "Settled in their cities by the seventh month"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A sequence: Nehemiah’s own frame (vv. 1–5) introduces a document he found, and the document runs to the end of the chapter, where its last line opens the next scene.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "7:1-5",
+            "text": "Guards set; the register found"
+          },
+          {
+            "label": "2",
+            "ref": "7:6-60",
+            "text": "Leaders, people, priests, Levites and servants"
+          },
+          {
+            "label": "3",
+            "ref": "7:61-65",
+            "text": "Those who could not prove descent"
+          },
+          {
+            "label": "4",
+            "ref": "7:66-72",
+            "text": "Totals and gifts"
+          },
+          {
+            "label": "5",
+            "ref": "7:73",
+            "text": "In their cities; the seventh month"
+          }
+        ],
+        "notes": [
+          "**Two copies:** of the 40 figures that can be compared with Ezra 2, 18 differ. Nehemiah lacks Magbish (Ezra 2:30) and names a twelfth leader, Nahamani (v. 7), and its singing men and women are 245 against 200 (Ezra 2:65).",
+          "**The seam:** v. 73 matches the end of Ezra 2 and the opening of Ezra 3, “when the seventh month came.” In Ezra it leads to the altar; here it leads to the reading of the law (8:1–2).",
+          "**Memoir and document:** v. 5 is Nehemiah’s last first-person line until 12:31. His voice gives way to the record he found."
+        ]
+      },
+      "unit": {
+        "current": "register",
+        "notes": [
+          "The register closes the first half of the book. Nehemiah guards the finished city, finds it nearly empty, and turns to the people who should fill it. His memoir breaks off after v. 5, and the copied list carries the story to the seventh month.",
+          "**Back:** the same list stands in Ezra 2, at the first return. **Forward:** the empty city of v. 4 is filled by lot in 11:1–2, and the concern for proven descent returns in the separations of 9:2 and 13:1–3."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 2",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Hananiah is put in charge because he was a faithful man who “feared God above many” (v. 2). The footnote cites revelations that he who is faithful shall be made ruler over many things (D&C 52:13), said of Joseph Smith in 1843 because he had been faithful over a few things (D&C 132:53). It also cites Jethro’s counsel to choose able men who fear God (Exodus 18:21) and King Mosiah’s wish for just men as kings (Mosiah 29:13). Nehemiah’s choice of a man to hold the city’s gates follows the same rule, faithfulness before rank.",
+          "cite": "Nehemiah 7:2 footnotes b, c; D&C 52:13; 132:53; Exodus 18:21; Mosiah 29:13"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 70",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the gifts “unto the work” the footnote cites Joseph Smith’s prayer at the dedication of the Kirtland Temple in 1836: the Saints had built through great tribulation and, out of their poverty, had given of their substance to build a house to the Lord’s name (D&C 109:5). Read with it, the gold, silver and priestly garments given by governor, chiefs and people alike (vv. 70–72) are offerings from a poor community for the house of God.",
+          "cite": "Nehemiah 7:70 footnote a; D&C 109:5"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "2nd century BC (Greek)",
+          "text": "The Greek book of 1 Esdras gives a third copy of the list, and its figures follow neither Hebrew text consistently. It agrees with Ezra on the singers (128) and porters (139), with Nehemiah on Bani (648), Adonikam (667) and the 245 singing men and women, and with neither on Arah (756) or the servants (7,347). It counts 7,036 horses where both Hebrew lists have 736, and its gifts, a thousand pounds of gold, five thousand of silver and a hundred vestments, match neither. On the larger lay families it leans toward Ezra, giving 2,812 for Pahath-moab, 945 for Zattu, 623 for Bebai and 454 for Adin.",
+          "cite": "1 Esdras 5:10–45 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Menachot",
+          "date": "c. 500–600 AD",
+          "text": "The Talmud identifies Petahiah, the temple officer over the bird offerings, with Mordecai, because he could open difficult matters and knew all seventy languages; the officer’s name comes from a Mishnah in tractate Shekalim. What set him apart from other sages, it says, was his skill at combining languages and interpreting them. That is why v. 7 calls him Bilshan, a name read as mixing (*balal*) tongues (*lashon*), and so the hero of Esther is found among the leaders of the return.",
+          "cite": "b. Menachot 65a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "commentary printed under Rashi’s name, medieval",
+          "text": "The commentary explains that the gates stayed shut until midday and that the guards stood at the doors while they were open, so that people could come and go only under watch, “because of the enemies.” On v. 5 it takes those who came up “at the first” as the Jews who went up with Ezra at the beginning. On v. 7 it notes that the figures here sometimes agree with Ezra 2 and sometimes do not; Scripture, it says, was not exact with the figures but relied on the total, which is the same in both places, 42,360.",
+          "cite": "Rashi on Nehemiah 7:3, 7"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim, on the guards",
+          "date": "1809–1879",
+          "text": "Malbim says Nehemiah chose Hanani for his fear of God because the post needed a man who feared no human being, and many leading officials were allied with Tobiah (6:17–19). He describes the gates as double, a large outer gate with a smaller door inside it. Even when the outer gate stood open, the guards were to keep the inner door shut, so that every person entering could be seen and stopped.",
+          "cite": "Malbim on Nehemiah 7:2–3"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim, on the register and the gifts",
+          "date": "1809–1879",
+          "text": "Malbim explains why Nehemiah needed the register at all: to resettle the empty city by lot, he had to know how many men each family had (11:1). On the gifts he lists the differences from Ezra 2:69, including the governor’s gift found only here, and suggests that two separate donations are recorded. One may have been made when Nehemiah came in the twentieth year of Artaxerxes and added here because the first was already written in Ezra’s book.",
+          "cite": "Malbim on Nehemiah 7:4, 70"
+        },
+        {
+          "group": "jewish",
+          "source": "Vayikra Rabbah (Leviticus Rabbah)",
+          "date": "c. 5th century AD",
+          "text": "In a debate over whether repentance or prayer can cancel a heavenly decree, Rabbi Joshua ben Levi holds that repentance cancels it entirely, and his proof comes from this register. Jeremiah had foretold that the young men of Anathoth would die by the sword (Jeremiah 11:22), yet the midrash cites v. 27, “The men of Anathoth, an hundred twenty and eight.” Because they repented, it says, they lived to be written among the returning exiles. A bare line of the list becomes evidence that a doomed town had turned back to God.",
+          "cite": "Vayikra Rabbah 10:5; Nehemiah 7:27"
+        }
+      ]
+    },
+    "8": {
+      "overview": "On the first day of the seventh month the people gather in the square before the Water Gate and ask Ezra to bring out the book of the law of Moses. He reads from a wooden platform from early morning until midday, with men and women standing to listen, while Levites explain what they hear. The people weep. Nehemiah, Ezra and the Levites tell them the day is holy and send them home to feast and to share food with those who have none. The next day the leaders study further, find the command to live in booths, and the whole congregation keeps the feast for seven days, reading the law each day.\n\nNotice why the people rejoice. The great mirth of v. 12 comes “because they had understood the words that were declared unto them.” The Levites' explaining, not the reading alone, turns the day from weeping to feasting, and on the second day understanding leads straight to doing.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The first to the twenty-second day of the seventh month (Tishri), apparently in 445 BC, days after the wall was finished (6:15)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem: the open square before the Water Gate on the city's east side (3:26); booths on roofs, in courtyards, in the temple courts, and in the squares of the Water Gate and the gate of Ephraim (v. 16)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 9:37–55 retells vv. 1–12 (see Traditions)."
+        }
+      ],
+      "hermeneutics": "In the Persian empire, Aramaic was the language of government from Egypt to Afghanistan. Leather letters from the satrap of Bactria (353–324 BC) and papyri from the Jewish garrison at Elephantine on the Nile use the same official Aramaic as the Aramaic chapters of Ezra. Ezra 4 shows that chancery at work: a letter “written in the Syrian tongue, and interpreted in the Syrian tongue” (Ezra 4:7), and a king who says the letter “hath been plainly read before me” (Ezra 4:18). “Plainly” there is the Aramaic participle *mepharash*. “Distinctly” in v. 8 is the Hebrew *mephorash*, from the same root. Many commentators therefore take v. 8 as reading followed by translation into Aramaic, the way documents were read before Persian officials; others take it as reading section by section, or clearly. On either reading, the Levites of v. 7 were needed before the people could follow.\n\nWritten translations came later. Among the Dead Sea Scrolls is a fragment of an Aramaic rendering of Leviticus 16 (4Q156), copied centuries after Ezra but long before the rabbinic Targums, so the law was being put into Aramaic in writing during the Second Temple period. Nehemiah's own memoir shows why. Near the end of the book he meets children of mixed marriages who speak “half in the speech of Ashdod” and cannot speak “the Jews' language” (13:24). A community back from Babylon, governed in Aramaic and living among neighbors who spoke other tongues, could not be assumed to follow a Hebrew scroll read aloud. The people ask for the book in v. 1, and the chapter shows that they also needed help to hear it.",
+      "breakdown": [
+        {
+          "range": "7:73",
+          "label": "The seventh month comes; Israel settled in its cities",
+          "overflow": true
+        },
+        {
+          "range": "8:1-3",
+          "label": "The people gather; Ezra reads from morning until midday"
+        },
+        {
+          "range": "8:4-6",
+          "label": "The wooden platform: the book opened, the people stand and bow"
+        },
+        {
+          "range": "8:7-8",
+          "label": "Levites explain: read distinctly, the sense given"
+        },
+        {
+          "range": "8:9-12",
+          "label": "Weeping stopped: a holy day for feasting and sending portions"
+        },
+        {
+          "range": "8:13-15",
+          "label": "Second day: the leaders find the command to dwell in booths"
+        },
+        {
+          "range": "8:16-18",
+          "label": "Booths across the city; seven days of reading, an eighth-day assembly"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: the first day (vv. 1–12) and the days that follow (vv. 13–18) go through the same steps. Not a chiasm.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "8:1",
+              "text": "All the people gathered as one man"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "8:13",
+              "text": "The heads of the fathers gathered to Ezra"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "8:2-8",
+              "text": "The law read and explained"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "8:14-15",
+              "text": "Found written in the law: booths"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "8:9-12",
+              "text": "The people go to eat, drink and send portions"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "8:16-17",
+              "text": "The people go out, make booths, sit in them"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "8:12",
+              "text": "Great mirth"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "8:17",
+              "text": "Very great gladness"
+            }
+          }
+        ],
+        "notes": [
+          "**Understand:** the verb *bin* comes six times in vv. 2–12 (vv. 2, 3, 7, 8, 9, 12). On the second day the leaders gather “to understand” with a related verb (v. 13), and what they understand they do.",
+          "**Holy day:** the people are told three times that the day is holy (vv. 9, 10, 11), each time to stop their weeping.",
+          "**Reading as a frame:** the verb “read” opens the scene (v. 3), names the method (v. 8), and closes it with reading “day by day” through the feast (v. 18)."
+        ]
+      },
+      "unit": {
+        "current": "law-covenant",
+        "notes": [
+          "Chapters 8–10 form one block: the law read, sins confessed, a covenant sealed. It begins at 7:73, where the register ends and the seventh month arrives. Nehemiah's first-person voice drops away here and does not return until 12:31, and Ezra, unmentioned since Ezra 10, takes the lead. Many scholars think the scene once belonged with Ezra's own story in Ezra 7–10.",
+          "**Back:** Moses ordered the law read to men, women, children and strangers at the feast of booths (Deuteronomy 31:10–13). **Forward:** two days after the feast the people gather again to read and confess (9:1–3)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 8",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The Latter-day Saint edition glosses “gave the sense” as giving “a commentary by the power of the Holy Ghost.” It links the phrase to Mosiah 1:2–5, where King Benjamin has his sons taught the language of their fathers so they can read the brass plates and understand God's commandments. At “distinctly” it cites Jacob 4:13, on the Spirit making things manifest plainly. Both readings make the Levites' work spiritual teaching as well as explanation.",
+          "cite": "Nehemiah 8:8 footnotes b, c; Mosiah 1:2–5; Jacob 4:13"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 4, 9, 12",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Three footnotes tie the chapter to King Benjamin's assembly. At the “pulpit” they cite the tower he built so the crowd could hear (Mosiah 2:7–8); at the weeping, the people who fell to the earth seeing their own carnal state (Mosiah 4:1–2); at the mirth, the joy that came with the remission of their sins (Mosiah 4:3). Both scenes move from hearing the word to grief and then to joy.",
+          "cite": "Nehemiah 8:4 footnote a; 8:9 footnote d; 8:12 footnote b; Mosiah 2:7–8; 4:1–3"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 10",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the holy day the footnote cites the 1831 revelation on the Lord's day, where food is prepared “with singleness of heart” and fasting is also “rejoicing and prayer” (D&C 59:12–16). At the command not to be sorry it cites Nephi, whose soul delighted in the scriptures (2 Nephi 4:15–16). Nehemiah's holy day of feasting and the revelation's day of rest both join holiness with gladness.",
+          "cite": "Nehemiah 8:10 footnotes b, c; D&C 59:12–16; 2 Nephi 4:15–16"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah and Nedarim",
+          "date": "c. AD 500",
+          "text": "Rav reads v. 8 phrase by phrase: the book is the text itself, “distinctly” is the Aramaic translation, “gave the sense” is the division into verses, and “caused them to understand” is the cantillation, or, some say, the traditions of spelling and vocalization. The Talmud uses this to show that an Aramaic translation already existed in Ezra's day; it was forgotten, and Onkelos restored it. No rabbinic Targum was ever made of Ezra–Nehemiah itself.",
+          "cite": "b. Megillah 3a; b. Nedarim 37b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma",
+          "date": "c. AD 500",
+          "text": "Rav Giddel says that when Ezra “blessed the LORD, the great God” (v. 6), he magnified God by pronouncing the divine name itself. Because this happened outside the temple, the Talmud calls it a one-time ruling for an extraordinary assembly. Rabbi Eliezer ben Jacob uses v. 3 to place the seven-yearly public reading of the law on the Temple Mount.",
+          "cite": "b. Yoma 69b"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "Josephus sets the reading at the feast of tabernacles itself, at the temple's east gate. Ezra tells the weeping crowd that it was not lawful to weep on a festival, and that their sorrow for past sins should guard them from repeating them. After eight days in their booths the people go home singing hymns, and Ezra dies an old man. Nehemiah has no part in Josephus' version of the scene.",
+          "cite": "Antiquities 11.5.5 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "2nd century BC (?)",
+          "text": "This Greek retelling of Ezra's story ends with vv. 1–12, placed directly after Ezra's marriage reforms. It calls Ezra the chief priest and reader, gathers the people before the temple's east porch, and gives the order to feast to “Attharates,” a garbled form of Nehemiah's title Tirshatha, without naming Nehemiah. Where v. 10 speaks of the joy of the LORD as strength, it reads “for the Lord will bring you to honour,” and it breaks off before the booths.",
+          "cite": "1 Esdras 9:37–55 (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint (2 Esdras)",
+          "date": "c. 2nd century BC",
+          "text": "The Greek translation of Nehemiah makes Ezra himself the teacher in v. 8: “Esdras taught, and instructed them distinctly in the knowledge of the Lord.” In v. 10 the joy disappears, and the Greek says simply that the Lord is their strength. Josephus and 1 Esdras also put Ezra at the center of the scene.",
+          "cite": "2 Esdras 18:8, 10 LXX (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Arakhin",
+          "date": "c. AD 500",
+          "text": "The rabbis ask how v. 17 can say Israel had not lived in booths since Joshua, when David's generation surely did. One answer: the verse compares the return under Ezra to the entry under Joshua, when the land was consecrated afresh with sabbatical years and walled cities. The other: Ezra prayed away the urge to worship idols, and the merit of that prayer sheltered the people like a booth.",
+          "cite": "b. Arakhin 32b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "11th–12th century",
+          "text": "The commentary on Nehemiah printed under Rashi's name identifies the holy day of v. 9 as Rosh Hashanah, the first of the seventh month, and says the people wept because they had not kept the law. Following Sukkah 12a, it divides the branches of v. 15: the wild myrtle is for roofing a booth, while the palm and the “thick trees” supply the festival bundle (lulav).",
+          "cite": "Rashi on Nehemiah 8:9, 15; b. Sukkah 12a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Apostolic Constitutions",
+          "date": "c. AD 380",
+          "text": "In a section on food, this church order quotes v. 10 as the counsel of “wise Ezra”: “eat the fat, and drink the sweet, and be not sorrowful.” It sets the verse among texts that allow ordinary food with thanksgiving. Like the Septuagint and Josephus, it gives the speech to Ezra, where the Hebrew says only “he said.”",
+          "cite": "Apostolic Constitutions 7.20 (ANF 7)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Apostolic Constitutions",
+          "date": "c. AD 380",
+          "text": "The prayer for ordaining a church reader asks God, who instructed Esdras his servant to read his laws to the people, to instruct the new reader too and give him the prophetic Spirit. Ezra's public reading here becomes the model for an office in the church.",
+          "cite": "Apostolic Constitutions 8.22 (ANF 7)"
+        }
+      ]
+    },
+    "9": {
+      "overview": "Two days after the feast, on the twenty-fourth of the month, the people gather again, fasting, in sackcloth, with earth on their heads. They separate themselves from foreigners, read the law for a quarter of the day and confess for another quarter. Then Levites standing on a raised place lead a long prayer that retells Israel's story: creation, Abraham, the Exodus, Sinai, the wilderness, the conquest, the judges and the prophets, down to the present. Again and again the people rebel and God does not forsake them. The prayer ends in the present tense: “we are servants this day,” and the land's harvest goes to foreign kings. In v. 38 the leaders resolve to write and seal a covenant.\n\nThe prayer asks for very little. Its one request is that God not count their trouble as small (v. 32). The rest is praise and confession, and its verdict is that God has been just in all of it (v. 33).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The twenty-fourth day of the seventh month (v. 1), two days after the feast of ch. 8, apparently 445 BC."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem. Levites cry out from “the stairs” (v. 4), a raised place where they could be heard."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. The same history is retold in Psalms 78, 105 and 106, and the same kind of national confession appears in Ezra 9:6–15 and Daniel 9:4–19."
+        }
+      ],
+      "hermeneutics": "A letter from the Jewish garrison at Elephantine in Egypt, written in 407 BC, shows what a communal fast looked like in this generation. After Egyptian priests and a Persian officer had their temple of YHW destroyed in 410 BC, the writers tell the governor of Judah, they and their wives and children put on sackcloth, fasted, and prayed to YHW, lord of heaven. Three years later they were still fasting, with no oil and no wine. The prayer they report is a curse on the officer, Vidranga: may dogs tear him apart, and may they live to see it. Verses 1–3 use the same outward signs, sackcloth, fasting, earth on the head, but the prayer that follows curses no enemy. It accuses Israel's own kings, priests and fathers, and ends, “thou art just in all that is brought upon us” (v. 33).\n\nVerses 36–37 describe Persian rule from below. The archive of the Murashu firm at Nippur in Babylonia, about 455–403 BC under Artaxerxes I and Darius II, shows crown land handed out as “bow land,” “horse land” and “chariot land” to men who owed the king taxes and soldiers in return. The firm leased such plots, collected rents and taxes for the crown, and helped holders pay their dues and supply conscripts; about a hundred Jewish families appear among its clients. Judeans knew that system from the inside. A harvest taxed for the king, and men and beasts liable to his service, is what the Levites mean by kings who have “dominion over our bodies, and over our cattle.” They say it in a book that elsewhere thanks God for the favor of Persian kings (Ezra 7:27; Nehemiah 2:8).",
+      "breakdown": [
+        {
+          "range": "9:1-3",
+          "label": "Fasting, separation, a quarter-day of reading and of confession"
+        },
+        {
+          "range": "9:4-5",
+          "label": "Levites on the stairs call the people to bless God"
+        },
+        {
+          "range": "9:6",
+          "label": "The LORD alone: maker and preserver of all"
+        },
+        {
+          "range": "9:7-8",
+          "label": "Abram chosen and renamed; the covenant kept"
+        },
+        {
+          "range": "9:9-15",
+          "label": "Egypt, the sea, the pillar, Sinai, manna and water"
+        },
+        {
+          "range": "9:16-21",
+          "label": "Rebellion and the calf; forty years of mercy"
+        },
+        {
+          "range": "9:22-25",
+          "label": "Kingdoms given; the land taken and enjoyed"
+        },
+        {
+          "range": "9:26-31",
+          "label": "Rebellion, oppressors, rescue, prophets slain; mercy each time"
+        },
+        {
+          "range": "9:32-37",
+          "label": "Now: God is just; servants in their own land"
+        },
+        {
+          "range": "9:38",
+          "label": "A sure covenant written and sealed"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, telling Israel's history in order from creation to the speakers' own day.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "9:6",
+            "text": "Creation"
+          },
+          {
+            "label": "2",
+            "ref": "9:7-8",
+            "text": "Abraham"
+          },
+          {
+            "label": "3",
+            "ref": "9:9-15",
+            "text": "Exodus and Sinai"
+          },
+          {
+            "label": "4",
+            "ref": "9:16-21",
+            "text": "Wilderness"
+          },
+          {
+            "label": "5",
+            "ref": "9:22-25",
+            "text": "The land"
+          },
+          {
+            "label": "6",
+            "ref": "9:26-31",
+            "text": "Judges, prophets, exile"
+          },
+          {
+            "label": "7",
+            "ref": "9:32-37",
+            "text": "Today"
+          }
+        ],
+        "notes": [
+          "**Gave:** the verb *natan* comes 19 times in vv. 6–37. God gives the land, laws, bread, water, his spirit and saviours, and in v. 37 the same verb describes the kings he has “set over us.” The last gift in the prayer is foreign rule.",
+          "**Mercies:** each wave of rebellion is answered by mercy. The word *rachamim* comes four times (vv. 19, 27, 28, 31), always at the turn from Israel's sin back to God's care.",
+          "**Servants:** Pharaoh's officials are his servants (v. 10) and Moses is God's servant (v. 14). The prayer ends with Israel twice called servants (v. 36), in the land given to their fathers."
+        ]
+      },
+      "unit": {
+        "current": "law-covenant",
+        "notes": [
+          "The confession is the middle panel of chs. 8–10: the law heard, sin confessed, a covenant made. It opens with a new date (v. 1) and closes with v. 38, which Hebrew Bibles number 10:1: the resolve to write and seal a covenant, whose signatories and terms fill ch. 10.",
+          "**Back:** v. 17 echoes the LORD's own description of himself at Sinai, gracious, merciful and slow to anger (Exodus 34:6). **Forward:** the history ends with servitude; the covenant of 10:29–39 is the people's answer to it."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 7–8, 23",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At Ur of the Chaldees the footnote cites Abraham's own account of leaving Ur at the Lord's command (Abraham 2:3–4). At the stars of v. 23 it adds Abraham 2:9, where his seed will bear the ministry and priesthood to all nations, and D&C 132:30, where the promises to his seed continue in the world and out of it. At “hast performed thy words” it cites D&C 3:2, on a God who does not vary from what he has said.",
+          "cite": "Nehemiah 9:7 footnote b; 9:8 footnote b; 9:23 footnote a; Abraham 2:3–4, 9; D&C 132:30; 3:2"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 33",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the confession of v. 33 the footnote gathers three passages on the same pattern the Levites trace. Abinadi says Israel was given a strict law because it was “quick to do iniquity, and slow to remember” the Lord (Mosiah 13:29). Mormon marvels at how quickly people forget God (Alma 46:8), and the Lord says the Missouri Saints sought him only in trouble (D&C 101:8).",
+          "cite": "Nehemiah 9:33 footnote b; Mosiah 13:29; Alma 46:8; D&C 101:7–8"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 6, 20",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The prayer opens with God as maker of heaven and earth who “preservest them all” (v. 6). The footnotes link the making to the creation accounts of Moses 3:4–5 and Abraham 5:4, and the preserving to King Benjamin's God who keeps his people alive from day to day (Mosiah 2:21). At the good spirit sent to instruct Israel in the wilderness (v. 20), they point to the Topical Guide entries on the Holy Ghost and on teaching with the Spirit.",
+          "cite": "Nehemiah 9:6 footnotes a–c; 9:20 footnotes a–b; Moses 3:4–5; Abraham 5:4; Mosiah 2:21"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma",
+          "date": "c. AD 500",
+          "text": "The Talmud says the loud cry of v. 4 was “Woe, woe”: the urge to worship idols had destroyed the temple and exiled the people, and they asked to be rid of it, reward and all. A note fell from heaven reading “Truth,” and after three days of fasting the urge came out of the Holy of Holies as a fiery lion cub and was shut in a lead pot (Zechariah 5:8). The story explains why idolatry, the sin of the first temple, is missing from the sins of the second.",
+          "cite": "b. Yoma 69b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma",
+          "date": "c. AD 500",
+          "text": "Rabbi Joshua ben Levi says the men of this generation were called the Great Assembly because they restored God's crown. Moses had called him great, mighty and awesome (Deuteronomy 10:17). Jeremiah, seeing foreigners in the temple, dropped “awesome,” and Daniel, seeing Israel enslaved, dropped “mighty.” The assembly put all three back (v. 32), reasoning that God's might shows in his restraint toward his enemies and his awe in the survival of one small nation.",
+          "cite": "b. Yoma 69b; Jeremiah 32:18; Daniel 9:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit",
+          "date": "c. AD 500",
+          "text": "Abaye sets the order of a public fast day by v. 3. From morning to midday the elders examine the town's affairs for wrongs to set right; for the next quarter of the day the community reads from the Torah and the Prophets; for the last quarter it prays and pleads for mercy. The confession of ch. 9 became a pattern for fasts in times of drought or danger.",
+          "cite": "b. Taanit 12b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Berakhot",
+          "date": "c. AD 500",
+          "text": "A rule says no one may call Abraham “Abram” after God renamed him. The rabbis test it against v. 7, where the Levites say God chose Abram. The answer: the prayer is telling God's praise in order, and he was still Abram when he was chosen, as the next words, “gavest him the name of Abraham,” show.",
+          "cite": "b. Berakhot 13a"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint (2 Esdras)",
+          "date": "c. 2nd century BC",
+          "text": "The Greek translation adds four words before v. 6: “And Esdras said.” The Hebrew gives the prayer to the Levites of v. 5; the Greek makes it Ezra's. That is why Christian writers who read the Greek quote these verses as words of Ezra.",
+          "cite": "2 Esdras 19:6 LXX (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "11th–12th century",
+          "text": "The commentary under Rashi's name reads “corners” in v. 22 as Israel set apart, not mixed among the nations. On v. 36 it explains “we are servants this day” as paying tribute to all the nations, and on v. 37 it has the land's produce feeding the delicacies of foreign kings.",
+          "cite": "Rashi on Nehemiah 9:22, 36–37"
+        },
+        {
+          "group": "early-christian",
+          "source": "Lactantius",
+          "date": "c. AD 305–310",
+          "text": "In the *Divine Institutes*, Lactantius quotes v. 26, that Israel cast the law behind its back and slew the prophets, as the words of “the prophet Ezra,” whom he dates to the time of Cyrus. He lines it up with Jeremiah and Elijah to argue that God at last sent his Son because Israel would not hear the prophets. Cyprian had made the same use of the verse in his *Testimonies*.",
+          "cite": "Divine Institutes 4.11 (ANF 7); Cyprian, Testimonies 1.2 (ANF 5)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "Teaching new converts about the Holy Ghost, Cyril lists Old Testament figures who received the Spirit: judges, Samuel, David, prophets in Chronicles. He then cites v. 20 as Ezra's words, “Thou gavest also Thy good Spirit to instruct them,” as proof that the Spirit taught Israel in the wilderness. The Church's footnote at the same verse points to the Holy Ghost.",
+          "cite": "Catechetical Lectures 16.28 (NPNF 2nd ser. 7)"
+        }
+      ]
+    },
+    "10": {
+      "overview": "The chapter names those who set their seal to the covenant announced in 9:38: Nehemiah the governor and Zidkijah, then twenty-one priests, seventeen Levites and forty-four chiefs of the people. Everyone else, with their wives and the children old enough to understand, joins by curse and oath to keep the law of Moses. Then come the terms: no marriages with the peoples of the land; no buying from them on the Sabbath or holy days; the seventh year left fallow and debts released; a yearly third of a shekel for the temple service; wood for the altar by lot; firstfruits, firstborn, and tithes brought to the temple storerooms.\n\nSee where the promises lead. The first terms mark Israel off from its neighbors, but most of the rest supply the temple, and the chapter ends with a single pledge: “we will not forsake the house of our God.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Apparently the same assembly as ch. 9, in the seventh month of 445 BC. Some scholars think the covenant belongs after Nehemiah's return (ch. 13), since its terms answer the abuses he found then."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Hebrew Bibles number 9:38 as 10:1, so KJV 10:1–39 is Hebrew 10:2–40."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem; the temple and its storerooms (“chambers,” vv. 37–39) are the focus of the terms."
+        }
+      ],
+      "hermeneutics": "In 9:38 the leaders say they will write the covenant, and the Hebrew places their names “on the sealed” document; this chapter is that list. Binding agreements of the period were written, sealed and witnessed. Jeremiah's deed for the field at Anathoth was signed, sealed before witnesses, and stored in an earthen jar (Jeremiah 32:10–14). From Samaria in the 4th century BC come papyri found in a cave at Wadi Daliyeh, mostly deeds for the sale of slaves and property, tied shut with cords and sealed with clay bullae, sometimes as many as seven on one document. Read against such deeds, vv. 1–27 are the seals and signatures of a public contract. The leaders sign for the community, and everyone else enters by oath and curse (v. 29), the way a party to a deed accepts its penalty clause.\n\nThe first term is about marriage (v. 30), and records from the Jewish garrison at Elephantine in Egypt show the alternative in the same century. Mibtahiah, from a Jewish family there, married an Egyptian royal builder named Eshor under a contract that protected her property if the marriage ended. Their sons bore Hebrew names, Jedaniah and Mahseiah, and Eshor appears in a later document under a Hebrew name, Nathan. At Elephantine marriage across peoples was a matter for lawyers and dowries, and the family stayed within the Jewish community. Jerusalem's covenant makes the same choice a test of belonging, which is why Nehemiah treats its breach so harshly in 13:23–28.",
+      "breakdown": [
+        {
+          "range": "9:38",
+          "label": "A sure covenant written; the leaders set their seal",
+          "overflow": true
+        },
+        {
+          "range": "10:1-8",
+          "label": "First to seal: Nehemiah the governor, Zidkijah and the priests"
+        },
+        {
+          "range": "10:9-13",
+          "label": "The Levites who sealed"
+        },
+        {
+          "range": "10:14-27",
+          "label": "The chiefs of the people who sealed"
+        },
+        {
+          "range": "10:28-29",
+          "label": "Everyone else joins by curse and oath"
+        },
+        {
+          "range": "10:30-31",
+          "label": "No intermarriage, no Sabbath trade; seventh year and debts released"
+        },
+        {
+          "range": "10:32-33",
+          "label": "A yearly third of a shekel for the temple service"
+        },
+        {
+          "range": "10:34-36",
+          "label": "Wood by lot; firstfruits and firstborn brought"
+        },
+        {
+          "range": "10:37-39",
+          "label": "Tithes to the storerooms: the house of God not forsaken"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence: signatories, oath, then the terms.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "10:1-27",
+            "text": "Those who sealed"
+          },
+          {
+            "label": "2",
+            "ref": "10:28-29",
+            "text": "Curse and oath"
+          },
+          {
+            "label": "3",
+            "ref": "10:30-31",
+            "text": "Separation: marriage, Sabbath, seventh year"
+          },
+          {
+            "label": "4",
+            "ref": "10:32-39",
+            "text": "Supplying the temple"
+          }
+        ],
+        "notes": [
+          "**We:** from v. 30 the terms are spoken in the first person plural: “we would not,” “we made ordinances,” “we cast the lots,” “we will not forsake.” A list of names becomes one voice.",
+          "**The house of our God:** the phrase comes eight times in vv. 32–39, with “the house of the LORD” once more (v. 35). The covenant opens with Israel's boundaries and closes with the temple's supply.",
+          "**As it is written:** twice the people tie a term to the written law (vv. 34, 36). Yet the Torah has no command for a people's wood offering, and its temple payment is a half shekel (Exodus 30:13), not a third."
+        ]
+      },
+      "unit": {
+        "current": "law-covenant",
+        "notes": [
+          "The covenant closes the block that began at 8:1: the law heard, sin confessed, and now a signed commitment. Several terms reappear in ch. 13 as promises broken while Nehemiah was away: the Levites' portions (13:10–13), Sabbath trade (13:15–22), foreign marriages (13:23–27) and the wood offering (13:31).",
+          "**Back:** at Sinai the people heard the book of the covenant and answered, “All that the LORD hath said will we do” (Exodus 24:7). **Forward:** “we will not forsake the house of our God” (v. 39) returns as Nehemiah's charge, “Why is the house of God forsaken?” (13:11)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1830–1833",
+          "text": "Joseph Smith's revision spells out the oath of v. 29: the people swore that “a curse should come upon them if they did not walk” in God's law. It also adjusts the divine title at the end of the verse so that the commandments are those of the LORD their God. The Church's footnotes set beside the verse Alma's covenant at the waters of Mormon, to serve God and keep his commandments (Mosiah 18:10), and Psalm 119:106.",
+          "cite": "JST Nehemiah 10:29 (Nehemiah 10:29 footnotes a, e); Mosiah 18:10; Psalms 119:106"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 28",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the phrase about all who had knowledge and understanding, the footnote cites Mosiah 18:26, where Alma's priests “were not to depend upon the people for their support,” but grew strong in the Spirit and in the knowledge of God. Nehemiah's covenant takes the other course: the people pledge grain, wine, oil and tithes so that priests and Levites can stay at their work (vv. 35–39). Chapter 13 shows what happened when those portions stopped.",
+          "cite": "Nehemiah 10:28 footnote c; Mosiah 18:26; Nehemiah 13:10"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 32, 34, 38",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the yearly charge for the temple service (v. 32) the footnote cites the Savior's words to the Nephites from Malachi, “Will a man rob God?” in tithes and offerings (3 Nephi 24:8), and the tithes of v. 38 lead to the Topical Guide on tithing. At the lots cast for the wood offering (v. 34) it cites 1 Nephi 3:11, where Lehi's sons cast lots to decide who would go to Laban.",
+          "cite": "Nehemiah 10:32 footnote b; 10:34 footnote a; 10:38 footnote a; 3 Nephi 24:8; 1 Nephi 3:11"
+        },
+        {
+          "group": "jewish",
+          "source": "Ruth Rabbah",
+          "date": "c. AD 500–600 (?)",
+          "text": "Rabbi Yohanan says that in exile Israel was exempt from tithes, and the returning community took them on voluntarily. The men of the Great Assembly wrote a scroll of obligation, spread it in the temple court, and in the morning found it signed. The midrash notes that 9:38 (Hebrew 10:1) says “the sealed” in the singular and 10:1 (Hebrew 10:2) “those who sealed” in the plural: the first is the heavenly court, the second the earthly one, which agreed together on tithes.",
+          "cite": "Ruth Rabbah 4:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah and Talmud, Taanit",
+          "date": "c. AD 200; c. AD 500",
+          "text": "The Mishnah lists nine days in the year when particular families brought wood for the altar, among them the sons of Arah, Parosh, Zattu, Pahath-moab and Adin. Four of those names stand among the chiefs who sealed here (vv. 14–16). The Talmud explains that when the exiles came back they found no wood in the temple chamber, so these families gave their own; the prophets of the day ruled that their gift should continue even when the chamber was full, and cite v. 34.",
+          "cite": "Mishnah Taanit 4:5; b. Taanit 28a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit",
+          "date": "c. AD 500",
+          "text": "The Talmud explains two odd names in the Mishnah's list of wood-bringing families. When the Greek kingdom forbade wood for the altar and first fruits for Jerusalem and set guards on the roads, devout families hid first fruits under dried figs and carried a pestle, saying they were going to press fig cakes. The descendants of Salmai of Netophah carried their wood as ladders, said they were going to fetch doves from a dovecote, then took the ladders apart in Jerusalem. The pledge of v. 34 became a duty some kept at risk.",
+          "cite": "b. Taanit 28a; Mishnah Taanit 4:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Jewish War",
+          "date": "c. AD 75",
+          "text": "Describing the factional fighting in Jerusalem in AD 66, Josephus mentions the festival of Xylophory, the wood-carrying, when the custom was “for every one to bring wood for the altar.” He adds that the fuel was for the fire that was never allowed to go out (cf. Leviticus 6:13). The rebels shut their opponents out of the festival. The wood offering set up by lot in v. 34 was still a public occasion five centuries later.",
+          "cite": "Jewish War 2.17.6 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah and Jerusalem Talmud, Shekalim",
+          "date": "c. AD 200; c. AD 400",
+          "text": "Rabbi Judah says the temple payment changed with the money: the returning exiles paid in Persian darics, later generations in sela'im and then in smaller coins, and a proposal to pay in denarii was refused. The Jerusalem Talmud reads v. 32 as “a shekel three times in the year” and draws from it that the temple collected three times a year and that people should not be pressed for gifts more often than that.",
+          "cite": "Mishnah Shekalim 2:4; Jerusalem Talmud Shekalim 2:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bava Batra",
+          "date": "c. AD 500",
+          "text": "Rav Assi draws two rules from v. 32. No one should give less than a third of a shekel a year to charity. And because the verse says the people took on “ordinances” (Hebrew *mitzvot*, plural) for a single payment, charity is worth all the other commandments together.",
+          "cite": "b. Bava Batra 9a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "11th–12th century",
+          "text": "The commentary under Rashi's name reads the “sure covenant” of 9:38 as a pledge of trust in God despite all that had happened, written on a scroll as testimony, with the leading men signing it. On v. 1 it explains Nehemiah's title, Tirshatha, from a root meaning “permission”: the sages allowed him to drink gentile wine because he was the king's cupbearer.",
+          "cite": "Rashi on Nehemiah 10:1–2 (KJV 9:38–10:1)"
+        }
+      ]
+    },
+    "11": {
+      "overview": "Jerusalem had walls but few people (7:4). The leaders already lived there; the rest of the people cast lots to bring one of every ten into “the holy city,” and the people blessed the men who volunteered to go. A roll follows of those who settled in Jerusalem: families of Judah and Benjamin, priests, Levites and gatekeepers, each group with its overseer, and the temple servants on Ophel. A note records the king's order for a daily portion for the singers. The chapter ends with the towns where everyone else lived, from Beer-sheba to the valley of Hinnom and on through Benjamin.\n\nWatch the word “dwell.” The chapter is about where people lived, and it treats moving into the capital as a gift worth a blessing. Walls made Jerusalem defensible; people willing to live there and keep its worship going made it a city again.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Not dated. The resettlement picks up from 7:4–5, after the wall was finished in the sixth month of 445 BC (6:15)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem and Ophel, the ridge south of the temple (v. 21); towns of Judah from Beer-sheba to the valley of Hinnom (v. 30), and of Benjamin from Geba to Lod and Ono (vv. 31–35)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Chronicles 9:2–34 gives a parallel roll of Jerusalem's residents, with different names and figures."
+        }
+      ],
+      "hermeneutics": "Verse 23 says the singers received “a certain portion … due for every day” by the king's commandment. The archives of Darius I show what such an order looked like in practice. The Persepolis Fortification tablets, thousands of clay tablets in Elamite and several hundred in Aramaic from about 509 to 493 BC, record food issued from royal stores: monthly rations for workers, men, women and children; daily rations for travelers carrying sealed authorizations; and grain, wine and animals for priests and for offerings to gods with both Elamite and Iranian names. A crown that paid for worship in its own heartland could pay singers in Jerusalem, just as Ezra 6:9 orders supplies “day by day” and Ezra 7:24 frees singers from tax. Pethahiah, “at the king's hand” for the people (v. 24), belongs to the same world of officials and orders.\n\nMoving people into a city by decision was familiar in the Greek world too. Pausanias tells how the Arcadians founded Megalopolis in 371 BC, the year of the battle of Leuctra, to stand against Sparta: about forty towns were to give up their homes for the new city. Several regretted it. Lycaea and Tricoloni were brought in by force, and the people of Trapezus left the Peloponnese for the Black Sea. Nehemiah faced the same reluctance, but the text records no force. The rulers already lived in Jerusalem (v. 1), a tenth was chosen by lot, which left the choice to God (Proverbs 16:33), and those who offered themselves were blessed (v. 2). Their verb, *nadab*, is the word for freewill giving, used when the people “willingly offered themselves” for battle (Judges 5:2). Living in Jerusalem is counted as an offering.",
+      "breakdown": [
+        {
+          "range": "11:1-2",
+          "label": "Lots cast: one of every ten to live in Jerusalem"
+        },
+        {
+          "range": "11:3-9",
+          "label": "Judah and Benjamin in Jerusalem"
+        },
+        {
+          "range": "11:10-14",
+          "label": "Priests: the ruler of the house of God"
+        },
+        {
+          "range": "11:15-18",
+          "label": "Levites: outward business and thanksgiving"
+        },
+        {
+          "range": "11:19-21",
+          "label": "Gatekeepers, the rest of Israel, the Nethinim on Ophel"
+        },
+        {
+          "range": "11:22-24",
+          "label": "Overseers and the king's portion for the singers"
+        },
+        {
+          "range": "11:25-30",
+          "label": "Judah's towns: from Beer-sheba to the valley of Hinnom"
+        },
+        {
+          "range": "11:31-36",
+          "label": "Benjamin's towns and the Levites' divisions"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: v. 1 sets a tenth in Jerusalem and nine parts in other cities, and the chapter fills in each half.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "11:1",
+              "text": "One of ten to dwell in Jerusalem"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "11:1",
+              "text": "Nine parts in other cities"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "11:4-9",
+              "text": "Judah and Benjamin dwell in Jerusalem"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "11:25-35",
+              "text": "Judah and Benjamin dwell in their villages"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "11:10-19",
+              "text": "Priests, Levites and gatekeepers in the holy city"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "11:20",
+              "text": "Priests and Levites in all the cities of Judah"
+            }
+          }
+        ],
+        "notes": [
+          "**Dwell:** *yashav* comes nine times, seven of them in vv. 1–6. Where people live is the chapter's subject.",
+          "**Holy city:** Jerusalem is called the holy city twice (vv. 1, 18), once at the lots and once at the count of the Levites.",
+          "**Sure:** “a certain portion” for the singers (v. 23) is *amanah*, the word for the “sure covenant” of 9:38 (Hebrew 10:1). The king's order is as binding as the people's pledge."
+        ]
+      },
+      "unit": {
+        "current": "dedication",
+        "notes": [
+          "Chapters 11–12 move from the covenant to the walls: Jerusalem filled (ch. 11), priests and Levites listed by generation (12:1–26), the wall dedicated with song (12:27–43) and the portions set in order (12:44–47). The block takes up the thread left at 7:4, where the city was large and its people few.",
+          "**Back:** Joshua cast lots at Shiloh to divide the land among the tribes (Joshua 18:10). **Forward:** the singers' daily portion returns in 12:47, “every day his portion.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 1",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “the holy city” the footnote turns to the New Testament, where the title still names Jerusalem: the devil sets Jesus on a pinnacle of the temple there (Matthew 4:5), saints raised after his resurrection appear there (Matthew 27:53), and in John's vision the Gentiles tread it under foot for forty-two months (Revelation 11:2). A second footnote cites Ezekiel 48:31, where the gates of the future city bear the names of Israel's tribes. The city Nehemiah filled by lot keeps its title through the rest of scripture.",
+          "cite": "Nehemiah 11:1 footnotes a, b; Matthew 4:5; 27:53; Revelation 11:2; Ezekiel 48:31"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 16, 22",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the Levites who oversaw the temple's outward business (v. 16), the footnotes cite the Topical Guide on bishops and D&C 107:68–69, where the bishop's office is “in administering all temporal things.” They also point to 1 Chronicles 26:29, where Izharites handled Israel's outward business as officers and judges. At Uzzi, overseer of the Levites (v. 22), a footnote cites D&C 107:13–17, which makes the bishopric the presidency of the Aaronic Priesthood.",
+          "cite": "Nehemiah 11:16 footnotes a, c, e; 11:22 footnote a; D&C 107:13–17, 68–69; 1 Chronicles 26:29"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 24",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At Pethahiah, “of the children of Zerah the son of Judah,” the footnote reaches back to the birth of Zerah, the twin with the scarlet thread on his hand (Genesis 38:30). The roll began with the sons of Perez, the other twin (vv. 4, 6). Both of Tamar's sons have descendants in the restored city, and the one from Zerah speaks to the king for the people.",
+          "cite": "Nehemiah 11:24 footnote a; Genesis 38:27–30"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Ketubot",
+          "date": "c. AD 500",
+          "text": "The Mishnah rules that a husband may not force his wife to move from a town to a city. The Talmud asks why a move to the city should be a hardship, and Rabbi Yosei bar Hanina answers from v. 2: the people blessed the volunteers, which shows that living in a city is hard. The Talmud names the noise and bustle of urban life. A verse about resettling Jerusalem becomes a rule protecting a wife's right to stay where she lives.",
+          "cite": "b. Ketubot 110b"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus says that when Nehemiah saw the city was thin of people, he urged the priests and Levites to leave the country and settle there, and “built them houses at his own expenses.” He also had the farmers bring their tithes to Jerusalem so that the priests and Levites would not leave the service. Josephus credits these measures with filling the city, then reports Nehemiah's death in old age, with the walls left as his monument. He places all of it under Xerxes rather than Artaxerxes.",
+          "cite": "Antiquities 11.5.8 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed) on vv. 1–2",
+          "date": "11th–12th century",
+          "text": "The commentary under Rashi's name gives the reason for the lot: one in ten was to live in Jerusalem “to guard the city.” On v. 2 it says the volunteers' own spirit moved them to settle there and protect it from enemies. Its reading makes the lot a matter of defense: the new walls needed people living behind them, not only a governor and his guard.",
+          "cite": "Rashi on Nehemiah 11:1–2"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed) on vv. 16–24",
+          "date": "11th–12th century",
+          "text": "The same commentary explains the Levites' outward business (v. 16) as the repair of the temple buildings and the wood for the altar, brought in from outside; the wood recalls the offering pledged in 10:34. On v. 23 it says the king trusted the singers and paid their daily needs from the treasury of King Darius. On v. 24 it makes Pethahiah privy to Darius's counsel, speaking to the king on the people's behalf.",
+          "cite": "Rashi on Nehemiah 11:16, 22–24"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint (2 Esdras 21)",
+          "date": "c. 2nd century BC (?)",
+          "text": "The Greek text of the chapter, as Brenton translated it, is much shorter than the Hebrew. It lacks vv. 16 and 20–21, so the outward business and the Nethinim on Ophel are missing, and v. 23 keeps only the king's commandment, without the daily portion for the singers. Its town list names only a few places: Kirjath-arba, Jeshua, Beer-sheba and Lachish, and Benjamin from Geba to Michmash. Whether the Greek dropped names or the Hebrew list grew is debated.",
+          "cite": "Septuagint 2 Esdras 21:15–36 (Brenton = Nehemiah 11:15–36)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Sulpicius Severus, Sacred History",
+          "date": "c. AD 403",
+          "text": "Sulpicius says that once the wall and gates were finished, Nehemiah measured out the city so that families could build houses, and found the people too few for its size: no more than fifty thousand, men and women of every rank. He contrasts this with the 320,000 armed men the two tribes once supplied, and says the ten tribes carried off earlier never returned but remained scattered among the Parthians, Medes, Indians and Ethiopians. He dates the completion of the restored city to the thirty-second year of Artaxerxes.",
+          "cite": "Sacred History 2.11 (NPNF 2nd series, vol. 11)"
+        }
+      ]
+    },
+    "12": {
+      "overview": "The chapter opens with lists: the priests and Levites who came back with Zerubbabel and Jeshua, the high priests from Jeshua to Jaddua, and the heads of priestly and Levitical houses in later generations. Then Nehemiah speaks again in his own voice. For the dedication of the wall the Levites and singers are gathered from their villages, and priests and Levites purify themselves, the people, the gates and the wall. Two great companies of thanksgiving walk the top of the wall in opposite directions and meet at the house of God, with trumpets, singers and great sacrifices. Men were appointed over the storerooms, and the singers and gatekeepers received their portions.\n\nNotice who rejoices. Priests, Levites, rulers, women and children all join in, and the sound of Jerusalem's joy carries far beyond the walls they had built.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The lists span about 538 BC (v. 1) to the days of Jaddua and “Darius the Persian” (v. 22). The dedication is undated, after the wall was finished in 445 BC (6:15)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The top of Jerusalem's wall: one company toward the dung gate and the water gate, the other past the towers to the sheep gate, both ending in the house of God (vv. 31–40)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None for the dedication. The priestly houses of vv. 1–7 and 12–21 overlap with 10:2–8 and with David's courses in 1 Chronicles 24:7–18."
+        }
+      ],
+      "hermeneutics": "The high priests in vv. 10–11 and 22 run from Jeshua, who returned about 538 BC, to Jaddua, and v. 22 ties the record to “Darius the Persian.” Josephus names the same line, Eliashib, Judas, John and Jaddua, and makes Jaddua the high priest who met Alexander in 332 BC. Six generations across two centuries is a stretch. The papyri from Wadi Daliyeh, carried into a cave by refugees from Samaria about 332 BC, include a seal naming a son of Sanballat, governor of Samaria, so the name of Nehemiah's enemy came back in his family. Frank Moore Cross argued that priestly names repeated the same way, grandsons named for grandfathers, and that a second Johanan and Jaddua had dropped out of the list. Other scholars reject the added generations and take this Darius to be Darius II (423–404 BC). Either way, the list was kept up after Nehemiah's time.\n\nThe dedication is a procession with music, and Assyrian art shows another kind. A relief from Ashurbanipal's palace at Nineveh, from about 653 BC, shows the Elamite city of Madaktu welcoming Ummanigash, the king Assyria had just set over Elam after the battle of Til-Tuba: musicians with harps and double pipes come out of the city, women and children clap, and bodies from the battle drift down the river. That celebration was staged for a conqueror's man. In Nehemiah the singers come in from villages they had built themselves (vv. 28–29), the companies walk a wall the people had raised, and v. 43 says God made them rejoice. Wives and children are named, and the sound “was heard even afar off.”",
+      "breakdown": [
+        {
+          "range": "12:1-9",
+          "label": "Priests and Levites who came up with Zerubbabel and Jeshua"
+        },
+        {
+          "range": "12:10-11",
+          "label": "High priests: Jeshua to Jaddua"
+        },
+        {
+          "range": "12:12-21",
+          "label": "Heads of priestly houses in the days of Joiakim"
+        },
+        {
+          "range": "12:22-26",
+          "label": "Levites recorded: singers and gatekeepers ward by ward"
+        },
+        {
+          "range": "12:27-30",
+          "label": "Levites gathered; people, gates and wall purified"
+        },
+        {
+          "range": "12:31-37",
+          "label": "First company of thanksgiving: toward the dung gate"
+        },
+        {
+          "range": "12:38-39",
+          "label": "Second company: Nehemiah with half the people"
+        },
+        {
+          "range": "12:40-43",
+          "label": "Both companies in the house of God: great joy"
+        },
+        {
+          "range": "12:44-47",
+          "label": "Storerooms appointed; daily portions for singers and gatekeepers"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: two companies set out on the wall in opposite directions (vv. 31–39) and meet at the house of God (v. 40).",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "12:31",
+              "text": "One company to the right, toward the dung gate"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "12:38",
+              "text": "The other company over against them"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "12:32-36",
+              "text": "Half the princes, priests with trumpets; Ezra before them"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "12:38",
+              "text": "Nehemiah after them, with half the people"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "12:37",
+              "text": "Up the stairs of the city of David to the water gate"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "12:39",
+              "text": "Past the towers to the sheep gate and prison gate"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "12:40",
+              "text": "Both companies stand in the house of God"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "12:40",
+              "text": "Nehemiah and half the rulers with him"
+            }
+          }
+        ],
+        "notes": [
+          "**Thanksgiving:** *todah* names the songs of v. 27 and then the companies themselves in vv. 31, 38 and 40. The procession is a thanksgiving that walks.",
+          "**Joy:** the root *śmḥ* comes five times in v. 43 alone, after once in v. 27.",
+          "**Dedication:** *hanukkah* comes twice in v. 27, the word later used for the Maccabean rededication of the temple."
+        ]
+      },
+      "unit": {
+        "current": "dedication",
+        "notes": [
+          "The wall was finished at 6:15 but dedicated only now, after the city was filled (ch. 11). The lists of vv. 1–26 tie the celebration to the first return under Zerubbabel, and at v. 31 Nehemiah's first-person memoir resumes, silent since 7:5. The block ends with portions set in order (vv. 44–47), the same portions ch. 13 finds neglected.",
+          "**Back:** Solomon dedicated the temple with sacrifices, and the people went home “joyful and glad of heart” (1 Kings 8:63–66). **Forward:** “the portions of the Levites had not been given them” (13:10)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 30",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The priests and Levites purified themselves first, then the people, the gates and the wall. The footnote sets beside them the cleansing of the Levites in Numbers 8:7, the Savior's prayer for disciples who are purified in him (3 Nephi 19:28–29), and the promise that whoever is “purified and cleansed from all sin” may ask what he will in Jesus' name (D&C 50:28–29). It also cites D&C 88:74–75, the command to the first elders to sanctify themselves and cleanse their hands and feet.",
+          "cite": "Nehemiah 12:30 footnote a; Numbers 8:7; 3 Nephi 19:28–29; D&C 50:28–29; 88:74–75"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 24, 43",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the Levites appointed to praise and give thanks (v. 24), the footnote cites D&C 59:21: God's anger is kindled against those who “confess not his hand in all things.” At the great joy of v. 43 it cites King Benjamin, who says that even all the thanks a whole soul could give would not repay the God who has caused his people to rejoice (Mosiah 2:20). The dedication is thanks offered aloud.",
+          "cite": "Nehemiah 12:24 footnote a; 12:43 footnote a; D&C 59:21; Mosiah 2:20"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 1",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the priests and Levites who came up with Zerubbabel, the footnote cites Lehi's prophecy that after Jerusalem's destruction its captives would be “brought back out of captivity” (1 Nephi 10:3). Lehi left Jerusalem before the exile; the list in vv. 1–7 names the return he foresaw.",
+          "cite": "Nehemiah 12:1 footnote a; Ezra 2:1–2; 1 Nephi 10:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah and Talmud, Shevuot",
+          "date": "c. AD 200; c. AD 500",
+          "text": "The Mishnah rules that Jerusalem or the temple courts could be enlarged only by king, prophet, Urim and Thummim and Sanhedrin, with two thanksgiving offerings and song; the court walked ahead, the offerings followed, and at the end one was eaten and the other burned. Rav Hisda derives the two offerings from vv. 31 and 38, and the Talmud says they were the loaves, not the animals. It adds that the prophets Haggai, Zechariah and Malachi ruled which loaves were eaten and which burned, without giving a reason.",
+          "cite": "Mishnah Shevuot 2:2; b. Shevuot 15a–16a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed)",
+          "date": "11th–12th century",
+          "text": "The commentary under Rashi's name reads the “two great companies” of v. 31 as two thanksgiving offerings, each loaf of the thanksgiving bread being called a todah, and cites Shevuot for the rite. Nehemiah, it says, carried them around the city with the princes, the court and the Levites to sanctify it. On v. 38 it adds that the two went side by side, not one behind the other.",
+          "cite": "Rashi on Nehemiah 12:31, 38"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus fills in the time of John, the Johanan of vv. 22–23, with a dark story. He tells how John killed his brother Jesus in the temple, because Jesus hoped to take the high priesthood with the help of Bagoses, the Persian general. Bagoses entered the temple, called himself purer than the man slain there, and punished the Jews for seven years.",
+          "cite": "Antiquities 11.7.1 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Jaddua, last of the high priests in v. 11, meets Alexander the Great in Josephus's account. Warned in a dream, he led the priests in linen and the people in white out of the city in procession, and Alexander bowed to the name of God on the high priest's golden plate. Alexander explained that he had seen this very man in a dream in Macedonia, promising him the rule of Asia.",
+          "cite": "Antiquities 11.8.4–5 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ben Sira (Sirach)",
+          "date": "c. 180 BC",
+          "text": "In his praise of famous men, Ben Sira passes from Zerubbabel and Jeshua, who built the temple, to Nehemiah, whose renown is great, “who raised up for us the walls that were fallen,” and set up gates and bars. He names no Ezra. For him Nehemiah's memorial is the wall dedicated here.",
+          "cite": "Sirach 49:11–13 (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "2 Maccabees",
+          "date": "c. 124 BC (letter)",
+          "text": "A letter from Jerusalem asks Egyptian Jews to keep the purification of the temple on the 25th of Kislev, and links that feast with the fire given when Nehemiah offered sacrifice after building the temple and altar. The book later says Nehemiah founded a library, gathering the acts of the kings, the prophets, David's writings and royal letters about offerings. The record of Levites in “the book of the chronicles” (v. 23) fits that picture of an archivist.",
+          "cite": "2 Maccabees 1:18; 2:13 (Brenton)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 53",
+          "date": "AD 394",
+          "text": "In a letter on how to read the Bible, Jerome says that Ezra and Nehemiah, the Lord's helper and his consoler, make a single book. He lists what a reader finds in it: the returning throng, priests and Levites, Israelites and proselytes, and the families assigned to build each part of the walls and towers. Such lists, he says, carry “one meaning upon the surface, but another below it.”",
+          "cite": "Letter 53.8 (NPNF 2nd series, vol. 6)"
+        }
+      ]
+    },
+    "13": {
+      "overview": "The book's last chapter covers Nehemiah's second term as governor. After a public reading of the law, Ammonites and Moabites are separated from the assembly. Nehemiah, back from the Persian court, finds that the priest Eliashib has given Tobiah the Ammonite a room in the temple storehouse. He throws out Tobiah's goods, restores the Levites' portions, shuts the gates against Sabbath trade, rebukes men who had married women of Ashdod, Ammon and Moab, and drives away a grandson of the high priest who had become Sanballat's son-in-law.\n\nNotice how the book ends. The promises of ch. 10 had slipped within a few years, and Nehemiah's last words are a prayer, not a victory report: “Remember me, O my God, for good.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Nehemiah went back to Artaxerxes in the king's 32nd year, 433/432 BC (v. 6), and returned “after certain days”; the reforms follow his return, perhaps a year or more later."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem: the temple chambers and storehouses (vv. 4–13) and the city gates at dusk before the Sabbath (vv. 19–22)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. Malachi rebukes the same abuses: tithes withheld (Malachi 3:8–10) and marriage to “the daughter of a strange god” (Malachi 2:11)."
+        }
+      ],
+      "hermeneutics": "An ostracon from the Jewish garrison at Elephantine on the Nile, written about 475 BC, a generation before Nehemiah, is a short note to a man named Yislah. The writer is sending vegetables by boat and tells Yislah to be there when the boat comes in, giving the Sabbath as the reason, so that the produce will not spoil; he backs the order with an oath by God and a threat. Far up the Nile, Jewish traders already planned shipments around the seventh day, and the note shows the pressure perishable goods put on the day of rest. Nehemiah's market faced the same pressure: wine presses trodden, sheaves brought in, grapes and figs loaded on asses (v. 15). His answer was physical: gates shut at dusk before the Sabbath, servants posted, merchants warned off when they camped outside the wall (vv. 19–21).\n\nThe Tyrians in Jerusalem sold fish (v. 16), and fish bones bear this out. In a 2021 study, Yonatan Adler and Omri Lernau surveyed 56 assemblages of fish remains from 30 sites in the southern Levant. They found that catfish, which have no scales and so are forbidden by Leviticus 11:9–12, were eaten at Judean sites through the Iron Age and the Persian period, while by the Roman period such bones are rare. Lernau has noted that the verse fits a Persian-period trade in which Phoenician sellers still found Jerusalem worth the trip. Nehemiah objects to the day of sale, not to the fish. The bones suggest that rules later kept closely, about food and about the Sabbath, were still being pressed on the people in his time.",
+      "breakdown": [
+        {
+          "range": "13:1-3",
+          "label": "The law read: Ammonites and Moabites separated"
+        },
+        {
+          "range": "13:4-9",
+          "label": "Tobiah's goods thrown out of the temple chamber"
+        },
+        {
+          "range": "13:10-14",
+          "label": "Levites' portions restored: remember me, O my God"
+        },
+        {
+          "range": "13:15-18",
+          "label": "Sabbath trade: Nehemiah contends with the nobles"
+        },
+        {
+          "range": "13:19-22",
+          "label": "Gates shut at dusk; Levites guard the Sabbath"
+        },
+        {
+          "range": "13:23-27",
+          "label": "Foreign marriages: Solomon held up as a warning"
+        },
+        {
+          "range": "13:28-29",
+          "label": "Sanballat's son-in-law chased away"
+        },
+        {
+          "range": "13:30-31",
+          "label": "Wards appointed: remember me for good"
+        }
+      ],
+      "structure": {
+        "type": "alternating",
+        "summary": "Alternating: each reform closes with a prayer that God remember (vv. 14, 22, 29, 31).",
+        "rows": [
+          {
+            "label": "Reform",
+            "ref": "13:4-13",
+            "text": "Tobiah evicted; tithes brought; treasurers named"
+          },
+          {
+            "label": "Remember",
+            "ref": "13:14",
+            "text": "Wipe not out my good deeds"
+          },
+          {
+            "label": "Reform",
+            "ref": "13:15-21",
+            "text": "Sabbath trade stopped at the gates"
+          },
+          {
+            "label": "Remember",
+            "ref": "13:22",
+            "text": "Spare me according to thy mercy"
+          },
+          {
+            "label": "Reform",
+            "ref": "13:23-28",
+            "text": "Foreign marriages rebuked; the priest's son-in-law chased"
+          },
+          {
+            "label": "Remember",
+            "ref": "13:29",
+            "text": "Remember them: they defiled the priesthood"
+          },
+          {
+            "label": "Reform",
+            "ref": "13:30-31",
+            "text": "Wards appointed; wood and firstfruits"
+          },
+          {
+            "label": "Remember",
+            "ref": "13:31",
+            "text": "Remember me for good"
+          }
+        ],
+        "notes": [
+          "**Contended:** *riv*, to bring a case, comes three times (vv. 11, 17, 25): against the rulers, the nobles and the men with foreign wives.",
+          "**Sabbath:** the word comes ten times in vv. 15–22.",
+          "**Remember them:** the third prayer turns against the priests (v. 29), as Nehemiah once asked God to remember Tobiah and Sanballat (6:14)."
+        ]
+      },
+      "unit": {
+        "current": "reforms",
+        "notes": [
+          "The chapter stands apart as an epilogue. It opens “on that day,” apparently the day of dedication, then moves to Nehemiah's return years later. Nearly every abuse breaks a term of the covenant in ch. 10: the house of God forsaken, Levites unpaid, Sabbath trade, foreign marriages, wood and firstfruits neglected. The book closes without a resolution, on a prayer.",
+          "**Back:** “we will not forsake the house of our God” (10:39) meets Nehemiah's question, “Why is the house of God forsaken?” (v. 11). **Forward:** Malachi charges that Judah “hath married the daughter of a strange god” (Malachi 2:11)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 1",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “the book of Moses” the footnotes cite Exodus 17:14, where the LORD tells Moses to write in a book that Amalek's remembrance will be blotted out, and Moses 1:40, where the Lord tells Moses to write what he will speak. The next verse of the Book of Moses foretells that men would take many of those words from the book and that another like Moses would restore them (Moses 1:41). Nehemiah's people heard a book read aloud; Latter-day Saints read Moses 1:41 as fulfilled in Joseph Smith's revelation of the Book of Moses.",
+          "cite": "Nehemiah 13:1 footnote a; Exodus 17:14; Moses 1:40–41"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 15 (thematic link)",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the wine presses trodden on the Sabbath, the footnote points to the Topical Guide on the Sabbath. There Nehemiah 13:15 stands beside Jarom 1:5, where the Nephites kept “the sabbath day holy unto the Lord,” and D&C 59:9–13, which tells the Saints to offer their sacraments on the Lord's holy day and rest from their labors. Nehemiah enforced the day with locked gates; the revelation asks for a day kept with singleness of heart.",
+          "cite": "Nehemiah 13:15 footnote a; TG Sabbath; Jarom 1:5; D&C 59:9–13"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 29",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the defiled “covenant of the priesthood,” the footnote cites Malachi 2:4–8, the covenant of life and peace with Levi, whose lips should keep knowledge, and the charge that the priests had corrupted it. It also points to the Topical Guide entries on the Aaronic Priesthood and on the oath and covenant of the priesthood, which lead to D&C 84:33–40. Nehemiah's complaint about one priestly marriage becomes, in the footnotes, a question about what priesthood obliges.",
+          "cite": "Nehemiah 13:29 footnotes a, b; Malachi 2:4–8; TG Priesthood, Oath and Covenant; D&C 84:33–40"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin",
+          "date": "c. AD 500",
+          "text": "The Talmud says Nehemiah wrote most of the book of Ezra, and asks why no book bears his name. Rabbi Yirmeya bar Abba answers that he took credit for himself, saying “Remember me, O my God, for good” (v. 31). When the Talmud objects that David prayed the same way, Rav Yosef gives another reason: Nehemiah spoke ill of the governors before him (5:15), Daniel among them. Daniel, the Talmud argues, was greater than Nehemiah, since the men with him who did not see his vision (Daniel 10:7) were the prophets Haggai, Zechariah and Malachi.",
+          "cite": "b. Sanhedrin 93b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Moed Katan",
+          "date": "c. AD 500",
+          "text": "Discussing how a court may deal with someone who defies it, the Talmud asks where it learns that such a person may be argued with, cursed, struck, have his hair pulled and be put under oath to stop him sinning. The answer is v. 25, where Nehemiah does each of those things. A governor's outburst becomes a list of a court's lawful sanctions.",
+          "cite": "b. Moed Katan 16a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Shabbat",
+          "date": "c. AD 500",
+          "text": "A mishnah limits which vessels may be handled on the Sabbath. Rabbi Hanina explains that it was taught in the days of Nehemiah son of Hachaliah, when many stringent Sabbath decrees were made, and cites v. 15. Because the people treated the day lightly, Nehemiah added safeguards to teach them to keep it. Rabbi Elazar adds that several such rulings come from the time before handling ordinary utensils on the Sabbath was permitted, so the strictest layer of these laws is dated to Nehemiah's reforms.",
+          "cite": "b. Shabbat 123b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed) on vv. 19–21, 28",
+          "date": "11th–12th century",
+          "text": "The commentary under Rashi's name reads the gates growing dark (v. 19) as the shadows of Sabbath eve falling on them. It explains that the merchants lodged outside the walls so that the people would open the gates and buy from them on the Sabbath, and that from then on they stopped coming. On v. 28 it gives a security reason for chasing away Sanballat's son-in-law: so that he would not frequent Jerusalem and learn the ways into and out of the city.",
+          "cite": "Rashi on Nehemiah 13:19–21, 28"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi (attributed) on vv. 24–26",
+          "date": "11th–12th century",
+          "text": "On v. 24 the same commentary says the children spoke Ashdodite like their mothers. On v. 26 it reads Solomon as an argument from the greater to the lesser: if even Solomon, beloved of his God, sinned through foreign wives, how much more surely would ordinary men. Nehemiah's rhetorical question becomes a rabbinic inference.",
+          "cite": "Rashi on Nehemiah 13:24, 26"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint (2 Esdras 23)",
+          "date": "c. 2nd century BC (?)",
+          "text": "In the Greek text Brenton translated, v. 28 reads differently: “Elisub the high priest, one of the sons of Joada,” is himself Sanballat's son-in-law. The Hebrew makes the guilty man an unnamed son of Joiada, grandson of Eliashib. The Greek also turns Nehemiah's “good deeds” in v. 14 into his kindness wrought for the house of the Lord, and in v. 3 those separated are every alien in Israel rather than a mixed multitude.",
+          "cite": "Septuagint 2 Esdras 23:14, 28 (Brenton = Nehemiah 13:14, 28)"
+        }
+      ]
+    }
+  }
+}

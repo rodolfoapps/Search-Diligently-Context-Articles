@@ -1,0 +1,1857 @@
+{
+  "book": "Ezra",
+  "outline": {
+    "sections": [
+      {
+        "id": "first-return",
+        "title": "The first return and the temple",
+        "range": "1:1-6:22",
+        "subsections": [
+          {
+            "id": "return",
+            "title": "Cyrus's decree and the returning exiles",
+            "range": "1:1-2:70"
+          },
+          {
+            "id": "temple",
+            "title": "Altar, foundation, opposition, and the temple finished",
+            "range": "3:1-6:22"
+          }
+        ]
+      },
+      {
+        "id": "ezra-mission",
+        "title": "Ezra's mission",
+        "range": "7:1-10:44",
+        "subsections": [
+          {
+            "id": "ezra-arrives",
+            "title": "Ezra's commission and journey",
+            "range": "7:1-8:36"
+          },
+          {
+            "id": "marriages",
+            "title": "Ezra's prayer and the mixed marriages",
+            "range": "9:1-10:44"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "In his first year over Babylon, Cyrus of Persia proclaims, aloud and in writing, that the LORD God of heaven has charged him to build a house at Jerusalem. Any of the LORD’s people may go up, and those who stay behind are to send silver, gold, goods and animals. Heads of families from Judah and Benjamin set out with priests and Levites, and their neighbors load them with gifts. Cyrus then brings out the temple vessels Nebuchadnezzar had placed in his own god’s house, and the treasurer Mithredath counts them over to Sheshbazzar, prince of Judah, who carries them home.\n\nThe same verb works on both sides of the decree. The LORD “stirred up” the spirit of Cyrus (v. 1), and the families who leave are those whose spirit God had “raised” (v. 5); in Hebrew it is one word. An emperor’s edict and a household’s choice to leave Babylon are told as a single act of God.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Cyrus’s first year as king of Babylon, 539/538 BC (v. 1). The Bible Dictionary dates the decree 537 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Babylon, newly under Persian rule, and the road home to Jerusalem in Judah."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Chronicles 36:22–23 gives vv. 1–3 almost word for word. 1 Esdras 2:1–15 (Greek) and Josephus, Antiquities 11.1, retell the chapter."
+        }
+      ],
+      "hermeneutics": "Victors carried a beaten people’s sacred objects home and set them before their own god. In the 12th century BC the Elamite king Shutruk-Nahhunte plundered Sippar and took the victory stele of Naram-Sin of Akkad to Susa. He added an inscription saying he had carried it off to Elam and set it up as an offering to Inshushinak, his god. Hammurabi’s law stele made the same journey and was dug up at Susa in 1901. Verse 7 says Nebuchadnezzar treated the LORD’s vessels this way: they stood in the house of his gods as a standing claim that Babylon’s god had beaten Judah’s (Daniel 1:2). Taking them out reversed that claim in public, and it is the one deed in the chapter that Cyrus does himself.\n\nThe handover is written like a Persian treasury record. Mithredath bears a Persian name, and his title in v. 8, *gizbar*, is borrowed from the Persian word for “treasurer,” *ganzabara*. Elamite tablets from Persepolis use a form of the same title for the officials who kept and issued the king’s stores. Such offices counted goods out by kind and number and noted who received them, and vv. 9–11 read like the receipt: thirty basins of gold, a thousand of silver, twenty-nine knives, and the rest, entrusted to a named man. The vessels left Babylon as inventoried crown property, released on the king’s word and signed for.",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "The LORD stirs Cyrus to fulfil Jeremiah’s word"
+        },
+        {
+          "range": "1:2-4",
+          "label": "The decree: build the house, go up, help with gifts"
+        },
+        {
+          "range": "1:5-6",
+          "label": "Judah, Benjamin, priests and Levites rise; neighbors give"
+        },
+        {
+          "range": "1:7-8",
+          "label": "Cyrus brings out the vessels; Mithredath counts them to Sheshbazzar"
+        },
+        {
+          "range": "1:9-11",
+          "label": "The inventory: 5,400 vessels go up from Babylon"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence from decree to response to the vessels’ return.",
+        "rows": [
+          {
+            "label": "1",
+            "text": "The decree in speech and writing",
+            "ref": "1:1-4"
+          },
+          {
+            "label": "2",
+            "text": "The people rise and are helped",
+            "ref": "1:5-6"
+          },
+          {
+            "label": "3",
+            "text": "The vessels counted and carried home",
+            "ref": "1:7-11"
+          }
+        ],
+        "notes": [
+          "**House:** *bayit* comes 6 times (vv. 2, 3, 4, 5, 7 twice). Five times it is the LORD’s house in Jerusalem; once, in v. 7, it is the house of Nebuchadnezzar’s gods, where the vessels have been kept.",
+          "**Jerusalem** is named 7 times in eleven verses (vv. 2, 3 twice, 4, 5, 7, 11), and Cyrus is named 5 times (vv. 1 twice, 2, 7, 8).",
+          "**The sum:** the items listed in vv. 9–10 add up to 2,499, while v. 11 gives a total of 5,400. The list and the total do not match as the text stands."
+        ]
+      },
+      "unit": {
+        "current": "return",
+        "notes": [
+          "In Hebrew Bibles Ezra and Nehemiah are a single book, and this chapter opens it. Chapters 1–6 tell the first return and the rebuilding of the temple, from about 538 to 515 BC, two generations before Ezra himself arrives in ch. 7. Chapter 1 and the list in ch. 2 make the opening subsection: the decree, then the people who answered it.",
+          "**Backward:** vv. 1–3 repeat the last two verses of Chronicles (2 Chronicles 36:22–23) and complete Cyrus’s sentence. **Forward:** the elders cite these vessels and Sheshbazzar when Persian officials question them (5:14–16), and Cyrus’s own memorandum, found later in the archive, orders the vessels returned (6:3–5)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 1; 1 Nephi 5 and 7",
+          "date": "LDS edition, 1979 (current); Book of Mormon, c. 600 BC",
+          "text": "At “Jeremiah” the footnote sends readers to the Book of Mormon. The brass plates Nephi’s brothers brought out of Jerusalem held “many prophecies which have been spoken by the mouth of Jeremiah,” and Nephi tells them the city has thrown Jeremiah into prison. Lehi’s family carried the prophet’s early words into the wilderness before the exile whose end v. 1 records.",
+          "cite": "Ezra 1:1 footnote a; 1 Nephi 5:13; 7:14"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Ezra”; D&C 1",
+          "date": "Church Bible Dictionary; revealed November 1, 1831",
+          "text": "The Bible Dictionary names as the book’s first lesson that the Lord’s promises through his prophets will all be fulfilled, citing v. 1 with Jeremiah 29:10. It sets the verse beside the Lord’s preface to the Doctrine and Covenants, where his word will be fulfilled “whether by mine own voice or by the voice of my servants.” Read this way, Cyrus’s decree is Jeremiah’s word kept, spoken through a Persian king.",
+          "cite": "Bible Dictionary, “Ezra”; D&C 1:37–38"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Zerubbabel”",
+          "date": "Church Bible Dictionary",
+          "text": "The Bible Dictionary takes Sheshbazzar, “the prince of Judah” (v. 8), to be Zerubbabel under a Persian name. On that reading the man who carried the vessels home is the same governor who later builds the altar and lays the foundation (3:2, 8), and, as grandson of King Jehoiachin, the representative of David’s royal house. Jewish and Greek retellings disagree: Rashi’s rabbis make him Daniel, and 1 Esdras and Josephus treat Sheshbazzar and Zerubbabel as two men.",
+          "cite": "Bible Dictionary, “Zerubbabel”; Ezra 1:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rav Nahman bar Rav Hisda reads Isaiah 45:1 as God complaining about Cyrus to the Messiah. God had said Cyrus would build his house and gather his exiles, yet Cyrus only announced that whoever wished might go up (v. 3), and left the going to them. Rava adds that the verb of v. 2, “charged,” shares its root with Jeremiah’s promise to “visit” Israel after seventy years (Jeremiah 29:10); that visit brought the return, but not yet a finished temple.",
+          "cite": "b. Megillah 12a"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "compiled c. 6th century AD",
+          "text": "The midrash hears the Song’s “Rise up, my love… for, lo, the winter is past” (Song of Songs 2:10–11) as God calling Israel home through Daniel and Ezra. The winter is the seventy years of exile, and the rain that is over and gone is the fifty-two years from the temple’s fall to the end of the Chaldean kingdom. Rabbi Levi accounts for the missing eighteen years by saying that for that long a heavenly voice had been urging Nebuchadnezzar to destroy the house.",
+          "cite": "Song of Songs Rabbah 2:13:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi notes that the book’s first word, “and in the year,” links it to Daniel 9:2, where Daniel counts Jeremiah’s seventy years; Ezra is arranged as Daniel’s continuation, as Bava Batra 15a says. Following Seder Olam, he counts seventy years from Jehoiakim’s exile to Cyrus’s first year, and another seventy from the burning of the temple to the second year of Darius, when the building resumed.",
+          "cite": "Rashi on Ezra 1:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi, citing “our Rabbis”",
+          "date": "11th century",
+          "text": "On v. 8 Rashi explains that the treasurer counted the vessels and handed them to Sheshbazzar to carry to Jerusalem. He then reports a rabbinic identification: Sheshbazzar is Daniel, called by that name because he endured six troubles, playing on *shesh*, “six.” He repeats the identification at 5:14.",
+          "cite": "Rashi on Ezra 1:8; 5:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus says plainly what v. 4 implies: many stayed in Babylon, “as not willing to leave their possessions.” He then quotes a letter of Cyrus to his governors in Syria that lists the vessels by kind in figures different from vv. 9–10, figures that add up to exactly 5,400. In his version Cyrus also pays for the sacrifices out of the tribute of Samaria, and the returning company numbers 42,462, close to the 42,360 of Ezra 2:64.",
+          "cite": "Antiquities 11.1.3 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "2nd century BC (Greek)",
+          "text": "This Greek retelling of the end of Chronicles and of Ezra gives the vessel list with figures that do add up, to 5,469, and calls Sheshbazzar “Sanabassar the governor of Judea.” It then moves the hostile letter to Artaxerxes (Ezra 4:7–24) to follow straight after the vessels, so the opposition comes before any building is told.",
+          "cite": "1 Esdras 2:1–30 (KJV Apocrypha)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Theophilus of Antioch",
+          "date": "c. AD 180",
+          "text": "Building a chronology to show that Moses and the prophets are older than the Greek writers, Theophilus retells this chapter. Cyrus decrees the return in the second year of his reign, and orders his bodyguards, whom he calls Sabessar and Mithridates, to restore the vessels to the temple. The seventy years of Jeremiah, he says, ran out in the second year of Darius, the same count Rashi gives.",
+          "cite": "To Autolycus 3.25 (ANF 2)"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Here is the register of those who came back to Judah with Zerubbabel, Jeshua and nine other leaders. Lay families are counted by ancestor and by home town, then priests, Levites, singers, gatekeepers, temple servants (the Nethinim) and the descendants of Solomon’s servants. Some families cannot show they are of Israel, and three priestly families cannot find their names in the genealogical record, so the governor bars them from the most holy food until a priest stands up with Urim and Thummim. The congregation totals 42,360, besides 7,337 servants and 200 singers. Family heads give gold, silver and priests’ garments, and everyone settles in their towns.\n\nThe list is a claim of continuity. Returnees are identified by ancestors and by Judean towns such as Bethlehem, Anathoth and Bethel, as if the exile were only a gap in a family record. That is why a missing record mattered so much in vv. 59–63.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The first return, about 538 BC. Nehemiah calls it the register “of them which came up at the first” (Nehemiah 7:5); many scholars think it also gathers later arrivals."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Babylonia, including Tel-melah, Tel-harsa, Cherub, Addan and Immer (v. 59); Jerusalem and the towns of Judah and Benjamin (vv. 21–35)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Nehemiah 7:6–73 repeats the list with some different names and figures; 1 Esdras 5:7–46 (Greek) gives another version."
+        }
+      ],
+      "hermeneutics": "Verse 59 names the places some returnees came from: Tel-melah, Tel-harsa, Cherub, Addan and Immer. *Tel* is the Akkadian *tīlu*, a mound left by an abandoned town. Babylonian kings settled deportees on such old sites to bring land back under cultivation, and Ezekiel lived among the captives at Tel-abib “by the river of Chebar” (Ezekiel 3:15). Business tablets of the Murashu family from Nippur, written in the late 5th century BC, name that waterway as the *nāru kabari* and record Judeans farming and leasing land in the same district. Many returnees came from villages like these, settled communities of farmers on canals. A list that gives each family its Judean ancestor and home town told such people who they still were.\n\nVerses 61–63 apply a rule Babylon’s own temples knew. Before a man was admitted as a priest in a Babylonian temple of the 6th and 5th centuries BC, his purity and his descent were examined, and only then did he pass through the rite of admission, called *gullubu*, “shaving.” Only a man of proven priestly family could serve before the god and share in the offerings. The three families of v. 61 had a claim to the priesthood and no document to prove it. The governor rules as a Babylonian temple would have: without the record they are “put from the priesthood” and kept from the most holy food, until a priest with Urim and Thummim can settle by revelation what no register could.",
+      "breakdown": [
+        {
+          "range": "2:1-2",
+          "label": "Heading: the returnees and their eleven leaders"
+        },
+        {
+          "range": "2:3-20",
+          "label": "Lay families counted by ancestor"
+        },
+        {
+          "range": "2:21-35",
+          "label": "Men of the towns of Judah and Benjamin"
+        },
+        {
+          "range": "2:36-39",
+          "label": "Priests: four families"
+        },
+        {
+          "range": "2:40-42",
+          "label": "Levites, singers and gatekeepers"
+        },
+        {
+          "range": "2:43-58",
+          "label": "Nethinim and the children of Solomon’s servants"
+        },
+        {
+          "range": "2:59-63",
+          "label": "Families and priests without a record"
+        },
+        {
+          "range": "2:64-67",
+          "label": "Totals: people, servants, singers, animals"
+        },
+        {
+          "range": "2:68-70",
+          "label": "Gifts for the house; all settle in their cities"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: the list opens and closes with the returnees in their own cities; inside, it runs from lay Israel to the temple servants.",
+        "frame": {
+          "open": {
+            "ref": "2:1",
+            "text": "Came again to Jerusalem and Judah, every one unto his city"
+          },
+          "close": {
+            "ref": "2:70",
+            "text": "All Israel in their cities"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "text": "Lay Israel, by family and by town",
+            "ref": "2:2-35"
+          },
+          {
+            "label": "2",
+            "text": "Temple staff, from priests to Solomon’s servants",
+            "ref": "2:36-58"
+          },
+          {
+            "label": "3",
+            "text": "Those without a record",
+            "ref": "2:59-63"
+          },
+          {
+            "label": "4",
+            "text": "Totals and freewill gifts",
+            "ref": "2:64-69"
+          }
+        ],
+        "notes": [
+          "**Children of:** *bene* comes 99 times in 70 verses. People are placed by descent before anything else, and the record of descent is what decides the hard cases.",
+          "**City:** *ir* comes three times, once in v. 1 and twice in v. 70, framing the whole register.",
+          "**The arithmetic:** the figures in vv. 3–60 add up to 29,818, about 12,500 short of the 42,360 given in v. 64."
+        ]
+      },
+      "unit": {
+        "current": "return",
+        "notes": [
+          "The register closes the book’s opening subsection (1:1–2:70). Chapter 1 issues the decree and ch. 2 names those who answered it; their settling in their cities (v. 70) sets up the assembly of the seventh month in 3:1.",
+          "**Forward:** Nehemiah finds the register “of them which came up at the first” and copies the same list (Nehemiah 7:5–73). **Elsewhere:** 1 Chronicles 9:2 names the first inhabitants after the exile in the same categories: Israelites, priests, Levites and Nethinim."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "D&C 85",
+          "date": "revealed November 27, 1832",
+          "text": "Sent in a letter to William Phelps in Missouri, this revelation concerns Saints who had gone to Zion without consecrating their property as commanded. Those whose names are not found written in the book of the law will have no inheritance among the Saints, and the Lord cites this chapter by verse: it shall be done to them as to the children of the priest recorded “in the second chapter and sixty-first and second verses of Ezra.” The Church footnote to v. 61 points back to the revelation.",
+          "cite": "D&C 85:11–12; Ezra 2:61 footnote a"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Urim and Thummim”; Joseph Smith—History",
+          "date": "Church Bible Dictionary; history written 1838",
+          "text": "The Bible Dictionary lists v. 63 among the Old Testament mentions of the Urim and Thummim and defines it as an instrument for receiving revelation and translating, the special prerogative of a seer. Joseph Smith wrote that two stones in silver bows, fastened to a breastplate and called the Urim and Thummim, were deposited with the plates, prepared by God for translating the book. Latter-day Saints therefore read the governor’s condition in v. 63 as one the Restoration speaks to directly.",
+          "cite": "Bible Dictionary, “Urim and Thummim”; Joseph Smith—History 1:35"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Kiddushin",
+          "date": "c. AD 200",
+          "text": "The Mishnah turns this register into marriage law. Ten classes of lineage, it says, came up from Babylon: priests, Levites and Israelites; priests of flawed descent; converts and freed slaves; mamzerim; Gibeonites, its name for the Nethinim; children of unknown fathers; and foundlings. It then rules which classes may marry which, so that the families of vv. 59–63 have a legal place among the rest.",
+          "cite": "m. Kiddushin 4:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Kiddushin",
+          "date": "c. AD 500",
+          "text": "Rabbi Yosei cites vv. 61–63 to show how much a presumed status counts. The priests without records had eaten priestly dues in exile, and the governor let them keep eating what they had eaten there, the ordinary offerings that could be eaten anywhere, while barring them from the most holy things that had to be eaten in Jerusalem. The Gemara also uses v. 70 to prove that priests, Levites and Israelites were among those who came up.",
+          "cite": "b. Kiddushin 69b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sotah",
+          "date": "c. AD 500",
+          "text": "A baraita teaches that the Urim and Thummim ceased when the first temple fell. Anyone who points to v. 63 as proof that they were expected back soon is told it is a figure of speech, like a man who says to his friend, until the dead live and the Messiah son of David comes. Rashi adopts the same reading and notes that the Urim and Thummim are listed among the things missing from the second temple.",
+          "cite": "b. Sotah 48b; Rashi on Ezra 2:63"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi identifies the Tirshatha of v. 63 with Nehemiah, as Nehemiah 8:9 does (“Nehemiah, which is the Tirshatha”). He reports a rabbinic pun on the title from the Jerusalem Talmud: Nehemiah was the king’s cupbearer, so the sages permitted (*hutar*) him to drink (*shata*) gentile wine.",
+          "cite": "Rashi on Ezra 2:63"
+        },
+        {
+          "group": "jewish",
+          "source": "Seder Olam",
+          "date": "2nd century AD",
+          "text": "This early rabbinic chronology quotes the total of v. 64 and observes that the itemized figures come to only about thirty thousand. Where did the other twelve thousand go? Its answer is that they were members of the other tribes, who went up with Judah and Benjamin but are not listed by family.",
+          "cite": "Seder Olam Rabbah 29"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "2nd century BC (Greek)",
+          "text": "The Greek retelling sets this list under Darius rather than Cyrus, right after Zerubbabel wins the king’s favor, and has Darius send a thousand horsemen with the returnees, who go up to the sound of tabrets and flutes. Its version of v. 63 makes the Tirshatha two men, Nehemias and Atharias, and renders Urim and Thummim as a high priest “clothed with doctrine and truth.”",
+          "cite": "1 Esdras 5:1–6, 40 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus also puts the list under Darius, and he declines to copy the family names, so as not to “take off the mind of my readers” from the story. He gives only the totals, some of them garbled in transmission, and makes the priests excluded in v. 62 men who had married wives whose genealogies they could not produce.",
+          "cite": "Antiquities 11.3.10 (Whiston)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine knows the Greek book of Esdras, where the return of this list follows a contest among three young men at Darius’s court over what is strongest: wine, the king, or women. Zerubbabel wins by arguing that truth conquers all. Augustine suggests the scene may be a prophecy of Christ, since the Gospel teaches that Christ is the Truth.",
+          "cite": "City of God 18.36 (NPNF 1.2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Preface to Ezra",
+          "date": "c. AD 394",
+          "text": "Introducing his Latin translation from the Hebrew, Jerome asks the friends who requested it to warn copyists about this book’s great number of Hebrew names, which must be written with clear spaces between them. Otherwise, he says, his corrections will be lost. Lists like this chapter’s were where scribal errors multiplied most easily.",
+          "cite": "Jerome, Prologue to Ezra (trans. DelCogliano), paraphrased"
+        }
+      ]
+    },
+    "3": {
+      "overview": "In the seventh month the people gather in Jerusalem “as one man.” Jeshua the priest and Zerubbabel set the altar on its old base, though they fear the peoples around them, and from the first day of the month the morning and evening burnt offerings, the Feast of Tabernacles and the set feasts resume. Masons and carpenters are paid, and Sidon and Tyre are given food and oil to float cedar to Joppa. In the second month of the next year Levites oversee the work, and when the foundation is laid, priests with trumpets and Asaph’s sons with cymbals sing that the LORD is good. The people shout, while old men who saw the first house weep aloud.\n\nThe altar comes before the house. Verse 6 says so outright: offerings began on the first day of the seventh month, though the temple’s foundation “was not yet laid.” Worship restarts months before any wall goes up.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The seventh month after the return, probably autumn 538 or 537 BC; the foundation in the second month of the second year (v. 8), spring 537 or 536 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem and the temple site; Sidon, Tyre, Lebanon and the port of Joppa (v. 7)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 5:47–65 (Greek); Josephus, Antiquities 11.4.1–2."
+        }
+      ],
+      "hermeneutics": "Verse 7 has Sidonians and Tyrians bring cedar by sea to Joppa “according to the grant that they had of Cyrus.” A Phoenician royal inscription shows how much that coast depended on the Persian king’s word. On his stone sarcophagus Eshmunazar II, king of Sidon under Persian rule, records that the “Lord of Kings,” the Persian emperor, gave Sidon Dor and Joppa, the rich lands of the plain of Sharon, in return for its services, and that Sidon added them to its territory. Joppa, where the timber came ashore, was held by Sidon on a royal grant. The builders paid Phoenicians to cut and ship the cedar, but the whole arrangement ran on Persian permission, the same permission that let them build in the first place.\n\nIn Mesopotamia a temple’s refounding was also a time for lament. When a damaged temple was pulled down to be rebuilt, Babylonian ritual texts assign lamentation priests, the *kalû*, to sing laments (the balag and the eršemma) to calm the god whose house was disturbed, and the singing went on through the work of founding it anew. Tears at a foundation were part of the expected liturgy. Ezra gives its own reason for the old men’s weeping, their memory of the first house (v. 12), and it keeps both sounds in the scene: the shout of joy and the weeping could not be told apart, and the noise “was heard afar off” (v. 13). Readers raised in Babylon knew foundation days where lament and praise were sung together.",
+      "breakdown": [
+        {
+          "range": "3:1-3",
+          "label": "Seventh month: the altar set on its bases"
+        },
+        {
+          "range": "3:4-6",
+          "label": "Tabernacles and daily offerings resume; no foundation yet"
+        },
+        {
+          "range": "3:7",
+          "label": "Masons, carpenters, and cedar shipped to Joppa"
+        },
+        {
+          "range": "3:8-9",
+          "label": "Second year: Levites set over the work"
+        },
+        {
+          "range": "3:10-11",
+          "label": "Foundation laid with trumpets, cymbals and song"
+        },
+        {
+          "range": "3:12-13",
+          "label": "Old men weep, others shout; the sounds mingle"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence from the altar (vv. 1–6) to the foundation (vv. 7–13).",
+        "rows": [
+          {
+            "label": "1",
+            "text": "Altar and offerings",
+            "ref": "3:1-6"
+          },
+          {
+            "label": "2",
+            "text": "Materials and workmen",
+            "ref": "3:7-9"
+          },
+          {
+            "label": "3",
+            "text": "Foundation laid with praise",
+            "ref": "3:10-11"
+          },
+          {
+            "label": "4",
+            "text": "Weeping and shouting",
+            "ref": "3:12-13"
+          }
+        ],
+        "notes": [
+          "**Burnt offering:** *olah* comes 6 times, all in vv. 2–6 (vv. 2, 3 twice, 4, 5, 6), before any foundation exists.",
+          "**Foundation:** *yasad* comes 4 times. Verse 6 says the foundation was not yet laid; vv. 10, 11 and 12 then lay it three times over.",
+          "**Shout:** the noun *teruah* comes 4 times (vv. 11, 12, 13 twice) and “wept” only once (v. 12). The shout opens and closes the scene, with the weeping inside it."
+        ]
+      },
+      "unit": {
+        "current": "temple",
+        "notes": [
+          "This chapter opens the second subsection, the temple from altar to dedication (3:1–6:22). It moves from the altar (vv. 1–6) to the foundation (vv. 7–13), and the building it starts is what the adversaries hear of in 4:1.",
+          "**Backward:** the timber deal repeats Solomon’s, with food and oil for the Phoenicians and cedar floated by sea (1 Kings 5:6–11). **Forward:** Zechariah promises that the hands of Zerubbabel that “have laid the foundation” will also finish the house (Zechariah 4:9)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 2; 1 Nephi 5",
+          "date": "LDS edition, 1979 (current); Book of Mormon, c. 600 BC",
+          "text": "At “offerings” the footnote points to Lehi’s camp in the wilderness. When Nephi and his brothers came back safely with the brass plates, the family rejoiced and “did offer sacrifice and burnt offerings unto the Lord,” giving thanks to the God of Israel. Both returns, the sons’ to their parents’ tent and the exiles’ to ruined Jerusalem, are marked first by sacrifice.",
+          "cite": "Ezra 3:2 footnote a; 1 Nephi 5:9"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 11; D&C 59, 109",
+          "date": "LDS edition, 1979 (current); revealed 1831; prayer of March 27, 1836",
+          "text": "The footnotes to v. 11 gather latter-day counterparts to the foundation song. At “thanks” they cite the command to thank the Lord “in all things” (D&C 59:7). At “praised” they cite the Kirtland Temple dedicatory prayer, which asks that the Saints may mingle their voices with the seraphs, singing Hosanna, and that they “shout aloud for joy.”",
+          "cite": "Ezra 3:11 footnotes a, c; D&C 59:7; 109:79–80"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Zevachim",
+          "date": "c. AD 500",
+          "text": "How could the returnees sacrifice with no temple (v. 6)? Rabbi Yohanan teaches that three prophets came up with them from the exile: one testified to the altar’s size, one to its place, and one that sacrifices may be offered even without a temple. A second baraita adds that one of the three told them to write the Torah in the Assyrian script, a tradition the Talmud ties elsewhere to Ezra himself.",
+          "cite": "b. Zevachim 62a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Zevachim",
+          "date": "c. AD 500",
+          "text": "The same passage asks how they found the altar’s exact site among the ruins. Rabbi Elazar says they saw the altar already built with the archangel Michael offering on it; Rabbi Yitzhak, that they saw the ashes of Isaac; Rabbi Shmuel bar Nahmani, that the whole area smelled of incense but that one spot smelled of burning limbs. A baraita reads “upon his bases” (v. 3) as the altar reaching its full size in the second temple.",
+          "cite": "b. Zevachim 62a"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Eduyot",
+          "date": "c. AD 200",
+          "text": "Among traditions the sages vouched for, Rabbi Joshua reports one that matches vv. 3–6: sacrifices may be offered though there is no temple. His reason is that the first sanctification of the site held for its own time and for all time to come. The Talmud’s third prophet, who taught the returnees the same rule, makes the point from the other direction.",
+          "cite": "m. Eduyot 8:6"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Horayot",
+          "date": "c. AD 500",
+          "text": "The returnees later offered a communal sin offering for the idolatry of Zedekiah’s day (Ezra 8:35). The Talmud asks how they could atone for sins committed generations earlier, and answers from vv. 12–13: many who had seen the first house were still alive. Since the weeping could not be told from the shouting, the rabbis reasoned that the old men were the majority, so the offering atoned for the living.",
+          "cite": "b. Horayot 6a; cf. b. Temurah 15b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the fear of v. 3 as the reason for building the altar first. The returnees worried that the peoples of the land would mock them or slander them to the king, so they began public sacrifice at once, letting everyone see that they acted with Cyrus’s sanction. At v. 8 he makes the Levites a choir singing over the builders as they worked, and at v. 12 he gives the plainest reason for the tears: the old men remembered the great building of the first temple.",
+          "cite": "Rashi on Ezra 3:3, 8, 12"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus adds working details: the Sidonians bound the cedars together into a single float and brought it to Joppa. At the foundation he has the priests and elders lament because their poverty forced them to build so much less than Solomon, while the people were content simply to be allowed a temple. In his telling the old men’s wailing “overcame the sounds of the trumpets.”",
+          "cite": "Antiquities 11.4.1–2 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "2nd century BC (Greek)",
+          "text": "The Greek retelling places the assembly of v. 1 in the open space before the first gate, toward the east. It also says that some from the other nations of the land gathered to the builders when they set up the altar, a detail Ezra does not have. It dates the foundation to the first day of the second month, where Ezra gives only the month, and makes the trumpets inaudible for the weeping.",
+          "cite": "1 Esdras 5:47–65 (KJV Apocrypha)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine takes up Haggai’s promise that the glory of this latter house would be greater than the former (Haggai 2:9). The rebuilt temple, he argues, never matched Solomon’s, since prophecy ceased and disaster followed; the promise was fulfilled in the Church, a house built of living stones. He does not cite v. 12, but his argument agrees with the old men’s judgment of the building and sends the promise beyond it.",
+          "cite": "City of God 18.45, 48 (NPNF 1.2)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The adversaries of Judah and Benjamin offer to help build, saying they have sacrificed to the same God since Esarhaddon of Assyria brought them there. Zerubbabel and Jeshua refuse, citing Cyrus’s command. The people of the land then discourage the builders and hire counsellors against them from Cyrus’s reign to Darius’s. The chapter jumps ahead to an accusation under Ahasuerus, then to an Aramaic letter from Rehum and Shimshai warning Artaxerxes that a rebuilt, walled Jerusalem will stop paying tribute. The king has his records searched and orders the work stopped, and the officials stop it by force. Verse 24 returns to the temple, idle until Darius’s second year.\n\nThe chapter is arranged by theme rather than date. Verses 6–23 belong to the reigns of Xerxes and Artaxerxes, after the temple was finished, and they concern the city walls (v. 12). They show the opposition at work across generations; v. 24 resumes where v. 5 stopped.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Vv. 1–5 and 24: about 537 to 520 BC. Vv. 6–23 are later, under Ahasuerus (Xerxes I, 486–465 BC) and Artaxerxes I (465–424 BC), probably before Nehemiah came in 445 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew through v. 7, Aramaic from v. 8. The Aramaic section runs to 6:18 and returns in 7:12–26; v. 7 itself notes that the letter was written in Aramaic (KJV “Syrian”)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem; Samaria and the province “on this side the river,” west of the Euphrates (vv. 10, 17); the Persian court."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 5:66–73 (vv. 1–5) and 2:16–30 (vv. 7–24, placed earlier); Josephus, Antiquities 11.2.1–2, which sets the letter under Cambyses, and 11.4.3."
+        }
+      ],
+      "hermeneutics": "The writers of vv. 9–10 introduce themselves by origin: men of Erech (the “Archevites”), Babylonians, men of Susa and Elamites, settled in Samaria by “the great and noble Asnappar.” He is generally identified with Ashurbanipal of Assyria (669–c. 631 BC), who crushed a Babylonian revolt led by his own brother in 648 BC and sacked Susa, Elam’s capital, a few years later, carrying off its people. The peoples named in v. 9 are those his campaigns uprooted. Generations later their descendants still named themselves by their ancestors’ cities, even as they claimed to worship Israel’s God (v. 2).\n\nRehum’s title in v. 8, *be‘el te‘em*, is chancery Aramaic; the KJV renders it “chancellor.” Letters of Arshama, the Persian satrap of Egypt in the 5th century BC, preserved on leather in Oxford, close by naming the official who “knows this order,” using the same word *te‘em*, and then the scribe who wrote it. Rehum and Shimshai are that pair, the officer answerable for the order and the scribe who drafted it. Aramaic was the written language that bound the empire together from Egypt to Bactria, which is why Ezra quotes these documents in it.\n\nThe warning that a walled Jerusalem would cost the king his revenue (vv. 13, 16) reached a king with fresh cause for alarm. Early in Artaxerxes I’s reign Inaros, a Libyan prince, raised nearly all Egypt in revolt and called in an Athenian fleet. Thucydides says the war lasted six years before the Persian general Megabyzus crushed it. Judah lay on the road to Egypt, and a fortified city there with a record of sedition (v. 15) was something such a king would halt on a single letter.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "Offer of help refused by Zerubbabel and Jeshua"
+        },
+        {
+          "range": "4:4-5",
+          "label": "The people of the land frustrate the work until Darius"
+        },
+        {
+          "range": "4:6",
+          "label": "An accusation under Ahasuerus"
+        },
+        {
+          "range": "4:7-10",
+          "label": "Under Artaxerxes: the writers and the peoples behind them"
+        },
+        {
+          "range": "4:11-16",
+          "label": "The letter: a rebellious city will withhold tribute"
+        },
+        {
+          "range": "4:17-22",
+          "label": "The king’s reply: records searched, building stopped"
+        },
+        {
+          "range": "4:23-24",
+          "label": "Work halted by force; the temple idle until Darius"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio by resumptive repetition: vv. 5 and 24 both run the delay to the reign of Darius, framing a digression into later reigns (vv. 6–23).",
+        "frame": {
+          "open": {
+            "ref": "4:4-5",
+            "text": "Counsellors hired against them all the days of Cyrus, until Darius"
+          },
+          "close": {
+            "ref": "4:24",
+            "text": "The work ceased unto the second year of Darius"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "text": "Accusation under Ahasuerus",
+            "ref": "4:6"
+          },
+          {
+            "label": "2",
+            "text": "Letter to Artaxerxes",
+            "ref": "4:7-16"
+          },
+          {
+            "label": "3",
+            "text": "Artaxerxes’ reply",
+            "ref": "4:17-22"
+          },
+          {
+            "label": "4",
+            "text": "The work stopped by force",
+            "ref": "4:23"
+          }
+        ],
+        "notes": [
+          "**King:** the Aramaic *malka* comes 15 times in vv. 8–24. Both letters turn on the king’s revenue and the king’s honor (vv. 13–14, 22).",
+          "**Build:** the Hebrew verb comes 5 times in vv. 1–4, where the question is who may build; the Aramaic verb comes 4 times in the letters (vv. 12, 13, 16, 21), where the question is whether anyone may.",
+          "**Cease:** *batel* comes 4 times (vv. 21, 23, 24 twice). The king’s order to make the men cease becomes, in v. 24, the temple work ceasing."
+        ]
+      },
+      "unit": {
+        "current": "temple",
+        "notes": [
+          "Within the temple subsection (3:1–6:22) this chapter is the obstacle. The building begun in ch. 3 stops here, resumes under Haggai and Zechariah in ch. 5, and is finished in ch. 6. The later documents of vv. 6–23 show the opposition’s full course before v. 24 brings the story back.",
+          "**Backward:** the settlers trace themselves to Assyria’s resettlement of Samaria (2 Kings 17:24–41). **Forward:** the walls this letter halts are rebuilt under Nehemiah, when Artaxerxes himself grants letters and timber for them (Nehemiah 2:5–8)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 1; D&C 123",
+          "date": "LDS edition, 1979 (current); written March 1839",
+          "text": "At “adversaries” the footnote cites a letter Joseph Smith wrote from Liberty Jail. He asks the Saints to gather up a knowledge of all the facts, sufferings and abuses put upon them, the damages to property and character, and the names of everyone who had “a hand in their oppressions.” Ezra 4 is itself such a record: it names the officials, quotes their letters and states what they did.",
+          "cite": "Ezra 4:1 footnote a; D&C 123:1–3"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Samaritans”",
+          "date": "Church Bible Dictionary",
+          "text": "The Bible Dictionary describes the Samaritans as descendants of foreign colonists placed in Samaria by Assyrian and Babylonian kings, citing vv. 2 and 10, together with Israelites who escaped the captivity. They claimed a share in rebuilding the temple as worshippers of Jehovah; when the claim was refused they became bitter opponents and later built their own temple on Mount Gerizim. It adds that the New Testament records the same hostility, yet the Apostles were sent to preach in Samaria (Acts 1:8; 8:4–25).",
+          "cite": "Bible Dictionary, “Samaritans”"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Arakhin",
+          "date": "c. AD 500",
+          "text": "The sages use v. 3 in a debate over whether gentiles may give money to the temple. Rabbi Meir’s side reads “ye have nothing to do with us” as a rule that excludes them. Rava answers that the refusal had a practical reason: those who made the offer meant to weaken the builders’ hands, as v. 4 goes on to say.",
+          "cite": "b. Arakhin 5b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin",
+          "date": "c. AD 500",
+          "text": "A baraita says the Torah was given again in Ezra’s day in the Assyrian script, and its proof is v. 7. The word for “writing” there, *nishtevan*, is read as if from a root meaning “changed,” and the verse is taken to say that the letter was written in a new script and in the Aramaic tongue. Other sages in the same passage deny that the script ever changed.",
+          "cite": "b. Sanhedrin 21b–22a"
+        },
+        {
+          "group": "jewish",
+          "source": "Seder Olam",
+          "date": "2nd century AD",
+          "text": "This chronology reads the chapter in Persian order: Cyrus reigned three short years, then Ahasuerus fourteen, then Darius two before the temple was rebuilt. It links v. 6 to the book of Esther: Haman’s ten sons were hanged because they had written “an accusation against the inhabitants of Judah and Jerusalem” in Ahasuerus’s reign.",
+          "cite": "Seder Olam Rabbah 29"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi identifies the adversaries of v. 1 as the nations the king of Assyria settled in the cities of Samaria in place of Israel (2 Kings 17:24), though he names that king Sennacherib where v. 2 has Esarhaddon. The Ahasuerus of v. 6, he says, reigned after Cyrus and is the king who took Esther, so the accusation and the book of Esther belong to the same reign.",
+          "cite": "Rashi on Ezra 4:1, 6"
+        },
+        {
+          "group": "jewish",
+          "source": "Kohelet Rabbah",
+          "date": "compiled c. 7th–8th century AD",
+          "text": "The midrash applies Ecclesiastes 10:13, on a fool whose talk begins in foolishness and ends in mischief, to two kings of this story. Cyrus, it says, began by calling the LORD only “the God, which is in Jerusalem” (1:3), and ended by recanting: whoever had already crossed the Euphrates had crossed, and no one else might. Ahasuerus began his reign with the accusation of v. 6 and went on to stop the building of the temple.",
+          "cite": "Kohelet Rabbah 10:13:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus calls the adversaries Cutheans and has them say they were brought from Cuthah and Media by Shalmaneser; v. 2 names Esarhaddon. In his account Zerubbabel and Jeshua refuse them partnership in the building but say they may come and worship at the temple like all other men.",
+          "cite": "Antiquities 11.4.3 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus places the hostile letter under Cambyses, Cyrus’s son, and calls Rehum “Rathumus the historiographer.” The neighbors, he says, bribed the governors to slow the work while Cyrus was busy with other wars. Cambyses, “being naturally wicked,” forbade the building, and the work was hindered nine more years until Darius’s second year.",
+          "cite": "Antiquities 11.2.1–2 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "2nd century BC (Greek)",
+          "text": "The Greek retelling sets the letter to Artaxerxes right after the return of the vessels, before any altar or foundation, and has its senders go to Jerusalem “with a troop of horsemen” in battle array. It tells the refusal of the adversaries separately, after the foundation, and names their king Azbazareth.",
+          "cite": "1 Esdras 2:16–30; 5:66–73 (KJV Apocrypha)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Against the Jews",
+          "date": "AD 386–387",
+          "text": "Working out Daniel’s weeks of years, Chrysostom insists that Jerusalem was rebuilt under Artaxerxes Longimanus, “the Long-handed,” long after Cyrus. He lists the kings who came between, Cambyses, the Magi, Darius son of Hystaspes, Xerxes and Artabanus, and dates the city’s restoration to Nehemiah in Artaxerxes’ twentieth year. The letter of vv. 7–23, which halts the walls under the same Artaxerxes, is the earlier attempt his count passes over.",
+          "cite": "Against the Jews 5.10.3 (trans. Harkins, FC 68), paraphrased"
+        }
+      ]
+    },
+    "5": {
+      "overview": "Haggai and Zechariah prophesy, and Zerubbabel and Jeshua begin building again with the prophets beside them. Tattenai, governor of the province west of the Euphrates, comes with Shethar-boznai to ask who authorized the house, and takes the builders’ names. The work goes on while the matter goes to Darius. Tattenai’s letter reports a house of great stones rising fast and quotes the elders’ answer: they serve the God of heaven and earth; their fathers’ sins brought Nebuchadnezzar; Cyrus decreed the rebuilding, handed the vessels to Sheshbazzar, and Sheshbazzar laid the foundation. The governor asks the king to search the treasure house at Babylon.\n\nThe building restarts before any new permission comes. Nothing in Persian law has changed since 4:24; what changes is that prophets speak (vv. 1–2). And because “the eye of their God was upon the elders” (v. 5), the inquiry does not stop them.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The second year of Darius I, 520 BC (Haggai 1:1, 15; Zechariah 1:1), with Tattenai’s letter soon after."
+        },
+        {
+          "label": "Language",
+          "text": "Aramaic, as throughout 4:8–6:18."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem and the temple site; the Persian province “on this side the river” (v. 3); Darius’s court and the archives at Babylon (v. 17)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 6:1–22 (Greek); Josephus, Antiquities 11.4.4–5. Haggai 1–2 and Zechariah 1–8 preserve the prophets’ words from these months."
+        }
+      ],
+      "hermeneutics": "Tattenai (KJV “Tatnai”) is known outside the Bible. A Babylonian promissory note now in Berlin, dated in the twentieth year of Darius I, 502 BC, names a witness as the servant of “Tattannu, governor of Across-the-River,” the same Persian province named in v. 3. The official who questions the builders is a real provincial governor, still in office eighteen years later. His conduct fits a careful administrator. He does not halt the work on his own authority; he takes names, writes to the king, and asks for a search of the archive (vv. 10, 17).\n\nDarius had won the throne in 522 BC by force and spent his first year putting down revolts. On the rock at Behistun he says that in one year he fought nineteen battles and took nine kings captive; two of the rebels had claimed Babylon’s throne under the name Nebuchadnezzar. Haggai and Zechariah spoke in Darius’s second year, with those wars fresh. Haggai told Zerubbabel, a governor of David’s line, that God would “overthrow the throne of kingdoms” (Haggai 2:22). A Persian governor hearing that the Jews were raising a house with great stones and walls (v. 8) had reason to ask questions. He also had reason not to act rashly against a project that might rest on a royal decree, in a reign that had just shown how it punished rebels.",
+      "breakdown": [
+        {
+          "range": "5:1-2",
+          "label": "Haggai and Zechariah prophesy; building resumes"
+        },
+        {
+          "range": "5:3-5",
+          "label": "Tattenai asks who authorized it; the work goes on"
+        },
+        {
+          "range": "5:6-10",
+          "label": "The letter to Darius: a house of great stones"
+        },
+        {
+          "range": "5:11-12",
+          "label": "The elders’ answer: Solomon’s house, the fathers’ sin"
+        },
+        {
+          "range": "5:13-16",
+          "label": "Cyrus’s decree, the vessels, Sheshbazzar’s foundation"
+        },
+        {
+          "range": "5:17",
+          "label": "The request: search the king’s treasure house"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence from the prophets to the inquiry to the letter, which quotes the elders’ reply within it.",
+        "rows": [
+          {
+            "label": "1",
+            "text": "Prophets rouse the builders",
+            "ref": "5:1-2"
+          },
+          {
+            "label": "2",
+            "text": "Tattenai’s questions",
+            "ref": "5:3-5"
+          },
+          {
+            "label": "3",
+            "text": "The letter and the elders’ answer",
+            "ref": "5:6-16"
+          },
+          {
+            "label": "4",
+            "text": "The request for a search",
+            "ref": "5:17"
+          }
+        ],
+        "notes": [
+          "**Three twelves:** in the Aramaic of vv. 1–17, *bena*, “build,” *bayit*, “house,” and *elah*, “God,” each come 12 times.",
+          "**The question asked twice:** “Who hath commanded you to build this house?” comes in v. 3 and again, as the letter reports it, in v. 9. The answer in vv. 11–16 ends on Cyrus’s decree.",
+          "**Voices:** the elders’ case is heard inside their opponent’s report. Tattenai’s letter quotes their speech in full, so the builders’ history of the temple reaches the king in the governor’s own document."
+        ]
+      },
+      "unit": {
+        "current": "temple",
+        "notes": [
+          "Chapter 5 turns the temple story from stoppage (ch. 4) to completion (ch. 6). Tattenai’s request for a search (v. 17) sets up the finding of Cyrus’s memorandum and Darius’s order to finish the house (6:1–12).",
+          "**Elsewhere:** Haggai’s messages are dated from the sixth to the ninth month of Darius’s second year (Haggai 1:1; 2:10), and Zechariah’s first word to the eighth month (Zechariah 1:1). **Forward:** the elders’ confession that their fathers provoked God to wrath (v. 12) returns at length in Ezra’s prayer (9:7)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "D&C 95 (thematic link)",
+          "date": "revealed June 1, 1833",
+          "text": "A thematic link, not a footnote. In 1833 the Lord chastened the Saints in Kirtland for a “very grievous sin”: they had not considered his commandment to build his house. The revelation explains that the house was for endowing his chosen “with power from on high,” and the Saints soon began the Kirtland Temple. As with Haggai in vv. 1–2, a prophetic rebuke turned a delayed temple into a building site.",
+          "cite": "D&C 95:1–3, 8; Haggai 1:2–4"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 8; D&C 123",
+          "date": "LDS edition, 1979 (current); written March 1839",
+          "text": "At “king” in Tattenai’s letter the footnote cites Joseph Smith’s counsel from Liberty Jail that the Saints’ record of their wrongs be presented to the heads of government. Verse 17 shows how such an appeal could work under Persia: a written case, sent up to the king, decided by what the royal archive held. The footnote to 4:1 cites the opening of the same section. Both appeals assume that a ruler, once properly informed from the record, will act justly.",
+          "cite": "Ezra 5:8 footnote a; D&C 123:6"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Haggai”",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The Bible Dictionary places Haggai in Jerusalem about 520 B.C., citing Ezra 5:1 and 6:14, and says his preaching “produced the desired effect.” It summarizes his warning that the people’s worldly spirit had brought a curse on their labor, as an unclean touch pollutes what it meets (Haggai 2:10–14). In this reading the stalled temple of 4:24 was a symptom, and the prophets of v. 1 addressed the cause.",
+          "cite": "Bible Dictionary, “Haggai”; Haggai 1:14–15; 2:10–14"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi says what the chapter implies: in Darius’s second year Haggai and Zechariah told the Jews to build the temple without waiting for Darius’s authorization. He explains the timber of v. 8 as wood laid in the walls to reinforce the building so that it would endure, and he names the great king of v. 11 as Solomon. He also identifies Sheshbazzar of v. 14 with Daniel, as he did at 1:8.",
+          "cite": "Rashi on Ezra 5:1, 8, 11, 14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "The two prophets of v. 1 stand at the head of a chain of interpretation. The Aramaic translation of the Prophets, the Talmud says, was composed by Yonatan ben Uzziel from a tradition going back to Haggai, Zechariah and Malachi, and when he wrote it the land quaked. The same page identifies the men with Daniel who did not see his vision (Daniel 10:7) as these three prophets.",
+          "cite": "b. Megillah 3a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma",
+          "date": "c. AD 500",
+          "text": "The rabbis counted Haggai, Zechariah and Malachi as the last prophets. After they died, a baraita says, the holy spirit of prophecy departed from Israel, and only a heavenly voice, an echo of prophecy, remained. The prophets who rouse the builders in vv. 1–2 are thus among the last voices of their kind.",
+          "cite": "b. Yoma 9b; cf. b. Sotah 48b"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "compiled c. 6th century AD",
+          "text": "The midrash reads the watchmen who strike the bride in Song of Songs 5:7 as Tattenai and his companions, who demanded to know who had allowed the rebuilding. Rabbi Abba bar Kahana contrasts the “great stones” of v. 8, which he takes as stones small enough to be rolled, with the stones of eight and ten cubits used in Solomon’s day (1 Kings 7:10). The midrash thus hears the questioning of v. 3 as one more blow suffered by Israel on the way back to its house.",
+          "cite": "Song of Songs Rabbah 5:7:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "In Josephus the governor, Sisinnes, asks why the Jews are building something “more like to a citadel than a temple,” with cloisters and strong walls about the city. Zerubbabel and Jeshua answer with the history of vv. 11–16 and invite him to have Darius consult the records. Haggai and Zechariah tell the frightened builders to expect no harm from the Persians, and they do not stop work for a single day.",
+          "cite": "Antiquities 11.4.4–5 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "2nd century BC (Greek)",
+          "text": "The Greek version names the prophets “Aggeus and Zacharias the son of Addo” and the officials Sisinnes and Sathrabuzanes. Where Ezra says the eye of God was on the elders (v. 5), it says they obtained favor because the Lord had visited the captivity. It also has Cyrus hand the vessels to two men, Zerubbabel and Sanabassarus.",
+          "cite": "1 Esdras 6:1–22 (KJV Apocrypha)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine names Haggai, Zechariah and Malachi as the prophets of the end of the captivity and says that Haggai prophesies Christ most openly. God’s promise to shake heaven and earth and move all nations (Haggai 2:6–7) he reads as fulfilled in part at the Incarnation, when angels and a star bore witness, and in part still to come. The prophets who send the builders back to work in v. 1 are, for him, speaking of a greater house.",
+          "cite": "City of God 18.35 (NPNF 1.2)"
+        }
+      ]
+    },
+    "6": {
+      "overview": "Darius has the archives searched, and at Achmetha (Ecbatana) a scroll turns up: Cyrus’s memorandum ordering the temple rebuilt at royal expense and the gold and silver vessels returned. Darius confirms it and goes further. Tatnai must keep away, pay the builders from the province’s tribute, and supply animals, wheat, salt, wine and oil so the priests can pray for the king and his sons. Whoever alters the order is to be impaled on a beam from his own house. With Haggai and Zechariah prophesying, the house is finished in Darius’s sixth year, dedicated with joy, and the Passover is kept.\n\nThe enemies’ letter in chapter 5 asked the king to check the records, and the check proves the Jews right. Then, at v. 19, the language changes. The Aramaic of the official file, running since 4:8, gives way to Hebrew for the Passover, and the last verse credits the LORD with turning the king’s heart.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Darius I’s second year (520 BC, Haggai 1:1) to his sixth: the temple finished on 3 Adar, early in 515 BC, and the Passover kept the next month (vv. 15, 19)."
+        },
+        {
+          "label": "Language",
+          "text": "Aramaic in vv. 1–18, the end of the Aramaic section that began at 4:8; Hebrew resumes at v. 19."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The archives in Babylon and the palace at Achmetha (Ecbatana) in Media; Jerusalem and its finished temple."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 6:23–7:15 (Greek). Haggai and Zechariah 1–8 come from the same years (v. 14)."
+        }
+      ],
+      "hermeneutics": "Xenophon says Cyrus wintered in Babylon, spent the spring at Susa and the height of summer at Ecbatana, the old Median capital in the cool hills (*Cyropaedia* 8.6.22). His portrait of Cyrus is partly idealized, but the pattern fits v. 2: the search starts in Babylon and the scroll is found at Achmetha, where a document drawn up during a royal stay would be filed. It is also a different kind of text from the proclamation of 1:2–4. That was a public announcement; this is an Aramaic memorandum for the treasury, with measurements and a line about who pays.\n\nIn 407 BC the Jewish garrison at Elephantine in Egypt, whose temple of Yaho had been destroyed, asked Bagohi, governor of Judah, for a letter permitting them to rebuild. They promised that meal offering, incense and burnt offering would be offered in his name, and that they, their wives and children would pray for him at all times. The answer survives as a memorandum of what Bagohi and Delaiah said: rebuild it on its site as before, with meal offering and incense. Burnt offering is left out, and a later petition offers that no sheep, ox or goat will be burned there. Beside those papyri Darius is generous. He pays for bullocks, rams and lambs out of royal tribute (vv. 8–9) and asks in return what the Elephantine priests offered Bagohi, prayer for his life (v. 10).\n\nDarius closes his Behistun inscription with a curse: whoever destroys it and does not preserve it, may Ahuramazda slay him and bring his family to nothing (§67). Verse 12 has the same form, but the god invoked is the one who has caused his name to dwell in Jerusalem, guarding his own house.",
+      "breakdown": [
+        {
+          "range": "6:1-2",
+          "label": "Search in Babylon; a scroll found at Achmetha"
+        },
+        {
+          "range": "6:3-5",
+          "label": "Cyrus’s memorandum: size, costs, the vessels returned"
+        },
+        {
+          "range": "6:6-12",
+          "label": "Darius’s reply: hands off, royal funds, and a curse"
+        },
+        {
+          "range": "6:13-15",
+          "label": "Tatnai complies; the house finished in Adar"
+        },
+        {
+          "range": "6:16-18",
+          "label": "Dedication with joy; priests and Levites in courses"
+        },
+        {
+          "range": "6:19-22",
+          "label": "Passover and unleavened bread kept with joy"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-5",
+            "text": "The record found"
+          },
+          {
+            "label": "2",
+            "ref": "6:6-12",
+            "text": "The king’s decree"
+          },
+          {
+            "label": "3",
+            "ref": "6:13-15",
+            "text": "The house finished"
+          },
+          {
+            "label": "4",
+            "ref": "6:16-18",
+            "text": "Dedication (last Aramaic verses)"
+          },
+          {
+            "label": "5",
+            "ref": "6:19-22",
+            "text": "Passover (Hebrew)"
+          }
+        ],
+        "notes": [
+          "**Decree:** the Aramaic *te’em* comes six times (vv. 1, 3, 8, 11, 12, 14). In v. 14 the same root names the “commandment” of the God of Israel first, then that of Cyrus, Darius and Artaxerxes.",
+          "**Language:** vv. 1–18 are Aramaic and vv. 19–22 Hebrew. The switch comes where the record moves from the king’s orders to the people’s worship.",
+          "**Joy:** the dedication is kept “with joy” (v. 16, Aramaic *chedwah*) and the feast “with joy” (v. 22, Hebrew *simchah*), so each language closes its part on the same note."
+        ]
+      },
+      "unit": {
+        "current": "temple",
+        "notes": [
+          "Chapter 6 closes the first half of the book (1:1–6:22), which began with Cyrus’s decree and ends with the house it ordered standing and in use. It also closes the Aramaic file opened at 4:8. “After these things” at 7:1 then passes over about fifty-seven years to Ezra.",
+          "**Back:** the vessels of v. 5 are those Cyrus had counted out to Sheshbazzar (1:7–11). **Forward:** Haggai had promised that the glory of this latter house would be greater than of the former (Haggai 2:3, 9)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 10",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “sacrifices” the footnote points to the Nephites who brought firstlings to offer according to the law of Moses when they gathered to hear King Benjamin (Mosiah 2:3). At “pray” it points to Alma’s church, commanded to gather often to fast and pray for the welfare of those who knew not God (Alma 6:6). Darius asks the priests to pray for a foreign king, and the footnote sets that request beside prayer offered for outsiders.",
+          "cite": "Ezra 6:10 footnotes a, b; Mosiah 2:3; Alma 6:6"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 21",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Verse 21 admits all who had separated themselves from the filthiness of the heathen to seek the LORD. The footnote sends the reader to the Lord’s latter-day call, “Go ye out from Babylon,” and to Alma’s plea to come out from the wicked and be separate. The returned exiles had literally left Babylon; D&C 133 uses the same words for leaving spiritual Babylon.",
+          "cite": "Ezra 6:21 footnotes a–c; Nehemiah 10:28; Alma 5:57; D&C 133:5, 14"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 18",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Where the priests are set in their divisions “for the service of God,” the footnotes point to the priest’s duties in the restored Church, to preach, teach, visit and administer the sacrament (D&C 20:46–49). At “service” they cite King Benjamin: service to one’s fellow beings is service to God (Mosiah 2:17).",
+          "cite": "Ezra 6:18 footnotes a–c; D&C 20:46–49; Mosiah 2:17"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "c. 2nd century BC",
+          "text": "The Greek retelling names Zerubbabel, “the servant of the Lord, and governor of Judea,” inside the royal decree, where Ezra has only the governor of the Jews (v. 7). It makes the grant yearly and dates the completion to the twenty-third of Adar. At the Passover it says that not all the returned exiles were sanctified together, though the Levites were, where Ezra says all the priests and Levites were pure.",
+          "cite": "1 Esdras 6:27–30; 7:5, 10–11 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus says the temple took seven years and was finished on the twenty-third of Adar in Darius’s ninth year, agreeing with 1 Esdras on the day but not the year. He adds a sequel Ezra lacks: the Samaritans refused to pay the grant, Zerubbabel went to Darius as an envoy, and the king wrote again so that the daily sacrifices and the prayers for him and the Persians would not stop.",
+          "cite": "Antiquities 11.4.7–9 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Rosh Hashanah 3b",
+          "date": "c. AD 500",
+          "text": "Trying to fit the regnal years of v. 15 and 7:8, a baraita declares that Cyrus, Darius and Artaxerxes were one king: Cyrus because he was upright, Artaxerxes as a royal title, Darius his own name. On that reckoning Ezra came up the year after the temple was finished. Josephus keeps the kings apart, and modern dates put some fifty-seven years between this chapter and the next.",
+          "cite": "b. Rosh Hashanah 3b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Rosh Hashanah 4a and Bava Batra 10b",
+          "date": "c. AD 500",
+          "text": "Rav Kahana cited vv. 9–10 as proof that the king feared Heaven; Rabbi Yitzhak replied that he only wanted prayers for himself and his sons. Another answer finds suspicion in v. 4: the row of new timber was ordered so the temple would burn easily if the Jews rebelled. In Bava Batra, Rabbi Eliezer uses v. 10 to argue that the nations’ charity is done for their own glory.",
+          "cite": "b. Rosh Hashanah 4a; b. Bava Batra 10b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Kiddushin 70a",
+          "date": "c. AD 500",
+          "text": "The Mishnah counts converts and freed slaves among those who came up from Babylon, and Rav Hisda finds them in v. 21: all such as had separated themselves unto them from the filthiness of the nations. The verse that marks the community off also lets outsiders join it, a point to keep in mind for chapters 9–10.",
+          "cite": "b. Kiddushin 70a; m. Kiddushin 4:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Ibn Ezra, Rashi and Metzudat David on v. 22",
+          "date": "12th–18th century",
+          "text": "Why does v. 22 call the Persian ruler “the king of Assyria”? Abraham ibn Ezra says the title recalls that Assyria’s kings had laid the land waste, and now God turned such a king’s heart from evil to good. Metzudat David answers that Darius ruled Assyria too, once head of all kingdoms. The commentary under Rashi’s name reads it of the Jews living in Assyria under his rule.",
+          "cite": "Ibn Ezra, Rashi and Metzudat David on Ezra 6:22"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria, Stromata",
+          "date": "c. AD 200",
+          "text": "Clement reads the rebuilding as a fulfillment of Daniel’s seventy weeks. After quoting Daniel 9:24–27 he writes that the temple was built in seven weeks, “for it is written in Esdras.” Daniel’s first seven weeks thus become the time of this chapter.",
+          "cite": "Stromata 1.21 (ANF 2); Daniel 9:25"
+        },
+        {
+          "group": "early-christian",
+          "source": "Sulpicius Severus, Sacred History",
+          "date": "c. AD 403",
+          "text": "Sulpicius, a Gallic Christian who wrote a short history of the world from the Bible, says the temple was finished in four years, in the sixth year after Darius began to reign. He adds that the people, few and unsure of their strength, were content with the temple and did not yet try to rebuild the city.",
+          "cite": "Sacred History 2.10 (NPNF 2.11)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. AD 725",
+          "text": "Bede, the Northumbrian monk who wrote the first full Christian commentary on these books, admits he cannot explain Cyrus’s measurements (v. 3), since no account of either temple gives them. He suggests it may have been a Persian custom to build three courses of stone and a fourth of wood, and that Cyrus ordered the same for Jerusalem. The Talmud saw the same timber row as a hidden threat.",
+          "cite": "In Ezram et Neemiam 2, on Ezra 6:3–4"
+        }
+      ]
+    },
+    "7": {
+      "overview": "In the seventh year of Artaxerxes, Ezra goes up from Babylon. The narrator traces his line to Aaron, calls him a ready scribe in the law of Moses, and dates the journey: four months, from the first day of the first month to the first day of the fifth, “according to the good hand of his God upon him.” The king’s Aramaic letter follows. Any Israelite, priest or Levite who wishes may go; Ezra may carry the king’s and the people’s silver and gold, draw on the western treasuries, free the temple staff from tax, and appoint judges who know the law of his God, with power to punish. Ezra answers in his own voice with a blessing.\n\nVerse 10 gives the reason the journey prospered. Ezra had prepared his heart to seek the law of the LORD, to do it, and to teach it, in that order. From v. 27 the book lets him tell his own story.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The seventh year of Artaxerxes (v. 7): 458 BC if Artaxerxes I, as most scholars hold; some argue for Artaxerxes II and 398 BC. The journey took four months, spring to summer (vv. 8–9)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew, with Artaxerxes’ letter (vv. 12–26) in Aramaic. Ezra’s first-person account begins at v. 27."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Babylon and the Persian court; the letter covers the whole province “beyond the river,” west of the Euphrates."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 8:1–27 (Greek)."
+        }
+      ],
+      "hermeneutics": "Ezra was not the only priestly scholar a Persian king sent home with a commission. Udjahorresnet, an Egyptian priest and physician who served Cambyses and Darius I, says on his statue, now in the Vatican, that Darius sent him back to Egypt from Elam to restore the Houses of Life, the temple schools where scribes copied and studied sacred and medical texts. He filled them with students from good families and gave them everything they needed. The king did this, he says, because he knew the value of the art for healing the sick and for keeping the names, temples, revenues and rites of the gods remembered. Ezra fits the same pattern: a learned priest at court, sent with royal backing to restore the texts and worship of his own people’s god. The king’s motive in v. 23 is the same kind of reasoning, put negatively: no wrath against the realm of the king and his sons.\n\nVerse 24 frees priests, Levites, singers, porters and temple servants from toll, tribute and custom. A Greek inscription from Magnesia on the Maeander, in western Asia Minor, preserves a letter of Darius to his official Gadatas, rebuking him for taxing the sacred gardeners of Apollo and making them work unconsecrated land. The surviving copy was cut long after Darius, and scholars debate whether it is genuine. Still, it shows how subjects of Persia remembered royal policy toward temples: the god’s servants were not to be burdened by the king’s collectors. Artaxerxes puts that protection in writing for the house of God in Jerusalem.",
+      "breakdown": [
+        {
+          "range": "7:1-5",
+          "label": "Ezra’s priestly line from Seraiah back to Aaron"
+        },
+        {
+          "range": "7:6-10",
+          "label": "A ready scribe: the journey and his prepared heart"
+        },
+        {
+          "range": "7:11-16",
+          "label": "The king’s letter: volunteers, silver and gold"
+        },
+        {
+          "range": "7:17-20",
+          "label": "Offerings, vessels, and the king’s treasure house"
+        },
+        {
+          "range": "7:21-24",
+          "label": "Orders to the treasurers; temple staff freed from tax"
+        },
+        {
+          "range": "7:25-26",
+          "label": "Judges to be appointed; penalties for the disobedient"
+        },
+        {
+          "range": "7:27-28",
+          "label": "Ezra blesses God for the king’s favor"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: “the hand of the LORD” upon Ezra frames the chapter (vv. 6, 28), with the king’s letter at the center. Not a chiasm.",
+        "frame": {
+          "open": {
+            "ref": "7:6",
+            "text": "The king grants his request, “according to the hand of the LORD his God upon him”"
+          },
+          "close": {
+            "ref": "7:28",
+            "text": "Ezra strengthened, “as the hand of the LORD my God was upon me”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "7:1-10",
+            "text": "The narrator introduces Ezra (Hebrew)"
+          },
+          {
+            "label": "B",
+            "ref": "7:11-26",
+            "text": "The king’s letter (Aramaic)"
+          },
+          {
+            "label": "C",
+            "ref": "7:27-28",
+            "text": "Ezra speaks for himself (Hebrew)"
+          }
+        ],
+        "notes": [
+          "**The hand of God:** in the Hebrew sections “hand” (*yad*) with God comes three times (vv. 6, 9, 28). The Aramaic letter twice puts the law or wisdom of God “in thine hand” (vv. 14, 25).",
+          "**Two voices:** the narrator speaks of Ezra as “he” through v. 26. At v. 27 Ezra says “me,” and his own account begins.",
+          "**Law:** the letter calls Ezra a scribe of the law of the God of heaven (vv. 12, 21) and ends with “the law of thy God, and the law of the king” side by side (v. 26)."
+        ]
+      },
+      "unit": {
+        "current": "ezra-arrives",
+        "notes": [
+          "“After these things” (v. 1) opens the second half of the book, which turns from rebuilding the temple to reforming the people. Chapters 7–8 tell Ezra’s commission and journey, and his own account, beginning at v. 27, runs through 9:15.",
+          "**Back:** his line runs through Seraiah, the chief priest executed at Riblah when Jerusalem fell (2 Kings 25:18–21). **Forward:** the scribe who prepared his heart to teach is next seen reading the law to the assembly (Nehemiah 8:1–8)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 10",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “prepared” the footnote gathers latter-day passages on preparing the heart: the Saints gathered to prepare their hearts against tribulation (D&C 29:8), sent so that their hearts might be prepared to testify (D&C 58:6), and told to prepare to receive a new law (D&C 132:3). It also cites Jesus sending the Nephites home to ponder and prepare their minds (3 Nephi 17:3), and the Topical Guide entry “Priesthood, Qualifying for.” Ezra’s order of seeking, doing and teaching is read as a pattern for anyone who serves.",
+          "cite": "Ezra 7:10 footnotes a, b; 3 Nephi 17:3; D&C 29:8; 58:6; 78:7; 132:3"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 25",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Artaxerxes tells Ezra to set judges who know the law of his God and to teach those who do not. At “judges” the footnote cites Mosiah’s plan to appoint wise men as judges who would judge according to the commandments of God (Mosiah 29:11) and the latter-day declaration that governments require civil officers and magistrates (D&C 134:3). At “teach” it cites the charge that everyone who has been warned should warn his neighbor (D&C 88:81).",
+          "cite": "Ezra 7:25 footnotes a, d; Mosiah 29:11; D&C 134:3; 88:81"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 88 (thematic link)",
+          "date": "December 1832",
+          "text": "Labelled here as a thematic link; it is not footnoted to this chapter. The revelation that set up the School of the Prophets tells the Saints to teach one another and to “seek learning, even by study and also by faith.” Ezra, a priest who studied the law, kept it, and then taught it, is the Old Testament’s plainest example of that pairing.",
+          "cite": "D&C 88:118"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "c. 2nd century BC",
+          "text": "The Greek retelling calls Ezra the reader of the law and says he had such skill that he omitted nothing of the law and commandments but taught all Israel. Its version of the letter lists silver, wheat and wine but drops the unlimited salt and the oil (v. 22). Josephus, who follows 1 Esdras here, also calls Ezra the reader of the divine law.",
+          "cite": "1 Esdras 8:7–9, 20 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus moves Ezra to the reign of Xerxes, son of Darius, and calls him the principal priest of the Jews in Babylon, skilled in the laws of Moses and well acquainted with the king. In his letter the king grants supplies so that God will not be angry with him or his children, and lawbreakers are punished by death or fines. He then says Ezra sent copies of the letter to the Jews in Media.",
+          "cite": "Antiquities 11.5.1–2 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Tosefta Sanhedrin; Rashi",
+          "date": "c. AD 250; 11th century",
+          "text": "Rabbi Yosei said Ezra was worthy to have received the Torah for Israel had Moses not come first. Moses went up to God (Exodus 19:3); Ezra “went up from Babylon” (v. 6). Moses was commanded to teach statutes and judgments (Deuteronomy 4:14); Ezra prepared his heart to teach statutes and judgments (v. 10). Rashi reads v. 10 as the reason for v. 9: Ezra’s journey prospered because he had first set his heart on the law.",
+          "cite": "Tosefta Sanhedrin 4:5; Rashi on Ezra 7:10"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 16b",
+          "date": "c. AD 500",
+          "text": "Why did Ezra not come with the first return? Rav taught that studying Torah is greater than building the temple, for as long as Baruch son of Neriah, his teacher, was alive in Babylon, Ezra would not leave him to go up. The rabbis read his late arrival as a choice made for learning.",
+          "cite": "b. Megillah 16b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah 20a",
+          "date": "c. AD 500",
+          "text": "Resh Lakish put Ezra at the head of a line of Babylonian teachers. When the Torah was forgotten in the land of Israel, Ezra came up from Babylon and restored it; when it was forgotten again, Hillel the Babylonian came up, and after him Rabbi Hiyya and his sons. The scholar who brings learning home from exile is Ezra’s role in this saying.",
+          "cite": "b. Sukkah 20a"
+        },
+        {
+          "group": "jewish",
+          "source": "Seder Olam Rabbah",
+          "date": "c. 2nd century AD",
+          "text": "The rabbinic chronicle has Ezra come up at that time in the year after the temple was finished, the compressed chronology the Talmud also uses. It quotes vv. 6–10 and adds that he came and separated Israel from the foreign women, tying this chapter directly to chapters 9–10.",
+          "cite": "Seder Olam Rabbah 29; b. Rosh Hashanah 3b"
+        },
+        {
+          "group": "jewish",
+          "source": "2 Esdras (4 Ezra)",
+          "date": "c. AD 100",
+          "text": "This apocalypse makes the scribe of v. 6 a second Moses. Because the law has been burned, Ezra asks for the Holy Spirit so he can write it again, drinks a cup that looks like fire, and dictates for forty days to five scribes. Some books are to be published openly, and the last seventy kept for the wise.",
+          "cite": "2 Esdras 14:21–26, 37–47 (KJV Apocrypha)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Against Heresies",
+          "date": "c. AD 180",
+          "text": "Irenaeus uses Ezra to defend the Greek translation of the Old Testament. The Scriptures had been corrupted in the captivity, he says, and in the time of Artaxerxes God inspired Ezra the priest to recast the words of the former prophets and re-establish the law of Moses. Clement of Alexandria and Tertullian repeat that Ezra restored the lost Scriptures, the same story 2 Esdras tells.",
+          "cite": "Against Heresies 3.21.2 (ANF 1); Clement, Stromata 1.22; Tertullian, On the Apparel of Women 1.3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Against Helvidius",
+          "date": "c. AD 383",
+          "text": "Discussing the words “unto this day” in Deuteronomy 34:6, Jerome allows either view of the Pentateuch: Moses wrote it, or Ezra re-edited it. He says he has no objection to either, an early sign that Christian readers took Ezra’s work on the law as editorial.",
+          "cite": "Against Helvidius 7 (NPNF 2.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. AD 725",
+          "text": "Bede reads v. 10 as Ezra preparing his heart to search out and rewrite the law the fire had consumed, and to keep it himself before he opened his mouth to teach. On the seven counsellors of v. 14 he notes from Esther that Persian kings decided matters with seven wise men, then reads them as the sevenfold Spirit that guides the faithful.",
+          "cite": "In Ezram et Neemiam 2, on Ezra 7:10, 14"
+        }
+      ]
+    },
+    "8": {
+      "overview": "Ezra lists the families who went with him, about fifteen hundred men, and gathers them by the river of Ahava. Finding no Levites, he sends to Iddo at Casiphia, who supplies thirty-eight Levites and two hundred and twenty temple servants. Ezra then proclaims a fast: he had told the king that God’s hand is on all who seek him, and was ashamed to ask for soldiers. He weighs the silver, gold and vessels into the hands of twelve chief priests. The company sets out, is kept from ambush on the way, and in Jerusalem everything is weighed again and written down. The returned exiles offer sacrifices for all Israel and hand the king’s commissions to his governors.\n\nWatch the weighing. Ezra entrusts the road to God and refuses an escort, but the treasure is counted out by weight at the river and counted back by number and weight at the temple (vv. 26, 34).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The same year as ch. 7 (458 BC if Artaxerxes I). The company left the Ahava on the twelfth of the first month and reached Jerusalem in the fifth (v. 31; 7:9)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew, told by Ezra in the first person."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "A Babylonian waterway called the river of Ahava and a place called Casiphia, neither located today; the road west; the temple chambers in Jerusalem."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 8:28–67 (Greek)."
+        }
+      ],
+      "hermeneutics": "Ezra feared “the enemy in the way” (v. 22), and v. 31 thanks God for deliverance from “such as lay in wait by the way.” Herodotus, writing in Ezra’s century, describes the best road in the empire, from Sardis to Susa: one hundred and eleven royal stages with resting-places, guard-posts at the river crossings and borders, and about ninety days’ travel at a steady pace. Even that road, he says, was safe because it ran through inhabited country. Ezra’s company, with children and a heavy load of silver and gold, needed about four months to go from Babylon to Jerusalem (7:9), on roads less guarded than the king’s highway. An armed escort was the ordinary precaution, which is why refusing one was costly.\n\nPersian officials travelled on written authority. A letter from Arshama, satrap of Egypt in the late 5th century, orders a chain of officials along the road from Babylonia toward Egypt, with Arbela and Damascus among the stations named, to give his steward Nakhthor daily rations of flour and wine or beer, flour for his servants, and fodder for his horses. If the party stayed in one place more than a day, they were to get nothing extra. Documents like this are what v. 36 calls “the king’s commissions,” and the treasurers of 7:21–22 were the officials who honored them. What Ezra declined was the other half of a royal journey, an armed escort. Nehemiah later accepted one (Nehemiah 2:9).",
+      "breakdown": [
+        {
+          "range": "8:1-14",
+          "label": "Heads of families who went up with Ezra"
+        },
+        {
+          "range": "8:15-20",
+          "label": "No Levites at Ahava; Iddo sends Levites and temple servants"
+        },
+        {
+          "range": "8:21-23",
+          "label": "A fast instead of a royal escort"
+        },
+        {
+          "range": "8:24-30",
+          "label": "Treasure weighed out to twelve chief priests"
+        },
+        {
+          "range": "8:31-32",
+          "label": "The journey: delivered from enemies on the way"
+        },
+        {
+          "range": "8:33-34",
+          "label": "Treasure weighed and recorded in the temple"
+        },
+        {
+          "range": "8:35-36",
+          "label": "Offerings for all Israel; the king’s commissions delivered"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "8:1-20",
+            "text": "The company assembled"
+          },
+          {
+            "label": "2",
+            "ref": "8:21-23",
+            "text": "The fast"
+          },
+          {
+            "label": "3",
+            "ref": "8:24-30",
+            "text": "The treasure entrusted"
+          },
+          {
+            "label": "4",
+            "ref": "8:31-32",
+            "text": "The journey"
+          },
+          {
+            "label": "5",
+            "ref": "8:33-36",
+            "text": "The treasure delivered; offerings"
+          }
+        ],
+        "notes": [
+          "**The hand of our God:** the phrase marks the three turns of the story: the Levites found (v. 18), the reason for refusing an escort (v. 22), and the safe arrival (v. 31).",
+          "**Weighing:** the verb “weigh” (*shaqal*) comes four times (vv. 25, 26, 29, 33) and the noun “weight” three times (vv. 30, 34 twice), seven in all, on both sides of the journey.",
+          "**Twelves:** twelve chief priests carry the treasure (v. 24), and twelve bullocks and twelve goats are offered “for all Israel” (v. 35). A small company from Babylon offers for all twelve tribes."
+        ]
+      },
+      "unit": {
+        "current": "ezra-arrives",
+        "notes": [
+          "Chapter 8 completes Ezra’s commission (7:1–8:36): what the king authorized in chapter 7 is carried out, ending with his orders delivered (v. 36). Chapter 9 opens “when these things were done.”",
+          "**Back:** most of the family names in vv. 3–14 (Parosh, Pahath-moab, Elam, Shephatiah, Bebai, Azgad, Adonikam, Bigvai, Adin) appear in the first return (2:3–15). **Forward:** Nehemiah, sent by the same king thirteen years later, travels with captains and horsemen (Nehemiah 2:9)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 21",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “fast” the footnote cites Amaleki’s plea to continue in fasting and praying and endure to the end (Omni 1:26), Alma’s testimony that he fasted and prayed many days to know for himself (Alma 5:46), and the church’s gatherings to fast for those who knew not God (Alma 6:6). Ezra fasts for a safe road; the Book of Mormon passages fast for knowledge and for others. The footnote treats them as one practice.",
+          "cite": "Ezra 8:21 footnotes a, b; Omni 1:26; Alma 5:46; 6:6"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 22",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Ezra had told the king that God’s hand is upon all who seek him, for good. At “good” the footnotes cite Paul’s all things working together for good to those who love God (Romans 8:28) and the Lord’s promise of the same in D&C 90:24. At “seek” they cite Nephi’s word that God provides means for those who keep his commandments (1 Nephi 17:3) and the promise, “seek me diligently and ye shall find me.”",
+          "cite": "Ezra 8:22 footnotes a, b; Romans 8:28; D&C 6:13; 90:24; 1 Nephi 17:3; 2 Nephi 1:5; Ether 12:41; D&C 88:63"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 23",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Verse 23 ends, “and he was intreated of us.” The footnote at “entreated” points to Genesis 25:21, where Isaac entreated the Lord for his barren wife and the Lord was entreated of him. The cross-reference pairs a family’s prayer for a child with a company’s prayer for a safe road, both answered in the same words.",
+          "cite": "Ezra 8:23 footnotes a, b; Genesis 25:21"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "c. 2nd century BC",
+          "text": "The Greek version calls the gathering place the river Theras and turns Casiphia into the place of the treasury, where Ezra sends to a captain. It counts twelve vessels of brass where Ezra has two, and seventy-two lambs where Ezra has seventy-seven. Josephus, who follows 1 Esdras, also has seventy-two lambs.",
+          "cite": "1 Esdras 8:41–66 (KJV Apocrypha); Antiquities 11.5.2"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus says many Jews came from Media to Babylon to join Ezra, yet the main body of Israel stayed where it was. Only two tribes, he writes, are subject to Rome, while “the ten tribes are beyond Euphrates till now,” an immense multitude. Restoration scripture also speaks of the Ten Tribes as a people still to be restored (Articles of Faith 1:10; D&C 133:26), a thematic link, not a footnote.",
+          "cite": "Antiquities 11.5.2 (Whiston); Articles of Faith 1:10; D&C 133:26"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Kiddushin 69b",
+          "date": "c. AD 500",
+          "text": "Rabbi Elazar said Ezra did not leave Babylon until he had made it like fine flour, sifting out families of doubtful lineage and taking them with him. The Gemara explains the three days at Ahava (v. 15) as the time Ezra spent checking the descent of those whose lineage had not been examined before they set out.",
+          "cite": "b. Kiddushin 69b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yevamot 86b",
+          "date": "c. AD 500",
+          "text": "The rabbis asked why the first tithe, which the Torah gives to Levites, was being given to priests. Their answer was that Ezra penalized the Levites because they had not gone up with him, citing v. 15: “I found there none of the sons of Levi.” Rav Hisda adds that officers, once chosen from the Levites, were afterward taken from ordinary Israelites.",
+          "cite": "b. Yevamot 86b"
+        },
+        {
+          "group": "jewish",
+          "source": "Midrash on Psalms 137; Ibn Ezra",
+          "date": "c. 9th–12th century",
+          "text": "The midrash on Psalm 137 says that when Nebuchadnezzar ordered the Levites to play their harps before him, they crushed their own thumbs so they could not. That, it says, is why Ezra found no sons of Levi at Ahava (v. 15): they were there, but could no longer play. Abraham ibn Ezra gives the plainer reason behind the same story: the Levites were the temple’s singers.",
+          "cite": "Midrash Tehillim 137:3; Ibn Ezra on Ezra 8:15; Psalm 137:2–4"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Eruvin and Taanit",
+          "date": "c. AD 500",
+          "text": "Rabbi Elazar taught that someone back from a journey should not pray for three days, since Ezra camped three days at Ahava (v. 15) before he proclaimed the fast (v. 21). Another passage draws a rule from v. 23, “we fasted and besought our God for this”: pray about one trouble at a time. The words “for this” implied another trouble left for later.",
+          "cite": "b. Eruvin 65a; b. Taanit 8b"
+        },
+        {
+          "group": "jewish",
+          "source": "The traveler’s prayer",
+          "date": "Traditional Jewish prayer book",
+          "text": "The prayer said when setting out on a journey, as printed in the Ashkenazi prayer book, asks God to bring the traveler to his destination in peace and to rescue him “from the hand of every enemy and ambush” on the way. The Hebrew, *mikkaf kol oyev ve-orev*, takes up the words of v. 31, where Ezra thanks God for deliverance from the enemy and the one lying in wait.",
+          "cite": "Siddur Ashkenaz, Tefillat HaDerech; Ezra 8:31"
+        },
+        {
+          "group": "early-christian",
+          "source": "Sulpicius Severus, Sacred History",
+          "date": "c. AD 403",
+          "text": "Sulpicius dates Ezra’s journey about twenty years after the temple was finished, under a later Artaxerxes, and says only twelve Levites went with him, since that number was found with difficulty. Ezra himself counts thirty-eight Levites (vv. 18–19) and twelve chief priests (v. 24).",
+          "cite": "Sacred History 2.10 (NPNF 2.11)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. AD 725",
+          "text": "Bede takes the fast at Ahava as the model for any great undertaking and notes the order: first fasting, then prayer. Whoever seeks God’s mercy, he writes, should first live more strictly and then pray without doubting. The twelve priests who carry the vessels (v. 24) he reads as the twelve apostles, through whose ministry souls are brought to the Church.",
+          "cite": "In Ezram et Neemiam 2, on Ezra 8:21–24"
+        }
+      ]
+    },
+    "9": {
+      "overview": "Some months after Ezra arrives, the leaders report that the people, priests and Levites have not kept themselves apart from the peoples of the land. They have married their daughters, and the officials led the way. Ezra tears his garment and mantle, pulls hair from his head and beard, and sits stunned until the evening sacrifice, while those who tremble at God’s words gather round him. Then he kneels, spreads out his hands, and prays.\n\nThe prayer asks for nothing. Ezra says “we” throughout, confessing sins he did not commit, from the fathers’ days to the present. God has left a remnant, a nail in his holy place and a little reviving in bondage, and the people have broken his commands again. The chapter ends with the guilt confessed and no answer given: “we cannot stand before thee because of this.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The same year, 458 BC if the king is Artaxerxes I: after Ezra’s arrival in the fifth month (7:8) and before the assembly of the ninth month (10:9)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Ezra’s first-person account ends with this chapter’s prayer."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem, at the temple, from the report until the evening sacrifice."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 8:68–90 (Greek); compare Nehemiah 13:23–27."
+        }
+      ],
+      "hermeneutics": "Ezra’s gestures in v. 3 are the gestures of mourning for the dead. Job, hearing his children are dead, tears his mantle and shaves his head (Job 1:20). The Babylonian epic of Gilgamesh, in its eighth tablet, shows the same customs a thousand years earlier: when Enkidu dies, Gilgamesh covers his friend’s face like a bride’s, paces back and forth, and tears out his own hair and flings it away. Ezra mourns this way over people who are alive. In his eyes, marrying into the peoples of the land puts the remnant in danger of having “no remnant nor escaping” (v. 14), the end of Israel as a people.\n\nThe prayer’s quotation of “the prophets” (vv. 11–12) is not found in that form anywhere in Scripture. It is woven from several passages. “The land, unto which ye go to possess it” echoes Deuteronomy 7:1; the defiled land recalls Leviticus 18:24–27; “from one end to another” is the phrase of 2 Kings 21:16 about Manasseh’s Jerusalem. The marriage ban follows Deuteronomy 7:3, and “nor seek their peace or their wealth for ever” is close to Deuteronomy 23:6, a law about Ammonites and Moabites. The list of peoples in v. 1 does the same thing: it takes five nations from Deuteronomy 7:1 and adds the Ammonites and Moabites of Deuteronomy 23:3 and the Egyptians, though Deuteronomy 23:7 says, “thou shalt not abhor an Egyptian.” Ezra reads the old laws together and applies them to his own neighbors.",
+      "breakdown": [
+        {
+          "range": "9:1-2",
+          "label": "Leaders report marriages with the peoples of the land"
+        },
+        {
+          "range": "9:3-4",
+          "label": "Ezra mourns and sits stunned until evening"
+        },
+        {
+          "range": "9:5",
+          "label": "At the evening sacrifice Ezra kneels to pray"
+        },
+        {
+          "range": "9:6-7",
+          "label": "Confession: guilt from the fathers until this day"
+        },
+        {
+          "range": "9:8-9",
+          "label": "A brief grace: remnant, nail and reviving in bondage"
+        },
+        {
+          "range": "9:10-12",
+          "label": "The commandments forsaken: no marriages with the peoples"
+        },
+        {
+          "range": "9:13-15",
+          "label": "No answer but guilt: we cannot stand before thee"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: “as it is this day” frames the prayer (vv. 7, 15), opening with guilt and closing with survival and guilt together. Not a chiasm.",
+        "frame": {
+          "open": {
+            "ref": "9:7",
+            "text": "Kings, priests and people given over to “confusion of face, as it is this day”"
+          },
+          "close": {
+            "ref": "9:15",
+            "text": "“For we remain yet escaped, as it is this day”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "9:8-9",
+            "text": "Grace: a remnant to escape and a reviving"
+          },
+          {
+            "label": "B",
+            "ref": "9:10-12",
+            "text": "The commandments forsaken"
+          },
+          {
+            "label": "C",
+            "ref": "9:13-14",
+            "text": "Should we break them again? No remnant would be left"
+          }
+        ],
+        "notes": [
+          "**Remnant:** the Hebrew *peletah*, “those who escaped,” appears four times (vv. 8, 13, 14, 15). The prayer turns on whether the survivors will survive.",
+          "**Day:** the word “day” comes three times in v. 7 and once in v. 15, tying the old guilt to the present.",
+          "**Separate:** the leaders’ charge is that the people “have not separated themselves” (v. 1). The same verb (*badal*) returns three times in ch. 10 (vv. 8, 11, 16) as the remedy."
+        ]
+      },
+      "unit": {
+        "current": "marriages",
+        "notes": [
+          "Chapter 9 opens the book’s last section (9:1–10:44): a problem reported, Ezra’s mourning and prayer, and in ch. 10 the people’s response. The prayer ends without a request, and ch. 10 supplies the answer from the people’s side.",
+          "**Back:** the charge rests on Deuteronomy 7:3–6 and 23:3–6. **Forward:** Nehemiah meets the same problem a generation later (Nehemiah 13:23–27). Daniel also prays at “the time of the evening oblation” (Daniel 9:21)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 3",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “rent” the footnote points to Job tearing his mantle in grief (Job 1:20) and to Moroni, who tore his coat and wrote the title of liberty on a piece of it (Alma 46:12). A few verses later the people run together rending their garments as a covenant that God should rend them if they forsook him (Alma 46:21). That verse is a thematic link, not a footnote.",
+          "cite": "Ezra 9:3 footnote a; Job 1:20; Alma 46:12, 21"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 1–4",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “separated” (v. 1) the footnote cites Alma’s call to come out from the wicked, be separate, and touch not their unclean things (Alma 5:57). At “holy seed” it cites Deuteronomy 7:6, where Israel is a holy people. At “trembled” (v. 4) it cites the psalmist’s horror at those who forsake God’s law (Psalm 119:53) and the Lord’s “fear and tremble” (D&C 1:7).",
+          "cite": "Ezra 9:1–4 footnotes; Alma 5:57; Deuteronomy 7:6; Psalm 119:53; D&C 1:7"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes to v. 8",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “nail” the footnote cites Isaiah 22:23, a nail fastened in a sure place. At “lighten our eyes” it cites the Savior’s words that the light of the body is the eye (3 Nephi 13:22) and the light that enlightens the eyes and quickens the understanding (D&C 88:11). The footnotes read Ezra’s small reviving as the beginning of light.",
+          "cite": "Ezra 9:8 footnotes a–c; Isaiah 22:23; 3 Nephi 13:22; D&C 88:11"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "c. 2nd century BC",
+          "text": "The Greek version has Ezra tear the holy garment, his priestly robe, along with his clothes. Its list of peoples ends with Edomites instead of Amorites. In place of the nail in God’s holy place it says that God left them a root and a name in his sanctuary, and Ezra closes, “we are left a root this day.”",
+          "cite": "1 Esdras 8:69–89 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus adds a motive for Ezra’s mourning on the ground: he feared that if he ordered the men to send away their wives and children, he would not be obeyed. The better sort of people ran to him and wept with him. In his prayer, Ezra asks God, who had saved a seed and a remnant, to forgive sins that deserved death.",
+          "cite": "Antiquities 11.5.3 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 11a",
+          "date": "c. AD 500",
+          "text": "The rabbis ask when the bondage of v. 9 happened, when God “hath not forsaken us in our bondage” but showed mercy before the kings of Persia. Their answer is the days of Haman. They read Ezra’s words as a memory of Esther’s deliverance under a Persian king, a rescue that came while the Jews were still subjects.",
+          "cite": "b. Megillah 11a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit 13a",
+          "date": "c. AD 500",
+          "text": "On a public fast day, the morning goes to examining the community’s affairs and the afternoon to prayer. The Gemara asks why the order could not be reversed, and answers from vv. 4–5: Ezra sat until the evening sacrifice with those who trembled at the transgression, and only then knelt to pray. The leaders first face what has gone wrong among the people, and then turn to God.",
+          "cite": "b. Taanit 13a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bava Metzia 108a",
+          "date": "c. AD 500",
+          "text": "Rabba bar Rav Nahman, sailing on a river, saw a forest left standing on the bank where the boat haulers needed a path. Told it belonged to the scholar Rabba bar Rav Huna, he quoted v. 2 on “the hand of the princes and rulers” leading the trespass, and ordered it cut down. A leader’s fault, like Ezra’s officials’, was worse for being a leader’s.",
+          "cite": "b. Bava Metzia 108a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi; Malbim",
+          "date": "11th and 19th centuries",
+          "text": "Rashi explains the nail of v. 8 as a peg to establish them in the land, like the peg of Isaiah 22:23. Malbim counts four graces in the verse: a remnant left in exile, a stake in God’s holy place to rebuild the temple, eyes enlightened to return to God’s ways, and a little sustenance, though still in bondage because the full redemption had not come.",
+          "cite": "Rashi on Ezra 9:8; Malbim on Ezra 9:8"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. AD 725",
+          "text": "Bede argues that the offenders were not Ezra’s own company, who had been home scarcely five months, but those who had come up earlier with Zerubbabel and Jeshua. He links the charge to Malachi’s rebuke of Judah for marrying the daughter of a strange god. Figuratively, he says, foreign wives stand for heresies admitted into the Church.",
+          "cite": "In Ezram et Neemiam 2, on Ezra 9:1–2; Malachi 2:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. AD 725",
+          "text": "Bede reads Ezra’s torn clothes as deeds that need mending and the hairs of his head as thoughts that must be uprooted. Ezra kneeling with outstretched hands at the evening sacrifice shows Christ, who prayed for others’ sins and stretched out his hands on the cross at the end of the age. Ezra, though righteous himself, says “our” sins as Christ took ours.",
+          "cite": "In Ezram et Neemiam 2, on Ezra 9:3–6"
+        }
+      ]
+    },
+    "10": {
+      "overview": "While Ezra weeps and confesses before the temple, a great crowd gathers and weeps with him. Shechaniah speaks for them: they have married foreign wives, yet there is hope, and he proposes a covenant to put away the wives and their children, “according to the law.” Ezra makes the leaders swear, fasts in Johanan’s chamber, and a summons goes out: whoever fails to come within three days will lose his property and be cut off from the returned community. The men of Judah and Benjamin sit in the temple square in the winter rain while Ezra tells them to separate.\n\nThey agree but ask for a proper process, and a panel of family heads examines the cases for three months. Four men oppose the plan. The chapter ends with the list of those found guilty, priests first, and a final line that some of the wives had borne children.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The assembly met on the twentieth day of the ninth month, Kislev (November–December), and the panel finished on the first day of the first month (vv. 9, 16–17): 458–457 BC if the king is Artaxerxes I."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Ezra is now spoken of in the third person."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem: before the temple, the chamber of Johanan son of Eliashib, and the open square of the temple in the rainy season."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Esdras 8:91–9:36 (Greek), which goes straight on to Ezra’s reading of the law (compare Nehemiah 7:73–8:12)."
+        }
+      ],
+      "hermeneutics": "Ezra’s decision has a near contemporary in Athens. In the archonship of Antidotus, 451/450 BC, only a few years after the date this chapter gives, the Athenian assembly passed a law moved by Pericles that no one should be a citizen who was not of citizen birth on both sides. Plutarch tells how the law was later enforced. When the king of Egypt sent forty thousand measures of grain to be shared among the citizens, there was a flood of prosecutions against people of mixed birth, and “a little less than five thousand were convicted and sold into slavery,” while 14,040 were confirmed as citizens. Two small communities, one a democracy and one a temple people under Persia, drew a line through the family in the same generation, for different reasons. Athens guarded the privileges of citizens; Ezra’s concern, in his own words, is holiness and the law (9:2; 10:3, 11).\n\nThe weather is part of the story. The ninth month is Kislev, in November and December, when the winter rains fall in Judah. The people sit in the open square “trembling because of this matter, and for the great rain” (v. 9), and they plead that “it is a time of much rain” (v. 13). Their request for a slower process is practical: a crowd cannot stand outdoors for days, and so many cases cannot be heard in one or two. The panel that followed took three months, from the first day of the tenth month to the first day of the first, ending in the spring, a year after Ezra set out from Babylon (7:9).",
+      "breakdown": [
+        {
+          "range": "10:1-4",
+          "label": "Shechaniah proposes a covenant to put away wives"
+        },
+        {
+          "range": "10:5-8",
+          "label": "Ezra takes an oath; an assembly is summoned"
+        },
+        {
+          "range": "10:9-11",
+          "label": "The assembly in the rain: Ezra commands separation"
+        },
+        {
+          "range": "10:12-15",
+          "label": "The people ask for a panel; four oppose"
+        },
+        {
+          "range": "10:16-17",
+          "label": "The panel examines cases for three months"
+        },
+        {
+          "range": "10:18-24",
+          "label": "Guilty priests, Levites, singers and porters"
+        },
+        {
+          "range": "10:25-44",
+          "label": "Guilty men of Israel; some had children"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from proposal to assembly, process and list.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "10:1-8",
+            "text": "Proposal and oath"
+          },
+          {
+            "label": "2",
+            "ref": "10:9-15",
+            "text": "The assembly in the rain"
+          },
+          {
+            "label": "3",
+            "ref": "10:16-17",
+            "text": "The panel"
+          },
+          {
+            "label": "4",
+            "ref": "10:18-44",
+            "text": "The list of offenders"
+          }
+        ],
+        "notes": [
+          "**Foreign:** the Hebrew *nokhriyah*, “foreign woman” (KJV “strange wife”), appears seven times (vv. 2, 10, 11, 14, 17, 18, 44), from Shechaniah’s confession to the last verse.",
+          "**Separate:** *badal*, the verb of the leaders’ complaint in 9:1, returns three times as the remedy (vv. 8, 11, 16).",
+          "**The list:** it names 113 men: 17 priests, 10 Levites, singers and porters, and 86 laymen. The priests come first, beginning with the high priest’s own family (v. 18)."
+        ]
+      },
+      "unit": {
+        "current": "marriages",
+        "notes": [
+          "Chapter 10 closes the last section (9:1–10:44) and the book. Ezra’s prayer in ch. 9 asked for nothing; here the people act. The book ends on a list and a short sentence about children, with no summary.",
+          "**Back:** the leaders’ report and Ezra’s prayer (9:1–15). **Forward:** Ezra next appears reading the law to the assembly (Nehemiah 8:1–8), and a generation later Nehemiah finds the same marriages again (Nehemiah 13:23–28). Malachi rebukes Judah for marrying “the daughter of a strange god” (Malachi 2:11)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 3, 12",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The people answer with a loud voice, “As thou hast said, so must we do” (v. 12). The footnote cites King Benjamin’s people, who declared themselves willing to enter into a covenant with God to obey all his commandments for the rest of their days (Mosiah 5:5). Other footnotes send readers to the Topical Guide on confession (v. 1), courage (v. 4), repentance and separation (v. 11).",
+          "cite": "Ezra 10:1, 4, 11, 12 footnotes; Mosiah 5:5"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 15",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The KJV says Jonathan and Jahaziah were employed about this matter. The footnote gives the Hebrew sense as “(probably) stood up against this,” so the four men named in v. 15 were opponents of the plan, not its officers. Rashi reads it the same way: they stood up to argue about the matter. If so, the book records dissent, even from a Levite, before it records the result.",
+          "cite": "Ezra 10:15 footnote a; Rashi on Ezra 10:15"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Esdras",
+          "date": "c. 2nd century BC",
+          "text": "The Greek version reads v. 15 as support, not opposition: Jonathan and Ezechias “took this matter upon them.” It also ends more plainly than Ezra, saying the men put their wives away with their children. It then goes straight on to Ezra, whom it calls the chief priest and reader, reading the law to the people.",
+          "cite": "1 Esdras 9:14, 36–40"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus sets the assembly in the upper room of the temple, where the elders were “uneasy because of the cold,” and calls the month Tebeth, though the ninth month is Kislev. He praises those who regarded the law above natural affection and cast out their wives and children, but says it does not seem necessary to set down their names.",
+          "cite": "Antiquities 11.5.4 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 11a",
+          "date": "c. AD 500",
+          "text": "The Talmud notices that Shechaniah, who says “we have trespassed” (v. 2), is not on the list of offenders. It concludes that he confessed with the others to spare them public shame, a trait it traces back through the sages to him. His father Jehiel does appear among the sons of Elam (v. 26).",
+          "cite": "b. Sanhedrin 11a; Ezra 10:2, 26"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 15a",
+          "date": "c. AD 500",
+          "text": "Rabbi Joshua ben Korha taught that the prophet Malachi was Ezra. Rav Nahman supported the view from Malachi’s rebuke of Judah for marrying the daughter of a strange god: it was Ezra, as v. 2 shows, who removed the foreign wives.",
+          "cite": "b. Megillah 15a; Malachi 2:11"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yevamot 89b",
+          "date": "c. AD 500",
+          "text": "Rabbi Yitzhak derived from v. 8 that property a court declares ownerless is ownerless. Since the princes and elders could forfeit the substance of anyone who stayed away, a court may confiscate property, a principle later called *hefker beit din*.",
+          "cite": "b. Yevamot 89b"
+        },
+        {
+          "group": "jewish",
+          "source": "Jerusalem Talmud, Yevamot 2:6",
+          "date": "c. AD 400",
+          "text": "Jacob of Kefar Naboraia ruled in Tyre that a Gentile woman’s son could be circumcised on the Sabbath. Rabbi Haggai had him punished, citing Shechaniah’s covenant of v. 3 and its closing words, “let it be done according to the law.” The law was Deuteronomy 7:3–4: a son from a Gentile mother is called her son, not yours.",
+          "cite": "y. Yevamot 2:6; Deuteronomy 7:3–4"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Keritot 11a",
+          "date": "c. AD 500",
+          "text": "The priests offered a ram for their guilt (v. 19). Rav Hisda reasoned that since the Torah requires a ram as guilt offering for relations with a betrothed bondwoman (Leviticus 19:20–21), these priests must have been guilty of that as well.",
+          "cite": "b. Keritot 11a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "The book’s last verse says only that some of the wives had borne children. Rashi fills in what the text leaves unsaid: these were heathen wives with children, and the men cast them all out, wives and children together. He reads the end of the book in the light of Shechaniah’s proposal in v. 3.",
+          "cite": "Rashi on Ezra 10:44"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Against Jovinianus",
+          "date": "AD 393",
+          "text": "Arguing against Jovinian that the Old Testament itself set limits on marriage, Jerome cites Ezra in a single line: Ezra “checked an offense of this kind against God” by making his countrymen put away their wives. He follows it at once with Malachi’s rebuke of Judah for marrying the daughter of a strange god, reading the two books together as the Talmud does.",
+          "cite": "Against Jovinianus 1.10 (NPNF 2.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bede, On Ezra and Nehemiah",
+          "date": "c. AD 725",
+          "text": "Bede notes that the ninth month, called Casleu by the Hebrews, is December, the middle of winter, rainy and stormy. The people, seeing more rain than usual, took it as a sign of heaven’s anger at their sins, and their consciences trembled. He also praises Ezra for fasting and praying all night for others’ sins (v. 6).",
+          "cite": "In Ezram et Neemiam 2, on Ezra 10:6, 9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Sulpicius Severus, Sacred History",
+          "date": "c. AD 403",
+          "text": "Sulpicius says Ezra rebuked the people severely, ordered them to give up such marriages and to put away the children born of them, and that all obeyed. He finds no record of Ezra rebuilding the city, and supposes Ezra judged it more urgent to reform the people than to restore the walls.",
+          "cite": "Sacred History 2.10 (NPNF 2.11)"
+        }
+      ]
+    }
+  }
+}

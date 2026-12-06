@@ -177,40 +177,48 @@
           "slug": "ezra",
           "unit": "chapter",
           "chapters": 10,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/ezra.json",
+          "chaptersWithContent": 10,
+          "complete": true,
+          "status": {
+            "draft": 10
+          }
         },
         {
           "name": "Nehemiah",
           "slug": "nehemiah",
           "unit": "chapter",
           "chapters": 13,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/nehemiah.json",
+          "chaptersWithContent": 13,
+          "complete": true,
+          "status": {
+            "draft": 13
+          }
         },
         {
           "name": "Esther",
           "slug": "esther",
           "unit": "chapter",
           "chapters": 10,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/esther.json",
+          "chaptersWithContent": 10,
+          "complete": true,
+          "status": {
+            "draft": 10
+          }
         },
         {
           "name": "Job",
           "slug": "job",
           "unit": "chapter",
           "chapters": 42,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/job.json",
+          "chaptersWithContent": 42,
+          "complete": true,
+          "status": {
+            "draft": 42
+          }
         },
         {
           "name": "Psalms",
@@ -227,10 +235,12 @@
           "slug": "proverbs",
           "unit": "chapter",
           "chapters": 31,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/proverbs.json",
+          "chaptersWithContent": 31,
+          "complete": true,
+          "status": {
+            "draft": 31
+          }
         },
         {
           "name": "Ecclesiastes",

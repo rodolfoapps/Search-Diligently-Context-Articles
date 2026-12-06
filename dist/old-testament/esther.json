@@ -1,0 +1,1745 @@
+{
+  "book": "Esther",
+  "outline": {
+    "sections": [
+      {
+        "id": "story",
+        "title": "Deliverance in Persia",
+        "range": "1:1-10:3",
+        "subsections": [
+          {
+            "id": "queen",
+            "title": "Vashti deposed; Esther made queen; Mordecai saves the king",
+            "range": "1:1-2:23"
+          },
+          {
+            "id": "plot",
+            "title": "Haman's plot and Esther's resolve",
+            "range": "3:1-5:14"
+          },
+          {
+            "id": "reversal",
+            "title": "The reversal: Mordecai honored, Haman hanged, the counter-decree",
+            "range": "6:1-8:17"
+          },
+          {
+            "id": "purim",
+            "title": "Victory and the feast of Purim",
+            "range": "9:1-10:3"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Ahasuerus, who rules 127 provinces from India to Ethiopia, spends 180 days showing his wealth to the princes of Persia and Media, then gives all Susa a seven-day feast in the palace garden. On the seventh day, merry with wine, he sends seven chamberlains to bring Queen Vashti in her crown so the guests can see her beauty. She refuses. The king asks his wise men what the law says, and Memucan warns that every wife in the empire will now despise her husband. Vashti is barred from the king’s presence, and letters go out in every language that each man should rule his own house.\n\nThe empire’s whole apparatus of counsel, law and couriers turns out to answer one woman’s refusal. The king who rules from India to Ethiopia cannot command his own queen, and his remedy announces that failure in every province.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The third year of Ahasuerus (v. 3), about 483 BC, taking him as Xerxes I, as the Bible Dictionary does."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew, with Persian loanwords. The Hebrew book never names God; the Greek version adds six sections, about 107 verses, that name him often. Esther is the only Hebrew Bible book not found among the Dead Sea Scrolls."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Susa (Shushan), a royal capital in Elam, in today’s southwest Iran; the second feast is held in the court of the palace garden (v. 5)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Greek Esther places Mordecai’s dream and a first plot against the king (Addition A) before v. 1 and calls the king Artaxerxes; Josephus, *Antiquities* 11.6.1."
+        }
+      ],
+      "hermeneutics": "Xerxes, whose Persian name *Xshayarsha* lies behind the Hebrew Ahasuerus, had the lands that served him listed in an inscription found at Persepolis and Pasargadae. The list runs from Media and Elam through Babylonia, Egypt and the Greeks to India at one edge and the Nubians of Kush, the Bible’s Ethiopia, at the other. Verse 1 measures the king the way his own monuments did. The story will test that reach against one people “scattered abroad and dispersed” in all those provinces (3:8).\n\nHerodotus says the Persians debated their weightiest business while drinking hard. Whatever pleased them was put to them again the next day when sober, and adopted only if it still pleased them. The Vashti affair follows only half of that custom. The summons comes on the seventh day of drinking, “when the heart of the king was merry with wine” (v. 10), and the council’s answer becomes law at once, written so “that it be not altered” (v. 19). No sober second hearing follows, and 2:1 shows the king remembering Vashti only after his wrath has cooled.\n\nHerodotus also says that after Xerxes put down a revolt in Egypt, in the year after Darius died, he called an assembly of the leading Persians to announce his war on Greece and then spent four years preparing it. The third year of v. 3, about 483 BC, falls in those years, when a 180-day gathering of “the power of Persia and Media” would make sense. Esther never mentions the war. Between this feast and Esther’s crowning in the seventh year (2:16) lie Xerxes’ invasion of Greece and his defeats at Salamis and Plataea.",
+      "breakdown": [
+        {
+          "range": "1:1-4",
+          "label": "Ahasuerus displays his kingdom’s riches for 180 days"
+        },
+        {
+          "range": "1:5-8",
+          "label": "A seven-day feast for all Susa in the garden court"
+        },
+        {
+          "range": "1:9",
+          "label": "Queen Vashti holds a feast for the women"
+        },
+        {
+          "range": "1:10-12",
+          "label": "Summoned to show her beauty, Vashti refuses"
+        },
+        {
+          "range": "1:13-15",
+          "label": "The king asks his seven princes what the law requires"
+        },
+        {
+          "range": "1:16-20",
+          "label": "Memucan: her example will spread to every wife"
+        },
+        {
+          "range": "1:21-22",
+          "label": "Letters in every language: each man rules his house"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from display to crisis to decree.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1-9",
+            "text": "Three feasts: the nobles, the city, the women"
+          },
+          {
+            "label": "2",
+            "ref": "1:10-12",
+            "text": "The summons and the refusal"
+          },
+          {
+            "label": "3",
+            "ref": "1:13-22",
+            "text": "Counsel, law and letters"
+          }
+        ],
+        "notes": [
+          "**Feasts:** *mishteh*, “feast” or “banquet,” comes 3 times here (vv. 3, 5, 9) and 20 times in the book. The story opens with banquets and will turn at Esther’s (5:4–8; 7:1–8).",
+          "**Law:** *dat* comes 4 times (vv. 8, 13, 15, 19). Even the drinking is “according to the law,” and the crisis is settled by asking what the law requires.",
+          "**Sevens:** a seven-day feast (v. 5), the seventh day (v. 10), seven chamberlains (v. 10) and seven princes (v. 14)."
+        ]
+      },
+      "unit": {
+        "current": "queen",
+        "notes": [
+          "Chapters 1–2 form the book’s opening: the queen’s place is emptied in ch. 1 and filled in ch. 2. The book opens with “Now it came to pass in the days of…,” the formula that opens Ruth (Ruth 1:1). Its ending points to “the book of the chronicles of the kings of Media and Persia” (10:2), the kind of source citation Kings uses for Israel’s kings.",
+          "**Forward:** the irrevocable law of v. 19 returns when Haman’s decree cannot be recalled (8:8), and the letters “to every people after their language” (v. 22) go out again twice (3:12; 8:9)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 4 and 8",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “riches” in v. 4 the footnote points to Riplakish, the Jaredite king who had many wives and concubines and taxed his people to build spacious buildings and “an exceedingly beautiful throne,” and to King Noah’s ornate buildings (Mosiah 11:8). At “drinking” in v. 8 it cites Isaiah’s woe on the mighty who drink wine, as Nephi copied it. The footnotes read Ahasuerus’s display as the royal excess the Book of Mormon condemns.",
+          "cite": "Esther 1:4 footnote a; 1:8 footnote a; Ether 10:5–7; Mosiah 11:8; 2 Nephi 15:22"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 22",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At the decree that every man should “bear rule” in his own house, the footnote turns to two passages on governing a household: Paul asks how a man who cannot rule his own house can care for the church of God (1 Timothy 3:5). In 1833 the Lord told Frederick G. Williams to “set in order your own house” by teaching his children light and truth (D&C 93:41–43, 50). Ahasuerus orders his households by decree; the footnoted passages make it a duty of teaching.",
+          "cite": "Esther 1:22 footnote b; 1 Timothy 3:4–5; D&C 93:40–43, 50"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Additions to Esther (Addition A)",
+          "date": "2nd–1st century BC",
+          "text": "Greek Esther opens with a dream. Mordecai sees two great dragons ready to fight, all nations gathering against a righteous people, and a little fountain that becomes a great river. The meaning comes only at the book’s end: “this river is Esther,” and the dragons are Mordecai and Haman. A closing note says the Greek book was brought to Egypt in the fourth year of a Ptolemy and Cleopatra as the “epistle of Phurim.”",
+          "cite": "Additions to Esther 11:2–12 and 10:4–7; 11:1 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, *Antiquities*",
+          "date": "c. AD 93",
+          "text": "Josephus follows the Greek in calling the king Artaxerxes, son of Xerxes. He pictures the feast in a tent held up by gold and silver pillars and says guests were not pressed to drink, though pressing them was the Persian custom. He also gives Vashti a reason: she stayed away out of regard for the Persian laws “which forbid the wives to be seen by strangers.”",
+          "cite": "Antiquities 11.6.1 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rabbi Shimon bar Yohai’s students asked why the Jews of that generation deserved destruction, and answered that they ate at Ahasuerus’s feast. He objected that only the Jews of Susa ate there. His own answer was that they had bowed to Nebuchadnezzar’s image, but only for appearance, so God threatened them only for appearance and annulled the decree.",
+          "cite": "b. Megillah 12a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "The rabbis give Vashti a harsher portrait than the text does. Rava says she refused with an insult, calling the king the son of her father’s stableman, since she was of Belshazzar’s line and he drank without getting drunk. Others say she was struck with a disfiguring disease and was ashamed to appear. Measure for measure, they add, she had made Jewish girls work unclothed on the Sabbath.",
+          "cite": "b. Megillah 12b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "A baraita identifies Memucan with Haman, “prepared” (*mukhan*) to bring calamity on the Jews. Rava finds a providence in v. 22. People laughed at a decree telling every man to rule his house, since even a weaver is master in his own home. Because they took the first letters as a joke, they were slow to act on the king’s later letters ordering the Jews destroyed (3:13).",
+          "cite": "b. Megillah 12b"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "c. 8th century",
+          "text": "Rabbi Jose says the kings of Media made their women dance unclothed before their guests, and Vashti, a king’s daughter, refused, so the king had her killed. When the wine wore off he wept. Where the Talmud makes Memucan Haman, this midrash gives the counsel to Daniel, who comforted the king from Genesis 3:16 that a husband shall rule over his wife, and so opened the way for Esther.",
+          "cite": "Pirkei de-Rabbi Eliezer 49 (Friedlander, 1916)"
+        },
+        {
+          "group": "jewish",
+          "source": "Abraham ibn Ezra",
+          "date": "12th century",
+          "text": "His introduction takes up the missing name. He rejects the idea that “another place” in 4:14 is a veiled name for God. His answer, also credited to Saadia Gaon: Mordecai wrote the book and sent copies across the empire, and the Persians copied it into their royal chronicles (10:2), where idolaters would have put their gods’ names in place of the LORD’s. So Mordecai left the name out to protect it.",
+          "cite": "Ibn Ezra on Esther, Introduction"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 404–406",
+          "text": "Translating Esther from Hebrew for the Latin Vulgate, Jerome complained that the book had been corrupted by translators and stretched with additions. He rendered the Hebrew and moved the Greek-only passages to the end, with a note that what follows was found in the common Greek edition, not the Hebrew. That is why Latin and older English Bibles number the additions Esther 10:4–16:24.",
+          "cite": "Preface to Esther; Vulgate note after Esther 10:3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, *City of God*",
+          "date": "c. AD 425",
+          "text": "Placing Esther in his history of the world, Augustine groups it with Ezra as history rather than prophecy. He describes it as relating, “for the praise of God,” events of the period after the return from Babylon.",
+          "cite": "City of God 18.36"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Once his anger cools, the king accepts his servants’ plan: officers will gather fair young virgins from every province to the women’s house in Susa, and the one who pleases him will replace Vashti. Among them is Esther, also called Hadassah, an orphan raised by her cousin Mordecai, a Benjamite whose family was carried off from Jerusalem with King Jeconiah. Hegai, keeper of the women, favors her. After a year of beauty treatments she goes in to the king, who loves her above all the others and crowns her queen. On Mordecai’s orders she keeps her people secret. Sitting in the king’s gate, Mordecai learns of a plot by two chamberlains, tells Esther, and the plotters are hanged.\n\nMordecai’s rescue of the king goes unrewarded. It is only written down “in the book of the chronicles,” and the story leaves it there until a sleepless night in 6:1–2.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Esther is taken to the king in the tenth month, Tebeth, of his seventh year (v. 16), about December 479 or January 478 BC. Mordecai’s family went into exile with Jeconiah in 597 BC (v. 6; 2 Kings 24:14–15)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Susa: the house of the women, the king’s house, and the king’s gate where Mordecai sits (vv. 19, 21)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Greek Esther tells Mordecai’s discovery of a plot by two eunuchs once before 1:1 (Addition A) and again here; Josephus, *Antiquities* 11.6.2–4."
+        }
+      ],
+      "hermeneutics": "Herodotus tells how a usurper on the Persian throne was unmasked by one of the royal wives. She could not even speak to the other women, who were lodged apart, but when her turn came to sleep with him she felt for his ears, which had been cut off for a crime. Herodotus explains in passing that the wives of the Persians go in to their husbands each in her turn. Verses 12–14 describe the same rotation from inside the palace: a fixed turn, one night, a move to the second house of the women, and no return unless the king “delighted in her, and that she were called by name.” That rule is what Esther faces in 4:11.\n\nIn Herodotus two Persian governors quarrel while “sitting at the door of the king’s court,” a phrase for officials in attendance at the palace. Daniel likewise “sat in the gate of the king” after his promotion (Daniel 2:49). At Susa, French excavators uncovered the foundations of a great gatehouse east of Darius’s palace; inscriptions on its column bases have Xerxes say that Darius his father built it. When Mordecai “sat in the king’s gate” (vv. 19, 21), he held a post at court, close enough to overhear the doorkeepers who plotted against the king.\n\nHerodotus says that when the seven Persian nobles who overthrew the usurper made Darius king, they agreed that the king should marry only from their own families. He names Xerxes’ wife as Amestris, daughter of the noble Otanes, and mentions no Vashti or Esther. Against that background Esther’s crowning (v. 17) is improbable on its face: an orphan of the Jewish exiles, raised by a palace official, chosen over the daughters of the great houses. The text attaches one condition to her rise, that “Esther had not yet shewed her kindred nor her people” (v. 20).",
+      "breakdown": [
+        {
+          "range": "2:1-4",
+          "label": "The servants’ plan: gather virgins, crown one as queen"
+        },
+        {
+          "range": "2:5-7",
+          "label": "Mordecai the Benjamite and his orphaned cousin Hadassah, Esther"
+        },
+        {
+          "range": "2:8-11",
+          "label": "Esther wins Hegai’s favor and hides her people"
+        },
+        {
+          "range": "2:12-14",
+          "label": "A year of preparation, one night, the second house"
+        },
+        {
+          "range": "2:15-18",
+          "label": "Esther crowned queen in the seventh year; a feast"
+        },
+        {
+          "range": "2:19-20",
+          "label": "Mordecai at the gate; Esther still keeps her secret"
+        },
+        {
+          "range": "2:21-23",
+          "label": "A plot exposed through Mordecai and written in the chronicles"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence through two stories, Esther’s rise and Mordecai’s deed.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-4",
+            "text": "A plan to replace Vashti"
+          },
+          {
+            "label": "2",
+            "ref": "2:5-18",
+            "text": "Esther chosen and crowned"
+          },
+          {
+            "label": "3",
+            "ref": "2:19-23",
+            "text": "Mordecai saves the king"
+          }
+        ],
+        "notes": [
+          "**Telling and not telling:** *nagad* comes 4 times. Esther does not “shew” her people, because Mordecai charged her not to “shew” it (v. 10), and has still not “shewed” it (v. 20). The same verb saves the king when Mordecai “told” the plot to Esther (v. 22).",
+          "**Favor:** Esther “obtained” (*nasa’*) kindness or favor three times, from Hegai (v. 9), from all who saw her (v. 15), and from the king (v. 17). She wins it; she does not ask for it (v. 15).",
+          "**The two halves** meet in v. 22, where Esther passes on Mordecai’s word “in Mordecai’s name.”"
+        ]
+      },
+      "unit": {
+        "current": "queen",
+        "notes": [
+          "The subsection opened in 1:1 with an empty throne beside the king; it closes here with Esther crowned and Mordecai’s loyalty on record. The next words, “After these things” (3:1), start Haman’s rise in the same way 2:1 started the search for a queen.",
+          "**Back:** Mordecai’s line (v. 5) names Shimei and Kish, names from Saul’s family (1 Samuel 9:1; 2 Samuel 16:5), and Haman will be “the Agagite” (3:1), recalling Agag, the Amalekite king Saul spared (1 Samuel 15:8–9). **Forward:** the record of v. 23 is read to the sleepless king in 6:1–3."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 6",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Mordecai’s family was taken from Jerusalem with Jeconiah. At “Jerusalem” the footnote turns to the Book of Mormon’s side of the same years: Lehi’s prophecy that the city would be destroyed and many carried captive into Babylon, Jacob’s report that it had happened, and Helaman’s reminder that Mulek, son of Zedekiah, escaped (1 Nephi 10:3; 2 Nephi 6:8; Helaman 8:20–21). Mordecai in Susa and the Nephites and Mulekites in the Americas are branches of one scattering.",
+          "cite": "Esther 2:6 footnote b; 1 Nephi 10:3; 2 Nephi 6:8; Helaman 8:20–21"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 21",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “lay hand,” the footnote points to the Jaredite Akish, whose sworn band obtained the head of his father-in-law “as he sat upon his throne.” The two stories run in opposite directions. In Ether the conspiracy succeeds and opens a cycle of murder for the throne; here one man reports it and the plotters are hanged.",
+          "cite": "Esther 2:21 footnote b; Ether 9:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Additions to Esther (Addition A)",
+          "date": "2nd–1st century BC",
+          "text": "The Greek book tells of a plot before the feast of ch. 1. Mordecai rests in the court with two eunuchs, Gabatha and Tharra, overhears them, and informs the king, who has them executed, records the matter, and rewards Mordecai with a post at court. Haman, already in high honor, sets out to harm Mordecai because of the two eunuchs. In this version the Hebrew’s unrewarded service becomes a rewarded one, and Haman gains a motive.",
+          "cite": "Additions to Esther 12:1–6 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, *Antiquities*",
+          "date": "c. AD 93",
+          "text": "Josephus says the king still loved Vashti but the law would not let him take her back. He has Esther found in Babylon among four hundred virgins and dates the wedding to the twelfth month, Adar, of the seventh year, where Hebrew has the tenth. A Jewish servant of one of the eunuchs, Barnabazus, discovers the plot and tells Mordecai, and the king has Mordecai’s name written in the records.",
+          "cite": "Antiquities 11.6.2, 4 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "The sages debate her two names. Rabbi Meir says Esther was her name and Hadassah, “myrtle,” a title for the righteous; Rabbi Yehuda says Hadassah was her name and Esther comes from a verb meaning to conceal, since she hid her origins (v. 20). Rabbi Nehemiah says the nations named her after the star Istahar for her beauty. One sage holds she was sallow like a myrtle, but a thread of grace was drawn around her.",
+          "cite": "b. Megillah 13a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rava reads the wording of v. 6 as voluntary exile: Mordecai left Jerusalem knowing the captives would need him. On v. 7 a baraita in Rabbi Meir’s name reads *bat*, “daughter,” as *bayit*, “house”, so that Mordecai took Esther as his wife, comparing Nathan’s parable of the ewe lamb that was “unto him as a daughter” (2 Samuel 12:3).",
+          "cite": "b. Megillah 13a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "How did Esther keep the law in the palace? Rava says the seven maids of v. 9 served her one per day, so she could count the week and know the Sabbath. On what Hegai gave her, Rav says kosher food, Shmuel says pork, given as a kindness she could not use, and Rabbi Yohanan says vegetables, as Daniel and his friends ate (Daniel 1:16).",
+          "cite": "b. Megillah 13a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rabbi Yohanan says Bigthan and Teresh were Tarsians who plotted in their own language, unaware that Mordecai sat on the Sanhedrin and knew seventy languages. Elsewhere the same tractate takes v. 22 as a rule of conduct: whoever reports a saying in the name of the one who said it brings redemption to the world, since Esther spoke “in Mordecai’s name” and the deliverance began there.",
+          "cite": "b. Megillah 13b; 15a"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "c. 8th century",
+          "text": "Here Mordecai sits in the gate to see that Esther and her maids eat no forbidden food, and he understands the eunuchs because he knows seventy languages, a detail the Talmud shares. They plan to poison the water the king will call for after his afternoon sleep. When the king insists that the water be poured out before him and the poison is found, both are hanged on one tree.",
+          "cite": "Pirkei de-Rabbi Eliezer 50 (Friedlander, 1916)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "On v. 10 Rashi gives Mordecai’s reason for secrecy: let them think she came from a lowly family and send her away, for if they knew she was of King Saul’s house they would keep her. He notes that the Targum gives a different reason, fear for her safety and her people’s.",
+          "cite": "Rashi on Esther 2:10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen, *Letter to Africanus*",
+          "date": "c. AD 240",
+          "text": "Defending the story of Susanna, Origen argues that captive Jews could rise high in foreign courts, and he lists examples. Mordecai, he says, frequented the king’s court with such boldness that “he was inscribed among the benefactors of Artaxerxes.” Origen read the record of v. 23 as an honor the Persian court gave.",
+          "cite": "Letter to Africanus 13 (ANF 4)"
+        }
+      ]
+    },
+    "3": {
+      "overview": "The king promotes Haman the Agagite above all his princes and orders everyone at the king’s gate to bow to him. Mordecai will not, and tells the servants he is a Jew. Haman, enraged, resolves to destroy not just Mordecai but all the Jews in the empire. A lot (*pur*) cast before him falls on Adar, eleven months away. Haman tells the king of a scattered people whose laws differ from all others, offers ten thousand talents of silver, and receives the king’s signet ring. Letters sealed with it go out in every language: kill all Jews, young and old, on one day, and plunder them.\n\nThe chapter closes on a contrast. The king and Haman “sat down to drink,” while “the city Shushan was perplexed.” The decree will have to be answered with the same tools that made it: letters, the ring, and the king’s name.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The lot is cast in Nisan of the king’s twelfth year (v. 7), spring 474 BC. The letters are written on the 13th of Nisan (v. 12) for the 13th of Adar, about March 473 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. *Pur* (v. 7) is a foreign word, explained for Hebrew readers as “the lot”; the feast of Purim takes its name from it (9:26)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Susa: the king’s gate, the king’s presence, and the scribes’ office from which posts carry the letters to every province."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Greek Esther gives the full text of the king’s letter after v. 13 (Addition B); Josephus, *Antiquities* 11.6.5–6."
+        }
+      ],
+      "hermeneutics": "Persians showed rank with the body. Herodotus says that equals meeting in the road kissed on the mouth, a man slightly lower kissed the other’s cheek, and a man of much lower rank fell down before the other and did obeisance. Bowing to the king’s new chief minister was court etiquette, and here the king had ordered it (v. 2). So the servants frame Mordecai’s refusal as disobedience to “the king’s commandment” (v. 3), and the only explanation the Hebrew gives for it is that “he was a Jew” (v. 4).\n\nGreeks found the gesture servile, and they told stories of refusing it. Herodotus describes two Spartan envoys brought before Xerxes at Susa. When the guards ordered them to fall down before the king and tried to force them, they said they would not, even if pushed down head first, because it was not their custom to do obeisance to a man. A reader who knew such stories would see Mordecai standing upright among the kneeling servants as a deliberate act in a court where everyone else knelt. Whether the reason was religious the Hebrew does not say; later Jewish readers supplied one (see Traditions).\n\nHerodotus reckons the whole yearly tribute of Darius’s empire at 14,560 talents of silver. Haman’s ten thousand talents (v. 9) comes to about two-thirds of that, more than any minister could plausibly pay from his own purse. The decree itself suggests where such a sum might come from: it licenses the killers to “take the spoil of them for a prey” (v. 13). The king’s answer, “The silver is given to thee” (v. 11), leaves unclear whether he refuses the money or takes it.",
+      "breakdown": [
+        {
+          "range": "3:1-4",
+          "label": "Haman promoted; Mordecai alone will not bow"
+        },
+        {
+          "range": "3:5-6",
+          "label": "Haman’s wrath turns on all Mordecai’s people"
+        },
+        {
+          "range": "3:7",
+          "label": "The lot cast before Haman falls on Adar"
+        },
+        {
+          "range": "3:8-11",
+          "label": "Haman’s charge and offer; the king hands over his ring"
+        },
+        {
+          "range": "3:12-14",
+          "label": "Letters in every language: kill all Jews on one day"
+        },
+        {
+          "range": "3:15",
+          "label": "The king and Haman drink; Susa is perplexed"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from one man’s refusal to a decree against a whole people.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-6",
+            "text": "The refusal and Haman’s rage"
+          },
+          {
+            "label": "2",
+            "ref": "3:7-11",
+            "text": "The lot, the charge, the ring"
+          },
+          {
+            "label": "3",
+            "ref": "3:12-15",
+            "text": "The decree goes out"
+          }
+        ],
+        "notes": [
+          "**Bowing:** the pair “bowed, and reverenced” (*kara’* and *hishtachavah*) comes 3 times, twice for the servants and once for what Mordecai will not do (vv. 2, 2, 5).",
+          "**Widening circle:** Haman scorns to touch “Mordecai alone” and seeks to destroy “all the Jews… even the people of Mordecai” (v. 6). Verse 13 stacks three verbs, “to destroy, to kill, and to cause to perish,” and lists young and old, children and women.",
+          "**Dates:** the decree is written on the 13th of the first month for the 13th of the twelfth. The book will reverse it on the same calendar (8:9, 12; 9:1)."
+        ]
+      },
+      "unit": {
+        "current": "plot",
+        "notes": [
+          "“After these things” (v. 1) opens a new subsection, as it opened the search for a queen at 2:1. The danger is set up here and runs through Esther’s resolve (ch. 4) to her first banquet and the gallows (ch. 5).",
+          "**Back:** the king takes off his ring and gives it to Haman (v. 10), as Pharaoh took off his ring and put it on Joseph’s hand (Genesis 41:42). **Forward:** the ring passes to Mordecai (8:2) and letters go out again in every language to undo this decree (8:9–14)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 2",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “bowed,” the footnote points to Ammon, who bowed himself before King Limhi and then rose to speak “with boldness.” Bowing there is plain courtesy toward a king, and an Israelite does it freely. The cross-reference shows that the gesture itself was nothing forbidden, which makes Mordecai’s refusal before Haman stand out more sharply.",
+          "cite": "Esther 3:2 footnote a; Mosiah 7:12"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 13",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “kill,” the footnote cites a revelation given while Joseph Smith was a prisoner in Liberty Jail in 1839: woe to all who “discomfort my people, and drive, and murder, and testify against them.” The footnote links Haman’s decree to the Lord’s judgment on persecutors of his people in a later age.",
+          "cite": "Esther 3:13 footnote b; D&C 121:23"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. AD 500–600",
+          "text": "Rabbi Levi gives Mordecai’s answer to the servants: Moses cursed the man who makes an idol (Deuteronomy 27:15), and Haman was making himself one. When Haman retorted that Mordecai’s ancestors had bowed to his, since Jacob’s household bowed before Esau (Genesis 33:6–7), Mordecai replied that Benjamin, his ancestor, was not yet born. Rashi gives the same reason, adding a second view that Haman wore idols on his robes.",
+          "cite": "Esther Rabbah 7:8; Rashi on Esther 3:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "c. 8th century",
+          "text": "Haman had an idol embroidered on his garment over his heart, so that whoever bowed to Haman bowed to the idol as well. Rabbi Jose says Haman was an astrologer who wrote on slips and cast lots by the constellations to tell one day and month from another, which is how this midrash reads “from day to day, and from month to month” (v. 7).",
+          "cite": "Pirkei de-Rabbi Eliezer 50 (Friedlander, 1916)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "When the lot fell on Adar, Haman rejoiced, because Moses died in that month. He did not know, says a baraita, that Moses died on the seventh of Adar and was also born on the seventh of Adar, so the month is one of joy for Israel as well as grief.",
+          "cite": "b. Megillah 13b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rava says no one could slander like Haman, and reads each word of v. 8 as an answer to an objection the king might raise. If the king feared their God, Haman said they had fallen asleep to the commandments; if he feared a desolate gap in his realm, they were scattered; their laws are diverse because they will not eat or marry with others. They waste the year, he added, always saying it is Sabbath today or Passover today.",
+          "cite": "b. Megillah 13b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "A parable explains why the king took no money: one man had a mound in his field and another a ditch, and when the ditch owner offered to buy the mound, its owner gave it gladly for nothing. So Ahasuerus wanted the Jews destroyed as much as Haman did. Rabbi Abba bar Kahana adds that the king’s removing his ring did more than forty-eight prophets and seven prophetesses, since it brought Israel to repentance.",
+          "cite": "b. Megillah 14a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Sheni",
+          "date": "c. 7th–8th century",
+          "text": "This Aramaic retelling expands Haman’s charge in v. 8 into a long speech walking through the Jewish year: the Shema and prayers each day, the Sabbath, Passover, the new year, the day of atonement, booths on their roofs. At every feast, he claims, they “curse the king, imprecate the governors.” The speech turns Israel’s calendar into evidence against it.",
+          "cite": "Targum Sheni on Esther 3:8 (Cassel, 1888)"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Additions to Esther (Addition B)",
+          "date": "2nd–1st century BC",
+          "text": "The Greek gives the decree itself. The king writes that he has always ruled “with equity and mildness,” then reports Haman’s charge of a malicious people with laws contrary to all nations, and orders them destroyed with their wives and children, without mercy. The letter sets the day on the fourteenth of Adar, one day later than the Hebrew’s thirteenth.",
+          "cite": "Additions to Esther 13:1–7 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, *Antiquities*",
+          "date": "c. AD 93",
+          "text": "Josephus gives Haman’s inner reasoning: the free Persians bowed to him, yet this man, “no better than a slave,” would not. In his version Haman offers forty thousand talents, not ten thousand, to make up the tribute the king would lose from the Jews, and the king lets him keep the money.",
+          "cite": "Antiquities 11.6.5–6 (Whiston)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Aphrahat, *Demonstrations*",
+          "date": "c. AD 345",
+          "text": "A Syriac bishop writing under Persian persecution, Aphrahat lists the righteous who were persecuted as Jesus was. “Mordecai also was persecuted as Jesus was persecuted,” he writes: Mordecai by the wicked Haman, Jesus by his own people. Each delivered his people by prayer, Mordecai from Haman and Jesus from Satan.",
+          "cite": "Demonstration 21.20 (NPNF 2.13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen, *Letter to Africanus*",
+          "date": "c. AD 240",
+          "text": "Listing places where the church’s Greek Bible is longer than the Hebrew, Origen names the prayers of Mordecai and Esther and the two letters, the one against the Jewish nation and the one Mordecai wrote in the king’s name. He did not conclude that the church should drop them, and went on to defend its Greek text.",
+          "cite": "Letter to Africanus 3–4 (ANF 4)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Mordecai tears his clothes, puts on sackcloth and ashes, and cries through the city up to the king’s gate, while Jews in every province fast and mourn. Esther sends the chamberlain Hatach to learn why. Mordecai gives him a copy of the decree and charges Esther to plead with the king. She answers that anyone who enters the inner court uncalled dies unless the king holds out the golden sceptre, and she has not been called for thirty days. Mordecai replies that she will not escape in the palace, that deliverance will come “from another place” if she keeps silent, and that she may have come to the kingdom “for such a time as this.” Esther calls a three-day fast and resolves to go in: “if I perish, I perish.”\n\nThe last verse turns the chapter. Mordecai, who has given Esther orders since 2:10, now does “according to all that Esther had commanded him.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Days after the letters of the 13th of Nisan (3:12) in the king’s twelfth year, spring 474 BC. Counted from then, the three-day fast would fall over Passover (14–15 Nisan)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. The “copy of the writing” (v. 8) renders *patshegen*, a Persian loanword for an official copy."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Susa: the street before the king’s gate (v. 6), which no one in sackcloth might pass (v. 2), and the queen’s quarters inside."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Greek Esther adds the prayers of Mordecai and of Esther after v. 17 (Addition C); Josephus, *Antiquities* 11.6.7–8."
+        }
+      ],
+      "hermeneutics": "Persian kings were hard to reach, and Greek writers said so. Herodotus credits the Median king Deioces with first ordaining that no one should come into the king’s presence and that all business go through messengers. He tells how the seven nobles who put Darius on the throne kept a special right to enter unannounced, unless the king was with a woman. When one of them, Intaphrenes, was turned away at the door, he cut off the ears and noses of the gatekeeper and the messenger, and Darius, suspecting a plot, had him and nearly all his family put to death. Esther’s answer in v. 11 describes this world. Even the queen has no standing right of entry, she has not been summoned for thirty days, and the one law for an uncalled visitor is death unless the sceptre is held out.\n\nEunuchs ran the channels. Herodotus explains that among the Persians eunuchs were valued above other men in every matter of trust, and he tells of Hermotimus, who stood first among Xerxes’ eunuchs and was given charge of the king’s sons. Esther and Mordecai never meet in ch. 4. Her maids and chamberlains bring the news (v. 4), Hatach, a royal chamberlain assigned to her, carries her questions (vv. 5–6), and Mordecai’s answers travel back through him or others (vv. 9, 12). Even the decree reaches her as a written copy (v. 8). The most consequential conversation in the book is conducted through palace servants, and its risk lies in the same palace rules that kept the queen from simply walking out to her cousin.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "Mordecai and the Jews mourn in sackcloth and fasting"
+        },
+        {
+          "range": "4:4-9",
+          "label": "Esther sends Hatach; Mordecai sends the decree and a charge"
+        },
+        {
+          "range": "4:10-12",
+          "label": "Esther: whoever goes in uncalled must die"
+        },
+        {
+          "range": "4:13-14",
+          "label": "Mordecai: “for such a time as this”"
+        },
+        {
+          "range": "4:15-17",
+          "label": "Esther calls a three-day fast and resolves to go in"
+        }
+      ],
+      "structure": {
+        "type": "alternating",
+        "summary": "Alternating (A B A B A B): messages pass back and forth between Esther and Mordecai, and in the last exchange the one who gives orders changes.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "4:4-5",
+            "text": "Esther sends clothing, then Hatach"
+          },
+          {
+            "label": "B",
+            "ref": "4:6-9",
+            "text": "Mordecai sends the decree and charges her"
+          },
+          {
+            "label": "A′",
+            "ref": "4:10-11",
+            "text": "Esther: the law of death"
+          },
+          {
+            "label": "B′",
+            "ref": "4:12-14",
+            "text": "Mordecai: who knoweth?"
+          },
+          {
+            "label": "A″",
+            "ref": "4:15-16",
+            "text": "Esther: fast for me; if I perish, I perish"
+          },
+          {
+            "label": "B″",
+            "ref": "4:17",
+            "text": "Mordecai does as Esther commanded"
+          }
+        ],
+        "notes": [
+          "**Commanding:** *tsavah* comes 4 times. Esther gives Hatach a charge (vv. 5, 10), Mordecai charges Esther (v. 8), and at the end Mordecai does all that Esther “had commanded him” (v. 17).",
+          "**Perish:** *’abad* comes 4 times (vv. 7, 14, 16 twice). It is the decree’s verb, “to cause to perish” (3:13), and Esther takes it on herself: “if I perish, I perish.”",
+          "**Time:** *’et* comes twice in v. 14, “at this time” and “for such a time as this.”"
+        ]
+      },
+      "unit": {
+        "current": "plot",
+        "notes": [
+          "Chapter 4 is the hinge of the subsection. Chapter 3 issues the decree; ch. 5 begins Esther’s answer “on the third day” (5:1), counted from the fast she calls here. Mordecai’s mourning at the gate (vv. 1–2) is set against Haman drinking with the king (3:15).",
+          "**Back:** the Church’s footnote at “time” (v. 14) points to Joseph, who told his brothers that God sent him before them “to preserve you a posterity” (Genesis 45:7), another Israelite raised in a foreign court so that his people might live. **Forward:** the law of Purim remembers “the matters of the fastings and their cry” (9:31)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Esther, book of”",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The Church’s Bible Dictionary singles out vv. 13–16 as the place where the book shows “a providential destiny,” and notes its fasting for deliverance. It finds the book’s religious value in its illustration of God’s overruling providence in history and in Esther’s courage, loyalty and patriotism. Mordecai’s “who knoweth” is read as the book’s clearest pointer to a purpose behind events.",
+          "cite": "Bible Dictionary, “Esther, book of”"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnote to v. 16",
+          "date": "LDS edition, 1979 (current)",
+          "text": "At “fast,” the footnote sends readers to the Topical Guide entry Fast, Fasting, which lists Esther’s call beside Book of Mormon fasts. There the priests fast and pray two days and nights for the stricken Alma until he stands and speaks (Mosiah 27:22–23), and the church is told to “join in fasting and mighty prayer” for others (Alma 6:6). Like Esther’s, these are fasts held by a community on behalf of someone else.",
+          "cite": "Esther 4:16 footnote a; TG Fast, Fasting; Mosiah 27:22–23; Alma 6:6"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Additions to Esther (Addition C)",
+          "date": "2nd–1st century BC",
+          "text": "After v. 17 the Greek gives Mordecai’s prayer. He tells God that he refused to bow to Haman not from pride or a wish for glory, for he would gladly have kissed the soles of Haman’s feet to save Israel, but so that he “might not prefer the glory of man above the glory of God.” The Greek supplies the religious motive the Hebrew of 3:2–4 never states.",
+          "cite": "Additions to Esther 13:8–18 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Additions to Esther (Addition C)",
+          "date": "2nd–1st century BC",
+          "text": "Esther lays aside her royal clothes, covers her head with ashes and dung, and prays to “the Lord God of Israel” as a woman with no helper but him. She confesses that Israel sinned by worshipping other gods, and asks for eloquent speech “before the lion.” She protests that she abhors the crown she must wear in public, has not eaten at Haman’s table, and has had no joy since she was brought to the palace.",
+          "cite": "Additions to Esther 14:1–19 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, *Antiquities*",
+          "date": "c. AD 93",
+          "text": "In Josephus, Mordecai’s warning names the source of help the Hebrew leaves unnamed: if Esther neglects this opportunity, “there would certainly arise help to them from God some other way.” He also has Mordecai pray with the fasting people that he refused Haman the honor he used to pay to God alone, and Esther cast herself on the ground for three days.",
+          "cite": "Antiquities 11.6.7–8 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "What did Mordecai cry in the city (v. 1)? Rav says: Haman has risen above Ahasuerus. Shmuel says, speaking by euphemism: the upper King has been overcome by the lower king. The same page records Rav’s view that Hatach was Daniel, called by a name meaning “cut down” because he had been demoted from high office.",
+          "cite": "b. Megillah 15a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rabbi Abba reads “not according to the law” (v. 16) as not according to her custom: until now Esther went to the king under compulsion, but now she would go willingly. Her “if I perish” then means she would be lost to Mordecai as she was lost to her father’s house. On v. 17 Rav reads the verb for “went his way” as a play on transgression, because Mordecai fasted through the first day of Passover.",
+          "cite": "b. Megillah 15a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Sheni",
+          "date": "c. 7th–8th century",
+          "text": "The Aramaic retelling turns Mordecai’s cry of v. 1 into a public fast day. The ark is carried out to the gates of Susa, the Torah scroll is covered with sackcloth and ashes, and the people read that in tribulation Israel should turn to the LORD, who is merciful (Deuteronomy 4:30–31). Mordecai then preaches on Nineveh, whose king put on sackcloth and whose fast turned God from the evil he had threatened (Jonah 3:5–10).",
+          "cite": "Targum Sheni on Esther 4:1 (Cassel, 1888)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Sheni",
+          "date": "c. 7th–8th century",
+          "text": "The Aramaic paraphrase fills in who will act in v. 14: the Holy One, “the Redeemer of the Jews at all times,” will raise up deliverance from another place. It then gives Mordecai’s question a sharper edge, asking whether Esther came to the throne because the sins of her father’s house were being called to account. In v. 16 Esther adds that if she perishes in this world for her people, she will have a portion in the world to come.",
+          "cite": "Targum Sheni on Esther 4:14, 16 (Cassel, 1888)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads Mordecai’s question as a warning about time. It was then Nisan, and the massacre was set for Adar of the following year. Who knows, Mordecai asks, whether the king will still want her when that day comes?",
+          "cite": "Rashi on Esther 4:14"
+        },
+        {
+          "group": "early-christian",
+          "source": "1 Clement",
+          "date": "c. AD 96",
+          "text": "Urging the Corinthian church to self-sacrifice, Clement of Rome sets Esther beside Judith. Esther, “being perfect in faith,” put herself in no less danger to save the twelve tribes from destruction. She entreated God with fasting and humiliation, and he, seeing the humility of her spirit, delivered the people for whom she had risked herself.",
+          "cite": "1 Clement 55 (ANF 1)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "On the third day Esther puts on her royal clothing and stands in the inner court facing the throne. The king holds out the golden sceptre, she touches its tip, and he offers her anything “to the half of the kingdom.” She asks only that the king and Haman come to a banquet she has prepared. There, over wine, he asks again, and she invites them to a second banquet the next day. Haman leaves glad until he sees Mordecai at the gate, who neither rises nor moves for him. At home he boasts of his riches, his many sons and the queen’s invitation, but says all of it avails him nothing while Mordecai sits at the gate. His wife Zeresh advises a gallows fifty cubits high, and he has it built.\n\nEsther delays her request twice, and the delay leaves a night between the two banquets in which everything will change (6:1).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The third day of the fast Esther called (v. 1; 4:16), spring 474 BC; the second banquet is set for the next day (v. 8)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Susa: the inner court facing the throne room (v. 1), Esther’s banquet, the king’s gate, and Haman’s house."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Greek Esther replaces vv. 1–2 with a longer audience scene in which Esther faints (Addition D); Josephus, *Antiquities* 11.6.9–10."
+        }
+      ],
+      "hermeneutics": "Two large audience reliefs, first set in the stairways of the Apadana at Persepolis and later moved to the Treasury, where excavators found them, show the Persian court as its kings wished it seen. The king sits enthroned, the only seated figure, holding a long staff, with the crown prince standing behind him. Before him an official bends forward with his hand raised to his mouth in the gesture of greeting. The king is usually taken to be Darius, though some argue for Xerxes. Verses 1–2 stage the same scene with one change. The figure facing the throne has not been summoned, and whether the king holds out the sceptre to her decides whether she lives (4:11).\n\nHerodotus says that after courage in battle the Persians counted it the chief mark of a man to show many sons, and that the king sent gifts every year to the man who had the most, since they held numbers to be strength. When Haman lists his glories in v. 11, “the multitude of his children” stands between his riches and his promotion, the measures of worth his own society used. A man with many sons was a man the king himself rewarded. The ten sons named in 9:7–10 are the sons he boasts of here, and the same chapter that names them records their deaths.",
+      "breakdown": [
+        {
+          "range": "5:1-2",
+          "label": "On the third day Esther stands; the sceptre is held out"
+        },
+        {
+          "range": "5:3-5",
+          "label": "Offered half the kingdom, she asks for a banquet"
+        },
+        {
+          "range": "5:6-8",
+          "label": "At the wine, she asks for a second banquet"
+        },
+        {
+          "range": "5:9-10",
+          "label": "Haman’s joy spoiled by Mordecai at the gate"
+        },
+        {
+          "range": "5:11-13",
+          "label": "Haman boasts at home: all this avails nothing"
+        },
+        {
+          "range": "5:14",
+          "label": "Zeresh’s counsel: a gallows fifty cubits high"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence through two scenes, Esther’s banquet and Haman’s house.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1-8",
+            "text": "In the palace: audience and first banquet"
+          },
+          {
+            "label": "2",
+            "ref": "5:9-14",
+            "text": "At Haman’s house: boast and gallows"
+          }
+        ],
+        "notes": [
+          "**Banquet:** *mishteh* comes 6 times (vv. 4, 5, 6, 8, 12, 14). Haman’s boast and his wife’s plan both end at the queen’s table: he is invited “to morrow” (v. 12) and will go in “merrily” once the gallows is ready (v. 14).",
+          "**Petition and request:** the king’s offer repeats with *bakkashah*, “request” (vv. 3, 6), and *she’elah*, “petition” (v. 6). Esther answers with both words (vv. 7–8) and still names nothing.",
+          "**The gate** frames Haman’s mood: he sees Mordecai there unmoved (v. 9), and his whole fortune avails nothing while Mordecai sits there (v. 13)."
+        ]
+      },
+      "unit": {
+        "current": "plot",
+        "notes": [
+          "The subsection that began with Haman’s promotion (3:1) ends with Haman at the height of his confidence and a gallows standing ready. The danger set up in ch. 3 has not yet been reversed; Esther has only gained time.",
+          "**Back:** the sceptre answers Esther’s fear in 4:11, and Haman’s wrath when Mordecai does not rise (v. 9) repeats his wrath when Mordecai would not bow (3:5). **Forward:** that night the king cannot sleep (6:1), and the gallows built for Mordecai becomes Haman’s own (7:9–10)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "jewish",
+          "source": "Greek Additions to Esther (Addition D)",
+          "date": "2nd–1st century BC",
+          "text": "The Greek turns vv. 1–2 into a drama. Esther, radiant but afraid, comes before a king blazing in gold and jewels who looks on her “very fiercely,” and she faints on her maid. “Then God changed the spirit of the king into mildness”: he leaps from the throne, holds her, and lays the golden sceptre on her neck. Where the Hebrew says only that she obtained favor, the Greek names God as the one who turned the king.",
+          "cite": "Additions to Esther 15:1–16 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, *Antiquities*",
+          "date": "c. AD 93",
+          "text": "Josephus tells the fainting scene and adds his own judgment that the king changed his mind “by the will of God.” The king assures her the law was made for subjects, not for a queen, and offers half his kingdom. When Haman builds the gallows, Josephus writes that God laughed his hopes to scorn, and that night took away the king’s sleep.",
+          "cite": "Antiquities 11.6.9–10 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. AD 500–600",
+          "text": "The midrash reads “on the third day” (v. 1) as a pattern: Israel is never left in distress more than three days. It points to Abraham, who saw the place of sacrifice on the third day (Genesis 22:4), to Joseph’s brothers held three days (Genesis 42:17), to Jonah three days in the fish, and to Hosea’s promise of being raised up on the third day (Hosea 6:2).",
+          "cite": "Esther Rabbah 9:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rabbi Levi says that when Esther reached the chamber of idols in the inner court, the divine presence left her, and she cried, “My God, my God, why hast thou forsaken me?” (Psalm 22:1). She wondered whether it was because she had called Haman a dog in her prayer (Psalm 22:20), and at once called him a lion instead (22:21).",
+          "cite": "b. Megillah 15b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Rabbi Yohanan says three angels came to Esther in the court: one raised her head, one drew a thread of grace around her, and one stretched out the sceptre. The sages argue over how far, from two cubits to twelve, sixty or even two hundred. A second comment limits the king’s offer: half the kingdom, but nothing that would divide it, meaning the rebuilding of the temple.",
+          "cite": "b. Megillah 15b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "Why did Esther invite Haman? A baraita lists a dozen answers: to set a snare at his own table, to keep him near and watched, to hide that she was a Jew, to keep Israel from relying on a sister in the palace instead of praying, to make the king jealous, and to raise Haman up before his fall (Proverbs 16:18). When Rabba bar Avuh asked Elijah which reason was right, Elijah answered: all of them.",
+          "cite": "b. Megillah 15b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah",
+          "date": "c. AD 500",
+          "text": "On “the multitude of his children” (v. 11), Rav says Haman had thirty sons: ten died young, ten were hanged (9:14), and ten begged at others’ doors. Others count seventy or two hundred and eight. The same page says Haman’s treasures were engraved on his heart, so that seeing Mordecai made them all worthless to him (v. 13).",
+          "cite": "b. Megillah 15a–b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Sheni",
+          "date": "c. 7th–8th century",
+          "text": "The Aramaic paraphrase gives Zeresh’s reasoning for the gallows. Haman cannot burn Mordecai, since Abraham was saved from fire, nor use the sword, since Isaac was spared from it, nor drown him, since Moses and Israel came safe through water, nor throw him to lions, since Daniel survived them. No one hanged on a gallows, she says, has yet been delivered.",
+          "cite": "Targum Sheni on Esther 5:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. AD 500–600",
+          "text": "Here Zeresh gives a longer list than the Targum’s of escapes no Jew can be denied, adding the furnace of Daniel’s friends, Joseph’s prison and Samson’s blindness, before settling on hanging. Then every tree of creation offers its wood for Haman, each citing a verse that likens Israel to it, until the thorn says a thorn should hang on a thorn. Haman measures himself on the beam to show his servants how Mordecai will hang, and a voice from heaven answers that it fits him.",
+          "cite": "Esther Rabbah 9:2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospel of Mark",
+          "date": "c. AD 70",
+          "text": "At Herod Antipas’s birthday feast, after Herodias’s daughter dances, the king swears to give her whatever she asks, “unto the half of my kingdom.” The Church’s footnote to v. 3 points to this verse. Both scenes put a king’s open-ended oath to a woman at a banquet, and in both the request she finally makes ends in a death.",
+          "cite": "Mark 6:21–23; Esther 5:3 footnote a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, *On Grace and Free Will*",
+          "date": "c. AD 426",
+          "text": "Arguing that God works even in the hearts of kings, Augustine quotes the Greek scene from his Latin Bible: the king looked on Esther like a bull in his anger, “but God turned the king, and transformed his indignation into gentleness.” He sets it beside Proverbs 21:1, the king’s heart in the hand of the LORD, as proof that God moves human wills without removing them.",
+          "cite": "On Grace and Free Will 21.42 (NPNF 1.5)"
+        }
+      ]
+    },
+    "6": {
+      "overview": "Ahasuerus cannot sleep, so he has the royal chronicles read to him and learns that Mordecai once exposed a plot against him and was never rewarded. Haman is already waiting in the outer court, come early to ask for Mordecai’s death. The king asks him what should be done for the man he delights to honour. Sure that he is that man, Haman describes the king’s own robe, his horse, a royal crown, and a noble to lead the man through the city. The king tells him to do it all for Mordecai the Jew. Haman leads the horse and cries the proclamation, then hurries home with his head covered, where his wife and wise men tell him he will surely fall.\n\nWatch the timing. A sleepless night, a page that happens to be read, and a visitor who happens to be early all meet in one hour, and the text names no cause. Haman’s own words become Mordecai’s reward.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "If Ahasuerus is Xerxes I, about 474 BC: the king’s twelfth year (3:7), a few days after Haman’s decree of the thirteenth of Nisan (3:12) and the night after Esther’s first banquet (5:8)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Shushan (Susa): the king’s chamber, the outer court of the palace, the city street, the king’s gate, and Haman’s house."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The Greek Esther, chapter 6, and Josephus, *Antiquities* 11.6.10, retell the chapter with small additions."
+        }
+      ],
+      "hermeneutics": "To wear the king’s own clothes was a privilege a Persian king guarded closely. Plutarch tells how Artaxerxes II tore his coat while hunting, and a courtier named Teribazus asked to have it. The king gave it to him but forbade him to wear it. Teribazus put it on anyway, and the court was indignant, “for it was a forbidden thing” (*Artaxerxes* 5). Haman asks for much more than a gift. He wants the apparel “which the king useth to wear,” the horse the king rides, and a royal crown (v. 8), a day of being treated as the king in front of the whole city. That is the day he has to hand to Mordecai, leading the horse himself.\n\nThe horse mattered as much as the robe. When Xerxes marched out of Sardis in 480 BC, Herodotus says, ten sacred horses called Nesaian went before him in the finest trappings, bred on a great plain in Media that produced the largest horses known. Behind them came the sacred chariot of Zeus, drawn by eight white horses, whose seat no human being mounted, and then Xerxes himself in a chariot drawn by Nesaian horses (7.40). In that court the king’s horses were part of the king’s display, and the beast “that the king rideth upon” (v. 8) belonged to the same world as his robe and crown. To set another man on it and lead him through the city was to show him to the people as the king’s own.",
+      "breakdown": [
+        {
+          "range": "6:1-3",
+          "label": "The sleepless king hears the record: nothing done for Mordecai"
+        },
+        {
+          "range": "6:4-5",
+          "label": "Haman arrives early to ask for Mordecai’s hanging"
+        },
+        {
+          "range": "6:6-9",
+          "label": "Haman, thinking of himself, designs the honour"
+        },
+        {
+          "range": "6:10-11",
+          "label": "Haman robes Mordecai and leads him through the city"
+        },
+        {
+          "range": "6:12-13",
+          "label": "Haman goes home mourning; Zeresh foretells his fall"
+        },
+        {
+          "range": "6:14",
+          "label": "The chamberlains hurry Haman to Esther’s banquet"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: Haman’s proposal (vv. 8–9) is carried out point by point on Mordecai (vv. 10–11). Not a chiasm.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "6:8",
+              "text": "The royal apparel the king wears"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "6:11",
+              "text": "Haman takes the apparel"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "6:8",
+              "text": "The horse the king rides"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "6:11",
+              "text": "and the horse"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "6:9",
+              "text": "A noble prince arrays the man"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "6:11",
+              "text": "Haman arrays Mordecai"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "6:9",
+              "text": "On horseback through the street of the city"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "6:11",
+              "text": "On horseback through the street of the city"
+            }
+          },
+          {
+            "left": {
+              "label": "E",
+              "ref": "6:9",
+              "text": "Proclaim: “Thus shall it be done…”"
+            },
+            "right": {
+              "label": "E′",
+              "ref": "6:11",
+              "text": "Haman proclaims it himself"
+            }
+          }
+        ],
+        "notes": [
+          "**The missing crown:** the crown royal appears only in v. 8. Haman’s own summary (v. 9), the king’s order (v. 10) and the parade (v. 11) mention just the apparel and the horse.",
+          "**Delight:** the verb *chafets* comes 6 times in vv. 6–11, five times in the phrase “the man whom the king delighteth to honour” and once in Haman’s private thought (v. 6). The phrase he coins for himself is the one he must shout for Mordecai.",
+          "**Fall:** in v. 13 Zeresh and the wise men use *naphal* three times (“begun to fall… shalt surely fall”). The next time the verb appears, Haman has “fallen upon the bed” (7:8)."
+        ]
+      },
+      "unit": {
+        "current": "reversal",
+        "notes": [
+          "The chapter opens the third subsection (6:1–8:17). Haman ended ch. 5 putting up a gallows for Mordecai (5:14); from this night on, his plans run backward, and the subsection ends with Mordecai in royal dress and the Jews rejoicing (8:15–17). Readers who lay out the whole book as a concentric pattern, Yehuda Radday among them, put this sleepless night at its center.",
+          "**Back:** The reward pays for the plot Mordecai reported, written “in the book of the chronicles before the king” (2:21–23). **Further back:** The robe, the horse and the cry before him echo Joseph, whom Pharaoh clothed and set in his second chariot while men cried “Bow the knee” (Genesis 41:42–43)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "jewish",
+          "source": "Greek Esther",
+          "date": "2nd–1st century BC",
+          "text": "The Greek version supplies the cause the Hebrew leaves unstated: “the Lord removed sleep from the king that night.” In v. 13 Haman’s friends give a reason for their warning, adding that the living God is with Mordecai. Small changes like these run through the Greek even outside its six long additions, and here they put God’s name at the very hinge of the story.",
+          "cite": "Greek Esther 6:1, 13 (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus’ king, unwilling to waste his waking hours, has the scribe read the chronicles of former kings and his own acts. The scribe reads of one man rewarded with a country and another with a present before he reaches Bigthan and Teresh, and passes on without mentioning a reward until the king stops him to ask. Haman’s proposal adds a gold chain for the neck. When Haman arrives with the robe, Mordecai thinks he is being mocked and cries, “O thou wretch, the vilest of all mankind.”",
+          "cite": "Antiquities 11.6.10 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 15b",
+          "date": "c. AD 500",
+          "text": "The rabbis read “the king” of v. 1 three ways. Rabbi Tanhum says it was the King of the universe whose sleep was disturbed, the Sages say the angels above and Israel below could not sleep, and Rava insists it was simply Ahasuerus. Rava’s king lies awake suspecting that Esther and Haman are plotting against him, then wonders whether no one warns him because he has failed to reward someone, so he calls for the records.",
+          "cite": "b. Megillah 15b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 16a",
+          "date": "c. AD 500",
+          "text": "The Talmud fills the gap between vv. 10 and 11. Haman finds Mordecai teaching the law of the handful of flour taken from a meal offering and remarks that their handful has outweighed his ten thousand pieces of silver (3:9). Esther has closed the bathhouses and barbershops, so Haman must bathe and trim Mordecai himself before the parade. Rava adds that the servants answered so quickly in v. 3 because they hated Haman, not because they loved Mordecai.",
+          "cite": "b. Megillah 16a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 7a",
+          "date": "c. AD 500",
+          "text": "Rabbi Eliezer used v. 6 to argue that the book was written by the holy spirit: how else could the writer know what Haman “thought in his heart”? Rava answered that no inspiration was needed, since Haman was the king’s favourite and his long list of royal honours in v. 8 shows plainly whom he had in mind. The Talmud keeps a different proof, from 9:27, as the one that cannot be answered.",
+          "cite": "b. Megillah 7a"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. 6th–11th century",
+          "text": "The midrash takes up the boldest of the Talmud’s readings, that the King whose sleep was disturbed was God, and faces the obvious objection: the keeper of Israel never slumbers or sleeps (Psalm 121:4). Its answer is that when Israel is in trouble and the nations are at ease, Scripture speaks as if God were asleep, which is why a psalmist cries, “Awake, why sleepest thou, O Lord?” (Psalm 44:23). For Ahasuerus it supplies a nightmare instead, a dream of Haman drawing a sword to kill him, so that finding Haman in the court before dawn seems to confirm it.",
+          "cite": "Esther Rabbah 10:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. 6th–11th century",
+          "text": "The midrash sets Haman beside Esau, the fool of the psalms and Jeroboam as wicked men ruled by what they said in their hearts, while the righteous rule their hearts. As Mordecai rides, it divides Psalm 30 among the cast: Mordecai sings the opening thanksgiving, his students answer, Haman confesses that God hid his face, and Esther and Israel finish the psalm. Haman’s daughter, watching from a window for a hanging, sees her father leading the horse and throws herself to the ground.",
+          "cite": "Esther Rabbah 10:3, 5"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi first gives a plain reason for v. 1: kings who cannot sleep have stories and tales read to them until sleep returns, and only then does he bring the rabbis’ reasons. On v. 9 he notices that the crown has already dropped out of Haman’s plan: having seen the king’s jealousy at the thought of a crown on another man’s head, Haman quietly left it off. On v. 12 he follows the Talmud: Mordecai went back to the gate to resume his sackcloth and fasting.",
+          "cite": "Rashi on Esther 6:1, 9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Aphrahat, Demonstrations",
+          "date": "c. AD 344",
+          "text": "Aphrahat, a Syriac teacher writing in Persia during a persecution of Christians, sets Mordecai beside Jesus as men persecuted and then raised. “Mordecai received the honour of Haman, his persecutor,” he writes, and Haman crying the king’s proclamation before him becomes a figure of the apostles, drawn from the people who persecuted Jesus, proclaiming him the Son of God. He wrote under the same Persian sky as the book of Esther, two dynasties later.",
+          "cite": "Demonstration 21.20 (NPNF 2.13)"
+        }
+      ]
+    },
+    "7": {
+      "overview": "At the second banquet the king asks once more for Esther’s petition, and this time she names it: her own life and her people’s, for they have been sold to be destroyed, slain and made to perish. Had they only been sold as slaves, she says, she would have kept quiet. The king demands to know who has dared this, and Esther answers, “The adversary and enemy is this wicked Haman.” The king storms out into the palace garden. Haman throws himself on the couch where Esther reclines to beg for his life, and the king comes back to find him there. A chamberlain, Harbonah, mentions the fifty-cubit gallows standing at Haman’s house, and Haman is hanged on it.\n\nEsther’s three verbs in v. 4 are the words of Haman’s decree (3:13). She quotes the order back to the king who sealed it, and lets him ask who wrote it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "If Ahasuerus is Xerxes I, about 474 BC: the day after ch. 6, the second day of Esther’s banquets (v. 2), eleven months before the date set by Haman’s decree (3:13)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Shushan (Susa): Esther’s banquet of wine in the palace, the palace garden, and the gallows at Haman’s house."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The Greek Esther, chapter 7, and Josephus, *Antiquities* 11.6.11."
+        }
+      ],
+      "hermeneutics": "Greeks noticed how closely Persians guarded their women. Plutarch, explaining how the Athenian Themistocles slipped into Persia as a fugitive, says that the Persians in particular were savage and harsh in their jealous watch over their women. Not only wives but bought slaves and concubines were strictly guarded so that no outsider saw them, and on journeys they rode in curtained wagons, which is how Themistocles travelled unseen, passed off as a Greek woman going to one of the king’s courtiers (*Themistocles* 26). When the king walks back in from the garden (v. 8), the queen’s accuser is on the queen’s couch, alone with her. Whatever Haman meant by it, no man in that court could have explained it away, and the king’s question names what the scene looks like.\n\nA Persian king’s anger could end a life in minutes. Diodorus tells how Darius III, stung by the Athenian general Charidemus, took hold of him by the belt, which Diodorus calls the Persian custom, handed him to the attendants and ordered his death; once his temper cooled he regretted it, but the thing was done (17.30). In v. 8 the servants cover Haman’s face while the king’s words are still in the air. There is no hearing, only Harbonah’s remark about the gallows and the king’s brief order, “Hang him thereon.”\n\nThe gallows itself was built for display. In his inscription at Behistun, Darius says he cut off the nose, ears and tongue of the rebel Fravartish and kept him in fetters at the palace entrance, “and all the people beheld him,” before putting him on a stake at Ecbatana (§32). Other rebels met the same end at Arbela and Babylon (§§33, 50), and Herodotus says Darius impaled about three thousand leading Babylonians (3.159). Haman’s gallows stood fifty cubits, about 75 feet, high (5:14), to be seen across Shushan, and the city sees its builder on it.",
+      "breakdown": [
+        {
+          "range": "7:1-2",
+          "label": "The second banquet: the king asks a third time"
+        },
+        {
+          "range": "7:3-4",
+          "label": "Esther asks for her life and her people’s"
+        },
+        {
+          "range": "7:5-6",
+          "label": "“Who is he?”: Esther names Haman"
+        },
+        {
+          "range": "7:7-8",
+          "label": "The king in the garden; Haman on the queen’s couch"
+        },
+        {
+          "range": "7:9-10",
+          "label": "Harbonah’s word; Haman hanged on his own gallows"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "7:1-2",
+            "text": "The king’s question"
+          },
+          {
+            "label": "2",
+            "ref": "7:3-4",
+            "text": "Esther’s petition"
+          },
+          {
+            "label": "3",
+            "ref": "7:5-6",
+            "text": "The accusation"
+          },
+          {
+            "label": "4",
+            "ref": "7:7-8",
+            "text": "Wrath and the couch"
+          },
+          {
+            "label": "5",
+            "ref": "7:9-10",
+            "text": "The gallows"
+          }
+        ],
+        "notes": [
+          "**Haman’s words returned:** “to be destroyed, to be slain, and to perish” (v. 4) are the decree’s three verbs (3:13). The full trio appears in the book only three times: Haman’s decree, Esther’s petition, and Mordecai’s counter-decree (8:11).",
+          "**Wrath pacified:** the verb *shakhakh*, used of the king’s anger subsiding, comes only twice in Esther: after Vashti’s fall (2:1) and after Haman’s (v. 10). Each time a fall at court ends the king’s anger.",
+          "**Prepared:** the gallows “that he had prepared for him” (6:4) becomes the gallows “that he had prepared for Mordecai” (v. 10), the same verb in the same phrase."
+        ]
+      },
+      "unit": {
+        "current": "reversal",
+        "notes": [
+          "The chapter stands at the center of the reversal subsection (6:1–8:17). Chapter 6 brought Mordecai up; this chapter brings Haman down, at the second of the two banquets Esther set up in 5:4–8. Haman’s house passes to Esther in the next verse (8:1), but his decree still stands, which is why the subsection does not end here.",
+          "**Back:** Haman is “the Agagite” (3:1), heir to the Amalekite king Saul spared (1 Samuel 15:8–9). **Wider:** The wicked man who falls into the pit he dug is a refrain of the psalms (Psalm 7:15–16)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes to vv. 9–10",
+          "date": "LDS edition, 1979 (current)",
+          "text": "Where Haman is hanged on the gallows he prepared (v. 10), the footnote cites Nephi’s vision of the great pit dug by the great and abominable church: it “shall be filled by those who digged it” (1 Nephi 14:3). It adds D&C 10:26, where the devil leads men on until they catch themselves in their own snare, and Jesus’ saying that the measure you give will be measured back to you (Matthew 7:2). At the king’s order in v. 9 a footnote points to Proverbs 11:5, the wicked falling by his own wickedness.",
+          "cite": "Esther 7:9 footnote d; 7:10 footnote a; 1 Nephi 14:3; D&C 10:25–27; Matthew 7:2; Proverbs 11:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Esther",
+          "date": "2nd–1st century BC",
+          "text": "The Greek reads Esther’s petition differently: she and her people are sold for destruction, pillage and slavery, and she refused to agree, because the slanderer is not worthy of the king’s palace. The chamberlain who points out the gallows is called Bugathan, and when Haman hears the king’s words he changes countenance, where the Hebrew has his face covered. Haman is “the slanderer” throughout the Greek, and in 8:1 the king hands over “all that belonged to Aman the slanderer.”",
+          "cite": "Greek Esther 7:4, 8–9; 8:1 (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus explains how the chamberlain knew about the gallows. A eunuch he calls Sabuchadas, sent to fetch Haman to the banquet, saw it standing in Haman’s house, asked a servant what it was for, and kept quiet until the moment came. Josephus then stops the story to admire God’s wisdom and justice, which teaches that whoever plots harm for another “first contrives it against himself.”",
+          "cite": "Antiquities 11.6.11 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 16a (vv. 4–6)",
+          "date": "c. AD 500",
+          "text": "The rabbis hear more in Esther’s words. In v. 4 she says that this adversary does not care what damage he does the king: he was jealous of Vashti and had her killed, and now he wants to kill the queen again. The doubled “said” of v. 5 is explained by the king speaking to her through an interpreter until he learned she came of Saul’s royal house. Rabbi Elazar adds that in v. 6 Esther was in fact pointing at Ahasuerus, and an angel pushed her hand toward Haman.",
+          "cite": "b. Megillah 16a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 16a (vv. 7–10)",
+          "date": "c. AD 500",
+          "text": "In the garden the king found ministering angels, looking like men, uprooting his trees and saying Haman had ordered it, so he came back angrier than he left. The Hebrew of v. 8 says Haman “was falling” on the couch, and Rabbi Elazar explains that an angel kept pushing him down each time he tried to rise. Harbonah, he says, had been in on the plot and switched sides the moment it failed. The doubled verb for the king’s wrath subsiding (v. 10) means two angers were calmed, God’s and the king’s.",
+          "cite": "b. Megillah 16a"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. 6th–11th century",
+          "text": "In the midrash the angel Michael cuts down the saplings in the garden and then pushes Haman onto Esther, who cries out that he is overpowering her. The chamberlain of v. 9 is Elijah in Harbonah’s form. Rabbi Pinhas rules that one must say “Harbonah, of blessed memory,” and Rav that one must curse Haman, his sons and Zeresh, wording that passed into the blessings said after the Purim reading.",
+          "cite": "Esther Rabbah 10:9"
+        },
+        {
+          "group": "jewish",
+          "source": "Aramaic Targum to Esther",
+          "date": "late antiquity (date debated)",
+          "text": "The Aramaic paraphrase limits the king’s offer of “the half of the kingdom” (v. 2). Esther may have anything except the rebuilding of the temple in Jerusalem, which the king has sworn to Geshem, Tobiah and Sanballat to prevent; she must wait until her son Darius is grown and inherits the kingdom. The Targum thus ties Esther to the temple story of Ezra and Nehemiah, making the Darius who finished the temple her son.",
+          "cite": "Targum to Esther 7:2 (Sefaria Community Translation)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi explains the scene in v. 8 from the book’s own furniture: diners reclined on their sides on couches, like the beds of gold and silver at the king’s feast (1:6), so Haman fell on the couch where Esther lay at table. On Harbonah’s “Behold also” (v. 9) he reads the word as an added charge: besides plotting against the queen’s people, Haman built a gallows for the king’s friend, the man who had saved the king’s life.",
+          "cite": "Rashi on Esther 7:8–9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ambrose, On the Duties of the Clergy",
+          "date": "c. AD 391",
+          "text": "Ambrose uses the chapter in a discussion of friendship and virtue. Even a fierce and proud heathen king, he says, thought it right to save a free people from death and not to spare the plotter, so he handed over to the gallows “the man that stood second to himself.” For Ambrose the lesson is that friendship which deceives forfeits its claim, since the king judged that Haman had dishonoured him by false counsel.",
+          "cite": "On the Duties of the Clergy 3.21.123–124 (NPNF 2.10)"
+        }
+      ]
+    },
+    "8": {
+      "overview": "The same day, the king gives Haman’s estate to Esther. Mordecai, now known as her kinsman, receives the signet ring Haman wore and is set over Haman’s house. But Haman’s decree still stands. Esther falls at the king’s feet in tears and begs him to reverse the letters. A sealed royal order cannot be revoked, so the king lets Esther and Mordecai write another in his name. On the twenty-third of Sivan the scribes send it to all 127 provinces: on the thirteenth of Adar the Jews may gather, stand for their lives, and destroy any force that attacks them. Mordecai goes out in royal blue and white with a crown of gold, Shushan rejoices, and many of the peoples of the land become Jews.\n\nThe new decree copies the old one almost word for word, down to the little ones, the women and the spoil. The reversal works by writing the same order with the sides exchanged.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "If Ahasuerus is Xerxes I, 474 BC: the counter-decree is dated the twenty-third of Sivan, the third month (v. 9), about seventy days after Haman’s of the thirteenth of Nisan (3:12)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. The Greek Esther inserts the full text of the king’s second letter after v. 12, one of its six additions; in English Bibles with the Apocrypha it is Additions to Esther 16."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Shushan (Susa); the letters go to 127 provinces “from India unto Ethiopia” (v. 9)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The Greek Esther, chapter 8 with its added letter, and Josephus, *Antiquities* 11.6.12–13."
+        }
+      ],
+      "hermeneutics": "The chapter assumes a world where a written order under the king’s seal carried the king’s whole power. Herodotus tells how Darius, not wanting to march against Oroetes, the disloyal governor of Sardis, sent a Persian named Bagaeus with a bundle of letters, each sealed with the king’s seal. At Sardis Bagaeus handed them one at a time to the governor’s royal secretary to read aloud. Seeing the guards bow to the seal, he produced one forbidding them to serve Oroetes, and they lowered their spears; the last ordered them to kill him, and they did (3.128). No army was needed. That is why the king can hand his ring to Mordecai and leave the rest to the scribes (vv. 8–10). It is also why Haman’s letter could not simply be called back: the answer to a sealed order was another sealed order, carried by faster riders.\n\nMordecai’s clothes in v. 15 are royal colours. Xenophon, describing Cyrus the Great’s first procession as king, has him come out in a purple tunic shot with white, “such as none but the king may wear,” with a purple cloak and a diadem around his tiara, while only his kinsmen wear the diadem as well (*Cyropaedia* 8.3.13). Xenophon’s Cyrus is an idealized portrait, but the details come from a court where the king’s colours marked the king’s person. Mordecai leaves the king’s presence in blue and white, purple and fine linen, under a great crown of gold. In ch. 6 he borrowed the king’s robe for an afternoon; now he wears the dress of a man who shares the king’s authority.",
+      "breakdown": [
+        {
+          "range": "8:1-2",
+          "label": "Haman’s house to Esther; the king’s ring to Mordecai"
+        },
+        {
+          "range": "8:3-6",
+          "label": "Esther weeps at the king’s feet for her people"
+        },
+        {
+          "range": "8:7-8",
+          "label": "The king: write in my name, seal with my ring"
+        },
+        {
+          "range": "8:9-14",
+          "label": "The counter-decree written and sent by swift posts"
+        },
+        {
+          "range": "8:15-17",
+          "label": "Mordecai in royal dress; joy, feasting and converts"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: Mordecai’s decree (8:9–15) retraces Haman’s (3:12–15) step by step. Not a chiasm.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "3:12",
+              "text": "Scribes called, thirteenth day of the first month"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "8:9",
+              "text": "Scribes called, twenty-third day of the third month"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "3:12",
+              "text": "To the officials, every people in its own language"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "8:9",
+              "text": "The same list, and the Jews in their own script"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "3:12",
+              "text": "Written in the king’s name, sealed with his ring"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "8:10",
+              "text": "Written in the king’s name, sealed with his ring"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "3:13",
+              "text": "Destroy, slay, cause to perish; little ones, women, spoil"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "8:11",
+              "text": "The same words, against those who attack the Jews"
+            }
+          },
+          {
+            "left": {
+              "label": "E",
+              "ref": "3:14-15",
+              "text": "Copy published; posts hasten; decree given at Shushan"
+            },
+            "right": {
+              "label": "E′",
+              "ref": "8:13-14",
+              "text": "Copy published; posts hasten; decree given at Shushan"
+            }
+          },
+          {
+            "left": {
+              "label": "F",
+              "ref": "3:15",
+              "text": "The city of Shushan perplexed"
+            },
+            "right": {
+              "label": "F′",
+              "ref": "8:15",
+              "text": "The city of Shushan rejoiced and was glad"
+            }
+          }
+        ],
+        "notes": [
+          "**What changes:** almost nothing in the wording. The second decree adds the Jews’ own script (v. 9) and faster mounts (vv. 10, 14), and it turns the three verbs of destruction (v. 11) from the Jews onto their attackers.",
+          "**Mourning to joy:** v. 16 answers 4:3. There the Jews in every province had four words of grief (mourning, fasting, weeping, wailing); here they have four of joy (light, gladness, joy, honour), and v. 17 adds a feast and a good day."
+        ]
+      },
+      "unit": {
+        "current": "reversal",
+        "notes": [
+          "The chapter closes the reversal subsection (6:1–8:17). Haman is gone, but the law he wrote still stands until a second law matches it, so the subsection ends with two sealed decrees in force and the thirteenth of Adar still ahead (9:1).",
+          "**Back:** The king’s ring and the royal clothing echo Joseph, to whom Pharaoh gave his ring and robes of fine linen (Genesis 41:42), the cross-reference given in the footnotes to vv. 2 and 15. Daniel too is clothed and proclaimed in a foreign court (Daniel 5:29)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "jewish",
+          "source": "Greek Esther 8:9–17",
+          "date": "2nd–1st century BC",
+          "text": "The Greek dates the second decree to the twenty-third of Nisan, the first month, not Sivan. More strikingly, its v. 11 lets the Jews “use their own laws in every city,” help one another and treat their attackers as they please, with no mention of killing little ones and women or taking spoil; the translator softened the one verse where the counter-decree mirrors Haman’s most harshly. Elsewhere it sharpens: Mordecai’s great crown becomes a golden crown with a diadem of fine purple linen (v. 15), and the converts of v. 17 are said to have been circumcised.",
+          "cite": "Greek Esther 8:9–17 (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Esther, the king’s second letter",
+          "date": "2nd–1st century BC",
+          "text": "After v. 12 the Greek gives the letter itself, in polished court style. Haman is now a Macedonian, an alien to Persian blood who meant to hand the kingdom to the Macedonians, and the Jews are “children of the most high and most mighty, living God.” The king tells his governors to ignore Haman’s letters and asks the Persians themselves to keep the day among their feasts. Any city that disobeys is threatened with fire and sword until it is hateful even to wild beasts and birds, a threat Josephus’ version of the letter also keeps.",
+          "cite": "Greek Esther 8:12a–x (Additions to Esther 16:1–24, KJV Apocrypha); Antiquities 11.6.12"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus has the king explain why a second letter will work: those who read letters sealed with the king’s seal would not contradict what was written in them. Like the Greek, he reads “became Jews” in v. 17 concretely, saying that many of other nations were circumcised for fear of the Jews, to secure their own safety. He also gives Adar its Macedonian name, Dystrus, for his Greek-reading audience, and has Mordecai put a gold chain about his neck as he goes out in the royal garment.",
+          "cite": "Antiquities 11.6.12–13 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 16b",
+          "date": "c. AD 500",
+          "text": "Rav Yehuda reads the four nouns of v. 16 as four commandments restored. Light is the Torah, since “the law is light” (Proverbs 6:23); gladness is the festivals, on which Israel is told to rejoice (Deuteronomy 16:14); joy is circumcision; and honour is the tefillin worn on the head, which Rabbi Eliezer the Great linked to the nations seeing that Israel is called by the LORD’s name (Deuteronomy 28:10). The reading assumes that Haman had forbidden all four, so the Jews’ joy was the joy of keeping the law again.",
+          "cite": "b. Megillah 16b"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. 6th–11th century",
+          "text": "Rabbi Pinhas reads v. 15 as a coronation: as the king wears purple and a great crown, so did Mordecai, and as fear of the king lay on the land, so did fear of Mordecai (9:3). Even his coinage circulated everywhere, with Mordecai on one side and Esther on the other. Rabbi Hiyya, watching the dawn break slowly over the valley of Arbel, compares Israel’s rescue to it: Mordecai sitting at the gate, then going out in royal dress, then light and joy for all the Jews.",
+          "cite": "Esther Rabbah 10:12, 14"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah (vv. 8–11)",
+          "date": "c. 6th–11th century",
+          "text": "The midrash links the king’s permission in v. 8 to the decree’s three verbs in v. 11 and the turnabout of 9:1, and applies to them Isaiah 55:13, where what God does becomes a name for him. This, it says, was a miracle unlike any before it, because a scattered people was allowed to do to its enemies what they had planned to do to it. The midrash treats the counter-decree itself, not only Haman’s death, as the wonder of the story.",
+          "cite": "Esther Rabbah 10:10"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi notices that the king never actually answers Esther’s request to revoke the letters. He reads v. 7 as the king saying that everyone now sees his favour toward her, so whatever she writes will be believed to come from him; there is no need to revoke anything, only to write other letters. On v. 9 he distinguishes each people’s script from its spoken language, and on v. 14 he explains the haste: the new riders had to overtake the first couriers.",
+          "cite": "Rashi on Esther 8:7–8, 14"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah (v. 1)",
+          "date": "c. 6th–11th century",
+          "text": "The midrash reads the handover of Haman’s house in v. 1 through Job 5:5, where the hungry eat the harvest of the wicked and, as the midrash reads it, take it “from the shields” (KJV “out of the thorns”). The hungry are Mordecai and Esther, and they took Haman’s wealth with no weapon or shield but prayer, which another psalm calls a shield and buckler (Psalm 91:4). The proof that they prayed is the sackcloth and ashes of 4:3, which the midrash says would be useless without prayer.",
+          "cite": "Esther Rabbah 10:9"
+        }
+      ]
+    },
+    "9": {
+      "overview": "On the thirteenth of Adar, the day Haman’s decree had set for their destruction, the Jews gather in their cities and strike those who seek their harm, helped by provincial officials who fear Mordecai. In Shushan they kill five hundred men and the ten sons of Haman. At Esther’s request the king grants Shushan a second day: three hundred more are killed, and the bodies of Haman’s sons are hanged. In the provinces the dead number seventy-five thousand. Three times the text adds that no one took plunder. The Jews rest and feast on the fourteenth, those in Shushan on the fifteenth, and Mordecai and then Esther send letters fixing both days as Purim, kept every year with gifts to friends and to the poor.\n\nThe chapter ends a story and starts a calendar. From v. 20 on, narrative turns into law, explaining why a festival named for Haman’s lot is kept on two different days.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "If Ahasuerus is Xerxes I, the thirteenth to fifteenth of Adar, the twelfth month (vv. 1, 17–18), early in 473 BC: the end of the year in which Haman cast his lot (3:7)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Shushan, both the citadel (“Shushan the palace”) and the city; the king’s provinces; the unwalled towns and villages of v. 19."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The Greek Esther, chapter 9, and Josephus, *Antiquities* 11.6.13."
+        }
+      ],
+      "hermeneutics": "The Persians themselves kept a feast in memory of a day of killing. Herodotus tells how seven nobles killed the Magian usurper who had seized the throne in 522 BC, ran into the streets carrying the heads of the Magians, and roused the Persians to kill every Magian they could find until night stopped them. That day, he says, became the greatest festival the Persians kept in common, called the slaughter of the Magians, on which no Magian may appear abroad (3.79). Older scholars even proposed it as the origin of Purim, a theory few hold now. The value of the comparison is simpler. In Persia a day when the enemies of the throne were struck down could become a yearly feast, and Esther 9 has the same sequence, a day of fighting followed by a day of rest, feasting and gifts (vv. 17–19), kept here by a minority inside the empire.\n\nSending food was a Persian way of showing favour. Xenophon says Cyrus the Great had his table spread daily for many guests, and afterwards sent what was left to absent friends “in token of affection and remembrance,” and to servants he wished to honour. In Xenophon’s own day, he adds, people still courted anyone who had dishes sent to him from the Great King’s table, since such a man must stand high at the palace (*Cyropaedia* 8.2.2–4). Purim takes that court habit and gives it to everyone. Each household sends portions “one to another” (vv. 19, 22), the way a king honours his friends, and adds gifts to the poor, so that the day of rescue is kept by people treating one another as the king treated his favourites.",
+      "breakdown": [
+        {
+          "range": "9:1-5",
+          "label": "The thirteenth of Adar: the Jews strike their enemies"
+        },
+        {
+          "range": "9:6-10",
+          "label": "In Shushan: five hundred men and Haman’s ten sons"
+        },
+        {
+          "range": "9:11-15",
+          "label": "A second day in Shushan at Esther’s request"
+        },
+        {
+          "range": "9:16-19",
+          "label": "Rest on the fourteenth; in Shushan, the fifteenth"
+        },
+        {
+          "range": "9:20-28",
+          "label": "Mordecai’s letter makes the two days Purim"
+        },
+        {
+          "range": "9:29-32",
+          "label": "Esther’s second letter confirms Purim"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, events (vv. 1–19) and then the letters that make them law (vv. 20–32).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "9:1-10",
+            "text": "The thirteenth: provinces and Shushan"
+          },
+          {
+            "label": "2",
+            "ref": "9:11-15",
+            "text": "The fourteenth in Shushan"
+          },
+          {
+            "label": "3",
+            "ref": "9:16-19",
+            "text": "Rest and feasting; two dates explained"
+          },
+          {
+            "label": "4",
+            "ref": "9:20-28",
+            "text": "Mordecai’s letter"
+          },
+          {
+            "label": "5",
+            "ref": "9:29-32",
+            "text": "Esther’s letter"
+          }
+        ],
+        "notes": [
+          "**No plunder:** “on the spoil laid they not their hand” comes three times (vv. 10, 15, 16), though both decrees allowed it (3:13; 8:11).",
+          "**Turned:** the verb *hafakh* comes twice: the day “was turned to the contrary” (v. 1), and the month was “turned… from sorrow to joy” (v. 22). It names the shape of the whole book.",
+          "**Lot:** *pur* and its plural *Purim* come 7 times in vv. 24–32, and only once before, when Haman cast the lot (3:7).",
+          "**Rest:** the Jews “rested” or had “rest” four times in vv. 16–22, and the feast is defined by it: the days “wherein the Jews rested from their enemies” (v. 22)."
+        ]
+      },
+      "unit": {
+        "current": "purim",
+        "notes": [
+          "The chapter opens the last subsection (9:1–10:3). The day both decrees named arrives and is told twice over, first as events (vv. 1–19), then as the record behind a law (vv. 20–32). A book that began with the king’s feasts (1:3–9) ends with the Jews’.",
+          "**Back:** Saul took the best of Amalek’s spoil (1 Samuel 15:9); Haman the Agagite’s enemies refuse it three times. **Sideways:** “sending portions” (v. 19) is what Nehemiah told the people to do at the reading of the law (Nehemiah 8:10), the cross-reference the Church footnote gives."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Feasts”",
+          "date": "LDS edition, 1979 (current)",
+          "text": "The Church’s Bible Dictionary describes Purim as “Mordecai’s Day,” instituted by Mordecai and confirmed by Esther (9:20–32), its name given in mockery of Haman’s lots. It notes that the thirteenth of Adar first marked a Maccabean victory and later became the Fast of Esther, and that the whole book was read in the synagogues with clapping, stamping and curses on Haman. The second Maccabees entry below is the source of that Maccabean link.",
+          "cite": "Bible Dictionary, “Feasts”; “Purim”"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Esther",
+          "date": "2nd–1st century BC",
+          "text": "The Greek gives a much lower toll in the provinces, fifteen thousand rather than seventy-five thousand (v. 16). In Shushan it says the Jews plundered the property of Haman’s sons (v. 10), against the Hebrew, though it keeps the refusal of spoil in vv. 15–16. It calls the feast Phrurae and says the Jews scattered in every foreign land keep the fourteenth (v. 19).",
+          "cite": "Greek Esther 9:10, 15–19, 26 (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Second Maccabees",
+          "date": "late 2nd century BC",
+          "text": "After Judas Maccabeus defeated the Seleucid general Nicanor, the Jews decreed that the thirteenth of Adar should be kept every year, “the day before Mardocheus’ day.” This is the oldest mention of Purim outside Esther, and it calls the feast by Mordecai’s name, not Esther’s. The Maccabean holiday later gave way, and the thirteenth became the Fast of Esther.",
+          "cite": "2 Maccabees 15:36 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus keeps the Hebrew figure of seventy-five thousand, against the Greek, and stresses that the Jews of Shushan touched none of their enemies’ riches. He adds that in his own day all the Jews in the habitable earth keep these days and send portions to one another. For him the feast is thanksgiving: having escaped the danger on those days, they rightly give thanks to God on them.",
+          "cite": "Antiquities 11.6.13 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Megillah",
+          "date": "c. AD 200",
+          "text": "The Mishnah turns vv. 18–19 into a rule. Cities walled since the days of Joshua read the scroll on the fifteenth of Adar, like Shushan; villages and towns not walled since Joshua read on the fourteenth; and villagers may read early, on the market day when they came into town. Joshua’s day was chosen, the Jerusalem Talmud explains, to honour the land of Israel, which lay desolate when Shushan rejoiced.",
+          "cite": "m. Megillah 1:1; y. Megillah 1:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 7a",
+          "date": "c. AD 500",
+          "text": "Several sages tried to prove from this chapter that Esther was written by the holy spirit. Rabbi Yosei ben Durmaskit pointed to the refusal of plunder (v. 15), but Rava replied that messengers could have reported it. Shmuel’s proof alone stood: “they ordained, and took upon them” (v. 27) means that heaven confirmed what the Jews accepted below. The same page reads the sending of portions in v. 22 as two portions to one friend, and the gifts to the poor as gifts to two poor people.",
+          "cite": "b. Megillah 7a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 7b",
+          "date": "c. AD 500",
+          "text": "Rava ruled that on Purim one must drink until he cannot tell “cursed is Haman” from “blessed is Mordecai.” The Talmud follows it at once with a warning tale: Rabba, drunk at a Purim feast, killed Rabbi Zeira, prayed and revived him, and next year Rabbi Zeira declined the invitation. Rava also ruled from “days of feasting” (v. 22) that the Purim meal must be eaten by day.",
+          "cite": "b. Megillah 7b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 16b",
+          "date": "c. AD 500",
+          "text": "When the scroll is read aloud, Rav Adda taught, the names of Haman’s ten sons (vv. 7–10) are said in a single breath, because they died together. Rabbi Yohanan said the *vav* of the last name, Vajezatha, is drawn long like a pole, because all ten hung on one gallows. On v. 12, where the king starts by counting the dead and ends by asking Esther what more she wants, Rabbi Abbahu says an angel struck the king on the mouth mid-sentence.",
+          "cite": "b. Megillah 16b"
+        },
+        {
+          "group": "jewish",
+          "source": "Jerusalem Talmud, Megillah",
+          "date": "c. AD 400",
+          "text": "Mordecai and Esther’s letters met resistance. Eighty-five elders, more than thirty of them prophets, objected that Moses had commanded that no prophet add anything after him, and these two wanted to create a new festival. They searched until they found Purim hinted in the Law, the Prophets and the Writings, starting from the command to write a memorial in a book against Amalek (Exodus 17:14). Rabbi Simeon ben Lakish adds that even if other books pass away, Esther and its feast never will, reading v. 28: “nor the memorial of them perish.”",
+          "cite": "Jerusalem Talmud Megillah 1:5 (70d)"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. 6th–11th century",
+          "text": "On v. 2, where no one could stand before the Jews, the midrash tells a conversation from the Roman period. The emperor Hadrian said to Rabbi Joshua, “Great is the lamb that survives among seventy wolves.” Rabbi Joshua answered that greater is the shepherd who saves it and crushes the wolves before it. The sages read the story as their own: a small people surrounded by nations, surviving by God’s protection rather than its own strength.",
+          "cite": "Esther Rabbah 10:11"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Citing the old chronicle Seder Olam, Rashi identifies Haman’s ten sons with the men who wrote “an accusation against the inhabitants of Judah and Jerusalem” at the start of Ahasuerus’ reign (Ezra 4:6), to stop the temple’s rebuilding. On the unwalled towns (v. 19) he gives the rule that walled cities keep the fifteenth only if their walls stood in Joshua’s time, with Shushan an exception because the miracle happened there.",
+          "cite": "Rashi on Esther 9:10, 19; Seder Olam Rabbah 29"
+        }
+      ]
+    },
+    "10": {
+      "overview": "Ahasuerus lays a tribute on the land and on the isles of the sea. The acts of his power, and the greatness to which he raised Mordecai, are written, the narrator says, in the chronicles of the kings of Media and Persia. The last words of the book belong to Mordecai: second to the king, great among the Jews, accepted by most of his brethren, seeking the good of his people and speaking peace to all his descendants.\n\nThe ending borrows the voice of Kings. “Are they not written in the book of the chronicles…?” is the line that closes the reigns of Israel’s and Judah’s kings, and here it closes the story of a Persian king and his Jewish minister. The book ends as a page of royal history, with a Jew written into it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Undated: a summary of Mordecai’s standing in the later years of Ahasuerus, who, if he is Xerxes I, reigned until 465 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. In the Greek Esther, Mordecai’s interpretation of his dream and a note on the book’s translation follow v. 3; in English Bibles with the Apocrypha they are Additions to Esther 10:4–11:1."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The Greek Esther, chapter 10 with its closing additions, and Josephus, *Antiquities* 11.6.13."
+        }
+      ],
+      "hermeneutics": "Tribute was how the Persian empire measured its reach. Herodotus says that under Cyrus and Cambyses the subject peoples brought gifts, and it was Darius who first divided the empire into twenty provinces and fixed what each must pay, so that the Persians called him a shopkeeper (3.89). Tribute later came in “from the islands” as well, and from Europe as far as Thessaly, and the king melted the gold and silver into earthenware jars, breaking off what he needed (3.96). Persia itself paid nothing (3.97). Verse 1, “a tribute upon the land, and upon the isles of the sea,” speaks that language: the empire is defined by what flows in to the king from the farthest coasts. The book that opened with Ahasuerus displaying his riches (1:4) closes with the revenue that paid for them.\n\nVerse 2 sends the reader to a Persian archive, and the Persians did keep records on a vast scale. In 1933 excavators at Persepolis found tens of thousands of clay tablets in two rooms of a bastion in the fortification wall: the day-to-day accounts of Darius I’s administration from about 509 to 494 BC, rations, travel and payments, mostly in Elamite. A century later the Greek physician Ctesias, who served at the Persian court, claimed to have used the royal records in which the Persians, by a law of theirs, kept an account of their past (Diodorus 2.32). Scholars doubt that Ctesias saw any such chronicle, but Greeks took for granted that the king kept one. Esther 10:2 assumes the same, and Ezra 4:15 and 6:1–2 show Persian officials searching royal archives for old decrees.",
+      "breakdown": [
+        {
+          "range": "10:1",
+          "label": "Ahasuerus lays tribute on the land and the islands"
+        },
+        {
+          "range": "10:2",
+          "label": "His acts and Mordecai’s greatness in the Persian chronicles"
+        },
+        {
+          "range": "10:3",
+          "label": "Mordecai: second to the king, seeking his people’s good"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; three verses move from the king to his records to Mordecai.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "10:1",
+            "text": "The king’s tribute"
+          },
+          {
+            "label": "2",
+            "ref": "10:2",
+            "text": "The written record"
+          },
+          {
+            "label": "3",
+            "ref": "10:3",
+            "text": "Mordecai’s standing"
+          }
+        ],
+        "notes": [
+          "**Greatness:** the noun *gedullah* comes only three times in Esther: the majesty the king displays (1:4), the honour not yet done for Mordecai (6:3), and Mordecai’s greatness here (v. 2). The king’s greatness at the start has become Mordecai’s at the end.",
+          "**Media and Persia:** chapter 1 says “Persia and Media” four times (1:3, 14, 18, 19). Verse 2 reverses the order, the only time the book does.",
+          "**The last line:** v. 3 ends on Mordecai “speaking peace to all his seed.” A book that turned on decrees of destruction closes on the word *shalom*."
+        ]
+      },
+      "unit": {
+        "current": "purim",
+        "notes": [
+          "The three verses close the last subsection (9:1–10:3) and the book. After the Purim letters (9:20–32) the story is finished, and this epilogue returns to the scale of the opening: the king, his realm, his records.",
+          "**Back:** The footnotes set Mordecai beside Joseph, whom Pharaoh set over his house with only the throne above him (Genesis 41:40), and Daniel, preferred above the presidents and princes (Daniel 6:3). The word for “next unto” the king (*mishneh*) is the word for Joseph’s “second chariot” (Genesis 41:43)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "jewish",
+          "source": "Greek Esther 10:1–3",
+          "date": "2nd–1st century BC",
+          "text": "The Greek has the king levy a tax on his kingdom by land and sea, and it sends the reader to “the book of the Persians and Medes” as a memorial. Its Mordecai is viceroy to Artaxerxes, a great man in the kingdom, honoured by the Jews, and he passes his life beloved of all his nation, with no hint that some of his brethren held back. The rabbis, below, read the Hebrew’s more guarded phrase in v. 3 very differently, as a sign that not everyone approved of a scholar in government.",
+          "cite": "Greek Esther 10:1–3 (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Esther, Mordecai’s last speech",
+          "date": "2nd–1st century BC",
+          "text": "After v. 3 the Greek gives Mordecai the last word: “God hath done these things.” He recalls the dream that opened the Greek book and finds that nothing in it failed. Then he reinterprets the lot that gave Purim its name: God made two lots, one for the people of God and one for all the nations, and both came before God on the appointed day of judgment. Haman’s chance throw of 3:7 becomes God’s own decision, and the feast is to be kept on the fourteenth and fifteenth of Adar with joy and gladness before God, by his people for ever.",
+          "cite": "Greek Esther 10:3a–k (Additions to Esther 10:4–13, KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities",
+          "date": "c. AD 93",
+          "text": "Josephus ends his retelling with Mordecai “a great and illustrious person with the king,” who assisted him in governing the people, so that the affairs of the Jews went better than they could have hoped. He calls the king Artaxerxes, as the Greek does, and with that sentence he closes the whole story of the Jews under that reign before moving on to the high priests in Jerusalem. Unlike the Greek, he leaves out the tribute of v. 1 altogether.",
+          "cite": "Antiquities 11.6.13 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 16b",
+          "date": "c. AD 500",
+          "text": "“The multitude of his brethren” means most of them, not all. Some members of the Sanhedrin, the Talmud says, parted from Mordecai because his public office drew him away from Torah study. Rav Yosef sees the cost in the lists of returning exiles, where Mordecai stands fifth in Ezra 2:2 but sixth in Nehemiah 7:7, and concludes that the study of Torah is greater even than saving lives.",
+          "cite": "b. Megillah 16b; Rashi on Esther 10:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 7a",
+          "date": "c. AD 500",
+          "text": "When Esther asked the sages to fix her feast and her book for all generations, they warned that publishing the Jews’ victory would stir up the nations against them. She answered that she was already written in the chronicles of the kings of Media and Persia, the book named in v. 2. The verse that sends the reader to a Persian archive becomes Esther’s argument that her story was public already. The Jerusalem Talmud tells it the other way round: the rabbis feared the new feast would bring trouble, and Mordecai and Esther’s second letter answered that the story was already deposited in the royal archives, quoting the same verse.",
+          "cite": "b. Megillah 7a; Jerusalem Talmud Megillah 1:5 (70d)"
+        },
+        {
+          "group": "jewish",
+          "source": "Esther Rabbah",
+          "date": "c. 6th–11th century",
+          "text": "The midrash finds the whole story foretold in the law of redeeming a kinsman sold to a stranger (Leviticus 25:47–49). Haman is the rich stranger to whom Israel was sold; the brother who redeems is Mordecai, accepted of his brethren (v. 3); and the uncle’s daughter is Esther. It adds Jacob’s blessing of Benjamin, the wolf who divides the spoil at evening (Genesis 49:27), for the two Benjamites who stood against the kings of Persia, a kingdom Daniel pictured as a beast.",
+          "cite": "Esther Rabbah 10:13"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "c. 8th century",
+          "text": "This retelling of biblical history closes its Esther chapter on v. 3. Mordecai ruled the Jews as the king ruled the empire, and even struck coins with his own face on one side and Esther’s on the other. The reason it gives is the verse’s last clause: he was a good man and a man of peace, seeking the peace of his people, and of such a man the psalm says, “the latter end of that man is peace” (Psalm 37:37). Esther Rabbah tells the same tradition of the coin.",
+          "cite": "Pirkei de-Rabbi Eliezer 50 (Friedlander, 1916)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ibn Ezra",
+          "date": "12th century",
+          "text": "Abraham ibn Ezra, the Spanish grammarian and commentator, reads v. 1 as a sign of success rather than a burden on the provinces. The tribute fell even on lands that were not under the king’s rule but feared him, and on islands far away from him. The verse is there, he says, to show that the king prospered in all his ways and his strength was seen once Mordecai was his deputy, which makes the tribute part of Mordecai’s story.",
+          "cite": "Ibn Ezra on Esther 10:1"
+        }
+      ]
+    }
+  }
+}
