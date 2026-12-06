@@ -1,0 +1,205 @@
+{
+  "book": "Psalms",
+  "chapter": 41,
+  "status": "draft",
+  "overview": "The psalm opens with a blessing on the one who “considereth the poor”: the LORD will deliver him, keep him alive and sustain him on his sickbed (vv. 1–3). Then the speaker turns to his own case. He is sick and confesses his sin; visitors feign sympathy and go out to spread rumors, enemies whisper that he will never rise again, and his own trusted friend, who ate his bread, has “lifted up his heel” against him (vv. 4–9). He asks to be raised up and trusts that God holds him in his integrity (vv. 10–12).\n\nThe last verse belongs to the book as much as to the psalm. Its blessing on the LORD God of Israel “from everlasting, and to everlasting,” with a double Amen, closes Book One of the Psalms, and similar blessings end Books Two, Three and Four (72:18–19; 89:52; 106:48).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “To the chief Musician, A Psalm of David.” *Ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The title names no occasion. Many scholars think the closing blessing (v. 13) was added when the first book of Psalms was gathered."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title is verse 1 in Hebrew, so Hebrew verse numbers run one ahead of the KJV. “Mine own familiar friend” (v. 9) is literally “the man of my peace.”"
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers praying in sickness and betrayal; through the doxology, every later reader of the collected Psalter."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 55:12–14 (a companion who betrays); Psalm 38 (a sick man, distant friends, confessed sin)."
+    }
+  ],
+  "hermeneutics": "To eat a man's bread was to join his circle of loyalty. Isaac and Abimelech feasted and then swore their treaty (Genesis 26:30–31); Jacob and Laban sealed their covenant by eating bread together on the mountain (Genesis 31:54); David bound Saul's grandson to his house with the promise “thou shalt eat bread at my table continually” (2 Samuel 9:7). Obadiah could accuse Edom's allies in the same terms: “they that eat thy bread have laid a wound under thee” (Obadiah 7). So v. 9 describes a broken covenant as well as a cruel friend. The man “of my peace” was a sworn ally, and lifting the heel, whatever the exact picture, turns a table companion into an attacker.\n\nThe Psalter was copied on scrolls, and the Dead Sea Scrolls include about forty manuscripts of Psalms. Where they overlap with the first three books, they mostly follow the order of the later Hebrew Bible; in the later psalms, especially in the Great Psalms Scroll from Cave 11, the order varies and extra compositions appear. The scroll's editor, James Sanders, concluded that Psalms 1–89 had already been settled while the rest was still fluid, and Peter Flint argued for a stabilization in two stages. If they are right, the seam marked by v. 13 belongs to the part of the book that took its shape first, and the blessing was already an editor's boundary when the scrolls were copied.",
+  "breakdown": [
+    {
+      "range": "41:1-3",
+      "label": "Blessed is he that considereth the poor"
+    },
+    {
+      "range": "41:4",
+      "label": "Plea: heal my soul, for I have sinned"
+    },
+    {
+      "range": "41:5-9",
+      "label": "Whispering visitors and the friend who ate my bread"
+    },
+    {
+      "range": "41:10-12",
+      "label": "Raise me up: upheld in integrity before thy face"
+    },
+    {
+      "range": "41:13",
+      "label": "Doxology closing Book One: Amen, and Amen"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the plea “be merciful unto me” opens and closes the complaint (vv. 4, 10). A beatitude stands before it and a doxology after.",
+    "frame": {
+      "open": {
+        "ref": "41:4",
+        "text": "LORD, be merciful unto me: heal my soul"
+      },
+      "close": {
+        "ref": "41:10",
+        "text": "But thou, O LORD, be merciful unto me, and raise me up"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "41:5",
+        "text": "Enemies: when shall he die, and his name perish?"
+      },
+      {
+        "label": "2",
+        "ref": "41:6-7",
+        "text": "The visitor speaks vanity; whisperers devise hurt"
+      },
+      {
+        "label": "3",
+        "ref": "41:8",
+        "text": "“He shall rise up no more”"
+      },
+      {
+        "label": "4",
+        "ref": "41:9",
+        "text": "The friend who ate my bread lifts his heel"
+      }
+    ],
+    "notes": [
+      "**Same verb, two prayers:** the Hebrew behind “be merciful” is the same in v. 4 and v. 10, closing the complaint like brackets.",
+      "**Rise:** the enemies say he “shall rise up no more” (v. 8); he asks God to “raise me up” (v. 10), using the same Hebrew verb to reverse their verdict.",
+      "**Outer ring:** the psalm begins by blessing a man (*ashrei*, “blessed,” v. 1) and ends by blessing God (*baruk*, v. 13), with the LORD named six times between."
+    ]
+  },
+  "unit": {
+    "current": "david-close",
+    "notes": [
+      "Psalm 41 ends the group 35–41 and with it Book One. The book opened with *ashrei*, “Blessed is the man” (1:1), and Psalm 41 opens with the same word, “Blessed is he”; the word comes eight times in Psalms 1–41, last at 40:4 and 41:1. Psalm 40 ended with the speaker “poor and needy,” and Psalm 41 begins by blessing the one who considers the poor.",
+      "**Forward:** Book Two opens with the psalms of the sons of Korah (42–49), and its own closing blessing adds a scribe's note: “The prayers of David the son of Jesse are ended” (72:20)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church chapter heading and footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The chapter heading calls this a messianic psalm of David and says that in it “the treachery of Judas is foretold.” The footnote to “friend” in v. 9 points to Acts 1:16, where Peter tells the disciples that the scripture spoken by David concerning Judas had to be fulfilled. The footnote to “heel” sends the reader to the Topical Guide entry “Jesus Christ, Betrayal of,” which lists v. 9 among the Old Testament passages on the betrayal.",
+      "cite": "Psalm 41 heading; 41:9 footnotes a–b; Acts 1:16"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes and Topical Guide (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to “heal” in v. 4 points to Mosiah 4:10 and D&C 61:2, where the Lord is merciful to those who confess their sins with humble hearts. The Topical Guide entry “Poor” lists v. 1 with King Benjamin's charge to impart to the poor, including “visiting the sick” (Mosiah 4:26). The Talmud, below, also reads the psalm's “poor” as the sick.",
+      "cite": "Psalm 41:4 footnote a; Mosiah 4:10, 26; D&C 61:2; Topical Guide, “Poor”"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnote (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to “Blessed” in the doxology of v. 13 points to Psalm 72:18, the blessing that closes Book Two, and to Alma 26:8, where Ammon breaks into praise after the Lamanite conversions: “Blessed be the name of our God.” A formula that ends a book of psalms reappears in Book of Mormon prose.",
+      "cite": "Psalm 41:13 footnote a; Psalm 72:18; Alma 26:8"
+    },
+    {
+      "group": "jewish",
+      "source": "Thanksgiving Hymns (1QHa)",
+      "date": "1st century BC",
+      "text": "In one of the Qumran hymns, often attributed to the community's Teacher, the speaker complains that the members of his own circle have turned on him, and that even those who eat his bread have lifted the heel against him. The hymn applies v. 9 to betrayal inside a religious community, as the Gospel of John later would.",
+      "cite": "1QHa col. 13, lines 25–26 (Schuller and Newsom numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Nedarim; Rashi",
+      "date": "c. AD 500; 11th century",
+      "text": "Rav teaches that whoever visits the sick is spared the judgment of Gehenna, because the “poor” of v. 1 means the sick: the same Hebrew root describes Hezekiah's illness (Isaiah 38:12) and Amnon's wasting (2 Samuel 13:4). Verse 2 then lists the visitor's rewards in this world. Rashi's commentary follows the same reading, citing the Amnon passage.",
+      "cite": "b. Nedarim 40a; Rashi on Psalm 41:2 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "c. AD 500",
+      "text": "From v. 3, “the LORD will strengthen him upon the bed of languishing,” Rav derives that the Divine Presence rests above a sick person's bed. A visitor should therefore not sit on the bed or a chair above him, but wrap himself in awe and sit below. The same teaching appears beside the Nedarim passage.",
+      "cite": "b. Shabbat 12b; b. Nedarim 40a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Where readers of the whole Psalter see v. 13 as a book's closing blessing, Rashi keeps it inside the psalm. When I rise from my illness, the sick man promises, I will bless you in this way. On v. 9 he takes the word for “heel” to mean an ambush laid against the speaker.",
+      "cite": "Rashi on Psalm 41:10, 14 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "early medieval (date uncertain)",
+      "text": "The midrash draws a line between Moses and David: Moses gave Israel five books of the Torah, and David gave them a book of Psalms that contains five books. It names each book by its opening, the first beginning with “Blessed is the man” (1:1) and the second with Psalm 42. Psalm 41 is therefore the end of David's first book.",
+      "cite": "Midrash Tehillim 1:2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of John",
+      "date": "1st century AD",
+      "text": "At the Last Supper Jesus says he knows whom he has chosen, and that the scripture must be fulfilled: “He that eateth bread with me hath lifted up his heel against me.” John's form leaves out the psalm's words about a friend in whom the speaker trusted. A few verses later Jesus dips the morsel and gives it to Judas.",
+      "cite": "John 13:18, 26"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 392–420",
+      "text": "Augustine asks how Christ could say “in whom I trusted” of Judas, whom he knew from the start. His answer is that Christ speaks for his members, many of whom did trust Judas. The sop at the supper marked out the man who ate his bread, and the kiss in the garden marked out the man of his peace.",
+      "cite": "Expositions on the Psalms, Psalm 41 (LXX 40).10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hippolytus (attributed)",
+      "date": "early 3rd century",
+      "text": "An exegetical fragment preserved under Hippolytus' name says the Hebrews divided the Psalter into five books “so that it might be another Pentateuch,” the first running to this psalm. It explains the divisions by their endings: each book closed with a psalm ending in a blessing of the Lord and a double amen. The Midrash on Psalms makes the same comparison with the five books of Moses.",
+      "cite": "Hippolytus, Fragments on the Psalms (ANF 5)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "Athanasius recommends this psalm when you see many people in need and want to treat them mercifully: by saying it you approve those who already show compassion and urge others to do the same. He also lists it among the psalms for pronouncing a blessing on someone, alongside Psalm 1.",
+      "cite": "Letter to Marcellinus 15, 19 (Psalm 40 in the Greek numbering)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS-edition text via scripts/tools/showv.py; Church footnotes and chapter heading, Psalm 41 (churchofjesuschrist.org study API); Topical Guide “Poor” and “Jesus Christ, Betrayal of”; Acts 1 footnotes",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via scripts/tools/heb.py",
+      "Schuller and Newsom, The Hodayot (Thanksgiving Psalms): A Study Edition of 1QHa (SBL, 2012), col. 13 lines 25–26 (sbl-site.org PDF), paraphrased",
+      "Sefaria: b. Nedarim 40a; b. Shabbat 12b; Rashi on Psalms 41:2, 7, 10, 14 (Judaica Press); Midrash Tehillim 1:2 (Sefaria Community Translation)",
+      "Augustine, Expositions on the Psalms 41 (NPNF, newadvent.org); Hippolytus, Exegetical Fragments (ANF 5, newadvent.org/fathers/0502.htm)",
+      "Athanasius, Letter to Marcellinus (Gregg translation, trinityorthodox.ca PDF), paraphrased",
+      "Flint, The Dead Sea Psalms Scrolls and the Book of Psalms (1997), via ORION abstract; Sanders's view via Wikipedia ‘Great Psalms Scroll’"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the title is Hebrew v. 1; Hebrew 41:2–14 = KJV 41:1–13. Talmud and Rashi cite Hebrew numbers (Ps 41:2–4 in Nedarim 40a = KJV 41:1–3; Rashi 41:14 = KJV 41:13).",
+      "VERIFIED (WLC): chanan (2603) at Heb 41:5, 11 = KJV 4, 10; qum (6965) at Heb 9, 11 = KJV 8, 10; YHWH (3068) 6x at Heb 2, 3, 4, 5, 11, 14 = KJV 1, 2, 3, 4, 10, 13; ashrei (835) at Heb 41:2 = KJV 41:1, and 8x in Pss 1–41 (Heb 1:1; 2:12; 32:1, 2; 33:12; 34:9; 40:5; 41:2 = KJV 34:8, 40:4, 41:1); baruk (1288) at Heb 41:14; ish shelomi (376, 7965) and akev (6119) at Heb 41:10; dal (1800) at Heb 41:2.",
+      "VERIFIED (KJV/LDS text): Psalm 41:1–13; 40:17; 1:1; 55:12–14; 72:18–20; 89:52; 106:48; Genesis 26:30–31; 31:54; 2 Samuel 9:7; Obadiah 7; Isaiah 38:12; 2 Samuel 13:4; John 13:18, 26; Acts 1:16; Mosiah 4:10, 26; D&C 61:2; Alma 26:8.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘A messianic psalm of David—Blessed is he who considers the poor—The treachery of Judas is foretold’; 1a TG Poor (lists Ps 41:1 and Mosiah 4:26); 4a Mosiah 4:10 (10–11); D&C 61:2; 9a Acts 1:16 (16–17); 9b TG Jesus Christ, Betrayal of (lists Ps 41:9); 13a Ps. 72:18; Alma 26:8. Acts 1:16 footnote b cites Ps. 41:9. John 13:18 has no footnote to the psalm. No JST change.",
+      "VERIFIED (online texts, Dec 2026): 1QHa 13:25–26 (Schuller–Newsom: ‘those who eat my bread have lifted the heel against me’; modern translation, paraphrased); Nedarim 40a (Rav; dal = ill; Isa 38:12; Amnon; Ps 41:3 rewards; Shekhinah above the bed); Shabbat 12b (Rav Anan citing Rav; baraita: sit neither on bed nor chair); Rashi 41:2 (Amnon; Gehinnom, Ned. 40a), 41:10 (akev = ambush), 41:14 (when I stand up from illness I will bless); Midrash Tehillim 1:2 (Moses five books, David five books, by openings); Augustine Ps 41 §10 (Judas; members; sop; kiss); Hippolytus fragment (‘the Hebrews also divided the Psalter into five books, so that it might be another Pentateuch’; i–xl LXX; ‘Blessed be the Lord, Amen, amen’); Marcellinus 15 (blessing list 1, 31, 40 LXX) and 19 (‘saying Psalm 40’ for mercy to the needy).",
+      "VERIFIED (secondary): Sanders judged Pss 1–89 finalized and the rest fluid (Wikipedia, Great Psalms Scroll); Flint's 1997 study treats ‘stabilization in two distinct stages’ (ORION abstract) and covers 39 Psalms manuscripts (‘about forty’). The final sentence of Hermeneutics is framed conditionally.",
+      "CLASH CHECK (Dec 2026): 2-samuel-015 uses Kirta's son Yassib and the sick king, so Kirta is not used here; job-016 uses the Babylonian Diagnostic Handbook, so it is not used for v. 8. 1-chronicles-025 uses a different Hippolytus text (Argument to the Psalms); 1-samuel-016 uses 11QPsa for Psalm 151, not for the Psalter's order. leviticus-002 uses Ezra 4:14 (salt of the palace), not used here. Nedarim 40a, Shabbat 12b, 1QHa 13 and Midrash Tehillim 1:2 not found elsewhere in content/ at time of check."
+    ]
+  }
+}
