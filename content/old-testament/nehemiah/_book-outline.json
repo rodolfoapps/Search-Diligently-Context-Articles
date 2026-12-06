@@ -1,0 +1,49 @@
+{
+  "book": "Nehemiah",
+  "sections": [
+    {
+      "id": "wall-built",
+      "title": "The wall rebuilt",
+      "range": "1:1-7:73",
+      "subsections": [
+        {
+          "id": "commission",
+          "title": "Nehemiah's prayer and commission",
+          "range": "1:1-2:20"
+        },
+        {
+          "id": "wall",
+          "title": "The wall built against opposition",
+          "range": "3:1-6:19"
+        },
+        {
+          "id": "register",
+          "title": "The city guarded; the register of returnees",
+          "range": "7:1-7:73"
+        }
+      ]
+    },
+    {
+      "id": "renewal",
+      "title": "The people renewed",
+      "range": "8:1-13:31",
+      "subsections": [
+        {
+          "id": "law-covenant",
+          "title": "The law read; confession; the covenant",
+          "range": "8:1-10:39"
+        },
+        {
+          "id": "dedication",
+          "title": "Jerusalem resettled; the wall dedicated",
+          "range": "11:1-12:47"
+        },
+        {
+          "id": "reforms",
+          "title": "Nehemiah's last reforms",
+          "range": "13:1-13:31"
+        }
+      ]
+    }
+  ]
+}

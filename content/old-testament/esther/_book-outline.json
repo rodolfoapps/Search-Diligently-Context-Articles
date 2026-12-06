@@ -1,0 +1,32 @@
+{
+  "book": "Esther",
+  "sections": [
+    {
+      "id": "story",
+      "title": "Deliverance in Persia",
+      "range": "1:1-10:3",
+      "subsections": [
+        {
+          "id": "queen",
+          "title": "Vashti deposed; Esther made queen; Mordecai saves the king",
+          "range": "1:1-2:23"
+        },
+        {
+          "id": "plot",
+          "title": "Haman's plot and Esther's resolve",
+          "range": "3:1-5:14"
+        },
+        {
+          "id": "reversal",
+          "title": "The reversal: Mordecai honored, Haman hanged, the counter-decree",
+          "range": "6:1-8:17"
+        },
+        {
+          "id": "purim",
+          "title": "Victory and the feast of Purim",
+          "range": "9:1-10:3"
+        }
+      ]
+    }
+  ]
+}

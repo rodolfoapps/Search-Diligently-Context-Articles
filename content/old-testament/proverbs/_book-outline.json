@@ -1,0 +1,54 @@
+{
+  "book": "Proverbs",
+  "sections": [
+    {
+      "id": "instruction",
+      "title": "Instruction and the call of Wisdom",
+      "range": "1:1-9:18",
+      "subsections": [
+        {
+          "id": "father",
+          "title": "A father's instructions",
+          "range": "1:1-7:27"
+        },
+        {
+          "id": "wisdom-folly",
+          "title": "Wisdom and Folly call",
+          "range": "8:1-9:18"
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "title": "The collections",
+      "range": "10:1-31:31",
+      "subsections": [
+        {
+          "id": "solomon",
+          "title": "Proverbs of Solomon",
+          "range": "10:1-22:16"
+        },
+        {
+          "id": "the-wise",
+          "title": "Sayings of the wise",
+          "range": "22:17-24:34"
+        },
+        {
+          "id": "hezekiah",
+          "title": "Solomon's proverbs copied by Hezekiah's men",
+          "range": "25:1-29:27"
+        },
+        {
+          "id": "agur",
+          "title": "The words of Agur",
+          "range": "30:1-30:33"
+        },
+        {
+          "id": "lemuel",
+          "title": "The words of Lemuel; the woman of strength",
+          "range": "31:1-31:31"
+        }
+      ]
+    }
+  ]
+}

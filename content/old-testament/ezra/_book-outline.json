@@ -1,0 +1,39 @@
+{
+  "book": "Ezra",
+  "sections": [
+    {
+      "id": "first-return",
+      "title": "The first return and the temple",
+      "range": "1:1-6:22",
+      "subsections": [
+        {
+          "id": "return",
+          "title": "Cyrus's decree and the returning exiles",
+          "range": "1:1-2:70"
+        },
+        {
+          "id": "temple",
+          "title": "Altar, foundation, opposition, and the temple finished",
+          "range": "3:1-6:22"
+        }
+      ]
+    },
+    {
+      "id": "ezra-mission",
+      "title": "Ezra's mission",
+      "range": "7:1-10:44",
+      "subsections": [
+        {
+          "id": "ezra-arrives",
+          "title": "Ezra's commission and journey",
+          "range": "7:1-8:36"
+        },
+        {
+          "id": "marriages",
+          "title": "Ezra's prayer and the mixed marriages",
+          "range": "9:1-10:44"
+        }
+      ]
+    }
+  ]
+}

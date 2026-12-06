@@ -1,0 +1,83 @@
+{
+  "book": "Job",
+  "sections": [
+    {
+      "id": "prologue",
+      "title": "Prologue",
+      "range": "1:1-2:13",
+      "subsections": [
+        {
+          "id": "testing",
+          "title": "Job tested; the friends arrive",
+          "range": "1:1-2:13"
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "Job and his friends",
+      "range": "3:1-31:40",
+      "subsections": [
+        {
+          "id": "lament",
+          "title": "Job curses his day",
+          "range": "3:1-3:26"
+        },
+        {
+          "id": "round-one",
+          "title": "First round of speeches",
+          "range": "4:1-14:22"
+        },
+        {
+          "id": "round-two",
+          "title": "Second round of speeches",
+          "range": "15:1-21:34"
+        },
+        {
+          "id": "round-three",
+          "title": "Third round of speeches",
+          "range": "22:1-27:23"
+        },
+        {
+          "id": "wisdom-poem",
+          "title": "Where shall wisdom be found?",
+          "range": "28:1-28:28"
+        },
+        {
+          "id": "job-defense",
+          "title": "Job's final defense",
+          "range": "29:1-31:40"
+        }
+      ]
+    },
+    {
+      "id": "elihu",
+      "title": "Elihu",
+      "range": "32:1-37:24",
+      "subsections": [
+        {
+          "id": "elihu-speeches",
+          "title": "Elihu's speeches",
+          "range": "32:1-37:24"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "title": "The LORD answers; Job restored",
+      "range": "38:1-42:17",
+      "subsections": [
+        {
+          "id": "whirlwind",
+          "title": "The LORD answers from the whirlwind",
+          "range": "38:1-42:6"
+        },
+        {
+          "id": "epilogue",
+          "title": "Job restored",
+          "range": "42:7-42:17"
+        }
+      ]
+    }
+  ]
+}
