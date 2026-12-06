@@ -1,0 +1,189 @@
+{
+  "book": "Song of Solomon",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "At night the woman looks for the one her soul loves and cannot find him. She gets up, goes through the streets and squares of the city, and asks the watchmen whether they have seen him. Just past them she finds him, holds him fast and brings him to her mother's house, then repeats her charge to the daughters of Jerusalem. A new scene follows. Something comes up from the wilderness like columns of smoke, scented with myrrh and frankincense: Solomon's litter, guarded by sixty warriors and made of Lebanon wood, silver, gold and purple. The daughters of Zion are called out to see the king.\n\nBoth halves end with a mother. The woman brings her beloved into “the chamber of her that conceived me” (v. 4), and the king wears the crown “wherewith his mother crowned him” on his wedding day (v. 11). A private night search and a public royal procession share that closing image.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. Verse 7 calls Solomon's conveyance a “bed”; v. 9 uses a rarer word (*appiryon*, KJV “chariot”), found only here in the Bible and probably borrowed from another language. Both describe a litter carried by bearers."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "A walled city at night, with watchmen making their rounds (vv. 2–3); then a royal wedding procession coming up from the wilderness, watched by the daughters of Zion (vv. 6–11)."
+    }
+  ],
+  "hermeneutics": "Myrrh and frankincense grew far to the south, in Arabia, and reached Israel by caravan across the desert. Pliny the Elder, writing in the first century AD, still describes southern Arabia as “the country of frankincense,” and Ezekiel 27:22 lists the merchants of Sheba bringing “chief of all spices.” Verse 6 even names the trader: the scent comes from “all powders of the merchant.” So when something comes up out of the wilderness wrapped in smoke and spice, a first hearer would expect a rich caravan. The poem turns that expectation. What arrives is the king himself, in a litter of Lebanon wood, with sixty armed men around him.\n\nBridegrooms in Israel wore crowns. Isaiah 61:10 pictures the bridegroom who “decketh himself with ornaments,” and the Mishnah records that the sages banned bridegrooms' crowns during the war against Vespasian (AD 66–70), which shows how ordinary the custom had been until then. The same passage mentions brides carried through the city in a litter. Verse 11 fits that world: the king wears a crown his mother set on him “in the day of his espousals.” The procession of vv. 6–11 is a wedding procession, though the poem never says who the bride is. The guards with swords “because of fear in the night” (v. 8) belong to the same picture, a wedding party traveling with an escort.",
+  "breakdown": [
+    {
+      "range": "2:8-17",
+      "label": "Spring: the beloved's call to come away",
+      "overflow": true
+    },
+    {
+      "range": "3:1-2",
+      "label": "The woman: by night she seeks him and finds him not"
+    },
+    {
+      "range": "3:3-4",
+      "label": "Past the watchmen she finds him and brings him home"
+    },
+    {
+      "range": "3:5",
+      "label": "The charge to the daughters of Jerusalem, repeated"
+    },
+    {
+      "range": "3:6",
+      "label": "An unnamed voice: who comes up from the wilderness?"
+    },
+    {
+      "range": "3:7-8",
+      "label": "Solomon's bed, guarded by sixty valiant men"
+    },
+    {
+      "range": "3:9-10",
+      "label": "The litter of Lebanon wood, silver, gold and purple"
+    },
+    {
+      "range": "3:11",
+      "label": "Daughters of Zion: see the king's wedding crown"
+    },
+    {
+      "range": "4:1-5:1",
+      "label": "The bridegroom's praise and the garden",
+      "overflow": true
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence through two scenes that belong to different sections.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "3:1-5",
+        "text": "The night search, ending in the charge"
+      },
+      {
+        "label": "2",
+        "ref": "3:6-11",
+        "text": "The royal procession and the wedding crown"
+      }
+    ],
+    "notes": [
+      "**Seek and find:** in vv. 1–4, “him whom my soul loveth” comes 4 times. The verb “seek” also comes 4 times (twice each in vv. 1–2), and “find” 4 times (vv. 1, 2, 3, 4). Three times the finding fails or is done to her; the last time she is the one who finds.",
+      "**Going about:** the same Hebrew verb describes her going about the city (v. 2) and the watchmen going about it (v. 3). They find her before she finds him.",
+      "**Solomon:** the name comes 3 times in the procession (vv. 7, 9, 11), each time with something that belongs to him: his bed, his litter, his crown."
+    ]
+  },
+  "unit": {
+    "current": [
+      "spring",
+      "wedding"
+    ],
+    "notes": [
+      "The chapter break falls inside the book's sections. Verses 1–5 close the section that began at 2:8 and end with the same charge as 2:7. Verse 6 opens the wedding section (3:6–5:1), which runs through the man's praise in ch. 4 to the garden of 5:1.",
+      "**Echoes:** a second night search in 5:2–8 goes worse; the watchmen strike her, and she does not find him. The question “Who is this that cometh up from the wilderness?” returns at 8:5, there of the woman leaning on her beloved."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1832–33",
+      "text": "The JST manuscript's note that the Songs of Solomon are not inspired writings, printed with Song of Solomon 1, applies here as well. The Church's edition adds no footnotes to this chapter, and no Restoration scripture quotes or interprets it. Latter-day Saint readers therefore meet the night search and the royal procession as poetry in the Bible, with no Restoration commentary attached.",
+      "cite": "Song of Solomon 1, chapter footnote; Old Testament Revision 2, p. 97"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah",
+      "date": "c. AD 200",
+      "text": "The Mishnah reads v. 11 as about God and Israel. The day of the king's wedding is the giving of the Torah, and the day of the gladness of his heart is the building of the temple. It quotes the verse at the end of its account of the two most joyful days of the year, when the daughters of Jerusalem went out in borrowed white clothes to dance in the vineyards.",
+      "cite": "m. Taanit 4:8"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum to the Song of Songs",
+      "date": "c. AD 600–800 (debated)",
+      "text": "The Targum reads the night search as Israel after the golden calf: the clouds of glory have withdrawn, and the people go around seeking the Presence. The watchmen are Moses, Aaron and the Levites who guard the tent of meeting. Solomon's bed is the temple, and its sixty mighty men suggest the sixty letters of the priestly blessing that surrounds Israel. The crown of v. 11 belongs to the temple's dedication at the Feast of Tabernacles.",
+      "cite": "Targum to Song of Songs 3:1–11"
+    },
+    {
+      "group": "jewish",
+      "source": "Song of Songs Rabbah",
+      "date": "c. 6th century AD",
+      "text": "On v. 6 the midrash lists what Israel received in the wilderness: the Torah, the tabernacle, the Sanhedrin, the priesthood and the Levites. The columns of smoke are the pillars of cloud and fire and the smoke of the two altars, which went before the ark and burned up the snakes and scorpions in its path, so that the nations trembled. The myrrh is Abraham, first of the righteous as myrrh is first of the spices (Exodus 30:23).",
+      "cite": "Song of Songs Rabbah 3:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Song of Songs Rabbah",
+      "date": "c. 6th century AD",
+      "text": "Rabbi Shimon ben Yohai asks what it means that the king's mother crowned him. The answer is a parable: a king so loved his only daughter that he called her “my daughter,” then “my sister,” and at last “my mother.” So God called Israel his daughter (Psalm 45:10), his sister (Song 5:2) and, by a play on Isaiah 51:4, his mother. The crown is Israel's love for God.",
+      "cite": "Song of Songs Rabbah 3:11"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi sets the night search in the wilderness years, when God withdrew from Israel's midst after the golden calf and the spies. Solomon's bed is the tent of meeting and the ark carried through the desert, and the sixty mighty men are sixty myriads, the 600,000 men of fighting age. The crown is the tabernacle's blue, purple and scarlet hangings; the wedding day is Sinai, as in the Mishnah.",
+      "cite": "Rashi on Song 3:1–2, 7, 11"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Jerusalem",
+      "date": "c. AD 350",
+      "text": "Cyril reads vv. 1–4 as the women at Christ's tomb. Mary came while it was still dark (John 20:1), sought him and did not find him, and asked the angels, who stand for the watchmen of v. 3, whether they had seen him. Then she passed them and found him, and when the women took hold of his feet (Matthew 28:9) they fulfilled “I held him, and would not let him go.” Cyril adds 8:7 for good measure: many waters could not quench their love, though the one they sought was dead.",
+      "cite": "Catechetical Lecture 14.12–13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ambrose of Milan",
+      "date": "AD 377",
+      "text": "Ambrose finds two lessons for consecrated virgins here. The sixty strong men with swords around the bed show that the holier a soul is, the more closely it is guarded, as angels guarded Elisha. In another book he reads Solomon's litter as the human body: wood is earth, silver water, gold fire, and the gems air, the four elements in which the soul rests.",
+      "cite": "Concerning Virgins 1.9.51; 3.5.21"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "AD 393",
+      "text": "Jerome asks what sort of throne “our true Solomon,” the Prince of Peace, has, and what his attendants are like. His answer is the guard of vv. 7–8: men with swords on their thighs, like the left-handed judge Ehud, who cut down a fat king given over to the flesh. For Jerome the swords cut short the pleasures of the body.",
+      "cite": "Against Jovinianus 1.30"
+    },
+    {
+      "group": "early-christian",
+      "source": "Bernard of Clairvaux",
+      "date": "1135–1153",
+      "text": "Bernard's 86 sermons on the Song, begun in 1135, had moved only from 1:1 to the opening verses of this chapter when he died in 1153. His last sermons turn on the bride seeking “by night” the one her soul loves. Later Cistercians, Gilbert of Hoyland and John of Ford, continued the series from where he stopped.",
+      "cite": "Sermons on the Song of Songs, final sermons"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text, Song of Solomon 3 (churchofjesuschrist.org study API; no footnotes in ch. 3)",
+      "Joseph Smith Papers, Old Testament Revision 2, p. 97",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Song",
+      "Pliny, Natural History 12.30 (Bostock and Riley, 1855, Perseus); Ezekiel 27:22",
+      "Sefaria: m. Taanit 4:8; m. Sotah 9:14; Aramaic Targum to Song of Songs 3; Shir HaShirim Rabbah 3:11; Rashi on Song of Songs 3",
+      "Cyril of Jerusalem, Catechetical Lecture 14; Ambrose, Concerning Virgins 1.9.51 and 3.5.21; Jerome, Against Jovinianus 1.30 (NPNF, newadvent.org)",
+      "Bernard: secondary summaries (Notre Dame Church Life Journal; Cistercian Fathers volumes on Gilbert of Hoyland and John of Ford)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text): Song 3:1–11; 2:7–17; 5:2–8; 8:5; Isaiah 61:10; Ezekiel 27:22; John 20:1; Matthew 28:9; Psalm 45:10; Isaiah 51:4.",
+      "VERIFIED (WLC, heb.py --book Song): baqash (1245) 4x: 3:1, 1, 2, 2; matsa (4672) 4x: 3:1, 2, 3, 4; ahav (157) ‘whom my soul loveth’ 4x: 3:1, 2, 3, 4; sabab (5437) 3:2, 3; Shelomoh (8010) 3:7, 9, 11; v. 7 mittah (4296); v. 9 appiryon (668) only in 3:9 in the Song (and the Hebrew Bible). Hebrew and KJV number ch. 3 the same.",
+      "VERIFIED (Church footnotes, Dec 2026): the Church's edition has no footnotes in Song 3; no JST change.",
+      "VERIFIED (Sefaria, Dec 2026): m. Taanit 4:8 (15 Av and Yom Kippur; borrowed white garments; dancing in vineyards; Song 3:11 = giving of the Torah and building of the Temple); m. Sotah 9:14 (crowns of bridegrooms banned in the war of Vespasian; bride in a palanquin inside the city); Targum 3:1–11 (calf, clouds withdrawn; Moses, Aaron, Levites; Temple; priests bless with the sixty letters; dedication at Feast of Booths); Song of Songs Rabbah 3:6 (gifts from the wilderness: Torah, Tabernacle, Sanhedrin, priesthood, Levites; columns of smoke = pillars of cloud and fire and altar smoke burning serpents and scorpions; nations' terror; myrrh = Abraham, first of spices, Exod 30:23) and 3:11 (R. Shimon b. Yohai and R. Elazar b. R. Yosei: daughter, sister, mother; Ps 45:11 Hebrew = KJV 45:10; Song 5:2; Isa 51:4 le'umi/le'immi); Rashi 3:1–2 (38 years; Exod 33:3; Deut 1:42), 3:7 (sixty myriads), 3:11 (hues of blue, purple and scarlet; wedding = giving of the Torah, citing m. Taanit 4:8).",
+      "VERIFIED (newadvent.org): Catechetical Lecture 14.12–13 (Mary, women seeking the Bridegroom; 8:7 many waters quench not love; ‘while it was yet dark’, angels, ‘I held Him, and would not let Him go’, Matt 28:9); Concerning Virgins 1.9.51 (sixty strong men; Elisha's hosts) and 3.5.21 (bed of Lebanon wood = body of four elements; Ambrose's reference reads Song 3:6 for 3:9–10); Against Jovinianus 1.30 (‘our true Solomon, the Prince of Peace’; Ehud).",
+      "VERIFIED (secondary): Bernard died 1153 with the sermons reaching only the first verses of ch. 3; Gilbert of Hoyland continued 3:1–5:10 and John of Ford completed the series. Sermon numbers for 3:1 not checked in a primary text, so the cite names the final sermons only.",
+      "VERIFIED (Perseus): Pliny, Natural History 12.30, chapter title ‘The country of frankincense’ (Bostock and Riley), in Arabia.",
+      "CLASH CHECK (Dec 2026): m. Taanit 4:8 appears in judges-021 and numbers-036 for the 15th of Av dances; the Song 3:11 reading is new. m. Sotah 9:14, Song of Songs Rabbah 3:11 and Ambrose's Concerning Virgins appear nowhere else outside this book. Cyril's Lecture 14 is used in 2-kings-002 for Elijah and in song-of-solomon-002 for 2:10–14; this entry uses his reading of 3:1–4. Incense-trade background appears in 1-kings-010 (Assyrian tribute lists), job-001 (Sabeans) and genesis-025 (Keturah's sons); this chapter uses Pliny and Ezekiel 27 for the caravan image of 3:6, a different point."
+    ]
+  }
+}

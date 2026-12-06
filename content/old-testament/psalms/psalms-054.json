@@ -1,0 +1,173 @@
+{
+  "book": "Psalms",
+  "chapter": 54,
+  "status": "draft",
+  "overview": "David asks God to save him by his name and to judge his cause. Strangers and ruthless men have risen against him and seek his life, and they have not set God before them. After the pause marked *Selah* the voice steadies: God is his helper, the Lord stands with those who hold him up, and the evil his enemies planned will come back on them. He promises a freewill offering and praise for the LORD's name.\n\nThe last verse speaks of rescue as finished: “he hath delivered me out of all trouble,” and his eye has already seen his enemies' defeat. Nothing in the psalm says the danger has passed. The heading still places David in hiding with informers on their way to Saul, so the thanks in v. 7 is spoken before the outcome, as if it were already in hand.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "The title sets it when the Ziphites told Saul where David was hiding (1 Samuel 23:19; 26:1). Scholarly proposals range from the early monarchy to after the exile, and many date the historical titles later than the psalms."
+    },
+    {
+      "label": "Date of events",
+      "text": "Saul's pursuit of David, late 11th century BC by biblical chronology."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. “On Neginoth” means with stringed instruments; *Maschil* is uncertain, perhaps a skilful or instructive song. The Hebrew Bible counts the title as vv. 1–2, so its verse numbers run two ahead of the KJV."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The wilderness of Ziph in Judah's hill country south of Hebron, where David hid in strongholds while Saul hunted him (1 Samuel 23:14–15)."
+    }
+  ],
+  "hermeneutics": "Only a handful of psalm titles name an event, and four of them fall in this short run (54, 56, 57, 59). This one is the most exact. “Doth not David hide himself with us?” repeats, in the same four Hebrew words, what the Ziphites said to Saul at Gibeah (1 Samuel 23:19). Brevard Childs (1971) argued that such titles came from scribes who read the psalms beside the books of Samuel and joined them where words and situations matched, an early form of commentary; others hold that they keep older tradition. Either way the heading tells the reader where to stand. The prayer is spoken from a hiding place in the Judean wilderness, while the informers are already on the road north.\n\nZiph was a town of Judah (Joshua 15:24, 55), David's own tribe, yet v. 3 calls the men who rose against him “strangers” (*zarim*). Psalm 86:14 has nearly the same line with “the proud” (*zedim*), a word that differs by a single letter of similar shape. Whether the difference began with a copyist or a poet, “strangers” suits this heading. Kinsmen who sell a fugitive to the king have made themselves outsiders to him.\n\n“I will freely sacrifice” (v. 6) uses the word for the freewill offering (*nedabah*), which the Law sets beside the vow offering (Leviticus 7:16). A vow was promised in trouble and came due once God answered. A freewill offering was given without any promise behind it. David makes no bargain here: the sacrifice he names is one no one could require of him.",
+  "breakdown": [
+    {
+      "range": "54:1-3",
+      "label": "Plea: save me by thy name from ruthless strangers"
+    },
+    {
+      "range": "54:4-5",
+      "label": "Trust: God is my helper; evil returns on enemies"
+    },
+    {
+      "range": "54:6-7",
+      "label": "Vow: a freewill offering and praise for rescue"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: God's name opens and closes the prayer, with *Selah* marking the turn from plea to trust.",
+    "frame": {
+      "open": {
+        "ref": "54:1",
+        "text": "Save me, O God, by thy name"
+      },
+      "close": {
+        "ref": "54:6-7",
+        "text": "I will praise thy name; he hath delivered me"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "54:2-3",
+        "text": "Hear my prayer: strangers rise up against me (Selah)"
+      },
+      {
+        "label": "2",
+        "ref": "54:4-5",
+        "text": "Behold, God is mine helper"
+      }
+    ],
+    "notes": [
+      "**Name:** the Hebrew *shem* occurs twice, in v. 1 and v. 6. David asks to be saved by the name and ends by praising it.",
+      "**The turn:** *Selah* closes the plea at v. 3, and v. 4 opens with “Behold.” Everything before the pause is about the enemies; everything after it is about God.",
+      "**Divine names:** “God” (*Elohim*) is used four times. The personal name, LORD, appears once, in v. 6, at the moment of the offering, the same verse where the name is praised."
+    ]
+  },
+  "unit": {
+    "current": "david-second",
+    "notes": [
+      "Psalm 54 belongs to David's second collection (51–71) in Book Two, where “God” largely takes the place of the name LORD. It is the third of four *Maschil* psalms in a row (52–55). With Psalm 52 it makes a pair of betrayal psalms from the flight from Saul: Doeg informs on David in 52, the Ziphites in 54.",
+      "**Back:** the narrative is 1 Samuel 23:19–28, where Saul nearly closes on David until a Philistine raid calls him away, and 26:1, where the Ziphites report again. **Forward:** Psalms 56, 57 and 59 return to the same years of flight."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "compiled over centuries; final form medieval",
+      "text": "The midrash explains the appeal to God's name in v. 1 with a parable. A small man wronged by his neighbor complains to the governor, and if the governor wrongs him he goes to the king; but if the king himself is the pursuer, no one is left to hear him. Saul was the king, David says, so he could appeal only to God. The midrash then takes the “strength” David asks to be judged by as the strength of Torah, citing Wisdom's words in Proverbs 8:14.",
+      "cite": "Midrash Tehillim 54:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "compiled over centuries; final form medieval",
+      "text": "David complains that Saul received Doeg's report and then listened to the Ziphites, so the informers kept coming. When he says that God is his helper (v. 4), his hearers ask who told him so. He answers that Ethan the Ezrahite prophesied of him while he was still in his mother's womb: “I have found David my servant” (Psalm 89:20). The midrash treats the psalm headed with Ethan's name as older than David and reads it as his guarantee.",
+      "cite": "Midrash Tehillim 54:3; Psalm 89:20"
+    },
+    {
+      "group": "jewish",
+      "source": "Aramaic Targum to Psalms",
+      "date": "date uncertain (late antiquity or early medieval)",
+      "text": "The Aramaic translation renders *Maschil* as “good understanding,” given through David. Where the Hebrew of v. 3 has “strangers,” it has “the arrogant,” the reading of the matching line in Psalm 86:14, and it adds that they have not set God before them “forever.” In v. 6 it makes the freewill gift a slaughtered offering brought before God.",
+      "cite": "Targum Psalms 54:1, 5, 8 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads “judge me” as “avenge me,” the sense the same verb has in Deuteronomy 32:36, when the LORD judges for his people. On “cut them off in thy truth” (v. 5) he explains that God is truthful and has said he will punish talebearers and those who pursue to kill. The Ziphites were both, so David asks God to keep his own word against them.",
+      "cite": "Rashi on Psalms 54:3, 7 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Ibn Ezra",
+      "date": "12th century",
+      "text": "Abraham ibn Ezra takes the “strangers” as men not of David's people and the “oppressors” as the Ziphites themselves. He reports that Rabbi Moses (ibn Gikatilla) read “the Lord is with them that uphold my soul” to mean that God alone stands against all the others. Ibn Ezra prefers to read it as a prayer that God defend those who support David and do not inform on him.",
+      "cite": "Ibn Ezra on Psalms 54:5–6 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi places Ziph within the border of Judah and reads the two words of v. 3 as one idea in different terms. The helpers of v. 4 are men of Israel who stood by David. On v. 6 he says David will sacrifice with a willing and generous spirit once God has silenced the informers, who watched for every place his foot rested and reported it to Saul.",
+      "cite": "Radak on Psalms 54:2, 5–8 (Hebrew numbering)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hilary of Poitiers, Homily on Psalm 53 (54)",
+      "date": "c. AD 365",
+      "text": "Hilary reads the title as a figure of the Passion: an innocent man is betrayed by those among whom he should have been safe, as Christ was handed over to Herod and Pilate. He takes the name Ziphim to mean “sprinklings of the face,” a people cleansed on the face and not in faith, who received the sprinkled drops on their lips and not in their hearts. The whole psalm, he says, is Christ praying in his humanity.",
+      "cite": "Hilary, Homilies on the Psalms 53.2–4 (NPNF 2.9)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hilary of Poitiers, Homily on Psalm 53 (54)",
+      "date": "c. AD 365",
+      "text": "On “I will freely sacrifice” Hilary contrasts the sacrifices of the Law, which carried a curse on anyone who failed to offer them and so were not free. Christ, he says, broke that curse by offering himself willingly, made a curse for us (Galatians 3:13). He also treats the *Selah* after v. 3 as a change of speaker, where the prayer gives way to an answer.",
+      "cite": "Hilary, Homilies on the Psalms 53.9, 13 (NPNF 2.9)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "Augustine asks what David could offer freely. A ram from the flock, a bull from the herd, incense from Sheba? His answer is the sacrifice of praise of Psalm 50:23. On v. 7 he adds that trouble taught the psalmist how good God's name is: had he understood it before his tribulations, he might not have needed them.",
+      "cite": "Expositions on the Psalms, Psalm 54 (Latin 53), 10–11"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century AD",
+      "text": "In his guide to praying the Psalter, Athanasius tells the reader who is persecuted and slandered, as David was by the Ziphites, not to be disturbed but to sing Psalms 54 and 56 with confidence in God. He treats the titled psalms as a set of prayers for the reader's own situation, matched to the stages of David's flight, and goes on to assign Psalm 57 to the cave and Psalm 59 to the watched house.",
+      "cite": "Letter to Marcellinus (on the titled psalms of David's flight)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition of Psalms 54; Church footnotes for Psalm 54 (churchofjesuschrist.org content API)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via scripts/tools/heb.py",
+      "Brevard S. Childs, “Psalm Titles and Midrashic Exegesis,” Journal of Semitic Studies 16 (1971): 137–50",
+      "Midrash Tehillim 54 (Buber, sefaria.org); Targum Psalms 54 (Mikraot Gedolot, sefaria.org); Rashi (Judaica Press), Ibn Ezra and Radak on Psalm 54 (sefaria.org)",
+      "Hilary of Poitiers, Homily on Psalm 53, NPNF 2nd series vol. 9 (newadvent.org/fathers/3303053.htm); Augustine, Expositions on the Psalms, Psalm 54 (NPNF 1.8, newadvent.org/fathers/1801054.htm); Athanasius, Letter to Marcellinus (CSMV translation, johnsanidopoulos.com)"
+    ],
+    "checks": [
+      "Hebrew numbering: the title is Hebrew vv. 1–2, so Hebrew verse numbers run two ahead of the KJV (KJV v. 1 = Heb v. 3). All JSON references use KJV numbers.",
+      "VERIFIED (WLC, heb.py): shem (8034) twice, Heb 54:3, 8 = KJV vv. 1, 6; Elohim (430) four times, YHWH (3068) once (Heb v. 8 = KJV v. 6), Adonai once (KJV v. 4); nedabah (5071) in Heb 54:8; zarim (2114) in 54:5 vs zedim (2086) in 86:14; Ps 54:2 Heb ‘halo David mistatter immanu’ = the same four words in 1 Samuel 23:19.",
+      "VERIFIED (KJV/LDS text, showv.py): 1 Samuel 23:14–15, 19; 26:1; Joshua 15:24, 55; Psalm 86:14; Leviticus 7:16; Psalm 89:20; Proverbs 8:14 (cited in the midrash); Deuteronomy 32:36; Psalm 50:23; Galatians 3:13 (cited by Hilary).",
+      "VERIFIED (historical titles): KJV headings naming an event checked in the cached KJV notes (3, 7, 34, 51, 52, 54, 56, 57, 59, 60, 63, 142); four fall in 54–59. Wording kept to “a handful.”",
+      "VERIFIED (sefaria.org, Hebrew/Aramaic read directly): Midrash Tehillim 54:2 (parable of the small man, governor and king; strength of Torah, Prov 8:14) and 54:3 (Doeg and Ziphites; Ethan the Ezrahite, Ps 89:21 Heb); Targum Ps 54:1 (sekhel tava), 54:5 (zedonin; le‘alemin), 54:8 (be-nikhsta); Rashi 54:3, 7; Ibn Ezra 54:5–6, 8 (R. Moshe on v. 6); Radak 54:2, 5–8.",
+      "VERIFIED (newadvent.org): Hilary on Ps 53 (Latin) §§2–4 (type of the Passion; Herod and Pilate; Ziphims = sprinklings of the face; on lips not hearts), §9 (pause marks change of person), §13 (free sacrifice vs the Law's curse; Gal 3:13); Augustine Ps 54 §§10–11 (ram, bull, Sabaean frankincense; Ps 50:23; tribulation taught the goodness of the name).",
+      "VERIFIED (Athanasius, Letter to Marcellinus, CSMV translation online): Ziphites → Psalms 54 and 56; cave → 57; watched house → 59. Paraphrased; modern translation not quoted. Cited without a section number because the online text has none at this point.",
+      "VERIFIED (Childs 1971 bibliographic details and thesis via secondary descriptions; JSS 16/2, 137–50).",
+      "CLASH CHECK: 1-samuel-023 uses Midrash Tehillim 54:1–2 for Prov 29:12 and Deut 23:15, and Augustine Ps 54 §§1–3 for the Ziphites as “flourishing.” This file uses other parts of the same works (the governor/king parable, Ethan, Augustine §§10–11) and avoids both points. 1-samuel-021 uses d/r confusion for Doeg the Syrian/Edomite; the zarim/zedim point here is a different word. joshua-015 uses the lmlk Ziph stamps; not used here. No Restoration group: the Church footnotes to Psalm 54 cite only other psalms and the Topical Guide."
+    ]
+  }
+}

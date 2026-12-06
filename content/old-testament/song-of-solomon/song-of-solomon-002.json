@@ -1,0 +1,230 @@
+{
+  "book": "Song of Solomon",
+  "chapter": 2,
+  "status": "draft",
+  "overview": "The woman calls herself a rose of Sharon. He answers that she is a lily among thorns, and she calls him an apple tree among the trees of the wood. She tells of his banqueting house, asks for raisin cakes and apples to revive her because she is sick with love, and charges the daughters of Jerusalem not to stir up love before its time. A new scene follows. Her beloved comes bounding over the hills like a gazelle, looks in at her window, and calls her out into the spring. She ends with “My beloved is mine, and I am his.”\n\nIn vv. 10–14 the man's voice reaches us only through hers: she reports what her beloved “spake, and said unto me.” His invitation, “Rise up, my love, my fair one, and come away,” opens and closes the speech (vv. 10, 13). The whole spring scene is her memory of his words.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The flowers of v. 1 cannot be identified with certainty; the KJV's “rose” and “lily” are guesses. The Church's footnotes give “gazelle, fawn” for “hart” (v. 9) and “turtle-dove” for “turtle” (v. 12)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Spring in the land of Israel: the rains are over, early figs are forming and the vines are in blossom (vv. 11–13). Sharon is the coastal plain; the “mountains of Bether” (v. 17) are unidentified."
+    }
+  ],
+  "hermeneutics": "In the land of Israel almost all the rain falls between autumn and spring, and a long dry season follows. Verse 11 marks that turn: the rain is “over and gone.” Verses 12–13 then list the signs a farmer watched for. Blossoms appear, the first green figs form on the branches, the vines are in flower (the KJV's “tender grape”), and the turtledove is heard. The turtledove is a migrant that arrives in spring, so its call dates the scene as surely as the figs do. Roads that had been mud were dry again, and people could travel and work in the open. The invitation to “come away” is timed to that season, and a first hearer would have felt the timing without being told.\n\nEgyptian love songs of the 13th and 12th centuries BC treat love as a sickness that only the beloved can cure. In Papyrus Chester Beatty I a young man says his beloved does more for him than the physicians' remedies: seeing her is health. In Papyrus Harris 500 a lover plans to feign illness so that she will come with the neighbors who visit, knowing what really ails him. When the woman of v. 5 asks for raisin cakes and apples because she is “sick of love,” she speaks within the same convention. Food and fragrance can steady her, but the cure is his embrace in v. 6, and the charge of v. 7 follows at once.",
+  "breakdown": [
+    {
+      "range": "2:1",
+      "label": "The woman: a rose of Sharon, a lily of the valleys"
+    },
+    {
+      "range": "2:2",
+      "label": "The man: a lily among thorns"
+    },
+    {
+      "range": "2:3-6",
+      "label": "The woman: the apple tree, the banqueting house, sick of love"
+    },
+    {
+      "range": "2:7",
+      "label": "The woman's charge to the daughters of Jerusalem"
+    },
+    {
+      "range": "2:8-9",
+      "label": "The woman: her beloved leaps the hills to her lattice"
+    },
+    {
+      "range": "2:10-14",
+      "label": "She recalls his call: winter is past, come away"
+    },
+    {
+      "range": "2:15",
+      "label": "The little foxes that spoil the vines (speaker disputed)"
+    },
+    {
+      "range": "2:16-17",
+      "label": "The woman: “my beloved is mine”; turn like a gazelle"
+    },
+    {
+      "range": "3:1-5",
+      "label": "The night search, closed by the same charge",
+      "overflow": true
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern across the chapter; it moves in sequence, though vv. 8–17 are framed by the gazelle on the mountains.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "2:1-3",
+        "text": "Flowers and trees: each compares the other"
+      },
+      {
+        "label": "2",
+        "ref": "2:4-7",
+        "text": "The banqueting house and the charge"
+      },
+      {
+        "label": "3",
+        "ref": "2:8-14",
+        "text": "His arrival and his call into spring"
+      },
+      {
+        "label": "4",
+        "ref": "2:15-17",
+        "text": "Foxes, “my beloved is mine,” and his return"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Frame in vv. 8–17",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "2:8-9",
+            "text": "Like a roe or a young hart, on the mountains"
+          },
+          "close": {
+            "ref": "2:17",
+            "text": "Be thou like a roe or a young hart upon the mountains"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:10-13",
+            "text": "His call, opened and closed by “come away”"
+          },
+          {
+            "label": "2",
+            "ref": "2:14",
+            "text": "The dove in the clefts of the rock"
+          },
+          {
+            "label": "3",
+            "ref": "2:15-16",
+            "text": "The foxes; “my beloved is mine”"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Gazelle:** the Hebrew *tsevi* comes 3 times (vv. 7, 9, 17). It is sworn by in the charge, then becomes the picture of the lover arriving and, at the close, of the lover asked to return.",
+      "**Come away:** vv. 10 and 13 end with the same Hebrew words, “Rise up, my love, my fair one, and come away,” and the signs of spring sit between them.",
+      "**My beloved:** *dodi* comes 6 times (vv. 3, 8, 9, 10, 16, 17). Verse 16 returns later with the order reversed, “I am my beloved's, and my beloved is mine” (6:3), and once more in 7:10."
+    ]
+  },
+  "unit": {
+    "current": [
+      "longing",
+      "spring"
+    ],
+    "notes": [
+      "The chapter straddles two sections. Verses 1–7 close the first (1:1–2:7) with the charge to the daughters of Jerusalem. Verse 8 opens the second with a new scene, “The voice of my beloved!”, and that section runs on to the same charge in 3:5.",
+      "**Elsewhere:** Isaiah 35:1–2 makes the blossoming desert and “the excellency of Carmel and Sharon” signs of the LORD's glory. Jesus reads the season the same way the man does here: when the fig tree's branch is tender, “ye know that summer is nigh” (Matthew 24:32)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1832–33",
+      "text": "The JST manuscript's note that the Songs of Solomon are not inspired writings, printed with Song of Solomon 1, covers this chapter too. Joseph Smith made no changes to these verses, and the Church publishes no allegorical reading of the rose, the lily or the call into spring.",
+      "cite": "Song of Solomon 1, chapter footnote; Old Testament Revision 2, p. 97"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The Church's footnotes treat this chapter as nature poetry. They gloss “comfort me” as “refresh me” (v. 5), offer “gazelle, fawn” for the hart (v. 9), and send the turtledove of v. 12 to Jeremiah 8:7, where the turtle and the crane keep the time of their coming while God's people do not know his judgment. Verse 12 is also tagged to the Topical Guide's “Nature, Earth.”",
+      "cite": "Song of Solomon 2:5, 9, 12, footnotes; Jeremiah 8:7"
+    },
+    {
+      "group": "jewish",
+      "source": "4 Ezra (2 Esdras)",
+      "date": "c. AD 100",
+      "text": "Writing after Jerusalem's fall, the author has Ezra remind God that out of all the flowers of the world he chose one lily, and out of all the birds one dove. Then Ezra asks why God has handed his one people over to many. The lily among thorns (v. 2) and the dove of v. 14 have become names for Israel itself.",
+      "cite": "2 Esdras 5:23–28 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "The Talmud notices that the charge “I adjure you” comes three times in the Song (2:7, 3:5, 8:4) and reads them as three oaths. Israel is not to go up to the land all at once “as a wall,” not to rebel against the nations, and the nations are not to oppress Israel too harshly. Rabbi Elazar reads the gazelles and hinds as a warning: keep the oath, or your flesh will be hunted like theirs.",
+      "cite": "b. Ketubot 110b–111a"
+    },
+    {
+      "group": "jewish",
+      "source": "Song of Songs Rabbah",
+      "date": "c. 6th century AD",
+      "text": "The midrash gathers many readings of the lily among thorns (v. 2). For Rabbi Yitzhak it is Rebekah, a righteous woman raised among swindlers in Padan-aram. For Rabbi Eliezer it is Israel in Egypt, as hard for God to pluck out as a lily from a thornbush, and for Rabbi Huna it is Israel among the kingdoms: the wind bends the lily onto the thorns, but its stalk still points upward. The little foxes of v. 15, says Rabbi Yudan, are Esau and his nobles, the midrash's name for Rome.",
+      "cite": "Song of Songs Rabbah 2:2, 2:15"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum to the Song of Songs",
+      "date": "c. AD 600–800 (debated)",
+      "text": "The Targum sets vv. 8–13 on the night of the first Passover. God leaps over the mountains like a gazelle, stands behind Israel's wall, looks through the lattice and sees the blood on the doors; the winter that is past is the years of slavery. The dove in the rock (v. 14) is Israel trapped between Pharaoh's army and the sea. In v. 7 Moses charges Israel “by YY of Hosts” not to go up to Canaan before God's time, after the spies' report.",
+      "cite": "Targum to Song of Songs 2:7–14"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi hears v. 7 as Israel charging the nations not to lure her away from her beloved. On vv. 11–12 he keeps to the plain sense: winter's end opens the roads for travelers, and birds sing in Nisan, the month of Passover. He also says the midrashic readings he knows do not follow the order of the verses, and he sets out instead to read the Song as Solomon's prophecy running from the Exodus through Sinai, the tabernacle, the temple, the exiles and the second temple.",
+      "cite": "Rashi on Song 2:7, 11–12"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 415",
+      "text": "Augustine's Latin Bible read v. 4 as the bride asking, “Order love within me.” He builds a definition of virtue on it: virtue is the order of love, since even love must be loved in its right place. The sons of God in Genesis 6, he says, broke that order when they turned to the daughters of men.",
+      "cite": "City of God 15.22"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Jerusalem",
+      "date": "c. AD 350",
+      "text": "Preaching in Jerusalem beside the tomb of Christ, Cyril reads vv. 10–14 as the resurrection. The cave of the rock in v. 14 is the cave in front of the tomb, cut away when the emperor's church was built over it. The words “The winter is past” fix the season: spring, the first month of the Hebrews, when the Passover falls and Christ rose.",
+      "cite": "Catechetical Lecture 14.9–10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "AD 393",
+      "text": "Jerome hears the bridegroom's call as the passing of the old law: the winter that is over is the Old Testament, and the flowers are the Gospel. The turtledove of v. 12, “the chastest of birds,” is a type of the Savior, since naturalists said it never takes another mate. He wrote this in his defense of virginity against the monk Jovinian.",
+      "cite": "Against Jovinianus 1.30"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text and footnotes, Song of Solomon 2 (churchofjesuschrist.org study API)",
+      "Joseph Smith Papers, Old Testament Revision 2, p. 97",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Song",
+      "Noegel, “Egyptian Love Poetry, Ancient,” Encyclopedia of Erotic Literature (2006); Lichtheim, Ancient Egyptian Literature II (1976), 182–93",
+      "Sefaria: Aramaic Targum to Song of Songs 2; b. Ketubot 110b–111a; Shir HaShirim Rabbah 2:2, 2:15; Rashi on Song of Songs 2",
+      "2 Esdras 5:23–28, KJV Apocrypha (Project Gutenberg KJV text)",
+      "Augustine, City of God 15.22; Cyril of Jerusalem, Catechetical Lecture 14; Jerome, Against Jovinianus 1.30 (NPNF, newadvent.org)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text): Song 2:1–17; 3:1–5; 6:3; 7:10; 8:4; Jeremiah 8:7; Isaiah 35:1–2; Matthew 24:32; 2 Esdras 5:23–28 (KJV Apocrypha, Gutenberg).",
+      "VERIFIED (WLC, heb.py --book Song): dod (1730) 6x in ch. 2: vv. 3, 8, 9, 10, 16, 17; tsevi (6643) 3x: vv. 7 (plural), 9, 17; ra‘yati (7474) vv. 2, 10, 13; qumi lakh ra‘yati yafati ulekhi lakh identical at end of vv. 10 and 13; v. 13 semadar (5563) = blossom; v. 12 tor (8449) turtledove. Hebrew and KJV number ch. 2 the same.",
+      "VERIFIED (Church footnotes, Dec 2026): 2:5a comfort me IE refresh me; 2:9a hart OR gazelle, fawn; 2:12a flowers TG Nature, Earth; 2:12b turtle IE turtle-dove, Jer. 8:7. No JST change in ch. 2.",
+      "VERIFIED (Sefaria, Dec 2026): Targum 2:4 (house of study at Sinai), 2:7 (Moses adjures ‘by YY of Hosts, by the Mighty of the land of Israel’; spies), 2:8–13 (Passover night, wall, lattice, blood, slavery = winter), 2:14 (dove trapped at the sea); b. Ketubot 111a (three oaths from 2:7, 3:5, 8:4; R. Elazar on gazelles and hinds); Song of Songs Rabbah 2:2 (R. Yitzhak: Rebekah among swindlers; R. Eliezer: redemption from Egypt, hard to pluck; R. Huna: kingdoms, north wind bends it onto thorns, stalk upward) and 2:15 (R. Yudan: little foxes = Esau and his noblemen); Rashi on 2:7 (nations adjured; aggadic midrashim do not fit the sequence; prophecy from Exodus to second temple), 2:11–12 (no difficulty traveling; birds sing in Nisan).",
+      "VERIFIED (newadvent.org): City of God 15.22 (‘Order love within me’, virtue = order of love, sons of God); Catechetical Lecture 14.9–10 (cave of the rock in front of the sepulchre, cut away for the adornment; winter is past; Xanthicus, first month of the Hebrews, Passover); Against Jovinianus 1.30 (winter = Old Testament; flowers = Gospel; turtle ‘the chastest of birds’, type of the Saviour). Jerome's treatise dated AD 393 (standard date).",
+      "VERIFIED (secondary): Chester Beatty I lover as medicine (‘seeing her … is health’) and Harris 500 feigned sickness so the ‘sister’ comes with the neighbors (Noegel 2006, quoting the papyri). Turtledove as a spring migrant and the Levant's winter rainy season are standard natural history, not re-checked against a specific source.",
+      "CLASH CHECK (Dec 2026): proverbs-005 uses Chester Beatty I's gazelle image; job-021 uses Harris 500's harper's song; this chapter uses the lovesickness motif, which appears nowhere else. b. Ketubot 110b appears in 1-samuel-026 and nehemiah-011 for living in the land; the three oaths of 111a are new. Cyril's Lecture 14 is used in 2-kings-002 for Elijah's ascent; the Song 2 reading is new. ‘Woman at the window’ ivories (judges-005) avoided for v. 9. City of God 15.22, 4 Ezra 5 and Against Jovinianus 1.30 on the Song appear nowhere else."
+    ]
+  }
+}
