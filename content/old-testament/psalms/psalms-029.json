@@ -1,0 +1,181 @@
+{
+  "book": "Psalms",
+  "chapter": 29,
+  "status": "draft",
+  "overview": "The psalm opens by calling the heavenly beings, the “mighty,” to give the LORD glory and strength and to worship him. Then a storm crosses the land. The voice of the LORD thunders over the waters, breaks the cedars of Lebanon, makes the mountains skip like calves, flashes fire, shakes the wilderness of Kadesh and strips the forests, while everyone in his temple cries “Glory.” The LORD sits enthroned over the flood as king forever, and the psalm ends with a promise of strength and peace for his people.\n\nNotice where the strength goes. In v. 1 the heavenly beings are told to give strength to the LORD. In v. 11 the LORD gives strength to his people. The power shown in the storm is the same power promised to Israel, and the last word of a psalm full of thunder is “peace.”",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its archaic poetry has led some scholars, David Noel Freedman among them, to date it as early as the 12th–10th century BC, among the oldest psalms."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry with heavy repetition, lines that repeat and then extend a phrase. The KJV’s “unicorn” (v. 6) is the *re’em*, the wild ox, and “divideth” (v. 7) is a verb for hewing or cutting."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "A storm moves from the waters (v. 3) over Lebanon and Sirion, the Sidonian name for Hermon (Deuteronomy 3:9), to the wilderness of Kadesh (v. 8), and ends in the temple (v. 9)."
+    }
+  ],
+  "hermeneutics": "In a paper given in 1935, H. L. Ginsberg argued that Psalm 29 was originally a Phoenician hymn to a storm god, reworked for Israel’s worship. The newly found texts from Ugarit, on the Syrian coast, praised Baal as the god whose voice was thunder. The psalm’s geography points north, to Lebanon and Hermon, and its call to the *bene elim*, “sons of gods,” fits a Canaanite heavenly court. Not every scholar accepts a borrowed original, but most agree the psalm speaks in Baal’s own idiom. Read that way, it is an argument. Every power the neighbours gave the storm god, the thunder over the waters, the fire, the shaking of the mountains, is credited to the LORD, and the heavenly beings are told to give him the glory.\n\nOne Ugaritic text links Baal’s storm to a number. RS 24.245, a short hymn found at Ugarit, gives Baal “seven lightnings” and “eight storehouses of thunder.” Psalm 29 has seven thunderclaps of its own: the phrase “the voice of the LORD” occurs exactly seven times (vv. 3, 4 twice, 5, 7, 8, 9). John Day, writing in Vetus Testamentum in 1979, drew the connection between the Ugaritic sevens and the psalm. A listener who knew the Baal tradition would hear the full set of the storm god’s thunders, and would hear them assigned to someone else. The book of Revelation keeps the picture when its angel cries and “seven thunders uttered their voices” (Revelation 10:3).",
+  "breakdown": [
+    {
+      "range": "29:1-2",
+      "label": "Heavenly beings, give the LORD glory and strength"
+    },
+    {
+      "range": "29:3-4",
+      "label": "The voice of the LORD over the waters"
+    },
+    {
+      "range": "29:5-7",
+      "label": "Cedars broken, mountains skip, flames of fire"
+    },
+    {
+      "range": "29:8-9",
+      "label": "The wilderness shakes; in his temple, glory"
+    },
+    {
+      "range": "29:10-11",
+      "label": "Enthroned over the flood; strength and peace"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: worship in the heavenly court frames the storm, and strength given to the LORD returns as strength given to his people.",
+    "frame": {
+      "open": {
+        "ref": "29:1-2",
+        "text": "Give unto the LORD glory and strength; worship him"
+      },
+      "close": {
+        "ref": "29:10-11",
+        "text": "The LORD sits King; he gives his people strength"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "29:3-4",
+        "text": "The voice over many waters"
+      },
+      {
+        "label": "2",
+        "ref": "29:5-7",
+        "text": "The voice over Lebanon and Sirion"
+      },
+      {
+        "label": "3",
+        "ref": "29:8-9",
+        "text": "The voice in the wilderness; glory in the temple"
+      }
+    ],
+    "notes": [
+      "**Strength at both ends:** *‘oz*, “strength,” comes only in v. 1, given to the LORD, and in v. 11, given by the LORD to his people.",
+      "**Glory:** *kavod* occurs four times. The heavenly beings give it (vv. 1–2), the “God of glory” thunders (v. 3), and at the storm’s end everyone in the temple says it (v. 9). The call of v. 1 is answered in v. 9.",
+      "**From heaven to temple:** the psalm starts among the *bene elim* and ends with “his people,” moving from the heavenly court through the storm to Israel."
+    ]
+  },
+  "unit": {
+    "current": "david-trust",
+    "notes": [
+      "Psalm 29 stands between two prayers about strength. Psalm 28 ends with the LORD as the strength of his anointed and asks him to save his people (28:8–9); Psalm 29 ends with the LORD giving strength to his people and blessing them with peace (29:11).",
+      "**Forward:** the opening call is reused for the nations in Psalm 96:7–9 and in the song David appoints when the ark comes to Jerusalem (1 Chronicles 16:28–29), where “ye mighty” becomes “ye kindreds of the people.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 43 and 88",
+      "date": "1831 and 1832–33",
+      "text": "A thematic link, not a footnote. Two revelations to Joseph Smith use the psalm’s language of God speaking through the storm. In one the Lord asks how often he has called on his people by the voice of thunderings, lightnings, tempests and earthquakes, and warns of a day when the thunders will cry repentance to all the earth. In the other the thunder and the heaving sea are themselves a testimony that follows the testimony of his servants, as the storm of Psalm 29 is the LORD’s own voice.",
+      "cite": "D&C 43:21–25; D&C 88:90"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "The Talmud asks why the daily standing prayer has eighteen blessings. Rabbi Hillel son of Rabbi Shmuel bar Nahmani answers that they match the eighteen times David names the LORD in this psalm. When the Gemara objects that there are really nineteen blessings, Rabbi Levi finds the nineteenth in the psalm too, in the one place it names God differently: the God of glory who thunders (v. 3).",
+      "cite": "b. Berakhot 28b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "A baraita derives the order of the first three blessings of the same prayer from the psalm’s opening. Giving to the LORD from the mighty means mentioning the mighty ones of the world, the patriarchs, so the prayer opens with the blessing of the fathers. Glory and strength give the second blessing, God’s mighty deeds, and worship in the beauty of holiness gives the third, his holiness.",
+      "cite": "b. Megillah 17b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Zevachim",
+      "date": "c. AD 500",
+      "text": "The rabbis set the psalm at Sinai. When the Torah was given, the kings of the nations heard the noise and came to Balaam, fearing that God was bringing a flood, since the LORD sits upon the flood (v. 10). Balaam answered that God had sworn never to bring another flood and was giving his people strength, which is the Torah (v. 11). The kings answered with the rest of the verse, that the LORD will bless his people with peace.",
+      "cite": "b. Zevachim 116a"
+    },
+    {
+      "group": "jewish",
+      "source": "Exodus Rabbah",
+      "date": "c. 10th century AD (earlier material)",
+      "text": "The midrash reads v. 4 as a statement about how Sinai was heard. The verse says the voice of the LORD is in power, not in his power, so the voice came to each hearer according to his own strength: the old, the young, children, nursing infants, women and Moses each heard it as they could bear it. The rabbis then compare the manna, which tasted different to each who ate it.",
+      "cite": "Exodus Rabbah 5:9"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi follows the Sinai reading through the psalm. The voice over the waters is God’s thunder at the Red Sea, the flames of fire are the commandments cut onto the tablets, and the wilderness of Kadesh is Sinai itself, which the Talmud says had five names. The cedars the voice breaks are the kings of the nations, and the temple of v. 9 is the one still to be built.",
+      "cite": "Rashi on Psalm 29:3–9; b. Shabbat 89a"
+    },
+    {
+      "group": "jewish",
+      "source": "Tractate Soferim",
+      "date": "c. 8th century AD",
+      "text": "This minor tractate on scribal and synagogue practice assigns a psalm to each festival. For the Feast of Weeks, the festival that came to mark the giving of the Torah, the psalm is this one, while the next psalm in the Psalter is assigned to Hanukkah. The liturgy thus carries the rabbinic reading of the storm as Sinai into the calendar.",
+      "cite": "Soferim 18:3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek title adds a setting the Hebrew lacks, the solemn assembly of the tabernacle, which commentators often take as the closing day of the Feast of Tabernacles. The opening verse adds young rams to the gifts the sons of God bring, turning the heavenly court’s praise into temple sacrifice. In v. 6 the Greek reads Sirion as a word for the beloved one, and in v. 9 the voice strengthens the hinds.",
+      "cite": "Psalm 28:1, 6 LXX (Brenton 1851)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392–422",
+      "text": "Augustine follows the Latin title, the consummation of the tabernacle, and reads it as the perfecting of the Church in this world. The cedars of Lebanon are the proud, raised high by earthly nobility and broken by repentance. The flood of v. 10 is the deluge of this world, which the Lord first inhabits in his saints, kept safe in the Church as in the ark.",
+      "cite": "Exposition on Psalm 29 (Latin 28), 1, 5, 10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century AD",
+      "text": "Athanasius uses the psalm twice. He cites the Greek title’s going out of the tabernacle as proof that the Psalter speaks of the priesthood and the tabernacle. Later, in his guide to choosing psalms for each need, he gives it to anyone who wants to learn, in thanksgiving, what must be offered to the Lord while thinking spiritually.",
+      "cite": "Letter to Marcellinus 3, 17 (Psalm 28 in his Greek numbering)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps and --book Gen",
+      "churchofjesuschrist.org: Psalm 29 chapter heading and footnotes",
+      "Septuagint Psalm 28 (Brenton 1851, ebible.org)",
+      "H. L. Ginsberg, ‘A Phoenician Hymn in the Psalter’ (paper of 1935; bibliographic citation via secondary sources); RS 24.245 lines 3b–4 as quoted on a Psalm 29 study page; J. Day, VT 29 (1979) 143–151 (catalogue record); Freedman and Hyland, ‘Psalm 29: A Structural Analysis,’ HTR (summary)",
+      "b. Berakhot 28b, Megillah 17b, Zevachim 116a (William Davidson ed., Sefaria); Exodus Rabbah 5:9 (Sefaria 2022); Rashi on Psalms (Rosenberg, Sefaria); Tractate Soferim 18:3 (Cohen, Soncino 1965, Sefaria)",
+      "Augustine, Expositions on the Psalms (NPNF, newadvent.org 1801029); Athanasius, Letter to Marcellinus 3, 17 (Gregg translation)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Ps): ledawid is part of Heb 29:1, numbering agrees. qol YHWH (6963) vv. 3, 4, 4, 5, 7, 8, 9 = 7; YHWH 18 times (vv. 1×2, 2×2, 3×2, 4×2, 5×2, 7, 8×2, 9, 10×2, 11×2) and El in v. 3; ‘oz (5797) vv. 1, 11 only; kavod (3519) vv. 1, 2, 3, 9; bene elim v. 1; mabbul (3999) v. 10, the Genesis Flood word (Gen 6:17 and 11 more in Gen 7–11), only here in Psalms; re’em (7214) v. 6; chotsev (2672) v. 7.",
+      "VERIFIED (KJV/LDS text): Psalm 29:1–11; 28:8–9; 96:7–9; 1 Chronicles 16:28–29; Deuteronomy 3:9; Genesis 6:17; Revelation 10:3; D&C 43:21–25; D&C 88:90.",
+      "VERIFIED (Church footnotes, Dec 2026): no JST change and no Restoration cross-reference in the footnotes; the D&C entry is labeled a thematic link.",
+      "VERIFIED (online texts, Dec 2026): b. Berakhot 28b (R. Hillel b. R. Shmuel bar Nahmani: 18 mentions in Ps 29; R. Levi: 19th = ‘God of glory thunders,’ v. 3); b. Megillah 17b (patriarchs, mighty deeds, holiness from Ps 29:1–2); b. Zevachim 116a (kings to Balaam: flood?; oath, Gen 9:15; fire; ‘strength’ = Torah, 974 generations; ‘bless his people with peace’); Exodus Rabbah 5:9 (bako’ah not bekoho; elderly, young, children, nursing, women, Moses; manna); Rashi 29:1–10 (Red Sea; Mechilta on the flames; Kadesh = Sinai, Shabbat 89a; cedars = kings; temple to be built); Soferim 18:3 (Feast of Weeks: Ps 29); LXX 28:1 title and ‘young rams’, 28:6 ‘the beloved one’ (Brenton); Augustine on Ps 29 title, secs. 1, 5, 10; Athanasius, Marcellinus 3 (‘going out from the tabernacle’ in Psalm 28, Gregg note: exodiou skenes) and 17 (‘in giving thanks… what it is necessary to offer to the Lord… chant the twenty-eighth’).",
+      "VERIFIED (secondary): RS 24.245 lines 3b–4, ‘Seven lightnings (he had), eight storehouses of thunder’ (one rendering, quoted on a study page); Day, ‘Echoes of Baal’s Seven Thunders and Lightnings in Psalm XXIX and Habakkuk III 9,’ VT 29 (1979) 143–151 (catalogue record); Ginsberg on Canaanite elements in Ps 29, adaptation of praise of Baal’s voice (via Freedman–Hyland summary); Freedman’s early date. REVIEWER NOTE: Ginsberg’s paper was read in 1935 and printed in the congress proceedings later; check the citation. The Septuagint title is often linked to the last day of Tabernacles; that link is commentary, not in the Greek.",
+      "CLASH CHECK (grep content/, Dec 2026): Baal’s ‘holy voice’ theophany (KTU 1.4 VII) is used in 1-kings-019; the Lebanon–Sirion pairing in deuteronomy-003; ‘rider of the clouds’ in deuteronomy-011/033; Baal’s victory over Yamm in psalms-093 and others; none is used here. psalms-019 and psalms-020 cite Berakhot 28b for the eighteen psalms count, a different explanation on the same page. exodus-018 cites Zevachim 116a for what Jethro heard, mentioning the kings’ trembling in one clause; here the Balaam exchange on Ps 29:10–11 is the point. job-037 and 1-kings-007 mention Ps 29 only as cross-references. No other chapter uses RS 24.245, Day 1979, Ginsberg’s Phoenician hymn thesis, Megillah 17b, Exodus Rabbah 5:9, Soferim 18:3 or Augustine on Ps 29."
+    ]
+  }
+}
