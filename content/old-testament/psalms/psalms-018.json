@@ -1,0 +1,194 @@
+{
+  "book": "Psalms",
+  "chapter": 18,
+  "status": "draft",
+  "overview": "David, the servant of the LORD, sings on the day of his deliverance from all his enemies and from Saul. He calls God his rock, fortress and high tower, and tells how the cords of death held him until the LORD came down in storm and fire, rode a cherub and drew him out of many waters. God rewarded his clean hands, lit his candle and made his way perfect. He armed the king for battle, set him at the head of the nations, and showed mercy to David and his seed for evermore.\n\nThe same song stands in 2 Samuel 22, but the psalm opens with a line Samuel lacks: “I will love thee, O LORD, my strength.” The verb is a rare one, and Jewish commentators debated whether David says “I love thee” or “I beg thy mercy.” Either way, the war song begins as a personal word to God.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David, the servant of the LORD”). The Hebrew *ledawid* can mean “by,” “for” or “of” David. Only Psalm 36 shares the title “servant of the LORD.”"
+    },
+    {
+      "label": "Date written",
+      "text": "The heading places it after David's escape from Saul and all his enemies. Radak puts it at the end of his life; Ibn Ezra, when his men swore he would fight no more (2 Samuel 21:17). Scholars often date the poem early."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The long heading is v. 1 in Hebrew, so Hebrew verse numbers run one ahead of the KJV throughout."
+    },
+    {
+      "label": "First audience",
+      "text": "Temple singers, under the “chief Musician” (see Psalm 4), and the congregation that sang the king's thanksgiving as its own."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Samuel 22 is the same song, set near the end of David's story. Its resource covers the scribal differences between the two copies."
+    }
+  ],
+  "hermeneutics": "Kings of David's world credited their gods with their victories in public inscriptions. About 840 BC Mesha, king of Moab, set up a stone at Dibon thanking Chemosh, whose high place he built because Chemosh had saved him from all the kings and let him look in triumph on all who hated him. The stone then lists Mesha's battles and building works. Psalm 18's heading and its close make the same claim in the same order: the LORD delivered the king from all his enemies (heading; v. 48) and from “them which hated me” (vv. 17, 40). David's song ends where Mesha's stone does not, with thanks sung “among the heathen” and with mercy promised to David's seed (vv. 49–50).\n\nIn the Ugaritic Baal myths of the 13th century BC, Baal is swallowed by Death and goes down to the underworld, and the land withers. When the god El dreams that the heavens rain oil and the valleys run with honey, he knows the storm god has returned, and he cries out that Mightiest Baal is alive. Psalm 18 borrows much of the storm god's imagery, with thunder, hail, lightning and the rider in the clouds (vv. 7–15). Its acclamation is different: “The LORD liveth” (v. 46) of a God who never died, and it is the king, not the god, who is drawn up from the cords of death (vv. 4–5, 16).",
+  "breakdown": [
+    {
+      "range": "18:1-3",
+      "label": "I will love thee: my rock, my fortress, my tower"
+    },
+    {
+      "range": "18:4-6",
+      "label": "The sorrows of death, and a cry heard in the temple"
+    },
+    {
+      "range": "18:7-15",
+      "label": "The LORD comes down in earthquake, cloud and fire"
+    },
+    {
+      "range": "18:16-19",
+      "label": "He drew me out of many waters into a large place"
+    },
+    {
+      "range": "18:20-24",
+      "label": "Rewarded according to the cleanness of my hands"
+    },
+    {
+      "range": "18:25-30",
+      "label": "With the merciful, merciful: God's way is perfect"
+    },
+    {
+      "range": "18:31-42",
+      "label": "God girds the king and teaches his hands to war"
+    },
+    {
+      "range": "18:43-45",
+      "label": "Head of the heathen: strangers submit"
+    },
+    {
+      "range": "18:46-50",
+      "label": "The LORD liveth: mercy to his anointed for ever"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No chiasm. Opening praise leads into three movements, rescue, the reason for it, and victory, and the song closes in praise.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "18:1-3",
+        "text": "Praise: I will love thee, my rock"
+      },
+      {
+        "label": "2",
+        "ref": "18:4-19",
+        "text": "Rescue: the LORD comes down and draws me out"
+      },
+      {
+        "label": "3",
+        "ref": "18:20-30",
+        "text": "Reason: my righteousness, and God's perfect way"
+      },
+      {
+        "label": "4",
+        "ref": "18:31-45",
+        "text": "Victory: God arms the king"
+      },
+      {
+        "label": "5",
+        "ref": "18:46-50",
+        "text": "Praise: the LORD liveth; mercy to his anointed"
+      }
+    ],
+    "notes": [
+      "**Perfect:** the adjective *tamim*, “perfect” or “upright,” comes four times: David was upright (v. 23), God is upright with the upright (v. 25), God's way is perfect (v. 30), and God makes David's way perfect (v. 32).",
+      "**Rising up:** the verb *qum*, “rise,” comes three times in the victory: enemies are not able to rise (v. 38), those that rose up are subdued (v. 39), and God lifts David above those that rise up (v. 48).",
+      "**Fewer rocks:** where 2 Samuel 22 has five rock-words, the psalm has four: *sela‘* in v. 2 and *tsur* in vv. 2 (KJV “strength”), 31 and 46. Lacking Samuel's “thou savest me from violence,” it has “save” three times, not five (vv. 3, 27, 41)."
+    ]
+  },
+  "unit": {
+    "current": "temple-entry",
+    "notes": [
+      "Psalm 18 is the first royal psalm in the group 15–24, paired in the ring with Psalms 20–21 around Psalm 19 at the center (see Psalms 19 and 20). It answers Psalm 17: the man who asked God to examine him (17:3–5) now says the LORD rewarded his righteousness, “for I have kept the ways of the LORD” (18:20–24).",
+      "**Forward:** “As for God, his way is perfect” (18:30) leads into the next psalm's “The law of the LORD is perfect” (19:7), with the same Hebrew word, and 18:22's “judgments” and “statutes” anticipate Psalm 19's praise of the law."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes on “love” and “God”",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnote on love in v. 1, the line Samuel's copy lacks, points to promises made to those who love God: Alma's hope of having “the love of God always in your hearts,” sanctification for all who love and serve him with all their might, and the Spirit God bestows on those who love him. At v. 32, where God girds David with strength, the footnote cites Ammon's boast: as to his own strength he is weak, but in God's strength he can do all things. Nephi's reminder that the Lord is able to do all things for those who exercise faith stands beside it.",
+      "cite": "Psalm 18:1 footnote a (Alma 13:29; D&C 20:31; 76:116); 18:32 footnote a (1 Nephi 7:12; Alma 26:12)"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnote on “high looks”",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "Verse 27 says God will save the afflicted people but bring down high looks. The footnote sends the reader to Isaiah's high ones hewn down as quoted by Nephi, and to Malachi's day that burns the proud as stubble as the Savior repeated it to the Nephites. The psalm's single line becomes a pattern Restoration scripture sees across history.",
+      "cite": "Psalm 18:27 footnote b (2 Nephi 20:33; 3 Nephi 25:1; D&C 29:9)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim, on “the servant of the LORD”",
+      "date": "compiled c. 9th–11th century",
+      "text": "The midrash asks why this heading calls David “the servant of the LORD.” Its answer is that when a man repents, God adds to his honor and gives him a beloved name, and David received the title only after his repentance. It adds a rule: whoever calls himself God's servant, God calls his servant, as with Abraham, Jacob and Moses. Joshua did not call himself a servant, yet at his death he was named one.",
+      "cite": "Midrash Tehillim 18:3"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim, on when the song was sung",
+      "date": "compiled c. 9th–11th century",
+      "text": "Rabbi Yudan notes that David did not sing this song until he had been reviled and the giants of Gath had fallen before him: Goliath, the man with six toes on each foot, and the four sons of the giant (2 Samuel 21:20–22), whose deaths come just before the song in Samuel. So too, the midrash says, the Messiah will not sing until he has been reviled and the kingdoms have fallen; then the new song of Psalm 98 will be sung. Rabbi Simon adds that whoever sings over a miracle done for him has his sins forgiven and becomes a new creature, as Israel did at the sea and in Deborah's day.",
+      "cite": "Midrash Tehillim 18:4–5"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi; Radak; Ibn Ezra, on “I will love thee”",
+      "date": "11th–13th century",
+      "text": "The verb in v. 1, from the root of “mercy” and “womb,” is the puzzle of the added line. Rashi reads it as love, following the Targum. Radak agrees and calls love the furthest a person can go in this world to draw near the Creator, reached by first training oneself in fear until one serves God from love even without reward. Ibn Ezra notes that the root nowhere else takes this form and offers “I seek mercy from thee,” while recording that others read it as love.",
+      "cite": "Rashi, Radak and Ibn Ezra on Psalm 18:2 (Hebrew) = 18:1 KJV"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi, on “my rock”",
+      "date": "11th century",
+      "text": "Rashi ties the first title in v. 2, my rock, to a place in David's life. When Saul and his men were closing round David in the wilderness of Maon, a message called Saul away to fight the Philistines, and the place was named Sela-hammahlekoth, “the rock of divisions” (1 Samuel 23:26–28). The Hebrew word for rock in both texts is *sela‘*, so for Rashi the title remembers a real escape.",
+      "cite": "Rashi on Psalm 18:3 (Hebrew) = 18:2 KJV"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, on the cherub",
+      "date": "c. AD 392",
+      "text": "Augustine takes the cherub God rides in v. 10 by the name's traditional meaning, fulness of knowledge. God mounted above it, he says, so that no one should come to him by knowledge alone but by love, since love is the fulfilling of the law. The swift flight on the wings of the wind shows that God cannot be grasped by bodily imagination. The theophany becomes a lesson in how God is known.",
+      "cite": "Exposition on Psalm 18 (Psalm 17 Latin), 11"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, on the people not known",
+      "date": "c. AD 392",
+      "text": "Hearing Christ as the speaker, Augustine reads v. 43, “a people whom I have not known shall serve me,” as the Gentiles, whom Christ never visited in the flesh. Verse 44 explains how: they never saw him with the eye, but they received his preachers and obeyed at the hearing of the ear. The strange children who lie and fall lame are those who held to the old and refused the new covenant.",
+      "cite": "Exposition on Psalm 18, 45–46"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century AD",
+      "text": "Athanasius gives this psalm (17 in the Greek numbering) to the reader who has been preserved from enemies and delivered from persecutors: sing it then. His use matches the heading, which sets the song on the day of deliverance rather than in the middle of danger.",
+      "cite": "Letter to Marcellinus 17"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py; Church footnotes and heading for Psalm 18 (churchofjesuschrist.org study API)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "Mesha Stele (Moabite Stone), lines 3–4: standard translations (Wikisource; Bible Gateway summary)",
+      "Ugaritic Baal Cycle, KTU 1.6 III (El's dream; ‘Mightiest Baal is alive’): standard translations as summarized in secondary sources",
+      "Midrash Tehillim 18 (Hebrew, Sefaria); Rashi on Psalms 18 (Judaica Press, Sefaria); Radak on Psalms 18 (Hebrew, Leipzig 1883, Sefaria); Ibn Ezra on Psalms 18 (Hebrew, Daat, Sefaria)",
+      "Augustine, Exposition on Psalm 18 (NPNF 1/8); Athanasius, Letter to Marcellinus, trans. Gregg (1980), paraphrased"
+    ],
+    "checks": [
+      "Hebrew numbering: the heading is Hebrew v. 1, so Hebrew = KJV + 1 throughout (Hebrew 51 verses, KJV 50). All references in the text are KJV.",
+      "VERIFIED (WLC): racham (7355) at Ps 18:2 Heb only in this psalm, absent from 2 Sam 22; tamim (8549) at Heb 18:24, 26, 31, 33 (KJV 23, 25, 30, 32) and 19:8 Heb (19:7 KJV); tsur (6697) Heb 18:3, 32, 47; sela‘ (5553) Heb 18:3; yasha‘ (3467) Heb 18:4, 28, 42 (KJV 3, 27, 41); qum (6965) Heb 18:39, 40, 49 (KJV 38, 39, 48); ‘eved (5650) only in the heading.",
+      "VERIFIED (KJV/LDS text): Psalm 18:1–50; 19:7; 36 heading; 59:10; 2 Samuel 21:17, 20–22; 22:2–3; 1 Samuel 23:26–28; Alma 13:29; 26:12; D&C 20:31; 76:116; 1 Nephi 7:12; 2 Nephi 20:33; 3 Nephi 25:1.",
+      "VERIFIED (Church footnotes, Dec 2026): 1a love → Alma 13:29; D&C 20:31; 76:116. 27b high → 2 Ne 20:33; 3 Ne 25:1; D&C 29:9. 32a God → 1 Ne 7:12; Alma 26:12. Others: 2d Heb 2:13; 6b Jonah 2:7; 26a OR with the twisted thou wilt be subtle; 28a OR lamp; 43a HEB nations; 46a Deut 5:24; 49a Rom 15:9; 50a Ps 20:6; D&C 109:80. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Midrash Tehillim 18:3 (repentance; ‘servant of the LORD’; Abraham, Jacob, Moses call themselves servant; Joshua called servant at death), 18:4 (R. Yudan; reviled; Goliath; ba‘al etsba‘ot, 2 Sam 21:20; four sons of the giant; Messiah; Ps 98:1), 18:5 (R. Simon; song over a miracle forgives sins, new creature; Exod 15; Judg 5). Rashi Heb 18:2 (ארחמך = love, Targum) and 18:3 (Sela-hammahlekoth, 1 Sam 23:28). Radak Heb 18:1 (servant), 18:2 (love the utmost; fear precedes love; Ibn Ezra cited for ‘I seek mercy’). Ibn Ezra Heb 18:1 (composed when his men swore he would not go to war again), 18:2 (racham elsewhere in the heavy stem; here qal, ‘I seek mercy’; some say ‘I love,’ Targum). Augustine Exp. Ps 18 §11 (cherubim = fulness of knowledge; by love; love the fulfilling of the law), §§45–46 (Gentiles; hearing of the ear; strange children). Marcellinus 17 (preserved from enemies, delivered from persecutors: Ps 17 LXX).",
+      "REVIEWER NOTE: Mesha Stele lines 3–4 are paraphrased from standard translations; the word rendered ‘kings’ is sometimes read ‘assailants.’ The Baal Cycle summary (Baal swallowed by Mot; El's dream of oil and honey; ‘Mightiest Baal is alive’) follows standard editions as summarized in secondary sources and was not re-read in a primary edition. ‘Fulness of knowledge’ for cherub is Augustine's traditional etymology, not a modern one.",
+      "CLASH CHECK (grep content/, Dec 2026): 2-samuel-022 covers the scribal variants, Amenhotep II's bow, the rock inclusio and its counts, Hannah's song, footnotes on D&C 76:22, 121, 136:29, 1 Ne 16:18 and Mormon 3:15, Josephus, b. Moed Katan 16b, b. Megillah 31a, Targum Jonathan, Rashi/Radak on 2 Sam 22:1, Romans 15, Hebrews 2:13 and Augustine §§1–2, 51; none of these is repeated here. 1-chronicles-011 uses the Midrash Tehillim 18 cypress story (Joab scaling the wall, 18:29), so it is not used here. 1-samuel-030 uses Leviticus Rabbah for ‘light my candle’ (18:28). psalms-020 already links 18:50 to D&C 109:80, and psalms-019 already notes the ring and the 18:50/19 link, so those are only cross-referenced. Mesha appears elsewhere only for other points (2-kings-003 etc.); no chapter uses Mesha's ‘saved me from all the kings,’ the Baal ‘is alive’ acclamation, Midrash Tehillim 18:3–5, or Augustine §§11, 45."
+    ]
+  }
+}
