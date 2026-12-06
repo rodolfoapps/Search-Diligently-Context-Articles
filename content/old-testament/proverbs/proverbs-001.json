@@ -1,0 +1,223 @@
+{
+  "book": "Proverbs",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "A title names the book “the proverbs of Solomon” and says what it is for: to make the simple shrewd, give the young knowledge, and make the wise wiser. Its motto follows: “The fear of the LORD is the beginning of knowledge” (v. 7). A father then warns his son against a gang that invites him to ambush the innocent and share one purse; their trap, he says, will catch themselves. Last, Wisdom shouts in the streets and at the city gates, rebukes the simple and the scorners, and warns that when disaster comes, those who ignored her will call and she will not answer.\n\nTwo voices call the young man, and both speak in the open. The sinners say “Come with us” (v. 11); Wisdom says “Turn you at my reproof” (v. 23). Before the book offers a single short proverb, it makes him choose between two invitations.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book names Solomon (1:1; 10:1; 25:1), “the wise” (22:17; 24:23), Agur (30:1), and Lemuel (31:1). The Talmud credits Hezekiah and his company with writing it down (cf. 25:1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its collections range from Solomon (10th century BC) to Hezekiah's scribes (about 700 BC); many scholars date the final editing to the Persian period."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry in two-line parallel verses. *Mashal* (v. 1, “proverb”) covers more than a one-line saying: comparisons, riddles (“dark sayings,” v. 6), and longer lessons like the speeches here."
+    },
+    {
+      "label": "First audience",
+      "text": "A young man addressed as “my son” (vv. 8, 10, 15) and “the simple” (v. 4). Scholars debate whether the setting is the home, the royal court, or a school for scribes."
+    }
+  ],
+  "hermeneutics": "Egyptian books of instruction opened with a heading that named the work and listed what it would do. The *Instruction of Amenemope*, from Egypt's late New Kingdom, calls itself a teaching for life and promises to show the reader how to answer one who speaks, direct him on the paths of life, make him prosper, keep him clear of evil, and save him from the mouth of strangers. Only then does it name its author, an overseer of fields, and his offices. Proverbs 1:2–6 is a heading of the same kind, a string of clauses that begin “to know,” “to receive,” “to give.” It puts the author first (v. 1) and ends its heading with the LORD instead of a résumé (v. 7).\n\nRobbery on the roads was a real risk for anyone carrying goods. In an Amarna letter of the 14th century BC (EA 8), Burna-Buriash II of Babylon complains to Pharaoh that his merchants were killed in Canaan, at Hinnatuna near Acco, and their money taken. He names two local rulers who sent the killers, and asks Pharaoh, as overlord of Canaan, to pay for the loss and put the murderers to death. The gang of vv. 11–14 proposes exactly such a scheme: wait in ambush, kill, and divide the goods. The father does not answer with the penalty the law would impose. He argues that the plan defeats itself, like a net spread in full view of the bird (vv. 17–19).",
+  "breakdown": [
+    {
+      "range": "1:1",
+      "label": "Title: the proverbs of Solomon, son of David"
+    },
+    {
+      "range": "1:2-6",
+      "label": "Purpose: wisdom for the simple, the young, and the wise"
+    },
+    {
+      "range": "1:7",
+      "label": "Motto: the fear of the LORD"
+    },
+    {
+      "range": "1:8-9",
+      "label": "The father's call: hear thy father and mother"
+    },
+    {
+      "range": "1:10-14",
+      "label": "The gang's invitation: ambush, plunder, one purse"
+    },
+    {
+      "range": "1:15-19",
+      "label": "The warning: their ambush springs on themselves"
+    },
+    {
+      "range": "1:20-23",
+      "label": "Wisdom cries in the streets and gates"
+    },
+    {
+      "range": "1:24-31",
+      "label": "Refused, she will laugh at their calamity"
+    },
+    {
+      "range": "1:32-33",
+      "label": "Two ends: the simple slain, the listener safe"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: two calls to the young man, the sinners' and Wisdom's, after a prologue. Not a chiasm.",
+    "frame": {
+      "open": {
+        "ref": "1:1-7",
+        "text": "Title, purpose, and motto"
+      },
+      "close": {
+        "ref": "1:33",
+        "text": "Whoever listens to Wisdom dwells safely"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "1:10-14",
+          "text": "Sinners call: “Come with us”"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "1:20-23",
+          "text": "Wisdom calls: “Turn you at my reproof”"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "1:15-16",
+          "text": "Their feet run to evil"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "1:24-25",
+          "text": "The hearers refuse her counsel"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "1:17-19",
+          "text": "They ambush their own lives"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "1:26-32",
+          "text": "They eat the fruit of their own way"
+        }
+      }
+    ],
+    "notes": [
+      "**Fear of the LORD:** *yir'at YHWH* stands in v. 7 and again in v. 29, where it is what the scorners “did not choose.” The book's motto returns as the charge against those who refuse Wisdom.",
+      "**Lie in wait:** the gang's two verbs in v. 11, “lay wait” and “lurk privily,” come back in v. 18 with the target turned around: “their own blood,” “their own lives.”",
+      "**My son:** the address comes three times (vv. 8, 10, 15), all in the father's speech. Wisdom never uses it; she speaks to “simple ones” and “scorners.”"
+    ]
+  },
+  "unit": {
+    "current": "father",
+    "notes": [
+      "Verses 1–7 are the prologue to the whole book; the motto comes back at the close of the first section (9:10). Michael Fox divides 1:8–9:18 into ten lectures, each opening with “my son” or “children,” and five interludes in which Wisdom or another voice speaks. This chapter holds Lecture I (vv. 8–19) and Wisdom's first speech (vv. 20–33).",
+      "**Forward:** Wisdom calls again at the gates in 8:1–3 and from the high places of the city in 9:3. **Back:** her refusal to answer late callers echoes the LORD in Judges 10:13–14, who tells Israel to cry to the gods they have chosen; Proverbs 1:29 uses the same verb, “did not choose.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 95; D&C 19",
+      "date": "1833; 1829",
+      "text": "The Church's footnote to Wisdom's promise “I will pour out my spirit unto you” (v. 23) points to two revelations. In D&C 95 the Lord prepares his apostles so that he may pour out his Spirit upon all flesh, and in D&C 19 he tells Martin Harris to pray always, with the promise that the Spirit will be poured out on him. In Proverbs the speaker is Wisdom; in both revelations the Lord speaks in the first person.",
+      "cite": "Proverbs 1:23, footnote a; D&C 95:4; 19:38"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 101",
+      "date": "December 1833",
+      "text": "The footnote to v. 28, where those who refused Wisdom call and get no answer, includes D&C 101. Speaking of the Saints driven out of Jackson County, the Lord says they were slow to hearken to his voice, “therefore, the Lord their God is slow to hearken unto their prayers.” The revelation applies the rule of vv. 24–28 to a whole people, then adds in the same passage that in the day of wrath he will remember mercy.",
+      "cite": "Proverbs 1:28, footnote b; D&C 101:7–9"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek translation adds a second line to the motto of v. 7: piety toward God is the beginning of discernment. It lacks v. 16, “their feet run to evil, and make haste to shed blood,” a line almost identical to Isaiah 59:7, and many scholars think it entered the Hebrew from Isaiah. In v. 21 the Greek sets Wisdom on the tops of the walls and at the gates of princes.",
+      "cite": "LXX Proverbs 1:7, 16, 21 (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Sirach (Ecclesiasticus)",
+      "date": "c. 180 BC",
+      "text": "Ben Sira, a Jerusalem teacher, opens his book with the same motto, “To fear the Lord is the beginning of wisdom,” and adds that it was created with the faithful in the womb. Later he has Wisdom settle in Jerusalem and names her as the book of the covenant, the law Moses commanded. Proverbs 1 never says what Wisdom is; Sirach answers that she is the Torah, the reading the rabbis and Rashi follow.",
+      "cite": "Sirach 1:14; 24:8–12, 23 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Wisdom of Solomon",
+      "date": "c. 1st century BC",
+      "text": "This Greek-Jewish book gives a gentler Wisdom. Proverbs warns that the scorners will seek her early and not find her (v. 28). Wisdom of Solomon says she is found by those who look for her, that whoever seeks her early will find her sitting at his doors, and that she goes about looking for those worthy of her. The same picture of seeking and finding makes opposite points about timing.",
+      "cite": "Wisdom of Solomon 6:12–16 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Song of Songs Rabbah",
+      "date": "c. AD 500–600",
+      "text": "Reading “the proverbs of Solomon” (v. 1), the rabbis say that until Solomon no one had a *mashal*, a comparison that brings the Torah within reach. They stack up images of him: a clever man who tied a cord through a palace full of doors, cut a path through reeds, put handles on a heavy basket, and tied rope to rope to drink from a deep well. Do not despise the parable, they add, since a king finds a lost gold coin by a wick worth a penny.",
+      "cite": "Song of Songs Rabbah 1:1:8"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi opens by saying all Solomon's words are comparisons: he likens the Torah to a good woman and idolatry to a harlot, the key he uses for the women of chs. 1–9. In v. 8 the “father” is God, who gave Moses the written and oral law, and the “mother” is the nation of Israel, whose scribes added safeguards to it. Wisdom's streets in v. 20 are the houses of study.",
+      "cite": "Rashi on Proverbs 1:1, 8, 20"
+    },
+    {
+      "group": "early-christian",
+      "source": "1 Clement; Eusebius",
+      "date": "c. AD 96; c. AD 325",
+      "text": "Writing from Rome to Corinth, Clement tells the leaders of a revolt to submit and repent, then quotes vv. 23–33 at length as the words of “the all-virtuous Wisdom.” Eusebius later records that Hegesippus, Irenaeus and “the whole company of the ancients” called the book of Proverbs by that name. Early Christians read it as Wisdom's own voice, not a collection of maxims.",
+      "cite": "1 Clement 57; Eusebius, Church History 4.22.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria",
+      "date": "c. AD 200",
+      "text": "Clement quotes vv. 2–6 and sets them against the sophists, whose snares entangle the young. The “parable” and “dark word” of v. 6, he says, are understood by those who have the Holy Spirit and search the deep things of God (1 Corinthians 2:10), and so grasp the secret in the prophecies. For him the prologue promises a hidden meaning, not only good advice.",
+      "cite": "Stromata 2.2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hippolytus of Rome",
+      "date": "c. AD 200–235",
+      "text": "In the surviving fragments of his commentary on Proverbs, Hippolytus calls proverbs signposts that revive travelers worn out by the long road to God. He reads “Solomon” in v. 1 as “the peacemaker,” and the true peacemaker as Christ the Saviour. The title adds “son of David,” he says, so the reader knows these are the words of the Solomon to whom God promised a wise heart (1 Kings 3:12).",
+      "cite": "Hippolytus, On Proverbs, fragment on 1:1 (ANF 5)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Prov",
+      "churchofjesuschrist.org: Proverbs 1 footnotes (1a, 23a, 28b, 7a); D&C 95:4c cross-reference to Prov 1:23",
+      "Fox, Proverbs 1–9 (Anchor Bible, 2000), for the lecture/interlude scheme",
+      "Instruction of Amenemope, prologue: Lichtheim, Ancient Egyptian Literature II (1976), 148–149 (paraphrased; modern translation)",
+      "Amarna letter EA 8: Moran, The Amarna Letters (1992), via Wikipedia “Amarna letter EA 8” (paraphrased)",
+      "Septuagint Proverbs 1 (Brenton, ebible.org)",
+      "Sirach 1; 24 and Wisdom of Solomon 6 (KJV Apocrypha, ebible.org)",
+      "Song of Songs Rabbah 1:1:8; Rashi on Proverbs 1; b. Bava Batra 15a (sefaria.org)",
+      "1 Clement 57 (ANF 9) and Eusebius, Church History 4.22 (NPNF 2.1), newadvent.org; Hippolytus, fragments On Proverbs (ANF 5), newadvent.org/fathers/0502.htm"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Prov): beni (1121 + suffix) at 1:8, 10, 15 (1:1 is ben David); yir'at (3374) YHWH at 1:7, 29; 'arav (693) and tsafan (6845) both at 1:11 and 1:18; 1:7 reshit (7225). Hebrew and KJV number Proverbs 1 the same (33 verses).",
+      "VERIFIED (KJV/LDS text): Proverbs 1:1–33; 8:1–3; 9:3, 10; Judges 10:13–14; Isaiah 59:7; 1 Kings 3:12; D&C 95:4; 19:38; 101:7, 9.",
+      "VERIFIED (Church footnotes, Dec 2026): 1:23a Isa. 42:1; D&C 19:38; 95:4. 1:28b … Jer. 2:28; D&C 101:7. D&C 95:4c lists Prov. 1:23.",
+      "VERIFIED (b. Bava Batra 15a, Sefaria): Hezekiah and his colleagues wrote Isaiah, Proverbs, Song of Songs, Ecclesiastes (Author bullet).",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX 1:7 (‘piety toward God is the beginning of discernment’), 1:16 absent (‘see Appendix’), 1:21 (top of the walls, gates of princes); Sirach 1:14 KJV, 24:23 KJV (book of the covenant, the law Moses commanded); Wisdom 6:12–16 KJV (found of such as seek her; seeketh her early; sitting at his doors; goeth about seeking such as are worthy); Song Rabbah 1:1:8 (until Solomon no mashal; skein through palace; reeds; basket handles; rope to rope at the deep well; wick worth an isar finds the gold coin); Rashi 1:1, 1:8, 1:20; 1 Clement 57 (‘all-virtuous Wisdom’, quotes Prov 1:23–33); Eusebius HE 4.22.8 (Hegesippus, Irenaeus and the whole company of the ancients); Hippolytus fragment on Proverbs 1:1 (signposts; peacemaker = Christ; 1 Kings 3:12).",
+      "VERIFIED (secondary): Amenemope prologue (Lichtheim II 148–149: teaching for life; how to answer one who speaks; paths of life; prosper; steering clear of evil; save him from the mouth of strangers; then the author, overseer of fields). EA 8 (Burna-Buriash II; merchants killed at Hinnatuna in Canaan, money taken; Shum-Adda and Shutatna of Akka named; asks compensation and execution).",
+      "REVIEWER NOTE: the view that LXX lacks 1:16 because the Hebrew line came in from Isaiah 59:7 is presented as ‘many scholars’; the omission itself is verified. Song of Songs Rabbah dating is approximate. D&C 19 is dated to 1829 per the current section heading (summer 1829); please confirm.",
+      "CLASH CHECK (Dec 2026): Amenemope appears in deuteronomy-019, -025, -027 and 1-kings-004 for boundary stones and scales, not the prologue; the Proverbs 22 writer has Amenemope's thirty chapters, and this chapter uses only the heading form (not the ‘answer to one who sends’ line, which belongs to 22:21). No chapter uses EA 8. Ptahhotep's father-son frame (job-008, -015, -032) and Mot's swallowing (numbers-016) were set aside. No other chapter uses Song Rabbah 1:1:8, Wisdom 6:12–16, Sirach 1:14, 1 Clement 57, Eusebius HE 4.22.8, or Hippolytus on Proverbs."
+    ]
+  }
+}

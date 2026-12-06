@@ -1,0 +1,175 @@
+{
+  "book": "Nehemiah",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "The high priest Eliashib and his fellow priests begin at the sheep gate, and the list walks once around Jerusalem, section by section, until it returns there. Each stretch of wall or gate has its builders: priests and Levites, district rulers, men from Jericho, Gibeon, Tekoa and Zanoah, goldsmiths, perfumers and merchants, and Shallum with his daughters. Many repair the wall opposite their own houses. Only one group refuses: the nobles of Tekoa would not put their necks to the work, though the men of Tekoa built two sections.\n\nThe chapter reads like a ledger, and that is its point. Nehemiah records who did the work and where, by name, so that the wall belonged to the people who built it. The one note of blame is just as specific.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "445 BC, during the fifty-two days of building that ended on the twenty-fifth of Elul (6:15)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The circuit of Jerusalem’s wall, with its gates and towers; builders came from Jericho, Gibeon, Mizpah, Beth-haccerem, Beth-zur, Keilah, Tekoa and Zanoah, and from the districts of Jerusalem itself."
+    }
+  ],
+  "hermeneutics": "The chapter names gates, towers and houses but gives almost no distances, and archaeologists have argued over its line for a century. Kathleen Kenyon’s excavations on the eastern slope of the City of David (1961–67) found that the city of the kings had reached far down toward the spring, and that this lower wall was never rebuilt. In Nehemiah’s rebuilding, she concluded, “the wall followed the crest” of the ridge, a shorter and partly new line. Verse 8 may mark such a cut. Its verb, rendered “fortified” in the KJV, usually means “leave,” and some scholars read it as saying the builders left part of the old city outside the wall, as far as the broad wall.\n\nThe date of the remains is still disputed. In 2007 Eilat Mazar announced that a tower on the eastern slope, long assigned to the 2nd century BC, was built in the 5th, on the basis of pottery and arrowheads found beneath it, and she linked it to Nehemiah; Ephraim Stern agreed. Israel Finkelstein replied that the finds were not securely tied to the structure, and in 2008 he argued that no Persian-period city wall had yet been found in Jerusalem. He proposed that the list of Nehemiah 3 may reflect the later Hasmonean wall. Most scholars still read it as a 5th-century record, but the stones themselves have not settled the question.",
+  "breakdown": [
+    {
+      "range": "3:1-2",
+      "label": "The high priest builds and sanctifies the sheep gate"
+    },
+    {
+      "range": "3:3-5",
+      "label": "The fish gate; Tekoa’s nobles refuse the work"
+    },
+    {
+      "range": "3:6-12",
+      "label": "The old gate to the broad wall and furnaces"
+    },
+    {
+      "range": "3:13-14",
+      "label": "The valley gate and the dung gate"
+    },
+    {
+      "range": "3:15-19",
+      "label": "Fountain gate, Siloah, David’s tombs, the armoury"
+    },
+    {
+      "range": "3:20-27",
+      "label": "The high priest’s house to Ophel and the water gate"
+    },
+    {
+      "range": "3:28-32",
+      "label": "Horse gate and east gate, back to the sheep gate"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the circuit starts and ends at the sheep gate, so the list walks once around the city, counterclockwise from the north-east.",
+    "frame": {
+      "open": {
+        "ref": "3:1",
+        "text": "Eliashib and the priests build the sheep gate"
+      },
+      "close": {
+        "ref": "3:32",
+        "text": "Goldsmiths and merchants repair unto the sheep gate"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "3:1-12",
+        "text": "North and west: towers, fish gate, old gate, broad wall"
+      },
+      {
+        "label": "2",
+        "ref": "3:13-19",
+        "text": "South: valley, dung and fountain gates"
+      },
+      {
+        "label": "3",
+        "ref": "3:20-32",
+        "text": "East: houses of priests, Ophel, horse and east gates"
+      }
+    ],
+    "notes": [
+      "**Strengthened:** the verb *ḥazaq*, “make strong,” comes 35 times, behind most of the KJV’s “repaired” (vv. 4–32). It returns in 4:17, where the builders “held” their weapons.",
+      "**Next and after:** the list moves by “next unto him” until v. 16, then mostly by “after him” (*’aḥar*, 16 times in vv. 16–31).",
+      "**Gates:** five gates receive the full formula of doors, locks and bars (vv. 3, 6, 13, 14, 15). The sheep gate, named first, has doors only, and it alone is sanctified (v. 1)."
+    ]
+  },
+  "unit": {
+    "current": "wall",
+    "notes": [
+      "Chapters 3–6 tell the building of the wall. Chapter 3 lays out the plan of work before the opposition of chapters 4 and 6 and the debt crisis of chapter 5 interrupt it; 6:15 reports the end.",
+      "**Back:** the gates of the night ride (2:13–15) are rebuilt here in the same order: valley, dung, fountain. **Forward:** at the dedication two companies walk this wall in opposite directions and meet at the temple (12:31–40), fulfilling Jeremiah’s promise of a city built from the tower of Hananeel to the corner gate (Jeremiah 31:38)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes to vv. 1, 15",
+      "date": "LDS edition, 1979 (current)",
+      "text": "At Eliashib the high priest, who builds and sanctifies the first gate, the footnote sends readers to the Topical Guide on the Aaronic Priesthood. A revelation of 1835 describes that priesthood as conferred on Aaron and his seed and as having power in administering outward ordinances (D&C 107:13–14), which places the priests’ labor on the sheep gate within the work of temple service. At the pool of Siloah (v. 15) another footnote points to the pool where Jesus sent a blind man to wash and see (John 9:7), and to Isaiah’s “waters of Shiloah that go softly” (Isaiah 8:6).",
+      "cite": "Nehemiah 3:1 footnote a (TG Priesthood, Aaronic); 3:15 footnote b; D&C 107:13–14; John 9:7"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93–94",
+      "text": "Josephus sums up the chapter in a sentence: Nehemiah had the rulers measure the wall and divide the work among the people by villages and cities, as each one’s ability allowed, and promised that he and his servants would help. He then explains that the builders were called Jews from the day they came up from Babylon, after the tribe of Judah, which came first to the land. The names are gone, but the principle of work assigned by town remains.",
+      "cite": "Antiquities 11.5.7 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Ben Sira (Ecclesiasticus)",
+      "date": "c. 180 BC",
+      "text": "Ben Sira’s praise of famous men remembers Nehemiah for this chapter’s work, as the one who “raised up for us the walls that were fallen,” set up the gates and bars, and rebuilt the ruins. Just before, he praises Zerubbabel and Jeshua for the temple, but Ezra is not named anywhere in the list. For Ben Sira, Nehemiah’s memorial is the wall, and his words answer the report of 1:3 and 2:17 that the walls lay broken and the gates burned.",
+      "cite": "Sirach 49:11–13 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Maccabees",
+      "date": "2nd century BC",
+      "text": "A letter at the start of 2 Maccabees invites Egyptian Jews to keep the purification of the temple in Chislev, and connects that feast with the fire given when Nehemiah offered sacrifice, “after that he had builded the temple and the altar.” Nehemiah 3 gives the temple area only the high priest’s gate, and Ezra 6:15 dates the temple’s completion about seventy years before Nehemiah. Josephus too has Nehemiah ask to finish the temple (Antiquities 11.5.6), so the builder of the walls was remembered as a builder of the sanctuary as well.",
+      "cite": "2 Maccabees 1:18 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "commentary printed under Rashi’s name, medieval",
+      "text": "The commentary explains that “they sanctified it” (v. 1) means the gate was hallowed with the sanctity of the city. Each crew, it says, built until its measured share was done, and men built opposite their own houses where their lot fell. The nobles of Tekoa were its wealthy men, and “the work of their Lord” they refused was the service of God himself. In v. 8 it reads the puzzling verb as filling Jerusalem with earth up to the broad wall to strengthen it.",
+      "cite": "Rashi on Nehemiah 3:1, 5, 8, 10"
+    },
+    {
+      "group": "jewish",
+      "source": "Malbim",
+      "date": "1809–1879",
+      "text": "Malbim traces the route. The sheep gate stood at the middle of the eastern wall, opposite the temple, and the builders went north, then west, then east along the south side back to their starting point. He explains the sanctifying of v. 1 by that position facing the temple, pointing to the two thanksgiving companies of chapter 12, which met there and went on into the house of God. He also separates the two verbs of the list: “built” is used where a stretch had fallen and was raised again, “repaired” where standing wall was only strengthened.",
+      "cite": "Malbim on Nehemiah 3:1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria, Stromata",
+      "date": "c. 198–203",
+      "text": "In his chronology of the Hebrew past, written to show that the Hebrew scriptures are older than Greek wisdom, Clement places Nehemiah after Haggai and Zechariah. He calls him “the chief cup-bearer of Artaxerxes” and says he built the city of Jerusalem and restored the temple, and he gives his father’s name in the Greek form Acheli. Like 2 Maccabees and Josephus, Clement credits the builder of the walls with the temple too.",
+      "cite": "Stromata 1.21 (ANF 2)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter 53",
+      "date": "AD 394",
+      "text": "Writing to Paulinus about how to study scripture, Jerome takes the names Ezra and Nehemiah to mean the Lord’s helper and his consoler, and singles out the families to whom the building of the walls and towers was assigned. Such lists, he insists, carry one meaning on the surface and another beneath it. In his Latin translation of v. 8 he kept the usual sense of the Hebrew verb, saying the builders left (*dimiserunt*) Jerusalem as far as the wall of the broader street, where the KJV says “fortified.”",
+      "cite": "Letter 53.8 (NPNF 2.6); Vulgate Nehemiah 3:8"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Williamson, Ezra, Nehemiah (WBC, 1985); Blenkinsopp, Ezra–Nehemiah (OTL, 1988)",
+      "C. G. Tuland, “‘zb in Nehemiah 3:8: A Reconsideration of Maximalist and Minimalist Views,” AUSS 5 (1967), quoting K. M. Kenyon, Archaeology in the Holy Land (1965) and BA 27 (1964)",
+      "E. Mazar’s 2007 announcement (Associated Press report, November 2007, with E. Stern’s and I. Finkelstein’s responses); I. Finkelstein, “Jerusalem in the Persian (and Early Hellenistic) Period and the Wall of Nehemiah,” JSOT 32.4 (2008)",
+      "Josephus, Antiquities 11.5.6–7 (Whiston); Sirach 49:11–13 and 2 Maccabees 1:18 (KJV Apocrypha, Project Gutenberg 124); Rashi and Malbim on Nehemiah 3 (Sefaria)",
+      "Clement, Stromata 1.21 (ANF 2); Jerome, Letter 53.8 (NPNF 2.6), newadvent.org; Vulgate Nehemiah 3:8",
+      "Church footnotes to Nehemiah 3 (churchofjesuschrist.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Neh): ḥazaq (2388) 35x in 3:4–32; ’aḥar (310) 16x in 3:16–31; ḥazaq at 4:11 Hebrew = KJV 4:17 (‘held’). KJV ‘the locks thereof, and the bars thereof’ in vv. 3, 6, 13, 14, 15; the sheep gate (v. 1) has doors only and is the only gate ‘sanctified’. Hebrew and KJV number ch. 3 the same through v. 32 (Hebrew 3:33–38 = KJV 4:1–6).",
+      "VERIFIED (KJV/LDS text): Nehemiah 3:1–32; 2:13–15; 4:17; 6:15; 12:31–40; Jeremiah 31:38; Ezra 6:15; D&C 107:13–14; John 9:7.",
+      "VERIFIED (Church footnotes, Dec 2026): 3:1a TG Priesthood, Aaronic; 3:15b Isa. 8:6; John 9:7. No JST.",
+      "VERIFIED (online texts, Dec 2026): Kenyon via Tuland (lower wall not rebuilt; ‘the lower slopes of the eastern ridge were abandoned, and the wall followed the crest’; excavations 1961–67); Mazar 2007 (tower redated to 5th c. BC from pottery and arrowheads beneath it; Stern agrees; Finkelstein: finds not tied to the structure); Finkelstein JSOT 2008 (no Persian-period wall found; Neh 3 may reflect the Hasmonean First Wall); Ant. 11.5.7 (rulers measure the wall, divide by villages and cities; name ‘Jews’ from Judah); Sirach 49:11–13 KJV (Zorobabel; Jesus son of Josedec; Neemias ‘raised up for us the walls that were fallen, and set up the gates and the bars’); 2 Macc 1:18 KJV (‘purification of the temple’ on 25 Casleu; ‘after that he had builded the temple and the altar’); Rashi 3:1, 5, 8, 10; Malbim 3:1 (route; sheep gate mid-east wall opposite the temple; ch. 12 processions); Stromata 1.21 (‘Nehemiah, the chief cup-bearer of Artaxerxes, the son of Acheli the Israelite, built the city of Jerusalem and restored the temple’); Jerome Letter 53.8 (‘the Lord’s helper and His consoler’; ‘the several families to which the task of building the walls and towers was assigned’; surface and below); Vulgate 3:8 ‘et dimiserunt Jerusalem usque ad murum plateae latioris’.",
+      "INTERPRETATION: the reading of ‘azav in v. 8 as ‘left out’ is Tuland’s (and others’); it is given as one scholarly reading, alongside the KJV’s ‘fortified’ and Rashi’s ‘filled with earth’.",
+      "CLASH CHECK (grep content/, Dec 2026): 1-chronicles-009 uses the small size and population of Persian Jerusalem, and 1-chronicles-017 uses the Yehud districts and coins; neither point is made here. 2-samuel-005 uses Eilat Mazar’s Large Stone Structure (David’s palace); her 2007 tower claim and Finkelstein’s 2008 reply on Nehemiah’s wall appear nowhere else. joshua-006 and 1-kings-016 cite Kenyon on Jericho and Samaria; nehemiah-002 uses her eastern terraces for the night ride, this chapter her crest wall. ezra-005 and ezra-006 quote other sentences of Stromata 1.21 (the temple in seven weeks); its Nehemiah sentence is used nowhere else. 1-chronicles-001 and ruth-004 cite other parts of Jerome’s Letter 53. 2-kings-018, 2-kings-023 and 2-chronicles-035 cite Sirach 48–49 on Hezekiah and Josiah; 49:13 is used nowhere else. leviticus-006 uses 2 Maccabees 1:19–22 (the hidden fire); 1:18 is used nowhere else."
+    ]
+  }
+}

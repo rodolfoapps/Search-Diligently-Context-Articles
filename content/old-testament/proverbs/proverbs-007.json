@@ -1,0 +1,192 @@
+{
+  "book": "Proverbs",
+  "chapter": 7,
+  "status": "draft",
+  "overview": "The father tells his son to keep his commandments as the apple of his eye and to call wisdom his sister, so that she will guard him from the strange woman. Then he describes what he saw from his window at dusk: a young man without sense walking toward her corner. She meets him dressed as a harlot and kisses him. She has paid her vows, her bed is spread with Egyptian linen and spices, and her husband is away on a long journey. He follows her like an ox to the slaughter. Her house, the father warns, is the way to hell.\n\nThe woman gets the longest speech in the chapter (vv. 14–20), and the father lets her make it in full. Verse 21 calls her persuasion her “much fair speech,” and the Hebrew word there is the one the father uses for his own teaching. Two teachers are competing for the same student.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book names Solomon (1:1; 10:1; 25:1), “the wise” (22:17; 24:23), Agur (30:1), and Lemuel (31:1). The Talmud credits Hezekiah and his company with writing it down (cf. 25:1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its collections range from Solomon (10th century BC) to Hezekiah's scribes (about 700 BC); many scholars date the final editing to the Persian period."
+    },
+    {
+      "label": "Language",
+      "text": "Biblical Hebrew poetry. The KJV’s “goodman” (v. 19) is simply “the man” in Hebrew, and the second half of v. 22 is obscure; the Greek reads it quite differently."
+    },
+    {
+      "label": "First audience",
+      "text": "A son, addressed as “my son” (v. 1) and then as “children” (v. 24): young men learning their father’s words before they set up households of their own."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "The father’s earlier warnings against the strange woman: 2:16–19; 5:1–23; 6:20–35. Her rival, Wisdom, answers in 8:1–36."
+    }
+  ],
+  "hermeneutics": "The woman’s bedroom is stocked with imports. Myrrh came by caravan from southern Arabia, “aloes” is usually taken as a fragrant wood from farther east, and fine linen was Egypt’s best-known export (v. 16). Cinnamon grew only in South and Southeast Asia, yet chemists testing small Phoenician flasks from Iron Age sites in Israel, among them Tel Dor on the coast, found cinnamaldehyde, the compound that gives cinnamon its scent, in residues of the 11th to 9th centuries BC. The trade that brought it was long and costly. A first hearer would know what such a bed was worth, and that its owner’s husband travels with “a bag of money” (v. 20).\n\nHer opening line comes from the sanctuary. Israel’s law let a worshiper who brought a peace offering for a vow eat its meat that day and the next; whatever remained on the third day was burned (Leviticus 7:16–17). “This day have I payed my vows” (v. 14) means there is fresh meat at home that has to be eaten now, a feast most households saw only at festivals. The calendar is on her side too. The scene is set in the black of night (v. 9), and the husband will come home on “the day appointed” (v. 20), Hebrew *keseh*, usually taken as the full moon; the same word stands in Psalm 81:3. A moonless night means he is about two weeks away. The young man is offered a banquet, a perfumed bed and no chance of being caught, and the father answers that the road runs down to the chambers of death (v. 27).",
+  "breakdown": [
+    {
+      "range": "7:1-5",
+      "label": "Keep my words; call wisdom your sister"
+    },
+    {
+      "range": "7:6-9",
+      "label": "From the window: a senseless youth at dusk"
+    },
+    {
+      "range": "7:10-13",
+      "label": "She meets him in a harlot’s dress and kisses him"
+    },
+    {
+      "range": "7:14-20",
+      "label": "Her speech: vows paid, bed perfumed, husband away"
+    },
+    {
+      "range": "7:21-23",
+      "label": "He follows like an ox to the slaughter"
+    },
+    {
+      "range": "7:24-27",
+      "label": "Hearken: her house is the way to hell"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the father’s appeal frames a story told from his window.",
+    "frame": {
+      "open": {
+        "ref": "7:1-5",
+        "text": "Keep my words, that they may keep thee from the strange woman"
+      },
+      "close": {
+        "ref": "7:24-27",
+        "text": "Hearken unto me; go not astray in her paths"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "7:6-9",
+        "text": "The father watches a youth go toward her house"
+      },
+      {
+        "label": "2",
+        "ref": "7:10-13",
+        "text": "The woman described, then her embrace"
+      },
+      {
+        "label": "3",
+        "ref": "7:14-20",
+        "text": "Her speech in her own words"
+      },
+      {
+        "label": "4",
+        "ref": "7:21-23",
+        "text": "His fall in three animal pictures"
+      }
+    ],
+    "notes": [
+      "**A pupil and a dark night:** the rare word *ishon*, “apple” (pupil) of the eye in v. 2, returns in v. 9 as the “black” of night. Proverbs uses it only here and in 20:20. The law the son should guard like his eye is set against the darkest hour.",
+      "**Three pictures of the end:** an ox to the slaughter, a fool to the stocks (the Hebrew is obscure) and a bird to the snare (vv. 22–23). None of them knows what is coming until it arrives.",
+      "**House and way:** “house” comes 6 times (vv. 6, 8, 11, 19, 20, 27) and “way” 4 times (vv. 8, 19, 25, 27). The last verse joins them: her house is the way to Sheol."
+    ]
+  },
+  "unit": {
+    "current": "father",
+    "notes": [
+      "Chapters 1–9 alternate between a father’s lectures and the voices of Wisdom. Chapter 7 is the last lecture, opening with “My son” like the others, and the longest treatment of the strange woman. It ends at the gates of death, and 8:1 starts over with Wisdom calling out in the open.",
+      "**Back:** the same woman and the same end appear in 2:16–19 and 5:3–6. **Forward:** Folly in 9:13–18 copies her: she sits at her door, calls to the simple, offers stolen pleasures, and her guests are in the depths of hell."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnotes tie the father’s warning to Restoration scripture. Calling wisdom a sister (v. 4) points to Alma’s charge to his son Helaman, “learn wisdom in thy youth.” The woman who lies in wait at every corner (v. 12) points to D&C 10:26–27, where Satan flatters men and leads them along until he drags their souls down to hell, going to and fro in the earth. Both passages reuse the father’s own pictures: flattery, a snare, and a road that ends in hell.",
+      "cite": "Proverbs 7:4, 12, footnotes; Alma 37:35; D&C 10:26–27"
+    },
+    {
+      "group": "restoration",
+      "source": "Jacob 2",
+      "date": "c. 544–421 BC (small plates)",
+      "text": "The footnote on v. 27 sends the reader to Jacob’s sermon at the temple in the land of Nephi. Proverbs counts the strong men the woman has slain (v. 26); Jacob counts the cost to wives and children, whose hearts died, “pierced with deep wounds.” The Lord, he says, delights in the chastity of women, and whoredoms are an abomination before him. Like the father, Jacob is speaking to men, and he lays the blame on the husbands.",
+      "cite": "Proverbs 7:27, footnote b; Jacob 2:28, 31–35"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "2nd century BC",
+      "text": "The Greek translators reshaped the scene. A line added after v. 1 tells the son to honor the Lord and fear no one else. In v. 6 the woman, not the father, looks out of the window for a senseless youth, and in v. 22 he goes like an ox to slaughter, a dog to the leash and a deer shot in the liver. Hippolytus’s comment (below) works from this Greek.",
+      "cite": "LXX Proverbs 7:1a, 6, 22 (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Ben Sira",
+      "date": "c. 180 BC",
+      "text": "A Jerusalem scribe turns the father’s story into rules for young men: “Meet not with an harlot, lest thou fall into her snares.” Do not look about in the streets of the city, and do not sit with another man’s wife or drink wine with her, lest the heart incline to her; even a woman singer is a risk. Proverbs shows one evening; Sirach makes it standing policy.",
+      "cite": "Sirach 9:3–9 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Dead Sea Scrolls, 4Q184",
+      "date": "1st century BC (copy)",
+      "text": "A Qumran poem that editors call the Wiles of the Wicked Woman takes nearly all its images from this chapter. She lies in ambush in secret places, shows herself in the city squares and stands at the town gates; she sets out toward Sheol, and none who enter her house return. The poet gives her a new target, the righteous chosen ones, whom she tries to turn from the commandments. The same move, from a seductress to a picture of false teaching, appears again in Rashi.",
+      "cite": "4Q184 (Vermes, rev. Baumgarten)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Rabbi Yonatan reads v. 4 as a rule for judges. A judge should give a ruling only when the matter is as clear to him as the fact that his sister is forbidden to him; otherwise he should not rule. Rabbi Yohanan uses the verse the same way to rebuke students who offered weak explanations. The sister of v. 4 becomes a picture of certainty.",
+      "cite": "b. Sanhedrin 7b; b. Shabbat 145b"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi gives the plain sense and then a second one. Her corner (v. 8) is the harlot’s corner and also the corner of a pagan house of worship, and the man who is not at home (v. 19) is God, who has withdrawn his presence. On v. 14 he spells out the bait: she has made a great feast from her peace offerings. Read this way, the chapter warns against idolatry as much as adultery, two sins the prophets often joined.",
+      "cite": "Rashi on Proverbs 7:8, 14, 19–20"
+    },
+    {
+      "group": "jewish",
+      "source": "Maimonides, Guide for the Perplexed",
+      "date": "c. 1190",
+      "text": "Maimonides uses vv. 6–26 as his model of a parable to be read as a whole. The woman stands for the body and its pleasures, pictured as “a married woman who at the same time is a harlot” (Friedländer’s translation). He warns readers not to ask what the peace offerings or the tapestries stand for, since they only fill out the picture, exactly the details Rashi stops to explain. Solomon, he adds, closes the book with its opposite, the faithful wife who works for her household.",
+      "cite": "Guide, Introduction (Friedländer 1904)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hippolytus of Rome",
+      "date": "early 3rd century",
+      "text": "Fragments of his commentary on Proverbs survive. On v. 22 he follows the Greek, where the youth is snared like a *kepphos*, a sea bird he says is so driven by desire that it flies blindly into nets. On v. 26 he urges the reader not to admit even the first stirring of lust, because her death is everlasting and she wounds with her words. He read the book as the proverbs of Christ, the true Solomon, whose name means peacemaker.",
+      "cite": "Hippolytus, On Proverbs, on 7:22, 26 (ANF 5)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church footnotes to Proverbs 7 (churchofjesuschrist.org, LDS edition)",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton",
+      "Sirach 9 (KJV Apocrypha, ebible.org eng-kjv)",
+      "4Q184: Biblical Archaeology Society sidebar “The Seductress” (Vermes, rev. Baumgarten); Tooman, “Aphorisms and Admonitions: The Reuse of Proverbs in 4QWiles of the Wicked Woman”",
+      "b. Sanhedrin 7b; b. Shabbat 145b; Rashi on Proverbs 7; Maimonides, Guide, Prefatory Remarks (Friedländer) (sefaria.org)",
+      "Hippolytus, On Proverbs (ANF 5, ccel.org anf05.iii.iv.i.vi.i, newadvent.org 0502)",
+      "Namdar, Gilboa, Neumann, Finkelstein and Weiner, “Cinnamaldehyde in Early Iron Age Phoenician Flasks,” Mediterranean Archaeology and Archaeometry 13 (2013)",
+      "Fox, Proverbs 1–9 (Anchor Bible, 2000); Waltke, Proverbs 1–15 (NICOT, 2004)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: Hebrew and KJV number Proverbs 7 the same.",
+      "VERIFIED (WLC): ishon (380) only at 7:2, 7:9, 20:20 in Proverbs; leqach (3948) at 1:5, 4:2, 7:21, 9:9, 16:21, 16:23; bayit (1004) 6 times in ch. 7 (vv. 6, 8, 11, 19, 20, 27); derek (1870) 4 times (vv. 8, 19, 25, 27); 7:19 ha-ish (“the man”); 7:20 keseh, also Ps 81:4 Heb. (= KJV 81:3); 7:14 zivchei shelamim.",
+      "VERIFIED (KJV/LDS text): Proverbs 7:1–27; 1:5; 4:2; 2:16–19; 5:3–6; 9:13–18; 20:20; Leviticus 7:15–17; Psalm 81:3; Alma 37:35; D&C 10:26–27; Jacob 2:28, 31–35.",
+      "VERIFIED (Church footnotes, Dec 2026): 7:4a → Alma 37:35; 7:12a → D&C 10:27 (26–27); 7:27b → Prov 5:4; Jacob 2:35 (27–35); 7:17a “The Hebrew probably indicates a fragrant wood”; 7:14a IE she cynically suggests her piety. No JST change in Proverbs 7.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX 7:1a (“honour the Lord… fear none but him”), 7:6 (“she looks from a window”), 7:22 (dog to bonds, hart shot in the liver); Sirach 9:3–9 KJV; b. Sanhedrin 7b (R. Hiyya bar Abba for R. Yonatan); b. Shabbat 145b (R. Yohanan); Rashi 7:8 (corner of harlot and pagan house of worship), 7:14 (great feast), 7:19 (Shechinah removed), 7:20; Guide, Prefatory Remarks #23–24 (“a married woman who at the same time is a harlot”; do not ask about peace offerings, tapestry, goodman); Hippolytus fragments headed Prov. vii. 22 (cemphus/κεπφωθείς note) and 7:26 (ANF 5, ccel).",
+      "VERIFIED (secondary): 4Q184 imagery (ambush in secret places, city squares, gates, Sheol, the righteous elect turned from commandments) from the Vermes/Baumgarten translation as summarized by BAS; Tooman’s study names Prov 7 as its principal source. Paraphrased, no quotation.",
+      "VERIFIED (secondary): Tel Dor flasks with cinnamaldehyde, Namdar et al. 2013 (HUJI/Haifa repository: 11th–mid-9th century BC; 27 flasks from 5 sites).",
+      "CLASH CHECK (Dec 2026): judges-005 uses the ivory “woman at the window” plaques for Sisera’s mother; this chapter does not use them. exodus-030 mentions cinnamon only as an ingredient of the holy oil; the Tel Dor residue analysis is used nowhere else. Sirach 9, 4Q184, Maimonides’ Guide introduction, b. Sanhedrin 7b and Hippolytus on Proverbs 7 are not used elsewhere in content/ (grep).",
+      "REVIEWER NOTE: Jacob 2 is dated by the Book of Mormon’s own chronology (Jacob received the plates c. 544 BC; small plates handed on by c. 421 BC)."
+    ]
+  }
+}
