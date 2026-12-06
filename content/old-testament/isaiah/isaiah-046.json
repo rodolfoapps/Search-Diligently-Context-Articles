@@ -109,14 +109,14 @@
       "group": "restoration",
       "source": "LDS edition footnotes on v. 4",
       "date": "1979",
-      "text": "The promise of v. 4 that God will carry Israel to old age is footnoted to Isaiah 63:9. There the LORD, in his love and pity, “bare them, and carried them all the days of old.” The two passages frame the second half of the book with the same picture of a God who carries. Between them, the servant songs show the servant bearing the griefs of others (53:4).",
+      "text": "The promise of v. 4 that God will carry Israel to old age is footnoted to Isaiah 63:9. There the LORD, in his love and pity, “bare them, and carried them all the days of old.” The two passages frame the second half of the book with the same picture of a God who carries. Isaiah 53:4 uses the same two verbs, *nasa* and *sabal*, for the servant who has borne our griefs and carried our sorrows.",
       "cite": "Isaiah 46:4c; 63:9"
     },
     {
       "group": "jewish",
       "source": "Babylonian Talmud, Megillah",
       "date": "c. 5th–6th century AD",
-      "text": "Rav Nahman taught that all mockery is forbidden except mockery of idolatry, which is permitted. His proof is vv. 1–2, read as gods who crouch and cannot hold in their burden. The prophet's ridicule becomes a rule: idols may be laughed at. The same passage applies the permission to v. 1 by name, so that one may even call an idol by a crude nickname.",
+      "text": "Rav Nahman taught that all mockery is forbidden except mockery of idolatry, which is permitted. His proof is vv. 1–2, read as gods who crouch and cannot hold in their burden. The prophet's ridicule becomes a rule: idols may be laughed at. It is one of the rare places where the Talmud allows a coarse joke.",
       "cite": "b. Megillah 25b"
     },
     {
@@ -173,20 +173,20 @@
     "sources": [
       "KJV and Restoration scripture via scripts/tools/showv.py; Hebrew (WLC) via scripts/tools/heb.py --book Isa",
       "Church heading and footnotes, Isaiah 46 (churchofjesuschrist.org, Dec 2026)",
-      "Nabonidus Chronicle (ABC 7), trans. A. K. Grayson (livius.org); Cyrus Cylinder ll. 32–34, after Cogan (livius.org)",
+      "Nabonidus Chronicle (ABC 7), trans. A. K. Grayson (livius.org); Cyrus Cylinder ll. 32–33, after Cogan (livius.org)",
       "M. Nissinen, Prophets and Prophecy in the Ancient Near East (SBL, 2003), nos. 71 and 73 (SAA 9 1.4, 1.6)",
       "b. Megillah 25b; b. Sanhedrin 63b; Rashi on Isaiah 46 (Rosenberg translation) (sefaria.org, paraphrased); Targum Jonathan, trans. Pauli (1871)",
       "Baruch 6 and Bel and the Dragon (KJV Apocrypha, Project Gutenberg #124); Herodotus 1.183, trans. G. C. Macaulay (1890), Project Gutenberg #2707"
     ],
     "checks": [
       "VERSE NUMBERING: Hebrew and KJV agree in Isaiah 46.",
-      "VERIFIED (WLC, heb.py): ‘amas (6006) at 46:1, 3; nasa (5375) at 46:3, 4, 7; sabal (5445) at 46:4 ×2, 7; malat (4422) at 46:2, 4; ani (589) five times in 46:4; kara‘ (3766) and qaras (7164) at 46:1, 2.",
-      "VERIFIED (KJV/LDS text): Isaiah 46:1–13; 41:2, 21–24; 43:9; 44:9–20, 28; 63:9; Jeremiah 50:2; Acts 17:29; Moses 1:6; Abraham 2:8; Baruch 6:4, 26–27; Bel and the Dragon 1–22.",
+      "VERIFIED (WLC, heb.py): ‘amas (6006) at 46:1, 3; nasa (5375) at 46:3, 4, 7; sabal (5445) at 46:4 ×2, 7; malat (4422) at 46:2, 4; ani (589) five times in 46:4; kara‘ (3766) and qaras (7164) at 46:1, 2. nasa and sabal together again at 53:4.",
+      "VERIFIED (KJV/LDS text): Isaiah 46:1–13; 41:2, 21–24; 43:9; 44:9–20, 28; 53:4; 63:9; Jeremiah 50:2; Acts 17:29; Moses 1:6; Abraham 2:8; Baruch 6:4, 26–27; Bel and the Dragon 1–22.",
       "VERIFIED (Church footnotes, Dec 2026): heading ‘Idols are not to be compared with the Lord—He alone is God and will save Israel.’; 1a Bel and Nebo idol-gods, Jer 50:2; 1b ‘Instead of idols helping man, man has to carry them.’; 4c Isa 63:9; 9c Isa 44:8, 45:5, Moses 1:6; 10d Isa 44:28; 11a HEB bird of prey, symbol of Cyrus. Abraham 2:8 is not footnoted and is labelled thematic.",
-      "VERIFIED (Grayson via Livius): Nabonidus Chronicle, year 17: gods of Marad, Kish, Hursagkalamma and others entered Babylon; until the end of Ulul the gods of Akkad were entering Babylon; Kislimu to Addaru the gods Nabonidus had brought to Babylon returned to their places. Cyrus Cylinder ll. 32–34 (gods resettled).",
+      "VERIFIED (Grayson via Livius): Nabonidus Chronicle, year 17: gods of Marad, Kish, Hursagkalamma and others entered Babylon; until the end of Ulul the gods of Akkad were entering Babylon; Kislimu to Addaru the gods Nabonidus had brought to Babylon returned to their places. Cyrus Cylinder ll. 32–33 (gods resettled).",
       "VERIFIED (Nissinen 2003): SAA 9 1.6 ‘I am your great midwife, I am your excellent wet nurse’; SAA 9 1.4 (sixty great gods stood by at his birth; ‘I protected you when you were a baby’).",
       "VERIFIED (texts, Dec 2026): b. Megillah 25b (Rav Nahman, mockery of idolatry permitted, Isa 46:1–2); b. Sanhedrin 63b (Ulla at Kalnevo; names written in scripture may be mentioned, Isa 46:1); Targum 46:1 (serpents and beasts), 46:11 (sons of Abraham); Rashi 46:1, 4, 11 (Gen. Rabbah 44); Herodotus 1.183 (gold statue twelve cubits; Darius did not venture; Xerxes took it and killed the priest).",
-      "CLASH CHECK (grep content/, Dec 2026): isaiah-021 uses the Nabonidus Chronicle for Cyrus as king of Anshan, ‘without battle’ and Nabonidus at Tema; isaiah-048 now uses the Verse Account. The akitu lapse (also in psalms-026, -047, leviticus-016, numbers-029) is not used here; this chapter uses the different entry on the gods brought into Babylon and sent back. psalms-115 uses Wisdom 15 and psalms-135 the Sippar tablet; not used. 2-chronicles-004 cites Josephus, Against Apion 1.183, not Herodotus 1.183. 2-kings-016 uses another part of b. Sanhedrin 63b. Megillah 25b, the Epistle of Jeremiah, Bel and the Dragon and Herodotus 1.183 appear in no other chapter. genesis-015 and 2-kings-022 use other Esarhaddon oracles for other points.",
+      "CLASH CHECK (grep content/, Dec 2026): isaiah-021 uses the Nabonidus Chronicle for Cyrus as king of Anshan, ‘without battle’ and Nabonidus at Tema; isaiah-048 now uses the Verse Account. The akitu lapse (also in psalms-026, -047, leviticus-016, numbers-029) is not used here; this chapter uses the different entry on the gods brought into Babylon and sent back. psalms-115 uses Wisdom 15 and psalms-135 the Sippar tablet; not used. 2-chronicles-004 cites Josephus, Against Apion 1.183, not Herodotus 1.183. 2-kings-016 uses another part of b. Sanhedrin 63b. Megillah 25b, the Epistle of Jeremiah, Bel and the Dragon and Herodotus 1.183 appear in no other chapter. genesis-015 and 2-kings-022 use other Esarhaddon oracles for other points. isaiah-052 uses Cyrus Cylinder ll. 30–33 (statues sent home) in one clause and isaiah-048 the Verse Account (Cyrus restoring images); here the Nabonidus Chronicle's record of gods brought into Babylon before the fall and returned after is the main point, and the Cylinder is a clause; reviewer may want to check the three read well side by side.",
       "REVIEWER NOTE: no Church Father quoting Isaiah 46 was found in the sources checked; Acts 17:29 is offered as an echo and labelled so.",
       "SDLT: short KJV phrases only; mark [SDLT] once the translation is available."
     ]

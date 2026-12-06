@@ -1,0 +1,202 @@
+{
+  "book": "Isaiah",
+  "chapter": 12,
+  "status": "draft",
+  "overview": "Five times in chapters 5–10 a stanza of judgment ends with the same refrain: “his anger is not turned away,” and his hand is stretched out still (5:25; 9:12, 17, 21; 10:4). Chapter 12 answers it. Its first words thank the LORD because “thine anger is turned away, and thou comfortedst me” (v. 1).\n\nThe song is short, six verses in two stanzas, each opening with “in that day.” In the first, a single voice speaks, and its central line comes from the Song of the Sea after the crossing of the Red Sea: the LORD is my strength and my song, and has become my salvation (Exodus 15:2). In the second, the whole people are told to draw water from the wells of salvation and to make the LORD's deeds known in all the earth.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book is headed “the vision of Isaiah the son of Amoz” (1:1), a prophet in Jerusalem under Uzziah, Jotham, Ahaz and Hezekiah (about 740–700 BC)."
+    },
+    {
+      "label": "Date written",
+      "text": "Tradition: Isaiah's ministry; Nephi's copy (2 Nephi 22) shows the song stood on the brass plates by about 600 BC. Many scholars think it was added when chapters 1–12 were gathered into a collection."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. Verse 2 names God as *Yah YHWH*, which the KJV renders “the LORD JEHOVAH.”"
+    },
+    {
+      "label": "First audience",
+      "text": "The singer is addressed in the singular in vv. 1–2 and in the plural from v. 3. Verse 6 calls on the “inhabitant of Zion,” a feminine singular for the people of the city."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Nephi 22 (Nephi's copy). Verse 2 quotes Exodus 15:2, a line also used in Psalm 118:14."
+    }
+  ],
+  "hermeneutics": "Mesopotamian temples kept prayers for one situation above others: a god's anger. The Sumerian-Akkadian *eršaḫunga*, a “lament to soothe the heart,” was recited to calm a deity whose wrath had brought sickness or misfortune, and a family of incantations sought to appease a personal god who had turned against the speaker. The worshipper confessed sins, often sins he could not name, and begged for the god's heart to be quieted. Isaiah 12 begins after such a prayer has been answered. The speaker says “thou wast angry with me,” as those prayers do, and then reports that the anger has already turned (v. 1). Chapters 5–10 carried the threat; chapter 12 is the thanksgiving afterward, and the song asks for nothing.\n\nWater in the hill country of Judah came from a few springs and from cisterns cut into rock and plastered. Jerusalem's spring, the Gihon, lay in the Kidron valley below the city, and drawing and carrying water was daily labor, usually done by women (Genesis 24:11). In war a spring outside the walls was the first thing an enemy tried to seize, which is why Isaiah first met Ahaz at “the conduit of the upper pool” (7:3), where many think the king was inspecting the water supply against a siege. Drawing water “with joy” from wells (v. 3) pictures a city at peace, with its water open to all. The wells are named “wells of salvation,” so the ordinary chore becomes the image of deliverance.",
+  "breakdown": [
+    {
+      "range": "11:11-16",
+      "label": "The scattered gathered by a second exodus",
+      "overflow": true
+    },
+    {
+      "range": "12:1",
+      "label": "In that day: the anger turned away"
+    },
+    {
+      "range": "12:2",
+      "label": "Trust without fear: the LORD JEHOVAH my song"
+    },
+    {
+      "range": "12:3",
+      "label": "Water drawn with joy from the wells"
+    },
+    {
+      "range": "12:4-5",
+      "label": "In that day: make his name known"
+    },
+    {
+      "range": "12:6",
+      "label": "Shout, Zion: the Holy One in your midst"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: two stanzas with the same three steps, the first sung by one voice, the second by the people. Not a chiasm.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "12:1a",
+          "text": "“In that day thou shalt say”"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "12:4a",
+          "text": "“In that day shall ye say”"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "12:1b-2",
+          "text": "Praise: anger turned, God my salvation"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "12:4b-5",
+          "text": "Praise: call on his name, sing of his deeds"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "12:3",
+          "text": "Drawing water with joy"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "12:6",
+          "text": "Zion cries out and shouts"
+        }
+      }
+    ],
+    "notes": [
+      "The first panel stays private: one person, one answered anger. The second sends the song outward, to the peoples and “all the earth” (vv. 4–5). The move from singular to plural begins in v. 3, at the wells.",
+      "**Repetition to watch:** “salvation” (*yeshu‘ah*) comes three times (twice in v. 2, once in v. 3). The verb “turned away” in v. 1 is the same verb as the five-fold refrain of 5:25–10:4, now reversed.",
+      "**Exodus echo:** v. 2b repeats Exodus 15:2, the Song of the Sea. Coming right after 11:15–16, where the LORD dries the Egyptian sea and builds a highway from Assyria, the chapter reads as the song of a second exodus."
+    ]
+  },
+  "unit": {
+    "current": "call-immanuel",
+    "notes": [
+      "Chapter 12 closes the section that began with Isaiah's call in chapter 6. “In that day” links it to the gathering of 11:10–16, and the next chapter starts afresh with a heading, “The burden of Babylon” (13:1).",
+      "**Looking ahead:** Isaiah 26:1 opens another song with “In that day shall this song be sung,” and 26:4 is the other place in Isaiah where the KJV writes “JEHOVAH.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "2 Nephi 22",
+      "date": "c. 559–545 BC (Book of Mormon dating)",
+      "text": "Nephi copied the song with the rest of Isaiah 2–14 from the brass plates. His text matches the KJV except for one small wording in v. 2, “he also has become my salvation.” In his record it closes the run of chapters that open with Isaiah's call, as it does in the Bible, and Nephi's own words resume after chapter 24, in 2 Nephi 25.",
+      "cite": "2 Nephi 22:1–6"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes and chapter heading",
+      "date": "LDS edition of the Bible, 1979",
+      "text": "The chapter heading sets the song in the millennial day, when all will praise the Lord and he will dwell among them. The footnote to v. 1 says the gathered sing it. The footnote to v. 2 notes that this is one of only four places where the KJV spells out the name JEHOVAH (with Exodus 6:3, Psalm 83:18 and Isaiah 26:4) and points to the Topical Guide entry Jesus Christ, Jehovah; the Bible Dictionary identifies Jehovah as the premortal Jesus Christ.",
+      "cite": "Isaiah 12 heading; footnotes 1c, 2a; Bible Dictionary, “Jehovah”"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Isaiah",
+      "date": "Aramaic paraphrase, compiled c. 1st–5th century AD",
+      "text": "The Targum turns v. 1 into a confession: the speaker has sinned, and when he returns to the law, God's anger turns away. In v. 3 the water becomes teaching: the people will receive new instruction with joy from the chosen among the righteous. In v. 6 it is the LORD's Shekinah, his dwelling presence, that is great in Zion.",
+      "cite": "Targum Jonathan on Isaiah 12:1, 3, 6 (Pauli, 1871)"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Talmud, Sukkah",
+      "date": "c. AD 200; compiled c. AD 500",
+      "text": "At the Feast of Tabernacles the temple held a night celebration at the water drawing for the altar, and the Mishnah says that whoever never saw it never saw rejoicing in his life. The Babylonian Talmud derives the name of the rite from v. 3, “with joy shall ye draw water,” and records a quarrel over the verse between two sectarians named Sason and Simha, both Hebrew words for joy. The Jerusalem Talmud adds a reading from Rabbi Joshua ben Levi: it was called the place of drawing because there they drew the holy spirit.",
+      "cite": "m. Sukkah 5:1; b. Sukkah 48b; y. Sukkah 5:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Niddah",
+      "date": "compiled c. AD 500",
+      "text": "Rav Yosef applies v. 1 to a story of two merchants about to sail. A thorn pierced one, who could not go and cursed his luck; when he heard that the ship had sunk, he gave thanks. That, says Rav Yosef, is “I will praise thee: though thou wast angry with me”: the anger itself was the rescue.",
+      "cite": "b. Niddah 31a"
+    },
+    {
+      "group": "jewish",
+      "source": "Havdalah",
+      "date": "medieval prayer books onward",
+      "text": "The Ashkenazi blessing that closes the Sabbath on Saturday night opens with vv. 2–3, “Behold, God is my salvation; I will trust, and not be afraid,” before the blessings over wine, spices and flame. The leader says them over a cup of wine, followed by lines from the Psalms and Esther 8:16, where the Jews of Persia had light, gladness and joy after their deliverance. A song for the day of deliverance now marks the weekly passage from rest into the working week.",
+      "cite": "Siddur Ashkenaz, Havdalah"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus",
+      "date": "c. AD 180",
+      "text": "Irenaeus reads v. 2 in the Greek: “Behold my God, my Saviour.” Arguing that the Son is himself God, he takes the line as a prophecy that the one who saves is God, so that the word salvation names the Son. His argument depends on the Greek, where the same root gives both “salvation” and “Saviour.”",
+      "cite": "Against Heresies 3.10.3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Festal Letter 39",
+      "date": "AD 367",
+      "text": "In his Easter letter for 367 the bishop of Alexandria lists the books of the Old and New Testaments, the earliest surviving list that matches the 27-book New Testament. He then calls the listed books “fountains of salvation,” the Greek wording of v. 3, so that the thirsty may be satisfied with the living words in them. Isaiah's wells became a name for the canon of scripture.",
+      "cite": "Festal Letter 39.6"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Cassian, Conferences",
+      "date": "c. AD 425",
+      "text": "Cassian, recording the teaching of the Egyptian monk Theodore, sorts trials into three kinds: for proving, for improvement and for punishment. He quotes v. 1 under the second kind, as a cleansing blow that a person later gives thanks for. The reading parallels Rav Yosef's story in Niddah, where the anger that kept a man home from a sinking ship was the cause of his thanks.",
+      "cite": "Conferences 6.11"
+    },
+    {
+      "group": "early-christian",
+      "source": "The Roman Office",
+      "date": "6th century AD onward",
+      "text": "The Rule of Benedict directs that on weekdays a canticle from the prophets be sung at morning prayer, as the Roman church did. In the Roman Office, which arranged one canticle for each day of the week, the canticle for Monday was this chapter, sung in Latin as “Confitebor tibi Domine quoniam iratus es mihi,” so a song written for the gathered became a fixed part of daily monastic prayer.",
+      "cite": "Rule of Benedict 13"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Hebrew text: Westminster Leningrad Codex, via scripts/tools/heb.py",
+      "KJV and LDS scriptures via scripts/tools/showv.py; Church footnotes, chapter heading and Bible Dictionary, churchofjesuschrist.org",
+      "Maul, Herzberuhigungsklagen: Die sumerisch-akkadischen Eršaḫunga-Gebete (1988), via secondary summaries; van der Toorn, Sin and Sanction in Israel and Mesopotamia (1985)",
+      "King and Stager, Life in Biblical Israel (2001), water supply",
+      "Targum Jonathan on Isaiah, trans. Pauli (1871), via Sefaria",
+      "Mishnah Sukkah 5:1; b. Sukkah 48b; y. Sukkah 5:1; b. Niddah 31a (Sefaria, paraphrased); Siddur Ashkenaz (Sefaria)",
+      "ANF 1 (Irenaeus); NPNF 2.4 (Athanasius, Festal Letter 39); NPNF 2.11 (Cassian, Conferences); Rule of Benedict 13 (Verheyen, 1949, paraphrased)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py): yeshu‘ah 3x (12:2 twice, 12:3); 12:2 ‘Yah YHWH’; 12:2b = Exodus 15:2 ‘ozzi vezimrat yah vayhi li lishu‘ah; 12:1 yashov appecha with shuv (7725) as in the refrain (Heb 5:25; 9:11, 16, 20; 10:4 = KJV 5:25; 9:12, 17, 21; 10:4); bayyom hahu at 12:1, 4; 12:6 yoshevet (feminine). Hebrew and KJV verse numbers agree.",
+      "VERIFIED (showv.py): Isaiah 12:1–6 against 2 Nephi 22:1–6: only ‘he also has become my salvation’ (v. 2). Also checked Isaiah 5:25; 9:12, 17, 21; 10:4; 7:3; 26:1, 4; Exodus 6:3; 15:2; Psalm 83:18; 118:14; Genesis 24:11.",
+      "VERIFIED (churchofjesuschrist.org): Isaiah 12 heading; footnote 1c (the gathered sing this song); 2a (one of four times JEHOVAH written out in the KJV: Ex 6:3; Ps 83:18; Isa 26:4; TG Jesus Christ, Jehovah); Bible Dictionary ‘Jehovah’ (‘Jehovah is the premortal Jesus Christ’).",
+      "VERIFIED (texts): Targum 12:1, 3, 6 (Pauli); m. Sukkah 5:1; b. Sukkah 48b (Isa 12:3 as source); y. Sukkah 5:1 (R. Joshua b. Levi, holy spirit); b. Niddah 31a (Rav Yosef, two merchants, thorn); Havdalah opening (Isa 12:2–3); Irenaeus AH 3.10.3 (anf01); Athanasius, Festal Letter 39.6 (‘These are fountains of salvation’, npnf2-04); Cassian, Conferences 6.11 (quotes Isa 12:1 under trials for improvement, npnf2-11).",
+      "SECONDARY ONLY: eršaḫunga and personal-god appeasement incantations (Maul 1988; summaries); Monday Lauds canticle Isaiah 12 in the Roman Office (Rule of Benedict 13 says ‘canticle from the prophets, as the Roman church sings it’; the Monday assignment is from liturgical histories). REVIEWER NOTE: ‘many think’ for Ahaz inspecting the water (7:3) is a common commentary view.",
+      "CLASH CHECK (Dec 2026): Esarhaddon's Babylon text (Marduk's anger soothed; 70 years to 11) is used in deuteronomy-009 and psalms-078, so not used. Ludlul's ending (public praise in Babylon's gates) is used in job-042; not used. Zakkur and a king's public thanks are used in 1-kings-020 and psalms-138; not used. eršaḫunga not used elsewhere. Gihon appears in many files for Hezekiah's tunnel and Solomon's anointing; here only the spring outside the walls and 7:3. Sukkah water-drawing material appears in leviticus-023, psalms-121, 1-chronicles-028, 2-chronicles-006 for other points (fifteen steps, the libation); the Isa 12:3 derivation and the y. Sukkah holy-spirit line are not used elsewhere. Niddah 31a appears in psalms-139 for a different teaching (formation of the embryo). Havdalah appears in proverbs-031 only in the Rabbi Meir story. Athanasius's Festal Letter 39 and Cassian's Conferences are not used elsewhere.",
+      "SDLT: KJV wording used for Isaiah quotations; mark [SDLT] when the translation is ready."
+    ]
+  }
+}
