@@ -1,0 +1,253 @@
+{
+  "book": "Isaiah",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "The book opens with a trial. God summons heaven and earth to hear his complaint: he raised children and they rebelled, while even an ox knows its owner. Judah is a beaten body of open wounds, its towns burned, Jerusalem left standing like a watchman's hut in a field. God refuses the temple's sacrifices, feasts and prayers, because the hands raised to him are full of blood, and he calls the people to wash, do justice and plead for the widow. A lament follows: the faithful city has become a harlot, and God will smelt away her dross until she is called “the city of righteousness” again.\n\nWatch the hands. The worshippers spread out hands full of blood (v. 15), and God answers by turning his own hand against the city to purge it (v. 25). Between the two stands the offer of v. 18: scarlet sins made white as snow, if the people are willing.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book is headed “the vision of Isaiah the son of Amoz” (1:1), a prophet in Jerusalem under Uzziah, Jotham, Ahaz and Hezekiah (about 740–700 BC). The heading covers the whole book."
+    },
+    {
+      "label": "Date written",
+      "text": "Isaiah's ministry, about 740–700 BC. Many scholars think the chapter gathers oracles from different years into an opening summary of the book."
+    },
+    {
+      "label": "Date of events",
+      "text": "Vv. 7–9 picture Judah's towns burned and Jerusalem alone left standing. Many scholars match this to Sennacherib's invasion of 701 BC (chs. 36–37); others to the Syro-Ephraimite war of about 734 BC."
+    },
+    {
+      "label": "Language",
+      "text": "Biblical Hebrew poetry; the heading (v. 1) is prose."
+    },
+    {
+      "label": "First audience",
+      "text": "The rulers and people of Jerusalem and Judah, addressed as “rulers of Sodom” and “people of Gomorrah” (v. 10)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Not quoted in the Book of Mormon; Nephi's quotations begin with ch. 2 (2 Nephi 12). Hosea 1:1 and Micah 1:1 date their prophets by the same kings. Romans 9:29 quotes v. 9."
+    }
+  ],
+  "hermeneutics": "Near Eastern treaties named heaven and earth among the witnesses to a covenant, and Moses called the same two witnesses against Israel (Deuteronomy 31:28) before reciting the song that opens “Give ear, O ye heavens” (Deuteronomy 32:1). Isaiah's first words use the same pair of verbs. A Judean hearer would recognize a court convening over a broken covenant: the witnesses are summoned, the plaintiff states his case (vv. 2–3), the evidence is laid out (vv. 4–15), and terms are offered (vv. 18–20). Even the famous “let us reason together” is courtroom language: come, let us settle this case.\n\nThe oldest complete copy of this chapter is the Great Isaiah Scroll (1QIsa^a), found by Bedouin shepherds in Qumran Cave 1 in 1947. It is 17 sheets of leather sewn into a roll about 24 feet (7.3 m) long, with all 66 chapters in 54 columns, copied about 125 BC. That makes it roughly a thousand years older than the medieval manuscripts that were the oldest known Hebrew copies before its discovery. Its text agrees closely with the standard Hebrew text but differs in thousands of small details of spelling and wording. One appears in v. 15: after “your hands are full of blood” the scroll adds “your fingers with iniquity,” the same pairing found in 59:3.\n\nThe “cottage in a vineyard” and “lodge in a garden of cucumbers” (v. 8) were field shelters. A watchman put up a booth of branches to guard the crop at harvest, then left it to sag and fall once the fruit was in (Job 27:18). Jerusalem is still standing, but alone and flimsy in an emptied land.",
+  "breakdown": [
+    {
+      "range": "1:1",
+      "label": "Heading: Isaiah's vision in the days of four kings"
+    },
+    {
+      "range": "1:2-9",
+      "label": "The charge: rebel children, a beaten body, a small remnant"
+    },
+    {
+      "range": "1:10-15",
+      "label": "Sacrifices, feasts and prayers refused: hands full of blood"
+    },
+    {
+      "range": "1:16-20",
+      "label": "Wash, do justice; scarlet made white, if willing"
+    },
+    {
+      "range": "1:21-23",
+      "label": "Lament: the faithful city become a harlot"
+    },
+    {
+      "range": "1:24-26",
+      "label": "God will purge the dross and restore the judges"
+    },
+    {
+      "range": "1:27-31",
+      "label": "Zion redeemed; sinners burn like tow"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern for the whole chapter; it moves in sequence, with a small chiasm in vv. 21–26.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "1:1",
+        "text": "Heading"
+      },
+      {
+        "label": "2",
+        "ref": "1:2-9",
+        "text": "Witnesses called; the case stated"
+      },
+      {
+        "label": "3",
+        "ref": "1:10-17",
+        "text": "Worship refused; justice demanded"
+      },
+      {
+        "label": "4",
+        "ref": "1:18-20",
+        "text": "The terms: willing or refusing"
+      },
+      {
+        "label": "5",
+        "ref": "1:21-26",
+        "text": "The faithful city lost and restored"
+      },
+      {
+        "label": "6",
+        "ref": "1:27-31",
+        "text": "Two outcomes: redemption and burning"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Chiasm in vv. 21–26",
+        "type": "chiasm",
+        "center": "C",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:21a",
+            "text": "The faithful city"
+          },
+          {
+            "label": "B",
+            "ref": "1:21b-23",
+            "text": "Once full of judgment; now dross, corrupt judges"
+          },
+          {
+            "label": "C",
+            "ref": "1:24",
+            "text": "Therefore saith the Lord"
+          },
+          {
+            "label": "B′",
+            "ref": "1:25-26a",
+            "text": "Dross purged; judges restored"
+          },
+          {
+            "label": "A′",
+            "ref": "1:26b",
+            "text": "City of righteousness, the faithful city"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Frame:** “the LORD hath spoken” (v. 2) and “the mouth of the LORD hath spoken it” (v. 20) bracket the trial speech; the Hebrew verb occurs only in these two verses.",
+      "**Vv. 21–26:** “faithful city” and “righteousness” appear only in vv. 21 and 26, “dross” in vv. 22 and 25, “judge” in vv. 23 and 26. The turn comes at v. 24, where God speaks.",
+      "**Sodom:** the remnant saved the nation from Sodom's fate (v. 9), yet the next verse addresses its rulers as “rulers of Sodom.”"
+    ]
+  },
+  "unit": {
+    "current": "judah-indicted",
+    "notes": [
+      "Chapter 1 has its own heading (v. 1), and a second heading at 2:1 starts the next unit, so many readers treat the chapter as the book's overture. Its themes recur across the book: rebellion, a burned land, a remnant, Zion redeemed, the Holy One of Israel, a title Isaiah uses about 25 times.",
+      "**Looking forward:** the book ends as it began, with heaven and earth (66:1, 22), offerings God does not want (66:3), and rebels whose fire is not quenched (66:24; compare 1:31)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "3 Nephi 23",
+      "date": "AD 34; published 1830",
+      "text": "After quoting Isaiah 54 to the Nephites, the risen Jesus gives a commandment: “search these things diligently; for great are the words of Isaiah.” He explains that Isaiah spoke of all things concerning the house of Israel and so must speak to the Gentiles as well, and that all he spoke has been or will be fulfilled. The Church's footnote to Isaiah 1:1 points to this verse, and to Nephi's practice of likening Isaiah to his people (1 Nephi 19:23).",
+      "cite": "3 Nephi 23:1–3; 20:11; Isaiah 1:1, footnote b"
+    },
+    {
+      "group": "restoration",
+      "source": "Nephi on Isaiah",
+      "date": "c. 570–545 BC; published 1830",
+      "text": "Nephi read Isaiah to his family from the brass plates, and his longest block of Isaiah runs from chapter 2 through 14 (2 Nephi 12–24). Chapter 1 is not quoted anywhere in the Book of Mormon. He admits that Isaiah was hard for his people, who did not know “the manner of prophesying among the Jews,” and says the words will be plain to those filled with the spirit of prophecy.",
+      "cite": "1 Nephi 19:23; 2 Nephi 11:2, 8; 25:1–4"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 76",
+      "date": "February 1832",
+      "text": "The vision of the degrees of glory opens with Isaiah's opening words, now turned to praise: “Hear, O ye heavens, and give ear, O earth, and rejoice.” Isaiah called the witnesses to a trial; the revelation calls them to rejoice that the Lord is God and there is no other Savior. The Church's footnote to Isaiah 1:2 also links D&C 1:1–2, where the Lord's preface calls on people afar and the islands of the sea to listen.",
+      "cite": "D&C 76:1; 1:1–2; Isaiah 1:2, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 50 and 64",
+      "date": "May and September 1831",
+      "text": "Two early revelations reuse vv. 18–19. In D&C 50 the Lord invites the elders to “reason together” and explains that he will reason as a man reasons, so that they may understand; the Church's footnote to v. 18 points there. D&C 64 promises that the willing and obedient “shall eat the good of the land of Zion,” applying v. 19 to the Saints gathering in Missouri.",
+      "cite": "D&C 50:10–12; 64:34; Isaiah 1:18, footnote a"
+    },
+    {
+      "group": "jewish",
+      "source": "Lamentations Rabbah",
+      "date": "c. AD 500",
+      "text": "The midrash notices that Isaiah's lament in v. 21 opens with *eikhah*, “How,” the same word that opens Lamentations. Three prophets used it: Moses (Deuteronomy 1:12), Isaiah and Jeremiah. Rabbi Levi compares them to three friends of a noblewoman: one saw her in her prosperity, one in her wantonness, one in her disgrace.",
+      "cite": "Lamentations Rabbah 1:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Synagogue lectionary; Maimonides",
+      "date": "custom recorded 12th century",
+      "text": "Isaiah 1:1–27 is read in synagogue on the Sabbath before the fast of the Ninth of Av, which mourns the temple's destruction; the day is called Shabbat Hazon after the chapter's first word, “vision.” Maimonides lists it among three readings of rebuke, and in his custom the third reading opens at v. 21, so the chapter was heard on two Sabbaths in a row. The next Sabbath turns to Isaiah 40, “Comfort ye.”",
+      "cite": "Mishneh Torah, Prayer 13:19"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Talmud, Yoma",
+      "date": "c. AD 200–500",
+      "text": "On the Day of Atonement a strip of crimson wool was tied in the temple, and when the scapegoat reached the wilderness it turned white, says Rabbi Ishmael, citing v. 18. The Talmud adds that it turned white every year while Simeon the Righteous was high priest, and only sometimes after him. Isaiah's image of scarlet made white became a visible sign of forgiveness in the temple's own ritual.",
+      "cite": "m. Yoma 6:8; b. Yoma 39a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "c. AD 500",
+      "text": "A rabbinic teaching holds that God will not rest his presence on Israel until corrupt judges and officers are gone, and cites vv. 25–26: purge the dross, then “I will restore thy judges as at the first.” Ulla adds from v. 27 that Jerusalem will be redeemed only through righteousness. The chapter's promise of restored courts became a condition for redemption itself.",
+      "cite": "b. Shabbat 139a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Paul, Romans",
+      "date": "c. AD 57",
+      "text": "Paul quotes v. 9 from the Greek version, which reads “a seed” where the Hebrew has “a very small remnant.” He sets it beside Isaiah 10:22–23 to argue that God has always saved Israel through a remnant. In his reading the small band of Jewish believers in Jesus is that seed.",
+      "cite": "Romans 9:27–29"
+    },
+    {
+      "group": "early-christian",
+      "source": "1 Clement",
+      "date": "c. AD 96",
+      "text": "Writing from Rome to the quarreling church at Corinth, Clement gathers Old Testament calls to repentance and quotes vv. 16–20 at length. For him the passage shows that God has always offered repentance to all who turn to him. It is one of the earliest Christian uses of the chapter outside the New Testament.",
+      "cite": "1 Clement 8:4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr",
+      "date": "c. AD 155",
+      "text": "Justin quotes vv. 16–20 twice in his defense of Christianity to the emperor. First he uses them to argue that humans choose freely between good and evil, and explains that the “sword” that devours is the fire of God. Later he quotes the same verses to explain Christian baptism, the washing by which those who repent escape their sins.",
+      "cite": "First Apology 44, 61"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Pseudo-Matthew",
+      "date": "c. AD 600–625",
+      "text": "This Latin infancy gospel has Mary lay the newborn Jesus in a stall, where “the ox and the ass adored Him,” and says that v. 3 was fulfilled. The Gospels mention a manger but no animals. The story spread through medieval art, and it is the main source of the ox and the ass in later nativity scenes.",
+      "cite": "Pseudo-Matthew 14"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Blenkinsopp, Isaiah 1–39 (Anchor Bible 19, 2000); Wildberger, Isaiah 1–12 (Continental Commentary, 1991)",
+      "Ulrich and Flint, Qumran Cave 1.II: The Isaiah Scrolls (DJD 32, 2010); Israel Museum / Wikipedia (Isaiah Scroll) for physical data",
+      "LDS edition of the KJV (footnotes to Isaiah 1); 1 Nephi 19; 2 Nephi 11, 25; 3 Nephi 20, 23; D&C 1, 50, 64, 76",
+      "Lamentations Rabbah 1:1; m. Yoma 6:8; b. Yoma 39a; b. Shabbat 139a; Maimonides, Mishneh Torah, Prayer 13:19 (Sefaria)",
+      "1 Clement, trans. Lightfoot; Justin, First Apology (ANF 1); Gospel of Pseudo-Matthew (ANF 8), via newadvent.org",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC): dibber (spoken) only at vv. 2, 20; qiryah (city) and ne'emanah (faithful) only at vv. 21, 26 in vv. 21–26; tsedeq at vv. 21, 26; sig (dross) at vv. 22, 25; shafat/shofet at vv. 23, 26; yad (hand) at vv. 12, 15, 25; Sodom at vv. 9, 10; v. 8 sukkah and melunah.",
+      "VERIFIED (WLC script): qedosh yisra'el adjacent pair counted 26 times in Isaiah (one hit at 49:7 may be a tool artifact), so “about 25 times” is used.",
+      "VERIFIED (KJV/LDS text): Deut 31:28; 32:1; Job 27:18; Isa 59:3; 66:1, 3, 22, 24; Hosea 1:1; Micah 1:1; Rom 9:27–29; 3 Ne 20:11; 23:1–3; 1 Ne 19:23; 2 Ne 11:2, 8; 12:1; 25:1–4; D&C 1:1–2; 50:10–12; 64:34; 76:1.",
+      "VERIFIED (Church footnotes, churchofjesuschrist.org, Dec 2026): Isa 1:1b (1 Ne 19:23; 3 Ne 23:1); 1:2a (Deut 32:1; D&C 1:1; 76:1); 1:8b (watchman's hut); 1:18a (D&C 50:10).",
+      "VERIFIED (Sefaria, Dec 2026): Lamentations Rabbah 1:1 (eikhah; Moses, Isaiah, Jeremiah; R. Levi's parable); m. Yoma 6:8 (R. Ishmael, crimson strip, Isa 1:18); b. Yoma 39a (Simeon the Righteous); b. Shabbat 139a (judges; Isa 1:25–27; Ulla); Mishneh Torah, Prayer 13:19 (Hazon second Sabbath, ‘Eikhah hayetah’ third, Nachamu after).",
+      "VERIFIED (newadvent.org, Dec 2026): 1 Clement 8:4 (Isa 1:16–20); Justin, 1 Apol. 44 (free will; sword = fire) and 61 (baptism); Pseudo-Matthew 14 (ox and ass adored Him; Isa 1:3).",
+      "SECONDARY: 1QIsa^a physical data (17 sheets, 54 columns, ~7.34 m, c. 125 BC) from Israel Museum descriptions via Wikipedia; the v. 15 plus ‘your fingers with iniquity’ from Parry's variant catalogue citing Burrows and Watts (DJD 32 not consulted directly). Septuagint ‘seed’ in Rom 9:29 is standard (LXX Isa 1:9 sperma).",
+      "Shabbat Hazon custom (Isa 1:1–27, Sabbath before 9 Av): standard; confirmed in multiple Jewish lectionary sources.",
+      "CLASHES AVOIDED: silver cupellation is used in psalms-012, so vv. 22, 25 are not used for metallurgy; Pesachim 87 (four prophets of one era) is used in 2-kings-014 and is not used here; treaty witnesses are deuteronomy-004's main point, so here they serve only as background to Isaiah's own verbs. Great Isaiah Scroll and 3 Nephi 23:1 are assigned to this chapter; no other file uses them (grep, Dec 2026).",
+      "SDLT: short KJV phrases only; replace with SDLT wording when ready."
+    ]
+  }
+}

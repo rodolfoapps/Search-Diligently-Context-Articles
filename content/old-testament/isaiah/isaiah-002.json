@@ -1,0 +1,248 @@
+{
+  "book": "Isaiah",
+  "chapter": 2,
+  "status": "draft",
+  "overview": "A new heading introduces a vision of the last days. The mountain of the LORD's house is raised above every mountain, the nations stream to it to learn God's ways, and they beat their swords into plowshares. Isaiah calls the house of Jacob to walk in that light, then turns to what Judah actually is: full of eastern diviners, silver and gold, horses, chariots and idols. A day of the LORD is coming against everything high, from the cedars of Lebanon to the ships of Tarshish, and people will throw their idols to the moles and the bats and hide in caves when he shakes the earth.\n\nNotice the direction words. In vv. 2–4 Zion's mountain is lifted up and the nations go up to it. In vv. 11–17 everything else that is high and lifted up is brought low, until “the LORD alone shall be exalted in that day.” The chapter has room for only one height.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book is headed “the vision of Isaiah the son of Amoz” (1:1), a prophet in Jerusalem under Uzziah, Jotham, Ahaz and Hezekiah (about 740–700 BC). A second heading names him again: “The word that Isaiah the son of Amoz saw” (2:1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Isaiah's ministry, about 740–700 BC. The wealth, horses, towers and ships of vv. 7 and 15–16 fit the prosperous reigns of Uzziah and Jotham, before about 735 BC."
+    },
+    {
+      "label": "Language",
+      "text": "Biblical Hebrew poetry; v. 1 is a prose heading."
+    },
+    {
+      "label": "First audience",
+      "text": "Judah and Jerusalem, addressed as “house of Jacob” (vv. 5–6)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Nephi 12, copied by Nephi from the brass plates, with differences in most verses, the largest in vv. 5, 9–14 and 16. Micah 4:1–3 has vv. 2–4 nearly word for word."
+    }
+  ],
+  "hermeneutics": "Micah, Isaiah's younger contemporary from the Judean lowlands (Micah 1:1), has the same oracle almost word for word (Micah 4:1–3) and adds a line: every man under his vine and fig tree, with none to make him afraid. In Micah it follows directly on the threat that Zion will be plowed like a field (Micah 3:12). Scholars still debate who borrowed from whom, or whether both used an older temple song. Either way, Isaiah's hearers may have known the vision already, and he sets it at the head of a chapter that measures how far Jerusalem stands from it. Joel later turns it inside out: “Beat your plowshares into swords” (Joel 3:10).\n\nUzziah and Jotham ruled Judah's richest generation. Chronicles credits Uzziah with towers at Jerusalem's gates and in the wilderness, a large army, and engines on the walls (2 Chronicles 26:9–15), and Jotham with more towers and forts (27:3–4). Uzziah also rebuilt Elath on the Red Sea (2 Kings 14:22), the port where Judah's “ships of Tarshish,” the big long-haul merchantmen, had once been fitted out (1 Kings 22:48). Set beside those records, the targets in vv. 12–16, every high tower, every fenced wall, the ships of Tarshish, read like an inventory of Judah's own achievements.\n\nTwice the LORD rises “to shake terribly the earth,” and people flee into caves and clefts (vv. 19, 21). Judah had lived through such a day. Amos dates his preaching “two years before the earthquake” under Uzziah (Amos 1:1), and two centuries later Zechariah still recalled how the people fled from it (Zechariah 14:5). At Hazor, excavators found tilted walls and collapsed houses in an eighth-century layer that many link to that quake.",
+  "breakdown": [
+    {
+      "range": "2:1",
+      "label": "Heading: the word Isaiah saw"
+    },
+    {
+      "range": "2:2-4",
+      "label": "The LORD's house raised; nations stream to it; swords into plowshares"
+    },
+    {
+      "range": "2:5",
+      "label": "Call: walk in the light of the LORD"
+    },
+    {
+      "range": "2:6-9",
+      "label": "A land full of diviners, treasure, horses and idols"
+    },
+    {
+      "range": "2:10-11",
+      "label": "Hide in the rock; the LORD alone exalted"
+    },
+    {
+      "range": "2:12-17",
+      "label": "The day of the LORD against everything high"
+    },
+    {
+      "range": "2:18-21",
+      "label": "Idols thrown to moles and bats as the earth shakes"
+    },
+    {
+      "range": "2:22",
+      "label": "Cease from man, whose breath is in his nostrils"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "The chapter moves in sequence, from vision to indictment to judgment; its refrains form a ring around vv. 12–16.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "2:1",
+        "text": "Heading"
+      },
+      {
+        "label": "2",
+        "ref": "2:2-5",
+        "text": "The vision: Zion raised, the nations taught"
+      },
+      {
+        "label": "3",
+        "ref": "2:6-9",
+        "text": "The reality: Jacob full of the nations' ways"
+      },
+      {
+        "label": "4",
+        "ref": "2:10-21",
+        "text": "The day of the LORD"
+      },
+      {
+        "label": "5",
+        "ref": "2:22",
+        "text": "Closing warning"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Refrains in vv. 10–21",
+        "type": "chiasm",
+        "center": "C",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "2:10",
+            "text": "Into the rock, for fear of the LORD"
+          },
+          {
+            "label": "B",
+            "ref": "2:11",
+            "text": "Lofty humbled; the LORD alone exalted"
+          },
+          {
+            "label": "C",
+            "ref": "2:12-16",
+            "text": "Upon all that is high, ten times"
+          },
+          {
+            "label": "B′",
+            "ref": "2:17",
+            "text": "Loftiness bowed; the LORD alone exalted"
+          },
+          {
+            "label": "A′",
+            "ref": "2:19-21",
+            "text": "Into the caves, for fear of the LORD"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Ten targets:** vv. 12–16 repeat “upon all” or “upon every” ten times in Hebrew, in pairs, from the proud man to the trees, mountains, towers, walls and ships.",
+      "**Full:** the Hebrew verb for “fill” runs four times through vv. 6–8: full from the east (KJV “replenished”), of silver and gold, of horses, of idols. Verse 20 empties the list into the moles' holes.",
+      "**Echo of v. 3:** the nations say “let us walk in his paths” (v. 3); Isaiah turns it to Jacob, “let us walk in the light of the LORD” (v. 5)."
+    ]
+  },
+  "unit": {
+    "current": "judah-indicted",
+    "notes": [
+      "The heading at 2:1 opens a block that runs through ch. 4. It is framed by two pictures of Zion's future, the raised mountain of the LORD's house (2:2–4) and the cloud and fire over mount Zion (4:2–6), with judgment on Jerusalem's men and women in between. “In that day” ties the block together (2:11, 17, 20; 3:7, 18; 4:1, 2).",
+      "**Looking forward:** the pride theme returns in the oracle on Babylon, whose day of the LORD also humbles the haughty (13:11)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Nephi, 2 Nephi 11–12",
+      "date": "c. 559–545 BC; published 1830",
+      "text": "Nephi opens his longest block of Isaiah, thirteen chapters copied without a break, with this chapter. He writes them, he says, so that his people “may lift up their hearts and rejoice for all men,” and he invites them to liken the words to themselves and to all men. The Church's footnote to Isaiah 2:1 says chapters 2–14 come from the brass plates and that their differences in wording should be noted.",
+      "cite": "2 Nephi 11:2, 8; Isaiah 2:1, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 12: the differences",
+      "date": "published 1830",
+      "text": "Nephi's text adds to v. 5, “for ye have all gone astray, every one to his wicked ways.” In v. 9, where the KJV has the mean man bowing down, 2 Nephi says he “boweth not down” and the great man “humbleth himself not,” and v. 10 is addressed to “ye wicked ones.” Verses 12–14 widen the day of the LORD to “all nations” and “every people,” not Judah only.",
+      "cite": "2 Nephi 12:5, 9–10, 12–14"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 12:16 and the Church footnote",
+      "date": "published 1830; footnote 1979",
+      "text": "Where the KJV has the ships of Tarshish, the Greek Septuagint reads “every ship of the sea.” 2 Nephi 12:16 has both lines, the ships of the sea and then the ships of Tarshish. The KJV, like most English versions, follows the Hebrew alone here. The Church's footnote states it plainly: the Greek has one phrase the Hebrew lacks, the Hebrew has one the Greek lacks, and 2 Nephi has both.",
+      "cite": "2 Nephi 12:16; Isaiah 2:16, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 84; 3 Nephi 20",
+      "date": "September 1832; AD 34",
+      "text": "The Church's footnote to the mountain of the LORD in v. 3 points to two Restoration texts. In D&C 84 the gathering of the Saints “to stand upon Mount Zion” is the city of New Jerusalem, to be built from a temple lot in Missouri. In 3 Nephi 20 the risen Jesus promises a New Jerusalem in the Americas, with the powers of heaven in its midst.",
+      "cite": "Isaiah 2:3, footnote b; D&C 84:2–4; 3 Nephi 20:22"
+    },
+    {
+      "group": "restoration",
+      "source": "“High on the Mountain Top”",
+      "date": "Joel H. Johnson, 19th century",
+      "text": "This Latter-day Saint hymn sets vv. 2–3 in the Great Basin: a banner is raised on Zion's mount in the land of Deseret, and the nations are called to come. The hymnbook lists Isaiah 2:2–3 and 5:26 as its scriptures. Generations of Saints learned to read the mountain of the LORD's house through it.",
+      "cite": "Hymns (1985), no. 5"
+    },
+    {
+      "group": "jewish",
+      "source": "Great Isaiah Scroll (1QIsa^a)",
+      "date": "c. 125 BC",
+      "text": "The Qumran scroll introduced in Isaiah 1 lacks the second half of v. 9 and all of v. 10, from the plea not to forgive them through the command to “enter into the rock.” The other ancient witnesses, Hebrew and Greek, have them, and scholars debate whether the scroll preserves a shorter text or simply dropped a line. They are the same verses where 2 Nephi 12 differs most from the KJV.",
+      "cite": "1QIsa^a col. 2; Abegg, Flint and Ulrich, The Dead Sea Scrolls Bible (1999)"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Shabbat",
+      "date": "c. AD 200",
+      "text": "The rabbis debate whether a man may carry a sword or bow on the Sabbath. Rabbi Eliezer calls weapons a man's ornaments, so he may wear them as jewelry. The sages answer with v. 4: weapons are a disgrace, since in the future swords will be beaten into plowshares.",
+      "cite": "m. Shabbat 6:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads “the top of the mountains” as rank, not height: Zion will be the chief of mountains in importance. Its raising, he says, means a miracle greater than those of Sinai, Carmel and Tabor, and the nations will gather to it like rivers flowing.",
+      "cite": "Rashi on Isaiah 2:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Abraham ibn Ezra",
+      "date": "c. 1150",
+      "text": "Ibn Ezra takes “the last days” as the days of the Messiah, the last of the world's days. Those days have not come yet, he argues, because since Isaiah's time there has been no age without war, and he cites Josephus to show that war never ceased even in the Second Temple period. For him v. 4 is a test any claimed fulfillment must pass.",
+      "cite": "Ibn Ezra on Isaiah 2:2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr",
+      "date": "c. AD 155",
+      "text": "Justin cites vv. 3–4 as a prophecy already fulfilled. Twelve unlearned men, he says, went out from Jerusalem and by the power of God taught every race the word of God, so the law did go forth from Zion. Christians who once killed one another, he says, now refuse to make war and die rather than lie to their judges.",
+      "cite": "First Apology 39"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus",
+      "date": "c. AD 180",
+      "text": "Irenaeus makes the same argument against Jewish and heretical readers who looked for another fulfillment. The law that went out from Jerusalem was the gospel preached by the apostles, and the nations who received it now turn the other cheek. He adds that Christ himself made the plow and the pruning hook, the tools of a peaceful harvest.",
+      "cite": "Against Heresies 4.34.4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Revelation",
+      "date": "c. AD 95",
+      "text": "John's vision of the sixth seal borrows v. 19: kings, great men, rich men and slaves hide “in the dens and in the rocks of the mountains.” It joins Isaiah's caves to Hosea's cry to the mountains to fall on them (Hosea 10:8), and the Church's footnote to v. 19 points there.",
+      "cite": "Revelation 6:15–16; Isaiah 2:19, footnote a"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Blenkinsopp, Isaiah 1–39 (Anchor Bible 19, 2000); Wildberger, Isaiah 1–12 (1991); Andersen and Freedman, Micah (Anchor Bible 24E, 2000) on the shared oracle",
+      "LDS edition of the KJV (Isaiah 2 footnotes); 2 Nephi 11–12; 3 Nephi 20; D&C 84; Hymns (1985), no. 5",
+      "Abegg, Flint and Ulrich, The Dead Sea Scrolls Bible (1999); Parry's 1QIsa^a variant studies (via secondary report)",
+      "m. Shabbat 6:4; Rashi and Ibn Ezra (Friedländer, 1873) on Isa 2:2 (Sefaria)",
+      "Justin, First Apology (ANF 1); Irenaeus, Against Heresies (ANF 1), newadvent.org",
+      "Yadin, Hazor excavations (Stratum VI); Austin, Franz and Frost, “Amos's Earthquake,” International Geology Review 42 (2000)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC): ‘al kol (upon all/every) 10 times in vv. 12–16, two per verse; pachad YHWH (fear of the LORD) at vv. 10, 19, 21; male' (fill) 4 times in vv. 6–8 (vv. 6, 7 twice, 8).",
+      "VERIFIED (KJV text): ‘in that day’ at 2:11, 17, 20; 3:7, 18; 4:1, 2.",
+      "VERIFIED (showv, verse-by-verse diff of Isa 2 vs 2 Ne 12): differences at vv. 2 (that/when), 5 (added clause), 6 (O Lord; hearken unto), 8, 9 (not ... not; him), 10 (O ye wicked ones; shall smite thee), 11, 12–14 (all nations; every people), 16 (ships of the sea), 19–21 (shall come upon them; smite), 20.",
+      "VERIFIED (Church footnotes, Dec 2026): 2:1a (chs. 2–14 from brass plates), 2:2b (Micah 4:1), 2:3b (D&C 84:2; 3 Ne 20:22), 2:16a (LXX/Hebrew/2 Ne 12:16), 2:19a (Rev 6:15). Brenton LXX 2:16 ‘every ship of the sea’ (ebible.org).",
+      "VERIFIED (KJV/LDS text): Micah 1:1; 3:12; 4:1–4; Joel 3:10; Amos 1:1; Zech 14:5; 2 Kgs 14:22; 1 Kgs 22:48; 2 Chr 26:9–15; 27:3–4; Isa 13:11; Hosea 10:8; Rev 6:15–16; 2 Ne 11:2, 8; D&C 84:2–4; 3 Ne 20:22.",
+      "VERIFIED (Sefaria/newadvent, Dec 2026): m. Shabbat 6:4 (R. Eliezer; sages cite Isa 2:4); Rashi on Isa 2:2 (Sinai, Carmel, Tabor); Ibn Ezra on Isa 2:2 (no age without war; Josephus); Justin 1 Apol. 39; Irenaeus AH 4.34.4 (plough and pruning-hook). Hymn 5 data from churchofjesuschrist.org (Joel H. Johnson; Isa 2:2–3; 5:26).",
+      "SECONDARY: 1QIsa^a omission of 2:9b–10 (Wikipedia; Parry; Abegg/Flint/Ulrich); not checked against DJD 32 directly. Hazor Stratum VI earthquake debris (Yadin; Austin et al. 2000); the link to Amos's earthquake is widely held but not certain, and the text says ‘many link.’",
+      "CLASHES AVOIDED: psalms-048 uses the cosmic-mountain (Zaphon) reading of Zion and Tarshish ships as Phoenician merchantmen, so neither is the point here; psalms-122 uses D&C 133:12–14 for ‘go up to the mountain,’ so this chapter uses the Church footnote's D&C 84 and 3 Ne 20 instead; 2-chronicles-026/027 use Uzziah's engines and Mesha's building list, while this chapter uses their building records only as Isaiah's targets.",
+      "SDLT: short KJV phrases only."
+    ]
+  }
+}
