@@ -1,0 +1,182 @@
+{
+  "book": "Psalms",
+  "chapter": 24,
+  "status": "draft",
+  "overview": "The psalm moves in three steps toward a temple door. It opens with the claim that the earth and all its people belong to the LORD, who founded the world upon the seas. Then it asks who may climb the LORD’s hill and stand in his holy place, and answers with four marks of a worshiper: clean hands, a pure heart, a soul not lifted to vanity, and an honest oath. Finally a voice calls on the gates themselves to lift their heads, because the King of glory is coming in.\n\nThe last section is built on question and answer, sung twice. “Who is this King of glory?” The first answer names the LORD mighty in battle; the second names him the LORD of hosts. Read with the procession of the ark in mind, the psalm stages the moment when Israel’s God, after his victories, enters his house.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “A Psalm of David.” The Hebrew *ledawid* can mean “by,” “for” or “of” David. Tradition links the psalm to David bringing the ark to Jerusalem (2 Samuel 6)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith’s translation of the Bible (1830–1833) rewrote vv. 7–10, addressing the generations of Jacob instead of the gates; the text is in the LDS Bible appendix."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition assigns it to David (about 1000 BC); the gates suggest a sanctuary in Jerusalem."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; the title is part of v. 1, so verse numbers match the KJV. *Selah* closes vv. 6 and 10. The verb “lift up” (*nasa*) appears six times, in vv. 4, 5 (“receive”), 7 and 9."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 15 asks the same entry question at greater length; Isaiah 33:14–16 asks who can dwell with devouring fire and answers in similar terms."
+    }
+  ],
+  "hermeneutics": "A scene in the Ugaritic Baal cycle (KTU 1.2 I), from the 13th century BC, helps explain the odd command to gates. When the messengers of Yamm, the Sea, arrive at the assembly of the gods to demand Baal’s surrender, the gods lower their heads onto their knees in fear. Baal rebukes them and tells them to lift their heads from their knees, for he will answer the Sea himself. In Psalm 24 it is the gates that are told to lift their heads, as if they too had bowed in dread or shame, and the one they must welcome is the LORD who has already conquered. The opening verses share the same world of ideas. In the myths of Ugarit and Babylon the storm god defeats the Sea and is then given a house. Psalm 24 begins with the LORD founding the earth “upon the seas” (v. 2) and ends with him entering his house.\n\nThe middle section reflects an Israelite practice. Worshipers approaching a sanctuary were met at the gate with a question about who was fit to enter, and answered with a short list of conditions; Psalm 15 and Isaiah 33:14–16 preserve the same pattern. The gate liturgy of vv. 7–10 suits a procession of the ark, the throne of the invisible King. When the ark set out, Moses called on the LORD to rise and scatter his enemies (Numbers 10:35), and Psalm 132:8 calls him to arise into his rest with “the ark of thy strength.” David brought the ark into Jerusalem with shouting and trumpets (2 Samuel 6:15). Here the warrior’s titles, “mighty in battle” and “LORD of hosts,” are shouted at the gate as the ark comes in.",
+  "breakdown": [
+    {
+      "range": "24:1-2",
+      "label": "The earth is the LORD’s: founded upon the seas"
+    },
+    {
+      "range": "24:3",
+      "label": "Who may ascend the LORD’s hill?"
+    },
+    {
+      "range": "24:4-6",
+      "label": "Clean hands, pure heart: the generation that seeks him"
+    },
+    {
+      "range": "24:7-8",
+      "label": "Lift up your heads, gates: the LORD mighty in battle"
+    },
+    {
+      "range": "24:9-10",
+      "label": "Lift them again: the LORD of hosts is the King"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Three stages lead from the whole earth to the worshiper at the door, then to the King entering.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "24:1-2",
+        "text": "Creation: the LORD owns the world he founded"
+      },
+      {
+        "label": "2",
+        "ref": "24:3-6",
+        "text": "Entry: who may stand in his holy place"
+      },
+      {
+        "label": "3",
+        "ref": "24:7-10",
+        "text": "Arrival: the King of glory comes in"
+      }
+    ],
+    "notes": [
+      "**Two questions:** each half of the entry ritual turns on a “who” question: “Who shall ascend?” (v. 3) and “Who is this King of glory?” (vv. 8, 10).",
+      "**Lifting:** the worshiper must not have “lifted up” his soul to vanity (v. 4); he will “receive” (literally lift) a blessing (v. 5); the gates must “lift up” their heads (vv. 7, 9). The same verb appears six times.",
+      "**King of glory:** the title is sung five times in vv. 7–10, and the answer grows from “mighty in battle” to “the LORD of hosts.”"
+    ]
+  },
+  "unit": {
+    "current": "temple-entry",
+    "notes": [
+      "Psalm 24 closes Psalms 15–24 as Psalm 15 opened it. Both ask who may come to the LORD’s holy hill (15:1; 24:3) and answer with a portrait of the worshiper. Psalm 24 adds what Psalm 15 lacks: the King himself arriving through the gates. Psalm 23 ended with dwelling in the LORD’s house; this psalm asks who may enter it.",
+      "**Links:** the gates of righteousness that the righteous enter (Psalm 118:19–20; Isaiah 26:2); Paul quotes v. 1 in 1 Corinthians 10:26."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1830–1833",
+      "text": "The JST addresses vv. 7–10 not to gates but to people: “Lift up your heads, O ye generations of Jacob.” The Lord strong and mighty will establish them for ever. He will roll away the heavens and come down to redeem his people, giving them an everlasting name and setting them on his everlasting rock. The appendix heading reads the passage as the King of Glory redeeming his people at his coming.",
+      "cite": "JST Psalm 24:7–10 (LDS Bible appendix)"
+    },
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes",
+      "date": "1979",
+      "text": "The footnote to “ascend” (v. 3) links Psalm 15:1 with passages on who may enter God’s presence: Nephi’s warning that nothing unclean can dwell with God (1 Nephi 15:33–34), Abinadi on the resurrection of the righteous (Mosiah 15:23), the celestial kingdom (D&C 76:62) and Enoch’s teaching that all must repent, since no unclean thing can dwell in God’s presence (Moses 6:57). The King of glory (v. 7) is linked to the Topical Guide entry on Christ’s Second Coming.",
+      "cite": "Psalm 24:3a, 7a–b"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon (echo)",
+      "date": "c. 83 BC (setting)",
+      "text": "Alma asks the people of Zarahemla whether they can look up to God at the judgment “with a pure heart and clean hands.” The pairing reverses the order of v. 4, but the question is the psalm’s question: who is fit to stand before God. Alma moves it from the temple gate to the judgment seat.",
+      "cite": "Alma 5:19"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Talmud and Septuagint",
+      "date": "c. AD 200–500; Greek c. 2nd century BC",
+      "text": "The Levites sang this psalm in the Second Temple on the first day of the week, and the Greek title already reads “for the first day of the week.” Rabbi Akiva explains the choice: on the first day of creation God acquired the world, handed it over to humankind, and ruled alone in it, since the angels were not yet made.",
+      "cite": "m. Tamid 7:4; b. Rosh Hashanah 31a; LXX Psalm 23 title (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500 (compiled)",
+      "text": "Shmuel teaches that anyone who enjoys something of this world without a blessing is like one who misuses consecrated property, because the earth is the LORD’s (v. 1). Rabbi Levi sets v. 1 against Psalm 115:16, “the earth hath he given to the children of men.” Before the blessing, he answers, the earth belongs to the LORD; after it, God has given it to people.",
+      "cite": "b. Berakhot 35a"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "late antiquity to early medieval",
+      "text": "The Aramaic Targum names the gates. In v. 7 they are the gates of the house of the sanctuary, the Temple; in v. 9 they are the gates of the Garden of Eden. The repeated command thus covers two entrances, one on earth and one in paradise, and the King of glory passes through both.",
+      "cite": "Targum Psalms 24:7, 9 (Aramaic)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads “the earth” of v. 1 as the land of Israel and “the world” as the other lands. The seas and floods of v. 2 are the seven seas and four rivers that surround the land. On v. 3 he notes that although the whole world is the LORD’s, not everyone may come near to him, only those described in v. 4.",
+      "cite": "Rashi on Psalms 24:1–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Paul, 1 Corinthians",
+      "date": "c. AD 55",
+      "text": "Paul quotes v. 1 to settle a question about meat sold in the market, some of which had been offered to idols. Believers may eat whatever is sold there without asking questions of conscience, “for the earth is the Lord’s, and the fulness thereof.” The verse that the rabbis used to require a blessing frees the Corinthians to eat.",
+      "cite": "1 Corinthians 10:25–26"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Nicodemus (Descent into Hades)",
+      "date": "c. 4th–6th century",
+      "text": "In this apocryphal account a voice like thunder cries at the gates of Hades, “Lift up your gates, O you rulers.” Hades orders the gates of brass and bars of iron secured, but David reminds the dead that he prophesied these words, the King of glory enters, and the prisoners are set free. The latter-day vision of Christ among the spirits of the dead (D&C 138:18–19) can be read beside it.",
+      "cite": "Gospel of Nicodemus, Part II (Greek), ch. 5 (21); D&C 138:18–19"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400",
+      "text": "Following the Greek and Latin title, Augustine reads the psalm of the resurrection on the first day of the week, the Lord’s Day. The first call to the gates (v. 7) sounds when Christ rises; the second (v. 9) when he ascends, ordering the princes of the air to open the gates they hold in human minds. The one thought weak is shown to be the Lord mighty in battle.",
+      "cite": "Augustine, Expositions on the Psalms 24 (Latin 23).1, 7–9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "Athanasius names this psalm (Greek 23) as one that announces Christ’s ascent into heaven, and he assigns it for giving thanks on the Lord’s Day. He also hears its opening lines, the earth founded upon the seas, as the Psalter singing the creation story of Genesis.",
+      "cite": "Athanasius, Letter to Marcellinus 3, 23, 26"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church footnotes for Psalm 24 and JST Psalm 24:7–10 appendix (churchofjesuschrist.org study API)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via scripts/tools/heb.py --book Ps",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton PSA023",
+      "m. Tamid 7:4; b. Rosh Hashanah 31a; b. Berakhot 35a (William Davidson ed.); Aramaic Targum to Psalms 24 (Mikraot Gedolot text); Rashi on Psalms 24 (Judaica Press), sefaria.org",
+      "Gospel of Nicodemus, Part II (ANF 8), newadvent.org; Augustine, Expositions on the Psalms 24 (NPNF 1.8), newadvent.org; Athanasius, Letter to Marcellinus (trinityorthodox.ca PDF, modern translation)",
+      "Baal cycle KTU 1.2 I (gods lower their heads before Yamm’s messengers; Baal rebukes them): standard reference, summarized from secondary sources"
+    ],
+    "checks": [
+      "VERSE NUMBERING: in Hebrew the title is inside v. 1, so Hebrew and KJV numbers agree (10 verses).",
+      "VERIFIED (WLC, heb.py): nasa (5375) six times at 24:4, 5, 7, 7, 9, 9; ‘King of glory’ (melek + kavod) five times in vv. 7, 8, 9, 10, 10.",
+      "VERIFIED (KJV/LDS text): Psalm 24:1–10; 15:1–2; 115:16; 118:19–20; 132:8; Numbers 10:35; 2 Samuel 6:12, 15; Isaiah 26:2; 33:14–16; Alma 5:19; 1 Nephi 15:33–34; Mosiah 15:23; D&C 76:62; Moses 6:57; 1 Corinthians 10:25–26; D&C 138:18–19.",
+      "VERIFIED (Church footnotes and JST, Dec 2026): 1a Ex. 9:29 etc.; 3a ascend → Ps. 15:1 (1–5); 1 Ne. 15:33 (33–36); Mosiah 15:23 (19–26); D&C 76:62 (50–70); Moses 6:57 (55–59); 7a JST Ps. 24:7–10 (Appendix); 7b TG Jesus Christ, Second Coming. JST 24:7 ‘Lift up your heads, O ye generations of Jacob’; 24:8 roll away the heavens, redeem his people, everlasting name, everlasting rock; appendix heading ‘The King of Glory will redeem His people at His coming.’",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 23 title (‘on the first day of the week’); b. Rosh Hashanah 31a (R. Akiva: acquired, transferred, ruled alone); b. Berakhot 35a (Shmuel; R. Levi, Ps 115:16); Targum 24:7 (gates of the house of the sanctuary), 24:9 (gates of the Garden of Eden), Aramaic read by us; Rashi 24:1–3; Gospel of Nicodemus II.5 (21); Augustine Exp. Ps. 24.1, 7–9; Athanasius §3, §23, §26 (paraphrased).",
+      "REVIEWER NOTE: the KTU 1.2 I scene is paraphrased from secondary summaries; no primary edition was checked. The JST date is given as the whole translation period (1830–1833) because the date of the Psalms work was not checked.",
+      "CLASH CHECK (grep content/, Dec 2026): 1-kings-008 uses b. Shabbat 30a and Rashi on 24:7 (Solomon and the gates) and Justin, Dialogue 36, so none of them is used here. m. Tamid 7:4 appears in 1-chronicles-023, numbers-028 and other Psalms chapters for the weekly cycle; this chapter uses only the first-day psalm and R. Akiva’s reason for it. judges-009 uses b. Berakhot 35a for the libation song, a different passage. exodus-014, genesis-001 and other files use the Baal cycle KTU 1.2 IV (Baal and Yamm’s battle); the head-lifting scene of KTU 1.2 I is used nowhere else. psalms-047 mentions Athanasius on Psalm 24’s doors in passing."
+    ]
+  }
+}
