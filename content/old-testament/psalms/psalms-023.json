@@ -1,0 +1,175 @@
+{
+  "book": "Psalms",
+  "chapter": 23,
+  "status": "draft",
+  "overview": "Six verses carry the speaker from pasture to banquet hall. In the first scene the LORD is a shepherd who feeds, waters, restores and leads, so that even the valley of deep darkness holds no terror. In the second he is a host who sets a table while enemies look on, anoints the guest’s head and fills his cup. The psalm ends with the guest settled in the LORD’s house for the rest of his days.\n\nThe pivot is a change of pronoun. Verses 1–3 speak about God: “he maketh,” “he leadeth.” In the dark valley the speaker turns and speaks to him: “for thou art with me” (v. 4). From there to the end, God is “thou.” The danger is never denied. Death’s shadow, enemies and the need for a rod are all there, but in each scene someone stands between the speaker and harm.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “A Psalm of David.” The Hebrew *ledawid* can mean “by,” “for” or “of” David. David had been a shepherd (1 Samuel 16:11; 17:34–35), and tradition hears his own experience in the psalm."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition assigns it to David (about 1000 BC); nothing in the psalm fixes a date."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; here the title is part of v. 1, so verse numbers match the KJV. “Shadow of death” renders *tsalmawet*, which can also mean deep darkness. “For ever” in v. 6 is literally “for length of days.”"
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers who came to the LORD’s house (v. 6), perhaps to give thanks with a sacrificial meal at the sanctuary."
+    }
+  ],
+  "hermeneutics": "Across the ancient Near East, “shepherd” was a royal title. Kings of Sumer and Babylon called themselves shepherds of their people, and in Egypt the crook, the *heqa*, was carried by the pharaoh and by the god Osiris as a sign of rule; the same crook served as the hieroglyph for the word “ruler.” To call the LORD “my shepherd” is to call him king. The psalm, though, keeps the title close to the ground. The shepherd here does the daily work of a herdsman: finding grass and water, guiding the animals along safe tracks, and carrying a club against predators and a staff for steering the flock. Israel’s prophets used the same picture for God’s care of the whole nation (Isaiah 40:11; Ezekiel 34:15). Psalm 23 says it of one person.\n\nThe second picture draws on the duties of a host. In Israel and its neighbors, a guest taken under someone’s roof could claim his protection. Lot pleads with the men of Sodom to spare his visitors, “for therefore came they under the shadow of my roof” (Genesis 19:8), and the old man of Gibeah makes the same plea (Judges 19:23). Anointing a guest’s head with oil was ordinary courtesy; Jesus notes its absence when he dines at Simon’s house (Luke 7:46). So the table spread “in the presence of mine enemies” (v. 5) is more than a meal. The enemies can see the guest but may not touch him while he eats at this host’s table.",
+  "breakdown": [
+    {
+      "range": "23:1-3",
+      "label": "The shepherd: pasture, water, restoration, right paths"
+    },
+    {
+      "range": "23:4",
+      "label": "The dark valley: no fear, for you are with me"
+    },
+    {
+      "range": "23:5",
+      "label": "The host: table before enemies, oil, overflowing cup"
+    },
+    {
+      "range": "23:6",
+      "label": "Goodness pursues me; I dwell in the LORD’s house"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the LORD’s name opens and closes the psalm, around a center where the speaker turns to address God.",
+    "frame": {
+      "open": {
+        "ref": "23:1",
+        "text": "The LORD is my shepherd; I shall not want"
+      },
+      "close": {
+        "ref": "23:6",
+        "text": "I will dwell in the house of the LORD for ever"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "23:2-3",
+        "text": "“He”: the shepherd leads"
+      },
+      {
+        "label": "2",
+        "ref": "23:4",
+        "text": "“Thou art with me”: the turn to direct address"
+      },
+      {
+        "label": "3",
+        "ref": "23:5",
+        "text": "“Thou”: the host provides"
+      }
+    ],
+    "notes": [
+      "**Name:** the divine name appears only in the first and last verses.",
+      "**Center:** in the Hebrew, without the title, the words “for thou art with me” (three words) have exactly 26 words before them and 26 after.",
+      "**Pursuit:** “follow” in v. 6 is the Hebrew verb for pursuit, often used of enemies giving chase. Here the pursuers are goodness and mercy, while the enemies of v. 5 can only watch."
+    ]
+  },
+  "unit": {
+    "current": "temple-entry",
+    "notes": [
+      "Psalm 23 is the second trust psalm of Psalms 15–24 and pairs with Psalm 16. Both speak of a cup (16:5; 23:5), a path the LORD shows (16:11; 23:3) and life lasting in God’s presence. Placed right after the forsakenness of Psalm 22, it answers the cry “be not far” with “thou art with me.” Its last line, dwelling in the LORD’s house, leads into Psalm 24’s question of who may enter that house.",
+      "**Links:** the shepherd God of Isaiah 40:11 and Ezekiel 34:15; Jacob’s blessing of “the God which fed me all my life long” (Genesis 48:15)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes",
+      "date": "1979",
+      "text": "The footnote to “shepherd” (v. 1) sends readers to the Topical Guide entry “Jesus Christ, Good Shepherd,” reading the LORD of the psalm as Christ. The footnote to the valley (v. 4) points to D&C 127:2, written by Joseph Smith in September 1842 while he was in hiding from arrest. There he calls the perils he must pass through a small thing and says that deep water is what he is used to swimming in.",
+      "cite": "Psalm 23:1a, 4b; D&C 127:2"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon (thematic link)",
+      "date": "c. 83 BC (setting)",
+      "text": "Alma’s sermon at Zarahemla speaks of the good shepherd who calls his people in his own name, the name of Christ. Those who will not hear his voice, Alma warns, are not his sheep. The sermon does not quote Psalm 23, but it makes the shepherd’s call personal in the way the psalm’s “my shepherd” does.",
+      "cite": "Alma 5:37–39"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "late antiquity to early medieval",
+      "text": "The Aramaic Targum makes the psalm Israel’s story. In v. 1 the LORD fed his people in the wilderness and they lacked nothing. The dark valley of v. 4 becomes the time when the speaker goes into exile, and the comforting staff becomes the LORD’s Torah. The anointing of v. 5 falls on the head of the priests, and the house of v. 6 is the sanctuary.",
+      "cite": "Targum Psalms 23:1, 4–6 (Aramaic)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "Rabbi Yose bar Hanina observes that no trade was held in lower esteem than the shepherd’s, a man who walks all day with his stick and his bag. Yet David called God a shepherd. He learned it, the midrash says, from his elders (Psalm 119:100), for Jacob had blessed Joseph in the name of “the God which fed me” (Genesis 48:15), using the same Hebrew verb.",
+      "cite": "Midrash Tehillim 23:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "On “I shall not want,” the midrash reads Deuteronomy 2:7, where Israel lacked nothing for forty years. A human host serves a guest a calf on the first day, a lamb on the second, a chicken on the third and beans on the fourth, giving less each day. God fed Israel in the wilderness forty years, and the last day was like the first.",
+      "cite": "Midrash Tehillim 23:2; Deuteronomy 2:7"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi places the psalm in the forest of Hereth, where David hid from Saul (1 Samuel 22:5). Citing the midrash, he explains the name as land dry as a potsherd, which God moistened. The valley is the wilderness of Ziph, the rod and staff are David’s sufferings and God’s support, the table is the throne, and the oil is David’s anointing as king.",
+      "cite": "Rashi on Psalms 23:1–5"
+    },
+    {
+      "group": "early-christian",
+      "source": "New Testament",
+      "date": "1st century AD",
+      "text": "Jesus calls himself the good shepherd who gives his life for the sheep (John 10:11). First Peter names Christ the Shepherd and Bishop of souls who have returned from straying (2:25). Revelation joins shepherd and water as the psalm does: the Lamb in the midst of the throne will feed his people and lead them “unto living fountains of waters” (7:17).",
+      "cite": "John 10:11; 1 Peter 2:25; Revelation 7:17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Jerusalem",
+      "date": "c. AD 350",
+      "text": "Cyril teaches the newly baptized that David foresaw their sacraments in this psalm. The table prepared against them is the Lord’s table, set against the tables of demons. The oil on the head is the chrism placed on their foreheads as God’s seal, and the cup is the cup of Christ’s blood.",
+      "cite": "Cyril of Jerusalem, Mystagogical Lectures 4.7 (Catechetical Lecture 22)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400",
+      "text": "Augustine hears the Church speaking to Christ. The still waters are baptism, and the shadow of death is this mortal life. The rod disciplines the little ones of the flock and the staff guides those growing older, while the table is the solid food that follows milk (1 Corinthians 3:2).",
+      "cite": "Augustine, Expositions on the Psalms 23 (Latin 22)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "In his guide to praying the Psalms, Athanasius assigns this psalm (Greek 22) to the reader who becomes aware of being shepherded and led on the right path by the Lord, and tells him to sing it with rejoicing.",
+      "cite": "Athanasius, Letter to Marcellinus 17"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church chapter heading and footnotes for Psalm 23 (churchofjesuschrist.org study API)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via scripts/tools/heb.py --book Ps",
+      "Aramaic Targum to Psalms 23 (Mikraot Gedolot text); Midrash Tehillim 23 (Hebrew); Rashi on Psalms 23 (Judaica Press), sefaria.org",
+      "Cyril of Jerusalem, Catechetical Lecture 22 (NPNF 2.7); Augustine, Expositions on the Psalms 23 (NPNF 1.8), newadvent.org; Athanasius, Letter to Marcellinus (trinityorthodox.ca PDF, modern translation)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: in Hebrew the title is inside v. 1, so Hebrew and KJV numbers agree (6 verses).",
+      "VERIFIED (WLC, heb.py): YHWH (3068) only at 23:1 and 23:6; words per verse 6, 7, 7, 15, 10, 12 = 57, or 55 without the 2-word title; ki attah immadi (v. 4) has 26 words before it (without title) and 26 after; v. 6 yirdefuni (7291, radaf) and le’orekh yamim.",
+      "VERIFIED (KJV/LDS text): Psalm 23:1–6; 16:5, 11; 1 Samuel 16:11; 17:34–35; 22:5; Genesis 19:8; 48:15; Judges 19:23; Deuteronomy 2:7; Isaiah 40:11; Ezekiel 34:15; Luke 7:46; John 10:11; 1 Peter 2:25; Revelation 7:17; 1 Corinthians 3:2; Alma 5:37–39; D&C 127:2; Psalm 119:100.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘David declares, The Lord is my shepherd’; 1a TG Jesus Christ, Good Shepherd; 4b valley → Ps. 138:7; D&C 127:2 (1–2); 4c shadow → Job 3:5. No JST change. D&C 127 section heading dates it September 1, 1842, written while Joseph Smith was avoiding arrest.",
+      "VERIFIED (online texts, Dec 2026): Targum 23:1 (fed his people in the wilderness), 4 (exile; Memra; rod and Torah), 5 (head of my priests), 6 (house of the sanctuary), Aramaic read by us; Midrash Tehillim 23:2 (R. Yose bar Hanina, shepherd despised, stick and bag; Ps 119:100; Gen 48:15; Deut 2:7 host parable: calf, lamb, chicken, beans; first day like the last), Hebrew read by us; Rashi 23 (Hereth, potsherd, Mid. Ps. 23; Ziph; rod and staff = pains and support; table = throne; oil = anointed king); Cyril, Mystagogical 4.7 (table vs demons; oil on forehead = seal; cup); Augustine Exp. Ps. 23.1–5 (Church speaks; baptism; rod and staff; milk and meat); Athanasius §17 (shepherded and led, Psalm 22 LXX), paraphrased.",
+      "REVIEWER NOTE: the Egyptian crook (heqa) as royal insignia and as the hieroglyph for ‘ruler’, and Mesopotamian kings’ shepherd titles, are standard background, not checked against a primary edition here. Alma 5 is labelled thematic: it does not cite Psalm 23.",
+      "CLASH CHECK (grep content/, Dec 2026): numbers-027 uses Hammurabi as shepherd and job-034 the Shamash shepherd hymn, so neither is named here. Ambrose, On the Mysteries 8.43 (the newly baptized at the altar) is used in psalms-043, so it is left out; Cyril’s Mystagogical 4.7 is used nowhere else (psalms-026 and psalms-034 use Lectures 5.2 and 5.20). 1-chronicles-011 cites Psalm 23 only within a Chronicles commentary; psalms-016 notes the 16–23 pairing. Hereth appears in other chapters as a place; Rashi’s reading of it for Psalm 23 is used only here."
+    ]
+  }
+}
