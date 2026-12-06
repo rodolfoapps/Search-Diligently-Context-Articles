@@ -42,7 +42,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 ## Historical Context
 
 4–6 bullets (45 words max each). Use this exact wording unless a chapter has its own evidence:
-- Author: "Much of it is Nehemiah's own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book, finished by Nehemiah; many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+- Author: "Much of it is Nehemiah’s own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book (Bava Batra 15a) but says Nehemiah wrote most of it (Sanhedrin 93b); many scholars see Ezra–Nehemiah compiled in the 4th century BC."
 - Date written: "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
 Verify any Talmud reference in these lines before relying on it.
 

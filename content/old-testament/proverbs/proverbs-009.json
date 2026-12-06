@@ -1,0 +1,226 @@
+{
+  "book": "Proverbs",
+  "chapter": 9,
+  "status": "draft",
+  "overview": "Wisdom builds a house, hews out its seven pillars, slaughters meat, mixes her wine and sets her table. She sends her maidens and calls from the heights of the city: whoever is simple, come in, eat my bread, leave foolishness and live. A handful of sayings follow on who can be taught. Rebuke a scorner and he will hate you; rebuke a wise man and he will love you. Then Folly, loud and knowing nothing, sits at her own door and calls to the same passers-by. Stolen water is sweet, she says, but her guests are in the depths of hell.\n\nThe chapter closes the book’s introduction where it began. “The fear of the LORD is the beginning of wisdom” (v. 10) echoes 1:7, and the simple who were warned in ch. 1 now face their last choice between two open doors.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book names Solomon (1:1; 10:1; 25:1), “the wise” (22:17; 24:23), Agur (30:1), and Lemuel (31:1). The Talmud credits Hezekiah and his company with writing it down (cf. 25:1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its collections range from Solomon (10th century BC) to Hezekiah's scribes (about 700 BC); many scholars date the final editing to the Persian period."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. “Wisdom” in v. 1 is a plural form, as in 1:20, usually read as a plural of majesty. The Greek adds lines after vv. 12 and 18 that the Hebrew lacks."
+    },
+    {
+      "label": "First audience",
+      "text": "The simple and those who lack sense (vv. 4, 16): the young men of the father’s lectures, now addressed by two hostesses instead of a teacher."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Wisdom calling from the heights (8:1–3); the strange woman at her door and corner (7:8–12); the feast of rich food for all peoples (Isaiah 25:6); the invitation to buy wine and bread without price (Isaiah 55:1–2)."
+    }
+  ],
+  "hermeneutics": "In the Ugaritic Baal myth, known from clay tablets of the 14th–13th centuries BC found at Ras Shamra, the storm god at last gets a palace of his own. Once the house is finished, Baal slaughters animals, sets out food and wine, and invites the gods, the seventy sons of Athirat, to a great feast. The order is the one in vv. 1–2: build the house, slaughter, pour the wine, call the guests. A house-warming banquet was how a king or a god showed that his house was complete and his rule secure. Proverbs gives that royal act to Wisdom, and she invites neither gods nor nobles. Her guests are the simple and those who lack sense (v. 4).\n\nExcavated Israelite houses of the Iron Age often had one or two rows of stone pillars carrying the roof and an upper floor. Most were rough fieldstones or roughly squared blocks. Finely dressed stone appears mostly in palaces and public buildings, as at Samaria and Megiddo. A house whose seven pillars Wisdom has hewn herself (v. 1) is therefore a large and costly one, fit for a hostess who can afford a great feast, and the number seven most likely signals completeness, as it does across the Bible. Folly has built nothing at all. She simply sits at the door of her house (v. 14) and calls out, and what she serves was stolen from someone else (v. 17).",
+  "breakdown": [
+    {
+      "range": "9:1-2",
+      "label": "Wisdom builds her house and prepares a feast"
+    },
+    {
+      "range": "9:3-6",
+      "label": "Her invitation: come, eat, leave folly and live"
+    },
+    {
+      "range": "9:7-9",
+      "label": "Rebuke a scorner and be hated; teach the wise"
+    },
+    {
+      "range": "9:10-12",
+      "label": "The fear of the LORD; wisdom for your own sake"
+    },
+    {
+      "range": "9:13-15",
+      "label": "Folly sits at her door and calls"
+    },
+    {
+      "range": "9:16-18",
+      "label": "Her invitation: stolen water, and guests among the dead"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: Wisdom’s invitation (vv. 1–6) and Folly’s (vv. 13–18) match point for point, with sayings about teaching between them.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "9:1",
+          "text": "Wisdom has built her house"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "9:13-14",
+          "text": "Folly sits at the door of her house"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "9:3",
+          "text": "Calls from the heights of the city"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "9:14-15",
+          "text": "Seated on the heights of the city"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "9:4",
+          "text": "“Whoso is simple, let him turn in hither”"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "9:16",
+          "text": "The same words"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "9:5",
+          "text": "My bread and my mingled wine"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "9:17",
+          "text": "Stolen waters and secret bread"
+        }
+      },
+      {
+        "left": {
+          "label": "E",
+          "ref": "9:6",
+          "text": "Forsake the foolish, and live"
+        },
+        "right": {
+          "label": "E′",
+          "ref": "9:18",
+          "text": "Her guests are in the depths of hell"
+        }
+      }
+    ],
+    "notes": [
+      "**One call, two voices:** v. 16 repeats v. 4 word for word in Hebrew, adding only two small “and”s. Both hostesses invite the same guests from the same heights.",
+      "**The middle:** vv. 7–12 break the pattern with sayings about scorners and the wise. They answer a question the panels raise: who will actually accept Wisdom’s invitation?",
+      "**What is served:** Wisdom slaughters, mixes and sets out what she has made (v. 2). Folly offers water and bread that belong to someone else (v. 17)."
+    ]
+  },
+  "unit": {
+    "current": "wisdom-folly",
+    "notes": [
+      "Chapter 9 ends the opening section (chs. 1–9). Wisdom and the strange woman, who have alternated through the father’s lectures, now stand side by side in one scene, and 10:1 begins the first collection under a new heading.",
+      "**Back:** Folly borrows the strange woman’s lines: the door, the passers-by and the house that leads down to death (7:8–12, 27). **Forward:** the same Hebrew words, “wisdom has built her house,” return in 14:1, “Every wise woman buildeth her house.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "Wisdom’s call to “whoso is simple” (v. 4) is cross-referenced to D&C 1:23, where the fulness of the gospel is to be proclaimed by the weak and the simple to the ends of the world. Her promise that a wise man will be yet wiser (v. 9) points to Matthew 13:12 and to D&C 88:118, the command to seek words of wisdom out of the best books and to teach one another. In the footnotes, the simple are both the people Wisdom invites and the messengers who carry her call.",
+      "cite": "Proverbs 9:4, 9, footnotes; D&C 1:23; 88:118; Matthew 13:12"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The last line, where Folly’s guests are in the depths of hell (v. 18), points to Alma 12:11, D&C 29:38 and 76:84. Alma describes those who harden their hearts receiving less and less of the word until they know nothing of God’s mysteries, and then being led captive by the devil. His “know nothing” matches the description of Folly herself in v. 13.",
+      "cite": "Proverbs 9:18, footnote; Alma 12:11; D&C 29:38; 76:84"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "3rd–2nd century BC",
+      "text": "The Greek translation has Wisdom promise that those who leave folly will reign for ever (v. 6). It adds three lines after v. 12 about a man who leans on lies, shepherding the winds and chasing birds in flight. After v. 18 it adds a warning to hurry away from Folly without looking at her: “drink not of a strange fountain,” language borrowed from the father’s advice in 5:15–17.",
+      "cite": "Proverbs 9:6, 12a–c, 18a–d LXX (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "compiled about AD 500",
+      "text": "A baraita asks why Adam was created last, and answers with this chapter. A king first builds his palace, prepares the feast and only then brings in the guests. So Wisdom’s house is God’s attribute of wisdom by which he made the world; the seven pillars are the seven days of creation; the meat, wine and table are the seas, rivers and everything the world needs; and the maidens she sends are Adam and Eve. Rabba bar bar Hana notices that Wisdom calls from the top of the heights (v. 3) while Folly sits on a seat there (v. 14), and reads it as Adam alone at first, then seated like a bridegroom once Eve was given to him.",
+      "cite": "b. Sanhedrin 38a"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Mishlei",
+      "date": "about 9th century",
+      "text": "This midrash on Proverbs reads the house as the Torah, by which the worlds were made, and the seven pillars as the seven firmaments or the seven lands. Rabbi Abbahu reads the slaughtered meat and mixed wine as Queen Esther’s banquet: she made Ahasuerus and Haman drunk, and Haman took it for an honor without seeing the trap. By that feast, the midrash says, she won her people for ever, and the days of Purim will never cease.",
+      "cite": "Midrash Mishlei 9:1–2"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi follows the Talmud: the house is the world God built with wisdom, and the seven pillars are the seven days of creation. He adds that they may be the seven books of the Torah, counting Numbers 10:35–36 as a book of its own. The mixed wine is strong wine cut with water, since it was undrinkable unmixed. Folly’s stolen water (v. 17) is illicit pleasure, which other editions apply to heresy practised in secret.",
+      "cite": "Rashi on Proverbs 9:1–2, 17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hippolytus",
+      "date": "early 3rd century",
+      "text": "In a surviving fragment of his commentary, Hippolytus reads Wisdom’s house as the new Jerusalem, or as the sanctified flesh of Christ. The seven pillars are the sevenfold Holy Spirit resting on it, the gifts listed in Isaiah 11:2. On v. 12 he follows the Greek and draws a moral: a wise man must be useful to many, since wisdom kept only for its owner is condemned.",
+      "cite": "Hippolytus, On Proverbs, fragments on 9:1, 12 (ANF 5)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyprian of Carthage",
+      "date": "about AD 253",
+      "text": "Some churches had begun to offer water alone in the Lord’s cup. Cyprian answered from this chapter: the Holy Spirit through Solomon foretold the Lord’s sacrifice, with the slain victim, the bread and the wine, the table and the servants sent out. The wine “mingled” in the bowl, he argued, was the cup of the Lord mixed of wine and water. Rashi, centuries later, also read the mixing as wine cut with water, though for a different purpose.",
+      "cite": "Cyprian, Epistle 62.5 (ANF 5)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "about AD 420",
+      "text": "Augustine reads the house as the human body the Word took in the virgin’s womb, with the Church joined to it as members to a head. The slaughtered victims are the martyrs, and the table of bread and wine shows the priesthood after the order of Melchizedek. Wisdom calls the simple, he says, because God has chosen the weak things of the world (1 Corinthians 1:27), the same theme the Restoration footnote draws from D&C 1:23.",
+      "cite": "Augustine, City of God 17.20"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Confessions",
+      "date": "about AD 400",
+      "text": "Looking back on his years among the Manichees, Augustine says he came upon the bold woman of v. 13, simple and knowing nothing, sitting at her door and offering stolen water and secret bread. She seduced him because his soul lived through the eyes of the flesh. He describes himself as dragged down step by step to the depths of hell (v. 18), and so turns Folly into the false teaching he once followed.",
+      "cite": "Augustine, Confessions 3.6.11"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church footnotes to Proverbs 9 (churchofjesuschrist.org, LDS edition)",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton",
+      "b. Sanhedrin 38a; Midrash Mishlei 9; Rashi on Proverbs 9 (sefaria.org)",
+      "Hippolytus, On Proverbs (ANF 5, ccel.org anf05.iii.iv.i.vi.i); Cyprian, Epistle 62 (ANF 5, newadvent.org 050662); Augustine, City of God 17 (newadvent.org 120117); Confessions 3 (newadvent.org 110103)",
+      "Baal Cycle, KTU 1.4 vi (Coogan and Smith, Stories from Ancient Canaan; Smith and Pitard, The Ugaritic Baal Cycle II)",
+      "Iron Age pillared houses and ashlar masonry: standard archaeological handbooks (e.g., King and Stager, Life in Biblical Israel, 2001)",
+      "Fox, Proverbs 1–9 (Anchor Bible, 2000); Waltke, Proverbs 1–15 (NICOT, 2004)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: Hebrew and KJV number Proverbs 9 the same.",
+      "VERIFIED (WLC): 9:16 = 9:4 except added wa- before chasar and we- before amerah; merome qaret at 9:3 and 9:14; chokhmot (2454) at 9:1 and 14:1 (chakhmot nashim), both followed by banetah beitah; petach (6607) at 9:14.",
+      "VERIFIED (KJV/LDS text): Proverbs 9:1–18; 1:7; 1:20; 5:15–17; 7:8–12, 27; 8:1–3; 14:1; Isaiah 25:6; 55:1–2; D&C 1:23; 88:118; 29:38; 76:84; Alma 12:11; Matthew 13:12.",
+      "VERIFIED (Church footnotes, Dec 2026): 9:1a Alma 26:35; 9:4a D&C 1:23; 9:6a D&C 66:10; 9:9b Matt 13:12; D&C 88:118; 9:18a Alma 12:11; D&C 29:38; 76:84 (84–86). No JST change in Proverbs 9.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX 9:6, 12a–c, 18a–d; b. Sanhedrin 38a (baraita on Adam created last; Rabba bar bar Hana on 9:3/9:14); Midrash Mishlei 9 (Torah, seven firmaments/lands, R. Abbahu on Esther, Purim); Rashi 9:1, 2, 17; Hippolytus fragments on 9:1 and 9:12; Cyprian Ep. 62.5; City of God 17.20; Confessions 3.6.11.",
+      "HERMENEUTICS: Baal feast described without listing the animals; the seventy sons of Athirat as guests (KTU 1.4 vi 46). [CHECK: line numbers against a standard edition.] Midrash Mishlei date (about 9th century) is the usual scholarly estimate.",
+      "CLASH CHECK (Dec 2026): exodus-035 uses the Baal Cycle for Kothar’s building of the palace; this file uses the banquet that follows. joshua-002 uses Hammurabi’s tavern law; not used here. 2-kings-024 and nehemiah-001 use other passages of b. Sanhedrin 38a. 1-kings-001/004/011 use other sentences of City of God 17.20. proverbs-020/021 use Cyprian for different works. Hippolytus also appears in proverbs-007 (different fragments)."
+    ]
+  }
+}
