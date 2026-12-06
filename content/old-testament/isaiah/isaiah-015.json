@@ -91,8 +91,8 @@
       "group": "jewish",
       "source": "Jeremiah 48",
       "date": "early 6th century BC",
-      "text": "Jeremiah's oracle against Moab borrows heavily from Isaiah 15–16. It repeats the weeping on the ascent of Luhith and the cry on the descent of Horonaim (48:5), the bald heads and clipped beards (48:37) and the lament on every housetop (48:38). Jeremiah adds his own grief, a heart that sounds for Moab like pipes (48:36), and he ends with a promise Isaiah does not give: the LORD will bring again the captivity of Moab in the latter days (48:47).",
-      "cite": "Jeremiah 48:5, 36–38, 47"
+      "text": "Jeremiah's oracle against Moab borrows heavily from Isaiah 15–16. It repeats the weeping on the ascent of Luhith and the cry on the descent of Horonaim (48:5), the bald heads and clipped beards (48:37) and the lament on every housetop (48:38). Jeremiah adds his own grief, a heart that sounds for Moab like pipes (48:36), and he ends with a promise Isaiah does not give: the LORD will bring again the captivity of Moab in the latter days (48:47). Just before that promise he folds in the old song of fire from Heshbon (48:45–46; compare Numbers 21:28–29).",
+      "cite": "Jeremiah 48:5, 36–38, 45–47"
     },
     {
       "group": "jewish",
@@ -117,6 +117,13 @@
     },
     {
       "group": "jewish",
+      "source": "Rashi on Dimon",
+      "date": "11th century",
+      "text": "On v. 9 Rashi explains why Dibon is spelled Dimon: the town's waters will be full of blood, *dam*, so the name is bent to match. He reads the lions brought upon the survivors as Nebuchadnezzar, the conqueror Jeremiah compared to a lion, so the oracle reaches from Assyria's day to Babylon's.",
+      "cite": "Rashi on Isaiah 15:9"
+    },
+    {
+      "group": "jewish",
       "source": "Abraham ibn Ezra",
       "date": "c. AD 1150",
       "text": "The 12th-century Spanish commentator reads the lion of v. 9 as the king of Assyria, so that the chapter's last threat names the empire behind the disaster. On v. 7 he gives a practical picture: the refugees hide what they have saved among the willows by a stream. Where Rashi saw the willows of Babylon, Ibn Ezra sees an ordinary stream bank in Moab.",
@@ -126,8 +133,8 @@
       "group": "early-christian",
       "source": "Eusebius, Onomasticon",
       "date": "c. AD 330",
-      "text": "Eusebius's gazetteer of biblical places locates several of this chapter's towns in the Roman province of his day. Luhith (v. 5) is a village between Areopolis and Zoar still called Loueitha; Nimrim (v. 6) is the village Bennamareim north of Zoar; Eglaim (v. 8) is a village eight miles south of Areopolis; and Horonaim is listed simply as a road, as Isaiah has it. He also lists Zoar under its later name Segor, still a town by the Dead Sea. Some of the names had survived a thousand years.",
-      "cite": "Onomasticon, entries Luith, Nemerim, Agallim, Oronaim"
+      "text": "Eusebius's gazetteer of biblical places locates several of this chapter's towns in the Roman province of his day. Luhith (v. 5) is a village between Areopolis and Zoar still called Loueitha; Nimrim (v. 6) is the village Bennamareim north of Zoar; Eglaim (v. 8) is a village eight miles south of Areopolis; and Horonaim is listed simply as a road, as Isaiah has it. Dibon is a very large village near the Arnon, and Zoar, under the name Zoora, is the one city of Sodom's five that escaped, still inhabited by the Dead Sea with a Roman garrison. Some of the names had survived a thousand years.",
+      "cite": "Onomasticon, entries Luith, Nemerim, Agallim, Oronaim, Bala, Daibon"
     },
     {
       "group": "early-christian",
@@ -155,9 +162,9 @@
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): Moab 8x (15:1 three times, 2, 4, 5, 8, 9); ki 9x (15:1 twice, 5 twice, 6 twice, 8, 9 twice); yll verb at 15:2, 3 and noun yelalah twice in 15:8; za‘aq at 15:4, 5 and ze‘aqah at 15:5, 8; ‘in the night’ twice in v. 1; Dimon (v. 9) vs Dibon (v. 2). Hebrew and KJV verse numbers agree.",
-      "VERIFIED (showv.py): Isaiah 15:1–9; 16:13–14; 17:1; Jeremiah 48:5, 36–38, 47; Numbers 32:34–38; Genesis 19:37; Deuteronomy 2:9; Amos 2:1–2; Psalm 137:2.",
+      "VERIFIED (showv.py): Isaiah 15:1–9; 16:13–14; 17:1; Jeremiah 48:5, 36–38, 45–47; Numbers 21:28–29; Numbers 32:34–38; Genesis 19:37; Deuteronomy 2:9; Amos 2:1–2; Psalm 137:2.",
       "VERIFIED (churchofjesuschrist.org): Isaiah 15 heading; footnote 7a (brook of willows, probably the boundary between Moab and Edom). No Restoration scripture quotes or cites Isaiah 15 and the footnotes give no Restoration cross-references, so the Restoration group is left out.",
-      "VERIFIED (texts): Targum 15:1, 9 (Pauli); Rashi on 15:1, 5, 7 (Judaica Press); Numbers Rabbah 20:1 (prophets merciful to the nations, Jeremiah 48:36; Balaam cruel); Ibn Ezra on 15:7, 9 (Friedländer); Genesis Rabbah 41:3 (four benefits, four troubles, four prophets; Isaiah 15:1 first); Onomasticon nos. 173 (Oronaim), 174 (Agallim), 649 (Luith), 747 (Nemerim) (Wolf); Jerome Letter 108.11 (npnf2-06, Zoar ‘heifer of three years old’); Letter 127.12 (npnf2-06, ‘In the night was Moab taken’).",
+      "VERIFIED (texts): Targum 15:1, 9 (Pauli); Rashi on 15:1, 5, 7, 9 (Judaica Press; v. 9 Dimon from dam, lion = Nebuchadnezzar); Numbers Rabbah 20:1 (prophets merciful to the nations, Jeremiah 48:36; Balaam cruel); Ibn Ezra on 15:7, 9 (Friedländer); Genesis Rabbah 41:3 (four benefits, four troubles, four prophets; Isaiah 15:1 first); Onomasticon nos. 173 (Oronaim), 174 (Agallim), 193 (Bala/Segor/Zoora, garrison), 372 (Daibon, large village near the Arnon), 649 (Luith), 747 (Nemerim) (Wolf); Jerome Letter 108.11 (npnf2-06, Zoar ‘heifer of three years old’); Letter 127.12 (npnf2-06, ‘In the night was Moab taken’).",
       "SECONDARY ONLY: Mesha Stele lines 31–32 (Chemosh: ‘Go down, fight against Hauronen’) from standard translations, paraphrased; site of Horonaim uncertain.",
       "CLASH CHECK (Dec 2026): The Mesha Stele is used across many files for Qarhoh, Medeba and Omri, Nebo, Jahaz, the Reubenite towns, Gad at Ataroth and Chemosh's anger (over 40 files, among them numbers-021, numbers-032, joshua-013, 2-kings-003, psalms-018, isaiah-002 and isaiah-029); the Hauronen lines are not used elsewhere. isaiah-016 uses the Sefire treaty, the Lament for Ur, and Sargon's 711 Ashdod letters with Moab's tribute; none used here, and Sennacherib's 701 list of Moab's king (Kammusu-nadbi) was dropped to avoid repeating the tribute point. El's mourning (KTU 1.5 VI) is used widely; not used. Eusebius's Onomasticon is used in Joshua files for other entries (Esbus, Eleale, Nabau and others); the four entries here are not. Jerome Letter 108 is used in Joshua and Judges files for other places; the Zoar ‘heifer’ line is not used elsewhere. Letter 127, Genesis Rabbah 41:3 and Ibn Ezra on 15 are not used elsewhere; isaiah-016 uses Ibn Ezra on 16:11, 14.",
       "SDLT: KJV wording used for Isaiah quotations; mark [SDLT] when the translation is ready."
