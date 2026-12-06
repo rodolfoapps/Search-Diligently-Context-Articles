@@ -1,0 +1,173 @@
+{
+  "book": "Psalms",
+  "chapter": 43,
+  "status": "draft",
+  "overview": "The singer asks God to judge his case and rescue him from an ungodly nation and from a deceitful, unjust man. He asks why God has cast him off and why he must go mourning while the enemy oppresses him. Then he prays, “O send out thy light and thy truth: let them lead me,” back to the holy hill and the altar, where he will praise God on the harp. The refrain closes the psalm: why art thou cast down, O my soul? Hope in God.\n\nRead with Psalm 42, this is the third stanza, and it is where the complaint becomes a prayer with a destination. In 42:4 the singer could only remember going to the house of God. Here he asks to be led there, and the last stanza ends at the altar.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription. Its refrain (v. 5) matches 42:5 and 42:11, so it is usually read with Psalm 42 as a psalm “for the sons of Korah.”"
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown; the same setting as Psalm 42, away from the temple and among hostile neighbors."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. With no title, its Hebrew and KJV verse numbers are the same. The footnotes offer “Vindicate” for “Judge” (v. 1)."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers who could picture going up to the altar with a harp (v. 4), and singers who knew the refrain from Psalm 42."
+    }
+  ],
+  "hermeneutics": "In Babylonian religion the sun god Shamash was judge of heaven and earth, and in his circle stood two lesser deities, Kittu, “Truth,” and Mesharu, “Justice” or “Uprightness.” Qualities of the judge became attendants who went out on his business, and since Shamash was also the sun, light and justice belonged together. Psalm 43 opens in a courtroom, “Judge me, O God, and plead my cause” (v. 1), and then asks God to send out his light and his truth as escorts. Israel’s poets used attributes as servants in other places too: “mercy and truth shall go before thy face” (89:14), and truth springs out of the earth while righteousness looks down (85:11). Here the two messengers have one errand, to bring an exile home to the holy hill.\n\nThe sons of Korah were Levites with duties in the sanctuary. Chronicles makes the Korahites keepers of the gates of the tabernacle, “keepers of the entry” (1 Chronicles 9:19), and has them stand up to praise the LORD with a loud voice (2 Chronicles 20:19). The temple singers played harps, psalteries and cymbals “for the service of the house of God” (1 Chronicles 25:6). For a Korahite singer, being shut out of the sanctuary meant losing his own work, not only his worship. That is what v. 4 asks to have back: to go in to the altar of God and praise him on the harp.",
+  "breakdown": [
+    {
+      "range": "42:1-11",
+      "label": "First two stanzas and refrains (Psalm 42)",
+      "overflow": true
+    },
+    {
+      "range": "43:1-2",
+      "label": "Judge me: why dost thou cast me off?"
+    },
+    {
+      "range": "43:3-4",
+      "label": "Send light and truth to lead me to the altar"
+    },
+    {
+      "range": "43:5",
+      "label": "Refrain: hope in God"
+    }
+  ],
+  "structure": {
+    "type": "alternating",
+    "summary": "Alternating stanzas and refrain across Psalms 42–43 (A B A′ B′ A″ B″); Psalm 43 is the last pair.",
+    "rows": [
+      {
+        "label": "A",
+        "ref": "42:1-4",
+        "text": "Thirst for God; memory of the festival"
+      },
+      {
+        "label": "B",
+        "ref": "42:5",
+        "text": "Refrain"
+      },
+      {
+        "label": "A′",
+        "ref": "42:6-10",
+        "text": "Far in the north; Where is thy God?"
+      },
+      {
+        "label": "B′",
+        "ref": "42:11",
+        "text": "Refrain"
+      },
+      {
+        "label": "A″",
+        "ref": "43:1-4",
+        "text": "Judge me; send light and truth; to the altar"
+      },
+      {
+        "label": "B″",
+        "ref": "43:5",
+        "text": "Refrain"
+      }
+    ],
+    "notes": [
+      "**Memory becomes request:** the journey that was only remembered in 42:4 (“I went with them to the house of God”) is asked for in 43:3–4, step by step: the holy hill, the tabernacles, the altar.",
+      "**An echo changed:** v. 2 repeats 42:9, but “Why hast thou forgotten me?” becomes “why dost thou cast me off?”",
+      "**God, not the LORD:** *Elohim*, “God,” comes seven times in these five verses, three of them in v. 4 (“the altar of God, unto God… O God my God”). The name *YHWH* does not appear at all."
+    ]
+  },
+  "unit": {
+    "current": "korah",
+    "notes": [
+      "Psalm 43 sits in the Korah collection that opens Book Two (42–49), though it has no title of its own. Untitled psalms are rare in Book Two; Psalm 71 is the only other one. Its refrain ties it so closely to Psalm 42 that the two form one unit of three stanzas, with Psalm 44 starting a new, communal lament.",
+      "**Forward:** the holy hill he asks to reach (v. 3) is celebrated a few psalms later as “the city of God” with its river (46:4) and “the mountain of his holiness” (48:1)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "2nd century BC",
+      "text": "The Greek translators gave Psalm 43 a heading of its own, “A Psalm of David,” where the Hebrew has none. Since their numbering runs one behind from Psalm 10 on, it is Psalm 42 in Greek and Latin Bibles, and the Latin *Judica me, Deus* comes from this version. Whether the two psalms were one or two is an old question, and the Greek heading answers it one way while the shared refrain answers it the other.",
+      "cite": "Psalm 42:1 LXX (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older material",
+      "text": "In the printed text the midrash on Psalm 42 runs on into this psalm, treating them together. On “send out thy light and thy truth” it argues from the exodus: God sent two redeemers then, Moses and Aaron (Psalm 105:26), and he will send two for the last redemption, Elijah (Malachi 4:5) and the servant he upholds (Isaiah 42:1). The light and truth that lead the exile home are people, not only qualities.",
+      "cite": "Midrash Tehillim 42 (on 43:3)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi also makes the light and truth two persons, but different ones: the light is the King Messiah, since Psalm 132:17 speaks of a lamp ordained for God’s anointed, and the truth is Elijah, the faithful prophet. Both readings agree on Elijah. The ungodly nation of v. 1 he identifies as Ishmael, who lived between two righteous men, Abraham and Isaac, and did not learn from them, and the harp of v. 4 is thanks for being brought out of exile.",
+      "cite": "Rashi on Psalm 43:1–4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ambrose, On the Mysteries",
+      "date": "c. AD 390",
+      "text": "Ambrose describes the newly baptized of Milan, washed and clothed in white, hurrying to the altar for their first communion and saying v. 4 as his Latin Bible read it: I will go to the altar of God, “to God Who makes glad my youth.” Having put off the old error, he says, they are renewed like the eagle and come to the heavenly feast. The psalm’s journey to the altar becomes the last step of Christian initiation.",
+      "cite": "On the Mysteries 8.43"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "When enemies press you and seek your life, Athanasius advises, let human judgment go and pray to God, the only righteous judge, to decide your case. For that prayer he names three psalms, the 25th, 34th and 42nd in his Greek numbering, which are 26, 35 and 43 in ours. He uses the psalm for its first line, the plea to be judged.",
+      "cite": "Letter to Marcellinus, on Psalm 42 (LXX)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392–420",
+      "text": "Preaching on a fast day, Augustine calls this a short psalm that feeds the soul without overtaxing hungry hearers. He reads “judge me” as “separate my cause”: in this life the faithful share rain and light with the wicked, like wheat growing among tares until the harvest, and ask only that their cause be told apart. Light and truth, he adds, are two names for one reality, Christ, who called himself both the light of the world and the truth.",
+      "cite": "Exposition on Psalm 43 (LXX 42), 1–4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392–420",
+      "text": "Augustine asks who is speaking in the refrain when someone says to his soul, “Why art thou cast down?” It cannot be the flesh, he reasons, since the flesh says nothing without the soul. The speaker is the mind, the part made in God’s image, which caught sight of the light and truth it prayed for and now tries to rouse a soul worn out by trouble.",
+      "cite": "Exposition on Psalm 43 (LXX 42), 6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Roman Missal of Pius V",
+      "date": "1570",
+      "text": "From about the tenth century Latin priests began saying this psalm at the steps of the altar before Mass, and the Missal of 1570 fixed it there. Priest and server alternated its verses around the antiphon *Introibo ad altare Dei*, “I will go in to the altar of God,” until the reforms of the 1960s removed it. Ambrose’s newly baptized and the priest at the altar steps both took v. 4 as their own words.",
+      "cite": "Ordinary of the Mass, prayers at the foot of the altar"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church footnotes from churchofjesuschrist.org (Psalms 43)",
+      "Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py",
+      "Septuagint, trans. Brenton (1851), ellopos.net bilingual text",
+      "Midrash Tehillim 42 (Sefaria, Hebrew); Rashi on Psalms 43 (Sefaria, Judaica Press)",
+      "Ambrose, On the Mysteries, NPNF 2.10 (newadvent.org/fathers/3405.htm)",
+      "Augustine, Expositions on the Psalms, NPNF 1.8 (newadvent.org/fathers/1801043.htm)",
+      "Athanasius, Letter to Marcellinus (CSMV translation; fisheaters.com copy), paraphrased",
+      "Ordinary of the Tridentine Mass (EWTN); New Liturgical Movement, ‘Prayers at the Foot of the Altar’ (2024) for history",
+      "Kittu and Mesharu: New World Encyclopedia ‘Shamash’; Wikipedia ‘Kittum’ (citing Klein 1998); Black and Green, Gods, Demons and Symbols of Ancient Mesopotamia"
+    ],
+    "checks": [
+      "NUMBERING: Psalm 43 has no superscription; Hebrew and KJV verse numbers are identical.",
+      "VERIFIED (WLC, heb.py): Elohim (430) 7x in Ps 43 (vv. 1, 2, 4, 4, 4, 5, 5); YHWH 0x. Ps 71:1 has no superscription (begins ‘In thee, O LORD’); no other untitled psalm in 42–72 besides 43 and 71 (checked titles 42–72 against standard lists; heb.py spot checks 71:1).",
+      "VERIFIED (showv.py): Psalms 43:1–5; 42:4, 9, 11; 89:14; 85:11; 105:26; 132:17; 46:4; 48:1; 1 Chronicles 9:19; 25:6; 2 Chronicles 20:19; Malachi 4:5; Isaiah 42:1.",
+      "VERIFIED (Church site): footnotes 1a ‘OR Vindicate’, 1b TG Deceit, 2a TG Mourning, 3a TG Light, 3b ‘OR dwelling places’. No cross-reference to Restoration scripture and no JST change, so the Restoration group is left out (house rule: don’t stretch).",
+      "VERIFIED: LXX Ps 42 title ‘A Psalm of David’ (Brenton); Midrash Tehillim 42 Hebrew on 43:3 (two redeemers like Moses and Aaron: Elijah, Mal 3:23 Heb, and ‘my servant’ Isa 42:1); Rashi on 43 (light = King Messiah via Ps 132:17; truth = Elijah; nation = Ishmael; lyre for bringing out of exile); Ambrose, De Mysteriis 8.43 (NPNF wording ‘to God Who makes glad my youth’); Augustine on Ps 43 (LXX 42) §1 fasting, §2–3 separate my cause/tares, §4 light and truth one = Christ, §6 the mind addresses the soul; Athanasius ‘using Psalms 25, 34, and 42’.",
+      "VERIFIED (secondary): Psalm 43 (Vulgate 42) at the foot of the altar from c. 10th century, fixed by Missal of Pius V 1570, removed 1964 (Inter Oecumenici) / 1970 Missal; antiphon Introibo ad altare Dei.",
+      "REVIEWER NOTE: Kittu/Mesharu are attested as attendants in Shamash’s circle (secondary sources); their exact genealogy varies by source, so the text says only ‘in his circle’.",
+      "CLASH CHECK (Dec 2026): ‘kittu’, ‘mesharu’, ‘judica’, ‘introibo’, ‘De Mysteriis 8.43’ not used elsewhere in content/. Korahite gatekeepers (1 Chr 9:19) are used in 1-chronicles-009 for that chapter’s own list, not for a psalm."
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "book": "Psalms",
+  "chapter": 15,
+  "status": "draft",
+  "overview": "David asks the LORD who may stay in his tabernacle and live on his holy hill. The answer is a portrait, not a ritual. Such a person walks uprightly, does what is right and speaks truth in his heart. He does not slander, harm a neighbor or take up a reproach against one close to him. He despises the vile and honors those who fear the LORD, keeps an oath even when it costs him, lends without interest and takes no bribe against the innocent. Whoever does these things will never be moved.\n\nNotice what is missing. A question about entering God's dwelling might expect washings, sacrifices or priestly descent. Every condition here concerns the tongue, the neighbor and money, so the way into God's house runs through the way a person lives outside it.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's inspired revision (1830–1833) changes v. 1 to read “thy holy hill of Zion” (JST Psalm 15:1, in the Church's footnote)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. “Holy hill” points to Zion, where David brought the ark (2 Samuel 6). Many scholars read the psalm as a liturgy spoken at the temple gate and date it anywhere in the monarchy."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title stands inside v. 1, so Hebrew and KJV verse numbers match."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 24:3–6 asks the same question and answers more briefly; Isaiah 33:14–16 asks who can dwell with devouring fire and gives a similar list."
+    }
+  ],
+  "hermeneutics": "Babylonian exorcists kept their own list of the deeds that put a person outside the gods' favor. Tablet II of *Šurpu* (“Burning”), a ritual series known from first-millennium BC copies, recites a long catalogue of possible offenses for a sufferer who does not know why the gods are angry. He used a false scale, moved a boundary stone, entered his neighbor's house, shed his neighbor's blood. His mouth was upright while his heart was untrue; his mouth said yes while his heart said no. Psalm 15 knows the same moral world: evil done to a neighbor (v. 3), and above all the one who “speaketh the truth in his heart” (v. 2), where mouth and heart agree. The difference is in the use. Šurpu reads its list afterward, to wipe out an unknown sin and its curse; Psalm 15 sets its list before the worshipper as the description of the person who may come in.\n\nAncient temples guarded their doors with rules of cleanness. The Hittite *Instructions for Temple Officials* (14th–13th century BC) require those who bake the gods' daily bread to be bathed, with hair and nails trimmed and clean clothes on, and threaten the gods' punishment for carelessness in serving them. Israel had purity rules for its sanctuary too (Leviticus 22:3–7), and Psalm 15 does not deny them. Its answer to “who shall abide” simply leaves them out. The test at this door is how a man treats his neighbor, keeps his word and handles money.",
+  "breakdown": [
+    {
+      "range": "15:1",
+      "label": "The question: who may dwell on the holy hill?"
+    },
+    {
+      "range": "15:2-3",
+      "label": "Upright walk, true heart, no slander or harm"
+    },
+    {
+      "range": "15:4-5",
+      "label": "Right loyalties, kept oaths, clean money: never moved"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: a question about dwelling with God and a promise of never being moved frame a list of conduct.",
+    "frame": {
+      "open": {
+        "ref": "15:1",
+        "text": "Who shall abide in thy tabernacle?"
+      },
+      "close": {
+        "ref": "15:5",
+        "text": "He that doeth these things shall never be moved"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "15:2",
+        "text": "Three positives: walks, works, speaks truth"
+      },
+      {
+        "label": "2",
+        "ref": "15:3",
+        "text": "Three negatives: no slander, no harm, no reproach"
+      },
+      {
+        "label": "3",
+        "ref": "15:4",
+        "text": "Whom he despises and honors; the oath kept"
+      },
+      {
+        "label": "4",
+        "ref": "15:5",
+        "text": "Money: no interest, no bribe"
+      }
+    ],
+    "notes": [
+      "**Seven nots:** the Hebrew *lo’*, “not,” comes seven times: three in v. 3, one in v. 4 (“changeth not”) and three in v. 5, the last in the promise “shall never be moved.” The list is mostly about what a person refuses to do.",
+      "**Guest and fixture:** the question opens with “abide,” a verb for staying as a guest or resident alien, and the answer ends with a person who “shall never be moved.” The guest of v. 1 becomes a fixture by v. 5.",
+      "**Heart to tongue:** v. 2 ends with truth in the heart and v. 3 begins with the tongue, so the list moves from inside a person outward."
+    ]
+  },
+  "unit": {
+    "current": "temple-entry",
+    "notes": [
+      "Psalm 15 opens the group 15–24, which ends with the same question in Psalm 24:3. Many scholars read the ten psalms as a ring: entry psalms at the edges (15, 24), trust next (16, 23), then laments (17, 22), royal psalms (18, 20–21), and the law psalm 19 at the center. Psalm 15 sets the moral standard the rest of the group assumes.",
+      "**Back:** Psalm 14 ended longing for salvation “out of Zion”; Psalm 15 asks who may live on that hill. **Forward:** Isaiah 33:15 gives a shorter list of the same kind for the one who “walketh righteously.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Psalm 15:1",
+      "date": "1830–1833",
+      "text": "The JST names the place: “thy holy hill of Zion.” In Latter-day Saint usage Zion is both Jerusalem's hill and the city of the pure in heart that the Lord commanded the Saints to build, so the change turns David's question toward the gathering the Restoration expected. The psalm's list then reads as the character of Zion's people, the same pairing of a holy place and holy conduct that Psalm 24 repeats.",
+      "cite": "Psalm 15:1 footnote b (JST); Psalm 24:3–4; D&C 97:21"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes on “abide”",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnote to v. 1 gathers Restoration answers to the same question. Nephi says no unclean thing can enter the kingdom of God; Abinadi says the redeemed are raised to dwell with God; the vision of the glories says the celestial “shall dwell in the presence of God and his Christ forever”; and Enoch's preaching says no unclean thing can dwell in his presence. Psalm 15's question about a tent on a hill becomes a question about eternal life in God's presence.",
+      "cite": "Psalm 15:1 footnote a; 1 Nephi 15:33–34; Mosiah 15:23; D&C 76:62; Moses 6:57"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Makkot",
+      "date": "c. AD 500",
+      "text": "Rabbi Simlai teaches that Moses received 613 commandments, and later prophets gathered them under fewer principles. David came first and set them on eleven, citing this psalm; Isaiah reduced them to six (33:15), Micah to three (6:8), and Habakkuk to one, “the just shall live by his faith” (2:4). The Talmud then gives an example for each of David's eleven, such as Abraham for walking uprightly and Jacob, who feared to deceive his father, for having no deceit on the tongue.",
+      "cite": "b. Makkot 23b–24a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Makkot",
+      "date": "c. AD 500",
+      "text": "When Rabban Gamaliel reached the last line, “He that doeth these things shall never be moved,” he wept: only someone who did all of them would stand. The sages answered that the verse does not say “all these,” and argued from Leviticus 18:24 that “these” can mean any one of them. On their reading a person who keeps even one of the eleven has a place in the world to come.",
+      "cite": "b. Makkot 24a"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "compiled c. 9th–11th century",
+      "text": "The midrash notices that David asks who may “sojourn,” not who may dwell, and explains the fear behind it. Nadab and Abihu entered the sanctuary and came out burned, and Uzzah touched the ark and died; after that, who could be at ease in God's tent? It then reads the list as a gallery of ancestors: Abraham walked uprightly, Isaac worked righteousness by offering his life, Jacob spoke truth, Benjamin kept the secret of Joseph's sale, and Joseph did his brothers no harm when he could have.",
+      "cite": "Midrash Tehillim 15:2, 4"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads “speaketh the truth in his heart” as the man who is not a hypocrite, saying one thing with his mouth and another in his heart. For despising the vile he gives Hezekiah, who dragged his wicked father's remains in disgrace. On “never be moved” he adds a mercy: if such a man falters, his fall will not be permanent, for he will stumble and rise again.",
+      "cite": "Rashi on Psalm 15:2, 4–5"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak takes the tabernacle of v. 1 as the heavens, spread like a tent, and the holy hill as Mount Moriah, “the most glorious place in the earth.” He then sorts the commandments by three faculties, deed, speech and thought, and shows how v. 2 covers all three: the man works righteousness, and the truth he speaks with his mouth is the same truth in his heart. His reading matches the Babylonian list's pairing of mouth and heart, but turns it into a positive rule.",
+      "cite": "Radak on Psalm 15:1–2 (trans. Finch, 1919)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392",
+      "text": "Augustine notes that a tabernacle is properly a soldier's tent, so to “sojourn” in it is the Christian's life in time, at war with the devil and in need of shelter, while the holy mountain is the eternal home. He divides the list into virtues of the perfect and lesser duties for beginners, and observes that the psalm closes with a future tense, “shall not be moved,” promising the stability still to come.",
+      "cite": "Exposition on Psalm 15 (Psalm 14 Latin), 1, 4–5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Council of Nicaea, Canon 17",
+      "date": "AD 325",
+      "text": "The first great council of the church used v. 5 as law. Because many clergy, it says, had forgotten the Scripture that says “He hath not given his money upon usury” and were lending at one percent a month, any cleric found taking interest after the decree was to be deposed. Psalm 15's portrait of the man fit for God's house became a rule for the men who served in it.",
+      "cite": "Canon 17 of Nicaea (NPNF 2/14)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century AD",
+      "text": "In his guide to praying the Psalms, Athanasius tells his friend that if he wants to learn what kind of person the citizen of the kingdom of heaven is, he should sing this psalm (Psalm 14 in the Greek numbering). Like the Latter-day Saint footnotes, he hears the tent and the hill as the life to come.",
+      "cite": "Letter to Marcellinus 16"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py; Church footnotes and heading for Psalm 15 (churchofjesuschrist.org study API)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "Šurpu Tablet II lines 42, 45–49, 55–56 (Reiner 1958 edition) via intertextual.bible, paraphrased",
+      "Hittite Instructions for Temple Officials (CTH 264, KUB XIII 4), Sturtevant (1934) and later translations via secondary summaries, paraphrased",
+      "b. Makkot 23b–24a (William Davidson, Sefaria); Midrash Tehillim 15 (Hebrew, Sefaria); Rashi on Psalms 15 (Judaica Press, Sefaria); Radak on Psalms 15 (trans. R. G. Finch, 1919, Sefaria)",
+      "Augustine, Exposition on Psalm 15 (NPNF 1/8); Canon 17 of Nicaea (NPNF 2/14); Athanasius, Letter to Marcellinus, trans. Gregg (1980), paraphrased",
+      "Concentric reading of Psalms 15–24: P. D. Miller, “Kingship, Torah Obedience, and Prayer” (1993); Hossfeld and Zenger (standard references)"
+    ],
+    "checks": [
+      "VERIFIED (WLC): lo’ (3808) 7x: 15:3 (3), 15:4 (1), 15:5 (3). Title inside v. 1; Hebrew and KJV numbering match. Verb in v. 1 is gur (1481), ‘sojourn.’",
+      "VERIFIED (KJV/LDS text): Psalm 15:1–5; 24:3–6; Isaiah 33:14–16; Micah 6:8; Habakkuk 2:4; Leviticus 18:24; 22:3–7; 2 Samuel 6; 1 Nephi 15:33–34; Mosiah 15:23; D&C 76:62; 97:21; Moses 6:57.",
+      "VERIFIED (Church footnotes, Dec 2026): 1a abide → Ps 24:3; 1 Ne 15:33; Mosiah 15:23; D&C 76:62; Moses 6:57; 1b hill → JST Ps 15:1 ‘… hill of Zion?’; 2a TG Walking with God; 3a TG Backbiting; 3b TG Neighbor; 5a TG Usury; 5b reward OR a bribe.",
+      "VERIFIED (online texts, Dec 2026): Šurpu II (false scale l. 42; boundary ll. 45–46; neighbor's house, wife, blood ll. 47–49; ‘mouth upright, heart untrue’ and ‘yes/no’ ll. 55–56). Hittite temple instructions (bread-makers clean, washed, hair and nails, clean clothes). b. Makkot 23b–24a (R. Simlai: 613; David eleven, Isaiah six, Micah three, Isaiah two, Amos/Habakkuk one; Abraham; Jacob Gen 27:12; Hezekiah; Jehoshaphat; Rabban Gamaliel wept; Lev 18:24 argument; one of them suffices). Midrash Tehillim 15:2 (yagur not yadur; Nadab and Abihu; Uzza), 15:4 (Abraham, Isaac, Jacob, Benjamin, Joseph, Phinehas…). Rashi 15:2–5 (not hypocrite; Hezekiah dragged his father's remains; falters and rises). Radak (Finch) 15:1–2 (tent = heavens; holy hill = Moriah, ‘the most glorious place in the earth’; deed, speech, thought). Augustine Exp. Ps 15 §§1, 4–5 (contubernales; sojourn/rest; perfect and beginners; tenses). Nicaea canon 17 (Ps 15:5 quoted; ‘the hundredth’ monthly; deposed). Marcellinus 16 (‘citizen of the kingdom of heaven,’ Ps 14 LXX).",
+      "REVIEWER NOTE: the concentric arrangement of Pss 15–24 is the standard proposal (Miller 1993; Hossfeld–Zenger), not re-read here. Hittite instructions are paraphrased from secondary summaries of Sturtevant's 1934 translation.",
+      "CLASH CHECK (grep content/, Dec 2026): 2-chronicles-017 cites b. Makkot 24a for Jehoshaphat honoring scholars (Ps 15:4); this chapter uses only R. Simlai's 613-to-eleven count and Rabban Gamaliel's tears, and omits Jehoshaphat. joshua-007 uses the Hittite temple instructions for stolen temple silver (and Leviticus/Numbers chapters for other points); this chapter uses only the cleanness rules for bread-makers. Interest rates (deuteronomy-015, -023), Book of the Dead 125 (job-031, deuteronomy-026), Rekhmire and Horemheb on bribes (exodus-018, deuteronomy-001) deliberately not used. Šurpu and Nicaea canon 17 are used nowhere else."
+    ]
+  }
+}
