@@ -1,0 +1,205 @@
+{
+  "book": "Psalms",
+  "chapter": 37,
+  "status": "draft",
+  "overview": "An older teacher speaks to someone tempted to envy the wicked. Do not fret, he says three times (vv. 1, 7, 8): trust the LORD, do good, rest, wait. The wicked plot, draw the sword, borrow without repaying and spread like a green tree, yet they wither like grass. The righteous, the meek and those who wait on the LORD will inherit the land. The speaker vouches for it from a long life: “I have been young, and now am old” (v. 25).\n\nThe promise works like a refrain. “Inherit the earth” or “the land” comes five times (vv. 9, 11, 22, 29, 34), and five times the wicked are “cut off” (vv. 9, 22, 28, 34, 38). The meek of v. 11, whom Jesus blesses in Matthew 5:5, are one voice in a poem that keeps setting the two endings side by side.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David. The speaker presents himself as an old man looking back (v. 25)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The title names no occasion. Tradition keeps it with David; its wisdom style and alphabetic form lead some scholars to date it later in Israel's history."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry built as an alphabetic acrostic (see Literary Structure). The one-word title is part of v. 1 in Hebrew, so Hebrew and KJV verse numbers match."
+    },
+    {
+      "label": "First audience",
+      "text": "A listener troubled by the success of the wicked. The psalm speaks to “thee” throughout, as a teacher to a student in Proverbs, and addresses God only in the third person."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 73 and Job 21 wrestle with the same question; v. 11 is echoed in Matthew 5:5 and 3 Nephi 12:5."
+    }
+  ],
+  "hermeneutics": "Land in Israel was held by families and passed down, not traded on an open market. Each clan received its allotment as an inheritance (Numbers 26:53–54), and when King Ahab asked for Naboth's vineyard, Naboth refused to give up “the inheritance of my fathers” (1 Kings 21:3). The prophets condemned the powerful who “join house to house” and “covet fields, and take them by violence” (Isaiah 5:8; Micah 2:2). Debt was the usual road to losing a holding, which is why the law told Israelites to lend to a poor neighbor without interest (Exodus 22:25; Deuteronomy 15:7–8). Heard against that background, “inherit the land” is first a promise about farms and households. The man who “borroweth, and payeth not again” (v. 21) and the armed man who preys on the poor (v. 14) will not keep what they took, and the righteous who lend (v. 26) will keep their place.\n\nEgypt's *Instruction of Amenemope*, a teaching most likely composed between about 1300 and 1075 BC, contrasts two kinds of men. The heated man is like a tree grown indoors that flourishes for a moment and ends as firewood. The truly silent man is like a tree in a meadow that grows green, doubles its fruit and gives sweet shade. Psalm 37 works with the same contrast. Its opening “fret not” comes from a verb meaning to burn or grow hot, and v. 7's “rest in the LORD” uses a verb for being still or silent. Its last picture of the wicked is a tree spreading in its native soil and then gone (vv. 35–36). Amenemope's silent man prospers because the world is ordered that way. The psalm's still man waits for a person, the LORD, who laughs at the wicked because he sees their day coming (v. 13).",
+  "breakdown": [
+    {
+      "range": "37:1-11",
+      "label": "Fret not: trust, delight, commit, rest; the meek inherit"
+    },
+    {
+      "range": "37:12-20",
+      "label": "The wicked plot and draw the sword, then perish"
+    },
+    {
+      "range": "37:21-26",
+      "label": "Borrowing and lending; the old man's witness"
+    },
+    {
+      "range": "37:27-33",
+      "label": "Depart from evil: the law in the heart"
+    },
+    {
+      "range": "37:34-40",
+      "label": "Wait on the LORD: the end of each man"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "An alphabetic acrostic that moves in sequence, with no chiasm. A refrain about inheriting the land recurs five times.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "37:9",
+        "text": "Evildoers cut off; those who wait inherit the earth"
+      },
+      {
+        "label": "2",
+        "ref": "37:11",
+        "text": "The meek inherit the earth"
+      },
+      {
+        "label": "3",
+        "ref": "37:22",
+        "text": "The blessed inherit; the cursed are cut off"
+      },
+      {
+        "label": "4",
+        "ref": "37:29",
+        "text": "The righteous inherit the land and dwell for ever"
+      },
+      {
+        "label": "5",
+        "ref": "37:34",
+        "text": "Wait on the LORD: inherit the land, see the wicked cut off"
+      }
+    ],
+    "notes": [
+      "**Acrostic:** the stanzas open with the Hebrew letters in order, *aleph* (v. 1) to *tav* (v. 39), mostly two verses to a letter. The *ayin* stanza has no line of its own; many interpreters find it in v. 28, where “for ever” begins with that letter after a one-letter prefix.",
+      "**Counts:** “inherit” 5 times and “cut off” 5 times (the verses in the diagram, with 28 and 38 for “cut off”); “the wicked” 13 times; “fret not” 3 times, all in the opening (vv. 1, 7, 8).",
+      "**Two witnesses:** the speaker twice reports what he has seen with his own eyes: no righteous man forsaken (v. 25), and a wicked man in great power who was suddenly gone (vv. 35–36)."
+    ]
+  },
+  "unit": {
+    "current": "david-close",
+    "notes": [
+      "Psalm 37 opens the last group of Book One (Psalms 35–41), where David's psalms of suffering gather before the closing blessing at 41:13. It is the group's one wisdom poem, spoken to a listener instead of to God, and the third full acrostic in Book One after Psalms 25 and 34.",
+      "**Links:** Psalm 73 asks the same question about the ease of the wicked and finds its answer in their sudden end (73:17–19). Jesus takes v. 11 into the Beatitudes (Matthew 5:5)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes and Topical Guide (LDS edition)",
+      "date": "1979",
+      "text": "The Topical Guide entries “Meek” and “Earth, Destiny of” list v. 11 with Matthew 5:5, 3 Nephi 12:5 and D&C 88:17 as one chain. The footnote to “meek” in Matthew 5:5 adds that the Hebrew of v. 11 describes as humble “those who have suffered.” Jesus gives the line to his disciples in Galilee and again to the Nephites at the temple in Bountiful.",
+      "cite": "Matthew 5:5 footnote a; Topical Guide, “Meek”; “Earth, Destiny of”; 3 Nephi 11:1; 12:5"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 88",
+      "date": "revealed 1832–1833",
+      "text": "This revelation says it is decreed that “the poor and the meek of the earth shall inherit it,” then explains how. The earth must be sanctified, will die and be quickened again, and will become a celestial world where “the righteous shall inherit it.” The psalm promises a family its land; the revelation applies the same words to the earth itself.",
+      "cite": "D&C 88:17–20, 25–26"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnote (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to “cut down” in v. 2 points to Alma 50:20, the Book of Mormon's covenant for its own land: those who keep the commandments “shall prosper in the land,” and those who do not shall be cut off from the Lord's presence. The same two outcomes, the land kept and the wicked cut off, run through Psalm 37. The footnote also cites D&C 1:14 on those who will not hear being cut off.",
+      "cite": "Psalm 37:2 footnote a; Alma 50:20; D&C 1:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Pesher on Psalm 37 (4Q171)",
+      "date": "copied before AD 68",
+      "text": "A commentary found in Qumran Cave 4 reads the psalm line by line as a forecast of the community's own history. The righteous become the congregation of the poor, ready to do God's will, and the wicked man who “seeketh to slay” the righteous (v. 32) becomes the Wicked Priest who tried to kill the group's Teacher of Righteousness. It is among the earliest surviving commentaries on any psalm.",
+      "cite": "4Q171, Pesher Psalms A"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Pirkei Avot",
+      "date": "c. AD 200",
+      "text": "Rabban Yohanan ben Zakkai asks his students which evil way a person should shun. Rabbi Shimon answers: borrowing and not repaying, and he cites v. 21. One who borrows from a person, he adds, is like one who borrows from God, and the verse's second half shows God repaying for him: “the righteous sheweth mercy, and giveth.”",
+      "cite": "m. Avot 2:9"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "Rabbis debate whether one may provoke the wicked, and someone objects with v. 1, “Fret not thyself because of evildoers.” The reply reads the verb as “compete”: do not try to be like them. The same page uses vv. 32–33, where the LORD will not leave the righteous in the wicked man's hand, to explain Habakkuk 1:13; the wicked can swallow only one who is not completely righteous.",
+      "cite": "b. Berakhot 7b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yevamot; Rashi",
+      "date": "c. AD 500; 11th century",
+      "text": "The rabbis ask who could say “I have been young, and now am old” (v. 25). Not God, who does not age, and not David, who died at seventy. They conclude it was the angel appointed over the world, who has watched every generation; Rashi repeats this in his commentary.",
+      "cite": "b. Yevamot 16b; Rashi on Psalm 37:25"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Chullin",
+      "date": "c. AD 500",
+      "text": "Rabbi Hanina teaches that no one so much as bruises a finger below unless it was declared about him above. He supports it with the line that a man's steps are established by the LORD (v. 23, worded close to Proverbs 20:24). The psalm's ordered steps become a doctrine of providence reaching down to small injuries.",
+      "cite": "b. Chullin 7b"
+    },
+    {
+      "group": "early-christian",
+      "source": "1 Clement",
+      "date": "c. AD 96",
+      "text": "Writing to a divided church at Corinth, Clement quotes vv. 35–37 in their Greek form, where the wicked man is “lifted up like the cedars of Lebanon” instead of a green bay tree. He uses the verses to urge the Corinthians to follow those who keep peace, not the ringleaders of the quarrel, since the proud vanish and a remnant is left to the peaceable man.",
+      "cite": "1 Clement 14:4–5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus",
+      "date": "c. AD 180",
+      "text": "Arguing that the resurrection is bodily, Irenaeus cites the beatitude drawn from v. 11 and says the earth, the source of the body's substance, will itself be possessed by inheritance in the coming kingdom. Like D&C 88, he takes “inherit the earth” to mean this physical earth, renewed.",
+      "cite": "Against Heresies 5.9.4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 392–420",
+      "text": "Augustine faces the same problem as the Talmud in v. 25: Abraham and Isaac left home in famine looking for bread, and Paul knew hunger. Taken at face value, he warns, a believer might decide “Scripture deceives us,” so the verse must be read for what God intends. Earlier in the same sermons he takes the land of v. 11 to be the heavenly Jerusalem.",
+      "cite": "Expositions on the Psalms, Psalm 37 (LXX 36), on vv. 11, 25"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "The bishop of Alexandria classes this psalm as the Psalter's one psalm of exhortation. When you see worthless people exalting themselves over the humble, he advises, say it to yourself and others, so that no one serves or imitates them, for they quickly vanish.",
+      "cite": "Letter to Marcellinus 14, 18 (Psalm 36 in the Greek numbering)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS-edition text via scripts/tools/showv.py; Church footnotes and chapter heading, Psalm 37 (churchofjesuschrist.org study API)",
+      "Topical Guide, “Meek” and “Earth, Destiny of”; Matthew 5:5 footnote a (churchofjesuschrist.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via scripts/tools/heb.py",
+      "Instruction of Amenemope ch. 4 (heated man and silent man as two trees), Lichtheim's translation as reproduced online (crcc.org PDF); date as in proverbs-022",
+      "4Q171: Posen Library excerpt (posenlibrary.com/node/9882); Schiffman, Reclaiming the Dead Sea Scrolls (1994) via cojs.org",
+      "Sefaria: m. Avot 2:9; b. Berakhot 7b; b. Yevamot 16b; b. Chullin 7b; Rashi on Psalms 37:1, 25 (Judaica Press)",
+      "1 Clement 14 (ANF, newadvent.org); Irenaeus, Against Heresies 5.9 (ANF, newadvent.org); Augustine, Expositions on the Psalms 37 (NPNF, newadvent.org)",
+      "Athanasius, Letter to Marcellinus (Gregg translation, trinityorthodox.ca PDF), paraphrased",
+      "Brenton, Septuagint (ebible.org eng-Brenton, grcbrent) for LXX Psalm 36"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the one-word title (ledawid) is inside v. 1 in Hebrew; Hebrew and KJV verse numbers match in Psalm 37.",
+      "VERIFIED (WLC, heb.py): acrostic openings aleph 37:1 (after ledawid), bet 3, gimel 5, dalet 7, he 8, vav 10, zayin 12, het 14, tet 16, yod 18, kaf 20, lamed 21, mem 23, nun 25, samekh 27, (ayin: le'olam in 28b), pe 30, tsade 32, qof 34, resh 35, shin 37, tav 39 (with vav prefix).",
+      "VERIFIED (WLC): yarash (3423) 5x at vv. 9, 11, 22, 29, 34; karat (3772) 5x at vv. 9, 22, 28, 34, 38; rasha (7563) 13x; charah (2734, “fret”) 3x at vv. 1, 7, 8; dom (1826) at v. 7.",
+      "VERIFIED (KJV/LDS text): Psalm 37:1–40; Numbers 26:53–54; 1 Kings 21:3; Isaiah 5:8; Micah 2:2; Exodus 22:25; Deuteronomy 15:7–8; Psalm 73:17–19; Matthew 5:5; 3 Nephi 12:5; 3 Nephi 11:1; D&C 88:17–20, 25–26; Alma 50:20; D&C 1:14; Proverbs 20:24.",
+      "VERIFIED (Church footnotes, Dec 2026): Psalm 37 has no footnote to Matthew 5:5 or D&C 88 directly (11a = TG Meek, 11b = TG Earth, Destiny of; 31a cites D&C 88:62, unrelated). The chain is in the Topical Guide: both TG Meek and TG Earth, Destiny of list Ps 37:11 (Matt. 5:5; 3 Ne. 12:5; D&C 88:17). Matthew 5:5 footnote a: “the Hebrew in Ps. 37:11 characterizes as the humble those who have suffered.” 2a = Alma 50:20; D&C 1:14; 29:9. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Avot 2:9 (R. Shimon, borrows and does not repay; Ps 37:21); Berakhot 7b (Ps 37:1 as ‘compete’; Ps 37:32–33 with Hab 1:13); Yevamot 16b (angel appointed over the world; David died at 70); Rashi on 37:25 (Prince of the World); Chullin 7b (R. Hanina, finger; Ps 37:23 / Prov 20:24); 1 Clement 14 (cedars of Lebanon, Ps 37:35–37); Irenaeus AH 5.9.4; Augustine on Ps 37 (LXX 36) §11 (land = holy Jerusalem) and third sermon §§1–2 (Abraham, Isaac, Paul; ‘Scripture deceives us’); Brenton LXX 36:35 ‘cedars of Libanus’.",
+      "VERIFIED (secondary): 4Q171 interprets Psalm 37 of the sect, the congregation of the poor (Posen excerpt, on v. 6) and the Wicked Priest who sought to kill the Teacher (Schiffman). No modern translation is quoted. Date given as ‘copied before AD 68’ (Qumran occupation); Posen gives composition 2nd c. BC–1st c. AD.",
+      "VERIFIED (Gregg translation PDF): Marcellinus 14 ‘Psalm 36 features exhortation’; 18 say the 36th psalm when worthless people exalt themselves over the humble, not to emulate them, for they quickly vanish. Modern translation, paraphrased.",
+      "HERMENEUTICS: Amenemope ch. 4 paraphrased from Lichtheim's rendering (not quoted). Etymology of charah (burn) and dom (be silent) is standard lexicon.",
+      "CLASH CHECK (Dec 2026): Amenemope is used in proverbs-015/016/017/022/023, job-004 and others; proverbs-017 uses the ‘silent man’ but proverbs-015 notes chs. 3–4 (the two trees) are otherwise unused; this file uses ch. 4's two trees for Ps 37:7–8, 35–36. Naboth appears in 1-kings-021 and others for the story itself; here only as background for ‘inherit the land.’ No content file uses 4Q171, Avot 2:9, Yevamot 16b, Chullin 7b, 1 Clement 14 or Irenaeus 5.9.4. Berakhot 7b is used in 1-chronicles-005 and ruth-001 for different passages. Babylonian Theodicy deliberately not used (job-005/020/021/025). No other Psalms file existed in content/ at time of check; recheck if psalms-001 uses Amenemope's tree."
+    ]
+  }
+}

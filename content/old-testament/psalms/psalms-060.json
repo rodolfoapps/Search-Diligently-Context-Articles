@@ -78,7 +78,7 @@
   "unit": {
     "current": "david-second",
     "notes": [
-      "Psalm 60 closes the five psalms titled *miktam* (56–60) in David’s second collection. It is also one of eight psalms in 51–63 whose titles name a moment in David’s life, and the only one of them set in a foreign war rather than in his flight from Saul or his sin with Bathsheba.",
+      "Psalm 60 closes the five psalms titled *miktam* (56–60) in David’s second collection. It is also one of eight psalms in 51–63 whose titles name a moment in David’s life, and the only one of them set in a foreign war rather than in personal danger or sin.",
       "**Back:** the title points to 2 Samuel 8:13–14 and 10:16–19. **Forward:** Psalm 108 joins vv. 5–12 to 57:7–11, so a lament after defeat becomes part of a song of praise."
     ]
   },
@@ -94,7 +94,7 @@
       "group": "jewish",
       "source": "Septuagint",
       "date": "3rd–2nd century BC",
-      "text": "The Greek translators read the title’s *shushan* as “them that shall yet be changed” and *miktam* as an inscription. They translated the place names too: Succoth becomes the valley of tents, and Shechem appears as Sicima. In v. 4 the banner becomes a token given so that those who fear God might flee from the bow, a reading Augustine later builds on.",
+      "text": "The Greek translators read the title’s *shushan* as “them that shall yet be changed” and *miktam* as an inscription. They translated the place names too: Succoth becomes the valley of tents, and Shechem appears as Sicima. In v. 4 the banner becomes a token given so that those who fear God might flee from the bow, a reading Augustine later builds on, and in v. 7 Judah is no longer God’s lawgiver but “my king.”",
       "cite": "Psalm 59:1, 6, 8 LXX (Brenton, 1844)"
     },
     {
@@ -161,7 +161,7 @@
     "checks": [
       "NUMBERING: Hebrew 60:1–2 is the superscription, so Hebrew verse numbers run two ahead of the KJV (Heb 60:3 = KJV 60:1). All references in the tabs use KJV numbers.",
       "VERIFIED (WLC, heb.py --book Ps): zanach (2186) 2x, Heb 60:3, 12 = KJV 60:1, 10; Elohim (430) 5x (KJV vv. 1, 6, 10, 10, 12); YHWH (3068) 0x; Selah (5542) 1x, Heb 60:6 = KJV v. 4; Heb 60:10 sir rachtsi (washpot), na‘ali (shoe), hitro‘a‘i.",
-      "VERIFIED (KJV/LDS text): Psalm 60:1–12; 108:6–13; 57:7–11; 137:7; 2 Samuel 8:2, 13–14; 10:16; 1 Chronicles 18:12 (via 2-samuel-008 review); 2 Kings 8:20–22; 14:7; Obadiah 10–11; Genesis 19:37; 31:52; 33:17–18; Deuteronomy 2:5, 9; Judges 3:8, 13; Numbers 22:5; Romans 10:15; 1 Nephi 10:14; 2 Nephi 25:15; 29:2; D&C 101:13.",
+      "VERIFIED (KJV/LDS text): Psalm 60:1–12; 108:6–13; 57:7–11; 137:7; 2 Samuel 8:2, 13–14; 10:16; 1 Chronicles 18:12; 2 Kings 8:20–22; 14:7; Obadiah 10–11; Genesis 19:37; 31:52; 33:17–18; Deuteronomy 2:5, 9; Judges 3:8, 13; Numbers 22:5; Romans 10:15; 1 Nephi 10:14; 2 Nephi 25:15; 29:2; D&C 101:13.",
       "VERIFIED (Church footnotes, Dec 2026): 60:1a scattered → 1 Ne. 10:14; 2 Ne. 25:15 (14–18); D&C 101:13; 60:4a banner → 2 Ne. 29:2; 60:5b → Ps. 108:6 (6–13); 60:6a Succoth → Gen. 33:17; 60:8b “OR over Philistia will I triumph. See Ps. 108:9.” No JST change to Psalm 60.",
       "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 59:1 (‘for them that shall yet be changed; for an inscription’), 59:6 (token, flee from the bow), 59:8 (Sicima, valley of tents), 59:10 (‘Moab is the caldron of my hope’); Genesis Rabbah 74:15 (Joab, Edomite and Moabite ‘epistles’ Deut 2:3–5, 9; David removes robe and crown, goes to the Sanhedrin; Eglon with Ammon and Amalek, Judg 3:13; Balaam; shushan = assembly; miktam = makhut and tamut); Rashi on Ps 60:1 (Arameans cite Gen 31:52 to Joab; Sanhedrin: Balaam from Aram, Num 23:7; Cushan-rishathaim), 60:3 (Edom destined to rule Israel; prayer over exile), 60:8 (Jacob entered by Succoth and Shechem), 60:11 (‘to conquer the city of Rome’); Sanhedrin 104b–105a (doreshei reshumot; Ahab, Manasseh, Jeroboam, Ahithophel, Gehazi over washing, Doeg; angels; God makes David and his enemies friends); Gittin 57a (Tur Malka; bar Deroma leaps a mil; Ps 60:12 Heb; David asked as question); Augustine Ps 60 §6 (sign to flee from the bow; bow drawn back, judgment deferred comes faster), §10 (Moab the pot of my hope; tribulation; daughters of Lot), §11 (shoe = Gospel, Rom 10:15).",
       "VERIFIED (secondary): Narmer Palette sandal-bearer behind the king (Wikipedia, Narmer Palette; Sandal-bearer: ‘would also perform the ancient practice of washing the king’s feet,’ citing Brewer p. 86). EA 195: Biryawaza, ‘the dirt at your feet, and the ground you tread on, the chair you sit on and the footstool at your feet’ (Moran, via Wikipedia; paraphrased in the tab, not quoted).",
