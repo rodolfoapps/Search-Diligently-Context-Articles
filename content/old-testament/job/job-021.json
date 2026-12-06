@@ -133,7 +133,7 @@
       "group": "jewish",
       "source": "Mekhilta de-Rabbi Ishmael",
       "date": "c. 3rd century AD",
-      "text": "The Mekhilta, an early commentary on Exodus, lists peoples who grew proud through the good God gave them, and it begins with the generation of the Flood. It quotes vv. 10–13 for their cattle and children and v. 14 for their answer, “Depart from us.” Their claim not to need God for rain is met with Genesis 2:6, the mist that watered the ground, and with the waters of the Flood.",
+      "text": "The Mekhilta, an early commentary on Exodus, reads “for he hath triumphed gloriously” (Exodus 15:1) as God punishing the proud with the very things they boast of, and its first example is the generation of the Flood. It cites vv. 10–12 for their cattle, children and music, and v. 15 for their question about what profit there is in serving the Almighty. They had wells and pits and a mist from the ground (Genesis 2:6), so they did not need rain; God answered with forty days of it (Genesis 7:12).",
       "cite": "Mekhilta, Shirah 2"
     },
     {
@@ -172,14 +172,14 @@
       "Babylonian Theodicy lines 70–71 (Lambert, Babylonian Wisdom Literature 1960, via ETANA)",
       "Harper’s Song from the tomb of King Intef, Papyrus Harris 500 (Lichtheim, Ancient Egyptian Literature 1; Wikipedia ‘Harper’s Songs’)",
       "Septuagint, trans. Brenton (1844)",
-      "Sanhedrin 108a; Avot de-Rabbi Natan 32 (Cohen/Soncino); Rashi on Job 21 (Rosenberg) via Sefaria",
+      "Sanhedrin 108a; Mekhilta Shirah 2:4 (Silverstein); Avot de-Rabbi Natan 32 (Cohen/Soncino); Rashi on Job 21 (Rosenberg) via Sefaria",
       "Gregory, Moralia 15 (Oxford trans. 1844–50, lectionarycentral.com)"
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): rasha (H7563) 4 times, vv. 7, 16, 17, 28; tanchumot (H8575) v. 2 and tenachamuni (H5162) v. 34, same root; Shaddai (H7706) vv. 15, 20; 21:30 yechasekh (H2820, ‘withheld/spared’); 21:32 yishqod (H8245, ‘keeps watch’) over the gadish; 21:33 rigvei nachal (‘clods of the wadi’). Job 21:14 sur mimmennu and 21:16 ‘atsat resha’im rachaqah menni recur word for word in 22:17–18.",
       "VERIFIED (KJV/LDS text): Job 2:11; 12:6; 18:5–6; 20:10; 22:17–18; Psalm 73:3–12; Jeremiah 12:1; Genesis 2:6; 6:3; Helaman 7:5; Alma 14:10–11.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): Job 21 heading (wicked sometimes prosper; judgment hereafter in the day of wrath and destruction); footnotes 7 mighty → Job 12:6; Hel. 7:5 (5–6); TG Worldliness; 12 organ → HEB flute; 18 chaff → Ps. 1:4; 20 drink → Ps. 75:8; Mosiah 3:18. Alma 14 is not footnoted; labeled thematic.",
-      "VERIFIED (online texts, Dec 2026): Septuagint 21:13, 32–33 (Brenton); Sanhedrin 108a (Job 21:9–15, Flood generation, rivers and springs, ‘with the goodness… I will sentence them’); Avot de-Rabbi Natan 32 (R. Eleazar b. Parta, double reward, Job 21:13); Rashi on 21:6, 15, 22; Moralia 15.45–46 and 15.71 (Vulgate ‘He was sweet to the pebbles of Cocytus’; Cocytus = lamentation).",
+      "VERIFIED (online texts, Dec 2026): Septuagint 21:13, 32–33 (Brenton); Sanhedrin 108a (Job 21:9–15, Flood generation, rivers and springs, ‘with the goodness… I will sentence them’); Mekhilta Shirah 2:4 (Job 21:10–12, 15; Genesis 2:6; 7:12); Avot de-Rabbi Natan 32 (R. Eleazar b. Parta, double reward, Job 21:13); Rashi on 21:6, 15, 22; Moralia 15.45–46 and 15.71 (Vulgate ‘He was sweet to the pebbles of Cocytus’; Cocytus = lamentation).",
       "VERIFIED (secondary): Babylonian Theodicy lines 70–71 (‘Those who neglect the god go the way of prosperity, while those who pray to the goddess are impoverished and dispossessed’); Intef Harper’s Song in Papyrus Harris 500 (Ramesside copy), ‘make holiday’, none takes his goods, none who departs returns.",
       "CLASH CHECK (grep content/, Dec 2026): job-025 uses the Babylonian Theodicy’s form and stanza XXVI, and job-020 the friend’s stanza; this chapter uses only the sufferer’s lines 70–71. Harper’s songs not used elsewhere. job-010 uses Maimonides (Guide 3.23) on Job’s view that righteous and wicked are equal, which would have fit vv. 23–26, so Maimonides is not used here. genesis-007 uses Sanhedrin 108a–b for the scalding Flood waters and Noah’s rebuke; this chapter uses the different passage on Job 21. Moralia Book 15 used also in job-020 for different paragraphs."
     ]

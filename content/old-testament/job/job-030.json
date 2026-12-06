@@ -1,0 +1,219 @@
+{
+  "book": "Job",
+  "chapter": 30,
+  "status": "draft",
+  "overview": "“But now” Job turns from the past to the present. Men younger than he mock him, though he would not have set their fathers with the dogs of his flock. Those fathers were outcasts driven from the town, who lived in gullies and caves and dug saltwort and broom roots for food. Now Job is their song and byword. They spit in his face and come at him like a flood through a breach. Terrors chase him, pain gnaws his bones by night, and God has thrown him into the mire, so that he is like dust and ashes. He wept for the poor, yet when he looked for good, evil came. His skin is black, and his harp plays for mourning.\n\nVerse 20 holds the heart of it: “I cry unto thee, and thou dost not hear me.” The Hebrew verb is answer, and God stays silent until 38:1, “Then the LORD answered Job.”",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud records the view that Moses wrote it, alongside others; many scholars date its composition to the 6th–4th century BC."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its setting is patriarchal and outside Israel (Uz); scholarly dates for its writing range from the 7th to the 4th century BC."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry with many rare words. Vv. 2–8 and 11–14 are hard to construe, and v. 24 is uncertain enough that translations differ widely; the Greek has Job wish he could lay hands on himself."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Job’s town and the waste land beyond it, where the outcasts of vv. 3–8 lived among the bushes and the rocks."
+    }
+  ],
+  "hermeneutics": "Verse 4 lists famine food. *Malluach* (KJV “mallows”) is saltwort, usually identified with the sea orache (*Atriplex halimus*), a gray, salty shrub of the Dead Sea basin and the desert fringe whose sour leaves can be eaten when nothing else is left. *Rotem* (KJV “juniper”) is the white broom, a desert bush whose bitter roots are hardly food at all. People who lived on these had been driven out of the villages and lived in the clefts of the wadis and in holes in the ground (vv. 5–6). In a farming world, to be cut off from the town and its fields was to be cut off from bread. Job’s mockers are the sons of people his town expelled, and he now ranks below them.\n\nVerse 29 names two desert creatures. *Tannim* (KJV “dragons”) are jackals, and *benot ya‘anah* (KJV “owls”; the Church footnote gives “ostriches”) are ostriches. Both live in empty land, and both are known for their cries: the jackal howls at night and the ostrich gives a deep, booming call. The prophets use the pair for ruined places, as when Edom becomes a home of jackals and a court for ostriches (Isaiah 34:13). Micah uses it for the sound of grief, promising “a wailing like the dragons, and mourning as the owls” (Micah 1:8). Job’s two words, and the word for mourning (*evel*) that follows in v. 31, are the same Hebrew words Micah uses. To be brother to jackals is to live outside human company with only a howl left.",
+  "breakdown": [
+    {
+      "range": "30:1-8",
+      "label": "Mocked by the sons of men driven from the land"
+    },
+    {
+      "range": "30:9-15",
+      "label": "Now I am their song: spitting, assault, terrors"
+    },
+    {
+      "range": "30:16-19",
+      "label": "Pain by night; cast into the mire"
+    },
+    {
+      "range": "30:20-23",
+      "label": "I cry to thee, and thou dost not answer"
+    },
+    {
+      "range": "30:24-26",
+      "label": "I wept for the poor, yet evil came"
+    },
+    {
+      "range": "30:27-31",
+      "label": "Black skin, brother to jackals, harp turned to mourning"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two panels: Job’s past (ch. 29) and his present (ch. 30). Each picture of the old life is answered by its reverse, from the young men who hid to the chief who comforted mourners and now mourns himself. The pairs do not run in mirror order, so this is not a chiasm.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "29:8",
+          "text": "The young men saw me and hid"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "30:1",
+          "text": "Now the younger have me in derision"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "29:21-23",
+          "text": "Men waited for my words as for rain"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "30:9",
+          "text": "Now I am their song and byword"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "29:3",
+          "text": "By his light I walked through darkness"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "30:26",
+          "text": "I waited for light; darkness came"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "29:14",
+          "text": "I put on righteousness; it clothed me"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "30:18",
+          "text": "My disease grips my garment"
+        }
+      },
+      {
+        "left": {
+          "label": "E",
+          "ref": "29:25",
+          "text": "Chief, comforter of mourners"
+        },
+        "right": {
+          "label": "E′",
+          "ref": "30:28-31",
+          "text": "I go mourning; my harp plays mourning"
+        }
+      }
+    ],
+    "notes": [
+      "**“And now”:** *ve‘attah* opens vv. 1, 9 and 16, its only uses in the chapter, marking three movements: the mockers, their assault, Job’s pain. Chapter 29 opened by wishing for “months past.”",
+      "**Harp and pipe:** *kinnor* and *ugav* are the pair of Genesis 4:21; in 21:12 the wicked rejoice to their sound. In v. 31 they play for Job’s mourning.",
+      "**Dust and ashes:** *afar va’efer* (v. 19) returns in 42:6, where Job repents “in dust and ashes.”"
+    ]
+  },
+  "unit": {
+    "current": "job-defense",
+    "notes": [
+      "Chapter 30 is the middle of Job’s closing speech (chs. 29–31): the past, then the present, then the oath of clearance. The complaint against God in vv. 20–23 is what the oath tries to force into a hearing: “that the Almighty would answer me” (31:35).",
+      "**Back:** the Church footnote to “song” (v. 9) points to Psalm 69:12, where the sufferer is “the song of the drunkards.” **Forward:** God’s silence in v. 20 ends at 38:1, “Then the LORD answered Job,” with the same verb."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Rabbi Levi turns v. 4 into a warning to students. Anyone who breaks off from words of Torah for idle talk will be fed coals of the broom tree. He reads the verse as wordplay: *malluach* sounds like *luchot*, the tablets of the Law, and *siach*, the bush, also means conversation. Those who pluck themselves away from the tablets for chatter end up eating broom, the wood whose coals Psalm 120:4 already knows as a punishment.",
+      "cite": "Hagigah 12b; Avodah Zarah 3b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Rava reads the hard v. 24 by hearing *befido* (“in his destruction”) as *kefid*, a hen’s pecking. God does not judge Israel as he judges the nations, all at once; he collects their debt a little at a time, as a hen pecks. Another reading turns it to comfort: even a few commandments kept, like a hen pecking in a dunghill, God gathers into a large account, and when Israel cries out he saves them.",
+      "cite": "Avodah Zarah 4a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi explains the outcasts’ food. *Malluach* is a herb the Mishnah calls *maluchim*, which he glosses in Old French as *malves*, mallows; the Talmud has them served on golden tables. The outcasts were driven from the town and lay in holes in the salty, cracked ground. On v. 11 he takes “he hath loosed my cord” as God untying Job’s bowstring, undoing the boast of 29:20 that his bow was renewed in his hand.",
+      "cite": "Rashi on Job 30:4–6, 11"
+    },
+    {
+      "group": "jewish",
+      "source": "Maimonides, Mishneh Torah",
+      "date": "12th century",
+      "text": "Maimonides makes v. 25 a rule for giving. Whoever gives charity with a sour face, eyes on the ground, loses his merit even if he gives a thousand gold pieces. He must give gladly and grieve with the poor man over his troubles, as Job says: “Did not I weep for him that was in trouble?” He should also speak words of comfort, as Job made the widow’s heart sing (29:13).",
+      "cite": "Mishneh Torah, Gifts to the Poor 10:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "2nd–1st century BC",
+      "text": "The Greek translators read the outcasts of v. 4 as people who “compass the salt places on the sounding shore,” living on salt herbs and the roots of trees. In v. 29 Job becomes a brother of *seirēnes*, the word for the Sirens of Greek myth, which Brenton renders “monsters,” and a companion of ostriches. In v. 31 the harp turns to mourning and his song to weeping.",
+      "cite": "LXX Job 30:4, 29, 31 (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Lamentations Rabbah",
+      "date": "c. AD 500",
+      "text": "Rabbi Ze’eira opens a homily for the season of the Temple’s destruction with v. 31. Israel once had no days as joyful as the fifteenth of Av and the Day of Atonement, when the daughters of Jerusalem danced in the vineyards. But because of Israel’s sins mourning came, and the Temple was destroyed twice, and the lyre turned to mourning. The night the people wept after the spies’ report (Numbers 14:1) became the night Jeremiah lamented a city that sits solitary.",
+      "cite": "Lamentations Rabbah, Proem 33"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gregory the Great, Moralia in Job",
+      "date": "c. AD 590",
+      "text": "Gregory reads v. 1 of the Church and its critics. Heretics are “younger” than the Church because they went out from her, not she from them (1 John 2:19). The dogs of the flock are the holy teachers, who guard the faithful and keep watch day and night with loud barks of preaching. Those who now deride the Church are men whose fathers were not fit to stand even with those dogs.",
+      "cite": "Moralia 20.6.15"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gregory the Great, Moralia in Job",
+      "date": "c. AD 590",
+      "text": "On v. 20 Gregory asks why God does not hear those who cry to him in persecution. His answer is that God delays on purpose. The saints receive slowly what they pray for so that waiting increases desire, desire enlarges understanding, and understanding stretched to the full opens a warmer love toward God. The longer they wait, he says, the more they are heard in the end, as in Psalm 22:2.",
+      "cite": "Moralia 20.31.61"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gregory the Great, Moralia in Job",
+      "date": "c. AD 590",
+      "text": "For v. 29 Gregory turns to the creatures. Dragons are the proud, who draw in the wind (Jeremiah 14:6). Ostriches are pretenders: “the ostrich has wings, but has not flight,” as they have the look of holiness without its substance. Job, a good man among the bad, shows that no one is perfect who cannot bear his neighbors’ evil patiently, for whoever will not suffer a Cain cannot be an Abel.",
+      "cite": "Moralia 20.39.75"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gregory the Great, Moralia in Job",
+      "date": "c. AD 590",
+      "text": "Gregory reads the harp of v. 31 as right living and the organ, whose sound comes through pipes, as preaching. A harp string strung too slack makes no sound, and one strung too tight sounds harsh. So with fasting: discipline that does not tame the body is nothing, and discipline that wears it down is ill ordered. Paul, he notes, tightened some strings (Romans 13:13) and loosened others, telling Timothy to take a little wine.",
+      "cite": "Moralia 20.41.78"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Job (also Gen, Mic)",
+      "churchofjesuschrist.org: Job 30 footnotes (content API, Dec 2026)",
+      "Septuagint Job 30 (Brenton, ebible.org)",
+      "Sefaria: b. Hagigah 12b; b. Avodah Zarah 3b, 4a; Eikhah (Lamentations) Rabbah, Petichta 33; Rashi on Job 30 (Judaica Press); Mishneh Torah, Gifts to the Poor 10:4 (Touger)",
+      "Gregory the Great, Moralia in Job 20 (Oxford trans. 1844–50, lectionarycentral.com)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Job): 30:4 malluach (4408), siach (7880), retamim (7574); 30:19 ke‘afar va’efer (6083, 665) = 42:6 ‘al ‘afar va’efer; 30:20 ta‘aneni (6030) = 38:1 vaya‘an (6030); 30:29 tannim (8577), benot ya‘anah (3284); 30:31 le’evel (60), kinnori (3658), ‘ugavi (5748); 21:12 kinnor, ‘ugav; Gen 4:21 kinnor, ‘ugav; Mic 1:8 tannim, evel, benot ya‘anah. Count: ve‘attah (6258) occurs 3 times in 30:1–31, at vv. 1, 9, 16. malluach (4408) occurs once in Job (30:4). Hebrew and KJV number ch. 30 the same.",
+      "VERIFIED (KJV/LDS text): Job 30:1–31; 29:2, 3, 8, 14, 20, 21–23, 25; 21:12; 31:35; 38:1; 42:6; Genesis 4:21; Isaiah 34:13 (Edom, ch. 34); Micah 1:8; Psalms 69:12; 120:4; 22:2; Jeremiah 14:6.",
+      "VERIFIED (Church footnotes, Dec 2026, content API): 30:9a song Ps. 69:12; 30:11a he OR God; 30:20a hear HEB answer; 30:21a TG Cruelty; 30:26a Jer. 8:15; 30:29a owls HEB ostriches; 30:31a organ HEB pipe, flute. No Restoration scripture is footnoted, so the Restoration group is left out.",
+      "VERIFIED (online texts, Dec 2026): b. Hagigah 12b and b. Avodah Zarah 3b (R. Levi: interrupting Torah for idle talk, fed coals of the broom tree; maluach/luchot, siach); b. Avodah Zarah 4a (Rava on 30:24: befido/kefid, hen pecking; mitzvot gathered to a large reckoning; shua/moshia); Rashi on Job 30 (malluach = maluchim, Old French malves, Kiddushin 66a golden tables; salty land that splits; v. 11 untied my bowstring, cf. ‘my bow would become stronger’); Lamentations Rabbah Proem 33 (R. Ze’eira opens with Job 30:31; 15 Av and Yom Kippur; daughters of Jerusalem in the vineyards; Temple destroyed twice; Num 14:1; Lam 1:1); Mishneh Torah, Gifts to the Poor 10:4 (sour face loses merit even with 1,000 gold pieces; Job 30:25; 29:13); LXX Brenton 30:4 ‘compass the salt places on the sounding shore… salt herbs… roots of trees’, 30:29 ‘brother of monsters, and a companion of ostriches’, 30:31 ‘my song into my weeping’, 30:24 ‘lay hands upon myself’; Gregory, Moralia 20.6.15 (heretics younger, 1 John 2:19; dogs = holy teachers), 20.31.61 (delay of hearing increases desire; Ps 22:2), 20.39.75 (dragons = proud, Jer 14:6; ostrich wings without flight = pretenders; Cain and Abel), 20.41.78 (harp = right practice, organ = preaching; string too slack or too tight; Rom 13:13, Col 3:5, 1 Tim 5:23).",
+      "REVIEWER NOTE: The Greek word behind Brenton’s ‘monsters’ in 30:29 is seirēnōn (Sirens); this is standard but was read in translation only. Saltwort = Atriplex halimus and rotem = white broom (Retama raetam) are the standard botanical identifications; the jackal’s howl and the ostrich’s booming call are standard natural history. Gregory’s chapter numbers follow the bracketed chapter markers in the online Oxford text.",
+      "CLASH CHECK (Dec 2026): job-016 uses Testament of Job 32–33 (Eliphaz’s lament over Job’s lost glory, which includes the ‘laughingstock’ line) and job-002 the dunghill and Sitis scenes, so the Testament is not used here. 1-kings-019 notes the broom tree only as Elijah’s shelter. No other chapter uses Hagigah 12b or Avodah Zarah 3b on 30:4 (job-009 uses a different passage of Hagigah 12b), Avodah Zarah 4a, Gifts to the Poor 10:4, Lamentations Rabbah Proem 33, Micah 1:8, or Moralia 20. numbers-036 and deuteronomy-002 mention the fifteenth of Av for other points (the dance in white; the end of the wilderness deaths); here it appears only as the joy that Job 30:31 reverses."
+    ]
+  }
+}
