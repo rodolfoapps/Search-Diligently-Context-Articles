@@ -1,0 +1,219 @@
+{
+  "book": "Ezra",
+  "chapter": 7,
+  "status": "draft",
+  "overview": "In the seventh year of Artaxerxes, Ezra goes up from Babylon. The narrator traces his line to Aaron, calls him a ready scribe in the law of Moses, and dates the journey: four months, from the first day of the first month to the first day of the fifth, “according to the good hand of his God upon him.” The king’s Aramaic letter follows. Any Israelite, priest or Levite who wishes may go; Ezra may carry the king’s and the people’s silver and gold, draw on the western treasuries, free the temple staff from tax, and appoint judges who know the law of his God, with power to punish. Ezra answers in his own voice with a blessing.\n\nVerse 10 gives the reason the journey prospered. Ezra had prepared his heart to seek the law of the LORD, to do it, and to teach it, in that order. From v. 27 the book lets him tell his own story.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The seventh year of Artaxerxes (v. 7): 458 BC if Artaxerxes I, as most scholars hold; some argue for Artaxerxes II and 398 BC. The journey took four months, spring to summer (vv. 8–9)."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew, with Artaxerxes’ letter (vv. 12–26) in Aramaic. Ezra’s first-person account begins at v. 27."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Babylon and the Persian court; the letter covers the whole province “beyond the river,” west of the Euphrates."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Esdras 8:1–27 (Greek)."
+    }
+  ],
+  "hermeneutics": "Ezra was not the only priestly scholar a Persian king sent home with a commission. Udjahorresnet, an Egyptian priest and physician who served Cambyses and Darius I, says on his statue, now in the Vatican, that Darius sent him back to Egypt from Elam to restore the Houses of Life, the temple schools where scribes copied and studied sacred and medical texts. He filled them with students from good families and gave them everything they needed. The king did this, he says, because he knew the value of the art for healing the sick and for keeping the names, temples, revenues and rites of the gods remembered. Ezra fits the same pattern: a learned priest at court, sent with royal backing to restore the texts and worship of his own people’s god. The king’s motive in v. 23 is the same kind of reasoning, put negatively: no wrath against the realm of the king and his sons.\n\nVerse 24 frees priests, Levites, singers, porters and temple servants from toll, tribute and custom. A Greek inscription from Magnesia on the Maeander, in western Asia Minor, preserves a letter of Darius to his official Gadatas, rebuking him for taxing the sacred gardeners of Apollo and making them work unconsecrated land. The surviving copy was cut long after Darius, and scholars debate whether it is genuine. Still, it shows how subjects of Persia remembered royal policy toward temples: the god’s servants were not to be burdened by the king’s collectors. Artaxerxes puts that protection in writing for the house of God in Jerusalem.",
+  "breakdown": [
+    {
+      "range": "7:1-5",
+      "label": "Ezra’s priestly line from Seraiah back to Aaron"
+    },
+    {
+      "range": "7:6-10",
+      "label": "A ready scribe: the journey and his prepared heart"
+    },
+    {
+      "range": "7:11-16",
+      "label": "The king’s letter: volunteers, silver and gold"
+    },
+    {
+      "range": "7:17-20",
+      "label": "Offerings, vessels, and the king’s treasure house"
+    },
+    {
+      "range": "7:21-24",
+      "label": "Orders to the treasurers; temple staff freed from tax"
+    },
+    {
+      "range": "7:25-26",
+      "label": "Judges to be appointed; penalties for the disobedient"
+    },
+    {
+      "range": "7:27-28",
+      "label": "Ezra blesses God for the king’s favor"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: “the hand of the LORD” upon Ezra frames the chapter (vv. 6, 28), with the king’s letter at the center. Not a chiasm.",
+    "frame": {
+      "open": {
+        "ref": "7:6",
+        "text": "The king grants his request, “according to the hand of the LORD his God upon him”"
+      },
+      "close": {
+        "ref": "7:28",
+        "text": "Ezra strengthened, “as the hand of the LORD my God was upon me”"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "7:1-10",
+        "text": "The narrator introduces Ezra (Hebrew)"
+      },
+      {
+        "label": "B",
+        "ref": "7:11-26",
+        "text": "The king’s letter (Aramaic)"
+      },
+      {
+        "label": "C",
+        "ref": "7:27-28",
+        "text": "Ezra speaks for himself (Hebrew)"
+      }
+    ],
+    "notes": [
+      "**The hand of God:** in the Hebrew sections “hand” (*yad*) with God comes three times (vv. 6, 9, 28). The Aramaic letter twice puts the law or wisdom of God “in thine hand” (vv. 14, 25).",
+      "**Two voices:** the narrator speaks of Ezra as “he” through v. 26. At v. 27 Ezra says “me,” and his own account begins.",
+      "**Law:** the letter calls Ezra a scribe of the law of the God of heaven (vv. 12, 21) and ends with “the law of thy God, and the law of the king” side by side (v. 26)."
+    ]
+  },
+  "unit": {
+    "current": "ezra-arrives",
+    "notes": [
+      "“After these things” (v. 1) opens the second half of the book, which turns from rebuilding the temple to reforming the people. Chapters 7–8 tell Ezra’s commission and journey, and his own account, beginning at v. 27, runs through 9:15.",
+      "**Back:** his line runs through Seraiah, the chief priest executed at Riblah when Jerusalem fell (2 Kings 25:18–21). **Forward:** the scribe who prepared his heart to teach is next seen reading the law to the assembly (Nehemiah 8:1–8)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes to v. 10",
+      "date": "LDS edition, 1979 (current)",
+      "text": "At “prepared” the footnote gathers latter-day passages on preparing the heart: the Saints gathered to prepare their hearts against tribulation (D&C 29:8), sent so that their hearts might be prepared to testify (D&C 58:6), and told to prepare to receive a new law (D&C 132:3). It also cites Jesus sending the Nephites home to ponder and prepare their minds (3 Nephi 17:3), and the Topical Guide entry “Priesthood, Qualifying for.” Ezra’s order of seeking, doing and teaching is read as a pattern for anyone who serves.",
+      "cite": "Ezra 7:10 footnotes a, b; 3 Nephi 17:3; D&C 29:8; 58:6; 78:7; 132:3"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes to v. 25",
+      "date": "LDS edition, 1979 (current)",
+      "text": "Artaxerxes tells Ezra to set judges who know the law of his God and to teach those who do not. At “judges” the footnote cites Mosiah’s plan to appoint wise men as judges who would judge according to the commandments of God (Mosiah 29:11) and the latter-day declaration that governments require civil officers and magistrates (D&C 134:3). At “teach” it cites the charge that everyone who has been warned should warn his neighbor (D&C 88:81).",
+      "cite": "Ezra 7:25 footnotes a, d; Mosiah 29:11; D&C 134:3; 88:81"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 88 (thematic link)",
+      "date": "December 1832",
+      "text": "Labelled here as a thematic link; it is not footnoted to this chapter. The revelation that set up the School of the Prophets tells the Saints to teach one another and to “seek learning, even by study and also by faith.” Ezra, a priest who studied the law, kept it, and then taught it, is the Old Testament’s plainest example of that pairing.",
+      "cite": "D&C 88:118"
+    },
+    {
+      "group": "jewish",
+      "source": "1 Esdras",
+      "date": "c. 2nd century BC",
+      "text": "The Greek retelling calls Ezra the reader of the law and says he had such skill that he omitted nothing of the law and commandments but taught all Israel. Its version of the letter lists silver, wheat and wine but drops the unlimited salt and the oil (v. 22). Josephus, who follows 1 Esdras here, also calls Ezra the reader of the divine law.",
+      "cite": "1 Esdras 8:7–9, 20 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "Josephus moves Ezra to the reign of Xerxes, son of Darius, and calls him the principal priest of the Jews in Babylon, skilled in the laws of Moses and well acquainted with the king. In his letter the king grants supplies so that God will not be angry with him or his children, and lawbreakers are punished by death or fines. He then says Ezra sent copies of the letter to the Jews in Media.",
+      "cite": "Antiquities 11.5.1–2 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Tosefta and Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 250–500",
+      "text": "Rabbi Yosei said Ezra was worthy to have received the Torah for Israel had Moses not come first. Moses went up to God (Exodus 19:3); Ezra “went up from Babylon” (v. 6). Moses was commanded to teach statutes and judgments (Deuteronomy 4:14); Ezra prepared his heart to teach statutes and judgments (v. 10). The passage goes on to credit Ezra with changing the script in which the Torah was written.",
+      "cite": "Tosefta Sanhedrin 4:5; b. Sanhedrin 21b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah 16b",
+      "date": "c. AD 500",
+      "text": "Why did Ezra not come with the first return? Rav taught that studying Torah is greater than building the temple, for as long as Baruch son of Neriah, his teacher, was alive in Babylon, Ezra would not leave him to go up. The rabbis read his late arrival as a choice made for learning.",
+      "cite": "b. Megillah 16b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sukkah 20a",
+      "date": "c. AD 500",
+      "text": "Resh Lakish put Ezra at the head of a line of Babylonian teachers. When the Torah was forgotten in the land of Israel, Ezra came up from Babylon and restored it; when it was forgotten again, Hillel the Babylonian came up, and after him Rabbi Hiyya and his sons. The scholar who brings learning home from exile is Ezra’s role in this saying.",
+      "cite": "b. Sukkah 20a"
+    },
+    {
+      "group": "jewish",
+      "source": "Seder Olam Rabbah",
+      "date": "c. 2nd century AD",
+      "text": "The rabbinic chronicle has Ezra come up at that time in the year after the temple was finished, the compressed chronology the Talmud also uses. It quotes vv. 6–10 and adds that he came and separated Israel from the foreign women, tying this chapter directly to chapters 9–10.",
+      "cite": "Seder Olam Rabbah 29; b. Rosh Hashanah 3b"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Esdras (4 Ezra)",
+      "date": "c. AD 100",
+      "text": "This apocalypse makes the scribe of v. 6 a second Moses. Because the law has been burned, Ezra asks for the Holy Spirit so he can write it again, drinks a cup that looks like fire, and dictates for forty days to five scribes. Some books are to be published openly, and the last seventy kept for the wise.",
+      "cite": "2 Esdras 14:21–26, 37–47 (KJV Apocrypha)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus uses Ezra to defend the Greek translation of the Old Testament. The Scriptures had been corrupted in the captivity, he says, and in the time of Artaxerxes God inspired Ezra the priest to recast the words of the former prophets and re-establish the law of Moses. Clement of Alexandria and Tertullian repeat that Ezra restored the lost Scriptures, the same story 2 Esdras tells.",
+      "cite": "Against Heresies 3.21.2 (ANF 1); Clement, Stromata 1.22; Tertullian, On the Apparel of Women 1.3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Against Helvidius",
+      "date": "c. AD 383",
+      "text": "Discussing the words “unto this day” in Deuteronomy 34:6, Jerome allows either view of the Pentateuch: Moses wrote it, or Ezra re-edited it. He says he has no objection to either, an early sign that Christian readers took Ezra’s work on the law as editorial.",
+      "cite": "Against Helvidius 7 (NPNF 2.6)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Bede, On Ezra and Nehemiah",
+      "date": "c. AD 725",
+      "text": "Bede reads v. 10 as Ezra preparing his heart to search out and rewrite the law the fire had consumed, and to keep it himself before he opened his mouth to teach. On the seven counsellors of v. 14 he notes from Esther that Persian kings decided matters with seven wise men, then reads them as the sevenfold Spirit that guides the faithful.",
+      "cite": "In Ezram et Neemiam 2, on Ezra 7:10, 14"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Williamson, Ezra, Nehemiah (WBC 16, 1985); Blenkinsopp, Ezra–Nehemiah (OTL, 1988); Blenkinsopp, “The Mission of Udjahorresnet and Those of Ezra and Nehemiah,” JBL 106 (1987)",
+      "Udjahorresnet statue inscription (Vatican 196), translation at livius.org",
+      "Gadatas letter (Magnesia on the Maeander): Tuplin’s chapter (Routledge) and Hegyi, Acta Antiqua (2010), as summarized in search results",
+      "1 Esdras 8 and 2 Esdras 14 (KJV Apocrypha, ebible.org); Josephus, Antiquities 11.5.1–2, trans. Whiston (Project Gutenberg)",
+      "b. Sanhedrin 21b; b. Megillah 16b; b. Sukkah 20a; b. Rosh Hashanah 3b (William Davidson ed., Sefaria); Seder Olam Rabbah 29 (Sefaria)",
+      "Irenaeus, Against Heresies 3.21.2 (ANF 1); Clement, Stromata 1.22 (ANF 2); Tertullian, On the Apparel of Women 1.3 (ANF 4); Jerome, Against Helvidius 7 (NPNF 2.6), all newadvent.org; Bede, In Ezram et Neemiam (sermonindex.net catena)",
+      "Church footnotes to Ezra 7 (churchofjesuschrist.org)",
+      "Hebrew/Aramaic text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Ezra): yad (3027) 3x in ch. 7: vv. 6, 9, 28 (all ‘hand of the LORD/God’); Aramaic yad (3028) 2x: vv. 14, 25. 7:12–26 Aramaic (4430, 1882, 426), 7:11 and 7:27 Hebrew. Hebrew and KJV number Ezra 7 the same (28 verses).",
+      "VERIFIED (KJV/LDS text): Ezra 7:1–28; 2 Kings 25:18–21; Nehemiah 8:1–8; Exodus 19:3; Deuteronomy 4:14; 34:6; 3 Nephi 17:3; Mosiah 29:11; D&C 29:8; 58:6; 78:7; 88:81, 118; 132:3; 134:3.",
+      "VERIFIED (Church footnotes, Dec 2026): 7:10a 3 Ne 17:3, D&C 29:8, 58:6, 78:7, 132:3, TG Priesthood, Qualifying for; 10b TG Heart; 10c Neh 8:3; 7:25a Ex 18:13, Deut 19:18, Mosiah 29:11, D&C 134:3; 25d Ex 18:20, D&C 88:81. D&C 88:118 is not footnoted; labelled a thematic link as the Ezra addendum directs.",
+      "VERIFIED (online texts, Dec 2026): Udjahorresnet (livius.org: Darius in Elam sent him back to Egypt to restore the Houses of Life; students, sons of fine people; gave all they needed; ‘because he knew how useful this art can be’ for illness and to keep the names of the gods, temples, revenues and rituals remembered; statue c. 519 BC, Vatican); Gadatas letter (Greek inscription, Magnesia on the Maeander; Darius rebukes Gadatas for taxing the sacred gardeners of Apollo and making them work profane land; later copy, authenticity debated); 1 Esdras 8:7 (omitted nothing), 8:8–9 (reader of the law), 8:20 (silver, wheat, wine, other things; no salt or oil); Josephus Ant. 11.5.1 (Xerxes; principal priest; well acquainted with king; God not angry with me or my children; death or fines), 11.5.2 (copy sent to Media; ‘reader of the Divine law’ in 11.5.1); b. Sanhedrin 21b (R. Yosei; Ex 19:3 / Ezra 7:6; Deut 4:14 / Ezra 7:10; script changed); b. Megillah 16b (Rav: Torah study greater than building the Temple; Baruch ben Neriah); b. Sukkah 20a (Resh Lakish: Ezra, Hillel, R. Hiyya and sons); Seder Olam 29 (at that time the next year Ezra came; quotes Ezra 7:6–10; separated Israel from the foreign women); 2 Esdras 14:21–26, 37–47 (law burnt; Holy Ghost; cup like fire; five scribes; forty days; publish openly, keep the seventy last); Irenaeus 3.21.2; Clement Strom. 1.22; Tertullian Apparel 1.3; Jerome Helv. 7 (‘Moses was the author of the Pentateuch or that Ezra re-edited it’); Bede on 7:10 and 7:14.",
+      "REVIEWER NOTE: The KJV text of 2 Esdras 14:44 reads ‘two hundred and four books’ (other witnesses 94), so no total is given. Seder Olam’s date is the traditional attribution to R. Yose b. Halafta. The Gadatas letter was checked only in secondary summaries; its authenticity caveat is stated. Bede checked only in the sermonindex.net English catena.",
+      "CLASH CHECK (Dec 2026): 2-chronicles-017 uses the Demotic Chronicle with Ezra 7:10, 14 for Persian interest in written laws, so that point is not repeated. 1-chronicles-009 uses Udjahorresnet for the squatters expelled from Neith’s temple under Cambyses; here only the different fact of Darius’s commission to restore the Houses of Life. esther-007 uses Herodotus 3.84 and 1-chronicles-012 Herodotus 3.31, so the seven counsellors of v. 14 get no ANE paragraph here. b. Sanhedrin 21b is used in deuteronomy-017 and -031 and 1 Kings chapters for other passages (Deut 17, 31; Solomon); the Ezra/Moses comparison is new. 2 Esdras is used in genesis-003 and 2-kings-017 for other chapters (not ch. 14). Gadatas, Megillah 16b (Baruch passage), Sukkah 20a, Seder Olam 29, Irenaeus 3.21.2, Clement 1.22, Tertullian Apparel 1.3 and Jerome Helv. 7 appear nowhere else."
+    ]
+  }
+}
