@@ -85,8 +85,8 @@
       "group": "restoration",
       "source": "LDS edition footnotes; Book of Mormon, Mosiah 29",
       "date": "1979; Book of Mormon, published 1830",
-      "text": "At “judge” in v. 1 the footnote points to King Mosiah's proposal to replace kings with judges who would judge by the commandments of God (Mosiah 29:11). Mosiah's plan answers the psalm's complaint with a safeguard. If judges did not judge by the law, the people could have them judged by a higher judge, and higher judges could be judged in turn (Mosiah 29:28–29).",
-      "cite": "Psalm 58:1, footnote a; Mosiah 29:11, 28–29"
+      "text": "At “judge” in v. 1 the footnote points to King Mosiah's proposal to replace kings with judges who would judge by the commandments of God (Mosiah 29:11). In the next verse Mosiah gives the reason that the psalm reaches in its last line: it is better to be judged of God than of man, for God's judgments are always just and man's are not (Mosiah 29:12).",
+      "cite": "Psalm 58:1, footnote a; Mosiah 29:11–12"
     },
     {
       "group": "restoration",
@@ -177,14 +177,14 @@
     "checks": [
       "Hebrew numbering: title = Heb v. 1; Hebrew verse numbers run one ahead of the KJV (KJV v. 10 = Heb v. 11). JSON uses KJV numbers.",
       "VERIFIED (WLC, heb.py): Heb 58:2 ’elem (482), meisharim (4339), tishpetu (8199), bene adam (120); 58:3 ba’arets (776), tephallesun (6424, ‘weigh’); 58:11 pe‘amav (6471, ‘his feet’); 58:12 adam (120), shophetim (8199), ba’arets (776). shablul (7642) 58:9; atad (329) 58:10.",
-      "VERIFIED (KJV/LDS text, showv.py): Psalm 58:1–11; Psalm 82:1; Psalm 68:23; Exodus 22:28; Deuteronomy 16:18–19; Isaiah 63:3; Isaiah 48:8; 1 Samuel 26:14; Acts 7:57; Mosiah 29:11, 28–29; Moses 6:55; Moroni 8:8.",
+      "VERIFIED (KJV/LDS text, showv.py): Psalm 58:1–11; Psalm 82:1; Psalm 68:23; Exodus 22:28; Deuteronomy 16:18–19; Isaiah 63:3; Isaiah 48:8; 1 Samuel 26:14; Acts 7:57; Mosiah 29:11–12; Moses 6:55; Moroni 8:8.",
       "VERIFIED (Church content API): footnotes 1a (Mosiah 29:11), 3a (Isa. 48:8), 3b (TG Conceived in Sin), 6a (Job 4:10), 10a (Ps. 68:23), 11a–b (TG). Moses 6:55 and Moroni 8:8 are offered as Restoration readings of the TG theme, not as footnote targets.",
       "VERIFIED (sefaria.org, read directly): Targum Ps 58:1 (‘when David said do not destroy’; makikh u-shelim), 58:2 (are the righteous truly silent); Midrash Tehillim 58:1 (Saul’s warriors; Abishai and al tashhitehu; spear and cruse; Abner became illem; serpent’s teeth broken, eats dust; Mal 3:20); b. Hullin 89a (R. Yitzhak: umanut, illem, speak righteousness, judge with equity); Rashi 58:2, 5; Radak 58:1–2 (Abner and Saul’s officers, judged as a rebel); Ibn Ezra 58:2–3 (elem = gathering, cf. Gen 37:7, or R. Moshe ‘silenced’; hamas = blood of the bribe; psalm about judges).",
       "VERIFIED (ebible.org Brenton): LXX 57:11 ‘he shall wash his hands in the blood of the sinner.’",
       "VERIFIED (newadvent.org): Augustine Ps 58 §6 (Marsian charmer, ear to ground, tail), §7 (Stephen, Acts 7:57, ‘they made themselves deaf’), §§8–10 (teeth in their own mouth; tribute; Luke 7; lions’ jaws), §15 (hands washed; ‘the death of one is the life of another’).",
       "VERIFIED (online Marcellinus text): ‘Against hypocrites and those who glory in appearances, say for their reproach the 58th.’ Paraphrased (modern translation). No section number in the online text.",
       "PARTLY VERIFIED: Anat slaughtering warriors with joy in the Baal cycle (KTU 1.3) from secondary summaries only; the familiar ‘knee-deep in blood’ line was not confirmed and is not used.",
-      "CLASH CHECK: ecclesiastes-010 uses the Brooklyn snakebite papyrus with Ps 58:4–5, so snake-charming is not used in Hermeneutics here. psalms-043 and psalms-085 use Kittu and Mesharu, so the meisharim/misharum link was dropped. 1-samuel-026 uses Ruth Rabbah on David’s oath and y. Peah 1:1 on Abner; this file uses Midrash Tehillim 58 on Abner’s silence and avoids the oath. judges-003 mentions Anat only as a warrior goddess (Shamgar). Hullin 89a appears in job-026 for a different passage."
+      "CLASH CHECK: ecclesiastes-010 uses the Brooklyn snakebite papyrus with Ps 58:4–5, so snake-charming is not used in Hermeneutics here. psalms-043 and psalms-085 use Kittu and Mesharu, so the meisharim/misharum link was dropped. 1-samuel-026 uses Ruth Rabbah on David’s oath and y. Peah 1:1 on Abner; this file uses Midrash Tehillim 58 on Abner’s silence and avoids the oath. judges-003 mentions Anat only as a warrior goddess (Shamgar). Hullin 89a appears in job-026 for a different passage. 2-chronicles-019 uses Mosiah 29:11, 28–29 for the higher-judge check, so this file uses Mosiah 29:12 instead."
     ]
   }
 }

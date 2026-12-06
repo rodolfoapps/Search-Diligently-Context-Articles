@@ -1,0 +1,204 @@
+{
+  "book": "Psalms",
+  "chapter": 90,
+  "status": "draft",
+  "overview": "The only psalm credited to Moses begins with God, not with man: the LORD has been Israel's dwelling place in every generation, and before the mountains were born he was God (vv. 1–2). Against that the psalm sets human life. God turns man back to dust; a thousand years are like yesterday to him; people sprout like grass in the morning and wither by evening (vv. 3–6). Under his anger their years end “as a tale that is told,” seventy or eighty at most (vv. 7–11).\n\nThe turn comes with a request for wisdom: “So teach us to number our days” (v. 12). Then the man of God asks the LORD to return, to satisfy his people with mercy, to make them glad for as many days as they were afflicted, and to establish the work of their hands (vv. 13–17).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “A Prayer of Moses the man of God,” the title Deuteronomy 33:1 gives Moses. It is the only psalm credited to him."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Taken with its title, it belongs to Moses' lifetime; many scholars date its composition later and read the title as the editors' way of placing the psalm at the head of Book Four."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title is part of verse 1, so Hebrew and KJV verse numbers match. “Dwelling place” (*ma'on*, v. 1) is the word behind “refuge” in Deuteronomy 33:27."
+    },
+    {
+      "label": "First audience",
+      "text": "Israelites who knew life as short and hard under God's displeasure and asked him to turn and bless what they built."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Exodus 32:12 (Moses asks God to turn and repent); Deuteronomy 33:27 (the eternal God is thy refuge); Psalm 103:14–16 (man is dust; his days as grass); Isaiah 40:6–8 (the grass withers)."
+    }
+  ],
+  "hermeneutics": "The Babylonian creation epic opens before anything had a name, when only the waters of Apsu and Tiamat existed. Then, in Budge's translation, “The gods came into being in the midst of them”: Lakhmu and Lakhamu first, then Anshar and Kishar, then Anu, each generation born from the last. The gods have a beginning and a family tree. Psalm 90:2 uses birth language too, but for the wrong party by that standard. The mountains “were brought forth” (literally born) and the earth was formed as if in labor, while God stands outside the sequence: “from everlasting to everlasting, thou art God.” The psalm takes the old picture of a world born in stages and puts God before the first birth instead of inside it.\n\nGrass is the psalm's picture of a human life: it sprouts in the morning and is cut down and dry by evening (vv. 5–6). In the land of Israel that was ordinary experience. Winter rain brought up green growth on the hillsides, and a few days of hot dry wind from the eastern desert could scorch it brown. Other passages name the cause. Hosea says an east wind from the wilderness will dry up the spring (Hosea 13:15), and Isaiah says the grass withers “because the spirit of the LORD bloweth upon it” (Isaiah 40:7). Psalm 103:15–16 makes the same point of man: the wind passes over him and he is gone. Psalm 90 leaves the wind out and names God's anger instead (v. 7). A farmer who had watched a field turn brown in an afternoon would know what the psalm meant by seventy years.",
+  "breakdown": [
+    {
+      "range": "90:1-2",
+      "label": "God our dwelling place, before the mountains were born"
+    },
+    {
+      "range": "90:3-6",
+      "label": "Man turned to dust; a life like grass"
+    },
+    {
+      "range": "90:7-11",
+      "label": "Consumed by thine anger: seventy years, labour and sorrow"
+    },
+    {
+      "range": "90:12",
+      "label": "Teach us to number our days"
+    },
+    {
+      "range": "90:13-15",
+      "label": "Return, O LORD: gladness for the years of affliction"
+    },
+    {
+      "range": "90:16-17",
+      "label": "Let thy work appear; establish the work of our hands"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Sequence: from God's eternity, to human brevity, to a prayer for wisdom, to petitions that God return and bless.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "90:1-2",
+        "text": "God before all generations"
+      },
+      {
+        "label": "2",
+        "ref": "90:3-11",
+        "text": "Man's short life under God's anger"
+      },
+      {
+        "label": "3",
+        "ref": "90:12",
+        "text": "Hinge: teach us to number our days"
+      },
+      {
+        "label": "4",
+        "ref": "90:13-17",
+        "text": "Return, satisfy, gladden, establish"
+      }
+    ],
+    "notes": [
+      "**Return:** the verb *shuv* frames the psalm's turn. In v. 3 God turns man to dust and says “Return, ye children of men”; in v. 13 the people use the same word back to him: “Return, O LORD.”",
+      "**Days:** *yom* (day) occurs six times (vv. 4, 9, 10, 12, 14, 15). The days that pass away in wrath in the first half become, in the second, days to be numbered, filled with gladness, and repaid for affliction. “Establish” and “the work of our hands” each come twice in v. 17."
+    ]
+  },
+  "unit": {
+    "current": "moses-reign",
+    "notes": [
+      "Psalm 90 opens Book Four (Psalms 90–106), right after Psalm 89 ended Book Three with David's throne cast to the ground. The book reaches back before the kings to Moses, “the man of God” (Deuteronomy 33:1), and to the LORD as Israel's dwelling place.",
+      "**Back:** “Return… and let it repent thee” (v. 13) uses the words of Moses' plea after the golden calf (Exodus 32:12). **Forward:** Psalm 91 answers with the one who dwells in the secret place of the most High, and Psalms 93 and 96–99 proclaim that the LORD reigns."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church chapter heading and footnotes",
+      "date": "LDS edition, 1979",
+      "text": "The Church's heading summarizes: God is from everlasting to everlasting, man's days last but seventy years, and Moses implores the Lord for mercy and blessings. The footnote on “from everlasting to everlasting” (v. 2) points to D&C 38:1, where Jesus Christ calls himself the one who looked upon the wide expanse of eternity before the world was made, and to the Topical Guide on God's eternal nature.",
+      "cite": "Psalm 90 heading; 90:2a–b footnotes; D&C 38:1"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnote and the book of Moses",
+      "date": "LDS edition, 1979; revelation 1830",
+      "text": "On the prayer that God's work appear to his servants (v. 16) the footnote points to Moses 1:39: “this is my work and my glory.” The prayer that tradition gives to Moses is linked to the words God spoke to Moses in the Pearl of Great Price, the immortality and eternal life of man. The psalm's short-lived people are the object of that work.",
+      "cite": "Psalm 90:16a footnote; Moses 1:39"
+    },
+    {
+      "group": "restoration",
+      "source": "Hymns, “O God, Our Help in Ages Past”",
+      "date": "1835; 1985",
+      "text": "Isaac Watts paraphrased Psalm 90 as a hymn in 1719, and it was included in the Church's first hymnbook in 1835. It is hymn 31 in the current collection, sung to William Croft's tune St. Anne. Its stanzas follow the psalm from God's eternity to time as an ever-rolling stream, and the Church's hymn page links it to Psalm 90:1–2.",
+      "cite": "Hymns (1985), no. 31; Psalm 90:1–2"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek numbers this psalm 89 and keeps the title naming Moses the man of God. Where the KJV has years spent as a tale that is told (v. 9), it reads “our years have spun out their tale as a spider,” an image later readers took up. The main Greek text of v. 17 has only one request for the work of the people's hands; Codex Alexandrinus adds the second.",
+      "cite": "LXX Psalm 89:1, 9, 17 (Brenton, 1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "A teaching lists seven things created before the world: Torah, repentance, the Garden of Eden, Gehenna, the Throne of Glory, the Temple, and the name of the Messiah. Repentance is proved from vv. 2–3. Before the mountains were brought forth, God already says “Return, ye children of men,” so the way back was made before anyone strayed.",
+      "cite": "b. Nedarim 39b"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "compiled c. 9th–11th century",
+      "text": "The rabbis ask whether God dwells in the world or the world dwells in God. Moses settled it, they say, by calling God our dwelling place. With Exodus 33:21, where God speaks of a place by him, they conclude that God is the place of the world and the world is not his place, which is why the rabbis call God “the Place.”",
+      "cite": "Midrash Tehillim 90 (Feuer, sec. 6)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi holds that Moses spoke all eleven psalms from here through Psalm 100, matching the eleven tribes he blessed in Deuteronomy 33. He reads the double “establish” of v. 17 as two prayers. One asked that the divine Presence rest on the work of their hands in the Tabernacle, and the other asked for a blessing on all their labor.",
+      "cite": "Rashi on Psalm 90:1, 17"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "On v. 4 Rashi notes that a thousand years equal God's day only together with part of his night. That, he says, is why Adam died within a thousand years: a full thousand would have been more than one day of the Holy One. He reads v. 10 as the shortened span sin has left to each generation.",
+      "cite": "Rashi on Psalm 90:4, 10"
+    },
+    {
+      "group": "jewish",
+      "source": "Abraham ibn Ezra",
+      "date": "12th century",
+      "text": "Ibn Ezra accepts the title. Moses wrote this prayer, he says, because it speaks in the plural, which David's psalms do not, and because its opening word for God as “dwelling place” matches the Torah's “the eternal God is thy refuge” (Deuteronomy 33:27). Heaven is not really our dwelling, he adds; only God is, and he does not change as generations pass.",
+      "cite": "Ibn Ezra on Psalm 90:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak says David found this prayer written down, with a tradition that it came from Moses, and placed it in his book. On v. 10 he hears every generation in exile complaining that its days are too short to see the redemption unless it comes soon.",
+      "cite": "Radak on Psalm 90:1, 10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Second Epistle of Peter",
+      "date": "c. AD 65–100",
+      "text": "Answering scoffers who ask where the promised coming is, Peter draws on v. 4: with the Lord “one day is as a thousand years,” and the reverse. The delay is not slackness but patience, since God is not willing that any should perish.",
+      "cite": "2 Peter 3:8–9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "Unlike Ibn Ezra, Augustine doubts that Moses composed the whole psalm, since it lacks the expressions of his songs; he thinks the great servant's name points the reader to its meaning. On v. 4 he notes that a thousand years are like yesterday, not tomorrow, because all limited time counts as already gone. So the reader should look past it to what is eternal.",
+      "cite": "Expositions on the Psalms 90.2, 5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "Following the Latin, which shares the Greek spider of v. 9, Augustine says people weave perishable works like a web that cannot cover them. He then adds seventy and eighty (v. 10) to get one hundred fifty, the number of the psalms. Fifteen, he says, is seven for the Sabbath and the Old Testament plus eight for the resurrection and the New.",
+      "cite": "Expositions on the Psalms 90.9–10"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church of Jesus Christ, Psalm 90 chapter heading and footnotes (churchofjesuschrist.org, footnote HTML); Hymns (1985), no. 31 page (Watts/Croft, scripture link Ps 90:1–2); hymnary.org on the 1835 collection",
+      "D&C 38:1; Moses 1:39 (LDS text via showv.py)",
+      "Budge, The Babylonian Legends of the Creation (1921), Project Gutenberg #9914, Tablet I lines 1–16",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton Psalm 89",
+      "b. Nedarim 39b (William Davidson ed.); Midrash Tehillim 90 (Feuer, Jerusalem Anthology); Rashi on Psalms 90 (Judaica Press); Ibn Ezra and Radak on Psalms 90 (Hebrew) (all sefaria.org)",
+      "Augustine, Expositions on the Psalms 90 (NPNF, newadvent.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: Hebrew and KJV numbers match in Psalm 90 (the title is part of v. 1). Augustine's Expositions and Brenton number it Psalm 89; cites give the Hebrew/KJV number for Augustine (newadvent 1801090) and the LXX number for Brenton.",
+      "VERIFIED (WLC, heb.py --book Ps): shuv (7725) 3x at 90:3 (twice), 13; yom (3117) 6x at 90:4, 9, 10, 12, 14, 15; ma'aseh (4639) 2x and kun (3559) 2x, both in 90:17.",
+      "VERIFIED (KJV/LDS text): Psalm 90:1–17; Deuteronomy 33:1, 27; Exodus 32:12; Exodus 33:21; Psalm 103:14–16; Isaiah 40:6–8; Hosea 13:15; 2 Peter 3:8–9; D&C 38:1; Moses 1:39.",
+      "VERIFIED (Church site HTML, Dec 2026): heading “A prayer of Moses, the man of God—God is from everlasting to everlasting—Man's days last but seventy years—Moses implores the Lord to give mercy and blessings to His people.” Footnotes 2a D&C 38:1; 2b TG Eternity; God, Eternal Nature of; 16a Moses 1:39. No JST change. Hymn 31 page credits Isaac Watts (text) and William Croft (music), tune St. Anne. The 1835 inclusion and the 1719 date rest on hymnary.org and standard hymnals.",
+      "VERIFIED (online texts, Dec 2026): Budge Tablet I line 9 “The gods came into being in the midst of them,” line 10 Lakhmu and Lakhamu; Brenton LXX Ps 89:1, 9 (“spun out their tale as a spider”), 17 (Alex. adds the second clause); b. Nedarim 39b (seven things; repentance from Ps 90:2–3); Midrash Tehillim 90 (God the place of the world; Exod 33:21; Deut 33:27); Rashi 90:1 (eleven psalms, eleven tribes), 90:4 (day plus part of night; Adam), 90:10, 90:17 (Tabernacle; blessing on labor); Ibn Ezra 90:1 (plural; ma'on and me'onah; only God the true dwelling); Radak 90:1 (David found it written, tradition from Moses), 90:10 (generations in exile); Augustine Exp. Ps 90 §2 (doubts Moses wrote it all), §5 (yesterday, not tomorrow), §9–10 (spider; 70 + 80 = 150; 15 = 7 + 8).",
+      "CLASH CHECK (Dec 2026): ecclesiastes-006 quotes the opening line of Enuma Elish; this file uses line 9 (the gods coming into being) for a different point. psalms-033 contrasts gods born from Ptah with Ps 33; this file uses the Babylonian theogony against Ps 90:2. genesis-001 uses Barnabas and Abraham 3:4 for the thousand-year day; this file uses 2 Peter 3:8 and Rashi, not those. proverbs-008 uses Pesachim 54a's list for Torah before creation; this file uses the parallel Nedarim 39b for repentance from Ps 90:2–3. Night watches (judges-007), the Egyptian 110-year ideal, and Gilgamesh on numbered days (proverbs-030) are avoided. psalms-057's spider is the Targum's cave story, unrelated."
+    ]
+  }
+}
