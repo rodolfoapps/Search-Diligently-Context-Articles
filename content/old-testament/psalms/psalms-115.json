@@ -1,0 +1,209 @@
+{
+  "book": "Psalms",
+  "chapter": 115,
+  "status": "draft",
+  "overview": "Israel asks God to act for the glory of his own name, not theirs, so that the nations stop asking where their God is. The answer comes at once: he is in the heavens and does whatever he pleases. Their idols are silver and gold, with mouths, eyes, ears, noses, hands and feet that do nothing, and those who make them become like them. Israel, the house of Aaron and all who fear the LORD are told to trust him and are promised his blessing. The psalm ends with the living, who will bless the LORD for ever.\n\nOne contrast runs through it: a God no one can see who acts, and gods everyone can see who cannot. A single Hebrew verb carries it. God “hath done” whatever he pleased (v. 3), men “make” idols (v. 8), and the LORD “made heaven and earth” (v. 15). Worshippers come to resemble what they trust.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription; the psalm names no author. Psalms 115–118 are all untitled, and Jewish tradition sings them together as the second half of the Hallel (Psalms 113–118)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Proposals range from the monarchy to the period after the exile; the taunt “Where is now their God?” (v. 2) fits a time when Israel looked defeated."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. With no title, Hebrew and KJV verse numbers match. The Greek Septuagint joins Psalms 114 and 115 into one psalm, its Psalm 113."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshippers at the temple, addressed in three groups: Israel, the priestly house of Aaron, and “ye that fear the LORD” (vv. 9–11)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 135:15–18 repeats the portrait of the idols in vv. 4–8 almost word for word."
+    }
+  ],
+  "hermeneutics": "In Mesopotamia a cult statue was finished by craftsmen and then brought to life by ritual. The Babylonian “washing of the mouth” (*mīs pî*) took about two days of purifications and incantations, and one of its incantation tablets says why it mattered: without the opening of the mouth, the statue cannot smell incense, eat food or drink water. Verses 5–7 read like that ritual's checklist with every item failed. The idols have mouths, eyes, ears, noses, hands, feet and a throat, and none of them works. The psalm does not say the rite was done badly. It says the senses were never there, and that people who trust such things grow as blind and deaf as the things themselves (v. 8).\n\nAncient worshippers also knew that a god's service depended on living people. When plague killed people in Hatti for twenty years, the Hittite king Mursili II (14th century BC) prayed that the few remaining makers of offering bread and pourers of libations for the gods were dying too; if the plague went on, the gods' bread and drink would be cut off. Verses 17–18 work from the same fact with a different aim. The dead go down into silence and do not praise the LORD, so the living must: “But we will bless the LORD.” Mursili appealed to what his gods would lose. The psalm makes no such appeal, since its God sits in the heavens and does whatever he pleases (v. 3). Praise is simply the work of those still alive.",
+  "breakdown": [
+    {
+      "range": "115:1-2",
+      "label": "Not unto us: glory to thy name before the heathen"
+    },
+    {
+      "range": "115:3-8",
+      "label": "Our God in heaven; idols with mouths that cannot speak"
+    },
+    {
+      "range": "115:9-11",
+      "label": "Israel, Aaron, the God-fearers: trust; he is their help"
+    },
+    {
+      "range": "115:12-15",
+      "label": "The LORD will bless all three, small and great"
+    },
+    {
+      "range": "115:16-18",
+      "label": "Heaven is the LORD's; the dead are silent, we bless"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: the same three groups are told to trust (vv. 9–11) and then promised blessing (vv. 12–13), framed by the idols and the dead.",
+    "frame": {
+      "open": {
+        "ref": "115:1-8",
+        "text": "Glory to God's name; idols that cannot act"
+      },
+      "close": {
+        "ref": "115:14-18",
+        "text": "Increase, heaven and earth; the dead silent, the living bless"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "115:9",
+          "text": "O Israel, trust in the LORD"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "115:12",
+          "text": "He will bless the house of Israel"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "115:10",
+          "text": "O house of Aaron, trust"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "115:12",
+          "text": "He will bless the house of Aaron"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "115:11",
+          "text": "Ye that fear the LORD, trust"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "115:13",
+          "text": "He will bless them that fear the LORD"
+        }
+      }
+    ],
+    "notes": [
+      "**Trust** comes four times. First it describes the idol-makers, “every one that trusteth in them” (v. 8); then it is commanded three times, each time answered by the same line, “he is their help and their shield” (vv. 9–11).",
+      "**Bless** comes six times in vv. 12–18, so the second panel answers the first in kind: trust is met with blessing.",
+      "**The last word:** the divine short name *Yah* closes the psalm twice over. The dead do not praise Yah (v. 17); the living will bless Yah, and the psalm ends “Hallelujah” (v. 18)."
+    ]
+  },
+  "unit": {
+    "current": "return",
+    "notes": [
+      "Psalms 113–118 form the Hallel, often called the Egyptian Hallel because Psalm 114 retells the exodus. Psalm 115 opens its second half, the part sung after the Passover meal (see Traditions). The group sits in Book Five's first section (107–119), where thanksgiving psalms lead up to the long psalm on the law.",
+      "**Back:** Psalm 114 ended with water from the flint, a God who acts; v. 2 asks where that God is now. **Forward:** Psalm 118:2–4 calls the same three groups, Israel, Aaron and the God-fearers, and Psalm 135:15–18 reuses the idol portrait."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 128",
+      "date": "September 1842",
+      "text": "The Church's footnote on v. 17, where the dead do not praise the LORD, points to the close of Joseph Smith's letter on baptism for the dead. There the dead themselves are invited to speak forth “anthems of eternal praise to the King Immanuel,” who ordained a way to redeem them from their prison. The psalm speaks from this side of the grave, where the dead fall silent. The revelation looks past it to their redemption, when they too will praise.",
+      "cite": "D&C 128:22; Psalm 115:17, footnote a"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Pesachim",
+      "date": "c. AD 200",
+      "text": "At the Passover meal the Hallel is split. Beit Shammai end the first part at 113:9 and Beit Hillel at 114:8; after the meal and the grace, over the fourth cup of wine, the leader completes the Hallel. In Beit Hillel's order the completion begins with Psalm 115, so this psalm belongs to the songs after supper, the setting Matthew and Mark describe when Jesus and the apostles sang a hymn and went out (see Psalm 118).",
+      "cite": "Mishnah Pesachim 10:6–7"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Pesachim",
+      "date": "c. AD 500",
+      "text": "The Talmud explains why this Hallel is recited by listing five things it mentions, and it takes “Not unto us” (v. 1) as the birth pangs of the Messiah. Rabbi Yohanan applies the whole psalm to Israel's subjection under the world's kingdoms, or in another report to the war of Gog and Magog. The question “Where is now their God?” becomes the taunt of an oppressor in the last days.",
+      "cite": "Pesachim 118a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Pesachim",
+      "date": "c. AD 500",
+      "text": "Hezekiah, a sage, finds Daniel 3 in the psalm. As Hananiah, Mishael and Azariah were thrown into the furnace, each spoke one phrase of v. 1. Hananiah said “Not to us,” Mishael the call to give glory to God's name, and Azariah the appeal to his mercy and truth; then all three said v. 2 together. The same passage gives them Psalm 117 on the way out of the fire (see that psalm).",
+      "cite": "Pesachim 118a; Daniel 3"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads v. 1 as a confession that Israel's deeds do not merit rescue: act not for our sake but for your name, so the nations cannot say “Where is their God?” He identifies the God-fearers of v. 11 as proselytes, converts who joined Israel. That makes the three groups of vv. 9–11 the people, the priests and the converts.",
+      "cite": "Rashi on Psalm 115:1, 11"
+    },
+    {
+      "group": "jewish",
+      "source": "Abraham ibn Ezra",
+      "date": "12th century",
+      "text": "Ibn Ezra reads the third group more widely than Rashi. After Israel and the house of Aaron, he says, the psalm includes those who fear the LORD in every nation. The phrase recurs in the New Testament for Gentiles who worshipped Israel's God, as when Paul addresses “ye that fear God” in the synagogue at Antioch (Acts 13:16).",
+      "cite": "Ibn Ezra on Psalm 115:11; Acts 13:16"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak reads vv. 16–17 together. The heavens are God's to rule alone, but he has given rule over the earth to human beings as stewards, and he can remove one steward and appoint another. Those he removes by death before their time no longer praise him, so the living should acknowledge their master while they hold the post.",
+      "cite": "Radak on Psalm 115:16–17"
+    },
+    {
+      "group": "jewish",
+      "source": "Wisdom of Solomon",
+      "date": "1st century BC",
+      "text": "A Greek-speaking Jewish writer, probably in Alexandria, retells vv. 5–7 for his own day. The idols of the heathen, he says, have no use of eyes to see, noses to draw breath, ears to hear or fingers to handle, and their feet are slow to go. He then draws the psalm's conclusion about the maker in his own way: a mortal man works a dead thing with his hands, and “he himself is better than the things which he worshippeth.” Augustine makes the same point below.",
+      "cite": "Wisdom of Solomon 15:15–17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Revelation",
+      "date": "c. AD 95",
+      "text": "John's vision borrows the psalm twice. After the plagues of the sixth trumpet, the survivors still will not give up idols of gold, silver, brass, stone and wood, “which neither can see, nor hear, nor walk.” Later a voice from the throne calls on all God's servants and those who fear him, small and great, to praise, which are the closing words of v. 13.",
+      "cite": "Revelation 9:20; 19:5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392–420",
+      "text": "In his Latin Bible this was the second half of Psalm 113. Augustine asks why the psalm names only gold and silver when idols were also made of wood and clay, and answers that it names the costliest material so that someone ashamed of worshipping that will drop the cheaper kinds too. On vv. 5–7 he notes that the craftsman who moved his hands to shape the idol is greater than it, and so is any animal, since a beast at least cries out through its throat.",
+      "cite": "Exposition on Psalm 115 (LXX 113), 4–5"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church heading and footnotes from churchofjesuschrist.org (Psalm 115)",
+      "Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py",
+      "Borrelli and Escobar, “Crafting Purity in Assyro-Babylonian Procedures,” ARYS (uc3m.es), citing Walker and Dick, The Induction of the Cult Image in Ancient Mesopotamia (2001), p. 151",
+      "Mursili II, Plague Prayers (CTH 378), trans. I. Singer, Hittite Prayers (SBL Writings from the Ancient World, 2002), via search summaries",
+      "Mishnah Pesachim 10:6–7, b. Pesachim 118a (Sefaria, William Davidson edition); Rashi on Psalms 115 (Sefaria, Judaica Press); Ibn Ezra on Psalms 115:11 (Sefaria, Daat, Hebrew); Radak on Psalms 115:16–17 (Sefaria, Hebrew), paraphrased",
+      "Augustine, Expositions on the Psalms, NPNF 1.8 (newadvent.org/fathers/1801115.htm)"
+    ],
+    "checks": [
+      "NUMBERING: no superscription; Hebrew and KJV verse numbers are the same. LXX/Vulgate Ps 113 = Hebrew 114 + 115 (Augustine's exposition cites Ps 115 as 'Psalm 113').",
+      "VERIFIED (WLC, heb.py): batach 'trust' (982) 4x, vv. 8, 9, 10, 11; 'help and shield' (5828) 3x, vv. 9, 10, 11; barakh 'bless' (1288) 6x, vv. 12 (3x), 13, 15, 18; asah (6213) 3x, vv. 3, 8, 15; Yah (3050) at vv. 17, 18 (2x).",
+      "VERIFIED (showv.py): Psalms 115:1–18; 113:9; 114:8; 118:2–4; 135:15–18; Acts 13:16; Revelation 9:20; 19:5; Daniel 3; D&C 128:22.",
+      "VERIFIED (Church site): heading ‘Our God is in the heavens—Idols are false gods—Trust in the Lord’; footnote 17a (‘dead’) is the last footnote and points to D&C 128:22. No JST change.",
+      "VERIFIED (secondary): mīs pî third incantation tablet, ‘this statue cannot smell incense without the Opening of the Mouth ceremony, it cannot eat food nor drink water’ (Borrelli and Escobar citing Walker and Dick 2001, p. 151); 48-hour ritual period (same article). Paraphrased.",
+      "VERIFIED (secondary): Mursili II plague prayers: the few makers of offering bread and libation pourers who remained died; offering bread and libation cut off from the gods if the plague continues (Singer translation via search results); twenty years of plague (also used in numbers-016).",
+      "VERIFIED (Sefaria): m. Pesachim 10:6–7 (Shammai to 113:9, Hillel to 114:8; fourth cup completes Hallel); b. Pesachim 118a (five things; 115:1 = pangs of Messiah; R. Yohanan: enslavement of kingdoms, or Gog and Magog; Hizkiya: Hananiah, Mishael, Azariah divide 115:1 and say 115:2 together); Rashi 115:1, 115:11 (proselytes); Ibn Ezra 115:11 (‘those who fear the LORD in every nation’); Radak 115:16–17 (stewardship of earth; those killed before their time do not praise).",
+      "VERIFIED (KJV Apocrypha, Gutenberg): Wisdom of Solomon 15:15–17 (no use of eyes, noses, ears, fingers; feet slow to go; ‘he himself is better than the things which he worshippeth’).",
+      "VERIFIED (newadvent): Augustine Ps 115 §4 (gold and silver named as the more precious material so that men turn from meaner objects), §5 (the artist surpasses them; a beast excels them; ‘neither cry they through their throat’).",
+      "CLASH CHECK (Dec 2026): exodus-020 uses mīs pî for the statue as living presence and exodus-031 for the craftsmen disowning the image; here the new, chapter-specific fact is the incantation's list of senses (smell, eat, drink) against vv. 5–7. numbers-016 uses Mursili's plague prayer for finding the cause by oracle; here the separate point is the dying bread-makers and libation-pourers against v. 17. 2-kings-002 uses b. Sukkah 5a with v. 16; not used here. 1-chronicles-016 uses Tacitus on Pompey and the empty sanctuary; not used. Rechecked before finishing: psalms-135 (parallel idol portrait) uses the Shamash tablet and An = Anum, not mīs pî or Wisdom 15; psalms-134 uses Pesachim 118a only for the Great Hallel's range. No other file uses Pesachim 118a's five-things passage, Rashi/Ibn Ezra/Radak on Ps 115, or Augustine on Ps 115."
+    ]
+  }
+}

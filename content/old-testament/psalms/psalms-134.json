@@ -1,0 +1,167 @@
+{
+  "book": "Psalms",
+  "chapter": 134,
+  "status": "draft",
+  "overview": "Three verses close the Songs of Ascents. The first two call on the servants of the LORD, the ones who stand in his house by night, to bless the LORD and to lift up their hands in the sanctuary (vv. 1–2). The last verse answers them: may the LORD that made heaven and earth bless thee out of Zion (v. 3).\n\nNotice that one verb carries the blessing both ways. The worshippers are told twice to *barak*, “bless,” the LORD, and then the LORD is asked to *barak* them. The plural “ye” of the first two verses also narrows to a single “thee” in the last, the form of the priestly blessing, “The LORD bless thee” (Numbers 6:24). The pilgrim collection ends with each hearer sent away blessed by name.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads only “A Song of degrees.” No author is named."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The psalm assumes night service by temple singers and gatekeepers (1 Chronicles 9:27, 33). Many scholars date the Ascents collection after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; the title is part of v. 1, so Hebrew and KJV numbers agree. “In the sanctuary” (v. 2) is one word, *qodesh*, which can mean “toward the holy place” or “in holiness.”"
+    },
+    {
+      "label": "First audience",
+      "text": "The priests and Levites on night duty at the temple, addressed by the gathered pilgrims or a leader of worship; v. 3 is their reply to the people."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 135:1–2 (the same call to servants who stand in the house); Numbers 6:24 (“The LORD bless thee”); Psalm 128:5 (“bless thee out of Zion”)."
+    }
+  ],
+  "hermeneutics": "The temple was never empty at night. Chronicles describes gatekeepers who “lodged round about the house of God” and opened it every morning, and Levite singers who were “employed in that work day and night” (1 Chronicles 9:27, 33). Isaiah could speak of “a song, as in the night when a holy solemnity is kept” (Isaiah 30:29), a festival eve full of music. “To stand before the LORD” was the formal phrase for Levitical service, joined in Deuteronomy to the duty “to bless in his name” (Deuteronomy 10:8). So the servants who “by night stand in the house of the LORD” (v. 1) are the night watch, the priests and Levites who keep the house while the pilgrims sleep. The last Song of Ascents turns from the crowd to the people who stay behind when the crowd goes home.\n\nIn Judah, “bless” was everyday speech with God's name in it. Letters written on potsherds at the fortress of Arad, from about 600 BC, open with the greeting “I bless you by YHWH” (Arad ostraca 16, 21 and 40). A blessing in the LORD's name was how one Judahite officer greeted another before getting down to orders about flour and wine. Psalm 134 sets that ordinary greeting in the temple and sends it both ways. The worshippers bless the LORD, as a friend is greeted, and v. 3 returns the greeting from the LORD himself, coming from Zion, the place every letter-writer's blessing named.",
+  "breakdown": [
+    {
+      "range": "134:1",
+      "label": "Bless the LORD, you servants who stand by night"
+    },
+    {
+      "range": "134:2",
+      "label": "Lift up your hands in the sanctuary"
+    },
+    {
+      "range": "134:3",
+      "label": "The Maker of heaven and earth bless thee from Zion"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; two calls to bless the LORD and a blessing in return.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "134:1",
+        "text": "Call: bless the LORD, night servants"
+      },
+      {
+        "label": "2",
+        "ref": "134:2",
+        "text": "Call: lift hands, bless the LORD"
+      },
+      {
+        "label": "3",
+        "ref": "134:3",
+        "text": "Answer: the LORD bless thee out of Zion"
+      }
+    ],
+    "notes": [
+      "**Bless:** *barak* occurs three times, once in each verse (vv. 1, 2, 3). Twice the LORD is the one blessed; the third time he is the one who blesses, so the last line reverses the first two.",
+      "**The LORD:** the divine name occurs five times in three short verses, three of them in v. 1.",
+      "**Ye and thee:** vv. 1–2 speak to a plural company; v. 3 uses the singular “thee,” as in the priestly blessing, so the answer reaches each listener one by one."
+    ]
+  },
+  "unit": {
+    "current": "ascents",
+    "notes": [
+      "Psalm 134 is the last of the fifteen Songs of Ascents (120–134). The collection began far from Jerusalem, “in Mesech” and “the tents of Kedar” (120:5), and it ends inside the temple at night with a blessing out of Zion. Its title for God, the LORD “that made heaven and earth,” also appears in 121:2 and 124:8, tying the end of the collection to its middle.",
+      "**Forward:** Psalm 135 opens with the same call to the servants who stand in the house of the LORD and expands it into a full hymn."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church chapter heading and footnotes",
+      "date": "LDS edition, 1979",
+      "text": "The heading sums up the psalm in one exchange: bless the Lord, and he will bless you. The footnote on “night” points to 1 Chronicles 9:33, the Levite singers who served day and night, and the note on “hands” to Psalm 63:4, “I will lift up my hands in thy name.” On “bless” in v. 3 the note sends the reader to Psalm 128:5, another Song of Ascents that ends with the LORD blessing out of Zion.",
+      "cite": "Psalm 134 heading; 134:1a, 2a, 3a footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek adds to v. 1 the words “in the courts of the house of our God,” which open Psalm 135 in the Hebrew, and moves “by night” into v. 2: lift up your hands by night in the sanctuaries. The night then belongs to the raised hands of prayer rather than to the standing watch. A marginal reading allows the sense of prayer directed toward the holy places.",
+      "cite": "LXX Psalm 133:1–2 (Brenton, 1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "late antiquity (date uncertain)",
+      "text": "The Aramaic Targum places the servants at the guard post of the sanctuary, praising through the nights. In v. 2 it names them: the priests are to lift their hands on the holy platform, the raised place from which priests pronounced the blessing over the people. The psalm becomes both the night watch's song and the moment of the priestly blessing.",
+      "cite": "Targum Psalms 134:1–2"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "The Talmud asks why the psalm speaks of standing in the house of the LORD “by night,” when sacrifices were offered only by day. Rabbi Yohanan answers that these are Torah scholars who study at night, and Scripture credits them as though they were doing the temple service. Midrash Tehillim repeats the answer and adds a second one in his name: those who study the laws of the service are counted as if the temple were rebuilt in their days.",
+      "cite": "b. Menachot 110a; Midrash Tehillim 134"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "c. 9th–11th century (compiled)",
+      "text": "The midrash reads “lift up your hands in holiness” (v. 2) as a rule for clean hands. Rabbi Simeon ben Pazi teaches that a priest who has not washed his hands may not raise them to bless the people. The same verse is cited for raising the cup of blessing a handbreadth from the table, and for saying the blessing straight after washing, so that Satan finds no opening to accuse at that meal.",
+      "cite": "Midrash Tehillim 134"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "In the discussion of the Passover meal, the sages ask where the Great Hallel begins. Rabbi Yohanan says it runs from the opening words of this psalm (134:1) to “By the rivers of Babylon” (137:1), so on his count this short psalm and Psalm 135 belong with Psalm 136 as one great song of praise. Rav Yehudah limits it to Psalm 136, and Rav Aha bar Yaakov starts it at 135:4.",
+      "cite": "b. Pesachim 118a"
+    },
+    {
+      "group": "jewish",
+      "source": "Ibn Ezra",
+      "date": "12th century",
+      "text": "Ibn Ezra reads the psalm as addressed to the priests: they are to bless the LORD at night as well, for the good he has done them. Lifting the hands in v. 2 he takes as a daytime act, the priestly blessing itself, like Aaron who “lifted up his hand toward the people, and blessed them” (Leviticus 9:22). He also links the psalm to the one before it: those who are blessed like the dew of Hermon owe blessing in return.",
+      "cite": "Ibn Ezra on Psalm 134:1–2"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak reports that earlier commentators heard v. 3 as the priests blessing Israel, but he prefers to read it as the psalmist's own promise: if you bless the LORD, he will bless you. Blessing comes “out of Zion” because the divine glory dwells there and goes out from there to all Israel. God is called Maker of heaven and earth because the heavens give rain and the earth gives produce, both of which are blessings at his command.",
+      "cite": "Radak on Psalm 134:1–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "For Augustine, night means adversity. Anyone can bless God in the daylight of good fortune; the test is whether one still blesses him in the dark, as Job did after losing his goods and children. He adds a warning about hollow praise: do not boast that you bless with your tongue if you curse with your life.",
+      "cite": "Expositions on the Psalms 134.2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "Augustine notices that the psalm calls many to bless the Lord, but the Lord blesses one, “thee.” God makes one people out of many, so the blessing reaches whoever becomes part of that one body, the brothers who dwell together in unity of the psalm before. He reads the courts of the house as wide spaces: to stand in them is to be enlarged by charity, while hatred makes a person narrow.",
+      "cite": "Expositions on the Psalms 134.1, 3"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church of Jesus Christ, Psalm 134 chapter heading and footnotes (churchofjesuschrist.org)",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton Psalm 133",
+      "Targum Psalms 134 (Mikraot Gedolot Aramaic); b. Menachot 110a and b. Pesachim 118a (William Davidson ed.); Midrash Tehillim 134 (Hebrew); Ibn Ezra on Psalms 134 (Hebrew); Radak on Psalms 134 (English and Hebrew) (all sefaria.org)",
+      "Augustine, Expositions on the Psalms 134 (NPNF, newadvent.org 1801134)",
+      "Arad ostraca 16, 21, 40 greeting brktk lyhwh: Aharoni, Arad Inscriptions (1981), via secondary summaries (Wikipedia ‘Arad ostraca’; studies of Hebrew letter formulas)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the superscription is part of v. 1 in Hebrew; Hebrew and KJV numbers agree. Augustine and Brenton number it 133 (LXX).",
+      "VERIFIED (WLC, heb.py --book Ps): barak (1288) 3x at 134:1, 2, 3; YHWH (3068) 5x at 134:1 (3x), 2, 3. Singular ‘thee’ (yevarekhekha) in v. 3 read from heb.py show.",
+      "VERIFIED (KJV/LDS text): Psalm 134:1–3; 135:1–2; 120:5; 121:2; 124:8; 128:5; 63:4; 1 Chronicles 9:27, 33; Isaiah 30:29; Deuteronomy 10:8; Numbers 6:24; Leviticus 9:22.",
+      "VERIFIED (Church site, Dec 2026): heading “Bless the Lord, and He will bless you. A Song of degrees.” Footnotes 1a 1 Chr. 9:33; 2a Ps. 63:4; 3a Ps. 128:5. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 133:1–2 (courts added in v. 1; ‘by night in the sanctuaries’ in v. 2; margin ‘to the holy places’); Targum Ps 134:1–2 (beit matrat beit maqdesha, praising in the nights; priests on dukhan qudsha); b. Menachot 110a (R. Yohanan: Torah scholars at night, as if engaged in the service); Midrash Tehillim 134 (same; laws of service as if temple built; R. Simeon b. Pazi on washing before lifting hands; cup of blessing a handbreadth; three things done immediately; Satan does not accuse at that meal); b. Pesachim 118a (Great Hallel ranges: R. Yehuda, R. Yohanan from 134, Rav Aha bar Yaakov from 135:4); Ibn Ezra 134:1–3 (priests; bless at night too; lifting hands by day = priestly blessing, Lev 9:22; ‘as you are blessed like the dew of Hermon’); Radak 134:1–3 (commentators: priests' blessing; his view: if you bless him he blesses you; Zion; heaven and earth give rain and produce); Augustine Exp. Ps 134 §1 (courts, breadth of charity), §2 (night = adversity; Job; tongue vs life), §3 (many bless, one blessed; unity).",
+      "HERMENEUTICS: Arad greeting formula brktk lyhwh in ostraca 16, 21, 40 (Eliashib archive, c. 600 BC) from secondary summaries; not checked against Aharoni's edition. ‘Flour and wine’ refers to the ration orders of the same archive.",
+      "CLASH CHECK (Dec 2026): 1-chronicles-026 uses m. Middot 1:1 and Tamid 27a for temple guard posts, and numbers-003/018 use Hittite temple-guard instructions; this file uses neither and keeps to 1 Chronicles 9. psalms-042 uses Isaiah 30:29 for pilgrim companies; here only its night festival is used. 2-chronicles-031 uses the Arad ostraca for ration distributions; here the greeting formula, a different fact. Ketef Hinnom (numbers-006) and the šu-ila prayers (leviticus-009, exodus-017, 1-kings-008) are avoided. Pesachim 118a's Great Hallel ranges are used only here; psalms-035 uses another line of 118a (Nishmat). Menachot 110a, Midrash Tehillim 134 and Augustine on Ps 134 are not used elsewhere. CHECK AGAIN against the Ascents writers (Ps 120–132) when their files land: the Targum's Ascents title was deliberately not used here."
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "book": "Psalms",
+  "chapter": 146,
+  "status": "draft",
+  "overview": "The singer tells his own soul to praise the LORD and vows to do it as long as he lives (vv. 1–2). Then he warns the hearers not to trust princes: a ruler’s breath goes out, he returns to the earth, and his plans die with him (vv. 3–4). Happy instead is the one whose help is the God of Jacob, maker of heaven, earth and sea, who keeps faith for ever (vv. 5–6). A list follows of what this God does for the oppressed, the hungry, prisoners, the blind, the bowed down, strangers, orphans and widows (vv. 7–9). The psalm ends with his reign over Zion.\n\nThe list does what kings were supposed to do. Psalm 146 takes those royal duties away from mortal rulers and gives them to the LORD, whose name opens five lines in a row (vv. 7–9), and then names him king in v. 10.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription in Hebrew; the psalm opens and closes with *Hallelujah*, “Praise ye the LORD.” The Greek Bible titles Psalms 146–148 “of Aggaeus and Zacharias,” the prophets Haggai and Zechariah."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The Greek title points to the years after the return from Babylon (about 520 BC); most scholars place the final Hallel psalms after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; verse numbers match the KJV. The Greek Bible numbers it Psalm 145."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers in Zion (v. 10), told not to look to rulers for help."
+    }
+  ],
+  "hermeneutics": "In the ancient Near East, blindness and captivity often went together. An inscription of Shu-Sin, king of Ur about 2030 BC, boasts that after a victory he blinded the working men of the cities he had taken and set them to labor in the gardens of the gods Enlil and Ninlil. Temple and palace records of the period list gangs of workers called “not seeing.” Israel knew the practice firsthand: the Babylonians put out Zedekiah’s eyes and bound him in fetters (2 Kings 25:7), and the Philistines blinded Samson and set him grinding in prison (Judges 16:21). Read against that background, “looseth the prisoners” and “openeth the eyes of the blind” (vv. 7–8) belong together as the undoing of what conquering kings did. Isaiah joins the same pair, opening blind eyes and bringing prisoners out of the prison house (Isaiah 42:7).\n\nIf the psalm comes from the time after the exile, as its Greek title suggests, the warning about princes had a recent example. Cyrus had allowed the temple to be rebuilt, yet opponents hired counselors to frustrate the work through his reign, and it stopped until the second year of Darius (Ezra 4:5, 24). It resumed only when Haggai and Zechariah stirred the people up (Ezra 5:1). A favorable decree lasted as long as the ruler behind it, and a new court could undo it. Verse 4 says the same of every prince: on the day his breath goes, his plans perish with him.",
+  "breakdown": [
+    {
+      "range": "146:1-2",
+      "label": "Praise the LORD, O my soul, while I live"
+    },
+    {
+      "range": "146:3-4",
+      "label": "Trust not in princes: their breath and plans perish"
+    },
+    {
+      "range": "146:5-6",
+      "label": "Happy is he whose help is Jacob’s Creator God"
+    },
+    {
+      "range": "146:7-9",
+      "label": "What the LORD does for prisoners, blind, strangers, widows"
+    },
+    {
+      "range": "146:10",
+      "label": "The LORD shall reign for ever in Zion"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: *Hallelujah* opens and closes the psalm, around a contrast between mortal princes and the God of Jacob.",
+    "frame": {
+      "open": {
+        "ref": "146:1",
+        "text": "Praise ye the LORD. Praise the LORD, O my soul"
+      },
+      "close": {
+        "ref": "146:10",
+        "text": "The LORD shall reign for ever… Praise ye the LORD"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "146:3-4",
+        "text": "Princes: no help, breath gone, plans perished"
+      },
+      {
+        "label": "2",
+        "ref": "146:5-6",
+        "text": "The God of Jacob: maker of all, keeper of truth"
+      },
+      {
+        "label": "3",
+        "ref": "146:7-9",
+        "text": "His works: a list of the helpless he helps"
+      }
+    ],
+    "notes": [
+      "**Man and ground:** the prince is a “son of man” (*ben adam*, v. 3), and at death he returns to “his earth” (*adamah*, v. 4), the ground he was named from (Genesis 2:7; 3:19).",
+      "**The name:** the LORD’s name begins five lines in a row (vv. 7c–9a) and appears nine times in all, more densely than anywhere else in the final Hallel.",
+      "**Turn at the end:** the list ends with one line of judgment, the way of the wicked turned upside down (v. 9), before the closing praise of his reign."
+    ]
+  },
+  "unit": {
+    "current": "hallel",
+    "notes": [
+      "Psalm 146 opens the final Hallel, Psalms 146–150, five psalms that each begin and end with *Hallelujah*. It answers the last line of Psalm 145, “let all flesh bless his holy name,” with one soul’s vow to praise, and its list of the LORD’s deeds picks up 145:14, which also lifts up the bowed down.",
+      "**Links:** the warning against trusting man echoes Psalm 118:8–9 and Jeremiah 17:5; the maker of “heaven, and earth, the sea” is invoked in Acts 4:24."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes",
+      "date": "1979",
+      "text": "The footnote on “trust” in v. 3 sends readers to the Topical Guide entry Trust Not in the Arm of Flesh, a phrase from Nephi’s psalm: “I will not put my trust in the arm of flesh” (2 Nephi 4:34). Nephi, like this psalmist, sets that refusal beside a vow to trust the Lord for ever, and Jeremiah, whom Nephi echoes, curses the man who makes flesh his arm (Jeremiah 17:5).",
+      "cite": "Psalm 146:3a; 2 Nephi 4:34"
+    },
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes; D&C 136",
+      "date": "revealed 1847",
+      "text": "At “the fatherless and widow” (v. 9) the footnotes point to James 1:27 and to D&C 136:8. That revelation, given at Winter Quarters in January 1847 to organize the trek west, told each company to take its share of the poor, the widows and the fatherless, so that their cries would not reach the Lord against the people. The psalm’s care for the helpless becomes a duty assigned to wagon companies.",
+      "cite": "Psalm 146:9a; James 1:27; D&C 136:8"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "On “While I live will I praise the LORD” (v. 2) the midrash reasons that if a person does not praise while alive, he never will, for the dead do not praise (Psalm 115:17; Isaiah 38:19). It reads the princes of v. 3 as a person’s own famous ancestors. Ishmael may not say that Abraham will save him, nor Esau that Isaac will, for each must stand on his own deeds.",
+      "cite": "Midrash Tehillim 146:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "For v. 4 the midrash tells of a wineskin, blown full and standing on the ground, which frightened everyone who saw it until a man touched it and the air went out. Flesh is like that, it says: it stands only by the breath in it. Sennacherib, Pharaoh and Haman boasted until their breath left them and their plans perished.",
+      "cite": "Midrash Tehillim 146:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "On “The LORD preserveth the strangers” (v. 9) the midrash tells of a king whose flocks went out to pasture each day. A wild deer joined them, and the king loved it above the rest and ordered his shepherd to guard it. Asked why, he said that the sheep had nowhere else to go, but the deer had left the open wilderness to live among them. So God cherishes the convert who has left family and father’s house to come to him.",
+      "cite": "Midrash Tehillim 146:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "The midrash holds that no suffering is as hard as blindness, so when God comes to heal the world he will heal the blind first; that is why v. 8 puts the opening of eyes first. It then reads the blind as a generation that studies without understanding, and the bowed down as Israel in exile, who have not stood upright since leaving Jerusalem.",
+      "cite": "Midrash Tehillim 146:4; Isaiah 35:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi explains why it is the maker of heaven, earth and sea who is Jacob’s help (vv. 5–6). God had promised Jacob to keep him wherever he went (Genesis 28:15). A mortal king can guard a man on dry land but not at sea, while the one who made both can guard him on both.",
+      "cite": "Rashi on Psalms 146:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "3rd–2nd century BC",
+      "text": "Where the Hebrew says the LORD opens the eyes of the blind (v. 8), the Greek says he gives wisdom to the blind, turning the healing into teaching. Its verse division also differs, so that its numbering runs one verse off in vv. 8–9. The Midrash Tehillim entry above reaches a similar reading by another road, when it takes the blind as those who study without understanding.",
+      "cite": "LXX Psalm 145:8–9 (Brenton)"
+    },
+    {
+      "group": "early-christian",
+      "source": "New Testament",
+      "date": "1st century AD",
+      "text": "The church in Jerusalem, threatened by the rulers, prays to the God who made heaven, earth, the sea “and all that in them is” (Acts 4:24), the confession of v. 6. Paul and Barnabas use it at Lystra (Acts 14:15). When John’s disciples ask who Jesus is, he answers with deeds from this psalm’s list, the blind seeing and the poor hearing good news (Matthew 11:5), a verse the Church’s footnote on v. 8 cites.",
+      "cite": "Acts 4:24; 14:15; Matthew 11:5; Psalm 146:8b footnote"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "Augustine calls the warning of v. 3 a voice from heaven. A troubled man brightens when told that some great man can free him, he observes, but grows cold when told that God will. On v. 5 he notes that the helper is named the God of Jacob, who was strong enough to make Jacob into Israel, and he tells his hearers that while they wander here, not yet seeing God, they still have Jacob’s helper.",
+      "cite": "Augustine, Expositions on the Psalms 146 (Latin 145).4–6"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church chapter heading and footnotes for Psalm 146 (churchofjesuschrist.org study API, Dec 2026)",
+      "Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py --book Ps",
+      "Midrash Tehillim 146 (Hebrew, Sefaria); Rashi on Psalms 146 (Sefaria, Judaica Press)",
+      "Septuagint: Brenton translation (ebible.org eng-Brenton PSA145)",
+      "Augustine, Expositions on the Psalms 146 (NPNF 1.8, newadvent.org)",
+      "Shu-Sin (Šu-Suen) inscription RIME 3/2.1.4.3 iv 15–31 and igi-nu-du8 workers: Jerrold S. Cooper, ‘Blind Workmen, Weaving Women and Prostitutes in Third Millennium Babylonia,’ CDLN 2010:5 (cdli.earth)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: no title; Hebrew and KJV numbers agree (10 verses). LXX = Psalm 145.",
+      "VERIFIED (WLC, heb.py): YHWH (3068) 9x at 146:1, 2, 5, 7, 8 (3x), 9, 10 (147 has 5, 148 has 4, 149 has 2, 150 has none); lines beginning with YHWH: 7c, 8a, 8b, 8c, 9a (five in a row); Yah (3050) at 1 and 10 (Hallelujah frame); ben adam (120) v. 3 and le’admato (127) v. 4. KJV ‘help’ in v. 3 (teshu‘ah, 8668) and v. 5 (‘ezer, 5828) are different words, so no root-play is claimed.",
+      "VERIFIED (KJV/LDS text): Psalm 146:1–10; 115:17; 118:8–9; 145:14, 21; Jeremiah 17:5; Isaiah 35:5; 38:19; 42:7; Genesis 28:15; Judges 16:21; 2 Kings 25:7; Ezra 4:5, 24; 5:1; 6:14; Acts 4:24; 14:15; Matthew 11:5; James 1:27; 2 Nephi 4:34; D&C 136:8.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘Happy are they whose hope is in the Lord…’; 1a HEB Hallelu-yah; 3a TG Trust Not in the Arm of Flesh; 8a Matt 9:30; 8b Isa 42:7; Matt 11:5; 9a James 1:27; D&C 136:8 (7–9). No JST change. 2 Nephi 4:34 is reached through the Topical Guide title, not a direct footnote. D&C 136 date (Jan 14, 1847, Winter Quarters) from the section heading.",
+      "VERIFIED (online texts, Dec 2026): Midrash Tehillim 146 (Hebrew, read by us): §1 praise while alive, Ps 115:17, Isa 38:19, Eccl 9; fathers’ merit: Ishmael/Abraham, Esau; §2 wineskin (nod) parable, Isa 40:6, Sennacherib, Pharaoh, Haman; §4 no suffering like blindness, heals blind first, Isa 35:5, generations who read without understanding, bowed down = Israel in exile; §5 king’s deer among the flock = convert. Rashi 146:5 (Gen 28:15; mortal king guards on land, not sea). Augustine 146.4–5 (voice from heaven; great man vs God; God of Jacob made him Israel). Brenton LXX 145:8 ‘gives wisdom to the blind’ and different verse split.",
+      "VERIFIED (secondary): Cooper, CDLN 2010:5: Šu-Suen (RIME 3/2.1.4.3) blinded the working men of conquered cities and set them in the gardens of Enlil and Ninlil; igi-nu-du8 ‘not seeing’ workers at Girsu, debated whether literally blinded (stated as a list of ‘not seeing’ workers, without claiming all were blinded). Shu-Sin reign c. 2037–2029 BC (middle chronology).",
+      "CLASH CHECK (grep content/, Dec 2026): 1-samuel-008 uses a midrash pairing Ps 146:3 with Israel’s request for a king; not used here. Hammurabi’s widows and orphans (several chapters), the Eloquent Peasant (job-024, job-029, psalms-094), Karatepe ‘El creator of earth’, the Harper’s Song and Eshmunazar’s ‘carried off before my time’ were all avoided. Šu-Suen’s blinding, Ezra 4 as background to ‘trust not in princes’, Midrash Tehillim 146, Rashi 146 and Augustine on Ps 146 are used nowhere else."
+    ]
+  }
+}

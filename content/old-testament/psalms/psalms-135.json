@@ -1,0 +1,194 @@
+{
+  "book": "Psalms",
+  "chapter": 135,
+  "status": "draft",
+  "overview": "This untitled hymn calls the servants who stand in the courts of the LORD's house to praise him, for he is good and has chosen Jacob as his own treasure (vv. 1–4). He is above all gods and rules heaven, earth, sea and storm (vv. 5–7). He struck Egypt's firstborn and the kings of Canaan and gave their land to Israel (vv. 8–12). His name endures for ever (vv. 13–14). The idols of the nations, silver and gold that cannot speak or see, make their makers like them (vv. 15–18). Last, every group in Israel is called to bless the LORD (vv. 19–21).\n\nNotice how much of the psalm is quoted. The idol stanza repeats Psalm 115:4–8, v. 7 is Jeremiah 10:13, v. 13 echoes Exodus 3:15, v. 14 is Deuteronomy 32:36, and the opening takes up Psalm 134. Israel praises its God here in the words of its own scriptures.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription; the psalm opens and closes with “Praise ye the LORD” (*hallelu yah*). No author is named."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its borrowing from Psalm 115, Jeremiah and Deuteronomy leads many scholars to date it after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; Hebrew and KJV verse numbers agree. “Peculiar treasure” (v. 4) is *segullah*, a king's own private holding, the word of Exodus 19:5."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshippers in the temple courts: the house of Israel, the priests (house of Aaron), the Levites and “ye that fear the LORD” (vv. 19–20)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 115:4–11 (the idols; Israel, Aaron and the God-fearers); Psalm 136:10–22 (the same history); Numbers 21:21–35 (Sihon and Og); Jeremiah 10:13 (v. 7)."
+    }
+  ],
+  "hermeneutics": "In Babylonia a god's image could be lost and remade. A limestone tablet from Sippar, set up by King Nabu-apla-iddina in the 9th century BC and now in the British Museum, tells how the temple of the sun god Shamash fell into neglect after his statue was lost. For years a sun disk stood in its place. When a figure of the god's image turned up by the Euphrates, the king had craftsmen make a new statue of gold and lapis lazuli and restored its offerings; the relief at the top shows him being led into the god's presence. The text is devout, and it shows how a god's presence in his house depended on a king's treasury and an artisan's skill. Verse 15 names the same materials and the same dependence, “silver and gold, the work of men's hands,” beside a LORD who has no image and does “whatsoever” he pleases (v. 6).\n\nBabylonian scribes also kept long lists of gods arranged by rank. The largest, known by its first line as *An = Anum*, runs to seven tablets and about two thousand divine names and epithets, sorted into the households of the great gods with their spouses, children and servants. A worshipper in that world praised his god as great among the gods, ranked within a crowded heaven. Verse 5 uses that language, “our Lord is above all gods,” as Jethro had after the Exodus (Exodus 18:11). The psalm then backs the claim with deeds no ranked god could share: weather from the ends of the earth, Egypt's firstborn, the kings east of the Jordan. Where a god list would continue with names, the psalm lists what the other gods lack: speech, sight, hearing and breath.",
+  "breakdown": [
+    {
+      "range": "135:1-4",
+      "label": "Hallelujah: servants praise the LORD who chose Jacob"
+    },
+    {
+      "range": "135:5-7",
+      "label": "Above all gods: master of heaven, sea and storm"
+    },
+    {
+      "range": "135:8-12",
+      "label": "Egypt's firstborn, Sihon, Og, and the land given"
+    },
+    {
+      "range": "135:13-14",
+      "label": "His name endures; he will judge for his servants"
+    },
+    {
+      "range": "135:15-18",
+      "label": "Idols of silver and gold, and those who make them"
+    },
+    {
+      "range": "135:19-21",
+      "label": "Israel, Aaron, Levi and God-fearers: bless the LORD"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: calls to praise (vv. 1–3) and to bless (vv. 19–21) frame the reasons for praise.",
+    "frame": {
+      "open": {
+        "ref": "135:1-3",
+        "text": "Praise ye the LORD, servants in his house"
+      },
+      "close": {
+        "ref": "135:19-21",
+        "text": "Bless the LORD, all his people; praise ye the LORD"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "135:4",
+        "text": "Jacob chosen as his treasure"
+      },
+      {
+        "label": "2",
+        "ref": "135:5-7",
+        "text": "Above all gods: creation and weather"
+      },
+      {
+        "label": "3",
+        "ref": "135:8-12",
+        "text": "Egypt and the kings; the land a heritage"
+      },
+      {
+        "label": "4",
+        "ref": "135:13-14",
+        "text": "Thy name endureth for ever"
+      },
+      {
+        "label": "5",
+        "ref": "135:15-18",
+        "text": "The idols and their makers"
+      }
+    ],
+    "notes": [
+      "**Hallelujah:** the verb *hallel* occurs five times: three times in v. 1, once in v. 3 and once in v. 21. The psalm's last word repeats its first.",
+      "**Bless:** in the closing frame *barak* takes over, five times in vv. 19–21. The groups widen from Israel to Aaron, to Levi, to all who fear the LORD; Psalm 115:9–11 has the same list without Levi.",
+      "**Name:** “name” occurs three times (vv. 1, 3, 13). Verse 13, “Thy name, O LORD, endureth for ever,” stands between the history and the idols and turns the hymn from what God did to who he is.",
+      "**Gods and idols:** v. 5 sets the LORD above “all gods,” and vv. 15–18 show what those gods are, so the two stanzas answer each other across the middle."
+    ]
+  },
+  "unit": {
+    "current": "final-david",
+    "notes": [
+      "Psalm 135 opens the section the outline calls “Praise and the last Davidic psalms” (135–145). It follows the Songs of Ascents and picks up their final words: the servants who stand in the house of the LORD (134:1) and blessing out of Zion (134:3; 135:21). With Psalm 136, which retells the same history from creation to the land, it forms a pair of hymns.",
+      "**Back:** Psalm 115 supplies the idol stanza, and Deuteronomy 32:36 the promise of v. 14. **Forward:** Psalm 136:17–22 names Sihon and Og again, with a refrain after every line."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church chapter heading and footnotes",
+      "date": "LDS edition, 1979",
+      "text": "The heading summarizes the psalm as praise to a Lord above all gods, whose idol rivals cannot see, hear or speak. The footnote on “Jacob” (v. 4) reaches past Genesis 32:28 into Restoration scripture: Mormon's praise that God has blessed the house of Jacob and been merciful to the seed of Joseph (3 Nephi 5:21), the promise that Jacob will flourish in the wilderness (D&C 49:24), and the Saints in Missouri called a remnant of Jacob (D&C 52:2). “Peculiar” and “treasure” point to the Topical Guide on a peculiar people.",
+      "cite": "Psalm 135 heading; 135:4a–c footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek renders v. 14 as the Lord will judge his people “and comfort himself concerning his servants,” taking the Hebrew verb in its sense of being consoled rather than changing his mind. In v. 7 it has God bring up clouds, not vapours, from the extremity of the earth. Both readings make the God of the hymn more personal: he grieves over his servants and handles the weather himself.",
+      "cite": "LXX Psalm 134:7, 14 (Brenton, 1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "late antiquity (date uncertain)",
+      "text": "The Aramaic Targum turns v. 14 toward mercy: the LORD will judge his people's case by his Word, and to his righteous servants he will return in compassion. In the last verse it adds the language of divine presence, so that the LORD is blessed out of Zion as the one who makes his Shekhinah dwell in Jerusalem. The psalm's God is not housed in a statue, as v. 15 says the idols are, but dwells by his presence.",
+      "cite": "Targum Psalms 135:14, 21"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "c. 9th–11th century (compiled)",
+      "text": "On “he causeth the vapours to ascend from the ends of the earth” (v. 7) the midrash records a dispute. Rabbi Yohanan says clouds come only from above, citing the clouds of heaven in Daniel 7:13; Resh Lakish says they rise from below, as this verse states. In Resh Lakish's parable God tells the earth to bring its clouds and receive rain, like a lender who says, bring your basket for the wheat. The midrash then gives five Hebrew names for cloud, each with a lesson drawn from its sound.",
+      "cite": "Midrash Tehillim 135"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads v. 14 as a promise of vindication: the LORD will judge his people's cause against their enemies, and “repent himself” means he will take another thought for them. He notes that the idols have no breath even in their mouths, less than an animal has. On “ye that fear the LORD” (v. 20), listed after Israel, Aaron and Levi, he says these are the proselytes, converts who have come to fear Israel's God.",
+      "cite": "Rashi on Psalm 135:13–14, 17, 20"
+    },
+    {
+      "group": "jewish",
+      "source": "Ibn Ezra",
+      "date": "12th century",
+      "text": "Ibn Ezra asks why v. 8 begins Egypt's story with the last plague. His answers are that the death of the firstborn was the plague that actually brought Israel out, and that Israel's own firstborn were spared, a miracle inside a miracle. On v. 20 he widens the closing list: those who fear the LORD include God-fearers from Israel and from the nations.",
+      "cite": "Ibn Ezra on Psalm 135:8, 20"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak takes the “gods” of v. 5 to be the host of heaven and the angels who govern the world, which do nothing except by God's power and command. He reads v. 14 against the exile: though Israel's inheritance is now in other hands, God will one day take up his people's case, and having seen them punished he will relent and bring them back to their land. Blessing comes “out of Zion” (v. 21), he says, because the glory dwells there and teaching goes out from there to all.",
+      "cite": "Radak on Psalm 135:5–6, 14, 21"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "Augustine reads “the LORD hath chosen Jacob” (v. 4) as election by grace, not merit. Jacob was chosen before he had done anything, and the Gentiles who now praise God are a wild olive grafted into the true olive, as Paul says (Romans 11:17). The God who chose freely is the God who does whatever he pleases (v. 6), and Augustine counsels believing these works and holding them without question even where they pass understanding.",
+      "cite": "Expositions on the Psalms 135.5, 7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "On v. 18, “they that make them are like unto them,” Augustine sees a spiritual likeness. The idolater, like his idol, has the eyes of the body but not the eyes of faith, and whoever does not perceive the sweet savour of Christ shares the idol's blocked senses. He reads the closing calls to bless as addressed to the whole Church, with Zion standing for the present life of hope and Jerusalem, the “vision of peace,” for the eternal city.",
+      "cite": "Expositions on the Psalms 135.14–16"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church of Jesus Christ, Psalm 135 chapter heading and footnotes (churchofjesuschrist.org)",
+      "3 Nephi 5:21; D&C 49:24; 52:2 (LDS text via showv.py)",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton Psalm 134",
+      "Targum Psalms 135 (Mikraot Gedolot Aramaic); Midrash Tehillim 135 (Hebrew); Rashi on Psalms 135 (Judaica Press); Ibn Ezra on Psalms 135 (Hebrew); Radak on Psalms 135 (Hebrew; Feuer for v. 21) (all sefaria.org)",
+      "Augustine, Expositions on the Psalms 135 (NPNF, newadvent.org 1801135)",
+      "Tablet of Shamash (British Museum ME 91000): Wikipedia ‘Tablet of Shamash’, World History Encyclopedia gallery; An = Anum: Wikipedia ‘An = Anum’, Litke, A Reconstruction of the Assyro-Babylonian God-Lists (1998)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: no superscription; Hebrew and KJV numbers agree. Augustine and Brenton number it 134 (LXX).",
+      "VERIFIED (WLC, heb.py --book Ps): halal (1984) 5x at 135:1 (3x), 3, 21; barak (1288) 5x at 135:19 (2x), 20 (2x), 21; shem (8034) 3x at 135:1, 3, 13.",
+      "VERIFIED (KJV/LDS text): Psalm 135:1–21; 115:4–11; 134:1, 3; 136:17–22; Exodus 3:15; 18:11; 19:5; Deuteronomy 32:36; Jeremiah 10:13; Numbers 21:24, 35; Joshua 12:7; Genesis 32:28; Romans 11:17; Daniel 7:13 (cited by the midrash); 3 Nephi 5:21; D&C 49:24; 52:2.",
+      "VERIFIED (Church site, Dec 2026): heading “Praise and bless the Lord—Our Lord is above all gods; idols cannot see, hear, or speak.” Footnotes 4a Gen. 32:28; 3 Ne. 5:21; D&C 49:24; 52:2; 4b TG Peculiar People; 4c TG Treasure; 7a IE clouds to ascend; 11a–b Num. 21; Ps. 136:19–20; 11c Josh. 12:7; 12a Josh. 13:6; Ps. 136:22; 13a Ex. 3:15; 14a Ps. 110:4; Joel 2:13; 15a–b TG Idolatry; Heathen. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 134:7 (‘brings up clouds from the extremity of the earth’), 134:14 (‘comfort himself concerning his servants’); Targum 135:14 (bememreh; ‘al ‘avdohi tsaddiqaya yetuv berachamohi), 135:21 (de'ashrei shekhinteih birushlem); Midrash Tehillim 135 (R. Yohanan vs Resh Lakish, Dan 7:13; wine-barrel and basket parables; five names of clouds); Rashi 135:13–14 (judge from their enemies; another thought), 135:17 (no breath, less than an animal), 135:20 (proselytes); Ibn Ezra 135:8 (firstborn plague first: cause of exodus; Israel's firstborn spared, nes betokh nes), 135:20 (fearers from Israel and from the nations); Radak 135:5 (host of heaven and angels act only by his power), 135:14 (exile; God will take up their case; they have received punishment, he will return them), 135:21 (glory dwells there; instruction goes out); Augustine Exp. Ps 135 §5 (election by grace; wild olive), §7 (believe and hold without question), §14 (eyes of the body, not of faith; sweet savour of Christ), §15–16 (whole Church; Zion hope, Jerusalem vision of peace).",
+      "HERMENEUTICS: Tablet of Shamash: Nabu-apla-iddina (c. 888–855 BC), Sippar, limestone, BM ME 91000; statue lost, sun disk substituted, figure found by the Euphrates, new statue of gold and lapis lazuli (secondary summaries). An = Anum: seven tablets, roughly 2,000 names including epithets (secondary summaries; the count is approximate and includes epithets, as stated).",
+      "CLASH CHECK (Dec 2026): exodus-031, exodus-020 and deuteronomy-005 use the mīs pî mouth-washing ritual; this file does not. exodus-019 uses Ugaritic sglt for segullah; this file gives only the plain gloss. deuteronomy-003 uses KTU 1.108 (Og's cities); not used. joshua-012 and numbers-021 cite Ps 135:10–12 only as an echo. The Tablet of Shamash, An = Anum, Targum Ps 135, Midrash Tehillim 135 and Augustine on Ps 135 are not used elsewhere in content/."
+    ]
+  }
+}

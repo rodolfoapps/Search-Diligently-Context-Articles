@@ -1,0 +1,223 @@
+{
+  "book": "Psalms",
+  "chapter": 106,
+  "status": "draft",
+  "overview": "The psalm opens with praise and a personal plea to share in the good of God’s chosen (vv. 1–5), then turns to confession: “We have sinned with our fathers” (v. 6). What follows retells Israel’s history as a list of failures. The people doubted at the sea, craved meat in the desert, envied Moses and Aaron, made the calf at Horeb, despised the promised land, joined themselves to Baal-peor, provoked Moses at Meribah, and in Canaan served idols and sacrificed their children (vv. 7–39). God handed them to their enemies, yet heard their cry and remembered his covenant (vv. 40–46).\n\nThe psalm ends with a prayer from people scattered among the nations: “gather us from among the heathen” (v. 47). Verse 48, a blessing of God “from everlasting to everlasting,” closes Book Four of the Psalter. Psalm 105 told the same years as a story of God’s faithfulness alone.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription. 1 Chronicles 16:34–36 uses vv. 1 and 47–48 in the song David gave Asaph for the ark."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The plea to be gathered from among the nations (v. 47) suggests the exile or the years after it, though Chronicles links the closing lines to David."
+    },
+    {
+      "label": "Date of events",
+      "text": "From the exodus through the judges, and on to the scattering among the nations (vv. 27, 41, 47)."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. It begins and ends with *hallelu-yah*, “Praise ye the LORD.”"
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Exodus 14–17, 32; Numbers 11, 14, 16, 20, 25; Judges 2:11–19; Nehemiah 9:9–31; 1 Chronicles 16:34–36."
+    }
+  ],
+  "hermeneutics": "The psalm charges Israel with mixing among the nations and serving their gods (vv. 35–36), and it closes with a people living among those nations (v. 47). Papyri from a Jewish garrison at Elephantine, an island on Egypt’s southern border, show what that mixing could look like in the 5th century BC. A list dated 419 BC records members of the community who each gave two shekels. The money was then divided three ways: twelve kerashin six shekels for Yahu, the God of Israel, seven for a god called Ishumbethel, and twelve for Anathbethel. In a lawsuit recorded in another papyrus, a man takes an oath by the temple and by Anathyahu.\n\nArthur Cowley, who edited the papyri in 1923, judged that this was not a falling away from a pure faith but a carrying on of the popular religion of Judah before the exile. He compared Anathyahu with “the queen of heaven” of Jeremiah 44:17. In that chapter Jews who had fled to Egypt refuse to stop burning incense to her, because they had prospered when they did it in the cities of Judah. Psalm 106 tells Israel’s whole history from the confession’s side. The worship of other gods began at Horeb and Baal-peor and went on in Canaan, so the scattering of v. 27 is presented as its result. The psalm asks for no new beginning. It ends by asking God to gather his people and to remember the covenant, as he always had.",
+  "breakdown": [
+    {
+      "range": "106:1-5",
+      "label": "Praise, and a plea to share Israel’s good"
+    },
+    {
+      "range": "106:6-12",
+      "label": "We have sinned: doubt at the sea, yet saved"
+    },
+    {
+      "range": "106:13-18",
+      "label": "Craving in the desert; Dathan and Abiram"
+    },
+    {
+      "range": "106:19-23",
+      "label": "The calf at Horeb; Moses stands in the breach"
+    },
+    {
+      "range": "106:24-33",
+      "label": "The spurned land, Baal-peor, Phinehas, Meribah"
+    },
+    {
+      "range": "106:34-39",
+      "label": "Mingled with the nations; sons and daughters sacrificed"
+    },
+    {
+      "range": "106:40-46",
+      "label": "Given to enemies, yet heard and remembered"
+    },
+    {
+      "range": "106:47-48",
+      "label": "Gather us; the blessing that closes Book Four"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: the call to give thanks for God’s mercy (v. 1) returns as the prayer to be gathered so as “to give thanks unto thy holy name” (v. 47), and *hallelu-yah* opens and closes the psalm.",
+    "frame": {
+      "open": {
+        "ref": "106:1",
+        "text": "Praise ye the LORD. O give thanks unto the LORD"
+      },
+      "close": {
+        "ref": "106:47-48",
+        "text": "To give thanks unto thy holy name ... Praise ye the LORD"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "106:7-12",
+        "text": "At the sea"
+      },
+      {
+        "label": "2",
+        "ref": "106:13-23",
+        "text": "In the wilderness: craving, envy, the calf"
+      },
+      {
+        "label": "3",
+        "ref": "106:24-33",
+        "text": "On the way to the land: spies, Peor, Meribah"
+      },
+      {
+        "label": "4",
+        "ref": "106:34-46",
+        "text": "In the land, and handed over"
+      }
+    ],
+    "notes": [
+      "**Remember and forget:** *zakhar* occurs three times. The singer asks God to remember him (v. 4); the fathers did not remember his mercies (v. 7); God remembered his covenant (v. 45). Twice the people “forgat” (*shakhach*, vv. 13, 21).",
+      "**Rebelled:** *marah* occurs three times (vv. 7, 33, 43). The root *yasha*, save, also occurs four times (vv. 8, 10, 21, 47). In the last of these the people themselves ask to be saved.",
+      "**Phinehas:** “counted unto him for righteousness” (v. 31) uses the words of Genesis 15:6 about Abraham’s faith."
+    ]
+  },
+  "unit": {
+    "current": "history",
+    "notes": [
+      "Psalm 106 ends Book Four. Its last verse is a doxology like those that close the first three books (41:13; 72:18–19; 89:52), with an added “let all the people say, Amen.” 1 Chronicles 16:36 records the people saying Amen at the end of David’s song.",
+      "**Back:** Psalm 105 retold the same history with no sin in it; this psalm confesses what that one left out. **Forward:** Psalm 107, opening Book Five, begins the same way and praises God for having gathered the redeemed “out of the lands” (107:2–3), an answer to v. 47."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Jacob 4",
+      "date": "Book of Mormon, 1830",
+      "text": "The footnote on v. 2, “Who can utter the mighty acts of the LORD?”, points to Jacob’s sermon. He calls the Lord’s works great and marvelous and says that no one can find out all his ways. He adds that no one knows them unless they are revealed, and warns his people not to despise revelation.",
+      "cite": "Psalm 106:2 footnote a; Jacob 4:8"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 7; Moses 7",
+      "date": "Book of Mormon, 1830; Joseph Smith Translation, 1830",
+      "text": "Two other footnotes reach into Restoration scripture. On God’s rebuke of the Red Sea (v. 9) the footnote cites Nephi’s copy of Isaiah 50, where the Lord says, “at my rebuke I dry up the sea.” On God’s wrath kindled against his people (v. 40) it cites Enoch’s vision, where the Lord’s indignation is kindled against the wicked before the flood.",
+      "cite": "Psalm 106:9 footnote a; 106:40 footnote a; 2 Nephi 7:2; Moses 7:34"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Verse 7 says the fathers rebelled at the sea. Rashi explains that they feared the Egyptians were coming up out of the water on another shore. So God signaled to the sea, and it threw the bodies out onto dry land, which is why Exodus 14:30–31 says that Israel saw the Egyptians dead on the shore and only then believed.",
+      "cite": "Rashi on Psalm 106:7"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Verse 17 names Dathan and Abiram as those the earth swallowed and says nothing of Korah, who led the revolt in Numbers 16. Rashi thinks the psalmist left Korah out to honor his sons. Several psalms carry the heading “for the sons of Korah,” and the poet would not shame singers of the temple by naming their father.",
+      "cite": "Rashi on Psalm 106:17"
+    },
+    {
+      "group": "jewish",
+      "source": "Ibn Ezra",
+      "date": "12th century",
+      "text": "Verse 20 says they exchanged “their glory” for an ox. Ibn Ezra takes “their glory” as a respectful way of saying God’s glory, so as not to write that Israel exchanged the glory of God. He compares Nathan’s rebuke of David (2 Samuel 12:14), where the Hebrew speaks of God’s enemies when the plain sense is God himself.",
+      "cite": "Ibn Ezra on Psalm 106:20"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi); Ibn Ezra",
+      "date": "c. 1200; 12th century",
+      "text": "On the “sacrifices of the dead” at Baal-peor (v. 28), Kimhi says simply that their gods are the dead, and Ibn Ezra reads the phrase as sacrifices to their gods. Ibn Ezra also hears in the verb “joined” the word for a bracelet, since Numbers 25 tells how Israel was drawn to Peor through the women of Moab.",
+      "cite": "Radak on Psalm 106:28; Ibn Ezra on Psalm 106:28"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "compiled c. AD 500",
+      "text": "Verse 30 says Phinehas “executed judgment,” *vayefallel*. Rabbi Elazar notes that the psalm did not say he prayed, *vayitpallel*. Phinehas, he says, entered into judgment with his Creator. He threw down Zimri and Cozbi before God and asked whether twenty-four thousand Israelites had died for the sake of these two.",
+      "cite": "b. Sanhedrin 44a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi finds four reasons for mercy in vv. 44–45. God saw their distress because they prayed, heard their cry because of the merit of the patriarchs, and remembered his covenant because they repented. He relented because the appointed end had come, and Rashi links this to Moses’ promise in Deuteronomy 4:30 that Israel would return in the latter days.",
+      "cite": "Rashi on Psalm 106:44–45"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Psalm 9 has David promise to tell all God’s praise, while v. 2 here asks who could. Kimhi says David could tell his own deliverances, but no one can tell all the miracles done for Israel in every generation. Nor can one person count his own blessings, since God often works a miracle for someone who notices it only long afterward.",
+      "cite": "Radak on Psalm 106:2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine reads Psalms 105 and 106 as a pair. The first praises God’s people in the persons of the elect, those with whom God was well pleased. The second speaks of those among the same people who provoked him, and Paul says in 1 Corinthians 10:5 that God was not pleased with many of them.",
+      "cite": "Exposition on Psalm 106 (LXX 105), 2 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine notices that v. 20 says they changed “their glory,” not God’s glory as Paul puts it in Romans 1:23. God was their glory, he explains, if they had waited for his counsel. By making the calf they lost what was theirs, and God lost nothing.",
+      "cite": "Exposition on Psalm 106 (LXX 105), 17 (NPNF); Romans 1:23"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine explains the “sacrifices of the dead” (v. 28) as offerings to dead men whom the Gentiles worshipped as gods. Only an act like that of Phinehas could turn away God’s wrath at such wickedness, and God counted it to him for righteousness forever. Augustine says this is because God, who sees the heart, could weigh the love for the people behind the deed.",
+      "cite": "Exposition on Psalm 106 (LXX 105), 24–25 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "On Moses at Meribah (vv. 32–33), Augustine says Moses spoke unadvisedly because he doubted. Moses struck the rock as though God, after so many wonders, might not be able to bring water from it. That doubt set this miracle apart from the others and kept Moses out of the land of promise.",
+      "cite": "Exposition on Psalm 106 (LXX 105), 26 (NPNF)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org, Psalm 106 heading and footnotes (study content API)",
+      "A. Cowley, Aramaic Papyri of the Fifth Century B.C. (Oxford, 1923), Introduction pp. xviii–xix; No. 22 col. vii lines 120–125; No. 44 (archive.org djvu text)",
+      "b. Sanhedrin 44a (William Davidson ed.); Rashi on Psalms 106 (Judaica Press); Radak and Ibn Ezra on Psalms 106 (Hebrew) (sefaria.org)",
+      "Augustine, Exposition on Psalm 106 (newadvent.org/fathers/1801106.htm, NPNF)"
+    ],
+    "checks": [
+      "NUMBERING: no title; Hebrew and KJV verse numbers are the same. The Septuagint numbers this psalm 105.",
+      "VERIFIED (WLC, heb.py --book Ps): zakhar (2142) 3x, 106:4, 7, 45; shakhach (7911) 2x, 106:13, 21; marah (4784) 3x, 106:7, 33, 43; yasha (3467) 4x, 106:8, 10, 21, 47; 106:20 kevodam; 106:28 zivchei metim; 106:30 vayefallel; 106:31 vatechashev lo litsdaqah (cf. Gen 15:6); hallelu yah at 106:1 and 106:48.",
+      "VERIFIED (KJV/LDS text): Psalm 106:1–48; 9:14; 41:13; 72:18–19; 89:52; 107:2–3; Genesis 15:6; Exodus 14:30–31; Deuteronomy 4:30; 2 Samuel 12:14; Jeremiah 44:17; Romans 1:23; 1 Corinthians 10:5; 1 Chronicles 16:34–36; Jacob 4:8; 2 Nephi 7:2; Moses 7:34.",
+      "VERIFIED (Church footnotes, Dec 2026): 106:2a Jacob 4:8; 106:9a 2 Ne. 7:2; 106:40a Moses 7:34; 106:45b HEB relented, Judg. 2:18, Moses 8:25; 106:48a Ps. 72:18.",
+      "VERIFIED (Cowley 1923): No. 22 (419 BC) lines 120–125, 31 kerashin 8 shekels, ‘12 k 6 sh. for Ya’u, 7 kerashin for Ishumbethel, the sum of 12 kerashin for ’Anathbethel’; No. 44, oath ‘by the temple and by ’Anathya’u’; Introduction: ‘not a case of falling away from a monotheistic ideal, but a continuation of the pre-exilic popular beliefs’; ’Anathya’u compared with the Queen of heaven, Jer. 44:17.",
+      "VERIFIED (online texts, Dec 2026): Rashi 106:7 (sea cast them out; Exod 14:30–31), 106:17 (honor to sons of Korah; sin attributed to Dathan and Abiram), 106:44–45 (prayer; merit of the Patriarchs; repentance; the end, Deut 4:30); Ibn Ezra 106:20 (kevodam a kinnui for God’s glory, as 2 Sam 12:14), 106:28 (tsamid; sacrifices to their gods); Radak 106:2 (Ps 9 contrast; miracles unnoticed), 106:28 (their gods are the dead); b. Sanhedrin 44a (R. Elazar: vayefallel not vayitpallel; judgment with his Creator; 24,000); Augustine Ps 106 §2 (paired with 105; 1 Cor 10:5), §17 (their glory; Rom 1:23), §24–25 (Gentiles sacrificed to dead men; love weighed by God), §26 (Moses doubted).",
+      "CLASH CHECK (Dec 2026): judges-002 uses the JST of Judges 2:18 with 106:45, so the ‘relented’ footnote is not used. numbers-014 uses the Ninth of Av weeping (Rashi 106:27), so it is not used. psalms-065 uses Megillah 18a on silence as praise, the passage that cites 106:2, so it is not used. numbers-026 uses Sanhedrin 110a on Korah’s sons surviving; Rashi’s reason for omitting Korah in 106:17 is a different point. numbers-025 uses Sanhedrin 82a–b and Sifre Numbers 131 for Phinehas; the Sanhedrin 44a reading of vayefallel appears nowhere else. 2-chronicles-024 cites Cowley 22 for the per-head two-shekel contribution; this chapter uses the division among three deities and the oath in Cowley 44 for syncretism. Tophet and child sacrifice parallels are used in several chapters and are not repeated for vv. 37–38."
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "book": "Psalms",
+  "chapter": 145,
+  "status": "draft",
+  "overview": "The last psalm titled for David moves from one voice to all flesh. The speaker vows to bless God’s name every day (vv. 1–2). Generations tell one another of his works (vv. 4–7), and the old creed of Sinai is recited: gracious, full of compassion, slow to anger (v. 8). His works and his saints speak of his kingdom (vv. 10–13). Then the LORD is shown at work, holding up the falling, feeding every living thing and staying near to all who call on him (vv. 14–20). The last verse calls all flesh to bless his name.\n\nThe psalm is an acrostic, each verse beginning with the next letter of the Hebrew alphabet, but one letter is skipped. There is no line for *nun* between vv. 13 and 14. The verse that follows the gap says that the LORD “upholdeth all that fall.”",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “David’s Psalm of praise,” Hebrew *tehillah ledawid*; it is the only psalm titled *tehillah*, “praise.” The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The title assigns it to David (about 1000 BC); many scholars date it after the exile, partly for its late Hebrew."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry, an alphabetic acrostic of 21 lines for 22 letters. The title is part of v. 1, so Hebrew and KJV verse numbers agree. The Greek Bible numbers it Psalm 144."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers at the sanctuary, drawn into a widening circle: the speaker, then the generations, the saints, the sons of men and all flesh (vv. 4, 10, 12, 21)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "V. 8 repeats the LORD’s self-description at Sinai (Exodus 34:6), as Psalms 86:15 and 103:8 also do."
+    }
+  ],
+  "hermeneutics": "At Ugarit, in the Baal myth of the 14th–13th century BC, the craftsman god Kothar-wa-Hasis promises Baal before his fight with the Sea that he will take “your eternal kingdom, your dominion forever and ever.” Psalm 145:13 uses the same pair for the LORD: an everlasting kingdom, a dominion through all generations. In the myth that kingship has to be won in single combat with the help of other gods, and Baal soon falls to Death. The psalm puts no battle behind the LORD’s kingdom. It is made known by people telling one another of his acts (vv. 11–12), and the next verses show the king lifting the fallen and feeding the hungry (vv. 14–16). Daniel later puts the same formula in Nebuchadnezzar’s mouth (Daniel 4:3, 34).\n\nThe Great Psalms Scroll from Qumran Cave 11 (11QPsa), copied in the first century AD, gives Psalm 145 in a different form. After every verse it adds the refrain “Blessed be the LORD and blessed be his name,” with “for ever and ever,” which suggests a congregation answering a singer. It also has a *nun* line after v. 13: “God is faithful in his words, and gracious in all his deeds.” The Septuagint has a matching line: “The Lord is faithful in his words,” and holy in all his works. The Hebrew text that became standard lacks it. Because its second half is nearly word for word v. 17, many scholars think the line was composed to fill the gap; others think the standard text lost it. Either way, readers before the time of Jesus had already noticed the missing letter.",
+  "breakdown": [
+    {
+      "range": "145:1-3",
+      "label": "Every day I will bless thy name: the LORD is great"
+    },
+    {
+      "range": "145:4-7",
+      "label": "Generation to generation tells his works and goodness"
+    },
+    {
+      "range": "145:8-9",
+      "label": "The creed: gracious, compassionate, good to all"
+    },
+    {
+      "range": "145:10-13",
+      "label": "His works and saints speak of his everlasting kingdom"
+    },
+    {
+      "range": "145:14-16",
+      "label": "Upholding the fallen, feeding every living thing"
+    },
+    {
+      "range": "145:17-20",
+      "label": "Near to all who call; preserving all who love him"
+    },
+    {
+      "range": "145:21",
+      "label": "My mouth and all flesh bless his holy name"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An alphabetic acrostic with one letter missing, framed by vows to bless God’s name “for ever and ever.”",
+    "frame": {
+      "open": {
+        "ref": "145:1-2",
+        "text": "I will bless thy name for ever and ever"
+      },
+      "close": {
+        "ref": "145:21",
+        "text": "Let all flesh bless his holy name for ever and ever"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "145:3-9",
+        "text": "Gimel to tet: his greatness and goodness, told by generations"
+      },
+      {
+        "label": "2",
+        "ref": "145:10-13",
+        "text": "Yod to mem: his kingdom spoken of"
+      },
+      {
+        "label": "3",
+        "ref": "145:14-20",
+        "text": "Samekh to shin: what the king does for all"
+      }
+    ],
+    "notes": [
+      "**Missing letter:** the lines run from *aleph* (v. 1) to *taw* (v. 21). After *mem* (v. 13) comes *samekh* (v. 14); *nun* has no line.",
+      "**King:** the first letters of vv. 11–13, *kaph*, *lamed*, *mem*, read backward spell *melekh*, “king.” Those three verses hold all four uses of “kingdom” in the psalm.",
+      "**All:** the word for “all” or “every” occurs 17 times, 16 of them from v. 9 on, as the praise spreads from one speaker to every creature."
+    ]
+  },
+  "unit": {
+    "current": "final-david",
+    "notes": [
+      "Psalm 145 closes the last Davidic collection (Psalms 138–145) and is the last psalm in the book with David’s name in its title. Its closing call, “let all flesh bless his holy name” (v. 21), opens onto Psalms 146–150, each of which begins and ends with *Hallelujah*, so the book’s final praise answers this verse.",
+      "**Links:** the creed of v. 8 goes back to Exodus 34:6; the everlasting kingdom of v. 13 returns in Daniel 4:3."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes",
+      "date": "1979",
+      "text": "The footnotes tie the psalm’s nearness and protection to Restoration scripture. At v. 18, where the LORD is near to those who call on him in truth, they point to John 4:23 and to Moroni’s promise that God will show the truth to those who ask with a sincere heart and real intent. At v. 20, on the LORD preserving those who love him, they add 1 Nephi 17:35 and the Lord’s words, “I, the Lord, am bound when ye do what I say.”",
+      "cite": "Psalm 145:18, 20 footnotes; Moroni 10:4; 1 Nephi 17:35; D&C 82:10"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants (thematic link)",
+      "date": "revealed 1832",
+      "text": "The revelation called the olive leaf turns the psalm’s promise of a near God into a command and a promise together: draw near to the Lord and he will draw near to you, seek him diligently and you will find him. It does not quote Psalm 145, but it gives the same nearness to those who call on God.",
+      "cite": "D&C 88:63; Psalm 145:18"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500 (citing 3rd–4th-century sages)",
+      "text": "Rabbi Elazar, in the name of Rabbi Avina, teaches that whoever says this psalm three times every day is assured of a place in the world to come. The Talmud asks why this psalm. Its alphabet alone cannot be the reason, since Psalm 119 runs through the alphabet eight times, and its praise of God who feeds all is matched by Psalm 136:25. The answer is that Psalm 145 has both the alphabet and “Thou openest thine hand” (v. 16).",
+      "cite": "b. Berakhot 4b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500 (citing 3rd–4th-century sages)",
+      "text": "Rabbi Yohanan explains the missing *nun*: it begins the line of Amos about Israel’s fall, “The virgin of Israel is fallen; she shall no more rise” (Amos 5:2), so David left that letter out. Rav Nahman bar Yitzhak adds that David, by the holy spirit, still held Israel up, for the next line begins with *samekh* and says that the LORD upholds all who fall (v. 14). The sages of the land of Israel softened Amos by repointing it: she has fallen and will fall no more; rise, virgin of Israel. Rashi repeats the reading of the missing letter in his comment on v. 14.",
+      "cite": "b. Berakhot 4b; Rashi on Psalms 145:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Jewish prayer book (Ashrei)",
+      "date": "medieval to present",
+      "text": "Following the Talmud’s promise, Psalm 145 is said three times on a weekday: in the morning psalms of praise, again near the end of the morning service, and at the opening of the afternoon prayer. It is introduced by two verses beginning “Happy” (Psalms 84:4 and 144:15), and from their first word the whole prayer is called *Ashrei*.",
+      "cite": "Siddur Ashkenaz, Weekday Shacharit (Pesukei de-Zimra; Concluding Prayers) and Minchah, Ashrei"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "The midrash sets the opening vow of v. 1 beside Isaiah’s “I will exalt thee… for thou hast done wonderful things” (Isaiah 25:1). Praise is not given for nothing, it says, but for wonders. David praises because of what was promised just before, in Psalm 144:12–14: sons like grown plants, daughters like carved corner stones, full storehouses and flocks no wolf will carry off.",
+      "cite": "Midrash Tehillim 145:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "3rd–2nd century BC",
+      "text": "Besides supplying the missing line, the Greek translation narrows one verse. Where the Hebrew says the LORD is good “to all” (v. 9), the Greek says he is good “to those that wait on him,” though it keeps his compassion over all his works. The psalm is numbered 144 in this Bible and in the Latin Bibles that follow it.",
+      "cite": "LXX Psalm 144:9 (Brenton)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "Augustine’s Latin title reads “Praise, to David himself,” and he takes it as praise to Christ, who is David’s son in the flesh and David’s Creator and Lord in his divine nature. On v. 2 he presses the word “every”: a day of sorrow is still a day, and whoever stops praising on such a day has made the verse a lie.",
+      "cite": "Augustine, Expositions on the Psalms 145 (Latin 144).1–2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "His Latin Bible had the line that the standard Hebrew lacks, “Faithful is the Lord in His words,” and he makes it a sermon on promises. God did not want to be believed on his spoken word only, Augustine says; he put his Scriptures in our hands as a kind of written bond. Having already paid so much of what that bond promised, he can be trusted for what remains, the resurrection and the life to come.",
+      "cite": "Augustine, Expositions on the Psalms 145 (Latin 144).12–13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "In his guide to praying the Psalms, Athanasius assigns this psalm (Greek 144) to the reader who has been marveling at God’s kindness in all things, to himself and to everyone else. If you want to bless God for these, he says, use the words David spoke himself in this psalm.",
+      "cite": "Athanasius, Letter to Marcellinus 25"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church chapter heading and footnotes for Psalm 145 (churchofjesuschrist.org study API, Dec 2026)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via scripts/tools/heb.py --book Ps",
+      "b. Berakhot 4b (Sefaria, William Davidson edition); Rashi on Psalms 145 (Sefaria, Judaica Press); Midrash Tehillim 145 (Hebrew, Sefaria); Siddur Ashkenaz, Weekday, Ashrei (Sefaria)",
+      "Septuagint: Brenton translation (ebible.org eng-Brenton PSA144)",
+      "11QPsa Psalm 145: dssenglishbible.com ‘Psalms 145’ (Abegg–Flint–Ulrich based); Wikipedia ‘Psalm 145’",
+      "Baal Cycle KTU 1.2 IV: Michael D. Coogan, ‘Canaanite Religion: The Literature,’ Encyclopedia of Religion (encyclopedia.com), Coogan’s translation; Wikipedia ‘Baal Cycle’",
+      "Augustine, Expositions on the Psalms 145 (NPNF 1.8, newadvent.org); Athanasius, Letter to Marcellinus (Gregg translation, trinityorthodox.ca PDF), paraphrased"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the title is inside v. 1 in Hebrew, so Hebrew and KJV numbers agree (21 verses). LXX = Psalm 144.",
+      "VERIFIED (WLC, heb.py): acrostic initials 145:1 aleph (aromimkha, after title), 2 bet, 3 gimel, 4 dalet, 5 he, 6 waw, 7 zayin, 8 het, 9 tet, 10 yod, 11 kaph, 12 lamed, 13 mem, 14 samekh, 15 ayin, 16 pe, 17 tsade, 18 qof, 19 resh, 20 shin, 21 taw; no nun. kol (3605) 17x: 2, 9 (2), 10, 13 (2), 14 (2), 15, 16, 17 (2), 18 (2), 20 (2), 21 = 16 from v. 9 on. malkhut (4438) 4x, all in vv. 11–13. le‘olam va‘ed (5703) at 1, 2, 21. tehillah (8416) at 1 and 21.",
+      "VERIFIED (KJV/LDS text): Psalm 145:1–21; 84:4; 86:15; 103:8; 136:25; 144:12–15; Exodus 34:6; Amos 5:2; Isaiah 25:1; Daniel 4:3, 34; John 4:23; Moroni 10:4; 1 Nephi 17:35; D&C 82:10; 88:63.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘David proclaims the greatness and majesty of God… He is near to all who call upon Him’; 18 nigh → Ps 119:151; truth → John 4:23 (22–24); Moro. 10:4; 20 preserveth → Ps 97:10; 1 Ne 17:35 (33–35); D&C 82:10 (8–10). No JST change. D&C 88:63 is not in the footnotes; labeled a thematic link.",
+      "VERIFIED (online texts, Dec 2026): b. Berakhot 4b (R. Elazar in the name of R. Avina, three times daily, world to come; alphabet vs Ps 119 eightfold; Ps 136:25; both together; R. Yohanan on nun and Amos 5:2; West’s reading; R. Nahman bar Yitzhak, samekh v. 14); Rashi on 145:14 (same); Midrash Tehillim 145:1 (Isa 25:1, not for nothing but for wonders; Ps 144:12–14 sons, daughters, storehouses, wolf), Hebrew read by us; Siddur Ashkenaz: Ashrei in Pesukei Dezimra, Concluding Prayers and Minchah, prefaced by Ps 84:5 and 144:15 (Hebrew numbering); Brenton LXX 144:9 ‘good to those that wait on him’ and 13a nun line; Augustine Exp. Ps. 145.1–2 (title as praise to Christ; every day, even sorrow) and 145.12–13 (Faithful is the Lord in his words; Scriptures as a bond; resurrection still to be paid); Athanasius §25 (LXX 144 after marveling at God’s kindnesses), paraphrased.",
+      "VERIFIED (secondary): 11QPsa Ps 145: refrain after each verse, nun line ‘God is faithful in his words, and gracious (hasid) in all his deeds’, closing ‘This is for a memorial’; 11QPsa uses Elohim where LXX has Kyrios (dssenglishbible.com; Wikipedia; b-hebrew summary). Baal Cycle (KTU 1.2 IV, Kothar to Baal): ‘you will take your eternal kingdom, your dominion forever and ever’ (Coogan, Encyclopedia of Religion, compared there with Ps 145:13). Scholarly split on whether the nun line is original is reported as such.",
+      "CLASH CHECK (grep content/, Dec 2026): judges-005 and psalms-092 use the KTU 1.2 IV staircase line for Ps 92:9; this chapter uses the next line of the same speech (eternal kingdom) for a different verse. psalms-041 uses 11QPsa for the Psalter’s variable order and 1-samuel-016 for Psalm 151; the nun line and refrain of Ps 145 are used only here. psalms-004 and psalms-051 cite Berakhot 4b for different passages (Ps 4; Ps 51:15). psalms-084 notes that 84:4 opens Ashrei; the Ashrei entry here concerns Ps 145’s thrice-daily use. psalms-103 points forward to 145:8; numbers-027 uses 145:9 in a midrash on Zelophehad’s daughters. No other chapter uses Midrash Tehillim 145, Augustine on Ps 145 or Athanasius §25."
+    ]
+  }
+}
