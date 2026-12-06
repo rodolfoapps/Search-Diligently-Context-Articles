@@ -1,0 +1,186 @@
+{
+  "book": "Psalms",
+  "chapter": 143,
+  "status": "draft",
+  "overview": "David asks God to hear him “in thy faithfulness” and “in thy righteousness,” and then asks him not to enter into judgment with his servant, “for in thy sight shall no man living be justified” (vv. 1–2). The enemy has crushed his life to the ground and made him sit in darkness like the long dead, and his spirit is overwhelmed (vv. 3–4). He remembers the days of old and stretches out his hands to God, thirsting like dry land (vv. 5–6).\n\nThe second half is a run of urgent requests: hear me speedily, hide not thy face, let me hear thy lovingkindness in the morning, show me the way, deliver me, teach me to do thy will, lead me on level ground (vv. 7–10). David closes by asking God to revive him for his name’s sake and to cut off his enemies, “for I am thy servant” (vv. 11–12).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “A Psalm of David.” The Hebrew *ledawid* can mean “by,” “for” or “of” David. The Greek Septuagint adds “when his son pursued him,” linking the psalm to Absalom’s revolt."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The Hebrew title gives no setting. The Greek title points to Absalom’s revolt (2 Samuel 15–18); verse 3 shares its wording with Lamentations 3:6, which leads some scholars to place it near the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. “Righteousness” (vv. 1, 11) and “thy servant” (vv. 2, 12) frame the psalm. The *Selah* after v. 6 is the last in the Psalter; on *Selah*, see Psalm 3."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Paul echoes v. 2 in Romans 3:20 and Galatians 2:16, “by the works of the law shall no flesh be justified.” Verse 3 matches Lamentations 3:6 nearly word for word."
+    }
+  ],
+  "hermeneutics": "In the 14th century BC Rib-Hadda, king of Byblos on the Phoenician coast, wrote to the Egyptian pharaoh again and again. About sixty of his letters survive among the Amarna tablets. He calls himself the king’s servant, describes enemies closing in, and begs for archers and troops to come quickly before the city falls. In one letter the Egyptian court is quoted asking why he alone keeps writing so much. Help rarely came, and Byblos was eventually lost. Psalm 143 uses the same frame of servant and lord. David calls himself God’s servant at the start and end (vv. 2, 12), pleads to be heard “speedily” (v. 7) before his spirit fails, and asks for deliverance from enemies who have crushed him. The difference lies in the lord addressed. Rib-Hadda appealed to a king who could ignore him. David appeals to God’s own faithfulness and righteousness (v. 1) and “for thy name’s sake” (v. 11).\n\nVerse 3 describes a prisoner. “He hath made me to dwell in darkness” and the line that follows use the same four Hebrew words as Lamentations 3:6 in a different order. Ancient prisons were often pits or cisterns: Joseph calls Pharaoh’s prison a “dungeon,” literally a pit (Genesis 40:15), and Jeremiah was let down into a muddy cistern (Jeremiah 38:6). When David fears he will be “like unto them that go down into the pit” (v. 7), the word is the same *bor*. The dark pit was at once a jail and an image of the grave, and Isaiah promises that God’s servant will bring “them that sit in darkness out of the prison house” (Isaiah 42:7).",
+  "breakdown": [
+    {
+      "range": "143:1-2",
+      "label": "Hear me in thy righteousness; enter not into judgment"
+    },
+    {
+      "range": "143:3-4",
+      "label": "Crushed to the ground, dwelling in darkness"
+    },
+    {
+      "range": "143:5-6",
+      "label": "Remembering the days of old: thirsting like dry land"
+    },
+    {
+      "range": "143:7-9",
+      "label": "Hear me speedily: lovingkindness in the morning"
+    },
+    {
+      "range": "143:10-12",
+      "label": "Teach me thy will: for I am thy servant"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: God’s righteousness and David as “thy servant” open the psalm and return at its close.",
+    "frame": {
+      "open": {
+        "ref": "143:1-2",
+        "text": "in thy righteousness… enter not into judgment with thy servant"
+      },
+      "close": {
+        "ref": "143:11-12",
+        "text": "for thy righteousness’ sake… for I am thy servant"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "143:3-4",
+        "text": "The enemy has crushed me; my spirit is overwhelmed"
+      },
+      {
+        "label": "2",
+        "ref": "143:5-6",
+        "text": "I remember, I meditate, I stretch forth my hands"
+      },
+      {
+        "label": "3",
+        "ref": "143:7-8",
+        "text": "Hear me speedily; cause me to know the way"
+      },
+      {
+        "label": "4",
+        "ref": "143:9-10",
+        "text": "Deliver me; teach me; lead me"
+      }
+    ],
+    "notes": [
+      "**Spirit:** *ruach* comes three times: David’s spirit is overwhelmed (v. 4) and fails (v. 7), and he asks God’s good spirit to lead him (v. 10).",
+      "**Mercy:** God’s *hesed* is asked for in the morning (v. 8) and named again in the last verse (v. 12)."
+    ]
+  },
+  "unit": {
+    "current": "final-david",
+    "notes": [
+      "Psalm 143 closes the four laments of David (Psalms 140–143) in the last Davidic collection. Later Christian use counted it the last of the seven penitential psalms (see Psalm 6).",
+      "**Backward:** “my spirit is overwhelmed within me” (143:4) repeats 142:3 in Hebrew, and both psalms plead against persecutors who are too strong.",
+      "**Forward:** Psalm 144 turns from lament to blessing, and its first word, “Blessed be the LORD,” answers the cries of Psalms 140–143."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnote on God’s faithfulness (v. 1) points to D&C 11:10–12, where the Lord tells Hyrum Smith in 1829 to “put your trust in that Spirit which leadeth to do good.” The request for God’s good spirit to lead (v. 10) is linked to the Topical Guide entries on God’s will and Spirit. The lifting up of the soul (v. 8) points to Psalm 25:1 and Lamentations 3:41.",
+      "cite": "Psalm 143:1, 8, 10, footnotes; D&C 11:10–12"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The thirst of v. 6 is linked to Psalm 42:2, Psalm 63:1 and Isaiah 55:1, and to Jesus’ promises of living water in John 4:14 and 7:37. The fear of going down into the pit (v. 7) points to Psalms 28:1 and 88:4. The prayer to know “the way wherein I should walk” (v. 8) points to Moses’ plea in Exodus 33:13 and to Psalm 25:4.",
+      "cite": "Psalm 143:6, 8, footnotes; John 4:13–15; 7:37–39; Exodus 33:13"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint (Greek Psalm 142)",
+      "date": "c. 2nd century BC",
+      "text": "The Greek title reads “A Psalm of David, when his son pursued him,” placing the psalm in Absalom’s revolt, when David fled Jerusalem. It renders v. 3 as being made to dwell in a dark place like those long dead, and v. 10 as God’s good Spirit guiding in a straight way. Codex Alexandrinus keeps the Hebrew land of uprightness.",
+      "cite": "Psalm 142 LXX, Brenton translation (1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim 143",
+      "date": "compiled c. 9th–11th century, with older material",
+      "text": "The midrash opens with Proverbs 20:9, “Who can say, I have made my heart clean?” No one can stand on the day of judgment, it says; even Abraham must answer for Ishmael and Isaac for Esau. So David asks God to act in righteousness, and he protests, can a servant go to law with his master? Everything the servant has belongs to his master, and Job too pleaded that God had made him of clay.",
+      "cite": "Midrash Tehillim 143:1–2 (Hebrew, paraphrased)"
+    },
+    {
+      "group": "jewish",
+      "source": "Exodus Rabbah 30:11",
+      "date": "c. 10th century (older material)",
+      "text": "Exodus Rabbah tells of two men in court, a trained advocate and an ordinary man; the ordinary man is punished because no one taught him. David prayed, “Judge me, O LORD, according to my righteousness” (Psalm 7:8), found no one to teach him, and was punished. Then he cried out the words of v. 2 and asked God not to enter into judgment with his servant.",
+      "cite": "Exodus Rabbah 30:11 (Sefaria Midrash Rabbah, paraphrased)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi says the psalm was recited for all Israel in Babylon. In v. 3 he hears the plea, if I have sinned, I have already suffered; the desolate heart of v. 4 is stunned, like Tamar sitting desolate (2 Samuel 13:20). The days of old (v. 5) are the wonders God once did for Israel, the thirsty land (v. 6) is exile, and the morning of v. 8 is when redemption begins to sprout. On v. 9 he says David hides his troubles from everyone so as to tell them to God.",
+      "cite": "Rashi on Psalms 143:3–8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Paul, Romans 3:20 and Galatians 2:16",
+      "date": "c. AD 50–57",
+      "text": "Paul twice echoes v. 2 when he argues that righteousness comes by faith in Christ. He changes the psalm’s “no man living” to “no flesh” and adds “by the works of the law.” The psalm’s plea for mercy becomes a principle: before God no one can stand on a record of works. Romans then goes on to the righteousness of God that comes through faith, which the psalmist sought when he asked God to answer “in thy righteousness” (v. 1).",
+      "cite": "Romans 3:20; Galatians 2:16; Psalm 143:2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 400–420",
+      "text": "On v. 2 Augustine says those who want to enter into judgment with God are those who boast of their own righteousness, like the zealous whom Paul describes in Romans 10, who have zeal without knowledge. He brings in Jeremiah 2:29, where God asks why his people would contend with him and recount their own righteousness. The servant who refuses judgment is the one who looks for righteousness from God.",
+      "cite": "Augustine, Expositions on the Psalms, Psalm 143 (Latin 142), NPNF 1.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 400–420",
+      "text": "Of the thirsty land in v. 6, Augustine writes, “I can thirst for You, I cannot water myself.” The soul, like dry earth, can only receive what is given. God sometimes delays the rain, he explains, so that the thirst grows and the ground will drink the water in when it comes and not refuse it.",
+      "cite": "Augustine, Expositions on the Psalms, Psalm 143 (Latin 142), NPNF 1.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "c. AD 360",
+      "text": "Athanasius places Greek Psalm 142, Hebrew 143, in a group of psalms for prayer and supplication, after Psalms 140 and 141 in the Greek count. His letter teaches that a person praying the Psalms should take their words as his own, so a reader under attack may pray “enter not into judgment” for himself.",
+      "cite": "Athanasius, Letter to Marcellinus"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS scripture text via scripts/tools/showv.py; Hebrew (WLC) via scripts/tools/heb.py --book Ps and --book Lam",
+      "Church footnotes and chapter heading, Psalm 143 (churchofjesuschrist.org study API, Dec 2026)",
+      "Amarna letters of Rib-Hadda (EA 68–138), via standard translations and reference summaries; paraphrased",
+      "Septuagint Psalm 142, Brenton translation (1844)",
+      "Midrash Tehillim 143 (Hebrew); Exodus Rabbah 30:11 (Sefaria Midrash Rabbah); Rashi on Psalms 143 (Sefaria); all paraphrased",
+      "Augustine, Expositions on the Psalms 143 (Latin 142), NPNF 1.8 (newadvent.org); Athanasius, Letter to Marcellinus"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the title shares v. 1, so Hebrew and KJV numbers agree (12 verses). The Septuagint, Vulgate and Augustine number it Psalm 142.",
+      "VERIFIED (WLC, heb.py): tsedaqah (6666) vv. 1, 11; ‘avdekha vv. 2, 12; ruach (7307) vv. 4, 7, 10; hesed (2617) vv. 8, 12; Selah v. 6 (last in the Psalter); 143:3 hoshivani bemachashakkim kemetei ‘olam = Lam 3:6 same four words, different order; bor v. 7; tancheni (5148) v. 10.",
+      "VERIFIED (KJV/LDS text): Psalm 143; 142:3; 7:8; 25:1, 4; 42:2; Lamentations 3:6, 41; Genesis 40:15; Jeremiah 38:6; Isaiah 42:7; 55:1; Romans 3:20; 10:2–3; Galatians 2:16; John 4:14; 7:37; Exodus 33:13; D&C 11:10–12; Proverbs 20:9; Jeremiah 2:29.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘David prays for favor in judgment…’; 1a D&C 11:12 (10–12); 2a TG Justification; 5a TG Meditation; 6a Ps 42:2, Isa 55:1, John 4:14, 7:37; 6b Ps 63:1; 7a Ps 28:1, 88:4; 8a Ex 33:13, Ps 25:4; 8b Ps 25:1, 86:4, Lam 3:41; 10a TG God, Will of; 10b TG God, Spirit of. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 142 (title ‘when his son pursued him’; v. 3; v. 10 and Alexandrinus note); Midrash Tehillim 143 (Prov 20:9; Abraham/Ishmael, Isaac/Esau; servant and master; Job 10:9); Exodus Rabbah 30:11 (advocate and layman; Ps 7:9 Heb; Ps 143:2); Rashi Ps 143; Augustine Ps 142 Latin (own righteousness; Jer 2:29; ‘I can thirst for You, I cannot water myself’; delayed rain).",
+      "VERIFIED (secondary): Rib-Hadda’s letters (about sixty; requests for archers and troops; ‘servant’ address; court’s complaint that he writes more than others), from standard translations and reference summaries; paraphrased.",
+      "CLASH CHECK (Dec 2026): 2-samuel-003 uses Rib-Hadda for the word ‘dog’; this file uses his pleas for help, a different point. Exodus Rabbah 30:11 is used in job-023 for the drunken ruffian parable; this file uses the advocate parable from the same section. The seven penitential psalms (Cassiodorus) are covered in psalms-006 and psalms-038, so here they get one clause in the unit notes."
+    ]
+  }
+}

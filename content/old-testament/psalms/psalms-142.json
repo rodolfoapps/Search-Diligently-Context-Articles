@@ -1,0 +1,177 @@
+{
+  "book": "Psalms",
+  "chapter": 142,
+  "status": "draft",
+  "overview": "The title sets this prayer “when he was in the cave.” David cries aloud to the LORD and pours out his complaint (vv. 1–2). His spirit is overwhelmed, a snare lies hidden on his path, and when he looks to his right hand, where a friend or defender should stand, no one acknowledges him. Refuge has failed, and no one cares for his soul (vv. 3–4).\n\nSo he cries again, this time with a confession: the LORD is “my refuge and my portion in the land of the living” (v. 5). He is brought very low, and his pursuers are stronger than he is (v. 6). He asks God to bring his soul “out of prison” so that he may praise God’s name, and he ends by picturing the righteous gathering around him when God has dealt bountifully with him (v. 7).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “Maschil of David; A Prayer when he was in the cave.” The Hebrew *ledawid* can mean “by,” “for” or “of” David. On *Maschil*, see Psalm 32."
+    },
+    {
+      "label": "Date written",
+      "text": "The title places it in David’s flight from Saul, in the cave of Adullam (1 Samuel 22:1) or at En-gedi (1 Samuel 24:3). Many scholars date the titles later than the psalms."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. In Hebrew the title is v. 1, so Hebrew verse numbers run one ahead of the KJV. “Know me” (v. 4) means to acknowledge or take notice of, as in Ruth 2:10; “compass me about” (v. 7) can also mean “crown.”"
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 57 has a cave title too, “when he fled from Saul in the cave.” This is the last psalm in the Psalter whose title gives an event in David’s life."
+    }
+  ],
+  "hermeneutics": "In 1961 road builders exposed a burial cave at Khirbet Beit Lei, a few miles east of Lachish in the Judean hills. Its walls carried scratched drawings, a man with raised arms, a figure with a lyre, ships, and short Hebrew inscriptions from the late Iron Age. The first editor, Joseph Naveh, read one line as calling the LORD “the God of the whole earth,” and another as a brief plea to save. He suggested the writers were refugees hiding from an invading army. Later scholars have read the marks instead as protective texts for the tomb, and the readings remain uncertain. Either way, the cave shows that people in Judah wrote short cries to the LORD on the rock walls of caves. Psalm 142 is such a cry, attached by its title to David hiding in a cave from Saul.\n\nThe psalm’s legal words make the loneliness sharp. In a lawsuit an accuser or a defender stood at a person’s right hand (Zechariah 3:1; Psalm 109:31). David looks to his right and finds no one who “would know me,” no sponsor to recognize his cause. Then he chooses his “portion,” the word used of the Levites, whom the LORD told, “I am thy part” (Numbers 18:20). The fugitive has lost land, friends and court support, and claims the LORD as all three.",
+  "breakdown": [
+    {
+      "range": "142:1-2",
+      "label": "I cried with my voice: pouring out my complaint"
+    },
+    {
+      "range": "142:3-4",
+      "label": "A hidden snare; no man on my right hand"
+    },
+    {
+      "range": "142:5",
+      "label": "Thou art my refuge and my portion"
+    },
+    {
+      "range": "142:6-7",
+      "label": "Bring my soul out of prison: the righteous gather"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two panels, each opened by the same verb, “I cried” (*za‘aq*, vv. 1, 5). The first describes the danger and the absence of help; the second confesses God as refuge and asks for release.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "142:1-2",
+          "text": "I cried unto the LORD"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "142:5",
+          "text": "I cried unto thee, O LORD"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "142:3-4",
+          "text": "Snare laid; refuge failed me"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "142:6-7",
+          "text": "Thou art my refuge; bring me out"
+        }
+      }
+    ],
+    "notes": [
+      "**Refuge lost and found:** in v. 4 “refuge failed me” (*manos*, a place to flee); in v. 5 the LORD is “my refuge” (*machseh*, a shelter). The second panel answers the first.",
+      "**Alone to surrounded:** “no man cared for my soul” (v. 4) becomes “the righteous shall compass me about” (v. 7)."
+    ]
+  },
+  "unit": {
+    "current": "final-david",
+    "notes": [
+      "Psalm 142 is the third of four laments of David (Psalms 140–143) in the last Davidic collection, and the only one with a setting in its title.",
+      "**Backward:** Psalm 141 opened “LORD, I cry unto thee”; Psalm 142 opens “I cried unto the LORD with my voice.” The snare of 140:5 and 141:9 returns in 142:3.",
+      "**Forward:** “my spirit was overwhelmed within me” (142:3) recurs word for word in Hebrew in 143:4, and both psalms ask God to deliver David from his persecutors."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnotes link David’s overwhelmed spirit (v. 3) to Psalm 77:3, where Asaph complains and his spirit is overwhelmed, and the hidden snare to Psalm 140:5. The lament that “no man cared for my soul” (v. 4) points to the Topical Guide entries on apathy and compassion. The soul brought out of prison (v. 7) is linked to the Topical Guide entry Spirits, Disembodied.",
+      "cite": "Psalm 142:3, 4, 7, footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint (Greek Psalm 141)",
+      "date": "c. 2nd century BC",
+      "text": "The Greek title renders *Maschil* as “instruction,” a psalm that teaches. Its last verse differs from the Hebrew: instead of the righteous gathering around David, they shall wait for him until God rewards him. Latin Bibles followed the Greek here, and later Christian readers knew the verse in that form.",
+      "cite": "Psalm 141 LXX, Brenton translation (1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim 142",
+      "date": "compiled c. 9th–11th century, with older material",
+      "text": "The midrash opens with Proverbs 18:10, the name of the LORD as a strong tower: in trouble the righteous turn only to God, as David did when he fled Absalom, in the wilderness of Judah and in the cave. *Maschil* means that in the cave David understood that no one stands by wealth, wisdom or strength, only by prayer. Why “my voice” twice in v. 1? Once that he not fall into Saul’s hand, and once that Saul not fall into his.",
+      "cite": "Midrash Tehillim 142:1–2 (Hebrew, paraphrased)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim 142",
+      "date": "compiled c. 9th–11th century, with older material",
+      "text": "On v. 4 the midrash says no one stood at David’s right hand but God, whose way is to stand at the right hand of the poor (Psalm 109:31). If David must flee, he says, let it be from the wicked, not from Saul or from Israel. It pictures David shut inside the cave with Saul standing at its mouth, so the “prison” of v. 7 is the cave itself. The verb for “compass me about” means to crown, and David promises God a crown of praise for saving him.",
+      "cite": "Midrash Tehillim 142:4–7 (Hebrew, paraphrased)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi identifies the cave as the one where David cut off the skirt of Saul’s robe (1 Samuel 24:4). He reads “no man that would know me” as no one among Saul’s servants who would protest on David’s behalf. On v. 7 he follows the sense of crowning: because of David’s rescue, the righteous will crown God and thank his name.",
+      "cite": "Rashi on Psalms 142 (Hebrew vv. 1, 5, 8)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Avodah Zarah 7b",
+      "date": "c. AD 500",
+      "text": "The rabbis debated whether a person should pray first or ask for personal needs first. Rabbi Eliezer put needs first, citing Psalm 102. Rabbi Yehoshua drew on v. 2: David first poured out his prayer (*sichi*) and only afterward “shewed before him my trouble,” so prayer comes first and requests after. Each side then explains how the other’s verse fits its own order.",
+      "cite": "b. Avodah Zarah 7b (William Davidson edition, paraphrased)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "c. AD 360",
+      "text": "Athanasius pairs this psalm with Psalm 57, the other psalm with a cave in its title. For a reader who is persecuted and has fled to hide, he prescribes Greek Psalms 56 and 141, Hebrew 57 and 142, so that the fugitive can pray in David’s own words from the cave.",
+      "cite": "Athanasius, Letter to Marcellinus"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 400–420",
+      "text": "Augustine asks what “with my voice” means, since many cry with the body’s voice alone. The inner man, in whom Christ dwells by faith, cries with the heart, and God hears where people cannot: “your thought is your cry to the Lord.” Blasphemers also cry to the Lord, he adds; the cry that counts is prayer, without reviling or murmuring. He hears the psalm as the voice of the body of Christ, the martyrs crying out under persecution.",
+      "cite": "Augustine, Expositions on the Psalms, Psalm 142 (Latin 141), NPNF 1.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 400–420",
+      "text": "On “Bring my soul out of prison” (v. 7), Augustine notes that earlier writers took the prison in different ways, as the world or as the body. He suggests it is the cave of the title, and reads it as the narrowness and corruption of this life, from which the soul asks release in order to praise. David walked, he says, in paths his enemies could not see, the paths of God’s commandments, even while they thought him a prisoner.",
+      "cite": "Augustine, Expositions on the Psalms, Psalm 142 (Latin 141), NPNF 1.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Thomas of Celano and Bonaventure, lives of Francis of Assisi",
+      "date": "Francis died 1226; lives written 1228–1263",
+      "text": "Francis of Assisi’s biographers report that as he lay dying in October 1226 he began to sing this psalm, in Latin *Voce mea ad Dominum clamavi*, “I cried unto the Lord with my voice.” Bonaventure says he went through it to the last verse, the Latin form of v. 7 in which the just wait until God rewards him. The cave prayer for release from prison became, for his followers, the prayer of a saint at death.",
+      "cite": "Thomas of Celano, First Life of St. Francis 2.8; Bonaventure, Major Legend 14.5"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS scripture text via scripts/tools/showv.py; Hebrew (WLC) via scripts/tools/heb.py --book Ps",
+      "Church footnotes and chapter heading, Psalm 142 (churchofjesuschrist.org study API, Dec 2026)",
+      "Khirbet Beit Lei cave: J. Naveh, “Old Hebrew Inscriptions in a Burial Cave,” IEJ 13 (1963); A. Mandell and J. Smoak (2016), via reference summaries; paraphrased",
+      "Midrash Tehillim 142 (Hebrew); Rashi on Psalms 142 (Sefaria); b. Avodah Zarah 7b (William Davidson edition); all paraphrased",
+      "Augustine, Expositions on the Psalms 142 (Latin 141), NPNF 1.8 (newadvent.org); Athanasius, Letter to Marcellinus",
+      "Thomas of Celano, First Life 2.8; Bonaventure, Major Legend 14.5 (public-domain English translations)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the Hebrew counts the title as v. 1, so Hebrew = KJV + 1 (KJV 7 verses, Hebrew 8). The file uses KJV numbers; Rashi’s notes on Hebrew vv. 5 and 8 are KJV vv. 4 and 7. The Septuagint, Vulgate and Augustine number it Psalm 141.",
+      "VERIFIED (WLC, heb.py): za‘aq (2199) Hebrew vv. 2, 6 (KJV 1, 5); qoli twice Hebrew v. 2; makkir (5234) Hebrew v. 5; manos (4498) Hebrew v. 5; machseh (4268) and chelqi (2506) Hebrew v. 6; masger (4525) and yaktiru (3803) Hebrew v. 8; behit‘atteph ‘alay ruchi Hebrew 142:4 and 143:4.",
+      "VERIFIED (KJV/LDS text): Psalm 142; 57 title; 77:3; 109:31; 140:5; 141:1, 9; 143:3–4; Zechariah 3:1; Ruth 2:10; Numbers 18:20; 1 Samuel 22:1; 24:3–4.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘David prays for preservation from his persecutors’; 3a Ps 77:3; 3b Ps 140:5; 4a TG Apathy; Compassion; 7a soul, TG Spirits, Disembodied. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Midrash Tehillim 142 (Prov 18:10; Absalom, wilderness; maskil: not wealth, wisdom or strength but prayer; double ‘my voice’; Ps 109:31; David shut in, Saul at the mouth; crown); Rashi Ps 142; Avodah Zarah 7b (R. Yehoshua and R. Eliezer on Ps 142:3 Hebrew); Augustine Ps 141 Latin (‘your thought is your cry to the Lord’; prison variously understood; the cave); Celano and Bonaventure on Francis’s death.",
+      "VERIFIED (secondary): Beit Lei discovery (1961), Naveh’s 1963 edition, drawings and readings (‘God of the whole earth’; plea to save), refugee theory, and Mandell–Smoak protective reading, from reference summaries; readings are disputed, so the text says so.",
+      "DATE NOTES: Celano’s First Life 1228–1229; Bonaventure’s Major Legend 1260–1263.",
+      "CLASH CHECK (Dec 2026): Beit Lei, Avodah Zarah 7b and Francis of Assisi are not used elsewhere in content/. Adullam and En-gedi are covered in the 1 Samuel files; this file uses them only to place the title."
+    ]
+  }
+}
