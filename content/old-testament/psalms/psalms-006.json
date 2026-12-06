@@ -1,0 +1,176 @@
+{
+  "book": "Psalms",
+  "chapter": 6,
+  "status": "draft",
+  "overview": "David begs the LORD not to rebuke him in anger. He is weak, his bones are shaken and his soul is in anguish, and he asks, “How long?” He pleads to be delivered for the sake of God’s mercy, since the dead neither remember nor thank God. He describes nights of groaning, a bed soaked with tears and eyes worn out with grief. Then, abruptly, he orders the workers of iniquity away: the LORD has heard his weeping and will receive his prayer, and his enemies will be ashamed.\n\nThe turn at v. 8 comes without explanation. Nothing in the psalm says what changed between v. 7 and v. 8. It says only, twice in two verses, that the LORD “hath heard.”",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown; the title names no occasion. Radak takes it as written in sickness and reports Ibn Ezra’s view that it speaks for Israel in exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; the superscription is v. 1 in Hebrew, so verses run one ahead of the KJV. “Upon Sheminith” means “on the eighth,” probably an instrument or register (1 Chronicles 15:21); on “Neginoth,” see Psalm 4."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers praying in sickness or under enemies’ scorn; the psalm names no setting."
+    }
+  ],
+  "hermeneutics": "In Mesopotamia an illness was a question to be answered as well as a disease to be treated. Alongside the physician who used drugs and bandages worked the *āšipu*, a priestly expert who read the patient’s symptoms to identify the god or demon who had sent the illness and then performed rites to turn it away. Psalm 6 assumes the same link between sickness and divine displeasure: it opens “rebuke me not in thine anger” and asks the LORD to “heal me” (vv. 1–2). But no expert stands between the sufferer and God, no cause is diagnosed, and no sin is named. The psalmist goes straight to the one he believes is angry and appeals to his mercy (v. 4). Chronicles faults King Asa for seeking physicians in his disease and not the LORD (2 Chronicles 16:12).\n\nEgyptian funerary books equipped the dead with spells to join the sun god Ra in his boat as he crossed the sky, so that the blessed dead could share the life of the gods. Israel’s psalms speak of the grave differently. “In death there is no remembrance of thee: in the grave who shall give thee thanks?” (v. 5) assumes that praise belongs to the living, as do Psalm 30:9, Psalm 88:10–12 and Hezekiah’s prayer, “the grave cannot praise thee” (Isaiah 38:18). The argument of v. 5 depends on that: if God lets the psalmist die, God loses a voice that thanks him.",
+  "breakdown": [
+    {
+      "range": "6:1-3",
+      "label": "Rebuke me not: weak, vexed, how long?"
+    },
+    {
+      "range": "6:4-5",
+      "label": "Return and save: the dead cannot give thanks"
+    },
+    {
+      "range": "6:6-7",
+      "label": "Nights of tears, eyes worn with grief"
+    },
+    {
+      "range": "6:8-9",
+      "label": "Depart, workers of iniquity: the LORD hath heard"
+    },
+    {
+      "range": "6:10",
+      "label": "Enemies ashamed and turned back"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the “vexing” that shakes the psalmist at the start falls on his enemies at the end.",
+    "frame": {
+      "open": {
+        "ref": "6:1-3",
+        "text": "My bones are vexed; my soul is also sore vexed"
+      },
+      "close": {
+        "ref": "6:10",
+        "text": "Let all mine enemies be ashamed and sore vexed"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "6:4-5",
+        "text": "Return, O LORD, deliver my soul"
+      },
+      {
+        "label": "2",
+        "ref": "6:6-7",
+        "text": "Weeping through the night"
+      },
+      {
+        "label": "3",
+        "ref": "6:8-9",
+        "text": "The LORD hath heard"
+      }
+    ],
+    "notes": [
+      "**Vexed:** the same Hebrew verb (*bahal*) describes the psalmist’s bones (v. 2) and soul (v. 3), then his enemies (v. 10), where it is “sore vexed” as in v. 3.",
+      "**Return:** “Return, O LORD” (v. 4) is answered in v. 10, where the enemies “return and be ashamed,” the same verb now meaning to turn back in defeat.",
+      "**The name:** “LORD” comes eight times in ten verses (vv. 1, 2 twice, 3, 4, 8, 9 twice), and no other title for God appears."
+    ]
+  },
+  "unit": {
+    "current": "david-laments",
+    "notes": [
+      "Psalm 6 is the fourth of David’s cries for help (Psalms 3–14) and the first in which the trouble is the psalmist’s own body as well as his enemies. Psalms 3–5 face opponents from a place of trust; here the sufferer is near death before the turn comes. Psalm 7, which follows, returns to a named enemy, “Cush the Benjamite.”",
+      "**Forward:** Psalm 38 opens with almost the same words, “O LORD, rebuke me not in thy wrath” (38:1), and is another psalm of sickness, this time with sin confessed (38:3)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to v. 6, where the psalmist waters his couch with tears, cites 2 Nephi 33:3. Near the end of his record Nephi writes that he prays for his people by day and “mine eyes water my pillow by night,” and that he cries to God in faith, knowing he will hear. The psalmist weeps for himself, Nephi for his people; both end certain of being heard.",
+      "cite": "Psalm 6:6, footnote; 2 Nephi 33:3"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The Church’s notes read the psalm’s weakness as real misery. The footnote to “weak” (v. 2) gives the Hebrew sense as “wretched, in misery,” and the footnote to “heal” points to the Topical Guide on healing and sickness. The note on v. 5 links it to Psalm 30:9, another prayer that asks whether the dust can praise God.",
+      "cite": "Psalm 6:2, 5, footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1160–1235",
+      "text": "Kimhi thinks David wrote this in sickness, while any sick and crushed person may pray it, and he reports Ibn Ezra’s view that it speaks for Israel in exile. He calls the Talmud’s link of *Sheminith* to circumcision on the eighth day far-fetched. On v. 5 he says the body goes down to Sheol as a dumb stone while the spirit ascends and praises God forever, so the psalmist asks to live in order to do God’s will on earth. The bed that swims with tears he calls hyperbole.",
+      "cite": "Radak on Psalm 6:1, 6–7 (Heb.; Finch, 1919)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi and the Talmud on “the eighth”",
+      "date": "c. AD 500; 11th century",
+      "text": "Rashi explains *Sheminith* as a harp of eight strings, citing 1 Chronicles 15:21. The Talmud builds on the same heading, which Psalm 12 shares: the temple harp had seven strings, the harp of the Messiah’s days will have eight, and that of the world to come ten (Psalm 92:3). The title of a psalm of sickness thus carried, for the rabbis, a note of the age to come.",
+      "cite": "Rashi on Psalm 6:1; b. Arakhin 13b"
+    },
+    {
+      "group": "jewish",
+      "source": "Ashkenazi prayer book (Tachanun)",
+      "date": "medieval onward",
+      "text": "In the Ashkenazi rite this psalm is the core of Tachanun, the weekday supplication said with the head lowered on the arm. Its text already appears among the options in the earliest manuscript of Machzor Vitry, a prayer book from 11th–12th-century France. Sephardi communities say Psalm 25 in its place.",
+      "cite": "Machzor Vitry; Ashkenazi weekday liturgy"
+    },
+    {
+      "group": "early-christian",
+      "source": "Matthew 7 and Luke 13",
+      "date": "1st century AD",
+      "text": "Jesus’ sentence on those who claimed to know him but did not do his will takes up v. 8: “depart from me, ye that work iniquity” (Matthew 7:23). Luke’s version keeps the psalm’s “all ye workers of iniquity” (Luke 13:27). In the psalm the words dismiss the sufferer’s enemies; in the Gospels the judge speaks them at the last day.",
+      "cite": "Matthew 7:23; Luke 13:27"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392",
+      "text": "Augustine reads “for the eighth” in the title as the day of judgment, which comes after the seven days of passing time. On v. 5 he says there is no remembering God in death because turning to him is no longer possible then, and he illustrates “who shall give thee thanks?” with the rich man of Luke 16. The rabbis heard the eighth as the Messiah’s age; Augustine heard it as the last day.",
+      "cite": "Expositions on the Psalms 6.1–2, 6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cassiodorus, Explanation of the Psalms",
+      "date": "c. AD 540s",
+      "text": "Cassiodorus, a Roman statesman turned monk, names this the first of seven psalms of penitence (6, 32, 38, 51, 102, 130, 143 in Hebrew numbering) and lists the others in his comment on it. He links the number seven to the ways the ancients said sins are forgiven, among them baptism, martyrdom, almsgiving and penance. The grouping became a fixed part of later Christian devotion and of the Lenten prayers of the medieval church.",
+      "cite": "Expositio Psalmorum 6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "If you feel yourself beneath the cloud of God’s displeasure, Athanasius advises, say Psalms 6 and 38, the two psalms that open with the same plea. He also lists Psalm 6 among the psalms that are prayers to God in whole or part. Cassiodorus later counted the same two psalms among the seven penitential psalms.",
+      "cite": "Letter to Marcellinus 16–17"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Kraus, Psalms 1–59 (1988); Craigie, Psalms 1–50 (1983)",
+      "Mesopotamian āšipu (summary at en.wikipedia.org/wiki/Ashipu); Egyptian Book of the Dead (summary at en.wikipedia.org)",
+      "Church footnotes and chapter heading, Psalm 6 (churchofjesuschrist.org)",
+      "Radak on Psalms (Finch 1919); Rashi on Psalms (Rosenberg); b. Arakhin 13b (Sefaria)",
+      "Tachanun and Machzor Vitry (Jewish Link; Encyclopaedia Judaica summaries)",
+      "Augustine, Expositions on the Psalms 6 (NPNF 1.8); Cassiodorus, Expositio Psalmorum (secondary summaries); Athanasius, Letter to Marcellinus (paraphrased)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the superscription is Heb. 6:1, so Heb. = KJV + 1 (Heb. 6:2–11 = KJV 6:1–10).",
+      "VERIFIED (WLC, heb.py --book Ps): bahal (926) 3x, Heb. 6:3, 6:4, 6:11 (= KJV 6:2, 6:3, 6:10); shuv (7725) Heb. 6:5, 6:11 (= KJV 6:4, 6:10); shama (8085) Heb. 6:9, 6:10 (= KJV 6:8, 6:9); YHWH (3068) 8x, Heb. 6:2, 3 (2), 4, 5, 9, 10 (2) (= KJV 6:1, 2 (2), 3, 4, 8, 9 (2)); no Elohim; sheminit (8067) in 6:1.",
+      "VERIFIED (KJV/LDS text, showv.py): Psalm 6:1–10; 7:1 (title from Church site); 12:1; 30:9; 38:1, 3; 88:10–12; Isaiah 38:18; 2 Chronicles 16:12; 1 Chronicles 15:21; Matthew 7:23; Luke 13:27; 2 Nephi 33:3.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘David cries unto the Lord for mercy—He asks to be healed and saved’; 2a HEB ‘wretched, in misery’; 2b TG Heal; Sickness; Ps. 30:9; 2 Ne. 33:3; TG Sin. Mapping of Ps 30:9 to v. 5 and 2 Ne 33:3 to v. 6 inferred from order and content. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Radak (Finch) Ps 6 (sickness; Ibn Ezra: Exile; Sheminith eight-stringed / circumcision ‘far-fetched’; body ‘a dumb stone’ to Sheol, spirit ascends; bed swimming = hyperbole); Rashi 6:1 (harp of eight strings, 1 Chr 15:21); b. Arakhin 13b (R. Yehuda: 7, 8, 10 strings; cites Ps 12:1, 16:11, 92:4 Heb.); Augustine Enarr. 6.1–2 (eighth = day of judgment), 6.6 (rich man of Luke 16); Athanasius ¶16 (prayers: 6, 16, 54, 102), ¶17 (‘beneath the cloud of His displeasure… 6 and 38’). Brenton LXX 6:1 ‘for the eighth’; 6:9 ‘Depart from me, all ye that work iniquity.’",
+      "VERIFIED (secondary): Cassiodorus names the seven penitential psalms in his comment on Ps 6 and links seven to ways of forgiveness (newliturgicalmovement.org; Commonweal); Tachanun: Ps 6 in Ashkenazi rite, Ps 25 in Sephardi; Ps 6 among Tachanun texts in the earliest Machzor Vitry manuscript (Jewish Link). Āšipu identified the divine sender of illness from symptoms (Wikipedia summary); Book of the Dead spells enable the dead to join Ra’s barque.",
+      "REVIEWER NOTE: Machzor Vitry’s date given broadly (11th–12th century). The asû/āšipu pairing is standard Assyriology; only the āšipu side was checked online, so the physician is described generically.",
+      "CLASH CHECK (Dec 2026): Ludlul bel nemeqi (many Job chapters), the Babylonian ‘Prayer to Every God’ (leviticus-004, job-033), the Descent of Ishtar’s netherworld (job-010, -014, -017) and Book of the Dead 125 (job-031, deuteronomy-026) are avoided; the āšipu as diagnostician appears in job-036 for Elihu’s point about the expert’s rites, a different point from the absence of any go-between here. b. Arakhin 13b is not cited elsewhere in content/."
+    ]
+  }
+}
