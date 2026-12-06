@@ -1,0 +1,177 @@
+{
+  "book": "Psalms",
+  "chapter": 108,
+  "status": "draft",
+  "overview": "Psalm 108 is made from two earlier psalms of David. Verses 1–5 repeat the song of praise that ends Psalm 57 (57:7–11), and verses 6–13 repeat the oracle and prayer that end Psalm 60 (60:5–12). The singer’s heart is fixed; he will wake early and praise God among the nations, for God’s mercy is great above the heavens. God has spoken: Shechem, Succoth, Gilead, Manasseh, Ephraim and Judah are his, and Moab, Edom and Philistia will serve. The psalm ends by asking who will lead the army into Edom and trusting God to give the victory.\n\nThe joining leaves things out. The danger of Psalm 57, lions and enemies digging a pit, is gone. So is the opening lament of Psalm 60, an earthquake and a defeat. What remains is a confident heart, the promise of the land and the prayer for help, now under a new title.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The title reads “A Song or Psalm of David,” as both source psalms do in their own titles."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The joining of the two psalms comes later than either source and may belong to the gathering of Book Five after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title is Hebrew v. 1, so Hebrew verse numbers run one higher than the KJV."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers for whom Edom (v. 10) was still a live question, long after David’s wars."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 57:7–11 (= vv. 1–5); Psalm 60:5–12 (= vv. 6–13); 2 Samuel 8:2, 13–14 (Moab and Edom subdued)."
+    }
+  ],
+  "hermeneutics": "Psalm 108 keeps the question of Psalm 60, “who will lead me into Edom?” (v. 10), and later history gave it an answer the first singers could not have pictured. After the Babylonian conquest Edomites settled the southern hill country of Judah, and the region came to be called Idumea. In the 160s BC Judas Maccabeus took Hebron from them, and the historian Josephus says he pulled down its fortifications, burned its towers and burned Marissa. A generation later John Hyrcanus, high priest and ruler in Jerusalem, took Dora and Marissa and subdued all the Idumeans. Josephus says Hyrcanus let them stay in the land only if they were circumcised and kept the laws of the Jews, and from then on they were “no other than Jews.” The strong city had been entered and Edom brought under Judah’s law.\n\nThe outcome soon turned around. Antipater, a friend of Hyrcanus’s family, was an Idumean, and his son Herod became king of Judea under Rome. When the Romans proposed to give him the kingdom, his rival Antigonus protested that Herod was a private man and an Idumean, “a half Jew.” A psalm that spoke of tossing a sandal over Edom was now sung in a temple that Herod rebuilt. Later Jewish readers kept asking how vv. 9–10 could still be fulfilled. For Radak, writing when Moab, Edom and Philistia no longer existed as separate nations, the answer pointed to the messianic age.",
+  "breakdown": [
+    {
+      "range": "108:1-2",
+      "label": "A fixed heart: I will awake early"
+    },
+    {
+      "range": "108:3-5",
+      "label": "Praise among the nations; mercy above the heavens"
+    },
+    {
+      "range": "108:6",
+      "label": "That thy beloved may be delivered"
+    },
+    {
+      "range": "108:7-9",
+      "label": "God has spoken: the land and the nations claimed"
+    },
+    {
+      "range": "108:10-13",
+      "label": "Who will lead me into Edom? Help from God"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Two borrowed panels, joined at v. 6: praise from Psalm 57, then oracle and prayer from Psalm 60. Neither source’s lament is kept.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "108:1-5",
+        "text": "Praise (= Psalm 57:7–11)"
+      },
+      {
+        "label": "2",
+        "ref": "108:6-13",
+        "text": "Oracle and prayer (= Psalm 60:5–12)"
+      }
+    ],
+    "notes": [
+      "**What changes from Psalm 57:** “my heart is fixed” is said once, not twice, and in v. 3 the name LORD (*YHWH*) stands where 57:9 has “Lord” (*Adonai*). In v. 4 God’s mercy is great “above” the heavens, not “unto” them.",
+      "**Divine name:** apart from v. 3, God is *Elohim* throughout, six times (vv. 1, 5, 7, 11 twice, 13).",
+      "**What changes from Psalm 60:** the ending is copied almost word for word, except that v. 9 reads “over Philistia will I triumph” (see Psalm 60)."
+    ]
+  },
+  "unit": {
+    "current": "return",
+    "notes": [
+      "Psalms 108–110 are three psalms titled “of David” near the start of Book Five. Psalm 108 recalls his earlier songs for a people back in the land, where God’s claim to Shechem, Gilead and Judah could be sung again.",
+      "**Back:** Psalm 107 thanked God for gathering the redeemed; Psalm 108 claims the land they were gathered to. **Forward:** Psalm 109 turns from enemy nations to personal accusers."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes and heading",
+      "date": "1979 edition",
+      "text": "The chapter heading sums up the psalm in two phrases: David praises and exalts God, and Judah is the Lord’s lawgiver, taking up v. 8 and the promise to Judah in Genesis 49:10. The footnotes explain the “beloved” of v. 6 as the beloved people. They also give another reading for God speaking “in his holiness” (v. 7): he speaks in his sanctuary.",
+      "cite": "Psalm 108 heading; 108:6 footnote a; 108:7 footnote a; Genesis 49:10"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "3rd–2nd century BC",
+      "text": "The Greek translators brought the joined psalm back into line with Psalm 57. They have the heart “ready” twice in v. 1, as in Psalm 57, where the Hebrew of Psalm 108 says it once. In v. 7 God speaks “in his sanctuary,” and in v. 9 the Philistines are simply made subject.",
+      "cite": "Psalm 107:2, 7, 10 LXX (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Pesachim",
+      "date": "compiled c. AD 500",
+      "text": "Rava set the two verses side by side. Psalm 57 says God’s mercy is great unto the heavens, and Psalm 108 says above them. He explained that the higher reward belongs to one who keeps a commandment for its own sake, and the lower to one who keeps it for other motives, so that even impure motives earn something. The Talmud adds Rav’s rule that a person should keep the commandments anyway, since doing them for other reasons leads in time to doing them for their own sake, and Rashi gives this reading on v. 4.",
+      "cite": "b. Pesachim 50b; Rashi on Psalm 108:5 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "compiled over centuries; final form medieval",
+      "text": "The midrash reads “my heart is fixed” as a heart prepared for prayer. It gathers examples of directed hearts: Ezra, who prepared his heart to seek the law (Ezra 7:10), and Hezekiah, whose prayer for the people was heard. Rabbi Samuel bar Nahman says that one who directs the heart in prayer may know it is heard, citing Psalm 10:17.",
+      "cite": "Midrash Tehillim 108:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "compiled over centuries; final form medieval",
+      "text": "A second reading plays on the same Hebrew root. David says he will make his prayer ready like incense before God (Psalm 141:2). God answers that since David has made his prayer ready, God will make David’s throne ready, the promise of 2 Samuel 7:16 that his throne will be established forever. The prepared heart receives an established house.",
+      "cite": "Midrash Tehillim 108:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi admits that he does not know why the psalm was repeated. He suggests that the earlier psalms spoke of David’s own wars, while this one looks to the future, the ingathering of the exiles and the days of the Messiah, in the voice of the exiles and of David’s heir. That is why the battle details of Psalm 60’s title are missing.",
+      "cite": "Radak on Psalm 108:1 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Read in that voice, “my heart is fixed” means that although the singer has been in exile many years, he has not given up hope of redemption. On Moab, Edom and Philistia, Kimhi notes that in messianic times these nations would not be found in their places. All the nations had been exiled and mixed together, and only Israel remained a distinct people, so the verse means the lands where they once lived.",
+      "cite": "Radak on Psalm 108:1–2 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Ibn Ezra",
+      "date": "12th century",
+      "text": "Ibn Ezra explains “above the heavens” in v. 4 simply as “more than,” and the clouds as the highest thing the eye can see. He reads the praise of v. 3 as two times of day: singing to God in private at dawn and openly in the daytime. For the rest of the psalm he sends the reader back to his comment on Psalm 60.",
+      "cite": "Ibn Ezra on Psalm 108:4–6 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "On v. 7 Rashi takes the oracle as God’s promise that David would reign. He reads “I will divide Shechem” as dividing the land of the enemies among Israel, and he connects the Hebrew *shekhem* with the “portion” Jacob gave Joseph above his brothers (Genesis 48:22).",
+      "cite": "Rashi on Psalm 108:8 (Hebrew numbering)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine thought Psalm 108 needed almost no new exposition, since he had already explained both halves under Psalms 57 and 60. He compares other doubled texts in the Psalter: Psalms 14 and 53, which agree from beginning to end with a few changes in the middle, and the closing lines of Psalms 115 and 135 on the idols of the heathen. Whatever small differences remain between Psalm 108 and its two sources, he says, are easy to understand.",
+      "cite": "Exposition on Psalm 108 (LXX 107), 1 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine finds a lesson in the joining itself. The two source psalms have different historical titles, and the new psalm takes neither. That shows him that titles which seem to point to history are best read as prophecy, with both halves meeting in one subject, Christ. He cites Hebrews 1:1 and Paul’s words that all God’s promises are yea in Christ (2 Corinthians 1:20).",
+      "cite": "Exposition on Psalm 108 (LXX 107), 2 (NPNF)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org, Psalm 108 heading and footnotes (study content API)",
+      "Josephus, Antiquities 12.8.6; 13.9.1; 14.1.3; 14.15.2, trans. W. Whiston (Project Gutenberg 2848)",
+      "b. Pesachim 50b (William Davidson ed.); Midrash Tehillim 108 (Hebrew); Rashi on Psalms 108 (Judaica Press); Radak and Ibn Ezra on Psalms 108 (Hebrew) (sefaria.org)",
+      "Augustine, Exposition on Psalm 108 (newadvent.org/fathers/1801108.htm, NPNF); Brenton Septuagint Psalm 107 (ebible.org)"
+    ],
+    "checks": [
+      "NUMBERING: the title is Hebrew v. 1, so Hebrew = KJV + 1 (KJV 108:1–13 = Hebrew 108:2–14). Commentary citations marked ‘Hebrew numbering’ use the Hebrew verse; text references use KJV. The Septuagint numbers this psalm 107.",
+      "VERIFIED (WLC, heb.py --book Ps): Elohim (430) 6x, Heb 108:2, 6, 8, 12, 12, 14 (= KJV 1, 5, 7, 11, 11, 13); YHWH (3068) once, Heb 108:4 (KJV 3), where 57:10 Heb has Adonai (136); nakhon libbi once in Heb 108:2, twice in 57:8; Heb 108:5 me‘al shamayim vs 57:11 ‘ad shamayim; Heb 108:10 ‘alei Feleshet etro‘a.",
+      "VERIFIED (KJV/LDS text): Psalm 108:1–13; 57:7–11; 60:5–12; 10:17; 141:2; Genesis 48:22; 49:10; 2 Samuel 7:16; 8:2, 13–14; Ezra 7:10; 2 Chronicles 30:18–20; Hebrews 1:1; 2 Corinthians 1:20.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘David praises and exalts God—Judah is the Lord’s lawgiver’; 108:1a Ps. 57:7 (7–11), 2 Ne. 22:5, Alma 26:8, D&C 136:28 (used in psalms-057, not repeated); 108:6a IE beloved people; 108:6b Ps. 60:5 (5–12); 108:7a OR in His sanctuary.",
+      "VERIFIED (Josephus, Whiston): Ant. 12.8.6 Judas took Hebron from the Idumeans, demolished its fortifications, set its towers on fire, burnt Marissa; 13.9.1 Hyrcanus took Dora and Marissa, subdued all the Idumeans, required circumcision and Jewish laws, ‘they were hereafter no other than Jews’; 14.1.3 Antipater ‘an Idumean’, friend of Hyrcanus; 14.15.2 Antigonus: Herod ‘a private man, and an Idumean, i.e. a half Jew’.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX 107:2 (‘my heart is ready, my heart is ready’), 107:7 (‘in his sanctuary’), 107:10 (‘the Philistines are made subject to me’); b. Pesachim 50b (Rava; above vs unto the heavens; lishmah; Rav Yehuda in Rav’s name); Rashi 108:5, 108:8 (Gen 48:22) (Hebrew numbering); Midrash Tehillim 108 §1 (Ezra 7:10; Hezekiah, 2 Chr 30; R. Shmuel bar Nahman, Ps 10:17), §2 (Ps 141:2; 2 Sam 7:16); Radak 108:1 (‘we do not know why’; future; exiles; nations mixed, only Israel distinct), 108:2 (exile, not despaired); Ibn Ezra 108:4–6; Augustine Ps 108 §1 (Pss 14/53, 115/135), §2 (titles prophetic; Heb 1:1; 2 Cor 1:20).",
+      "CLASH CHECK (Dec 2026): per coordinator, KTU 1.23 Shahar, Berakhot 3b–4a (the lyre; also Rashi on 108:3, which cites it) and Augustine on psaltery and harp are left to psalms-057 and not used. psalms-060 uses Narmer, EA 195, Edom’s revolts and 586 BC, the LXX of Psalm 60, Genesis Rabbah 74:15, Rashi’s Aram, Rome/Edom and Genesis 33 readings, Sanhedrin 104b–105a and Gittin 57a; none is repeated. Rashi 108:8 uses Genesis 48:22, a different point. 1-chronicles-002 and 2-chronicles-020 use Persian-period Idumea and 1 Maccabees 5:65 for other points; here Idumea is only background to Josephus on Hyrcanus and Herod, which appear nowhere else. deuteronomy-017 mentions Agrippa’s Edomite line (Mishnah Sotah 7:8); Antigonus’s ‘half Jew’ is not used there. Pesachim 50b and Midrash Tehillim 108 appear nowhere else."
+    ]
+  }
+}

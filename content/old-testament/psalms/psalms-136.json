@@ -1,0 +1,195 @@
+{
+  "book": "Psalms",
+  "chapter": 136,
+  "status": "draft",
+  "overview": "Every one of the psalm's twenty-six verses ends with the same line, “for his mercy endureth for ever.” The first halves call Israel to give thanks to the LORD, the God of gods and Lord of lords (vv. 1–3), then walk through his works: the heavens, the earth and the great lights (vv. 4–9); the blow on Egypt and the parting of the Red Sea (vv. 10–15); the wilderness and the defeat of Sihon and Og, whose land became Israel's heritage (vv. 16–22). It ends with God remembering his people in their low estate, rescuing them, and feeding all flesh (vv. 23–26). Jewish tradition knows it as the Great Hallel.\n\nNotice what the refrain does to the history. The Hebrew *chesed*, KJV “mercy,” is loyal covenant love, and the psalm attaches it to every event alike, to the making of the moon and to the drowning of Pharaoh's army. Nothing in the story is told without the answer.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription; no author is named."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Chronicles puts the refrain on singers' lips at the ark's arrival and the temple dedication (1 Chronicles 16:41; 2 Chronicles 7:3), and Ezra at the second temple's founding (Ezra 3:11). Many scholars date the psalm after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; Hebrew and KJV numbers agree. The refrain is four words in Hebrew, *ki le'olam chasdo*, “for to eternity is his loyal love.”"
+    },
+    {
+      "label": "First audience",
+      "text": "A temple congregation, with a leader singing the first half of each verse and the people answering with the refrain."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 135:8–12 (the same history); Genesis 1:14–18 (lights to rule day and night); Exodus 12–14 (firstborn and sea); Numbers 21:21–35 (Sihon and Og)."
+    }
+  ],
+  "hermeneutics": "The refrain belonged to the temple's thank offerings. Jeremiah heard it as the sound of a restored Jerusalem: the voice of those who say, “for the LORD is good; for his mercy endureth for ever,” and of those who bring “the sacrifice of praise into the house of the LORD” (Jeremiah 33:11). In Hebrew that sacrifice is the *todah*, the thank offering brought by someone rescued from danger, who ate it with family and guests and told the story of the rescue at the meal. Psalm 136 makes the whole congregation the rescued party. Twenty-six times the people answer, and each answer marks one more deliverance, from the lights in the sky to the food on the table (v. 25). A hearer who knew the thank-offering feast would hear the psalm as a nation telling its rescue over a shared meal.\n\nEgyptian hymns praised their great god as the one who feeds every creature. A hymn to Amun-Re, preserved on a New Kingdom papyrus now in Cairo, calls him maker of the herbage that sustains the cattle and the staff of life for mankind; he makes the fish in the river live, gives air to the creature in the egg, and provides food for the mice in their holes (Budge's 1914 translation). In Egypt that praise belonged to the state god of Pharaoh's capital, Thebes. Psalm 136 gives it to the God who struck Egypt's firstborn and overthrew Pharaoh in the sea (vv. 10, 15), and a few lines later calls him the one “who giveth food to all flesh” (v. 25). The title of provider for every living thing passes from Pharaoh's god to Israel's.",
+  "breakdown": [
+    {
+      "range": "136:1-3",
+      "label": "Give thanks: the LORD, God of gods, Lord of lords"
+    },
+    {
+      "range": "136:4-9",
+      "label": "Creation: heavens, earth, sun, moon and stars"
+    },
+    {
+      "range": "136:10-15",
+      "label": "Egypt: firstborn struck and the Red Sea divided"
+    },
+    {
+      "range": "136:16-22",
+      "label": "Wilderness and the kings; their land Israel's heritage"
+    },
+    {
+      "range": "136:23-25",
+      "label": "Remembered, redeemed, and food for all flesh"
+    },
+    {
+      "range": "136:26",
+      "label": "Give thanks to the God of heaven"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: calls to give thanks (vv. 1–3, 26) frame a list of deeds, each answered by the same refrain.",
+    "frame": {
+      "open": {
+        "ref": "136:1-3",
+        "text": "O give thanks: LORD, God of gods, Lord of lords"
+      },
+      "close": {
+        "ref": "136:26",
+        "text": "O give thanks unto the God of heaven"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "136:4-9",
+        "text": "Creation: heavens, earth, lights"
+      },
+      {
+        "label": "2",
+        "ref": "136:10-15",
+        "text": "Exodus: firstborn and sea"
+      },
+      {
+        "label": "3",
+        "ref": "136:16-22",
+        "text": "Wilderness and conquest"
+      },
+      {
+        "label": "4",
+        "ref": "136:23-25",
+        "text": "Us: remembered, redeemed, fed"
+      }
+    ],
+    "notes": [
+      "**Refrain:** *chesed* (“mercy”) occurs 26 times, once in every verse, always inside the refrain. The refrain is the psalm's steady second voice.",
+      "**Give thanks:** *hodu* occurs four times, in vv. 1, 2, 3 and 26, at the opening and the close only, so it frames the list of deeds.",
+      "**Titles:** the frame names God four ways: the LORD, God of gods, Lord of lords (vv. 1–3), and the God of heaven (v. 26), a title common in Ezra and Nehemiah (Ezra 1:2; Nehemiah 1:4).",
+      "**From Israel to us:** vv. 23–24 switch from the story of “Israel” to “us,” who were remembered and redeemed, bringing the history into the singers' own day."
+    ]
+  },
+  "unit": {
+    "current": "final-david",
+    "notes": [
+      "Psalm 136 follows Psalm 135 and retells its history, this time with a refrain after every line. The two hymns open the outline's section 135–145, which closes with the last Davidic collection (138–145); Psalm 137 turns abruptly from thanks to lament by the rivers of Babylon.",
+      "**Back:** Psalm 118 opens and closes with the same line (118:1, 29), and Chronicles has temple singers use it at the ark's arrival (1 Chronicles 16:34, 41) and at the temple's dedication (2 Chronicles 5:13)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church chapter heading and footnotes",
+      "date": "LDS edition, 1979",
+      "text": "The heading reads simply that we should give thanks to God for all things, for his mercy endures forever. The footnote on “God” in v. 2 points to Deuteronomy 10:17, where the LORD is “God of gods, and Lord of lords.” On Pharaoh's overthrow (v. 15) the note sends the reader to Helaman 8:11, where the Nephite prophet Nephi reminds his hearers that God gave Moses power to smite the waters of the Red Sea so that Israel crossed on dry ground and Egypt's armies drowned.",
+      "cite": "Psalm 136 heading; 136:2a, 15a footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes on v. 25",
+      "date": "LDS edition, 1979",
+      "text": "On “food” in v. 25 the footnotes link the psalm to two Restoration texts. In Moses 2:29 God gives man every seed-bearing herb and fruit tree for food, and in a revelation of 1834 the Lord says “the earth is full, and there is enough and to spare” (D&C 104:17). The psalm's God who feeds all flesh is read alongside the Creator who has already provided enough for everyone.",
+      "cite": "Psalm 136:25a footnote; Moses 2:29; D&C 104:17"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Discussing the fourth cup of the Passover meal, the sages ask why this psalm is called the Great Hallel. Rabbi Yohanan answers that it praises the Holy One who sits in the heights of the world and gives food to every creature, citing v. 25. Feeding the whole world, on this reading, is the greatest of the deeds the psalm lists. Midrash Tehillim on Psalm 136 repeats the discussion.",
+      "cite": "b. Pesachim 118a; Midrash Tehillim 136"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Rabbi Joshua ben Levi asks what the twenty-six refrains stand for. His answer: the twenty-six generations from Adam to Moses, ten to Noah, ten to Abraham and six more to Sinai, who lived before the Torah was given and survived only by God's loyal love, not by any merit. Rashi, on the psalm's last verse, repeats the count. In the same passage Rav Hisda reads “for he is good” (v. 1) as God collecting a person's debt by what each can bear: the rich man's ox, the poor man's sheep, the orphan's egg.",
+      "cite": "b. Pesachim 118a; Rashi on Psalm 136:26"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Rav Sheizvi, citing Rabbi Elazar ben Azarya, says that earning a living is as hard as the splitting of the Red Sea. His proof is the psalm itself: the verse on food for all flesh (v. 25) and the verse on dividing the sea (v. 13) end with the same refrain, so the two acts are set side by side. Rabbi Yohanan adds in the same passage that providing food is harder than redemption, since an angel can redeem but only God can feed.",
+      "cite": "b. Pesachim 118a"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah",
+      "date": "c. AD 200",
+      "text": "The Mishnah records a fast for rain at Lod. When rain fell before midday, Rabbi Tarfon told the people to go and eat and drink and treat the day as a festival. In the afternoon they gathered in the synagogue and recited the Great Hallel, so this psalm became the community's thanksgiving for an answered prayer for rain.",
+      "cite": "m. Taanit 3:9"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "c. 9th–11th century (compiled)",
+      "text": "The midrash asks why v. 4 says God “alone” does great wonders, as if someone else might help. Its answer is that he alone knows the wonders he does. A man lies in bed while a snake waits on the floor; he gets up, the snake slips away, and he never learns what was done for him. Rabbi Eleazar draws the lesson that even the person a miracle is done for does not recognize it.",
+      "cite": "Midrash Tehillim 136"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi notices small words. Verse 10 says God struck Egypt “in” or “with” their firstborn, and he explains, as the midrash also tells, that the firstborn rose against their own fathers for detaining Israel once Moses announced the last plague. In v. 13 the sea is divided “into parts,” and Rashi says into twelve, one path for each tribe. On v. 4 he adds that no angel existed yet when God made heaven, earth, sun and moon, so “alone” is literal.",
+      "cite": "Rashi on Psalm 136:4, 10, 13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "Augustine takes the refrain as the point of the whole psalm. God's mercy is for ever because it brings the saints to a happiness that will have no end, and “give thanks” is to be understood before every verse, written or not. He separates the works God did “alone” (v. 4), the creation of heaven, earth and lights, from later wonders such as the plague on Egypt, which God worked through angels and men.",
+      "cite": "Expositions on the Psalms 136.1, 4–5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "On the God of gods (v. 2), Augustine explains that men are called gods only because the word of God came to them, and that the gods of the Gentiles are idols with demons behind them. On “who giveth food to all flesh” (v. 25), he insists the food is for the whole human race, Gentiles as well as Israelites, and reads it toward Christ's words that his flesh is meat indeed.",
+      "cite": "Expositions on the Psalms 136.2–3, 9"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church of Jesus Christ, Psalm 136 chapter heading and footnotes (churchofjesuschrist.org)",
+      "Helaman 8:11; Moses 2:29; D&C 104:17 (LDS text via showv.py)",
+      "b. Pesachim 118a (William Davidson ed.); m. Taanit 3:9 (William Davidson ed.); Midrash Tehillim 136 (Hebrew); Rashi on Psalms 136 (Judaica Press) (all sefaria.org)",
+      "Augustine, Expositions on the Psalms 136 (NPNF, newadvent.org 1801136)",
+      "Hymn to Amen-Ra (P. Boulaq 17 / Cairo CG 58038): Budge, The Literature of the Ancient Egyptians (1914), via wisdomlib.org; Luiselli, Der Amun-Re Hymnus des P. Boulaq 17 (2004) for the papyrus",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: no superscription; Hebrew and KJV numbers agree. Augustine and Brenton number it 135 (LXX).",
+      "VERIFIED (WLC, heb.py --book Ps): chesed (2617) 26x, one in each verse 136:1–26; olam (5769) 26x, same verses; yadah (3034, hodu) 4x at 136:1, 2, 3, 26.",
+      "VERIFIED (KJV/LDS text): Psalm 136:1–26; 135:8–12; 118:1, 29; Genesis 1:14–18; Deuteronomy 4:34; 10:17; Exodus 12:42; 1 Chronicles 16:34, 41; 2 Chronicles 5:13; 7:3; Ezra 1:2; 3:11; Nehemiah 1:4; Jeremiah 33:11; Helaman 8:11; Moses 2:29; D&C 104:17.",
+      "VERIFIED (Church site, Dec 2026): heading “Give thanks unto God for all things, for His mercy endures forever.” Footnotes: 1a TG Thanksgiving; 2a Deut. 10:17; 5a TG God, Wisdom of; 6a TG Creation; 8a TG Astronomy; 11a Ex. 12:42; 13:18; 12a Deut. 4:34; 15a Hel. 8:11; 19a–20a Ps. 135:11; 22a Ps. 135:12; 25a D&C 104:17; Moses 2:29; 25b TG Flesh and Blood. Marker-to-note mapping inferred from order on the page. No JST change.",
+      "VERIFIED (online texts, Dec 2026): b. Pesachim 118a (why ‘great hallel’: God dispenses food, v. 25; 26 hodu = 26 generations, 10+10+6; Rav Hisda on ox, sheep, egg, chicken; Rav Sheizvi citing R. Elazar b. Azarya, food as hard as splitting the Red Sea, vv. 25 and 13; R. Yohanan, food harder than redemption, Gen 48:15–16); m. Taanit 3:9 (Lod; R. Tarfon; great hallel in the afternoon); Midrash Tehillim 136 (same Pesachim material; ‘alone’: man, bed and snake; R. Eleazar, even the one who has the miracle does not recognize it; firstborn killed their fathers); Rashi 136:4 (no angel created), 136:10, 136:13 (twelve pieces), 136:26 (26 generations); Augustine Exp. Ps 136 §1, 4, 9 (refrain; ‘give thanks’ understood; eternal happiness), §2–3 (men called gods; idols and devils), §4–5 (alone vs through angels and men), §9 (food for all mankind; flesh meat indeed).",
+      "HERMENEUTICS: Budge 1914 wording checked via wisdomlib.org (‘Maker of the herbage that sustaineth the life of cattle’, ‘staff of life for mankind’, ‘maketh to live the fish in the river’, ‘giveth air to the creature that is in the egg’, ‘provideth food for the mice in their holes’); paraphrased. Papyrus dated generally to the New Kingdom (an 18th-dynasty copy is usual); Thebes as Amun's city is standard. Todah eaten with guests (Leviticus 7:12–15) and Jeremiah 33:11 ‘sacrifice of praise’ = todah in Hebrew.",
+      "CLASH CHECK (Dec 2026): 2-chronicles-005, 2-chronicles-007, 2-chronicles-020 and 1-chronicles-016 use the refrain for dedication and Ezra scenes; this file cites those only as places the refrain occurs. leviticus-007 uses Jeremiah 33:11 with Leviticus Rabbah 9:7 (only the thanksgiving offering remains in the age to come); here 33:11 ties the refrain to the todah feast, a different point. Hymn to the Aten (psalms-104) and Nebre's Amun stela (psalms-028) are not used; the Cairo Hymn to Amun-Re is not used elsewhere. psalms-035 uses another line of Pesachim 118a (Nishmat); psalms-134 (this writer) uses its Great Hallel range dispute, not repeated here. Megillah 10b on 136 (2-chronicles-020) avoided."
+    ]
+  }
+}
