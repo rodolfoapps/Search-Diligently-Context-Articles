@@ -121,10 +121,10 @@
     },
     {
       "group": "jewish",
-      "source": "Maimonides, Guide for the Perplexed",
-      "date": "c. 1190",
-      "text": "Maimonides assigns each speaker a theory of providence, and gives Eliphaz the one he calls “the opinion taught in Scripture”: what befalls a person follows strict justice. Job must have sins that deserve his fate, and his upright ways need not be perfect in God's eyes. Maimonides cites vv. 17–18 as the proof, and adds that Eliphaz never gives up this view, holding that we do not know all our faults or how they bring punishment.",
-      "cite": "Guide 3.23 (Friedländer 1903)"
+      "source": "Malbim",
+      "date": "19th century",
+      "text": "Malbim reads Eliphaz as holding the Torah's view that people have free choice and are not ruled by the stars. Job had traced his lifelong dread (3:25) to a foreboding from the stars; Eliphaz answers, in v. 6, that it came from his sins. The night vision, on this reading, teaches that the righteous suffer for some sin, as the rabbinic saying holds that there is no suffering without sin, and since no one born of woman can claim to have served God perfectly, suffering is a cure sent before the soul's measure of sin is full. Malbim adds that Eliphaz held this with less than full confidence, since he ends by asking Job to judge it for himself (5:27).",
+      "cite": "Malbim on Job 4:1, 6, 12–21; b. Shabbat 55a"
     },
     {
       "group": "early-christian",
@@ -154,16 +154,16 @@
       "churchofjesuschrist.org: Job 4 chapter heading and footnotes",
       "Instruction of Amenemope chs. 18 and 25: Lichtheim, Ancient Egyptian Literature II (1976), pp. 157–158, 160–161 (paraphrased, not quoted)",
       "Mud-brick domestic architecture in Iron Age Israel and the Levant: standard archaeological reference",
-      "Brenton, LXX Job 4; Rashi on Job 4 (Sefaria); Maimonides, Guide 3.23 (Friedländer 1903)",
+      "Brenton, LXX Job 4; Rashi on Job 4 (Sefaria); Malbim on Job 4 (Sefaria English)",
       "1 Clement 39 (ANF 1); Jerome, Against Jovinianus 2.4 (NPNF2 6); Gregory, Moralia 5.38.68 (Oxford 1844, lectionarycentral.com)"
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): 'avad 6 = 4 in ch. 4 (4:7, 9, 11, 20) and at 3:3; lion words 4:10 aryeh 738, shachal 7826, kefirim 3715; 4:11 layish 3918, lavi 3833 (five lemmas); 4:16 temunah 8544, demamah 1827; Num 12:8 temunah 8544; shemets 8102 = 2 in Job (4:12; 26:14); 4:6 kislah 3690, tom 8537; 4:19 chomer 2563. Hebrew and KJV numbering agree.",
       "VERIFIED (KJV/LDS, showv.py): Job 4:1–21; 1:1; 2:11; 3:3; 5:1, 27; 6:14; 9:2; 15:1; 19:21–22; 22:1; 24:16; 26:14; 42:7; Genesis 36:10–11; Jeremiah 49:7; Obadiah 1:8; Ezekiel 12:5; Numbers 12:8; Isaiah 35:3; Hebrews 12:12; 1 Corinthians 10:13; 1 Nephi 22:19; Alma 14:11; D&C 81:5.",
       "VERIFIED (Church footnotes, Dec 2026): 4:1a Job 2:11, D&C 121:10 (carried in ch. 2, not repeated); 4:6b Job 1:1; 4:7a 1 Cor 10:13, 1 Ne 22:19, Alma 14:11; 4:16a Hel 5:30, D&C 85:6 (not used: 1-kings-019 uses them); 4:16b 1 Kgs 19:12. D&C 81:5 is not a footnote; labelled thematic.",
-      "VERIFIED (online texts, Dec 2026): LXX 4:6 (‘fear founded in folly’), 4:12 (‘if there had been any truth in thy words’), 4:19 (‘we also are formed of the same clay’); Rashi 4:1 (Esau's son, Isaac's bosom, Shechinah), 4:6 (foolishness), 4:9 (Flood), 4:10 (old/middle/cub = kings, princes, slaves), 4:11 (Dispersion); Guide 3.23 (Eliphaz: strict justice; quotes 4:17–18; ‘Eliphaz holds the opinion taught in Scripture’; never abandoned); 1 Clement 39 (‘it is written’; quotes 4:16–5:5; angels ‘with perversity’; ‘of which also we ourselves were made’); Jerome, Adv. Jov. 2.4 (‘the blessed Job relates…’); Moralia 5.38.68.",
+      "VERIFIED (online texts, Dec 2026): LXX 4:6 (‘fear founded in folly’), 4:12 (‘if there had been any truth in thy words’), 4:19 (‘we also are formed of the same clay’); Rashi 4:1 (Esau's son, Isaac's bosom, Shechinah), 4:6 (foolishness), 4:9 (Flood), 4:10 (old/middle/cub = kings, princes, slaves), 4:11 (Dispersion); Malbim on Job 4 (Eliphaz holds the Torah view of free choice against astrology; Job's foreboding of 3:25 from sin, not the stars; vision: no suffering without sin, Shabbat 55a; suffering as cure; Eliphaz's partial confidence, 5:27); 1 Clement 39 (‘it is written’; quotes 4:16–5:5; angels ‘with perversity’; ‘of which also we ourselves were made’); Jerome, Adv. Jov. 2.4 (‘the blessed Job relates…’); Moralia 5.38.68.",
       "VERIFIED (secondary): Amenemope ch. 18 (do not say you have done no wrong; god ever in his perfection, man ever in his failure; no perfection before the god) and ch. 25 (do not tease a man in the hand of the god; man is clay and straw, the god his builder, tears down and builds up daily), Lichtheim 1976. Ramesside date of composition is the usual view; the full copy (BM 10474) is later.",
-      "CLASH CHECK (grep content/, Dec 2026): job-009 uses A Man and His God (sinless child) and job-007/033 the Ludlul dream messenger, so neither is used here. genesis-020 uses Genesis Rabbah 52:5 (gentile prophets at night), so Rashi's matching comment on 4:12 is left out. 1-kings-019 uses Moralia 5.36.66 and the Targum's ‘praise in silence’ on 4:16; this chapter uses Moralia 5.38.68. job-032 uses BB 15b's seven gentile prophets; job-016 the Testament of Job's Eliphaz lament. job-008/010/011 use Guide 3.23 for Bildad, Job and Zophar; this entry is Eliphaz's view. Amenemope chs. 6 and 16 are used in deuteronomy-019/025/027; chs. 18 and 25 are not used elsewhere. genesis-011 uses mud brick for Babel's building methods, a different point. Kuntillet Ajrud ‘YHWH of Teman’ (genesis-036, deuteronomy-033) is not used. 1 Clement 39 and Against Jovinianus 2.4 not used elsewhere."
+      "CLASH CHECK (grep content/, Dec 2026): job-009 uses A Man and His God (sinless child) and job-007/033 the Ludlul dream messenger, so neither is used here. genesis-020 uses Genesis Rabbah 52:5 (gentile prophets at night), so Rashi's matching comment on 4:12 is left out. 1-kings-019 uses Moralia 5.36.66 and the Targum's ‘praise in silence’ on 4:16; this chapter uses Moralia 5.38.68. job-032 uses BB 15b's seven gentile prophets; job-016 the Testament of Job's Eliphaz lament. job-022 uses Guide 3.23 for Eliphaz's view, so Maimonides is not used here (job-008/010/011 use it for Bildad, Job and Zophar); Malbim is not used elsewhere in Job. Amenemope chs. 6 and 16 are used in deuteronomy-019/025/027; chs. 18 and 25 are not used elsewhere. genesis-011 uses mud brick for Babel's building methods, a different point. Kuntillet Ajrud ‘YHWH of Teman’ (genesis-036, deuteronomy-033) is not used. 1 Clement 39 and Against Jovinianus 2.4 not used elsewhere."
     ]
   }
 }
