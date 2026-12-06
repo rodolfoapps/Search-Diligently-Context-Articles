@@ -1,0 +1,233 @@
+{
+  "book": "Psalms",
+  "chapter": 78,
+  "status": "draft",
+  "overview": "A teacher calls the people to hear a parable, “dark sayings of old” passed down from their fathers, so that each new generation will set its hope in God and not be stubborn like the one before. Then he tells the story. God split the sea and brought water from rock, yet Israel tested him in the desert, demanding bread and meat. He rained manna and quail, and his anger struck while the meat was still in their mouths. They repented for a moment with lying tongues, and he forgave them again. The story goes back to the plagues in Egypt and the march into the land, then to idols on the high places, until God forsook Shiloh, let the ark be taken, and chose Judah, Mount Zion and David the shepherd.\n\nThe history is told twice, and both times it ends in mercy. The sin behind every episode is forgetting: Israel “forgat his works” (v. 11).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “Maschil of Asaph” (for *maschil* see Psalm 32). Matthew 13:35 quotes v. 2 as spoken by “the prophet,” and 2 Chronicles 29:30 calls Asaph “the seer.”"
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The psalm ends with David and never mentions the fall of Samaria in 722 BC, so some date it before then. Others place it later, as a lesson for northern refugees and their children in Judah."
+    },
+    {
+      "label": "Date of events",
+      "text": "From the exodus and the wilderness to David's reign (about 1000 BC), with the loss of the ark at Shiloh (1 Samuel 4) as the turning point."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The superscription stands inside v. 1, so Hebrew and KJV verse numbers agree. At 72 verses it is the second-longest psalm, after Psalm 119."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Exodus 7–17 (plagues, sea, manna, water from the rock); Numbers 11 and 20; 1 Samuel 4 (Shiloh and the ark); 2 Samuel 7:8 (David taken from the sheep). Psalms 105–106 and Nehemiah 9 retell the same history."
+    }
+  ],
+  "hermeneutics": "The psalm ends with a rejection and a choice. God refused the tabernacle of Joseph and did not choose Ephraim, but chose Judah, Mount Zion and David (vv. 67–70). Archaeology has offered a possible audience for that ending. In 1974 Magen Broshi argued that Jerusalem grew three to four times in area in the late 8th and 7th centuries BC, spreading onto the western hill. He explained the growth by refugees, first from the northern kingdom after Assyria destroyed Samaria in 722 BC and then from Judah's countryside after Sennacherib's invasion of 701. If he is right, many in Jerusalem came from Ephraim's stock, and a psalm explaining why God had passed from Shiloh to Zion told their own family history. The thesis is debated. Nadav Na'aman (2007) and others have questioned its numbers and dates, and some recent excavations place part of the growth earlier.\n\nThe men of Ephraim were “armed, and carrying bows” yet turned back in battle (v. 9), and later generations “were turned aside like a deceitful bow” (v. 57; compare Hosea 7:16). The finest bows of the age were composite: wood, horn and sinew bonded with animal glue. Unstrung, their limbs curved backward so far that they could cross, and the glue lost strength in damp weather. Several lay in the tomb of Tutankhamun, who died in 1324 BC. Such a bow was powerful and temperamental. One that had warped or come unglued would not shoot true, and an archer who trusted it could be failed at the moment he drew. That is the psalm's charge against Israel: the people God had shaped as his weapon would not hold their set.",
+  "breakdown": [
+    {
+      "range": "78:1-8",
+      "label": "Hear the parable: tell the next generation"
+    },
+    {
+      "range": "78:9-16",
+      "label": "Ephraim forgot the wonders at sea and rock"
+    },
+    {
+      "range": "78:17-31",
+      "label": "Testing God in the desert: manna and quail"
+    },
+    {
+      "range": "78:32-39",
+      "label": "Brief repentance; God remembers they are flesh"
+    },
+    {
+      "range": "78:40-55",
+      "label": "They forgot the plagues, the sea and the land"
+    },
+    {
+      "range": "78:56-64",
+      "label": "Idols in the land: Shiloh forsaken, the ark taken"
+    },
+    {
+      "range": "78:65-72",
+      "label": "The Lord awakes: Judah, Zion and David chosen"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two parallel recitals after a teaching prologue, a layout argued by Richard Clifford (1981). Each runs from God's wonders through rebellion and judgment to mercy.",
+    "frame": {
+      "open": {
+        "ref": "78:1-11",
+        "text": "Prologue: teach the children; Ephraim forgot"
+      },
+      "close": {
+        "ref": "78:70-72",
+        "text": "David the shepherd feeds Jacob"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "78:12-16",
+          "text": "Wonders: the sea split, water from the rock"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "78:40-55",
+          "text": "Wonders forgotten: plagues, sea, the land given"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "78:17-20",
+          "text": "Rebellion: “Can God furnish a table?”"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "78:56-58",
+          "text": "Rebellion: high places and graven images"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "78:21-33",
+          "text": "Judgment: fire, and death amid the quail"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "78:59-64",
+          "text": "Judgment: Shiloh forsaken, priests slain"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "78:34-39",
+          "text": "Mercy: he remembered they were but flesh"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "78:65-69",
+          "text": "Mercy: the Lord awakes and chooses Zion"
+        }
+      }
+    ],
+    "notes": [
+      "**Forget and remember:** Israel forgets God's works (vv. 7, 11) and does not remember his hand (v. 42). God, by contrast, remembers that they are flesh (v. 39), and the people remember him only under punishment (v. 35).",
+      "**Tested and provoked:** the verb for tempting God comes three times (vv. 18, 41, 56) and the verb for rebelling or provoking four times (vv. 8, 17, 40, 56). Verse 56 uses both, opening the second panel's rebellion with the vocabulary of the first.",
+      "**Shepherd at both ends of the second panel:** God led his people “like a flock” (v. 52), and the psalm closes with David taken from the sheepfolds to feed them (vv. 70–72)."
+    ]
+  },
+  "unit": {
+    "current": "asaph",
+    "notes": [
+      "Psalm 78 is the long teaching psalm at the center of the Asaph collection (73–83). It takes up the last line of Psalm 77, the flock led through the sea, and turns one man's remembering into a lesson for every generation.",
+      "**Forward:** it ends with Zion chosen and David its shepherd, and Psalm 79 immediately mourns that chosen city in ruins. Psalm 80 then prays to the “Shepherd of Israel” for Joseph and Ephraim, the tribes this psalm says God passed over."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The call to “incline your ears” (v. 1) is footnoted to scriptures about those who will not hear. Jacob pronounces woe on “the deaf that will not hear” (2 Nephi 9:31). In Mosiah 26:28 the Lord tells Alma not to receive into the church one who will not hear his voice, and D&C 1:14 says those who will not hear the Lord, his servants or the prophets shall be cut off. Moses 6:27 adds Enoch's charge to a people whose ears are dull of hearing.",
+      "cite": "Psalm 78:1, footnote; 2 Nephi 9:31; Mosiah 26:28; D&C 1:14; Moses 6:27"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "When Israel sought God only after he slew them (v. 34), the footnote turns to Mormon's comment in Helaman 12:3. Except the Lord chastens his people with many afflictions, he writes, “they will not remember him.” The next verse, calling God their rock, is linked to Moses 7:53, where the Messiah names himself “the Rock of Heaven.”",
+      "cite": "Psalm 78:34–35, footnotes; Helaman 12:3; Moses 7:53"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma",
+      "date": "c. AD 500",
+      "text": "Rabbi Akiva reads the “angels' food” of v. 25, literally “bread of the mighty,” as the bread the ministering angels eat. Rabbi Yishmael sends word that Akiva has erred, since angels do not eat. He reads the word instead as bread absorbed into all the body's 248 limbs, leaving no waste.",
+      "cite": "b. Yoma 75b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Chagigah",
+      "date": "c. AD 500",
+      "text": "Reish Lakish names seven heavens, each with its own work. The third, called by the word translated “clouds” in v. 23, is where mills stand and grind manna for the righteous. He takes vv. 23–24 as the proof: God commanded that heaven, opened its doors and rained manna. The psalm's poetry becomes a map of the sky.",
+      "cite": "b. Chagigah 12b"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Makkot",
+      "date": "c. AD 200",
+      "text": "When a court flogged an offender, the reader recited Deuteronomy 28:58–59 and 29:9 and ended with v. 38: “But he, being full of compassion, forgave their iniquity.” If the lashes were not done, he went back to the beginning. The punishment was carried out to the sound of a verse about God holding back his anger.",
+      "cite": "m. Makkot 3:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Taanit",
+      "date": "c. AD 500",
+      "text": "Rabbi Ami taught that prayer is heard only from one who puts his soul in his hands. The Talmud objects with Shmuel's public teaching on vv. 36–38. Israel flattered God with their mouths and lied with their tongues, yet he was full of compassion and forgave, so even prayer without a whole heart is accepted.",
+      "cite": "b. Taanit 8a"
+    },
+    {
+      "group": "jewish",
+      "source": "Passover Haggadah",
+      "date": "liturgy, c. AD 200 and after",
+      "text": "The Haggadah reads v. 49 as a count. Rabbi Eliezer finds four terms in “the fierceness of his anger, wrath, and indignation, and trouble, by sending evil angels,” so each plague was fourfold: forty in Egypt and two hundred at the sea. Rabbi Akiva counts the first phrase too and reaches fifty and two hundred fifty.",
+      "cite": "Passover Haggadah, Magid (the Ten Plagues)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi explains the “deceitful bow” of v. 57 as one that does not shoot the arrow where the archer wants it. The rejected tent of Joseph (v. 67) is Shiloh, which lay in Joseph's territory. The sanctuary built “like high palaces” (v. 69) was made, like heaven and earth, with both of God's hands.",
+      "cite": "Rashi on Psalms 78:57, 67, 69"
+    },
+    {
+      "group": "early-christian",
+      "source": "Matthew",
+      "date": "1st century AD",
+      "text": "Matthew explains why Jesus taught in parables by quoting v. 2: “I will open my mouth in parables; I will utter things which have been kept secret from the foundation of the world.” He calls the speaker “the prophet.” A psalm that retells Israel's history as a riddle for the next generation becomes a prophecy of Jesus' own method.",
+      "cite": "Matthew 13:34–35"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 410s",
+      "text": "Augustine notes that the psalm does not say God rejected Reuben the firstborn or Benjamin, Saul's tribe. It names Joseph, who fed his family in Egypt, and Ephraim, whom Jacob preferred, men of far greater merit than Judah. Judah was chosen not for its own merit but for David's sake, and David for the sake of Christ.",
+      "cite": "Expositions on the Psalms 78 (Latin 77), 34, 36"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 410s",
+      "text": "On the “evil angels” of v. 49, Augustine asks how far the plagues came through them. He hesitates to credit evil angels with turning water into blood or making frogs. But the deaths of beasts and firstborn, and above all the hardening of Pharaoh's heart, he is willing to ascribe to them, acting under God's just judgment.",
+      "cite": "Expositions on the Psalms 78 (Latin 77), 26–28"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS scripture text (scripts/tools/showv.py); Westminster Leningrad Codex (Open Scriptures Hebrew Bible, scripts/tools/heb.py)",
+      "Church of Jesus Christ, LDS edition footnotes to Psalm 78 (churchofjesuschrist.org study page)",
+      "M. Broshi, ‘The Expansion of Jerusalem in the Reigns of Hezekiah and Manasseh,’ IEJ 24 (1974): 21–26; N. Na'aman, ‘When and How Did Jerusalem Become a Great City?’ BASOR 347 (2007) (both via secondary summaries)",
+      "Composite bow: Wikipedia ‘Composite bow’ (horn, wood, sinew, animal glue weak in humidity; limbs reflex to cross when unstrung; Tutankhamun's bows)",
+      "R. J. Clifford, ‘In Zion and David a New Beginning: An Interpretation of Psalm 78,’ in Traditions in Transformation (1981) (structure, via secondary summaries)",
+      "b. Yoma 75b, Chagigah 12b, Taanit 8a; m. Makkot 3:14 (William Davidson ed., Sefaria); Passover Haggadah, Magid (Sefaria); Rashi on Psalms 78 (Judaica Press, Sefaria)",
+      "Augustine, Expositions on the Psalms 78 (NPNF, newadvent.org 1801078)"
+    ],
+    "checks": [
+      "NUMBERING: Hebrew 78:1 contains the superscription, so Hebrew and KJV verse numbers are identical. Septuagint/Vulgate number it 77.",
+      "VERIFIED (WLC via heb.py): nasah (5254) at vv. 18, 41, 56; marah (4784) at vv. 8, 17, 40, 56; shakach (7911) at vv. 7, 11; zakar (2142) at vv. 35, 39, 42; 72 verses.",
+      "VERIFIED (KJV/LDS text): Matthew 13:34–35; Hosea 7:16; 1 Samuel 4:11; 2 Samuel 7:8; 2 Chronicles 29:30; Jeremiah 7:12; 2 Nephi 9:31; Mosiah 26:28; D&C 1:14; Moses 6:27; 7:53; Helaman 12:3.",
+      "VERIFIED (Church footnotes, churchofjesuschrist.org): 78:1 → 2 Ne. 9:31; Mosiah 26:28; D&C 1:14; Moses 6:27. 78:2 → Matt. 13:35; Luke 8:10. 78:24 → John 6:31. 78:34 → Hel. 12:3. 78:35 → Moses 7:53. 78:51 → Abr. 1:21. 78:57 → Hosea 7:16. 78:60 → Judg. 18:31. 78:70 → 1 Sam. 16:13. No JST change to Psalm 78.",
+      "VERIFIED (online texts, Dec 2026): b. Yoma 75b (R. Akiva angels' bread; R. Yishmael, 248 limbs). b. Chagigah 12b (Reish Lakish, Shechakim with mills grinding manna, Ps 78:23–24). m. Makkot 3:14 (reader ends with Ps 78:38 and returns to the start). b. Taanit 8a (R. Ami; Shmuel on 78:36–38). Haggadah (R. Eliezer 4 × 10 = 40 and 200; R. Akiva 50 and 250, from 78:49). Rashi 78:57, 67, 69. Augustine Exp. Ps 78 §§26–28, 34, 36. Composite bow facts (Wikipedia). Broshi's thesis and Na'aman's critique from secondary summaries only; the ‘3–4 times’ figure is Broshi's.",
+      "CLASH CHECK (grep content/, Dec 2026): Zoan/Tanis (numbers-013), Shiloh's destruction layer (joshua-018), natural explanations of manna and quail (exodus-016), Resheph (deuteronomy-032), Esarhaddon's angry Marduk (deuteronomy-009), Hammurabi as shepherd (numbers-027) and Zevachim 118 on Shiloh (joshua-016, -018) were set aside. 2-chronicles-032 uses the Broad Wall itself; Broshi's refugee thesis is used nowhere else. The composite bow is used nowhere else. psalms-080 uses Kiddushin 30a (78:38 as the middle verse of Psalms), so that source was dropped here. numbers-011 uses Yoma 75b for the quail; the angels' bread dispute is used nowhere else. exodus-016 uses John 6:31–35, so John 6 is not used here. 1-chronicles-007 and exodus-013 use the tradition of the Ephraimites who left Egypt early (78:9), so Rashi's comment on v. 9 is not used. genesis-006 uses Philo, On the Giants 16–17, so Philo's reading of 78:49 is not used. exodus-008 uses R. Judah's acronym and R. Yose from the Haggadah; R. Eliezer's and R. Akiva's counts are used nowhere else. deuteronomy-025 uses other parts of m. Makkot 3."
+    ]
+  }
+}
