@@ -97,7 +97,7 @@
       "group": "restoration",
       "source": "D&C 76; Church footnotes",
       "date": "revealed February 1832; LDS edition 1979",
-      "text": "The footnote to v. 8, “The LORD is merciful and gracious,” points to the opening of the vision of the degrees of glory. There the Lord says, “I, the Lord, am merciful and gracious unto those who fear me,” joining the psalm’s creed to its recurring phrase “them that fear him.” The same footnote cites Genesis 19:16, where Lot is pulled out of Sodom “the LORD being merciful unto him.”",
+      "text": "The footnote to “merciful” in v. 8 points to the opening of the vision of the degrees of glory. There the Lord says, “I, the Lord, am merciful and gracious unto those who fear me,” which joins the psalm’s creed (v. 8) to its repeated phrase about those who fear him (vv. 11, 13, 17). The same footnote cites Genesis 19:16, where the angels pull Lot out of Sodom because the LORD was merciful to him.",
       "cite": "Psalm 103:8 footnote b; D&C 76:5; Genesis 19:16"
     },
     {
@@ -125,7 +125,7 @@
       "group": "jewish",
       "source": "Midrash on Psalms",
       "date": "compiled over centuries; final form medieval",
-      "text": "Rabbi Hiyya read v. 13 as “like the most merciful of fathers” and asked who that was. One answer is Abraham, pleading for Sodom; another is Jacob, who went ahead of his family to meet Esau so that any blow would fall on him first (Genesis 33:3). The midrash also argues that the “angels” of v. 20 include human messengers, since Haggai is called the LORD’s messenger, and it reads those “that excel in strength” as farmers who keep the seventh-year rest.",
+      "text": "Rabbi Hiyya read v. 13 as speaking of the most merciful of fathers and asked who that was. One answer is Abraham, pleading for Sodom; another is Jacob, who went ahead of his family to meet Esau so that any blow would fall on him first (Genesis 33:3). The midrash also argues that the “angels” of v. 20 include human messengers, since Haggai is called the LORD’s messenger, and it reads the mighty ones of v. 20 as farmers who keep the seventh-year rest.",
       "cite": "Midrash Tehillim 103:9, 13"
     },
     {
@@ -134,6 +134,13 @@
       "date": "11th century",
       "text": "Rashi explains v. 5 from nature: the eagle renews its wings and feathers year by year. He adds a midrash about a kind of eagle that returns to its youth when it grows old. The wind that passes over man in v. 16, he says, is a mortal illness.",
       "cite": "Rashi on Psalm 103:5, 16"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Kimhi hears the psalm in the voice of Israel in exile, a wise and pious person thanking God for good received there while still waiting for redemption. He reads v. 5 as a sick man’s recovery: the mouth that loathed food is filled again. For the eagle he reports a belief that it flies close to the heavenly fire every ten years, falls into the sea, and rises renewed, until at a hundred it falls and dies.",
+      "cite": "Radak on Psalm 103:1, 5"
     },
     {
       "group": "early-christian",
@@ -153,7 +160,7 @@
       "group": "early-christian",
       "source": "Augustine, Expositions on the Psalms",
       "date": "c. AD 415",
-      "text": "On “who healeth all thy diseases” (v. 3) Augustine tells his hearers not to fear any illness of the soul, for “the Physician is greater.” He reads v. 7 the same way. God made his ways known to Moses by giving the law, so that the sick would learn how sick they were and pray for the physician.",
+      "text": "On the healing of all diseases (v. 3) Augustine tells his hearers not to fear any illness of the soul, for “the Physician is greater.” He reads v. 7 the same way. God made his ways known to Moses by giving the law, so that the sick would learn how sick they were and pray for the physician.",
       "cite": "Exposition on Psalm 103 (LXX 102), 4–5, 12 (NPNF)"
     }
   ],
@@ -162,7 +169,7 @@
       "KJV text and Restoration scripture via scripts/tools/showv.py",
       "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
       "churchofjesuschrist.org, Psalm 103 heading and footnotes (study content API)",
-      "b. Berakhot 10a (William Davidson ed., sefaria.org); Midrash Tehillim 103 (Hebrew, sefaria.org); Rashi on Psalms 103 (Judaica Press, Rosenberg, sefaria.org)",
+      "b. Berakhot 10a (William Davidson ed., sefaria.org); Midrash Tehillim 103 (Hebrew, sefaria.org); Rashi on Psalms 103 (Judaica Press, Rosenberg, sefaria.org); Radak on Psalms 103 (Hebrew, Derekh Mesilah ed., sefaria.org)",
       "Augustine, Exposition on Psalm 103 (newadvent.org/fathers/1801103.htm, NPNF)"
     ],
     "checks": [
@@ -171,7 +178,7 @@
       "VERIFIED (KJV text, showv.py and KJV source file): ‘Bless the LORD, O my soul’ occurs only at Ps 103:1, 2, 22 and 104:1, 35 (Ps 146:1 is ‘Praise the LORD, O my soul’), which matches the Talmud’s count of five.",
       "VERIFIED (KJV/LDS text): Psalm 103:1–22; 102:11; 104:1, 35; 145:8; 90:5–6; Exodus 33:13; 34:6–7; Isaiah 40:6–8; 6:1–3; 1 Kings 22:19; Haggai 1:13; Numbers 20:16; Genesis 19:16; 33:3; Luke 1:50; 1 Corinthians 10:4; D&C 76:5.",
       "VERIFIED (Church footnotes, Dec 2026): 103:8b merciful → Gen. 19:16; D&C 76:5; 103:5a eagle’s → Isa. 40:31; 103:13a → Ezek. 24:21; Mal. 3:17. No JST change to Psalm 103.",
-      "VERIFIED (online texts, Dec 2026): b. Berakhot 10a (five ‘Bless the Lord, O my soul’; five worlds: womb 103:1, stars 103:20–22, breast 103:2 gemulav, downfall of the wicked 104:35, day of death 104:1/29; R. Shimon ben Pazi’s five likenesses of soul and God); Midrash Tehillim 103 §8 (strife with Flood, Sodom, Dispersion generations; ‘when Moses defeated me I gained’; R. Yirmeyah, ‘remove sin from us’), §9 (R. Hiyya, most merciful of fathers: Abraham, Gen 18; Jacob, Gen 33:3), §13 (prophets called angels, Num 20:16, Hag 1:13; R. Yitzhak: mighty in strength = keepers of the seventh year); Rashi 103:5 (eagle renews wings yearly; midrash of an eagle returning to youth), 103:16 (mortal illness); Augustine Ps 103 §4 (‘the Physician is greater’), §8 (eagle’s beak, rock, 1 Cor 10:4; not unto immortality), §12 (law given so the sick may know their infirmity and pray for the physician).",
+      "VERIFIED (online texts, Dec 2026): b. Berakhot 10a (five ‘Bless the Lord, O my soul’; five worlds: womb 103:1, stars 103:20–22, breast 103:2 gemulav, downfall of the wicked 104:35, day of death 104:1/29; R. Shimon ben Pazi’s five likenesses of soul and God); Midrash Tehillim 103 §8 (strife with Flood, Sodom, Dispersion generations; ‘when Moses defeated me I gained’; R. Yirmeyah, ‘remove sin from us’), §9 (R. Hiyya, most merciful of fathers: Abraham, Gen 18; Jacob, Gen 33:3), §13 (prophets called angels, Num 20:16, Hag 1:13; R. Yitzhak: mighty in strength = keepers of the seventh year); Radak 103:1 (on the tongue of the exiles, praising for good in exile, hoping for redemption), 103:5 (sick man loathes food; eagle every ten years nears elemental fire, falls into the sea, renewed, until a hundred); Rashi 103:5 (eagle renews wings yearly; midrash of an eagle returning to youth), 103:16 (mortal illness); Augustine Ps 103 §4 (‘the Physician is greater’), §8 (eagle’s beak, rock, 1 Cor 10:4; not unto immortality), §12 (law given so the sick may know their infirmity and pray for the physician).",
       "REVIEWER NOTE: Midrash Tehillim was read in Hebrew (Sefaria, no English); entries paraphrase. The Midrash’s own section numbers are given as Sefaria divides them.",
       "CLASH CHECK (Dec 2026): psalms-090 uses the east wind and withering grass with Ps 103:15–16, so that background is not used here. psalms-086 uses Enuma Elish’s fifty names for divine praise and was avoided. psalms-001 cites Berakhot 9b–10a only for the 1–2 count and Psalm 104 as the 103rd psalm; the five blessings and soul likenesses are used nowhere else. exodus-024 and psalms-040 use the na’aseh ve-nishma reading, so that part of Midrash Tehillim 103:13 is not used. Augustine on Psalm 103, Midrash Tehillim 103 and Rashi on 103 appear in no other chapter."
     ]
