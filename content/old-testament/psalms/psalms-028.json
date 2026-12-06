@@ -76,17 +76,10 @@
   "traditions": [
     {
       "group": "restoration",
-      "source": "D&C 124",
-      "date": "January 1841",
-      "text": "The Church footnote to the “holy oracle” of v. 2 points to the revelation commanding the Nauvoo Temple. There the Lord lists the work his holy house is for, including “oracles in your most holy places wherein you receive conversations.” In the psalm the oracle is the room the worshipper faces from outside. In the revelation the most holy places are where the Saints themselves receive the Lord’s word.",
-      "cite": "Psalm 28:2, footnote; D&C 124:39"
-    },
-    {
-      "group": "restoration",
       "source": "D&C 90",
       "date": "March 1833",
-      "text": "The same footnote also points to a revelation to Joseph Smith, which says that through him the oracles will be given to the Church. The next verse warns those who receive the oracles of God not to treat them as a light thing, or they will fall when the storms beat on their house. There the word means God’s revealed word rather than a room, but both readings tie the oracle to God speaking to his people.",
-      "cite": "Psalm 28:2, footnote; D&C 90:4–5"
+      "text": "The Church footnote to the “holy oracle” of v. 2 points to a revelation telling Joseph Smith that through him the oracles will be given to the Church, and to the Nauvoo revelation on the oracles of the temple’s most holy places (D&C 124:39). The next verse of D&C 90 warns those who receive the oracles of God not to treat them as a light thing, or they will fall when storms beat on their house. Here the oracle is God’s revealed word, not a room. Both readings tie the psalm’s oracle to God speaking to his people.",
+      "cite": "Psalm 28:2, footnote; D&C 90:4–5; D&C 124:39"
     },
     {
       "group": "restoration",
@@ -96,17 +89,24 @@
       "cite": "Psalm 28:1, footnote; 1 Nephi 14:3"
     },
     {
+      "group": "restoration",
+      "source": "Alma 33 (Zenos)",
+      "date": "published 1830",
+      "text": "A thematic link, not a footnote. Alma quotes a prayer of the prophet Zenos that, like Psalm 28, turns on God having heard: “thou hast heard my prayer,” in the wilderness, in his field, in his house and when he prayed about his enemies. Zenos ends, as the psalm does, by vowing to keep crying to God, and he gives the reason the psalm does not name, that God turned his judgments away because of his Son.",
+      "cite": "Alma 33:4–11; Psalm 28:6–7"
+    },
+    {
       "group": "jewish",
       "source": "Mekhilta de-Rabbi Yishmael",
       "date": "3rd century AD (compiled later)",
-      "text": "The Mekhilta reads the end of v. 5 as two sentences on two worlds. Explaining the Song of the Sea, it notes that Exodus 15:7 speaks of God’s future overthrow of his enemies and brings v. 5 in support: those who ignore the LORD’s works he will tear down and not rebuild. He tears them down in this world, the rabbis say, and does not rebuild them in the world to come.",
+      "text": "The Mekhilta reads the end of v. 5 as two sentences about two worlds. Explaining the Song of the Sea, it notes that Exodus 15:7 speaks of God overthrowing his enemies in the future, and it brings Psalm 58 and v. 5 in support: those who ignore the LORD’s works he will tear down and not rebuild. He tears them down in this world, the rabbis say, and does not rebuild them in the world to come.",
       "cite": "Mekhilta, Shirah 6 (on Exodus 15:7)"
     },
     {
       "group": "jewish",
       "source": "Song of Songs Rabbah",
       "date": "c. AD 600–750",
-      "text": "The midrash counts ten Hebrew words for joy used of Israel and gives a verse for each. For the word *‘alaz*, to exult, it cites v. 7, where the psalmist’s heart exults and he thanks God with his song. The list sets this one man’s thanksgiving beside the rejoicing of Zion and of the returned exiles at their temple’s dedication (Ezra 6:16).",
+      "text": "The midrash counts ten Hebrew words for joy used of Israel, from rejoicing to shouting, and gives a verse for each. For the word *‘alaz*, to exult, it cites v. 7, where the psalmist’s heart exults and he thanks God with his song. The list sets this one man’s thanksgiving beside the rejoicing of the daughter of Zion and of the returned exiles at their temple’s dedication (Ezra 6:16), so a private prayer joins the vocabulary of the nation’s joy.",
       "cite": "Song of Songs Rabbah 1:4"
     },
     {
@@ -120,15 +120,15 @@
       "group": "early-christian",
       "source": "Septuagint",
       "date": "c. 2nd century BC",
-      "text": "The Greek renders the *debir* of v. 2 as “thy holy temple,” losing the inner room. In v. 7, where the Hebrew says the heart exults, the Greek reads “my flesh has revived.” That reading shaped the Christian commentary that followed.",
+      "text": "The Greek renders the *debir* of v. 2 as “thy holy temple,” losing the picture of the inner room the worshipper cannot enter. In v. 7, where the Hebrew says the heart exults, the Greek reads that the psalmist’s flesh has revived, and in v. 9 the shepherd’s word “feed them” becomes “take care of them.” The reading about the flesh shaped the Christian commentary that followed.",
       "cite": "Psalm 27:2, 7 LXX (Brenton 1851)"
     },
     {
       "group": "early-christian",
       "source": "Augustine, Expositions on the Psalms",
       "date": "c. AD 392–422",
-      "text": "Augustine hears the voice of the Mediator himself, Christ, in the psalm. The holy temple toward which he lifts his hands is the body of believers. The works of the wicked’s hands are the deeds of their wills, and the Latin line about his flesh flourishing again, taken from the Greek, is the resurrection.",
-      "cite": "Exposition on Psalm 28 (Latin 27), 1–2, 4, 7"
+      "text": "Augustine hears the voice of the Mediator himself, Christ, in the psalm. The holy temple toward which he lifts his hands is the body of believers, and the works of the wicked’s hands are the deeds of their wills, which God will tear down and not build up. The Latin line about his flesh flourishing again, taken from the Greek, is the resurrection. The prayer to rule the people (v. 9) means rule in this temporal life, followed by a raising into life eternal.",
+      "cite": "Exposition on Psalm 28 (Latin 27), 1–2, 4–5, 7, 9"
     },
     {
       "group": "early-christian",
@@ -150,11 +150,11 @@
     ],
     "checks": [
       "VERIFIED (WLC, heb.py --book Ps): ledawid is part of Heb 28:1, numbering agrees. v. 2 shema qol tachanunai and v. 6 shama qol tachanunai (8085, 6963, 8469); v. 2 debir (1687); v. 4 ma‘aseh yedeihem, v. 5 ma‘aseh yadav (4639, 3027); ‘oz (5797) vv. 7, 8; ma‘oz (4581) v. 8; meshicho (4899) v. 8; v. 9 re‘em (7462); yordei bor v. 1 (3381, 953); ‘oz also 29:1, 11.",
-      "VERIFIED (KJV/LDS text): Psalm 28:1–9; 27:7; 29:11; 30:3; 143:7; 1 Kings 6:16, 19; Ezra 6:16; D&C 124:39; D&C 90:4–5; 1 Nephi 14:3.",
+      "VERIFIED (KJV/LDS text): Psalm 28:1–9; 27:7; 29:11; 30:3; 143:7; 1 Kings 6:16, 19; Ezra 6:16; D&C 124:39; D&C 90:4–5; 1 Nephi 14:3; Alma 33:4–11; Psalm 58:6.",
       "VERIFIED (Church footnotes, Dec 2026): 1 silent → Ps. 83:1; 1 pit → Ps. 88:4; 143:7; Prov. 1:12; 1 Ne. 14:3; 2 Ne. 24:15; 2 oracle → D&C 90:4; 124:39; 4 desert ‘OR due reward’. No JST change. Footnote letters matched by order on the page; reviewer may confirm.",
-      "VERIFIED (online texts, Dec 2026): Mekhilta Shirah 6 (Exod 15:7 future; Ps 28:5; torn down in this world, not rebuilt in the world to come); Song of Songs Rabbah 1:4:7 (ten expressions of joy; elza from Ps 28:7; hedva from Ezra 6:16); Rashi 28:3, 28:7–8, 28:9 (pasture); LXX 27:2 ‘holy temple’, 27:7 ‘my flesh has revived’ (Brenton); Augustine on Ps 28 secs. 1 (‘Voice of the Mediator’), 2, 4, 5, 7 (‘My Flesh has flourished again’), 9; Athanasius, Marcellinus 17 (Gregg: ‘should those who lay snares act shamelessly, call out to God in order that you may disregard them, reciting what is in Psalm 27’).",
+      "VERIFIED (online texts, Dec 2026): Mekhilta Shirah 6 (Exod 15:7 future; Ps 28:5; torn down in this world, not rebuilt in the world to come); Song of Songs Rabbah 1:4:7 (ten expressions of joy; elza from Ps 28:7; hedva from Ezra 6:16); Rashi 28:3, 28:7–8, 28:9 (pasture); LXX 27:2 ‘holy temple’, 27:7 ‘my flesh has revived’ and 27:9 ‘take care of them’ (Brenton); Augustine on Ps 28 secs. 1 (‘Voice of the Mediator’), 2, 4, 5, 7 (‘My Flesh has flourished again’), 9; Athanasius, Marcellinus 17 (Gregg: ‘should those who lay snares act shamelessly, call out to God in order that you may disregard them, reciting what is in Psalm 27’).",
       "VERIFIED (secondary): Thutmose III chapel of the hearing ear on the east wall of his Karnak temple, petitions to a statue of the king with Amun-Ra (Digital Karnak); Ramesses II’s eastern temple, built/redecorated years 40–46, god titled ‘who hears prayers’ (Gallet 2013, via summaries); Brooklyn Museum ear stela, limestone, probably 664–332 BC, inscribed for Amun-Re. REVIEWER NOTE: the sources tie public petition clearly to the Thutmose III chapel; the Ramesside temple is cited only for the title.",
-      "CLASH CHECK (grep content/, Dec 2026): psalms-014 uses the Nebre stela (Berlin 20377) calling Amun the god who hears prayer; the Karnak hearing chapels and ear stelae are not used elsewhere. No other chapter uses Mekhilta Shirah 6, Song of Songs Rabbah 1:4 (ten words for joy), Rashi on Ps 28, Augustine on Ps 28 or the Marcellinus line on Ps 28. D&C 124:39 and D&C 90:4 checked: not used elsewhere for Ps 28."
+      "CLASH CHECK (grep content/, Dec 2026): psalms-014 uses the Nebre stela (Berlin 20377) calling Amun the god who hears prayer; the Karnak hearing chapels and ear stelae are not used elsewhere. No other chapter uses Mekhilta Shirah 6, Song of Songs Rabbah 1:4 (ten words for joy), Rashi on Ps 28, Augustine on Ps 28 or the Marcellinus line on Ps 28. D&C 124:39 and D&C 90:4 checked: not used elsewhere for Ps 28. D&C 124:39 is cited in 1-kings-006 for the same ‘oracle’ word, so here it is only named inside the D&C 90 entry. Alma 33 is used in numbers-021 for vv. 19–22 (the brazen serpent); Zenos’s prayer on being heard (vv. 4–11) is not used elsewhere."
     ]
   }
 }
