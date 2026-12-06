@@ -1,0 +1,168 @@
+{
+  "book": "Psalms",
+  "chapter": 70,
+  "status": "draft",
+  "overview": "Psalm 70 is the end of Psalm 40 (vv. 13–17) standing on its own: five verses of urgent prayer. It opens and closes with “make haste.” Between those cries the speaker asks that those who seek his life be turned back in shame, that those who say “Aha, aha” over him be repaid, and that all who seek God rejoice and say continually, “Let God be magnified.” He calls himself poor and needy.\n\nThe differences from Psalm 40 are small but they change the tone. The opening “Be pleased” is gone, so the prayer starts with the cry for speed. Two of Psalm 40’s three uses of “the LORD” become “God.” And where Psalm 40 ends in comfort, “yet the Lord thinketh upon me,” Psalm 70 asks a second time: “make haste unto me, O God.”",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“To the chief Musician, A Psalm of David, to bring to remembrance”). The Hebrew *ledawid* can mean “by,” “for” or “of” David. Psalm 38 has the same “to bring to remembrance”; see there."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Radak sets it in David’s flight from Absalom, because of the psalm that follows. Scholars debate whether Psalm 70 was cut from Psalm 40 or both drew on an older prayer."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title is v. 1 in Hebrew, so Hebrew verse numbers run one ahead of the KJV."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshipers who “seek” God and “love thy salvation” (v. 4); the heading hands the prayer to the chief musician for public use."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalm 40:13–17, almost word for word, with changed divine names and a few words dropped or altered."
+    }
+  ],
+  "hermeneutics": "Book Two of the Psalms prefers the word *Elohim*, “God,” to the name *YHWH*, “the LORD” (see Psalm 42). Where two copies of one psalm survive, the habit shows. Psalm 14 uses the LORD four times; its twin, Psalm 53, uses it not at all and has God seven times. Psalm 70 follows the pattern only in part. Of the three times Psalm 40:13–17 says “the LORD,” two become “God” here (vv. 1, 4), but at the very end Psalm 40’s “O my God” becomes “O LORD” (v. 5). The change is not mechanical. A prayer could be copied, shortened and reworded for a new collection and still be recognized as the same prayer.\n\n“Aha, aha” (Hebrew *he’ach*) is the cry of someone watching an enemy fall. Ammon said it over the profaned sanctuary and the captivity of Judah (Ezekiel 25:3), and Tyre over broken Jerusalem (Ezekiel 26:2). In Psalm 35:21 the gloaters add, “our eye hath seen it.” The same word is the satisfied grunt of a man warming himself at his fire (Isaiah 44:16) and the warhorse’s snort at the trumpets (Job 39:25). Psalm 40 asked that such men be “desolate”; Psalm 70 uses a similar-sounding verb and asks that they be “turned back” (v. 3), matching v. 2.\n\n“Poor and needy” (v. 5) was a legal pair. Israel’s law protected a hired servant who was “poor and needy” (Deuteronomy 24:14), and judging their cause was the mark of a good king (Jeremiah 22:16). Two psalms later, Psalm 72 asks that the king “spare the poor and needy” (72:13). Here a king, if David is the speaker, puts himself among them and asks for the help the law promised the weak.",
+  "breakdown": [
+    {
+      "range": "70:1",
+      "label": "Make haste, O God, to deliver me"
+    },
+    {
+      "range": "70:2-3",
+      "label": "Let them that seek my soul be turned back"
+    },
+    {
+      "range": "70:4",
+      "label": "Let those that seek thee say: Let God be magnified"
+    },
+    {
+      "range": "70:5",
+      "label": "I am poor and needy: make no tarrying"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the cry for haste and help frames the psalm, with two kinds of seekers between.",
+    "frame": {
+      "open": {
+        "ref": "70:1",
+        "text": "Make haste, O God, to deliver me; make haste to help me, O LORD"
+      },
+      "close": {
+        "ref": "70:5",
+        "text": "Make haste unto me, O God: thou art my help; O LORD, make no tarrying"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "70:2-3",
+        "text": "Those that seek my soul: ashamed and turned back"
+      },
+      {
+        "label": "2",
+        "ref": "70:4",
+        "text": "Those that seek thee: rejoice and magnify God"
+      }
+    ],
+    "notes": [
+      "**The frame:** *chushah*, “make haste,” and a word for help (*‘ezrah*, *‘ezer*) come in v. 1 and again in v. 5, with “God” and “the LORD” in both. Psalm 40 has the haste only at the start; its ending, “the Lord thinketh upon me,” gives an answer where Psalm 70 repeats the plea.",
+      "**Two kinds of seekers:** the same Hebrew verb describes those who seek the speaker’s soul (v. 2) and all those who seek God (v. 4). One group is to be shamed, the other made glad."
+    ]
+  },
+  "unit": {
+    "current": "david-second",
+    "notes": [
+      "Psalm 70 is one of the last psalms in David’s second collection (Pss 51–71). It follows Psalm 69, whose speaker is also poor and in haste (69:17, 29), and the untitled Psalm 71 continues it: 71:1–3 echoes Psalm 31, and 71:12–13 repeats the haste and the shame of Psalm 70. Radak reads 70 and 71 as one prayer from David’s flight from Absalom.",
+      "**Elsewhere:** Psalm 40:13–17 is the fuller version of this psalm; Psalm 38 shares its title, “to bring to remembrance.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "compiled c. 9th–11th century, with older material",
+      "text": "The midrash reads the title against the end of Psalm 69 with a parable. A king angry with his flock tore down the fold and sent off both flock and shepherd; later he gathered the flock and rebuilt the fold but did not mention the shepherd. Psalm 69 closed with Zion built and its people settled in it, so David asks “to bring to remembrance”: the fold is rebuilt, but remember me. Rashi repeats the parable.",
+      "cite": "Midrash Tehillim 70:1; Rashi on Psalm 70:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "compiled c. 9th–11th century, with older material",
+      "text": "The midrash also notices the change from Psalm 40. There the poor man says “the Lord thinketh upon me” (40:17); here he says “make haste unto me.” It joins the two: think on my poverty and need, and redeem me quickly. Because “make no tarrying” follows, it adds that whether today or tomorrow, the redemption rests on God.",
+      "cite": "Midrash Tehillim 70:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "c. 4th–8th century",
+      "text": "The Aramaic translation expands the title “to bring to remembrance” into a remembrance connected with the frankincense, the spice burned with the memorial portion of an offering (Leviticus 2:2). It reads the psalm as a prayer meant to go up with a sacrifice. The rest of the Targum follows the Hebrew closely, turning “those that seek thee” into those who seek teaching from God.",
+      "cite": "Targum Psalms 70:1, 5 (KJV title and v. 4)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi takes “to bring to remembrance” as a word for prayer, comparing “we will remember the name of the LORD our God” (Psalm 20:7) and the Levites appointed “to record” and to thank (1 Chronicles 16:4). He reads “turned back for a reward of their shame” as measure for measure: let them go back on the very path by which they shamed me. “Aha” is the cry of joy when a man sees his wish against his enemy fulfilled.",
+      "cite": "Rashi on Psalm 70:1, 4 (KJV title and v. 3)"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak says David composed the psalm while fleeing Saul or Absalom, and prefers Absalom, because Psalm 71, which he reads as its continuation, speaks of old age. The doubled request in v. 1 explains itself, he says: one “make haste” serves for both halves, and as the request is doubled, so is the name, God and then the LORD. David calls himself poor and needy because his own son had driven him from the throne.",
+      "cite": "Radak on Psalm 70:1–2, 6 (KJV title, vv. 1, 5)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "Preaching on a martyrs’ feast, Augustine hears the martyrs, members of Christ’s body, in this psalm. To the objection that they curse their persecutors when Christ forgave his, he answers that they wish them to be confounded so that they may be converted, since no one turns who has not first been ashamed and afraid. Saul of Tarsus, struck down on the road to Damascus, is his example.",
+      "cite": "Expositions on the Psalms 70.2–3 (Psalm 69 in his Latin numbering); Acts 9:4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "On “let them be turned backward” (v. 2) Augustine takes the words as a blessing in disguise. Critics of the faith want to walk ahead of Christ and correct him, as Peter did when he rebuked the Lord and was told “Get thee behind me” (Matthew 16:23). To be turned backward is to fall in behind and follow. The “Aha, aha” of v. 3 he assigns to flatterers, whose tongues, he says, persecute more than the hand of a killer.",
+      "cite": "Expositions on the Psalms 70.4–5 (Psalm 69 in his Latin numbering)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Cassian, Conferences",
+      "date": "c. AD 420–429",
+      "text": "Abbot Isaac teaches Cassian a single verse for unceasing prayer, received from the oldest desert fathers: v. 1 in its Latin form, O God, come to my help; O Lord, make haste to help me. A monk is to repeat it in every state, sad or glad, tempted or at peace, because it confesses weakness and trusts in present help. Cassian calls it “an impregnable wall” against every assault.",
+      "cite": "Cassian, Conferences 10.10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Rule of Benedict",
+      "date": "c. AD 530–560",
+      "text": "Benedict makes the same verse the opening of the monastic hours of prayer: before the hymn of each hour the community says it, with the Glory be to the Father. He also has the kitchen server beginning his week say it three times in the oratory, with all the brethren repeating it, before he starts his work. The verse thus became the threshold of every office and of every week of service.",
+      "cite": "Rule of Benedict 17–18, 35"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org: Psalm 70 footnotes",
+      "Rashi on Psalms 70 (Judaica Press, Sefaria); Radak on Psalms 70 (Hebrew, Sefaria); Targum Psalms 70 (Aramaic, Sefaria); Midrash Tehillim 70 (Hebrew, Sefaria)",
+      "Augustine, Expositions on the Psalms, Psalm 70 (NPNF 1/8, newadvent.org/fathers/1801070.htm)",
+      "John Cassian, Conferences 10 (NPNF 2/11, newadvent.org)",
+      "Rule of Benedict, trans. Boniface Verheyen (Project Gutenberg 50040; paraphrased)"
+    ],
+    "checks": [
+      "VERIFIED (KJV text): Psalms 70:1–5; 40:13–17; 14; 53; 35:21; 20:7; 69:17, 29; 71:1–3, 12–13; 72:13; Ezekiel 25:3; 26:2; Isaiah 44:16; Job 39:25; Deuteronomy 24:14; Jeremiah 22:16; Leviticus 2:2; 1 Chronicles 16:4; Matthew 16:23; Acts 9:4.",
+      "VERIFIED (WLC, heb.py --book Ps): Hebrew numbering is KJV + 1. Ps 70 (Heb 2–6): Elohim (430) 3x at Heb 2, 5, 6; YHWH (3068) 2x at Heb 2, 6. Ps 40:14–18: YHWH 3x (Heb 14 twice, 17), Elohim 1x (Heb 18), Adonai (136) 1x (Heb 18). chush (2363) at Heb 70:2 and 70:6; ‘ezrah/‘ezer (5833/5828) at Heb 70:2, 6; baqash (1245) at Heb 70:3, 5. Ps 14 YHWH 4x, Elohim 3x; Ps 53 YHWH 0x, Elohim 7x. he’ach (1889): Ps 35:21 (2x), 35:25, 40:16 (2x), 70:4 (2x) Heb; Ezek 25:3; 26:2; 36:2; Job 39:25; Isa 44:16. Ps 40:16 Heb yashommu vs 70:4 Heb yashuvu.",
+      "VERIFIED (online texts, Dec 2026): Midrash Tehillim 70:1 (Zech 10:9; Jer 31:20; 1 Chr 16:4, 12; parable of king, flock, fold and shepherd; Ps 69:36 Heb) and 70:2 (chushah li vs Ps 40:18 yachashov li; ‘consider my poverty and need and redeem me speedily’; ‘whether today or tomorrow’); Rashi 70:1 (Ps 20:8 Heb; 1 Chr 16:4; parable), 70:4 (measure for measure), ‘Aha’ (joy at enemy’s fall); Radak 70:1 (Saul or Absalom, Absalom preferred because of the next psalm), 70:2 (one chushah for both halves; doubled names), 70:6 (poor because his son put him out of the kingship); Targum 70:1 (lemadkar al tserokh levonta), 70:5 (tav‘ei ulpan minakh); Augustine 70.1–5; Cassian Conf. 10.10; RB 17, 18 and 35 (Verheyen).",
+      "RESTORATION: the Church’s Psalm 70 footnotes give only a cross-reference to Psalm 141:1 at v. 1; no Restoration scripture or footnote speaks to the psalm, so the group is omitted per the brief.",
+      "COORDINATION: psalms-040 leaves the comparison of divine names to this file; this file does not repeat Psalm 40’s background (cisterns, thank offering). The azkarah reading of the title is in psalms-038; this file cites only the Targum’s frankincense reading.",
+      "CLASH CHECK (Dec 2026): ‘Elohistic’ counts for 42–83 are in psalms-042; this file gives only the 14/53 and 40/70 comparisons. No other chapter uses he’ach / ‘Aha’ (Ezek 25:3 etc.), Cassian Conf. 10, or Rule of Benedict 17–18, 35 (psalms-067 uses RB 12–13 for Psalm 67). ‘Poor and needy’ appears in psalms-040, 041, 086 for their own verses, not the legal pair."
+    ]
+  }
+}

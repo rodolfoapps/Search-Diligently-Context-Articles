@@ -1,0 +1,180 @@
+{
+  "book": "Psalms",
+  "chapter": 65,
+  "status": "draft",
+  "overview": "Praise waits for God in Zion, where vows are paid and all flesh comes to the one who hears prayer. Sins have overwhelmed the people, but God purges them, and the one he chooses to dwell in his courts is satisfied with the goodness of his house (vv. 1–4). God answers with terrible acts of righteousness: he sets the mountains, stills the seas and the tumult of the nations, and makes the ends of the earth rejoice from morning to evening (vv. 5–8). Then he visits the land with rain, softens the furrows, crowns the year with goodness, and the pastures, flocks and valleys of grain shout and sing (vv. 9–13).\n\nThe psalm moves outward from the temple to the whole world and then down to the farmer’s field. It begins in waiting silence and ends with the land itself singing.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“To the chief Musician, A Psalm and Song of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The title names no event. The references to vows, the temple courts and a year crowned with harvest suggest a festival setting; scholars generally date it to the monarchy."
+    },
+    {
+      "label": "Language",
+      "text": "Biblical Hebrew poetry."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshippers at the sanctuary in Zion paying their vows (v. 1), probably at a harvest festival. The title calls it both a psalm (*mizmor*) and a song (*shir*)."
+    }
+  ],
+  "hermeneutics": "Verses 9–13 follow the farming year in the land of Israel. The rains begin in autumn, after the harvest festival of Tabernacles; the hard ground can then be plowed, the furrows settle and soften, and the sown grain springs up toward the spring harvest (vv. 9–10). The timing mattered to pilgrims. The Mishnah, written down about AD 200, records the view that the prayer for rain should wait until about two weeks after Tabernacles, so that the last pilgrim could reach the Euphrates before the rains caught him on the road. Zechariah ties the two together: families of the earth that do not come up to Jerusalem to worship at Tabernacles will have no rain (Zechariah 14:16–17). A psalm that pays vows in Zion and then thanks God for rain and harvest fits this season of pilgrimage, as when Elkanah went up yearly with his whole house to offer the sacrifice and his vow (1 Samuel 1:21).\n\nThe phrase “the river of God” (v. 9) uses the Hebrew *peleg*, a channel or watercourse. The same word appears in Psalm 1:3, where the righteous man is a tree planted by channels of water, the kind farmers dug to bring a river to their orchards. In Psalm 65 the channel belongs to God and is “full of water,” and it runs from the sky: the rain itself is God’s irrigation. A land with no great river depended on that channel every year, which is why the psalm’s harvest begins with God visiting the earth.",
+  "breakdown": [
+    {
+      "range": "65:1-2",
+      "label": "Praise waits in Zion; all flesh comes"
+    },
+    {
+      "range": "65:3-4",
+      "label": "Sins purged; satisfied in God’s courts"
+    },
+    {
+      "range": "65:5-8",
+      "label": "Mountains set, seas and nations stilled"
+    },
+    {
+      "range": "65:9-10",
+      "label": "God visits the earth with rain"
+    },
+    {
+      "range": "65:11-13",
+      "label": "The crowned year: pastures and valleys sing"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; three stanzas widen from the temple to the world and narrow again to the fields, framed by silence at the start and song at the end.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "65:1-4",
+        "text": "Zion: vows, forgiveness, the goodness of thy house"
+      },
+      {
+        "label": "2",
+        "ref": "65:5-8",
+        "text": "The world: mountains, seas, the ends of the earth"
+      },
+      {
+        "label": "3",
+        "ref": "65:9-13",
+        "text": "The land: rain, furrows, flocks and grain"
+      }
+    ],
+    "notes": [
+      "**Frame:** the first word of praise is *dumiyyah*, silence or stillness (“praise waiteth,” v. 1; the same word as in 62:1). The last line has the valleys shouting and singing (v. 13).",
+      "**Goodness:** the people are satisfied with the *goodness* (*tuv*) of God’s house (v. 4), and God crowns the year with his *goodness* (*tovah*, v. 11). The temple’s blessing becomes the harvest’s.",
+      "**Divine name:** God is *Elohim* three times; the name LORD does not appear."
+    ]
+  },
+  "unit": {
+    "current": "david-second",
+    "notes": [
+      "Psalm 65 opens a run of four psalms titled “song” (*shir*), 65–68, inside David’s second collection. After the laments of 61–64 it is the first psalm of pure praise in some time.",
+      "**Back:** its silent praise shares *dumiyyah* with 62:1. **Forward:** the vow promised in v. 1 is paid in 66:13–14, and the rain of vv. 9–13 becomes the harvest of 67:6, “Then shall the earth yield her increase.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "On “unto thee shall all flesh come” (v. 2), the footnotes cite 2 Nephi 2:10, where all men come unto God because of the intercession of the Holy One, and D&C 1:2, where the voice of the Lord is unto all men. On the purging of transgressions (v. 3) they point to D&C 1:32: he that repents and does the commandments of the Lord shall be forgiven.",
+      "cite": "Psalm 65:2 footnote a; 65:3 footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnotes read dwelling in God’s courts (v. 4) alongside Enos 1:27 and D&C 59:2, both of which speak of a place prepared in the mansions of the Father. The God who stills the noise of the seas (v. 7) is linked to Jesus rebuking the wind and sea on Galilee so that there was a great calm (Matthew 8:26).",
+      "cite": "Psalm 65:4 footnote a; 65:7 footnote a"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "3rd–2nd century BC",
+      "text": "The Greek translators read the first word of v. 1 not as silence but as fitting, so the psalm opens “Praise becomes thee, O God, in Sion.” In v. 13 the pastures clothed with flocks become rams clothed with wool. The Latin Psalter that followed the Greek added a longer title naming Jeremiah and Ezekiel, which Augustine used.",
+      "cite": "Psalm 64:2, 14 LXX (Brenton, 1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "In a discussion of how many blessings may be added to the daily prayer, Rabbi Yehuda of Kefar Gibboraya reads v. 1 as “for you silence is praise” and concludes that silence is the best remedy of all. Rav Dimi then reports a proverb from the land of Israel: if a word is worth one coin, silence is worth two. No one can tell all of God’s praise, so the wise say less.",
+      "cite": "Megillah 18a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Eruvin",
+      "date": "c. AD 500",
+      "text": "Rabbi Yirmeya ben Elazar contrasts two courts. A human king puts a hook in the mouth of a condemned man so that he cannot curse the king on the way to execution. One who is sentenced by God, though, is silent of his own will, as v. 1 says; more than that, he praises God for his sufferings, and he regards them as a vow paid, an offering that atones for his sin.",
+      "cite": "Eruvin 19a"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "c. 9th–11th century (compiled)",
+      "text": "The Midrash hears the silence as God’s own. When enemies shouted in the temple as on a feast day (Lamentations 2:7) and asked where Israel’s God was, God held his peace (Isaiah 42:14), able to act but restrained by justice. Israel praises him for that silence over what was done to him in Zion, and answers with its own silent waiting on the Lord (Psalm 37:7).",
+      "cite": "Midrash Tehillim 65:1 (Buber)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi explains the silence of v. 1 in one line: since God’s praise has no end, the more one praises him the more one falls short. On v. 8 he reads the outgoings of the morning and evening as the people at the ends of the earth, who bless God at dawn as the one who formed the lights and at dusk as the one who brings on the evening, two blessings from the daily Jewish prayers.",
+      "cite": "Rashi on Psalm 65:2, 9 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Rosh Hashanah",
+      "date": "c. AD 500",
+      "text": "The rabbis use v. 13 to date the lambing season, because the new year for tithing animals depends on it. When the pastures are clothed with flocks, that is, when the ewes conceive, the valleys are covered with grain, which Rava places in the month of Adar. The verse’s harvest picture thus became evidence in a dispute over whether that new year falls on the first of Elul or the first of Tishrei.",
+      "cite": "Rosh Hashanah 8a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine’s Latin title called the psalm a song of Jeremiah and Ezekiel for the people of the exile as they began to go out. He reads it as the church’s song in its own captivity. Babylon means confusion and Jerusalem the vision of peace; the two cities are mingled from Cain and Abel to the end of the world, and two loves make them, love of God and love of the world.",
+      "cite": "Exposition on Psalm 65 (LXX 64), 1–2 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "On “them that are afar off upon the sea” (v. 5), Augustine takes the sea as this world, bitter and stormy, where people devour one another like fish, the great swallowing the small. He then recalls the parable of the net (Matthew 13:47–49), which gathers good and bad fish alike until the angels separate them at the end, and tells the good to bear with the bad.",
+      "cite": "Exposition on Psalm 65 (LXX 64), 9 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "c. AD 360",
+      "text": "Athanasius assigns this psalm, the 64th in his Greek Bible, to anyone who simply wants to sing praise to God. In his scheme other psalms answer particular troubles, but Psalm 65 is offered for praise alone, which suits its opening line.",
+      "cite": "Letter to Marcellinus (paraphrased; Psalm 64 in the Greek numbering)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org, Psalm 65 footnotes (2a–10a)",
+      "Mishnah Taanit 1:3 (William Davidson ed., sefaria.org)",
+      "Septuagint Psalm 64 (Brenton 1844, ebible.org/eng-Brenton/PSA064.htm)",
+      "b. Megillah 18a; b. Eruvin 19a; b. Rosh Hashanah 8a (William Davidson ed.); Midrash Tehillim 65 (Feuer translation); Rashi on Psalms 65 (Judaica Press, Rosenberg) (sefaria.org)",
+      "Augustine, Exposition on Psalm 65 (newadvent.org/fathers/1801065.htm)",
+      "Athanasius, Letter to Marcellinus (fisheaters.com translation; paraphrased)"
+    ],
+    "checks": [
+      "NUMBERING: Hebrew 65:1 is the superscription, so Hebrew verse numbers run one ahead of the KJV (KJV 65:1–13 = Heb 65:2–14). All references in the tabs use KJV numbers.",
+      "VERIFIED (WLC, heb.py --book Ps): dumiyyah (1747) Heb 65:2 (also Heb 62:2 = KJV 62:1); tuv (2898) Heb 65:5 = KJV v. 4; tovah (2896) Heb 65:12 = KJV v. 11; peleg (6388) Heb 65:10 = KJV v. 9, and Ps 1:3; shir (7892) in the title, Heb 65:1; Elohim 3x; YHWH 0x.",
+      "VERIFIED (KJV/LDS text): Psalm 65:1–13; 1:3; 37:7; 62:1; 66:13–14; 67:6; Zechariah 14:16–17; 1 Samuel 1:21; Lamentations 2:7; Isaiah 42:14; Matthew 8:26; 13:47–49; 2 Nephi 2:10; D&C 1:2, 32; Enos 1:27; D&C 59:2.",
+      "VERIFIED (Church footnotes, Dec 2026): 65:2a all → 2 Ne. 2:10; D&C 1:2; 2b Ps. 86:9; 3a purge → D&C 1:32; 4a courts → Ps. 27:4; Enos 1:27; D&C 59:2; 7a stilleth → Ps. 89:9; Matt. 8:26 (23–27); 8a tokens ‘OR signs’; 9a corn ‘HEB grain’; 10a ‘OR growth.’ No JST change.",
+      "VERIFIED (online texts, Dec 2026): Mishnah Taanit 1:3 (Rabban Gamliel: 7 Marheshvan, fifteen days after Sukkot, so the last pilgrim reaches the Euphrates); Brenton LXX 64:1 (‘a Psalm and Song of David’), 64:2 (‘Praise becomes thee, O God, in Sion’), 64:14 (‘rams of the flock are clothed with wool’); Megillah 18a (R. Yehuda of Kefar Gibboraya; best remedy is silence; Rav Dimi: word worth a sela, silence two); Eruvin 19a (R. Yirmeya b. Elazar; hook in the mouth; silent, praises for sufferings, as though offering a sacrifice); Midrash Tehillim 65:1 (Isa 42:14; Lam 2:7; Deut 32:27, 37; Ps 37:7); Rashi 65:2 (the more one praises, the more one detracts), 65:9 (‘Who formed the luminaries’; ‘Who brings about evening’); Rosh Hashanah 8a (R. Meir vs R. Elazar and R. Shimon; Rava: flocks conceive in Adar; animal tithe); Augustine Ps 65 §1 (title, Jeremiah and Ezekiel, transmigration), §2 (Babylon confusion, Jerusalem vision of peace; Cain and Abel; two loves), §9 (sea = world, fish devouring; Matt 13:47–49); Athanasius, Marcellinus (‘The 64th Psalm will meet your need, whenever you desire to sing praise to God’).",
+      "REVIEWER NOTE: Brenton’s LXX title lacks the Jeremiah/Ezekiel addition, which is in the Latin (Vulgate/Old Latin) tradition Augustine used; the Septuagint entry attributes it to the Latin only. The ‘first word as fitting’ explanation of the LXX is an inference from its rendering. Rosh Hashanah 8a: the Elul/Tishrei positions belong to R. Meir and to R. Elazar and R. Shimon respectively, per the Mishnah.",
+      "CLASH CHECK (Dec 2026): ecclesiastes-002 and psalms-001 use Ashurnasirpal II’s Patti-hegalli canal, so it was dropped here; Psalm 1:3 is cited only for the word *peleg*. deuteronomy-011 uses Egypt’s irrigation versus Canaan’s rain and the early and latter rain; this chapter uses neither. leviticus-023 uses Mishnah Rosh Hashanah 1:2 (judged for water at Sukkot); this chapter uses Mishnah Taanit 1:3 instead. psalms-066 uses the Nebre vow stela, so vows here are tied only to the festival. joshua-018 uses Augustine on Psalm 62 for Jerusalem as ‘vision of peace’ built on Jebus; the Augustine entry here makes a different point (two cities, two loves). psalms-055 cites Megillah 18a for a different passage. Eruvin 19a, Rosh Hashanah 8a, Midrash Tehillim 65 and Augustine on Psalm 65 appear in no other chapter."
+    ]
+  }
+}

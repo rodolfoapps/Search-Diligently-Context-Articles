@@ -57,7 +57,7 @@
     }
   ],
   "structure": {
-    "type": "parallel-panels",
+    "type": "sequence",
     "summary": "Three panels, each moving from complaint to a promise of praise.",
     "rows": [
       {
@@ -100,23 +100,23 @@
     {
       "group": "restoration",
       "source": "Church footnote; Doctrine and Covenants",
-      "date": "1979 LDS edition; 1833",
-      "text": "The footnote to “fight” in v. 1 points to Isaiah 49:25 and to the Lord’s promise to the Missouri Saints that he would fight their battles and their children’s battles. That promise is conditional in its setting, tied to their keeping his commandments and offering peace first. The same chain of footnotes also cites D&C 105:14, where the Lord again says he will fight their battles.",
+      "date": "1979 LDS edition; 1833–1834",
+      "text": "The footnote to “fight” in v. 1 points to Isaiah 49:25 and to a revelation given to Saints driven from their homes in Missouri. There the Lord says he would fight his people’s battles, and their children’s, but sets the promise inside a law he says he gave to his ancient people: they were to offer peace three times and go to war only at his command. The same footnote also cites D&C 105:14, “I will fight your battles.”",
       "cite": "Psalm 35:1, footnote b; D&C 98:37; 105:14"
     },
     {
       "group": "restoration",
       "source": "Church footnote; Doctrine and Covenants",
       "date": "1979 LDS edition; 1831",
-      "text": "On “the poor” in v. 10 the footnote cites the Lord’s blessing on the poor who are pure in heart, whose hearts are broken and whose spirits are contrite. They will see the kingdom of God come for their deliverance. The psalm’s poor man, rescued from one too strong for him, becomes a type of the humble Saints.",
+      "text": "On “the poor” in v. 10 the footnote cites the Lord’s blessing on the poor who are pure in heart, whose hearts are broken and whose spirits are contrite. They will see the kingdom of God come for their deliverance. The psalm’s poor man, rescued from one too strong for him, becomes a type of the humble Saints. The footnote also cites Isaiah 25:4, where the LORD is a strength to the poor and needy in distress.",
       "cite": "Psalm 35:10, footnote b; D&C 56:18–19"
     },
     {
       "group": "jewish",
       "source": "Mekhilta of Rabbi Ishmael",
       "date": "c. 3rd century AD",
-      "text": "Commenting on “The LORD is a man of war” (Exodus 15:3), the Mekhilta lists the ways God showed himself to Israel: as a rider, in armor and helmet, with bow and arrows. For the spear and for shield and buckler it cites vv. 2–3 of this psalm. The rabbis read David’s request literally as one of the forms in which God has been seen fighting for his people.",
-      "cite": "Mekhilta de-Rabbi Yishmael, Shirah 4"
+      "text": "Commenting on “The LORD is a man of war” (Exodus 15:3), the Mekhilta lists the ways God showed himself to Israel at the sea: as a rider, in armor and helmet, with bow and arrows. For the spear and for shield and buckler it cites vv. 2–3 of this psalm. Then it adds a caution: God needs none of this gear, for “the LORD is his name,” and he fights with his name alone.",
+      "cite": "Mekhilta de-Rabbi Yishmael, Shirah 4:2–3"
     },
     {
       "group": "jewish",
@@ -136,14 +136,14 @@
       "group": "jewish",
       "source": "Babylonian Talmud, Bava Metzia",
       "date": "c. AD 500",
-      "text": "Rava read the rare word in v. 15 as a pun on blood. David says that even if his tormentors tore his flesh, no blood would flow, so thin had he become from fasting over his sin with Bathsheba. He then complains that they mock him about it in public. From this the Talmud teaches that shaming another person in public is worse than adultery itself.",
+      "text": "Rava read the rare word in v. 15 as a pun on blood. David says that even if his tormentors tore his flesh, no blood would flow, so thin had he become from fasting over his sin with Bathsheba. He then complains that they mock him about it in public. From this the Talmud draws a startling rule: a man would do better to risk an act that might be adultery than to shame another person in public.",
       "cite": "b. Bava Metzia 59a"
     },
     {
       "group": "early-christian",
       "source": "Gospel of John",
       "date": "late 1st century AD",
-      "text": "At the Last Supper Jesus says the world’s hatred of him fulfills what is written in “their law,” “They hated me without a cause.” The words match v. 19 and Psalm 69:4 equally well, and John does not say which he means. Either way, Jesus takes the place of the innocent man in the Psalms whose enemies have no reason for their hatred.",
+      "text": "At the Last Supper Jesus says the world’s hatred of him fulfills what is written in “their law,” “They hated me without a cause.” The words match v. 19 and Psalm 69:4 equally well, and John does not say which he means. Either way, Jesus takes the place of the innocent man in the Psalms whose enemies have no reason for their hatred. He also warns the disciples that the same hatred will fall on them.",
       "cite": "John 15:25"
     },
     {
@@ -157,7 +157,7 @@
       "group": "early-christian",
       "source": "Augustine, Expositions on the Psalms",
       "date": "c. AD 400",
-      "text": "On the last verse, which promises praise “all the day long,” Augustine admits no tongue can keep singing all day. He offers a remedy: “Whatever you do, do well, and you have praised God.” Eating, working and resting can all be praise when they are done honestly.",
+      "text": "On the last verse, which promises praise “all the day long,” Augustine admits that no tongue can keep singing all day, and that his hearers are already tired of his sermon. He offers a remedy: “Whatever you do, do well, and you have praised God.” Eating, working and resting can all be praise when they are done honestly, so the tongue’s praise is carried on by the life.",
       "cite": "Exposition on Psalm 35 (Latin 34), on v. 28"
     },
     {
@@ -181,8 +181,8 @@
       "VERIFIED (KJV/LDS text): Psalm 35:1–28; 7:15; 9:15; 34:7, 20; 38:20; 41:5–9; 59:4; 69:4; Proverbs 22:22–23; 26:27; Ezekiel 19:3–4, 8; Deuteronomy 19:16–19; Exodus 15:3; Isaiah 49:25; John 15:25; D&C 56:18–19; 98:37; 121:1–6.",
       "HEBREW NUMBERING: the title is part of v. 1; Hebrew and KJV verse numbers are the same.",
       "VERIFIED (WLC, heb.py --book Ps): amar ‘say’ (559) ×6: 35:3, 10, 21, 25 ×2, 27. chinnam ‘without cause’ (2600) ×3: 35:7 ×2, 19. riv verb (7378) 35:1; noun (7379) 35:23. gadal ‘magnify’ (1431) 35:26, 27. mal’akh (4397) 35:5, 6. Ps 35:11 yequmun ‘edei chamas (6965, 5707, 2555); Deut 19:16 yaqum ‘ed chamas (6965, 5707, 2555).",
-      "VERIFIED (Church footnotes, Dec 2026): 1a D&C 121:5 (1–6); 1b Isa. 49:25; D&C 98:37; 105:14; 10a Prov. 22:23; 10b Isa. 25:4; D&C 56:18 (18–19); 17a D&C 121:2 (1–6). The D&C 98:37 promise is conditional in context (D&C 98:33–38).",
-      "VERIFIED (online texts, Dec 2026): Mekhilta Shirah 4:2 (God revealed with spear, Ps 35:3; shield and buckler, Ps 35:2); y. Berakhot 1:5 (R. Jeremiah: not like the lizard; Ps 35:10, all bones move); b. Pesachim 118a (R. Yohanan: ‘The breath of all living’); Nishmat quotes Ps 35:10 (Siddur Ashkenaz, Sefaria); b. Bava Metzia 59a (Rava on damu, Ps 35:15; David’s fasting for Bathsheba; public shaming worse); Augustine on LXX 34 §13 (Head speaks v. 11; ‘He knew not sin … not by not judging, but by not committing’) and on v. 28 (‘Whatever you do, do well, and you have praised God’); Athanasius, Marcellinus 17 (twenty-fifth, thirty-fourth and forty-second psalms; God alone just judge).",
+      "VERIFIED (Church footnotes, Dec 2026): 1a D&C 121:5 (1–6); 1b Isa. 49:25; D&C 98:37; 105:14; 10a Prov. 22:23; 10b Isa. 25:4; D&C 56:18 (18–19); 17a D&C 121:2 (1–6). D&C 98:37 sits within the law ‘I gave unto mine ancients’ (98:33–36: peace offered three times, battle only at the Lord’s command).",
+      "VERIFIED (online texts, Dec 2026): Mekhilta Shirah 4:2–3 (God revealed with spear, Ps 35:3; shield and buckler, Ps 35:2; 4:3 he wars with his name, not with these appurtenances); y. Berakhot 1:5 (R. Jeremiah: not like the lizard; Ps 35:10, all bones move); b. Pesachim 118a (R. Yohanan: ‘The breath of all living’); Nishmat quotes Ps 35:10 (Siddur Ashkenaz, Sefaria); b. Bava Metzia 59a (Rava on damu, Ps 35:15; David’s fasting for Bathsheba; public shaming worse); Augustine on LXX 34 §13 (Head speaks v. 11; ‘He knew not sin … not by not judging, but by not committing’) and on v. 28 (‘Whatever you do, do well, and you have praised God’); Athanasius, Marcellinus 17 (twenty-fifth, thirty-fourth and forty-second psalms; God alone just judge).",
       "Hunting with pit and net: from Ezekiel 19:4, 8 and Psalm 9:15; no extra-biblical source cited. ‘No public prosecutor’ is a general description of Israelite procedure (Deuteronomy 19:16–17; 2 Samuel 15:2–4); flagged as interpretive.",
       "CLASH CHECK (Dec 2026): ecclesiastes-009 uses the Stele of the Vultures net; psalms-044 and psalms-017 use the Egyptian awakening of the god; deuteronomy-019 and psalms-069 use Hammurabi on false accusers; several chapters use the Yavneh-Yam petition. All avoided. psalms-013 uses D&C 121:1–3, 7 for God hidden and ‘how long’; this chapter uses D&C 121:4–5 for God as avenger. psalms-069 lists John 15:25 only as a parallel. Ezekiel 19 and Deuteronomy 19:16 are not used for this point elsewhere."
     ]
