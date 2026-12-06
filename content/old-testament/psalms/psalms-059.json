@@ -61,34 +61,40 @@
     "summary": "Parallel panels (A B C / A′ B′ C′): plea, dog refrain and confidence, then the same three again.",
     "rows": [
       {
-        "label": "A",
-        "ref": "59:1-5",
-        "text": "Deliver me; awake to visit the heathen (Selah)"
+        "left": {
+          "label": "A",
+          "ref": "59:1-5",
+          "text": "Deliver me; awake to visit the heathen (Selah)"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "59:11-13",
+          "text": "Slay them not; consume them; God ruleth in Jacob (Selah)"
+        }
       },
       {
-        "label": "B",
-        "ref": "59:6-7",
-        "text": "At evening they return like dogs"
+        "left": {
+          "label": "B",
+          "ref": "59:6-7",
+          "text": "At evening they return like dogs"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "59:14-15",
+          "text": "At evening let them return like dogs"
+        }
       },
       {
-        "label": "C",
-        "ref": "59:8-10",
-        "text": "But thou: his strength, I will wait upon thee"
-      },
-      {
-        "label": "A′",
-        "ref": "59:11-13",
-        "text": "Slay them not; consume them; God ruleth in Jacob (Selah)"
-      },
-      {
-        "label": "B′",
-        "ref": "59:14-15",
-        "text": "At evening let them return like dogs"
-      },
-      {
-        "label": "C′",
-        "ref": "59:16-17",
-        "text": "But I: my strength, I will sing unto thee"
+        "left": {
+          "label": "C",
+          "ref": "59:8-10",
+          "text": "But thou: his strength, I will wait upon thee"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "59:16-17",
+          "text": "But I: my strength, I will sing unto thee"
+        }
       }
     ],
     "notes": [

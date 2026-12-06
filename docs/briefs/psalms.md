@@ -12,7 +12,7 @@ Read `docs/BATCH_BRIEF.md` first and follow it, with these substitutions and add
 - **Commits:** the orchestrator may commit your files mid-work as WIP. Don't commit yourself.
 - **All Bible references and verse numbers in the JSON follow the KJV.**
 - **Hebrew numbering:** In Hebrew, a psalm's superscription is verse 1 (sometimes vv. 1–2, e.g. Ps 51, 52, 54, 60), so Hebrew verse numbers run one or two ahead of the KJV in titled psalms. KJV and Hebrew psalm numbers are the same. Use KJV verse numbers in the JSON; note the offset in `review.checks`.
-- **One psalm per file; psalms are short.** Overview 90–160 words still; the Breakdown is by stanza (3–6 rows). Structure: real chiasms, acrostics (9–10, 25, 34, 37), refrains (42–43, 46), parallelism — name them only where they're there.
+- **One psalm per file; psalms are short.** Overview 90–160 words still; the Breakdown is by stanza (3–6 rows; the validator requires at least 5 rows for chapters of 10+ verses). Structure: real chiasms, acrostics (9–10, 25, 34, 37), refrains (42–43, 46), parallelism — name them only where they're there.
 - **Unit tab:** each psalm sits in one subsection; the unit notes should place the psalm in its collection (e.g. the 15–24 group, the Korah psalms).
 - **Traditions length:** psalms are short; 700–1100 words of Traditions is still required. Don't pad; use real reception.
 - **Avoid repeating yourselves:** many Psalms writers work in parallel. The same commentator (Augustine, Rashi, Radak, Midrash Tehillim) will recur — that's fine, but each entry must discuss its own psalm. Don't repeat a background parallel.
