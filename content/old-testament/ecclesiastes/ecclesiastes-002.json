@@ -110,10 +110,10 @@
     },
     {
       "group": "jewish",
-      "source": "Babylonian Talmud",
-      "date": "c. AD 500",
-      "text": "The sages noticed that v. 2 seems to condemn laughter and mirth while 8:15 says “I commended mirth.” They resolved it by distinguishing kinds of joy. In one version, the laughter God shares with the righteous in the world to come is praised, and the good fortune he lets the wicked laugh over in this world is not.",
-      "cite": "b. Shabbat 30b"
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi, following Midrash Tanchuma, explains how Solomon could plant “all kind of fruits” (v. 5) in one land. In his wisdom Solomon knew the veins of the earth, which one ran to Cush and which to a land of carobs, and planted pepper or carob over the right vein. All those veins, the midrash says, lead back to Zion, from which the world was founded (Psalm 50:2).",
+      "cite": "Rashi on Ecclesiastes 2:5 (citing Midrash Tanchuma)"
     },
     {
       "group": "jewish",
@@ -176,7 +176,7 @@
     "sources": [
       "Church footnotes to Ecclesiastes 2 (churchofjesuschrist.org study API, LDS edition)",
       "Come, Follow Me—For Home and Church: Old Testament 2026, September 7–13 (churchofjesuschrist.org)",
-      "b. Shabbat 30b; b. Sanhedrin 20b; b. Gittin 68b (Sefaria, Davidson edition); Kohelet Rabbah 2:2, 2:24 (Sefaria Midrash Rabbah 2022)",
+      "b. Sanhedrin 20b; b. Gittin 68b (Sefaria, Davidson edition); Kohelet Rabbah 2:2, 2:24 (Sefaria Midrash Rabbah 2022); Rashi on Ecclesiastes 2 (Metsudah, Sefaria)",
       "Targum to Ecclesiastes, trans. C. D. Ginsburg, Coheleth (London, 1861), via Sefaria",
       "Gregory Thaumaturgus, Metaphrase of Ecclesiastes (ANF 6); Augustine, City of God 17.20 (NPNF 1.2) (newadvent.org)",
       "Gregory of Nyssa, Homilies on Ecclesiastes 4, extract trans. A. Maguire (earlychurchtexts.com); Huffmaster, Berkeley Journal of Religion and Theology 5.1",
@@ -189,9 +189,10 @@
       "VERIFIED (WLC, heb.py --book Eccl and show 2:4–8): li (‘for me’) 8x in 2:4–8 (v. 4 twice, 5, 6, 7 twice, 8 twice); amal noun (5999) 9x (vv. 10, 10, 11, 18, 19, 20, 21, 22, 24) and verb (5998) 4x (vv. 11, 19, 20, 21), all from v. 10 on; ani (589) 12x, last at v. 24; pardes (6508) at 2:5.",
       "VERIFIED (KJV/LDS text): Ecclesiastes 2:1–26; 1:14; 3:12–13; 5:18; 8:15; 9:7; 1 Kings 7:1; 9:28; 10:10–14, 21–27; Luke 12:16–21; D&C 88:121.",
       "VERIFIED (Church sources, Dec 2026): footnotes 2:1a (Prov. 14:13; D&C 88:121), 2:4a (1 Kgs. 7:1 (1–12)), 2:8a (1 Kgs. 9:28; 10:10 (10–14)), 2:24a (Luke 12:19 (19–21)); Come, Follow Me 2026 (Ecclesiastes 1–3; 12: ‘Mortal life is temporary’; vanity = temporary and often unimportant).",
-      "VERIFIED (online texts, Dec 2026): b. Shabbat 30b (2:2 vs 8:15 and 7:3); Kohelet Rabbah 2:2 (circuses and theaters; Elisheva bat Aminadav’s four joys); b. Sanhedrin 20b (Reish Lakish: world, Israel, Jerusalem, bed, staff; Rav and Shmuel: staff or cloak); b. Gittin 68b; Targum 2:4–5, 18 (temple, hall of hewn stone, vineyards in Jabne for libations, trees from India brought by spirits, Rehoboam and Jeroboam); Kohelet Rabbah 2:24 (eating and drinking = Torah and good deeds; R. Yona on 8:15); Thaumaturgus Metaphrase ch. 2 (‘bond-slave of all miserable delights’; ‘the perfect good does not consist in eating and drinking’); Jerome on 2:24 (true food and drink in the Scriptures, from the flesh and blood of the Lamb); City of God 17.20.",
+      "VERIFIED (online texts, Dec 2026): Rashi 2:5 (Midrash Tanchuma: Solomon knew the veins of the earth; Cush, pepper, carob; all veins lead to Zion, Ps 50:2); Kohelet Rabbah 2:2 (circuses and theaters; Elisheva bat Aminadav’s four joys); b. Sanhedrin 20b (Reish Lakish: world, Israel, Jerusalem, bed, staff; Rav and Shmuel: staff or cloak); b. Gittin 68b; Targum 2:4–5, 18 (temple, hall of hewn stone, vineyards in Jabne for libations, trees from India brought by spirits, Rehoboam and Jeroboam); Kohelet Rabbah 2:24 (eating and drinking = Torah and good deeds; R. Yona on 8:15); Thaumaturgus Metaphrase ch. 2 (‘bond-slave of all miserable delights’; ‘the perfect good does not consist in eating and drinking’); Jerome on 2:24 (true food and drink in the Scriptures, from the flesh and blood of the Lamb); City of God 17.20.",
       "VERIFIED (secondary): Gregory of Nyssa Homily 4 on 2:7 (dominion over irrational creatures only; ‘for how many obols did you value the image of God?’; who sold, who bought) via Maguire translation and Huffmaster; ‘most scathing critique’ is the scholars’ characterization. Banquet Stele: canal from the Upper Zab named Patti-hegalli (usually glossed ‘canal of abundance’); trees and plants from lands marched through and mountains crossed (cedar, cypress, juniper, date palm, olive, pomegranate). Dialogue of Pessimism: c. 1000 BC or soon after; master–slave stanzas on palace, dining, hunting, love, sacrifice, lending, public benefit; ending ‘what then is good? to have my neck and yours broken…’",
-      "CLASH CHECK (Dec 2026): 1-kings-008 uses the Banquet Stele for the dedication feast (69,574 guests); this chapter uses only its garden and canal, a different fact. The Dialogue of Pessimism appears nowhere else in content/. nehemiah-002 uses pardes as a Persian loanword in its Hermeneutics; here pardes appears only in the brief’s standard Date written line. proverbs-009 uses City of God 17.20 for Wisdom’s house in Proverbs 9; here only its comment on Ecclesiastes’ eating and drinking. Shabbat 30b: here only the 2:2/8:15 contradiction (ch. 1 uses its 1:3 comment; proverbs-026 its Proverbs passage). Gregory of Nyssa’s Ecclesiastes homilies are not used elsewhere. Sanhedrin 20b appears in 1-kings-004 and others; checked for the Solomon decline passage."
+      "CLASH CHECK (Dec 2026): 1-kings-008 uses the Banquet Stele for the dedication feast (69,574 guests); this chapter uses only its garden and canal, a different fact. The Dialogue of Pessimism appears nowhere else in content/. nehemiah-002 uses pardes as a Persian loanword in its Hermeneutics; here pardes appears only in the brief’s standard Date written line. proverbs-009 uses City of God 17.20 for Wisdom’s house in Proverbs 9; here only its comment on Ecclesiastes’ eating and drinking. Shabbat 30b: here only the 2:2/8:15 contradiction (ch. 1 uses its 1:3 comment; proverbs-026 its Proverbs passage). Gregory of Nyssa’s Ecclesiastes homilies are not used elsewhere. Sanhedrin 20b appears in 1-kings-004 and others; checked for the Solomon decline passage.",
+      "CLASH CHECK (Dec 2026, final): b. Shabbat 30b on mirth (2:2 vs 7:3 and 8:15) is used by ecclesiastes-007 and ecclesiastes-008, so this chapter’s Shabbat 30b entry was replaced with Rashi on 2:5; ‘pepper’ and the veins-of-the-earth midrash appear nowhere else."
     ]
   }
 }

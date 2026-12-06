@@ -1,0 +1,172 @@
+{
+  "book": "Psalms",
+  "chapter": 27,
+  "status": "draft",
+  "overview": "The LORD is David’s light and salvation, so whom should he fear? His enemies have stumbled; an army could camp around him and he would still be confident. His one desire is to live in the LORD’s house, to behold his beauty, and to be hidden there in trouble. Then the tone changes to pleading: hear me, do not hide thy face, do not forsake me. Even if father and mother forsake him, the LORD will take him in. He asks to be led on a plain path past false witnesses, and ends telling himself, or his hearer, to wait on the LORD.\n\nThe two halves sound like different prayers, one confident and one pleading. Shared words bind them, and the order matters. The psalm moves from certainty to petition and ends with waiting, so the confidence of vv. 1–6 is something the pleader has to hold on to, not a place he has already reached.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The Greek Septuagint title adds “before he was anointed,” placing it in David’s early years; the Hebrew gives no occasion. Scholarly dates range from the monarchy to after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title is part of v. 1 in Hebrew, so verse numbers agree. Verse 13 is an unfinished sentence in Hebrew; the KJV supplies “I had fainted” in italics to complete it."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshippers at the sanctuary. The psalm speaks of the LORD’s house, temple and tabernacle, and of offering “sacrifices of joy” there (vv. 4–6)."
+    }
+  ],
+  "hermeneutics": "In early Mesopotamian temples a worshipper could leave a stand-in. At Tell Asmar, ancient Eshnunna, excavators in 1933–34 found twelve stone figures buried under the floor of a temple of the god Abu, made in the early third millennium BC. They are not gods but worshippers, set up to stand before the god in perpetual prayer for the people who gave them, and old ones were buried to make room for new. Verse 4 asks for what such a statue was meant to provide, a place before God for every day of a life. The psalmist wants to be there himself, “to behold the beauty of the LORD.”\n\nAbandoned infants were common enough in Babylonia to have their own legal vocabulary. Old Babylonian texts describe a foundling as a child snatched from a dog’s mouth, and one name given to such children was Ša-pī-kalbi, “he of the dog’s mouth.” Model contracts record adults taking in exposed babies as their own. Verse 10 draws on that world: “When my father and my mother forsake me, then the LORD will take me up.” The Hebrew verb, *asaf*, means to gather in, the word Judges 19:15 uses for taking a stranger into one’s house. The LORD is pictured as the one who takes in the child left outside.",
+  "breakdown": [
+    {
+      "range": "27:1-3",
+      "label": "Light and salvation: whom shall I fear?"
+    },
+    {
+      "range": "27:4-6",
+      "label": "One thing desired: to dwell in the LORD’s house"
+    },
+    {
+      "range": "27:7-10",
+      "label": "Hear me; hide not thy face; though parents forsake"
+    },
+    {
+      "range": "27:11-12",
+      "label": "Lead me in a plain path past false witnesses"
+    },
+    {
+      "range": "27:13-14",
+      "label": "Believing to see goodness; wait on the LORD"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Two halves, confidence (vv. 1–6) and plea (vv. 7–12), with a closing word to wait. No chiasm.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "27:1-6",
+        "text": "Confidence: no fear, one desire, the house of the LORD"
+      },
+      {
+        "label": "2",
+        "ref": "27:7-12",
+        "text": "Plea: seek thy face, forsake me not, lead me"
+      },
+      {
+        "label": "3",
+        "ref": "27:13-14",
+        "text": "Close: believe, and wait on the LORD"
+      }
+    ],
+    "notes": [
+      "**Words across the halves:** “salvation” (vv. 1, 9), “foes” (vv. 2, 12), war and false witnesses that “rise up” (vv. 3, 12), and “heart” (vv. 3, 8, 14) appear on both sides of the turn at v. 7.",
+      "**Seeking:** the Hebrew verb “seek” comes three times, once for the temple (v. 4) and twice for God’s face (v. 8), and “face” comes three times (vv. 8 twice, 9).",
+      "**Life:** the word runs through the psalm, from “the strength of my life” (v. 1) to “all the days of my life” (v. 4) to “the land of the living” (v. 13)."
+    ]
+  },
+  "unit": {
+    "current": "david-trust",
+    "notes": [
+      "Psalm 27 is the third of four prayers (25–28) that look toward the sanctuary at the start of the subsection of trust and thanksgiving. It shares Psalm 26’s love of the LORD’s house (26:8; 27:4), repeats Psalm 25’s request to be taught God’s way (25:4; 27:11), and hands its cry “Hear, O LORD” (v. 7) to Psalm 28 (28:2).",
+      "**Forward:** Isaiah gives the same promise as v. 10 in the mother’s case: she may forget her child, “yet will I not forget thee” (Isaiah 49:15)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 101",
+      "date": "1833",
+      "text": "The Church’s footnote to v. 8, where God says “Seek ye my face,” points to a revelation given after the Saints were driven from Jackson County, Missouri. It tells them to “seek the face of the Lord always,” so that in patience they may possess their souls. Like the psalm, it is addressed to people under persecution, and it pairs seeking God’s face with patient waiting, the psalm’s closing word.",
+      "cite": "Psalm 27:8, footnote a; D&C 101:38"
+    },
+    {
+      "group": "restoration",
+      "source": "D&C 98",
+      "date": "1833",
+      "text": "The footnote to the final command, wait on the LORD (v. 14), points to D&C 98, given in August 1833 amid the persecution of the Saints in Missouri. They are to wait patiently on the Lord, for their prayers “have entered into the ears of the Lord of Sabaoth,” and their afflictions will work together for their good. The psalm ends with the command to wait; the revelation adds the assurance that the prayer has already been heard.",
+      "cite": "Psalm 27:14, footnote a; D&C 98:2–3"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnote on “dwell”",
+      "date": "LDS edition of the King James Bible, 1979",
+      "text": "The footnote to “dwell” in v. 4 gathers Restoration passages on dwelling with God. Those who receive celestial glory “shall dwell in the presence of God and his Christ forever and ever,” and no unclean thing can dwell there. Read beside these, the wish to live in the LORD’s house all one’s days points beyond the temple to life in God’s presence.",
+      "cite": "Psalm 27:4, footnote a; D&C 76:62; Moses 6:57; 1 Nephi 10:21"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 4",
+      "date": "published 1830",
+      "text": "A thematic link, not a footnote. Nephi’s psalm asks the Lord to let him “be strict in the plain road” and to make a way of escape before his enemies. Psalm 27:11 asks for a plain path because of enemies. Both prayers ask for an open road where enemies set traps.",
+      "cite": "2 Nephi 4:32–33; Psalm 27:11"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah",
+      "date": "c. AD 400–500",
+      "text": "The rabbis read v. 1 against the calendar: “my light” is the New Year, when the world is judged, and “my salvation” is the Day of Atonement. The evildoers who come to eat the psalmist’s flesh (v. 2) are the guardian angels of the nations, who accuse Israel before God of idolatry. The psalm becomes Israel’s prayer through the days of judgment.",
+      "cite": "Leviticus Rabbah 21:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "In the Hebrew text the word for “unless” in v. 13 carries scribal dots above it. The Talmud explains them with a teaching of Rabbi Yosei: David said he was sure God gives a good reward to the righteous in the world to come, but not sure he himself had a share among them. The dots mark that doubt, so v. 13 becomes a confession of uncertainty from the most confident of psalms.",
+      "cite": "b. Berakhot 4a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "Rabbi Hama son of Rabbi Hanina reads the doubled command of v. 14, wait on the LORD, as advice for unanswered prayer. Whoever prays and sees he is not answered should pray again, since the verse says to wait and then wait again. Rashi’s commentary on the verse repeats the point: if your prayer is not accepted, strengthen your hope and hope once more.",
+      "cite": "b. Berakhot 32b; Rashi on Psalm 27:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads v. 10 bluntly. Father and mother, he says, thought of their own pleasure when the child was conceived and then turned away from each other. It is the Holy One who guards the drop and forms the child in the womb, so the LORD takes up the child from the beginning.",
+      "cite": "Rashi on Psalm 27:10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century AD",
+      "text": "Athanasius gives this psalm to the person whose enemies line up rank upon rank and look on him with contempt, as if he had not yet been visited by grace. Do not cower, he says, but sing Psalm 27. His wording takes up the Greek title, which sets the psalm before David was anointed, when Saul’s men could still despise him.",
+      "cite": "Letter to Marcellinus 17 (Psalm 26 in his Greek numbering)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392–422",
+      "text": "For Augustine the speaker is “Christ’s young soldier” coming to the faith. The one thing desired in v. 4 is to persevere until the believer sees God face to face. Father and mother in v. 10 are the earthly kingdom and city into which he was born, which leave him as he seeks God, and then the Lord takes him up.",
+      "cite": "Exposition on Psalm 27 (Latin 26), 1, 4, 10"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org: Psalm 27 chapter heading and footnotes",
+      "Septuagint Psalm 26 (Brenton 1851, ebible.org)",
+      "Tell Asmar Hoard: Wikipedia, ISAC (Oriental Institute) lesson plan, Met Museum and World History Encyclopedia summaries",
+      "Old Babylonian foundling terms: CDLJ 2014:2 (‘Two Old Babylonian Model Contracts’); van Wyk, JSEM, on OB adoption (search summaries)",
+      "Leviticus Rabbah 21:4 (Sefaria 2022); b. Berakhot 4a, 32b (William Davidson ed., Sefaria); Rashi on Psalms (Rosenberg, Sefaria)",
+      "Augustine, Expositions on the Psalms (NPNF, newadvent.org 1801027); Athanasius, Letter to Marcellinus 17 (Gregg translation PDF; CSMV translation online)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Ps): ledawid is part of Heb 27:1, numbering agrees. yesha (3468) vv. 1, 9; tsar (6862) vv. 2, 12; qum (6965) vv. 3, 12; lev (3820) vv. 3, 8, 14; biqqesh (1245) vv. 4, 8, 8; panim (6440) vv. 8, 8, 9; hayyim (2416) vv. 1, 4, 13; qavah (6960) v. 14 twice; v. 10 ya’asfeni (622); Judges 19:15 me’assef (622) ‘took them into his house’.",
+      "VERIFIED (KJV/LDS text): Psalm 27:1–14; 25:4; 26:8; 28:2; Judges 19:15; Isaiah 49:15; D&C 101:38; D&C 98:2–3; D&C 76:62; Moses 6:57; 1 Nephi 10:21; 2 Nephi 4:32–33.",
+      "VERIFIED (Church footnotes, Dec 2026): 1 fear → D&C 3:7 (5–9); 4 dwell → 1 Ne. 10:21; Morm. 7:7; D&C 76:62 (50–62); Moses 6:57; 4 inquire ‘OR contemplate’; 8 seek face → Ether 12:41; D&C 101:38; TG God, Privilege of Seeing; 14 wait → Ps. 37:34; Prov. 20:22; D&C 98:2 (2–3). 2 Nephi 4:32–33 is not footnoted and is labeled a thematic link. No JST change. Footnote letters matched by order on the page; reviewer may confirm.",
+      "VERIFIED (online texts, Dec 2026): Lev. Rabbah 21:4 (my light = New Year; my salvation = Yom Kippur; evildoers = guardian angels of the nations); b. Berakhot 4a (dots over luleh; R. Yosei; unsure of a share in the world to come); b. Berakhot 32b (R. Hama b. R. Hanina: not answered, pray again; Ps 27:14); Rashi 27:10, 27:14; LXX 26 title ‘before he was anointed’ (Brenton); Augustine on Ps 27 secs. 1, 4, 10 (‘Christ’s young soldier’); Athanasius, Marcellinus 17 (Gregg: ‘as if you have not yet been visited by grace… sing the twenty-sixth psalm’; CSMV ‘not yet anointed’).",
+      "VERIFIED (secondary): Tell Asmar Hoard, 12 statues (10 male, 2 female), found 1933–34 in the Square Temple of Abu at Eshnunna (Frankfort, Oriental Institute); Early Dynastic, c. 2900–2600 BC (Met); adorants in perpetual worship; damaged statues buried to make room. OB foundling ‘snatched from a dog’s mouth’; name ša-pī-kalbi; model contract of a priestess adopting an exposed baby (CDLJ 2014:2).",
+      "CLASH CHECK (grep content/, Dec 2026): Seder Olam 18 on v. 5 (Joash hidden in the temple) is used in 2-kings-011 and 2-chronicles-022/023, so it is not used here. b. Berakhot 4a appears in 2-samuel-009 and exodus-011, and b. Berakhot 32b in proverbs-013, for other passages. The Akkadian ‘see the face’ idiom (exodus-033 and others) and the Sargon birth legend (exodus-002) are not used. No other chapter uses the Tell Asmar statues or the OB foundling terms."
+    ]
+  }
+}
