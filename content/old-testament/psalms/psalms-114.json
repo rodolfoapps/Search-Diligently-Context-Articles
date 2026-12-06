@@ -1,0 +1,192 @@
+{
+  "book": "Psalms",
+  "chapter": 114,
+  "status": "draft",
+  "overview": "Psalm 114 tells the exodus in eight short lines. When Israel left Egypt, a people of strange language, Judah became God’s sanctuary and Israel his dominion. The sea saw it and fled, and the Jordan turned back; the mountains skipped like rams and the hills like lambs. Then the poet turns and asks them why: what ailed you, sea, that you fled? The answer is a command to the whole earth to tremble before the Lord, the God of Jacob, who turned the rock into a pool of water.\n\nNotice what the psalm holds back. God is not named in the first six verses. The sea flees and the mountains leap, and the reader is not told from whom. Only in v. 7 is he named, and even then not by the name YHWH but as “the Lord” and “the God of Jacob.” The waters’ fear makes his presence felt before he is named.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription and no author is named. The psalm stands in the Hallel collection, Psalms 113–118."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its mention of Judah and Israel side by side (v. 2) has suggested a date in the monarchy to some scholars; others date it after the exile."
+    },
+    {
+      "label": "Date of events",
+      "text": "The exodus and the Jordan crossing. On the traditional reckoning of 1 Kings 6:1, about 1446 and 1406 BC; many scholars prefer the 13th century BC."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. With no title, Hebrew and KJV verse numbers match. The Greek Septuagint and the Latin Vulgate join Psalms 114 and 115 as one psalm (their Psalm 113)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "The sea: Exodus 14:21–22. The Jordan: Joshua 3:16. The trembling mountain: Exodus 19:18. Water from the rock: Exodus 17:6 and Numbers 20:11."
+    }
+  ],
+  "hermeneutics": "Egypt’s great hymn to the Aten, from the reign of Akhenaten (14th century BC), thanks the sun-god for making peoples different: “The tongues are divers in speech,” their forms and skins distinct, for he “makest different the strangers” (Breasted’s translation, 1912). Seen from Egypt, foreign speech was one sign of the outsider. Psalm 114 looks from the other side. For Israel it was Egypt that was the people of strange language (v. 1); the Hebrew word *lo’ez* means to speak unintelligibly, to babble. Psalm 81:5 recalls the same experience in Egypt: “I heard a language that I understood not.” The exodus is remembered as getting out from among people whose speech was foreign.\n\nVerse 8 ends with water in the desert, a gift Egyptian kings claimed for themselves. On the gold road east of Edfu, Seti I (reigned about 1290–1279 BC) cut a well and a small temple, and his inscription there praises the king who “dug for water in the desert” for the supply of every traveller. When it struck water, it says, the water flowed in great plenty, and those who passed would bless his name (Weigall’s translation, 1909). The psalm’s water comes from no digging at all. God turns flint into a spring, and the only response asked is that the earth tremble before him.",
+  "breakdown": [
+    {
+      "range": "114:1-2",
+      "label": "Out of Egypt: Judah his sanctuary, Israel his dominion"
+    },
+    {
+      "range": "114:3-4",
+      "label": "The sea flees, the Jordan turns, the mountains skip"
+    },
+    {
+      "range": "114:5-6",
+      "label": "The poet asks the sea and the mountains why"
+    },
+    {
+      "range": "114:7-8",
+      "label": "The answer: tremble before the Lord who turns rock into water"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: vv. 5–6 repeat vv. 3–4 line for line as questions, framed by the going out of Egypt and the God who answers.",
+    "frame": {
+      "open": {
+        "ref": "114:1-2",
+        "text": "Israel goes out of Egypt; Judah becomes his sanctuary"
+      },
+      "close": {
+        "ref": "114:7-8",
+        "text": "Tremble before the Lord, the God of Jacob"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "114:3",
+          "text": "The sea fled; Jordan was driven back"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "114:5",
+          "text": "What ailed thee, O sea? Thou Jordan?"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "114:4",
+          "text": "Mountains skipped like rams, hills like lambs"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "114:6",
+          "text": "Ye mountains, that ye skipped like rams?"
+        }
+      }
+    ],
+    "notes": [
+      "**The withheld name:** neither YHWH nor any word for God appears in vv. 1–6; the pronouns “his sanctuary” and “his dominion” in v. 2 have no named antecedent. Verse 7 finally supplies “the Lord” and “the God of Jacob.”",
+      "**Echo as question:** vv. 5–6 reuse the verbs of vv. 3–4 (fled, turned back, skipped) and the same animal pictures, turning report into taunt.",
+      "**Two waters:** the psalm opens with water that runs away (v. 3) and closes with water that springs up where there was none (v. 8)."
+    ]
+  },
+  "unit": {
+    "current": "return",
+    "notes": [
+      "Psalm 114 is the second psalm of the Hallel (113–118) and the one that gives the collection its Passover setting. It stands in Book Five’s opening group (107–119).",
+      "**Back:** Psalm 113 praised a God who lifts the low; this psalm names the lifting, a slave people brought out of Egypt. Joshua 4:23 already paired the Jordan with the sea, as v. 3 does. **Forward:** Psalm 115, “Not unto us,” continues in the Greek and Latin Bibles as part of the same psalm."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "1 Nephi 17 (thematic)",
+      "date": "c. 590 BC",
+      "text": "When Laman and Lemuel mock Nephi for building a ship, he answers with the same two wonders that open and close Psalm 114. By Moses’ word, he says, the Red Sea was divided and Israel passed through on dry ground; and Moses smote the rock, and water came forth for a thirsty people. The link is thematic: Nephi, like the psalmist, reads the sea and the rock as proof of what the Lord can still do.",
+      "cite": "1 Nephi 17:26–29"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes",
+      "date": "1979 LDS edition",
+      "text": "The footnotes tie each line to its event. Verse 1 points to Exodus 13:3, where Moses tells Israel to remember the day they came out of the house of bondage. The fleeing sea of v. 3 points to the dividing of the waters in Exodus 14 and Psalm 78:13, and the rock of v. 8 to the water drawn from the rock at Horeb in Exodus 17:6.",
+      "cite": "Psalm 114:1a, 3a, 8a"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Pesachim",
+      "date": "c. AD 200",
+      "text": "In Beit Hillel’s practice the Hallel before the Passover meal runs to the end of Psalm 114, so this psalm’s last line, the rock turned into a pool, is the last praise before supper. A blessing for redemption follows. Rabbi Tarfon gives it as thanks to the One who redeemed us and our fathers from Egypt, and Rabbi Akiva adds a prayer to be brought to future festivals in peace, rejoicing in a rebuilt Jerusalem.",
+      "cite": "Mishnah Pesachim 10:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim (four merits)",
+      "date": "compiled c. 9th–11th century, with older material",
+      "text": "Rabbi Eleazar ha-Kappar teaches that Israel was redeemed from Egypt for four merits. They did not change their names, they did not change their language, they were not lax in sexual morality, and none of them betrayed the secret they had been told for twelve months. The midrash reads the “people of strange language” of v. 1 as a contrast: Egypt spoke its tongue, and Israel kept its own.",
+      "cite": "Midrash Tehillim 114:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim (Joseph’s coffin)",
+      "date": "compiled c. 9th–11th century, with older material",
+      "text": "What did the sea see that made it flee? One answer in the midrash is the coffin of Joseph, carried out of Egypt and going down into the sea. God said, let the sea flee before the one who fled, for Joseph had fled from Potiphar’s wife, leaving his garment in her hand. The same Hebrew verb, to flee, links Genesis 39:12 with v. 3.",
+      "cite": "Midrash Tehillim 114:4–5; Genesis 39:12"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi and Radak",
+      "date": "11th–12th century",
+      "text": "Rashi explains “strange language” as a language that is not the holy tongue, citing Isaiah 33:19. Radak asks how Israel could fail to understand Egyptian after so many years. He answers that those who worked among the Egyptians must have spoken it, but that in Goshen, among themselves, Israel kept speaking Hebrew.",
+      "cite": "Rashi and Radak on Psalm 114:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "Aramaic; date uncertain, late antiquity or early medieval",
+      "text": "Some texts of the Aramaic Targum answer the psalm’s unspoken question. The sea fled “when the word of the LORD was revealed upon the sea,” and the mountains skipped “when the Torah was given to His people.” In this reading v. 4 is Sinai, and the two verses tell the sea crossing and the giving of the law.",
+      "cite": "Targum Psalms 114:3–4"
+    },
+    {
+      "group": "jewish",
+      "source": "Abraham ibn Ezra",
+      "date": "12th century",
+      "text": "On v. 8 Ibn Ezra draws out the reversal. God dried up the waters of the sea and the Jordan, which are wet by nature, and brought streams, which are wet, out of a rock, which is dry. Only God, he concludes, does a thing and its opposite, splitting sea and rock alike and overturning their nature.",
+      "cite": "Ibn Ezra on Psalm 114:8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "Augustine reads Psalm 114 as prophecy, not mere history, and he finds a clue in what it adds. Joshua says the Jordan stood still, not that it was driven back, and no history tells of mountains skipping. Egypt, whose name he takes to mean affliction, stands for this world, which the Christian must leave by grace; and with Paul he reads the rock as Christ (1 Corinthians 10:1–4).",
+      "cite": "Exposition on Psalm 114 (Latin 113).1–4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Dante Alighieri",
+      "date": "c. 1308–1320",
+      "text": "In the Purgatorio, souls arrive by boat at the shore of the mountain of purgation singing “In exitu Israel de Aegypto,” the Latin opening of this psalm. The letter to Can Grande, traditionally ascribed to Dante though its authorship is disputed, uses the same verse to explain the four senses of scripture. Literally it is the exodus under Moses; allegorically, redemption through Christ; morally, the soul’s conversion from sin to grace; and anagogically, the soul’s departure from corruption into everlasting glory.",
+      "cite": "Purgatorio 2.46; Letter to Can Grande 7"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org: Psalm 114 footnotes, Dec 2026",
+      "J. H. Breasted, Development of Religion and Thought in Ancient Egypt (1912), Aten hymn, p. 327",
+      "A. E. P. Weigall, Travels in the Upper Egyptian Deserts (1909), Kanais (Wadi Abbad) temple of Seti I, via eastern-desert.com",
+      "Mishnah Pesachim 10:6 (Sefaria, William Davidson edition); Midrash Tehillim 114 (Sefaria, Hebrew); Targum Psalms 114 (Sefaria community translation); Rashi on Psalms 114 (Judaica Press); Radak and Ibn Ezra on Psalms 114 (Sefaria, Hebrew); all paraphrased",
+      "Augustine, Expositions on the Psalms 114 (NPNF, newadvent.org/fathers/1801114.htm); Dante, Purgatorio 2; Letter to Can Grande §7 (Georgetown online translation)"
+    ],
+    "checks": [
+      "NUMBERING: no title; Hebrew and KJV verse numbers are the same. LXX/Vulgate Psalm 113 = Hebrew/KJV 114 + 115.",
+      "VERIFIED (KJV/LDS text): Psalm 114:1–8; 81:5; 78:13; Exodus 13:3; 14:21–22; 17:6; 19:18; Numbers 20:11; Joshua 3:16; 4:23; 1 Kings 6:1; Genesis 39:12; Isaiah 33:19; 1 Corinthians 10:1–4; 1 Nephi 17:26–29.",
+      "VERIFIED (WLC, heb.py): YHWH (3068) 0x and Elohim (430) 0x in Ps 114; adon (113) and eloah (433) only in v. 7; nus (5127) vv. 3, 5; sabab (5437) vv. 3, 5; raqad (7540) vv. 4, 6; lo’ez (3937) v. 1.",
+      "VERIFIED (Church site, Dec 2026): footnotes 1a Ex. 13:3; 3a Ex. 14:21 (21–22), Ps. 78:13; 8a Ex. 17:6.",
+      "VERIFIED (Breasted 1912, p. 327): ‘The tongues are divers in speech, / Their forms likewise and their skins are distinguished. / (For) thou makest different the strangers.’",
+      "VERIFIED (Weigall 1909 via eastern-desert.com, Dec 2026): Seti I’s Kanais inscription; the king dug for water in the desert for every traveller; water flowed in great plenty; travellers to bless him. Seti I’s reign dates follow the common low chronology.",
+      "VERIFIED (online texts, Dec 2026): Mishnah Pesachim 10:6 (Hillel to 114:8; blessing of redemption; R. Tarfon, R. Akiva); Midrash Tehillim 114:2 (R. Eleazar ha-Kappar: names, language, sexual morality, secret kept twelve months), 114 (sea saw Joseph’s coffin; ‘let it flee before the one who fled,’ Gen 39:12); Targum 114:3–4 additions (word of the LORD revealed on the sea; Torah given); Rashi 114:1 (not the holy tongue, Isa 33:19); Radak 114:1 (Goshen, Hebrew among themselves); Ibn Ezra 114:8 (dries wet water, brings wet from dry rock; God alone does a thing and its opposite); Augustine on Ps 114 (Latin 113) §1–4 (prophecy, Jordan stood still not driven back, mountains not in history; Egypt = affliction = world; 1 Cor 10:1–6); Can Grande §7 four senses of In exitu; Purgatorio 2.46.",
+      "CLASH CHECK (grep content/, Dec 2026): exodus-014 uses Nahshon (Sotah) and 1 Nephi 4 and 17; numbers-020 uses 1 Nephi 17:29; this chapter uses 1 Nephi 17:26–29 only for the pairing of sea and rock and omits Nahshon. psalms-115 uses Mishnah Pesachim 10:6–7 and Pesachim 118a’s five things; this chapter uses 10:6 only for the redemption blessing after 114:8 and does not use Pesachim 118a. The Sea/River pairing (psalms-046, 066, 093) and Baal shaking the earth are avoided. psalms-104 and ecclesiastes-011 use other lines of the Aten hymn. No other chapter uses Kanais, Can Grande, Purgatorio, Midrash Tehillim 114, Targum 114 or Augustine on Ps 114."
+    ]
+  }
+}
