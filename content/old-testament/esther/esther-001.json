@@ -1,0 +1,195 @@
+{
+  "book": "Esther",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Ahasuerus, who rules 127 provinces from India to Ethiopia, spends 180 days showing his wealth to the princes of Persia and Media, then gives all Susa a seven-day feast in the palace garden. On the seventh day, merry with wine, he sends seven chamberlains to bring Queen Vashti in her crown so the guests can see her beauty. She refuses. The king asks his wise men what the law says, and Memucan warns that every wife in the empire will now despise her husband. Vashti is barred from the king’s presence, and letters go out in every language that each man should rule his own house.\n\nThe empire’s whole apparatus of counsel, law and couriers turns out to answer one woman’s refusal. The king who rules from India to Ethiopia cannot command his own queen, and his remedy announces that failure in every province.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The third year of Ahasuerus (v. 3), about 483 BC, taking him as Xerxes I, as the Bible Dictionary does."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew, with Persian loanwords. The Hebrew book never names God; the Greek version adds six sections, about 107 verses, that name him often. Esther is the only Hebrew Bible book not found among the Dead Sea Scrolls."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Susa (Shushan), a royal capital in Elam, in today’s southwest Iran; the second feast is held in the court of the palace garden (v. 5)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Greek Esther places Mordecai’s dream and a first plot against the king (Addition A) before v. 1 and calls the king Artaxerxes; Josephus, *Antiquities* 11.6.1."
+    }
+  ],
+  "hermeneutics": "Xerxes, whose Persian name *Xshayarsha* lies behind the Hebrew Ahasuerus, had the lands that served him listed in an inscription found at Persepolis and Pasargadae. The list runs from Media and Elam through Babylonia, Egypt and the Greeks to India at one edge and the Nubians of Kush, the Bible’s Ethiopia, at the other. Verse 1 measures the king the way his own monuments did. The story will test that reach against one people “scattered abroad and dispersed” in all those provinces (3:8).\n\nHerodotus says the Persians debated their weightiest business while drinking hard. Whatever pleased them was put to them again the next day when sober, and adopted only if it still pleased them. The Vashti affair follows only half of that custom. The summons comes on the seventh day of drinking, “when the heart of the king was merry with wine” (v. 10), and the council’s answer becomes law at once, written so “that it be not altered” (v. 19). No sober second hearing follows, and 2:1 shows the king remembering Vashti only after his wrath has cooled.\n\nHerodotus also says that after Xerxes put down a revolt in Egypt, in the year after Darius died, he called an assembly of the leading Persians to announce his war on Greece and then spent four years preparing it. The third year of v. 3, about 483 BC, falls in those years, when a 180-day gathering of “the power of Persia and Media” would make sense. Esther never mentions the war. Between this feast and Esther’s crowning in the seventh year (2:16) lie Xerxes’ invasion of Greece and his defeats at Salamis and Plataea.",
+  "breakdown": [
+    {
+      "range": "1:1-4",
+      "label": "Ahasuerus displays his kingdom’s riches for 180 days"
+    },
+    {
+      "range": "1:5-8",
+      "label": "A seven-day feast for all Susa in the garden court"
+    },
+    {
+      "range": "1:9",
+      "label": "Queen Vashti holds a feast for the women"
+    },
+    {
+      "range": "1:10-12",
+      "label": "Summoned to show her beauty, Vashti refuses"
+    },
+    {
+      "range": "1:13-15",
+      "label": "The king asks his seven princes what the law requires"
+    },
+    {
+      "range": "1:16-20",
+      "label": "Memucan: her example will spread to every wife"
+    },
+    {
+      "range": "1:21-22",
+      "label": "Letters in every language: each man rules his house"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from display to crisis to decree.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "1:1-9",
+        "text": "Three feasts: the nobles, the city, the women"
+      },
+      {
+        "label": "2",
+        "ref": "1:10-12",
+        "text": "The summons and the refusal"
+      },
+      {
+        "label": "3",
+        "ref": "1:13-22",
+        "text": "Counsel, law and letters"
+      }
+    ],
+    "notes": [
+      "**Feasts:** *mishteh*, “feast” or “banquet,” comes 3 times here (vv. 3, 5, 9) and 20 times in the book. The story opens with banquets and will turn at Esther’s (5:4–8; 7:1–8).",
+      "**Law:** *dat* comes 4 times (vv. 8, 13, 15, 19). Even the drinking is “according to the law,” and the crisis is settled by asking what the law requires.",
+      "**Sevens:** a seven-day feast (v. 5), the seventh day (v. 10), seven chamberlains (v. 10) and seven princes (v. 14)."
+    ]
+  },
+  "unit": {
+    "current": "queen",
+    "notes": [
+      "Chapters 1–2 form the book’s opening: the queen’s place is emptied in ch. 1 and filled in ch. 2. The book opens with “Now it came to pass in the days of…,” the formula that opens Ruth (Ruth 1:1). Its ending points to “the book of the chronicles of the kings of Media and Persia” (10:2), the kind of source citation Kings uses for Israel’s kings.",
+      "**Forward:** the irrevocable law of v. 19 returns when Haman’s decree cannot be recalled (8:8), and the letters “to every people after their language” (v. 22) go out again twice (3:12; 8:9)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes to vv. 4 and 8",
+      "date": "LDS edition, 1979 (current)",
+      "text": "At “riches” in v. 4 the footnote points to Riplakish, the Jaredite king who had many wives and concubines and taxed his people to build spacious buildings and “an exceedingly beautiful throne,” and to King Noah’s ornate buildings (Mosiah 11:8). At “drinking” in v. 8 it cites Isaiah’s woe on the mighty who drink wine, as Nephi copied it. The footnotes read Ahasuerus’s display as the royal excess the Book of Mormon condemns.",
+      "cite": "Esther 1:4 footnote a; 1:8 footnote a; Ether 10:5–7; Mosiah 11:8; 2 Nephi 15:22"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnote to v. 22",
+      "date": "LDS edition, 1979 (current)",
+      "text": "At the decree that every man should “bear rule” in his own house, the footnote turns to two passages on governing a household: Paul asks how a man who cannot rule his own house can care for the church of God (1 Timothy 3:5). In 1833 the Lord told Frederick G. Williams to “set in order your own house” by teaching his children light and truth (D&C 93:41–43, 50). Ahasuerus orders his households by decree; the footnoted passages make it a duty of teaching.",
+      "cite": "Esther 1:22 footnote b; 1 Timothy 3:4–5; D&C 93:40–43, 50"
+    },
+    {
+      "group": "jewish",
+      "source": "Greek Additions to Esther (Addition A)",
+      "date": "2nd–1st century BC",
+      "text": "Greek Esther opens with a dream. Mordecai sees two great dragons ready to fight, all nations gathering against a righteous people, and a little fountain that becomes a great river. The meaning comes only at the book’s end: “this river is Esther,” and the dragons are Mordecai and Haman. A closing note says the Greek book was brought to Egypt in the fourth year of a Ptolemy and Cleopatra as the “epistle of Phurim.”",
+      "cite": "Additions to Esther 11:2–12 and 10:4–7; 11:1 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, *Antiquities*",
+      "date": "c. AD 93",
+      "text": "Josephus follows the Greek in calling the king Artaxerxes, son of Xerxes. He pictures the feast in a tent held up by gold and silver pillars and says guests were not pressed to drink, though pressing them was the Persian custom. He also gives Vashti a reason: she stayed away out of regard for the Persian laws “which forbid the wives to be seen by strangers.”",
+      "cite": "Antiquities 11.6.1 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "Rabbi Shimon bar Yohai’s students asked why the Jews of that generation deserved destruction, and answered that they ate at Ahasuerus’s feast. He objected that only the Jews of Susa ate there. His own answer was that they had bowed to Nebuchadnezzar’s image, but only for appearance, so God threatened them only for appearance and annulled the decree.",
+      "cite": "b. Megillah 12a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "The rabbis give Vashti a harsher portrait than the text does. Rava says she refused with an insult, calling the king the son of her father’s stableman, since she was of Belshazzar’s line and he drank without getting drunk. Others say she was struck with a disfiguring disease and was ashamed to appear. Measure for measure, they add, she had made Jewish girls work unclothed on the Sabbath.",
+      "cite": "b. Megillah 12b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "A baraita identifies Memucan with Haman, “prepared” (*mukhan*) to bring calamity on the Jews. Rava finds a providence in v. 22. People laughed at a decree telling every man to rule his house, since even a weaver is master in his own home. Because they took the first letters as a joke, they were slow to act on the king’s later letters ordering the Jews destroyed (3:13).",
+      "cite": "b. Megillah 12b"
+    },
+    {
+      "group": "jewish",
+      "source": "Pirkei de-Rabbi Eliezer",
+      "date": "c. 8th century",
+      "text": "Rabbi Jose says the kings of Media made their women dance unclothed before their guests, and Vashti, a king’s daughter, refused, so the king had her killed. When the wine wore off he wept. Where the Talmud makes Memucan Haman, this midrash gives the counsel to Daniel, who comforted the king from Genesis 3:16 that a husband shall rule over his wife, and so opened the way for Esther.",
+      "cite": "Pirkei de-Rabbi Eliezer 49 (Friedlander, 1916)"
+    },
+    {
+      "group": "jewish",
+      "source": "Abraham ibn Ezra",
+      "date": "12th century",
+      "text": "His introduction takes up the missing name. He rejects the idea that “another place” in 4:14 is a veiled name for God. His answer, also credited to Saadia Gaon: Mordecai wrote the book and sent copies across the empire, and the Persians copied it into their royal chronicles (10:2), where idolaters would have put their gods’ names in place of the LORD’s. So Mordecai left the name out to protect it.",
+      "cite": "Ibn Ezra on Esther, Introduction"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "c. AD 404–406",
+      "text": "Translating Esther from Hebrew for the Latin Vulgate, Jerome complained that the book had been corrupted by translators and stretched with additions. He rendered the Hebrew and moved the Greek-only passages to the end, with a note that what follows was found in the common Greek edition, not the Hebrew. That is why Latin and older English Bibles number the additions Esther 10:4–16:24.",
+      "cite": "Preface to Esther; Vulgate note after Esther 10:3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, *City of God*",
+      "date": "c. AD 425",
+      "text": "Placing Esther in his history of the world, Augustine groups it with Ezra as history rather than prophecy. He describes it as relating, “for the praise of God,” events of the period after the return from Babylon.",
+      "cite": "City of God 18.36"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Fox, Character and Ideology in the Book of Esther (2nd ed., 2001); Levenson, Esther (OTL, 1997); Moore, Esther (Anchor Bible, 1971) and Daniel, Esther and Jeremiah: The Additions (1977)",
+      "Xerxes’ ‘daiva’ inscription XPh (Kent; livius.org)",
+      "Herodotus 1.133; 7.7–8, 20 (Macaulay, 1890, Project Gutenberg)",
+      "Josephus, Antiquities 11.6.1 (Whiston, Project Gutenberg); Additions to Esther (KJV Apocrypha, Project Gutenberg #124)",
+      "b. Megillah 12a–b (William Davidson ed., Sefaria); Pirkei de-Rabbi Eliezer 49 (Friedlander 1916, Sefaria); Ibn Ezra on Esther, Introduction (Sefaria); b. Bava Batra 15a",
+      "Jerome, Preface to Esther (Edgecomb trans., fourthcentury.com; Latin via epistolae.ctl.columbia.edu); Augustine, City of God 18.36 (NPNF 1.2, newadvent.org)",
+      "Church footnotes to Esther 1; Bible Dictionary ‘Ahasuerus’ (churchofjesuschrist.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Esth): mishteh (4960) 3x in ch. 1 (1:3, 5, 9), 20x in the book; dat (1881) 4x in ch. 1 (1:8, 13, 15, 19). Hebrew and KJV number Esther the same throughout (ch. 1 = 22 verses).",
+      "VERIFIED (KJV/LDS text): Esther 1:1–22; 2:1, 16; 3:8, 12, 13; 5:4–8; 7:1–8; 8:8, 9; 10:2; Ruth 1:1; Ether 10:5–7; Mosiah 11:8; 2 Nephi 15:22; 1 Timothy 3:4–5; D&C 93:40–43, 50; Genesis 3:16.",
+      "VERIFIED (Church footnotes, Dec 2026): 1:4a Mosiah 11:8; Alma 4:6; Ether 10:7 (5–7); 1:8a 2 Ne. 15:22; 1:22b 1 Tim. 3:5 (4–5); D&C 93:43 (41–43, 50). BD ‘Ahasuerus’: in Esther 1:1 ‘certainly to be identified with Xerxes.’",
+      "VERIFIED (online texts, Dec 2026): XPh country list (India; ‘the Nubians’ = Kushiya; found at Persepolis and Pasargadae); Herodotus 1.133 (deliberate drunk, reconsider sober), 7.7 (Egypt subdued in the year after Darius’s death), 7.8 (assembly of the best Persians), 7.20 (four full years preparing); Josephus Ant. 11.6.1 (Artaxerxes son of Xerxes; tent, pillars of gold and silver; ‘as is the practice of the Persians’; ‘which forbid the wives to be seen by strangers’); Additions to Esther 11:2–12, 10:4–7, 11:1 (KJV Apocrypha: ‘this river is Esther’; ‘epistle of Phurim’); b. Megillah 12a (R. Shimon b. Yohai), 12b (Rava: stableman, Belshazzar; R. Yosei b. Hanina: leprosy; Sabbath; Memucan is Haman, mukhan; Rava on the first letters, weaver); PRE 49 (R. Jose; kings of Media; slain; wept; Daniel and Gen 3:16); Ibn Ezra Intro (rejects mimakom acher; Mordecai wrote; Persians copied into chronicles; idol names; note credits Saadia); Jerome preface (corrupted by translators; word for word from Hebrew) and Vulgate note ‘Haec autem quae sequuntur scripta reperi in editione vulgata’; City of God 18.36 (‘for the praise of God’); b. Bava Batra 15a (men of the Great Assembly wrote Esther).",
+      "REVIEWER NOTE: Xerxes’ regnal year 3 = 483/482 BC. The Herodotus timing link to v. 3 is presented as background, not as a claim the text makes. ‘About 107 verses’ for the Greek additions is the standard count. The Dead Sea Scrolls point is stated once here for the book.",
+      "CLASH CHECK (Dec 2026): Herodotus 1.133 and 7.7–8, the XPh inscription, PRE 49, Ibn Ezra’s introduction, Megillah 12a–b, Jerome’s preface and City of God 18.36 appear in no other chapter. 1-chronicles-012 uses Herodotus 3.31 and Esther 1:13 on the royal judges, so the wise men of v. 13 are not used for that point here. 2-chronicles-036 uses b. Megillah 11b–12a for the seventy-years count and the temple vessels; neither is used here. 2-chronicles-001 uses Herodotus 9.109 for ‘half of the kingdom’; not used here."
+    ]
+  }
+}

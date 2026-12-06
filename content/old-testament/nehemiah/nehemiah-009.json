@@ -1,0 +1,226 @@
+{
+  "book": "Nehemiah",
+  "chapter": 9,
+  "status": "draft",
+  "overview": "Two days after the feast, on the twenty-fourth of the month, the people gather again, fasting, in sackcloth, with earth on their heads. They separate themselves from foreigners, read the law for a quarter of the day and confess for another quarter. Then Levites standing on a raised place lead a long prayer that retells Israel's story: creation, Abraham, the Exodus, Sinai, the wilderness, the conquest, the judges and the prophets, down to the present. Again and again the people rebel and God does not forsake them. The prayer ends in the present tense: “we are servants this day,” and the land's harvest goes to foreign kings. In v. 38 the leaders resolve to write and seal a covenant.\n\nThe prayer asks for very little. Its one request is that God not count their trouble as small (v. 32). The rest is praise and confession, and its verdict is that God has been just in all of it (v. 33).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Much of it is Nehemiah's own first-person memoir (1:1–7:5; 12:31–13:31). The Talmud credits Ezra with the combined book, finished by Nehemiah; many scholars see Ezra–Nehemiah compiled in the 4th century BC."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Nehemiah came to Jerusalem in 445 BC and returned about 432 BC (13:6); most scholars date the finished book to the late 5th or 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The twenty-fourth day of the seventh month (v. 1), two days after the feast of ch. 8, apparently 445 BC."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem. Levites cry out from “the stairs” (v. 4), a raised place where they could be heard."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "None. The same history is retold in Psalms 78, 105 and 106, and the same kind of national confession appears in Ezra 9:6–15 and Daniel 9:4–19."
+    }
+  ],
+  "hermeneutics": "A letter from the Jewish garrison at Elephantine in Egypt, written in 407 BC, shows what a communal fast looked like in this generation. After Egyptian priests and a Persian officer had their temple of YHW destroyed in 410 BC, the writers tell the governor of Judah, they and their wives and children put on sackcloth, fasted, and prayed to YHW, lord of heaven. Three years later they were still fasting, with no oil and no wine. The prayer they report is a curse on the officer, Vidranga: may dogs tear him apart, and may they live to see it. Verses 1–3 use the same outward signs, sackcloth, fasting, earth on the head, but the prayer that follows curses no enemy. It accuses Israel's own kings, priests and fathers, and ends, “thou art just in all that is brought upon us” (v. 33).\n\nVerses 36–37 describe Persian rule from below. The archive of the Murashu firm at Nippur in Babylonia, about 455–403 BC under Artaxerxes I and Darius II, shows crown land handed out as “bow land,” “horse land” and “chariot land” to men who owed the king taxes and soldiers in return. The firm leased such plots, collected rents and taxes for the crown, and helped holders pay their dues and supply conscripts; about a hundred Jewish families appear among its clients. Judeans knew that system from the inside. A harvest taxed for the king, and men and beasts liable to his service, is what the Levites mean by kings who have “dominion over our bodies, and over our cattle.” They say it in a book that elsewhere thanks God for the favor of Persian kings (Ezra 7:27; Nehemiah 2:8).",
+  "breakdown": [
+    {
+      "range": "9:1-3",
+      "label": "Fasting, separation, a quarter-day of reading and of confession"
+    },
+    {
+      "range": "9:4-5",
+      "label": "Levites on the stairs call the people to bless God"
+    },
+    {
+      "range": "9:6",
+      "label": "The LORD alone: maker and preserver of all"
+    },
+    {
+      "range": "9:7-8",
+      "label": "Abram chosen and renamed; the covenant kept"
+    },
+    {
+      "range": "9:9-15",
+      "label": "Egypt, the sea, the pillar, Sinai, manna and water"
+    },
+    {
+      "range": "9:16-21",
+      "label": "Rebellion and the calf; forty years of mercy"
+    },
+    {
+      "range": "9:22-25",
+      "label": "Kingdoms given; the land taken and enjoyed"
+    },
+    {
+      "range": "9:26-31",
+      "label": "Rebellion, oppressors, rescue, prophets slain; mercy each time"
+    },
+    {
+      "range": "9:32-37",
+      "label": "Now: God is just; servants in their own land"
+    },
+    {
+      "range": "9:38",
+      "label": "A sure covenant written and sealed"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, telling Israel's history in order from creation to the speakers' own day.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "9:6",
+        "text": "Creation"
+      },
+      {
+        "label": "2",
+        "ref": "9:7-8",
+        "text": "Abraham"
+      },
+      {
+        "label": "3",
+        "ref": "9:9-15",
+        "text": "Exodus and Sinai"
+      },
+      {
+        "label": "4",
+        "ref": "9:16-21",
+        "text": "Wilderness"
+      },
+      {
+        "label": "5",
+        "ref": "9:22-25",
+        "text": "The land"
+      },
+      {
+        "label": "6",
+        "ref": "9:26-31",
+        "text": "Judges, prophets, exile"
+      },
+      {
+        "label": "7",
+        "ref": "9:32-37",
+        "text": "Today"
+      }
+    ],
+    "notes": [
+      "**Gave:** the verb *natan* comes 19 times in vv. 6–37. God gives the land, laws, bread, water, his spirit and saviours, and in v. 37 the same verb describes the kings he has “set over us.” The last gift in the prayer is foreign rule.",
+      "**Mercies:** each wave of rebellion is answered by mercy. The word *rachamim* comes four times (vv. 19, 27, 28, 31), always at the turn from Israel's sin back to God's care.",
+      "**Servants:** Pharaoh's officials are his servants (v. 10) and Moses is God's servant (v. 14). The prayer ends with Israel twice called servants (v. 36), in the land given to their fathers."
+    ]
+  },
+  "unit": {
+    "current": "law-covenant",
+    "notes": [
+      "The confession is the middle panel of chs. 8–10: the law heard, sin confessed, a covenant made. It opens with a new date (v. 1) and closes with v. 38, which Hebrew Bibles number 10:1: the resolve to write and seal a covenant, whose signatories and terms fill ch. 10.",
+      "**Back:** v. 17 echoes the LORD's own description of himself at Sinai, gracious, merciful and slow to anger (Exodus 34:6). **Forward:** the history ends with servitude; the covenant of 10:29–39 is the people's answer to it."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes to vv. 7–8, 23",
+      "date": "LDS edition, 1979 (current)",
+      "text": "At Ur of the Chaldees the footnote cites Abraham's own account of leaving Ur at the Lord's command (Abraham 2:3–4). At the stars of v. 23 it adds Abraham 2:9, where his seed will bear the ministry and priesthood to all nations, and D&C 132:30, where the promises to his seed continue in the world and out of it. At “hast performed thy words” it cites D&C 3:2, on a God who does not vary from what he has said.",
+      "cite": "Nehemiah 9:7 footnote b; 9:8 footnote b; 9:23 footnote a; Abraham 2:3–4, 9; D&C 132:30; 3:2"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes to v. 33",
+      "date": "LDS edition, 1979 (current)",
+      "text": "At the confession of v. 33 the footnote gathers three passages on the same pattern the Levites trace. Abinadi says Israel was given a strict law because it was “quick to do iniquity, and slow to remember” the Lord (Mosiah 13:29). Mormon marvels at how quickly people forget God (Alma 46:8), and the Lord says the Missouri Saints sought him only in trouble (D&C 101:8).",
+      "cite": "Nehemiah 9:33 footnote b; Mosiah 13:29; Alma 46:8; D&C 101:7–8"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes to vv. 6, 20",
+      "date": "LDS edition, 1979 (current)",
+      "text": "The prayer opens with God as maker of heaven and earth who “preservest them all” (v. 6). The footnotes link the making to the creation accounts of Moses 3:4–5 and Abraham 5:4, and the preserving to King Benjamin's God who keeps his people alive from day to day (Mosiah 2:21). At the good spirit sent to instruct Israel in the wilderness (v. 20), they point to the Topical Guide entries on the Holy Ghost and on teaching with the Spirit.",
+      "cite": "Nehemiah 9:6 footnotes a–c; 9:20 footnotes a–b; Moses 3:4–5; Abraham 5:4; Mosiah 2:21"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma",
+      "date": "c. AD 500",
+      "text": "The Talmud says the loud cry of v. 4 was “Woe, woe”: the urge to worship idols had destroyed the temple and exiled the people, and they asked to be rid of it, reward and all. A note fell from heaven reading “Truth,” and after three days of fasting the urge came out of the Holy of Holies as a fiery lion cub and was shut in a lead pot (Zechariah 5:8). The story explains why idolatry, the sin of the first temple, is missing from the sins of the second.",
+      "cite": "b. Yoma 69b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma",
+      "date": "c. AD 500",
+      "text": "Rabbi Joshua ben Levi says the men of this generation were called the Great Assembly because they restored God's crown. Moses had called him great, mighty and awesome (Deuteronomy 10:17). Jeremiah, seeing foreigners in the temple, dropped “awesome,” and Daniel, seeing Israel enslaved, dropped “mighty.” The assembly put all three back (v. 32), reasoning that God's might shows in his restraint toward his enemies and his awe in the survival of one small nation.",
+      "cite": "b. Yoma 69b; Jeremiah 32:18; Daniel 9:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Taanit",
+      "date": "c. AD 500",
+      "text": "Abaye sets the order of a public fast day by v. 3. From morning to midday the elders examine the town's affairs for wrongs to set right; for the next quarter of the day the community reads from the Torah and the Prophets; for the last quarter it prays and pleads for mercy. The confession of ch. 9 became a pattern for fasts in times of drought or danger.",
+      "cite": "b. Taanit 12b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "A rule says no one may call Abraham “Abram” after God renamed him. The rabbis test it against v. 7, where the Levites say God chose Abram. The answer: the prayer is telling God's praise in order, and he was still Abram when he was chosen, as the next words, “gavest him the name of Abraham,” show.",
+      "cite": "b. Berakhot 13a"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint (2 Esdras)",
+      "date": "c. 2nd century BC",
+      "text": "The Greek translation adds four words before v. 6: “And Esdras said.” The Hebrew gives the prayer to the Levites of v. 5; the Greek makes it Ezra's. That is why Christian writers who read the Greek quote these verses as words of Ezra.",
+      "cite": "2 Esdras 19:6 LXX (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi (attributed)",
+      "date": "11th–12th century",
+      "text": "The commentary under Rashi's name reads “corners” in v. 22 as Israel set apart, not mixed among the nations. On v. 36 it explains “we are servants this day” as paying tribute to all the nations, and on v. 37 it has the land's produce feeding the delicacies of foreign kings.",
+      "cite": "Rashi on Nehemiah 9:22, 36–37"
+    },
+    {
+      "group": "early-christian",
+      "source": "Lactantius",
+      "date": "c. AD 305–310",
+      "text": "In the *Divine Institutes*, Lactantius quotes v. 26, that Israel cast the law behind its back and slew the prophets, as the words of “the prophet Ezra,” whom he dates to the time of Cyrus. He lines it up with Jeremiah and Elijah to argue that God at last sent his Son because Israel would not hear the prophets. Cyprian had made the same use of the verse in his *Testimonies*.",
+      "cite": "Divine Institutes 4.11 (ANF 7); Cyprian, Testimonies 1.2 (ANF 5)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Jerusalem",
+      "date": "c. AD 350",
+      "text": "Teaching new converts about the Holy Ghost, Cyril lists Old Testament figures who received the Spirit: judges, Samuel, David, prophets in Chronicles. He then cites v. 20 as Ezra's words, “Thou gavest also Thy good Spirit to instruct them,” as proof that the Spirit taught Israel in the wilderness. The Church's footnote at the same verse points to the Holy Ghost.",
+      "cite": "Catechetical Lectures 16.28 (NPNF 2nd ser. 7)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Williamson, Ezra, Nehemiah (WBC, 1985); Blenkinsopp, Ezra–Nehemiah (OTL, 1988)",
+      "Elephantine petition (Cowley 30 / TAD A4.7), trans. Lindenberger, Ancient Aramaic and Hebrew Letters (SBL, 2nd ed.), no. 34",
+      "Murashu archive: Wikipedia, ‘Murashu family’ (summarizing Stolper and others)",
+      "Church footnotes: churchofjesuschrist.org, Nehemiah 9",
+      "Sefaria: b. Yoma 69b; b. Taanit 12b; b. Berakhot 13a; Rashi on Nehemiah 9",
+      "Septuagint 2 Esdras 19, Brenton (ebible.org)",
+      "Lactantius, Divine Institutes 4.11 (ANF 7); Cyprian, Testimonies 1.2 (ANF 5); Cyril of Jerusalem, Catechetical Lectures 16.28 (NPNF 2.7)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Neh): natan (5414) 19 times in 9:6–37 (incl. v. 37 ‘set over us’); rachamim (7356) 4 times (vv. 19, 27, 28, 31); eved (5650) 4 times (vv. 10, 14, 36×2). Hebrew 10:1 = KJV 9:38 (amanah, hechatum).",
+      "VERSE NUMBERING: KJV 9:1–37 = Hebrew 9:1–37; KJV 9:38 = Hebrew 10:1. Breakdown uses KJV numbering.",
+      "VERIFIED (KJV/LDS text, showv.py): Nehemiah 9:1–38; 2:8; Ezra 7:27; Ezra 9:6–15; Daniel 9:4–19; Exodus 34:6; Psalms 78, 105, 106; Abraham 2:3–4, 9; 5:4; D&C 132:30; 3:2; Mosiah 13:29; 2:21; Alma 46:8; D&C 101:7–8; Moses 3:4–5.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): 9:6 a Abr. 5:4, b Moses 3:4, c Mosiah 2:21 (‘preservest’); 9:7b Abr. 2:4 (3–4); 9:8b D&C 3:2 (‘righteous’ / performed); 9:20 a TG Teaching with the Spirit, b TG Holy Ghost, Source of Testimony; 9:23a Gen. 15:5; D&C 132:30; Abr. 2:9; 9:33b Mosiah 13:29; Alma 46:8; D&C 101:8 (7–8).",
+      "VERIFIED (online texts, Dec 2026): b. Yoma 69b (Neh 9:4 ‘Woe, woe’; note ‘Truth’; three-day fast; fiery lion cub; lead, Zech 5:8; R. Joshua b. Levi on Great Assembly restoring ‘great, mighty, awesome’; Jer 32:18; Dan 9:4; Neh 9:32); b. Taanit 12b (Abaye, fast-day order, Neh 9:3); b. Berakhot 13a (objection from Neh 9:7 and answer from 9:7–8); Rashi on Neh 9:22, 36, 37; LXX 2 Esdras 19:6 ‘And Esdras said’; Lactantius, Div. Inst. 4.11 (‘The prophet Ezra … in the times of the same Cyrus’); Cyprian, Testimonies 1.2 (‘In Ezra also’, Neh 9:26); Cyril, Cat. Lect. 16.28 (‘Ezra says, Thou gavest also Thy good Spirit’).",
+      "VERIFIED (Lindenberger translation, SBL PDF): Elephantine petition dated 20 Marheshwan, year 17 of Darius (407 BC); temple destroyed Tammuz, year 14 (410 BC); ‘we with our wives and our children put on sackcloth and fasted and prayed to YHW the lord of heaven’; curse on Vidranga (dogs); still fasting, no oil or wine. Wording paraphrased (modern translation).",
+      "VERIFIED (secondary): Murashu archive, Nippur, c. 455–403 BC; bow-, horse- and chariot-lands; taxes and conscripts; about 100 Jewish families (Wikipedia).",
+      "CLASH CHECK (grep content/, Dec 2026): 2-chronicles-012 cites Nehemiah 9:36–37 with Herodotus 3.91 (Persian tribute); here the Murashu archive and the bodily service of v. 37, a different source and point. The Elephantine petition appears in joshua-022 (altar), 2-chronicles-010 (sons of Sanballat) and 1-chronicles-003 (Johanan/Anani); here only its fast and curse. 1-chronicles-001 uses b. Berakhot 13a for bar Kappara's rule on 1 Chr 1:27; here the objection from Neh 9:7. deuteronomy-010 uses b. Berakhot 33b on ‘great, mighty, awesome’; here Yoma 69b. 2-chronicles-020 uses Cyril 16.28 for Jahaziel; here its Ezra sentence. 2-chronicles-033 uses D&C 101:8; here it is one of three references in a single footnote. Alma 46:8 appears in 2-kings-017 and Mosiah 13:29 in Leviticus chapters for other verses. Murashu, Taanit 12b, Lactantius 4.11's Ezra passage are used nowhere else.",
+      "REVIEWER NOTE: Author bullet uses the batch wording (see nehemiah-008 note on Bava Batra 15a). ‘Rashi’ on Nehemiah is attributed."
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "book": "Ezra",
+  "chapter": 2,
+  "status": "draft",
+  "overview": "Here is the register of those who came back to Judah with Zerubbabel, Jeshua and nine other leaders. Lay families are counted by ancestor and by home town, then priests, Levites, singers, gatekeepers, temple servants (the Nethinim) and the descendants of Solomon’s servants. Some families cannot show they are of Israel, and three priestly families cannot find their names in the genealogical record, so the governor bars them from the most holy food until a priest stands up with Urim and Thummim. The congregation totals 42,360, besides 7,337 servants and 200 singers. Family heads give gold, silver and priests’ garments, and everyone settles in their towns.\n\nThe list is a claim of continuity. Returnees are identified by ancestors and by Judean towns such as Bethlehem, Anathoth and Bethel, as if the exile were only a gap in a family record. That is why a missing record mattered so much in vv. 59–63.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named as a whole; Ezra speaks in the first person in 7:27–9:15. The Talmud credits Ezra; many scholars see Ezra–Nehemiah as one work compiled in the 4th century BC from memoirs and Persian documents."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its events run from 538 to about 430 BC across Ezra–Nehemiah; most scholars date the finished book to the late 5th or 4th century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The first return, about 538 BC. Nehemiah calls it the register “of them which came up at the first” (Nehemiah 7:5); many scholars think it also gathers later arrivals."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Babylonia, including Tel-melah, Tel-harsa, Cherub, Addan and Immer (v. 59); Jerusalem and the towns of Judah and Benjamin (vv. 21–35)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Nehemiah 7:6–73 repeats the list with some different names and figures; 1 Esdras 5:7–46 (Greek) gives another version."
+    }
+  ],
+  "hermeneutics": "Verse 59 names the places some returnees came from: Tel-melah, Tel-harsa, Cherub, Addan and Immer. *Tel* is the Akkadian *tīlu*, a mound left by an abandoned town. Babylonian kings settled deportees on such old sites to bring land back under cultivation, and Ezekiel lived among the captives at Tel-abib “by the river of Chebar” (Ezekiel 3:15). Business tablets of the Murashu family from Nippur, written in the late 5th century BC, name that waterway as the *nāru kabari* and record Judeans farming and leasing land in the same district. Many returnees came from villages like these, settled communities of farmers on canals. A list that gives each family its Judean ancestor and home town told such people who they still were.\n\nVerses 61–63 apply a rule Babylon’s own temples knew. Before a man was admitted as a priest in a Babylonian temple of the 6th and 5th centuries BC, his purity and his descent were examined, and only then did he pass through the rite of admission, called *gullubu*, “shaving.” Only a man of proven priestly family could serve before the god and share in the offerings. The three families of v. 61 had a claim to the priesthood and no document to prove it. The governor rules as a Babylonian temple would have: without the record they are “put from the priesthood” and kept from the most holy food, until a priest with Urim and Thummim can settle by revelation what no register could.",
+  "breakdown": [
+    {
+      "range": "2:1-2",
+      "label": "Heading: the returnees and their eleven leaders"
+    },
+    {
+      "range": "2:3-20",
+      "label": "Lay families counted by ancestor"
+    },
+    {
+      "range": "2:21-35",
+      "label": "Men of the towns of Judah and Benjamin"
+    },
+    {
+      "range": "2:36-39",
+      "label": "Priests: four families"
+    },
+    {
+      "range": "2:40-42",
+      "label": "Levites, singers and gatekeepers"
+    },
+    {
+      "range": "2:43-58",
+      "label": "Nethinim and the children of Solomon’s servants"
+    },
+    {
+      "range": "2:59-63",
+      "label": "Families and priests without a record"
+    },
+    {
+      "range": "2:64-67",
+      "label": "Totals: people, servants, singers, animals"
+    },
+    {
+      "range": "2:68-70",
+      "label": "Gifts for the house; all settle in their cities"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: the list opens and closes with the returnees in their own cities; inside, it runs from lay Israel to the temple servants.",
+    "frame": {
+      "open": {
+        "ref": "2:1",
+        "text": "Came again to Jerusalem and Judah, every one unto his city"
+      },
+      "close": {
+        "ref": "2:70",
+        "text": "All Israel in their cities"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "text": "Lay Israel, by family and by town",
+        "ref": "2:2-35"
+      },
+      {
+        "label": "2",
+        "text": "Temple staff, from priests to Solomon’s servants",
+        "ref": "2:36-58"
+      },
+      {
+        "label": "3",
+        "text": "Those without a record",
+        "ref": "2:59-63"
+      },
+      {
+        "label": "4",
+        "text": "Totals and freewill gifts",
+        "ref": "2:64-69"
+      }
+    ],
+    "notes": [
+      "**Children of:** *bene* comes 99 times in 70 verses. People are placed by descent before anything else, and the record of descent is what decides the hard cases.",
+      "**City:** *ir* comes three times, once in v. 1 and twice in v. 70, framing the whole register.",
+      "**The arithmetic:** the figures in vv. 3–60 add up to 29,818, about 12,500 short of the 42,360 given in v. 64."
+    ]
+  },
+  "unit": {
+    "current": "return",
+    "notes": [
+      "The register closes the book’s opening subsection (1:1–2:70). Chapter 1 issues the decree and ch. 2 names those who answered it; their settling in their cities (v. 70) sets up the assembly of the seventh month in 3:1.",
+      "**Forward:** Nehemiah finds the register “of them which came up at the first” and copies the same list (Nehemiah 7:5–73). **Elsewhere:** 1 Chronicles 9:2 names the first inhabitants after the exile in the same categories: Israelites, priests, Levites and Nethinim."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 85",
+      "date": "revealed November 27, 1832",
+      "text": "Sent in a letter to William Phelps in Missouri, this revelation concerns Saints who had gone to Zion without consecrating their property as commanded. Those whose names are not found written in the book of the law will have no inheritance among the Saints, and the Lord cites this chapter by verse: it shall be done to them as to the children of the priest recorded “in the second chapter and sixty-first and second verses of Ezra.” The Church footnote to v. 61 points back to the revelation.",
+      "cite": "D&C 85:11–12; Ezra 2:61 footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Bible Dictionary, “Urim and Thummim”; Joseph Smith—History",
+      "date": "Church Bible Dictionary; history written 1838",
+      "text": "The Bible Dictionary lists v. 63 among the Old Testament mentions of the Urim and Thummim and defines it as an instrument for receiving revelation and translating, the special prerogative of a seer. Joseph Smith wrote that two stones in silver bows, fastened to a breastplate and called the Urim and Thummim, were deposited with the plates, prepared by God for translating the book. Latter-day Saints therefore read the governor’s condition in v. 63 as one the Restoration speaks to directly.",
+      "cite": "Bible Dictionary, “Urim and Thummim”; Joseph Smith—History 1:35"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Kiddushin",
+      "date": "c. AD 200",
+      "text": "The Mishnah turns this register into marriage law. Ten classes of lineage, it says, came up from Babylon: priests, Levites and Israelites; priests of flawed descent; converts and freed slaves; mamzerim; Gibeonites, its name for the Nethinim; children of unknown fathers; and foundlings. It then rules which classes may marry which, so that the families of vv. 59–63 have a legal place among the rest.",
+      "cite": "m. Kiddushin 4:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Kiddushin",
+      "date": "c. AD 500",
+      "text": "Rabbi Yosei cites vv. 61–63 to show how much a presumed status counts. The priests without records had eaten priestly dues in exile, and the governor let them keep eating what they had eaten there, the ordinary offerings that could be eaten anywhere, while barring them from the most holy things that had to be eaten in Jerusalem. The Gemara also uses v. 70 to prove that priests, Levites and Israelites were among those who came up.",
+      "cite": "b. Kiddushin 69b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sotah",
+      "date": "c. AD 500",
+      "text": "A baraita teaches that the Urim and Thummim ceased when the first temple fell. Anyone who points to v. 63 as proof that they were expected back soon is told it is a figure of speech, like a man who says to his friend, until the dead live and the Messiah son of David comes. Rashi adopts the same reading and notes that the Urim and Thummim are listed among the things missing from the second temple.",
+      "cite": "b. Sotah 48b; Rashi on Ezra 2:63"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi identifies the Tirshatha of v. 63 with Nehemiah, as Nehemiah 8:9 does (“Nehemiah, which is the Tirshatha”). He reports a rabbinic pun on the title from the Jerusalem Talmud: Nehemiah was the king’s cupbearer, so the sages permitted (*hutar*) him to drink (*shata*) gentile wine.",
+      "cite": "Rashi on Ezra 2:63"
+    },
+    {
+      "group": "jewish",
+      "source": "Seder Olam",
+      "date": "2nd century AD",
+      "text": "This early rabbinic chronology quotes the total of v. 64 and observes that the itemized figures come to only about thirty thousand. Where did the other twelve thousand go? Its answer is that they were members of the other tribes, who went up with Judah and Benjamin but are not listed by family.",
+      "cite": "Seder Olam Rabbah 29"
+    },
+    {
+      "group": "jewish",
+      "source": "1 Esdras",
+      "date": "2nd century BC (Greek)",
+      "text": "The Greek retelling sets this list under Darius rather than Cyrus, right after Zerubbabel wins the king’s favor, and has Darius send a thousand horsemen with the returnees, who go up to the sound of tabrets and flutes. Its version of v. 63 makes the Tirshatha two men, Nehemias and Atharias, and renders Urim and Thummim as a high priest “clothed with doctrine and truth.”",
+      "cite": "1 Esdras 5:1–6, 40 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "Josephus also puts the list under Darius, and he declines to copy the family names, so as not to “take off the mind of my readers” from the story. He gives only the totals, some of them garbled in transmission, and makes the priests excluded in v. 62 men who had married wives whose genealogies they could not produce.",
+      "cite": "Antiquities 11.3.10 (Whiston)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "c. AD 425",
+      "text": "Augustine knows the Greek book of Esdras, where the return of this list follows a contest among three young men at Darius’s court over what is strongest: wine, the king, or women. Zerubbabel wins by arguing that truth conquers all. Augustine suggests the scene may be a prophecy of Christ, since the Gospel teaches that Christ is the Truth.",
+      "cite": "City of God 18.36 (NPNF 1.2)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Preface to Ezra",
+      "date": "c. AD 394",
+      "text": "Introducing his Latin translation from the Hebrew, Jerome asks the friends who requested it to warn copyists about this book’s great number of Hebrew names, which must be written with clear spaces between them. Otherwise, he says, his corrections will be lost. Lists like this chapter’s were where scribal errors multiplied most easily.",
+      "cite": "Jerome, Prologue to Ezra (trans. DelCogliano), paraphrased"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Williamson, Ezra–Nehemiah (WBC, 1985); Blenkinsopp, Ezra–Nehemiah (OTL, 1988)",
+      "Murashu archive and nāru kabari (Kesher Journal, ‘Jews, Exile, and the Murashu Archive of Nippur’; COJS ‘The Murashû Archive’); Alstola, Judeans in Babylonia (Leiden diss.)",
+      "Waerzeggers with Jursa, ‘On the Initiation of Babylonian Priests,’ ZAR 14 (2008) 1–38 (abstract and summaries)",
+      "m. Kiddushin 4:1; b. Kiddushin 69b; b. Sotah 48b; Seder Olam Rabbah 29; Rashi on Ezra 2:63 (Sefaria)",
+      "1 Esdras 5 (KJV Apocrypha, ebible.org); Josephus, Antiquities 11.3.10 (Whiston, Project Gutenberg 2848); Augustine, City of God 18.36 (NPNF, newadvent.org); Jerome, Prologue to Ezra, trans. M. DelCogliano (tertullian.org)",
+      "D&C 85 and heading; Church footnotes to Ezra 2; Bible Dictionary ‘Urim and Thummim’; Joseph Smith—History 1:35",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Ezra): 70 verses, KJV numbering identical. ben (1121) 99x in 2:1–70; ir (5892) 3x: 2:1, 70, 70; tirshata (8660) at 2:63; Urim (224) and Thummim (8550) at 2:63.",
+      "VERIFIED (KJV arithmetic, showv.py): lay families and towns vv. 3–35 = 24,144; priests vv. 36–39 = 4,289; Levites, singers, porters vv. 40–42 = 341; Nethinim and Solomon’s servants v. 58 = 392; unproven v. 60 = 652; total 29,818 against 42,360 (v. 64). Leaders in v. 2: eleven names.",
+      "VERIFIED (KJV/LDS text): Ezra 2:1–70; 3:1; Nehemiah 7:5–7, 63–66; 8:9; 1 Chronicles 9:2; Ezekiel 1:1; 3:15; D&C 85:11–12; Joseph Smith—History 1:35.",
+      "VERIFIED (Church footnotes and Bible Dictionary, Dec 2026): 1a Neh. 7:6 (6–73), 12:1; 1b 1 Ne. 1:13, 10:3, Omni 1:15; 2b 1 Chr. 3:19, Hag. 1:1, Matt. 1:12; 43a HEB servants of the temple; 61a Neh. 7:63, D&C 85:12 (11–12); 62c TG Book of Remembrance, Genealogy and Temple Work; 63b TG Urim and Thummim; 68a Ps. 122:1, Mosiah 1:18, D&C 88:137 (letters inferred from order). D&C 85 heading: Kirtland, November 27, 1832, extract of a letter to W. W. Phelps about Saints who had not consecrated. Bible Dictionary ‘Urim and Thummim’ lists Ezra 2:63 and JS—H 1:35. No JST.",
+      "VERIFIED (online texts, Dec 2026): m. Kiddushin 4:1 (ten lineages); b. Kiddushin 69b (R. Yosei, presumptive status, Ezra 2:61–63, gifts of the boundaries vs. what is eaten in Jerusalem; Ezra 2:70); b. Sotah 48b (Urim ceased with the first temple; ‘until the dead live and the Messiah son of David comes’); Rashi on 2:63 (Tirshatha = Nehemiah, Yerushalmi Kid. 4:1 pun; Urim missing per Yoma 21b); Seder Olam 29 (42,360 vs. ‘thirty thousand three hundred and sixty’; other 12,000 from other tribes); 1 Esdras 5:1–6, 38–41 (Darius, 1,000 horsemen, tabrets and flutes; Nehemias and Atharias; ‘clothed with doctrine and truth’); Josephus Ant. 11.3.10 (‘that I may not take off the mind of my readers’; priests who married wives whose genealogies they could not produce, 525); Augustine CoG 18.36; Jerome’s Prologue (copy Hebrew names with distinct spaces).",
+      "VERIFIED (secondary): Murashu tablets, Nippur, reigns of Artaxerxes I and Darius II; Chebar = nāru kabari near Nippur; Judeans in the archive. Waerzeggers–Jursa 2008: candidates underwent inquests into purity and descent before the gullubu (‘shaving’) initiation. REVIEWER NOTE: the statements that tel = Akkadian tīlu ‘mound’ and that Babylonian kings settled deportees on abandoned sites are standard (Eph‘al, Zadok) but were not fetched from a primary edition. Seder Olam’s own subtotal (30,360) differs from the KJV-based 29,818; the entry says ‘about thirty thousand’. Josephus’s total (‘four hundred and sixty-two myriads and eight thousand’) is corrupt in the manuscripts.",
+      "CLASH CHECK (Dec 2026): 1-chronicles-009 uses the Yehud population estimate and 1-chronicles-029 the daric of 2:69 (‘drams’), so neither is used. 1-chronicles-026 uses Babylonian prebends; this chapter uses the initiation inquest (gullubu), not prebends. 1-chronicles-006 uses the Memphis priestly genealogy and Uruk kalû families; not used. 1-chronicles-016 uses Al-Yahudu; this chapter uses the Murashu archive and the Chebar canal, unused elsewhere. b. Sotah 48b is used in 1-kings-006 for the shamir; here only its Urim baraita. joshua-009 uses Yevamot 78b–79a for the Gibeonites; not used. City of God 18.36, Jerome’s Prologue to Ezra, m. Kiddushin 4:1, b. Kiddushin 69b and Seder Olam 29 appear nowhere else. Ezra 2 owns the list; differences with Nehemiah 7 are left to that chapter."
+    ]
+  }
+}

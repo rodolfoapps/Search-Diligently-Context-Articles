@@ -1,0 +1,223 @@
+{
+  "book": "Esther",
+  "chapter": 8,
+  "status": "draft",
+  "overview": "The same day, the king gives Haman’s estate to Esther. Mordecai, now known as her kinsman, receives the signet ring Haman wore and is set over Haman’s house. But Haman’s decree still stands. Esther falls at the king’s feet in tears and begs him to reverse the letters. A sealed royal order cannot be revoked, so the king lets Esther and Mordecai write another in his name. On the twenty-third of Sivan the scribes send it to all 127 provinces: on the thirteenth of Adar the Jews may gather, stand for their lives, and destroy any force that attacks them. Mordecai goes out in royal blue and white with a crown of gold, Shushan rejoices, and many of the peoples of the land become Jews.\n\nThe new decree copies the old one almost word for word, down to the little ones, the women and the spoil. The reversal works by writing the same order with the sides exchanged.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "If Ahasuerus is Xerxes I, 474 BC: the counter-decree is dated the twenty-third of Sivan, the third month (v. 9), about seventy days after Haman’s of the thirteenth of Nisan (3:12)."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew. The Greek Esther inserts the full text of the king’s second letter after v. 12, one of its six additions; in English Bibles with the Apocrypha it is Additions to Esther 16."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Shushan (Susa); the letters go to 127 provinces “from India unto Ethiopia” (v. 9)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "The Greek Esther, chapter 8 with its added letter, and Josephus, *Antiquities* 11.6.12–13."
+    }
+  ],
+  "hermeneutics": "The chapter assumes a world where a written order under the king’s seal carried the king’s whole power. Herodotus tells how Darius, not wanting to march against Oroetes, the disloyal governor of Sardis, sent a Persian named Bagaeus with a bundle of letters, each sealed with the king’s seal. At Sardis Bagaeus handed them one at a time to the governor’s royal secretary to read aloud. Seeing the guards bow to the seal, he produced one forbidding them to serve Oroetes, and they lowered their spears; the last ordered them to kill him, and they did (3.128). No army was needed. That is why the king can hand his ring to Mordecai and leave the rest to the scribes (vv. 8–10). It is also why Haman’s letter could not simply be called back: the answer to a sealed order was another sealed order, carried by faster riders.\n\nMordecai’s clothes in v. 15 are royal colours. Xenophon, describing Cyrus the Great’s first procession as king, has him come out in a purple tunic shot with white, “such as none but the king may wear,” with a purple cloak and a diadem around his tiara, while only his kinsmen wear the diadem as well (*Cyropaedia* 8.3.13). Xenophon’s Cyrus is an idealized portrait, but the details come from a court where the king’s colours marked the king’s person. Mordecai leaves the king’s presence in blue and white, purple and fine linen, under a great crown of gold. In ch. 6 he borrowed the king’s robe for an afternoon; now he wears the dress of a man who shares the king’s authority.",
+  "breakdown": [
+    {
+      "range": "8:1-2",
+      "label": "Haman’s house to Esther; the king’s ring to Mordecai"
+    },
+    {
+      "range": "8:3-6",
+      "label": "Esther weeps at the king’s feet for her people"
+    },
+    {
+      "range": "8:7-8",
+      "label": "The king: write in my name, seal with my ring"
+    },
+    {
+      "range": "8:9-14",
+      "label": "The counter-decree written and sent by swift posts"
+    },
+    {
+      "range": "8:15-17",
+      "label": "Mordecai in royal dress; joy, feasting and converts"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: Mordecai’s decree (8:9–15) retraces Haman’s (3:12–15) step by step. Not a chiasm.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "3:12",
+          "text": "Scribes called, thirteenth day of the first month"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "8:9",
+          "text": "Scribes called, twenty-third day of the third month"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "3:12",
+          "text": "To the officials, every people in its own language"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "8:9",
+          "text": "The same list, and the Jews in their own script"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "3:12",
+          "text": "Written in the king’s name, sealed with his ring"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "8:10",
+          "text": "Written in the king’s name, sealed with his ring"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "3:13",
+          "text": "Destroy, slay, cause to perish; little ones, women, spoil"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "8:11",
+          "text": "The same words, against those who attack the Jews"
+        }
+      },
+      {
+        "left": {
+          "label": "E",
+          "ref": "3:14-15",
+          "text": "Copy published; posts hasten; decree given at Shushan"
+        },
+        "right": {
+          "label": "E′",
+          "ref": "8:13-14",
+          "text": "Copy published; posts hasten; decree given at Shushan"
+        }
+      },
+      {
+        "left": {
+          "label": "F",
+          "ref": "3:15",
+          "text": "The city of Shushan perplexed"
+        },
+        "right": {
+          "label": "F′",
+          "ref": "8:15",
+          "text": "The city of Shushan rejoiced and was glad"
+        }
+      }
+    ],
+    "notes": [
+      "**What changes:** almost nothing in the wording. The second decree adds the Jews’ own script (v. 9) and faster mounts (vv. 10, 14), and it turns the three verbs of destruction (v. 11) from the Jews onto their attackers.",
+      "**Mourning to joy:** v. 16 answers 4:3. There the Jews in every province had four words of grief (mourning, fasting, weeping, wailing); here they have four of joy (light, gladness, joy, honour), and v. 17 adds a feast and a good day."
+    ]
+  },
+  "unit": {
+    "current": "reversal",
+    "notes": [
+      "The chapter closes the reversal subsection (6:1–8:17). Haman is gone, but the law he wrote still stands until a second law matches it, so the subsection ends with two sealed decrees in force and the thirteenth of Adar still ahead (9:1).",
+      "**Back:** The king’s ring and the royal clothing echo Joseph, to whom Pharaoh gave his ring and robes of fine linen (Genesis 41:42), the cross-reference given in the footnotes to vv. 2 and 15. Daniel too is clothed and proclaimed in a foreign court (Daniel 5:29)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Greek Esther 8:9–17",
+      "date": "2nd–1st century BC",
+      "text": "The Greek dates the second decree to the twenty-third of Nisan, the first month, not Sivan. More strikingly, its v. 11 lets the Jews “use their own laws in every city,” help one another and treat their attackers as they please, with no mention of killing little ones and women or taking spoil; the translator softened the one verse where the counter-decree mirrors Haman’s most harshly. Elsewhere it sharpens: Mordecai’s great crown becomes a golden crown with a diadem of fine purple linen (v. 15), and the converts of v. 17 are said to have been circumcised.",
+      "cite": "Greek Esther 8:9–17 (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Greek Esther, the king’s second letter",
+      "date": "2nd–1st century BC",
+      "text": "After v. 12 the Greek gives the letter itself, in polished court style. Haman is now a Macedonian, an alien to Persian blood who meant to hand the kingdom to the Macedonians, and the Jews are “children of the most high and most mighty, living God.” The king tells his governors to ignore Haman’s letters and asks the Persians themselves to keep the day among their feasts. Any city that disobeys is threatened with fire and sword until it is hateful even to wild beasts and birds, a threat Josephus’ version of the letter also keeps.",
+      "cite": "Greek Esther 8:12a–x (Additions to Esther 16:1–24, KJV Apocrypha); Antiquities 11.6.12"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "Josephus has the king explain why a second letter will work: those who read letters sealed with the king’s seal would not contradict what was written in them. Like the Greek, he reads “became Jews” in v. 17 concretely, saying that many of other nations were circumcised for fear of the Jews, to secure their own safety. He also gives Adar its Macedonian name, Dystrus, for his Greek-reading audience, and has Mordecai put a gold chain about his neck as he goes out in the royal garment.",
+      "cite": "Antiquities 11.6.12–13 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah 16b",
+      "date": "c. AD 500",
+      "text": "Rav Yehuda reads the four nouns of v. 16 as four commandments restored. Light is the Torah, since “the law is light” (Proverbs 6:23); gladness is the festivals, on which Israel is told to rejoice (Deuteronomy 16:14); joy is circumcision; and honour is the tefillin worn on the head, which Rabbi Eliezer the Great linked to the nations seeing that Israel is called by the LORD’s name (Deuteronomy 28:10). The reading assumes that Haman had forbidden all four, so the Jews’ joy was the joy of keeping the law again.",
+      "cite": "b. Megillah 16b"
+    },
+    {
+      "group": "jewish",
+      "source": "Esther Rabbah",
+      "date": "c. 6th–11th century",
+      "text": "Rabbi Pinhas reads v. 15 as a coronation: as the king wears purple and a great crown, so did Mordecai, and as fear of the king lay on the land, so did fear of Mordecai (9:3). Even his coinage circulated everywhere, with Mordecai on one side and Esther on the other. Rabbi Hiyya, watching the dawn break slowly over the valley of Arbel, compares Israel’s rescue to it: Mordecai sitting at the gate, then going out in royal dress, then light and joy for all the Jews.",
+      "cite": "Esther Rabbah 10:12, 14"
+    },
+    {
+      "group": "jewish",
+      "source": "Esther Rabbah (vv. 8–11)",
+      "date": "c. 6th–11th century",
+      "text": "The midrash links the king’s permission in v. 8 to the decree’s three verbs in v. 11 and the turnabout of 9:1, and applies to them Isaiah 55:13, where what God does becomes a name for him. This, it says, was a miracle unlike any before it, because a scattered people was allowed to do to its enemies what they had planned to do to it. The midrash treats the counter-decree itself, not only Haman’s death, as the wonder of the story.",
+      "cite": "Esther Rabbah 10:10"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi notices that the king never actually answers Esther’s request to revoke the letters. He reads v. 7 as the king saying that everyone now sees his favour toward her, so whatever she writes will be believed to come from him; there is no need to revoke anything, only to write other letters. On v. 9 he distinguishes each people’s script from its spoken language, and on v. 14 he explains the haste: the new riders had to overtake the first couriers.",
+      "cite": "Rashi on Esther 8:7–8, 14"
+    },
+    {
+      "group": "jewish",
+      "source": "Esther Rabbah (v. 1)",
+      "date": "c. 6th–11th century",
+      "text": "The midrash reads the handover of Haman’s house in v. 1 through Job 5:5, where the hungry eat the harvest of the wicked and, as the midrash reads it, take it “from the shields” (KJV “out of the thorns”). The hungry are Mordecai and Esther, and they took Haman’s wealth with no weapon or shield but prayer, which another psalm calls a shield and buckler (Psalm 91:4). The proof that they prayed is the sackcloth and ashes of 4:3, which the midrash says would be useless without prayer.",
+      "cite": "Esther Rabbah 10:9"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text of Esther 8; Church footnotes to Esther 8 (churchofjesuschrist.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Esth",
+      "Herodotus, Histories 3.128, trans. G. C. Macaulay (1890), Project Gutenberg",
+      "Xenophon, Cyropaedia 8.3.13, trans. H. G. Dakyns (1914), Project Gutenberg",
+      "Greek Esther 8, trans. Brenton (1851), ebible.org; KJV Apocrypha, Additions to Esther 16 (Project Gutenberg)",
+      "Josephus, Antiquities 11.6.12–13, trans. Whiston, Project Gutenberg",
+      "b. Megillah 16b (William Davidson edition); Esther Rabbah 10:9, 10, 12, 14 (Sefaria Midrash Rabbah 2022); Rashi on Esther 8 (Metsudah, Sefaria)"
+    ],
+    "checks": [
+      "Verse numbering: Hebrew and KJV number Esther 8 the same (17 verses). The Greek inserts Addition E after 8:12 (Brenton 8:12a–x; KJV Apocrypha Additions to Esther 16:1–24).",
+      "VERIFIED (WLC, heb.py --book Esth): shamad (8045), harag (2026) and abad (6) together in 3:13, 7:4, 8:11 only; shalal ‘spoil’ (7998) only 3:13 and 8:11. Four nouns in 4:3 (mourning, fasting, weeping, wailing) and 8:16 (light, gladness, joy, honour) checked in KJV and Hebrew.",
+      "VERIFIED (KJV/LDS text): Esther 8:1–17; 3:12–15; 4:1–3; 6:8–11; 9:1, 3; Genesis 41:42; Daniel 5:29; Isaiah 55:13; Job 5:5; Psalm 91:4; Esther 4:16; 8:3. Nisan 13 to Sivan 23 is about seventy days.",
+      "VERIFIED (Church footnotes, Dec 2026): 8:1a Esth 2:10; 2a Gen 41:42, Esth 3:10; 3a Esth 3:9; 4a Esth 4:11; 8a Esth 1:19; 9a Esth 1:22; 10a Esth 3:12; 10b Esth 9:29; 11a Esth 9:2; 12a Esth 3:13; 15a Gen 41:42, Dan 5:29; 17a Esth 9:19; 17b Esth 9:2. No Restoration scripture is footnoted, so the Restoration group is left out.",
+      "VERIFIED (Macaulay): Herodotus 3.128 (Bagaios; papers sealed with the seal of Dareios; Royal Secretary reads; guards lower spears; slay Oroites). VERIFIED (Dakyns): Cyropaedia 8.3.13 (‘a purple tunic shot with white, such as none but the king may wear’; purple cloak; diadem round the tiara; kinsmen the same).",
+      "VERIFIED (online texts, Dec 2026): Brenton 8:15 (golden crown, diadem of fine purple linen), 8:17 (many of the Gentiles circumcised), 8:9 (first month, Nisan, twenty-third), 8:11 (own laws, help each other, treat adversaries as they pleased; no children, women or spoil), 8:12k–u (Aman a Macedonian, alien from Persian blood; transfer to the Macedonians; ‘sons of the living God, the most high and mighty’; Persians to keep a distinct day); KJV Apocrypha Add. Esth 16:16 wording quoted; Josephus Ant. 11.6.13 (chain about his neck); Ant. 11.6.12 (sealed epistles would not be contradicted; letter), 11.6.13 (circumcised for fear of the Jews; Adar = Dystrus); b. Megillah 16b (Rav Yehuda: light Torah, gladness festivals, joy circumcision, honour tefillin); Esther Rabbah 10:9 on 8:1 (Job 5:5 ‘from shields’; not with weapon or shield but prayer; Ps 91:4; sackcloth of 4:3 useless without prayer); Esther Rabbah 10:10 (8:8, 8:11, 9:1; Isa 55:13; a miracle never performed before, vengeance on the nations), 10:12 (R. Pinhas; purple, crown, fear, coin with Mordecai and Esther), 10:14 (R. Hiyya and R. Shimon b. Halafta in the valley of Arbel; dawn); Rashi 8:7 (everyone sees I favor you; write other letters), 8:8, 8:9 (script vs spoken language), 8:14 (to overtake the first couriers).",
+      "REVIEWER NOTE: Esther Rabbah 10:9 is also used in esther-007 for Harbonah and the angel Michael; here only its closing comment on 8:1 is used.",
+      "CLASH CHECK (Dec 2026): 2-chronicles-030 uses Herodotus 8.98 on the Persian relay post and the runners of Esther 3:13; 8:14, so the royal post is not used here; Herodotus 3.128 is used nowhere else. 2-chronicles-036 uses Behistun §70 and its Elephantine copy for royal proclamations sent everywhere, so the multilingual decree of v. 9 is not given a Behistun paragraph. genesis-045 uses Megillah 16b on Benjamin’s five garments and Esther 8:15, so that line is not used. 2-chronicles-016 uses Cyropaedia 8.2 (the king’s eyes and ears); 8.3.13 on royal dress is new. No other chapter uses Greek Esther 8, Addition E, Josephus Ant. 11.6.12–13, Megillah 16b on 8:16, Esther Rabbah 10:12, 14, Rashi on Esther, esther-004 uses Clement of Alexandria, Stromata 4.19 on Esther, so an entry drawn from it was removed here."
+    ]
+  }
+}

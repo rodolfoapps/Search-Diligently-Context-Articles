@@ -1,0 +1,182 @@
+{
+  "book": "Esther",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "On the third day Esther puts on her royal clothing and stands in the inner court facing the throne. The king holds out the golden sceptre, she touches its tip, and he offers her anything “to the half of the kingdom.” She asks only that the king and Haman come to a banquet she has prepared. There, over wine, he asks again, and she invites them to a second banquet the next day. Haman leaves glad until he sees Mordecai at the gate, who neither rises nor moves for him. At home he boasts of his riches, his many sons and the queen’s invitation, but says all of it avails him nothing while Mordecai sits at the gate. His wife Zeresh advises a gallows fifty cubits high, and he has it built.\n\nEsther delays her request twice, and the delay leaves a night between the two banquets in which everything will change (6:1).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named in the text. The Talmud credits the men of the Great Assembly; scholars date the book to the Persian or early Hellenistic period."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. It is set in the reign of Ahasuerus (Xerxes I, 486–465 BC); most scholars date the book to the 4th or 3rd century BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The third day of the fast Esther called (v. 1; 4:16), spring 474 BC; the second banquet is set for the next day (v. 8)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Susa: the inner court facing the throne room (v. 1), Esther’s banquet, the king’s gate, and Haman’s house."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Greek Esther replaces vv. 1–2 with a longer audience scene in which Esther faints (Addition D); Josephus, *Antiquities* 11.6.9–10."
+    }
+  ],
+  "hermeneutics": "Two large audience reliefs, first set in the stairways of the Apadana at Persepolis and later moved to the Treasury, where excavators found them, show the Persian court as its kings wished it seen. The king sits enthroned, the only seated figure, holding a long staff, with the crown prince standing behind him. Before him an official bends forward with his hand raised to his mouth in the gesture of greeting. The king is usually taken to be Darius, though some argue for Xerxes. Verses 1–2 stage the same scene with one change. The figure facing the throne has not been summoned, and whether the king holds out the sceptre to her decides whether she lives (4:11).\n\nHerodotus says that after courage in battle the Persians counted it the chief mark of a man to show many sons, and that the king sent gifts every year to the man who had the most, since they held numbers to be strength. When Haman lists his glories in v. 11, “the multitude of his children” stands between his riches and his promotion, the measures of worth his own society used. A man with many sons was a man the king himself rewarded. The ten sons named in 9:7–10 are the sons he boasts of here, and the same chapter that names them records their deaths.",
+  "breakdown": [
+    {
+      "range": "5:1-2",
+      "label": "On the third day Esther stands; the sceptre is held out"
+    },
+    {
+      "range": "5:3-5",
+      "label": "Offered half the kingdom, she asks for a banquet"
+    },
+    {
+      "range": "5:6-8",
+      "label": "At the wine, she asks for a second banquet"
+    },
+    {
+      "range": "5:9-10",
+      "label": "Haman’s joy spoiled by Mordecai at the gate"
+    },
+    {
+      "range": "5:11-13",
+      "label": "Haman boasts at home: all this avails nothing"
+    },
+    {
+      "range": "5:14",
+      "label": "Zeresh’s counsel: a gallows fifty cubits high"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence through two scenes, Esther’s banquet and Haman’s house.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "5:1-8",
+        "text": "In the palace: audience and first banquet"
+      },
+      {
+        "label": "2",
+        "ref": "5:9-14",
+        "text": "At Haman’s house: boast and gallows"
+      }
+    ],
+    "notes": [
+      "**Banquet:** *mishteh* comes 6 times (vv. 4, 5, 6, 8, 12, 14). Haman’s boast and his wife’s plan both end at the queen’s table: he is invited “to morrow” (v. 12) and will go in “merrily” once the gallows is ready (v. 14).",
+      "**Petition and request:** the king’s offer repeats with *bakkashah*, “request” (vv. 3, 6), and *she’elah*, “petition” (v. 6). Esther answers with both words (vv. 7–8) and still names nothing.",
+      "**The gate** frames Haman’s mood: he sees Mordecai there unmoved (v. 9), and his whole fortune avails nothing while Mordecai sits there (v. 13)."
+    ]
+  },
+  "unit": {
+    "current": "plot",
+    "notes": [
+      "The subsection that began with Haman’s promotion (3:1) ends with Haman at the height of his confidence and a gallows standing ready. The danger set up in ch. 3 has not yet been reversed; Esther has only gained time.",
+      "**Back:** the sceptre answers Esther’s fear in 4:11, and Haman’s wrath when Mordecai does not rise (v. 9) repeats his wrath when Mordecai would not bow (3:5). **Forward:** that night the king cannot sleep (6:1), and the gallows built for Mordecai becomes Haman’s own (7:9–10)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Greek Additions to Esther (Addition D)",
+      "date": "2nd–1st century BC",
+      "text": "The Greek turns vv. 1–2 into a drama. Esther, radiant but afraid, comes before a king blazing in gold and jewels who looks on her “very fiercely,” and she faints on her maid. “Then God changed the spirit of the king into mildness”: he leaps from the throne, holds her, and lays the golden sceptre on her neck. Where the Hebrew says only that she obtained favor, the Greek names God as the one who turned the king.",
+      "cite": "Additions to Esther 15:1–16 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, *Antiquities*",
+      "date": "c. AD 93",
+      "text": "Josephus tells the fainting scene and adds his own judgment that the king changed his mind “by the will of God.” The king assures her the law was made for subjects, not for a queen, and offers half his kingdom. When Haman builds the gallows, Josephus writes that God laughed his hopes to scorn, and that night took away the king’s sleep.",
+      "cite": "Antiquities 11.6.9–10 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Esther Rabbah",
+      "date": "c. AD 500–600",
+      "text": "The midrash reads “on the third day” (v. 1) as a pattern: Israel is never left in distress more than three days. It points to Abraham, who saw the place of sacrifice on the third day (Genesis 22:4), to Joseph’s brothers held three days (Genesis 42:17), to Jonah three days in the fish, and to Hosea’s promise of being raised up on the third day (Hosea 6:2).",
+      "cite": "Esther Rabbah 9:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "Rabbi Levi says that when Esther reached the chamber of idols in the inner court, the divine presence left her, and she cried, “My God, my God, why hast thou forsaken me?” (Psalm 22:1). She wondered whether it was because she had called Haman a dog in her prayer (Psalm 22:20), and at once called him a lion instead (22:21).",
+      "cite": "b. Megillah 15b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "Rabbi Yohanan says three angels came to Esther in the court: one raised her head, one drew a thread of grace around her, and one stretched out the sceptre. The sages argue over how far, from two cubits to twelve, sixty or even two hundred. A second comment limits the king’s offer: half the kingdom, but nothing that would divide it, meaning the rebuilding of the temple.",
+      "cite": "b. Megillah 15b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "Why did Esther invite Haman? A baraita lists a dozen answers: to set a snare at his own table, to keep him near and watched, to hide that she was a Jew, to keep Israel from relying on a sister in the palace instead of praying, to make the king jealous, and to raise Haman up before his fall (Proverbs 16:18). When Rabba bar Avuh asked Elijah which reason was right, Elijah answered: all of them.",
+      "cite": "b. Megillah 15b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "On “the multitude of his children” (v. 11), Rav says Haman had thirty sons: ten died young, ten were hanged (9:14), and ten begged at others’ doors. Others count seventy or two hundred and eight. The same page says Haman’s treasures were engraved on his heart, so that seeing Mordecai made them all worthless to him (v. 13).",
+      "cite": "b. Megillah 15a–b"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Sheni",
+      "date": "c. 7th–8th century",
+      "text": "The Aramaic paraphrase gives Zeresh’s reasoning for the gallows. Haman cannot burn Mordecai, since Abraham was saved from fire, nor use the sword, since Isaac was spared from it, nor drown him, since Moses and Israel came safe through water, nor throw him to lions, since Daniel survived them. No one hanged on a gallows, she says, has yet been delivered.",
+      "cite": "Targum Sheni on Esther 5:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Esther Rabbah",
+      "date": "c. AD 500–600",
+      "text": "Here Zeresh gives a longer list than the Targum’s of escapes no Jew can be denied, adding the furnace of Daniel’s friends, Joseph’s prison and Samson’s blindness, before settling on hanging. Then every tree of creation offers its wood for Haman, each citing a verse that likens Israel to it, until the thorn says a thorn should hang on a thorn. Haman measures himself on the beam to show his servants how Mordecai will hang, and a voice from heaven answers that it fits him.",
+      "cite": "Esther Rabbah 9:2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Mark",
+      "date": "c. AD 70",
+      "text": "At Herod Antipas’s birthday feast, after Herodias’s daughter dances, the king swears to give her whatever she asks, “unto the half of my kingdom.” The Church’s footnote to v. 3 points to this verse. Both scenes put a king’s open-ended oath to a woman at a banquet, and in both the request she finally makes ends in a death.",
+      "cite": "Mark 6:21–23; Esther 5:3 footnote a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, *On Grace and Free Will*",
+      "date": "c. AD 426",
+      "text": "Arguing that God works even in the hearts of kings, Augustine quotes the Greek scene from his Latin Bible: the king looked on Esther like a bull in his anger, “but God turned the king, and transformed his indignation into gentleness.” He sets it beside Proverbs 21:1, the king’s heart in the hand of the LORD, as proof that God moves human wills without removing them.",
+      "cite": "On Grace and Free Will 21.42 (NPNF 1.5)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Fox, Character and Ideology in the Book of Esther (2nd ed., 2001); Levenson, Esther (OTL, 1997); Moore, Esther (Anchor Bible, 1971)",
+      "Persepolis Treasury audience reliefs (livius.org, ‘Persepolis, Apadana, North Stairs, Central Relief’); Schmidt, Persepolis I (1953)",
+      "Herodotus 1.136 (Macaulay, 1890, Project Gutenberg)",
+      "Josephus, Antiquities 11.6.9–10 (Whiston, Project Gutenberg); Additions to Esther (KJV Apocrypha, Project Gutenberg #124)",
+      "b. Megillah 15a–b (William Davidson ed., Sefaria); Targum Sheni on Esther 5:14 (Sefaria); Esther Rabbah 9:2 (Sefaria Midrash Rabbah, 2022)",
+      "Augustine, On Grace and Free Will (NPNF 1.5, newadvent.org)",
+      "Church footnotes to Esther 5 (churchofjesuschrist.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Esth): mishteh (4960) 6x in ch. 5: 5:4, 5, 6, 8, 12, 14; she’elah (7596) 5:6, 7, 8; bakkashah (1246) 5:3, 6, 7, 8; ’ets (6086) at 5:14 twice; sha’ar (8179) 5:9, 13. Hebrew and KJV number ch. 5 the same (14 verses).",
+      "VERIFIED (KJV/LDS text): Esther 5:1–14; 3:1, 5; 4:11, 16; 6:1; 7:9–10; 9:7–10, 14; Psalm 22:1, 20–21; Proverbs 16:18; Genesis 22:4; 42:17; Jonah 1:17; Hosea 6:2; 21:1; Mark 6:21–23.",
+      "VERIFIED (Church footnotes, Dec 2026): 5:3a Mark 6:23; 5:2a Esth. 4:11; 5:14a Esth. 7:9. No Restoration scripture is footnoted in ch. 5, so the Restoration group is left out.",
+      "VERIFIED (online texts, Dec 2026): Persepolis audience relief (king the only one seated; crown prince behind; official greeting with hand at mouth, ‘proskynesis’; first on the Apadana stairs, moved to the Treasury; king often identified as Darius, some argue Xerxes; north relief now in Tehran); Herodotus 1.136 (many sons; ‘to those who have most the king sends gifts every year: for they consider number to be a source of strength’); Additions 15:1–16 (‘very fiercely’; ‘Then God changed the spirit of the king into mildness’; sceptre laid on her neck); Josephus Ant. 11.6.9 (‘by the will of God’; law made for subjects; half his kingdom), 11.6.10 (‘God laughed to scorn the wicked expectations of Haman’; took away the king’s sleep); b. Megillah 15b (R. Levi: chamber of idols, Ps 22:2 Heb./22:1 KJV, dog then lion; R. Yohanan: three angels, sceptre two to twelve, sixteen, twenty-four, sixty, two hundred cubits; half the kingdom but not the temple; reasons for inviting Haman; Elijah: all of them; Rav: thirty sons; seventy; 208), 15a–b (treasures engraved on his heart); Esther Rabbah 9:2 (Zeresh: furnace/Hananiah, lions/Daniel, prison/Joseph, Manasseh, wilderness, Samson; hang him; trees offer, thorn; Haman measured himself; divine voice: the tree is suitable for you; third day: Gen 22:4, 42:17, Jonah, Hos 6:2); Targum Sheni 5:14 (fire/Abraham, sword/Isaac, water/Moses, lions/Daniel; none delivered from the gallows); Augustine, Grace and Free Will 21.42 (quoted wording; Prov 21:1).",
+      "REVIEWER NOTE: Psalm 22 verse numbers differ by one between Hebrew and KJV (Talmud cites Hebrew 22:2, 21, 22). The Targum Sheni English for 5:14 on Sefaria is a community translation supplementing Cassel, so it is paraphrased. Mark is placed under Early Christian as a New Testament use.",
+      "CLASH CHECK (Dec 2026): The Persepolis audience reliefs, Herodotus 1.136, Megillah 15b (Esther in the court; sceptre; reasons; Haman’s sons), Esther Rabbah 9:2, Targum Sheni 5:14, Mark 6:23 and Augustine’s Grace and Free Will 21.42 appear in no other chapter. esther-007 (another writer) uses Behistun §32 and Herodotus 3.159 for the gallows as display, so a first draft’s paragraph on Persian impalement was dropped here. 2-chronicles-001 uses Herodotus 9.109 with Esther 5:3, 6; 7:2 for ‘half of the kingdom’; not used. 1-chronicles-012 uses b. Megillah 14b–15a on Esther clothed with the holy spirit (5:1); not used. esther-006 uses Megillah 15b for 6:1; the 15b comments used here are on ch. 5."
+    ]
+  }
+}
