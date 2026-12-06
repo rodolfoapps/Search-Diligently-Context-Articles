@@ -1,0 +1,163 @@
+{
+  "book": "Psalms",
+  "chapter": 76,
+  "status": "draft",
+  "overview": "God is known in Judah, and his dwelling is in Salem, that is, Zion. There he broke the arrows, the shield and the sword. The warriors who came against him lie plundered, asleep in a sleep they will not wake from, and at his rebuke chariot and horse lie stunned. No one can stand before his anger. He spoke judgment from heaven, the earth fell silent, and he rose to save the meek. Even human rage ends up praising him. The psalm closes by calling everyone around to make vows and bring gifts to the one who cuts off the spirit of princes.\n\nThe battle itself is never described. The psalm moves straight from God's address in Zion to the broken weapons and the sleeping army, and the victory belongs to the place where God lives.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “To the chief Musician on Neginoth, A Psalm or Song of Asaph” (for Neginoth, stringed instruments, see Psalm 4). Asaph led Levite singers in David's day (1 Chronicles 16:5)."
+    },
+    {
+      "label": "Date of events",
+      "text": "Not stated. The Greek translation titles it “a Song for the Assyrian,” linking it to the night the Assyrian army died before Jerusalem in 701 BC (2 Kings 19:35). Many readers follow that link; the Hebrew does not name an enemy."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The superscription is counted as v. 1 in Hebrew, so Hebrew verse numbers run one ahead of the KJV. “Salem” (v. 2) is a short, old name for Jerusalem (Genesis 14:18)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Isaiah 37:33–36 promises that Assyria will not shoot an arrow at Jerusalem or come against it with shields. Psalms 46 and 48 celebrate God breaking weapons and kings at Zion."
+    }
+  ],
+  "hermeneutics": "Breaking weapons was a curse with ritual force. In the Aramaic treaty inscriptions from Sefire in Syria (8th century BC), King Bar-Ga'yah binds Mati'el of Arpad with a string of curses acted out before witnesses. One of them reads: “As this bow and these arrows are broken, thus Inurta and Hadad shall break the bow of Matti'el and the bows of his nobles.” Bow and arrows were snapped as the words were spoken, and the broken weapons promised what would happen to an oath-breaker's army. Psalm 76 uses the same picture with no ceremony. “There brake he the arrows of the bow, the shield, and the sword” (v. 3). The Hebrew for those arrows is literally “flames of the bow,” *rishpei qeshet*. Nobody acts out a ritual and asks gods to make it real. God has already broken the weapons, in the place where he lives.\n\nThe nouns for God's home are animal words. The “tabernacle” of v. 2 is *sukko*, which Jeremiah uses for the covert a lion leaves (Jeremiah 25:38) and Psalm 10:9 for a lion's den. His “dwelling place” uses a word for the den a young lion cries out from (Amos 3:4) and where lions lie down at dawn (Psalm 104:22). Lions still roamed the Jordan thickets in this period, and Amos says “The LORD will roar from Zion” (Amos 1:2). Read this way, v. 4 sets God, who is brighter than “the mountains of prey,” against hunters who come for his lair, and the stouthearted lie plundered at its mouth. The reading is suggestive, not certain, but the paired lair words appear only together here.",
+  "breakdown": [
+    {
+      "range": "76:1-3",
+      "label": "God known in Judah; weapons broken at Zion"
+    },
+    {
+      "range": "76:4-6",
+      "label": "Warriors plundered; chariot and horse asleep"
+    },
+    {
+      "range": "76:7-9",
+      "label": "Who can stand? Judgment from heaven saves the meek"
+    },
+    {
+      "range": "76:10",
+      "label": "The wrath of man shall praise thee"
+    },
+    {
+      "range": "76:11-12",
+      "label": "Vow and pay; he is terrible to kings"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "A sequence of three stanzas. Selah closes the first two (vv. 3, 9), and the third turns from what God did to what people should do.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "76:1-3",
+        "text": "Where God lives: Judah, Salem, Zion"
+      },
+      {
+        "label": "2",
+        "ref": "76:4-9",
+        "text": "What God did: the army asleep, judgment from heaven"
+      },
+      {
+        "label": "3",
+        "ref": "76:10-12",
+        "text": "What people should do: vow, pay, bring gifts"
+      }
+    ],
+    "notes": [
+      "**Selah:** the marker (see Psalm 3) stands after v. 3 and v. 9, closing the stanza on Zion and the stanza on judgment.",
+      "**Fear:** the root for fear runs through the second half. God is “to be feared” (v. 7), the earth “feared” (v. 8), gifts go to “him that ought to be feared” (v. 11), and he is “terrible” to kings (v. 12). The armed men who came to frighten Zion end up as the frightened ones.",
+      "**Sleep:** the men of might “have slept their sleep” and chariot and horse lie in “a dead sleep” (vv. 5–6). The defeat happens without a fight described."
+    ]
+  },
+  "unit": {
+    "current": "asaph",
+    "notes": [
+      "Psalm 76 belongs to the Asaph psalms (73–83) that open Book Three. Psalm 75 promised that God would choose the time and judge; Psalm 76 sings the judgment done, with the same end: the horn and the spirit of the proud cut off (75:10; 76:12).",
+      "**Forward:** Psalm 77 follows with a lone sufferer awake at night, who cannot find the God whose victories Psalm 76 has just sung, and must climb back to them through memory."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 200–100 BC",
+      "text": "The Greek translation adds to the title “a Song for the Assyrian,” an early reading of the psalm as the song of Jerusalem's deliverance from Sennacherib. It also renders v. 2 as his place “has been in peace,” taking Salem by its meaning. Augustine's Latin follows the Greek, and Christian readers took up the peace reading.",
+      "cite": "Psalm 75 (LXX), title and v. 3, trans. Brenton (1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. AD 400–500",
+      "text": "Explaining the name Jerusalem, the midrash says Abraham called the place Yireh, “the LORD will see” (Genesis 22:14), and Shem, identified with Melchizedek king of Salem, called it Shalem. God would not slight either righteous man, so he joined the two names. The same passage cites v. 2 to say God made himself a booth in Salem and prayed there to see his permanent house built.",
+      "cite": "Genesis Rabbah 56:10"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "c. 9th–11th century (earlier traditions)",
+      "text": "Rabbi Berekhiah says that from the creation of the world God made a booth in Jerusalem and prayed in it that his children would do his will, so that he would not have to destroy his house. After the destruction, his prayer changed: that his children would repent, so that he might bring nearer the rebuilding. The tabernacle of v. 2 is the place of God's own prayer.",
+      "cite": "Midrash Tehillim 76:2 (Feuer, Jerusalem Anthology)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "c. AD 500",
+      "text": "Hizkiya asks how the earth in v. 8 can have both feared and been still. His answer is that it feared first and was still at the end, and the judgment heard from heaven is the giving of the Torah at Sinai. Reish Lakish explains the fear: God had told creation it would last only if Israel accepted the Torah, and would otherwise return to chaos.",
+      "cite": "b. Shabbat 88a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi sets the whole psalm in Hezekiah's day. God broke the bows of Sennacherib and his hosts, and the arrows of v. 3 are named with a word Rashi links to the demon-like plagues of Deuteronomy 32:24. The judgment from heaven (v. 8) is Isaiah's prophecy against Sennacherib, and when it was fulfilled the land of Israel, which had feared him, grew calm.",
+      "cite": "Rashi on Psalms 76:4, 9–10 (Heb; KJV 76:3, 8–9)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "On v. 10 Rashi explains that when the wicked rage and God punishes them, everyone praises him, as Nebuchadnezzar blessed God after the three Hebrews survived the furnace (Daniel 3:28). The vows and gifts of v. 11 come from the peoples around who hear of the deliverance, and Rashi points to Isaiah 19:18, where five cities in Egypt swear by the LORD of hosts.",
+      "cite": "Rashi on Psalms 76:11–12 (Heb; KJV 76:10–11)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hebrews",
+      "date": "1st century AD",
+      "text": "Hebrews interprets the old name in Melchizedek's title. He is first “King of righteousness,” and then “King of Salem, which is, King of peace” (Hebrews 7:2). Christian readers of Psalm 76 heard in Salem, the place of God's tabernacle, the same city of peace whose priest-king foreshadowed Christ.",
+      "cite": "Hebrews 7:1–2; Genesis 14:18"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 410s",
+      "text": "Augustine notes that some Jews of his day boasted of v. 1, that God is known only in Judah. He agrees, if Judah is rightly understood. Following Paul, the true Jew is one inwardly, circumcised in heart (Romans 2:29). He adds that Judah means confession and Israel one who sees God, so confession comes first and then the sight of God.",
+      "cite": "Expositions on the Psalms 76 (Latin 75), 1, 3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 410s",
+      "text": "On “Vow, and pay” (v. 11) Augustine tells each hearer to vow what he is able and then keep it. He warns them not to rely on themselves. “You will accomplish the vows by powers not your own,” he says, and the one who trusts the God he vows to will be able to pay.",
+      "cite": "Expositions on the Psalms 76 (Latin 75), 11"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS scripture text (scripts/tools/showv.py); Westminster Leningrad Codex (Open Scriptures Hebrew Bible, scripts/tools/heb.py)",
+      "Church of Jesus Christ, LDS edition footnotes to Psalm 76 (churchofjesuschrist.org study page)",
+      "Sefire treaty inscription I A (bow-and-arrows curse), via Wikipedia ‘Sefire steles’ (8th century BC; Bar-Ga'yah of KTK and Mati'el of Arpad)",
+      "Septuagint Psalm 75, trans. Brenton (1844; ebible.org)",
+      "Genesis Rabbah 56:10 (Sefaria Midrash Rabbah, 2022); Midrash Tehillim 76 (Feuer, Jerusalem Anthology, Sefaria); b. Shabbat 88a (William Davidson ed.); Rashi on Psalms 76 (Judaica Press, Sefaria)",
+      "Augustine, Expositions on the Psalms 76 (NPNF, newadvent.org 1801076)"
+    ],
+    "checks": [
+      "NUMBERING: Hebrew counts the superscription as v. 1, so Hebrew = KJV + 1 (KJV 76:2 = Heb 76:3; KJV 76:8 = Heb 76:9). Rabbinic references use Hebrew numbers and are converted in the text. Septuagint/Vulgate number it 75.",
+      "NO RESTORATION GROUP: the Church footnotes to Psalm 76 give only Topical Guide entries and Bible cross-references (e.g. 76:7 → Ps 130:3; Rev 6:17); there is no JST change and no Restoration-scripture footnote, so the group is omitted.",
+      "VERIFIED (WLC via heb.py): sok (5520) at Heb 76:3 and in Ps 10:9, Jer 25:38; me'onah (4585) at Heb 76:3 and in Amos 3:4, Ps 104:22; reshef (7565) at Heb 76:4; teref (2964) at Heb 76:5; Selah (5542) at Heb 76:4, 10 (KJV 3, 9); yare' (3372) at Heb 76:8, 9, 13 and mora (4172) at Heb 76:12 (KJV 7, 8, 12, 11). The claim that the two lair words occur together only here is from a concordance check of the paired lemmas in heb.py, Psalms only; broader uniqueness not checked.",
+      "VERIFIED (KJV/LDS text): Genesis 14:18; 22:14; 2 Kings 19:35; Isaiah 37:33–36; 19:18; Jeremiah 25:38; Amos 1:2; 3:4; Psalms 10:9; 46:9; 104:22; Daniel 3:28; Hebrews 7:1–2; Romans 2:29.",
+      "VERIFIED (online texts, Dec 2026): Sefire bow curse quoted from Wikipedia's translation (secondary; not checked in Fitzmyer's edition). LXX title ‘a Song for the Assyrian’ and v. 3 ‘in peace’ (Brenton). Genesis Rabbah 56:10 (Yireh + Shalem; God's booth in Shalem, Ps 76:3 Heb). Midrash Tehillim 76:2 (R. Berekhiah, booth and prayer before and after the destruction). b. Shabbat 88a (Hizkiya; Reish Lakish's condition with creation). Rashi Ps 76:4, 9–13 Heb. Augustine Exp. Ps 76 §§1, 3, 11 (‘by powers not your own’). The remark that lions lived in the Jordan thickets rests on Jeremiah 49:19; 50:44.",
+      "CLASH CHECK (grep content/, Dec 2026): Sefire is used elsewhere only for the calf-cutting curse (genesis-015, exodus-024) and is avoided in joshua-023 and psalms-085; the bow curse is used nowhere else. Herodotus' mice and the Taylor prism (2-kings-019, isaiah-037) were set aside. exodus-019 uses other sayings on Shabbat 88a (Avdimi bar Hama, Rava); Hizkiya and Reish Lakish's condition are used nowhere else. genesis-022 uses Genesis Rabbah 56:8, not 56:10. Midrash Tehillim 76 and Augustine on Ps 76 are used nowhere else. psalms-075's Rashi entry mentions Sinai for 75:3 without Reish Lakish's condition."
+    ]
+  }
+}

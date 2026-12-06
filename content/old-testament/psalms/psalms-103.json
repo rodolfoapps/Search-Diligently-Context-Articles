@@ -1,0 +1,179 @@
+{
+  "book": "Psalms",
+  "chapter": 103,
+  "status": "draft",
+  "overview": "The singer tells his own soul to bless the LORD and not forget what he has done: he forgives, heals, redeems, crowns with mercy and renews youth like the eagle’s (vv. 1–5). The LORD showed his ways to Moses, and he is merciful and slow to anger; he does not repay sins in kind, and he removes them as far as east is from west (vv. 6–12). He pities like a father, knowing that people are dust and fade like grass, but his mercy lasts from everlasting to everlasting (vv. 13–18). The psalm ends by calling angels, hosts and every work of God to bless him.\n\nThe psalm begins with one person and ends with the whole creation, then comes back to one person. Angels, hosts and all God’s works are called to bless, and the last words return to “O my soul” (v. 22), the voice that opened the song.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The title links it to David, about 1000 BC; many scholars place it after the exile, noting its late Hebrew forms and its closeness to Psalm 104 and Isaiah 40."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title is part of verse 1, so Hebrew and KJV verse numbers match."
+    },
+    {
+      "label": "First audience",
+      "text": "Worshippers at the temple, and individuals who had been forgiven, healed or rescued and came to give thanks."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Exodus 33:13 and 34:6–7 (God’s ways shown to Moses; the LORD merciful and gracious); Psalm 104:1, 35 (the same “Bless the LORD, O my soul”); Psalm 90:5–6 and Isaiah 40:6–8 (man as grass)."
+    }
+  ],
+  "hermeneutics": "Verses 7–8 reach back to the worst moment of the wilderness years. After the golden calf, Moses asked, “shew me now thy way” (Exodus 33:13), and the LORD passed by and proclaimed his own name: merciful and gracious, longsuffering, abundant in goodness (Exodus 34:6). The psalm quotes that answer almost word for word. Israel’s first hearers knew the whole proclamation, including its second half: God “will by no means clear the guilty” and visits iniquity to the third and fourth generation (34:7). The psalm stops before that line. In its place it says he “will not always chide” and has not rewarded us according to our iniquities (vv. 9–10), and the generations come back only in a good sense, as righteousness “unto children’s children” (v. 17). A creed learned at Sinai is sung again with its warning left unspoken, and the singer offers his own forgiven life (v. 3) as evidence.\n\nThe end of the psalm draws on a picture Israel’s prophets used of God’s court. Micaiah saw the LORD on his throne “and all the host of heaven standing by him” (1 Kings 22:19), and Isaiah saw seraphim around the throne crying “Holy, holy, holy” (Isaiah 6:1–3). Verses 19–21 set the same scene: a throne in the heavens, angels “that excel in strength,” hosts who are “ministers” doing his pleasure. In the visions the heavenly court discusses and acts, and the prophet is a witness. Here the singer, a mortal who has just called himself dust (v. 14), gives the orders. He summons the court to bless the LORD and then adds his own soul to the end of the list.",
+  "breakdown": [
+    {
+      "range": "103:1-5",
+      "label": "Bless the LORD, O my soul: his benefits"
+    },
+    {
+      "range": "103:6-10",
+      "label": "His ways to Moses: merciful, slow to anger"
+    },
+    {
+      "range": "103:11-14",
+      "label": "High as heaven, far as east from west"
+    },
+    {
+      "range": "103:15-18",
+      "label": "Man like grass; mercy from everlasting to everlasting"
+    },
+    {
+      "range": "103:19-22",
+      "label": "Angels, hosts and all his works, bless the LORD"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: “Bless the LORD, O my soul” opens (vv. 1–2) and closes (v. 22) the psalm, framing a widening circle of praise.",
+    "frame": {
+      "open": {
+        "ref": "103:1-2",
+        "text": "Bless the LORD, O my soul"
+      },
+      "close": {
+        "ref": "103:22",
+        "text": "Bless the LORD, O my soul"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "103:3-5",
+        "text": "What he does for me"
+      },
+      {
+        "label": "B",
+        "ref": "103:6-18",
+        "text": "What he is to his people: mercy that outlasts dust"
+      },
+      {
+        "label": "C",
+        "ref": "103:19-22",
+        "text": "All heaven and earth called to bless"
+      }
+    ],
+    "notes": [
+      "**Bless:** the verb *barakh* occurs six times (vv. 1, 2, 20, 21, 22 twice). The first two are spoken to the singer’s soul, the next four to angels, hosts and works, and the last turns back to the soul.",
+      "**Mercy:** *chesed* occurs four times (vv. 4, 8, 11, 17). It crowns the singer in v. 4, defines God in v. 8, reaches as high as heaven in v. 11, and lasts from everlasting to everlasting in v. 17.",
+      "**Them that fear him** comes three times (vv. 11, 13, 17), each time marking who receives the mercy.",
+      "**Pronouns shift:** “thine” and “thy” in vv. 3–5, “us” and “our” in vv. 10–14."
+    ]
+  },
+  "unit": {
+    "current": "history",
+    "notes": [
+      "Psalm 103 is the second of two psalms titled for David in 101–106, the last group of Book Four. It and Psalm 104 are the only psalms that open with “Bless the LORD, O my soul,” and both close with it, so they read as a pair: the LORD’s mercy to his people, then his care for all he made.",
+      "**Back:** Psalm 102 ends with a sufferer “withered like grass” (102:11) whose days are cut short; Psalm 103:15–17 sets that grass beside everlasting mercy. **Forward:** Psalm 145:8 repeats the creed of v. 8."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "D&C 76; Church footnotes",
+      "date": "revealed February 1832; LDS edition 1979",
+      "text": "The footnote to v. 8, “The LORD is merciful and gracious,” points to the opening of the vision of the degrees of glory. There the Lord says, “I, the Lord, am merciful and gracious unto those who fear me,” joining the psalm’s creed to its recurring phrase “them that fear him.” The same footnote cites Genesis 19:16, where Lot is pulled out of Sodom “the LORD being merciful unto him.”",
+      "cite": "Psalm 103:8 footnote b; D&C 76:5; Genesis 19:16"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "The Talmud counts five times David says “Bless the LORD, O my soul,” three in this psalm and two in the next. One answer reads them as the five worlds of a life: v. 1 for the womb, vv. 20–22 for the stars he saw at birth, and v. 2 for the mother’s breast, reading “benefits” (*gemulav*) as weaning. The remaining two, in Psalm 104, belong to the fall of the wicked and the day of death.",
+      "cite": "b. Berakhot 10a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "A second answer, taught by Rabbi Shimon ben Pazi, makes the five blessings a likeness between the soul and God. As God fills the world, the soul fills the body; as he sees and is not seen, so does the soul; he sustains the world, is pure, and dwells in an inner chamber, and so does the soul. Let the soul with these five traits, he concludes, praise the One who has them.",
+      "cite": "b. Berakhot 10a"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "compiled over centuries; final form medieval",
+      "text": "On v. 9 the midrash has God say that he contended with the generations of the Flood, of Babel and of Sodom, won, and lost them all, but when Moses defeated him in argument, he gained his world. On v. 12 Rabbi Yirmeyah teaches a way to pray. Do not ask the Merciful to remove you from sin, but to remove sin from you, since the verse says he removed our transgressions “from us.”",
+      "cite": "Midrash Tehillim 103:8"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "compiled over centuries; final form medieval",
+      "text": "Rabbi Hiyya read v. 13 as “like the most merciful of fathers” and asked who that was. One answer is Abraham, pleading for Sodom; another is Jacob, who went ahead of his family to meet Esau so that any blow would fall on him first (Genesis 33:3). The midrash also argues that the “angels” of v. 20 include human messengers, since Haggai is called the LORD’s messenger, and it reads those “that excel in strength” as farmers who keep the seventh-year rest.",
+      "cite": "Midrash Tehillim 103:9, 13"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi explains v. 5 from nature: the eagle renews its wings and feathers year by year. He adds a midrash about a kind of eagle that returns to its youth when it grows old. The wind that passes over man in v. 16, he says, is a mortal illness.",
+      "cite": "Rashi on Psalm 103:5, 16"
+    },
+    {
+      "group": "early-christian",
+      "source": "Luke 1",
+      "date": "1st century AD",
+      "text": "Mary’s song after the angel’s visit borrows the psalm’s promise in v. 17. “His mercy is on them that fear him from generation to generation,” she sings, joining the psalm’s two refrains, mercy and those who fear him. Like the psalm, her song moves from what God has done for one person to what he does for a whole people.",
+      "cite": "Luke 1:50"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine retells a story told of the eagle. When it grows old, its upper beak curls so far over that it cannot open its mouth to eat, so it strikes the beak against a rock, breaks off the overgrowth, eats, and becomes young again. He takes the rock as Christ (1 Corinthians 10:4), who rubs away what keeps us from being fed, and he adds that the eagle is renewed only for a time while we are renewed for eternal life.",
+      "cite": "Exposition on Psalm 103 (LXX 102), 8–9 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "On “who healeth all thy diseases” (v. 3) Augustine tells his hearers not to fear any illness of the soul, for “the Physician is greater.” He reads v. 7 the same way. God made his ways known to Moses by giving the law, so that the sick would learn how sick they were and pray for the physician.",
+      "cite": "Exposition on Psalm 103 (LXX 102), 4–5, 12 (NPNF)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org, Psalm 103 heading and footnotes (study content API)",
+      "b. Berakhot 10a (William Davidson ed., sefaria.org); Midrash Tehillim 103 (Hebrew, sefaria.org); Rashi on Psalms 103 (Judaica Press, Rosenberg, sefaria.org)",
+      "Augustine, Exposition on Psalm 103 (newadvent.org/fathers/1801103.htm, NPNF)"
+    ],
+    "checks": [
+      "NUMBERING: the title (ledawid) is part of v. 1, so Hebrew and KJV verse numbers are the same.",
+      "VERIFIED (WLC, heb.py --book Ps): barakh (1288) 6x, 103:1, 2, 20, 21, 22, 22; chesed (2617) 4x, 103:4, 8, 11, 17; yare’ (3373) 3x, 103:11, 13, 17.",
+      "VERIFIED (KJV text, showv.py and KJV source file): ‘Bless the LORD, O my soul’ occurs only at Ps 103:1, 2, 22 and 104:1, 35 (Ps 146:1 is ‘Praise the LORD, O my soul’), which matches the Talmud’s count of five.",
+      "VERIFIED (KJV/LDS text): Psalm 103:1–22; 102:11; 104:1, 35; 145:8; 90:5–6; Exodus 33:13; 34:6–7; Isaiah 40:6–8; 6:1–3; 1 Kings 22:19; Haggai 1:13; Numbers 20:16; Genesis 19:16; 33:3; Luke 1:50; 1 Corinthians 10:4; D&C 76:5.",
+      "VERIFIED (Church footnotes, Dec 2026): 103:8b merciful → Gen. 19:16; D&C 76:5; 103:5a eagle’s → Isa. 40:31; 103:13a → Ezek. 24:21; Mal. 3:17. No JST change to Psalm 103.",
+      "VERIFIED (online texts, Dec 2026): b. Berakhot 10a (five ‘Bless the Lord, O my soul’; five worlds: womb 103:1, stars 103:20–22, breast 103:2 gemulav, downfall of the wicked 104:35, day of death 104:1/29; R. Shimon ben Pazi’s five likenesses of soul and God); Midrash Tehillim 103 §8 (strife with Flood, Sodom, Dispersion generations; ‘when Moses defeated me I gained’; R. Yirmeyah, ‘remove sin from us’), §9 (R. Hiyya, most merciful of fathers: Abraham, Gen 18; Jacob, Gen 33:3), §13 (prophets called angels, Num 20:16, Hag 1:13; R. Yitzhak: mighty in strength = keepers of the seventh year); Rashi 103:5 (eagle renews wings yearly; midrash of an eagle returning to youth), 103:16 (mortal illness); Augustine Ps 103 §4 (‘the Physician is greater’), §8 (eagle’s beak, rock, 1 Cor 10:4; not unto immortality), §12 (law given so the sick may know their infirmity and pray for the physician).",
+      "REVIEWER NOTE: Midrash Tehillim was read in Hebrew (Sefaria, no English); entries paraphrase. The Midrash’s own section numbers are given as Sefaria divides them.",
+      "CLASH CHECK (Dec 2026): psalms-090 uses the east wind and withering grass with Ps 103:15–16, so that background is not used here. psalms-086 uses Enuma Elish’s fifty names for divine praise and was avoided. psalms-001 cites Berakhot 9b–10a only for the 1–2 count and Psalm 104 as the 103rd psalm; the five blessings and soul likenesses are used nowhere else. exodus-024 and psalms-040 use the na’aseh ve-nishma reading, so that part of Midrash Tehillim 103:13 is not used. Augustine on Psalm 103, Midrash Tehillim 103 and Rashi on 103 appear in no other chapter."
+    ]
+  }
+}
