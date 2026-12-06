@@ -99,10 +99,10 @@
   "traditions": [
     {
       "group": "restoration",
-      "source": "Doctrine and Covenants; Book of Mormon",
-      "date": "June 1833; c. 145 BC",
-      "text": "The Church's footnote to v. 17 points to the Topical Guide on chastening, which gathers Restoration passages that share Eliphaz's principle. The Lord tells the Kirtland Saints “whom I love I also chasten,” so that their sins may be forgiven and a way of deliverance prepared. Mormon writes that the Lord sees fit to try the patience and faith of his people. Both passages speak to people the Lord already calls his own, and neither says that every sufferer is being punished, which is the step Eliphaz takes.",
-      "cite": "Job 5:17, footnote b (TG Chastening); D&C 95:1; Mosiah 23:21"
+      "source": "Book of Mormon",
+      "date": "c. 145 BC",
+      "text": "The Church's footnote to v. 17 points to the Topical Guide on chastening, which includes Mormon's comment on Alma's people in the land of Helam. They had repented, been baptized and prospered, yet they were brought into bondage, and Mormon explains that “the Lord seeth fit to chasten his people” to try their patience and their faith, adding that whoever trusts in him will be lifted up at the last day. Here chastening tests the faithful rather than punishing hidden sin, the possibility Eliphaz never considers for Job.",
+      "cite": "Job 5:17, footnote b (TG Chastening); Mosiah 23:19–23"
     },
     {
       "group": "restoration",
@@ -186,11 +186,11 @@
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): Shaddai 7706 = 31 in Job, first at 5:17 (17 elsewhere in the OT); 5:7 bene reshef 7565; 5:13 be'ormam 6193; 5:17 musar … al tim'as 4148/408/3988 = Prov 3:11; yada' 3045 = 3 in ch. 5 (5:24, 25, 27); ra'ah 7200 'I have seen' at 4:8 and 5:3 only in chs. 4–5; kelach 3624 = 2 (5:26; 30:2). Hebrew and KJV numbering agree in ch. 5.",
-      "VERIFIED (KJV/LDS, showv.py): Job 5:1–27; 4:8; 9:10–11; 30:2; 42:7; Proverbs 3:11–12; 6:16; Hebrews 12:5–6; 1 Corinthians 3:19; Deuteronomy 32:39; Psalms 76:3; Hosea 2:18; D&C 95:1; Mosiah 23:21; D&C 38:30.",
+      "VERIFIED (KJV/LDS, showv.py): Job 5:1–27; 4:8; 9:10–11; 30:2; 42:7; Proverbs 3:11–12; 6:16; Hebrews 12:5–6; 1 Corinthians 3:19; Deuteronomy 32:39; Psalms 76:3; Hosea 2:18; Mosiah 23:19–23; D&C 38:30.",
       "VERIFIED (Church footnotes, Dec 2026): 5:1a HEB holy ones; 5:17b TG Chastening (lists D&C 95:1 and Mosiah 23:21); 5:21a D&C 38:30; 5:23a Hosea 2:18.",
       "VERIFIED (online texts, Dec 2026): LXX 5:7 (‘the vulture's young seek the high places’), 5:13 (‘in their wisdom’), 5:27 (‘if thou hast done anything wrong’); Rashi 5:7 (angels and spirits fly upward; resheph as flying, Ps 76:4 Heb), 5:19–24 (seven troubles), 5:26 (kelach = sixty by numerical value); b. Yevamot 62b (Rava bar Ulla; baraita on loving one's wife); 1 Clement 56 (Ps 118:18; Prov 3:12; Ps 141:5; Job 5:17–26); Life of Antony 51 (fn. to Job 5:23); Oration 41.3; Moralia 6.25.42.",
       "VERIFIED (secondary): Babylonian Theodicy lines 21–22 (protecting god; humble man who fears his goddess accumulates wealth), Lambert 1960 via ETANA; KTU 1.4 iii (two feasts Baal hates, three the Rider of the Clouds), Coogan–Smith.",
-      "CLASH CHECK (grep content/, Dec 2026): the Babylonian Theodicy is used in job-020 (friend's stanza on the wicked), job-021 (lines 70–71) and job-025 (form; stanza XXVI); lines 21–22 are not used elsewhere. deuteronomy-032 uses Resheph as a god subordinated to the LORD (Deut 32:24); here Resheph appears only in Language, for the meaning of 5:7. job-015 uses Moralia 12.36 on Paul's quoting Eliphaz; the entry here is about the wording of 1 Cor 3:19. genesis-011 uses Oration 41.16 (Babel and Pentecost); this is 41.3. leviticus-018 and 2-samuel-009 use other parts of Yevamot 62–63. KTU 1.4 iii's feasts, 1 Clement 56 and Life of Antony 51 are not used elsewhere."
+      "CLASH CHECK (grep content/, Dec 2026): 2-samuel-007 uses D&C 95:1 for chastening as a father's discipline, so this chapter uses only Mosiah 23 from the same Topical Guide entry. the Babylonian Theodicy is used in job-020 (friend's stanza on the wicked), job-021 (lines 70–71) and job-025 (form; stanza XXVI); lines 21–22 are not used elsewhere. deuteronomy-032 uses Resheph as a god subordinated to the LORD (Deut 32:24); here Resheph appears only in Language, for the meaning of 5:7. job-015 uses Moralia 12.36 on Paul's quoting Eliphaz; the entry here is about the wording of 1 Cor 3:19. genesis-011 uses Oration 41.16 (Babel and Pentecost); this is 41.3. leviticus-018 and 2-samuel-009 use other parts of Yevamot 62–63. KTU 1.4 iii's feasts, 1 Clement 56 and Life of Antony 51 are not used elsewhere."
     ]
   }
 }
