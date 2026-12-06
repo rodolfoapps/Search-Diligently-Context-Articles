@@ -45,7 +45,7 @@ Verify any Talmud reference in these lines before relying on it.
 
 ## Restoration material that may bear on Song of Solomon (verify each with showv.py and the Church's footnotes)
 
-- **Joseph Smith Translation:** the JST manuscript notes that "The Songs of Solomon are not inspired writings." The Church prints this in the Bible Dictionary ("Song of Solomon") and the JST appendix. State it plainly in every chapter's Restoration group (one short entry per chapter, worded freshly for that chapter's content; quote the JST note in ch. 1 only and refer back to it afterward). Verify the exact wording and where the Church publishes it.
+- **Joseph Smith Translation:** the JST manuscript notes that "The Songs of Solomon are not inspired writings." The Church prints this in the Song 1 chapter footnote and the Bible Dictionary ("Song of Solomon"), not in the JST appendix. State it plainly in every chapter's Restoration group (one short entry per chapter, worded freshly for that chapter's content; quote the JST note in ch. 1 only and refer back to it afterward). Verify the exact wording and where the Church publishes it.
 - Check each chapter's Church footnotes for anything else; there will be little. Do not add allegorical Restoration readings the Church does not publish.
 
 ## Good sources for Song of Solomon Traditions (verify each)

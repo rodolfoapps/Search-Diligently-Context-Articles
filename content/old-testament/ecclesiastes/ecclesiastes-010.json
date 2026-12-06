@@ -2,7 +2,7 @@
   "book": "Ecclesiastes",
   "chapter": 10,
   "status": "draft",
-  "overview": "Dead flies make the perfumer’s ointment stink, and a little folly does the same to a man known for wisdom. The wise man’s heart is at his right hand and the fool’s at his left, and the fool shows himself on every road. Do not quit your post when a ruler is angry. The Preacher has seen folly raised high, servants on horses and princes on foot. Work has its hazards: the digger falls into his pit, a serpent bites the man who breaks a wall, stones and wood injure those who handle them. The fool talks endlessly and wears himself out. Woe to a land whose king is a child; blessed is the land whose princes eat at the proper time. Do not curse the king even in thought, for a bird will carry the word.\n\nThe sayings read like Proverbs, but most of them show how easily wisdom is undone: a little folly outweighs it (v. 1), the wrong people rise (vv. 6–7), and accidents strike the careful worker (vv. 8–9).",
+  "overview": "Dead flies make the perfumer’s ointment stink, and a little folly does the same to a man known for wisdom. The fool shows himself on every road. Do not quit your post when a ruler is angry. The Preacher has seen folly raised high, servants on horses and princes on foot. Work has hazards: pits, walls, stones and wood all injure the careless. The fool talks endlessly and wears himself out. Woe to a land whose king is a child; blessed is the land whose princes eat at the proper time. Do not curse the king even in thought, for a bird will carry the word.\n\nThe sayings read like Proverbs, but most of them show how easily wisdom is undone: a little folly outweighs it (v. 1), the wrong people rise (vv. 6–7), and accidents strike the careful worker (vv. 8–9).",
   "historicalContext": [
     {
       "label": "Author",
@@ -141,11 +141,25 @@
       "cite": "Targum Qohelet 10:20"
     },
     {
+      "group": "jewish",
+      "source": "Ecclesiastes Rabbah",
+      "date": "c. 6th–8th century AD",
+      "text": "On v. 20 the midrash has God speak to the person who curses. I gave you eyes, ears, hands and feet as I gave the animals, it says, but I gave you speech and left the beasts silent, and with that gift you blaspheme me. The midrash reads the king of the verse as God, as the Targum does in ch. 8.",
+      "cite": "Kohelet Rabbah 10:20"
+    },
+    {
       "group": "early-christian",
       "source": "Augustine",
       "date": "c. AD 420",
       "text": "Augustine calls vv. 16–17 the most worthy passage in the book because it speaks of two cities and their kings. The youthful king is the devil, rash and proud, and his princes eat in the morning because they grab happiness now. The son of nobles is Christ, born of the holy patriarchs, and his princes wait for the season of a blessedness that does not deceive. Jerome reads the verses the same way.",
       "cite": "City of God 17.20; Jerome, Commentary on Ecclesiastes 10:16–17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "c. AD 388",
+      "text": "Jerome reads v. 11 two ways. The slanderer is a serpent that bites in secret, turning the tongue made for blessing into poison. Or the serpent is the devil, and the person he bites in secret who will not confess the wound cannot be helped, as a doctor cannot heal what a patient hides. The charmer’s skill fails in both readings because it comes too late.",
+      "cite": "Jerome, Commentary on Ecclesiastes 10:11"
     },
     {
       "group": "early-christian",
@@ -160,7 +174,7 @@
       "Church footnotes to Ecclesiastes 9–10 (churchofjesuschrist.org study API, LDS edition)",
       "Brooklyn Museum, Snakebite Papyrus 47.218.48 and .85 (catalogue entry, dated 589–525 BC); secondary studies on the priests of Serqet",
       "Polybius, Histories 15.25–33 (Loeb, Paton; penelope.uchicago.edu)",
-      "b. Berakhot 61a; b. Shabbat 10a; b. Eruvin 21b; b. Avodah Zarah 27b; Targum Qohelet 10 (sefaria.org)",
+      "b. Berakhot 61a; b. Shabbat 10a; b. Eruvin 21b; b. Avodah Zarah 27b; Targum Qohelet 10; Kohelet Rabbah 10:20 (sefaria.org)",
       "Augustine, City of God 17.20, trans. Dods (Project Gutenberg)",
       "Jerome, Commentary on Ecclesiastes (MacGregor literal rendering, archive.org); paraphrased",
       "Metaphrase attributed to Gregory Thaumaturgus, ANF 6 (newadvent.org)",
@@ -171,7 +185,7 @@
       "VERIFIED (WLC, heb.py): fool/folly words = 9: kesil 3684 (10:2, 12, 15), sakal 5530 (10:3×2, 14), sekel 5529 (10:6), siklut 5531 (10:1, 13); wise/wisdom = 4: chakam 2450 (10:2, 12), chokmah 2451 (10:1, 10); moshel 4910 at 10:4; melek 4428 = 3 (10:16, 17, 20); nachash 5175 = 2 (10:8, 11); 10:11 ba‘al hallashon.",
       "VERIFIED (KJV/LDS text, showv.py): Ecclesiastes 10:1–20; 9:18; 11:1–6; Proverbs 26:27; 19:10; Psalm 7:15; 58:4–5; Jeremiah 8:17; Isaiah 3:4; Joshua 7:1, 11; Alma 30:60; 2 Nephi 9:28–29.",
       "VERIFIED (Church footnotes, Dec 2026): 10:1b Josh 7:11; Eccl 9:18; 9:18b Josh 7:11; Eccl 10:1; 10:7a Prov 19:10; 10:8a Alma 30:60; 10:12b 2 Ne 9:28 (28–29); 10:16a Isa 3:4; 10:17a TG Word of Wisdom. No JST change found.",
-      "VERIFIED (online texts, Dec 2026): Brooklyn Museum entry (snake names, appearance, effects of bites, treatment; 589–525 BC); Polybius 15.25 (Agathocles drinking day and night with debauchery), 15.33 (stabbed in the stadium); b. Berakhot 61a; b. Shabbat 10a; b. Eruvin 21b (Rava, 12:12 and 10:8); b. Avodah Zarah 27b (Ben Dama, Jacob of Kefar Sekhania); Targum 10:1, 16–17, 20; City of God 17.20; Jerome on 10:16–17, 10:20; Metaphrase ch. 10.",
+      "VERIFIED (online texts, Dec 2026): Brooklyn Museum entry (snake names, appearance, effects of bites, treatment; 589–525 BC); Polybius 15.25 (Agathocles drinking day and night with debauchery), 15.33 (stabbed in the stadium); b. Berakhot 61a; b. Shabbat 10a; b. Eruvin 21b (Rava, 12:12 and 10:8); b. Avodah Zarah 27b (Ben Dama, Jacob of Kefar Sekhania); Targum 10:1, 16–17, 20; City of God 17.20; Jerome on 10:11 (slanderer as serpent; the devil’s hidden bite and unconfessed wound), 10:16–17, 10:20; Kohelet Rabbah 10:20 (speech given to man, beasts silent); Metaphrase ch. 10.",
       "VERIFIED (secondary): Brooklyn Papyrus as a handbook of the priests of Serqet; Ptolemy V’s accession as a child in 204 BC (standard histories; exact age varies, about five or six).",
       "CLASH CHECK (Dec 2026): the Ahiqar ‘word is a bird’ saying is used by proverbs-013, so it is not used for v. 20. Ipuwer’s world turned upside down is used by job-012, so it is not used for vv. 6–7. proverbs-026 cites 10:8 only as a parallel verse. The Brooklyn Papyrus, Polybius on Agathocles, Berakhot 61a, Shabbat 10a, Avodah Zarah 27b, Eruvin 21b and City of God 17.20 on 10:16–17 appear nowhere else (ecclesiastes-008 uses City of God 17.20 for a different point, 8:15)."
     ]
