@@ -1,0 +1,206 @@
+{
+  "book": "Psalms",
+  "chapter": 148,
+  "status": "draft",
+  "overview": "The psalm calls the whole creation to praise in two sweeps. First the heavens: angels and hosts, sun, moon and stars, the highest heavens and the waters above them, all made at the LORD’s command and fixed by a decree that will not pass (vv. 1–6). Then the earth: sea monsters and deeps, fire, hail, snow, vapor and storm wind, mountains, fruit trees and cedars, wild beasts, cattle, creeping things and birds, and finally people, kings and judges, young men and maidens, old men and children (vv. 7–12). All are told to praise the name that alone is exalted (v. 13).\n\nThe last reason is the surprise. After summoning everything from angels to insects, the psalm ends with one people: God has raised up a horn for Israel, “a people near unto him” (v. 14). The praise of the universe narrows to the nation that stands closest to its maker.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription in Hebrew; the psalm opens and closes with *Hallelujah*. The Greek Bible titles it “of Aggaeus and Zacharias,” the prophets Haggai and Zechariah."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Like the rest of the final Hallel, it is usually dated after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; verse numbers match the KJV, and from here on the Greek numbering matches too. The “dragons” of v. 7 are *tanninim*, sea monsters, as the Church’s footnote notes."
+    },
+    {
+      "label": "First audience",
+      "text": "Israel at worship, named in the last line as God’s saints, “a people near unto him” (v. 14)."
+    }
+  ],
+  "hermeneutics": "Egyptian scribes kept long lists of everything in the world. The best known, the Onomasticon of Amenope, composed around 1100 BC, runs to 610 entries and begins with the sky, water and earth before moving on to persons, offices, classes and peoples, towns, buildings, fields, grains and drinks. Gerhard von Rad argued in 1955 that lists of this kind lie behind God’s catalog of creation in Job 38–39, and later scholars, among them Othmar Keel, have added Psalm 148. The psalm moves the same way as a scribe’s list, from the heights down through weather and land to animals and then to people sorted by rank, sex and age (vv. 11–12). What was a classroom inventory becomes a roll call. Each item on the list is summoned by name and told to praise.\n\nThe first names on the heavenly list were gods to Israel’s neighbors. Shamash the sun and Sin the moon were great gods of Mesopotamia, and at Ugarit the moon god was Yarikh. Judah itself was not immune. Before Josiah’s reform, priests burned incense to the sun, the moon, the planets and all the host of heaven, and kings had given horses and chariots to the sun at the temple entrance (2 Kings 23:5, 11). Deuteronomy warns against bowing to them (Deuteronomy 4:19). Psalm 148 deals with the danger by giving the sun, moon and stars a place in the choir (v. 3). They exist because “he commanded, and they were created” (v. 5).",
+  "breakdown": [
+    {
+      "range": "148:1-2",
+      "label": "Praise from the heavens: angels and hosts"
+    },
+    {
+      "range": "148:3-4",
+      "label": "Sun, moon, stars, highest heavens, waters above"
+    },
+    {
+      "range": "148:5-6",
+      "label": "Created at his command, fixed by decree for ever"
+    },
+    {
+      "range": "148:7-10",
+      "label": "Praise from the earth: sea monsters, weather, hills, creatures"
+    },
+    {
+      "range": "148:11-12",
+      "label": "Kings and peoples, young men, maidens, old and young"
+    },
+    {
+      "range": "148:13-14",
+      "label": "His name alone exalted; a horn for his near people"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: heaven (vv. 1–6) and earth (vv. 7–14), each a summons, a list and the same refrain with a reason.",
+    "frame": {
+      "open": {
+        "ref": "148:1",
+        "text": "Praise ye the LORD"
+      },
+      "close": {
+        "ref": "148:14",
+        "text": "Praise ye the LORD"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "148:1",
+          "text": "Praise the LORD from the heavens"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "148:7",
+          "text": "Praise the LORD from the earth"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "148:2-4",
+          "text": "Angels, hosts, sun, moon, stars, waters above"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "148:8-12",
+          "text": "Weather, hills, trees, beasts, birds, all peoples"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "148:5-6",
+          "text": "Let them praise the name: for he commanded"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "148:13-14",
+          "text": "Let them praise the name: for his name alone is exalted"
+        }
+      }
+    ],
+    "notes": [
+      "**Refrain:** vv. 5 and 13 open with the same four Hebrew words, “Let them praise the name of the LORD, for…” Each panel’s reason follows: in heaven, creation by command; on earth, the exalted name and the horn of Israel.",
+      "**Reversal:** the psalm starts “from the heavens” (v. 1) and turns “from the earth” (v. 7), but v. 13 names “the earth and heaven,” ending where the second panel stands.",
+      "**Count:** the verb “praise” appears twelve times, counting the *Hallelujah* at each end, ten of them in vv. 1–7."
+    ]
+  },
+  "unit": {
+    "current": "hallel",
+    "notes": [
+      "Psalm 148 is the middle psalm of the final Hallel. Psalm 147 described God sending snow, frost and wind by his word; here the same snow and “stormy wind fulfilling his word” (v. 8) are summoned to praise. Its last line about the saints, “a people near unto him,” leads straight into Psalm 149, which opens with praise “in the congregation of saints.”",
+      "**Links:** the order of creation in Genesis 1; Revelation 5:13, where every creature in heaven, earth and sea joins the song."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants (thematic link)",
+      "date": "written 1842",
+      "text": "Joseph Smith closed his September 1842 letter on baptism for the dead with a summons that reads like this psalm. He calls on mountains and valleys, seas and dry lands, rivers and trees of the field to praise the Lord, and on the sun, moon and morning stars to sing together. He ends: “let the eternal creations declare his name forever and ever!” The Church’s footnotes do not link the two passages, but the roll call of creation is the same.",
+      "cite": "D&C 128:22–23"
+    },
+    {
+      "group": "restoration",
+      "source": "LDS edition chapter heading and footnotes",
+      "date": "1979",
+      "text": "The Church’s chapter heading summarizes the psalm as a call for men and angels, the heavenly bodies, the elements and the earth to praise the Lord. The footnotes tie the waters above the heavens to the waters above the firmament in Genesis 1:7, and the command of v. 5 to Psalm 33:9. At v. 13, where God’s glory is above earth and heaven, they send readers to the Topical Guide entry on celestial glory.",
+      "cite": "Psalm 148 heading; 148:4a, 5a, 13a footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat; Rashi",
+      "date": "c. AD 500; 11th century",
+      "text": "Rabbi Yose prays that his portion be with those who complete the Hallel every day. Since reciting the festival Hallel daily would mock it, the Talmud explains that he means the daily verses of praise, *pesukei de-zimra*. Rashi names them as two psalms of praise, the one that calls on the LORD from the heavens and the one that praises God in his sanctuary, that is, Psalms 148 and 150.",
+      "cite": "b. Shabbat 118b; Rashi ad loc."
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Hagigah",
+      "date": "c. AD 500 (citing 3rd-century sages)",
+      "text": "The Talmud places storehouses of snow and hail in one of the seven heavens, then asks why v. 8 lists fire, hail, snow and storm among the praises “from the earth.” Rav answers that David asked God to bring these harmful things down, since evil should not dwell near him (Psalm 5:4). The same passage hangs the whole world on the storm wind of v. 8, and the wind on God’s arm.",
+      "cite": "b. Hagigah 12b; Rashi on Psalms 148:8"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "The midrash reads the heavenly lights as people. The sun and moon of v. 3 are the patriarchs and matriarchs, as in Joseph’s dream (Genesis 37:9), and the stars of light are the righteous, who shine like stars (Daniel 12:3). From this it teaches that every person has a star in heaven that shines according to his deeds.",
+      "cite": "Midrash Tehillim 148:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "Everything was created for God’s glory (Isaiah 43:7), the midrash says, and it praises him in order, as a king is praised first by his palace and then by his city. So heaven praises before earth. On earth the sea monsters lead, because they are the greatest creatures (Genesis 1:21), followed by the deeps, whose number no one knew until the sons of Korah said that “deep calleth unto deep” (Psalm 42:7).",
+      "cite": "Midrash Tehillim 148:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Song of the Three Holy Children",
+      "date": "2nd–1st century BC",
+      "text": "The Greek additions to Daniel put a long hymn in the mouths of the three young men in the furnace, built on the pattern of Psalm 148. Heavens, angels, waters above the heaven, sun and moon, stars, showers, winds, fire, ice and snow, mountains, whales, birds, beasts and people are each told to bless the Lord, with the refrain “praise and exalt him above all for ever.” The list grows to include nights and days, light and darkness, then ends with Israel, its priests and the three young men by name. Christians sang it as the canticle *Benedicite*.",
+      "cite": "Song of the Three Holy Children 35–66 (Greek Daniel 3:57–88)"
+    },
+    {
+      "group": "early-christian",
+      "source": "New Testament",
+      "date": "1st century AD",
+      "text": "John’s vision gives the psalm’s two panels a single voice. Every creature in heaven, on earth, under the earth and in the sea is heard ascribing blessing, honor, glory and power to the one on the throne and to the Lamb (Revelation 5:13). The created order the psalm summons is shown already singing.",
+      "cite": "Revelation 5:13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "Augustine opens with the Church’s two seasons. Before Easter the Church fasts and prays, picturing this life of trouble; after Easter it sings Hallelujah, picturing the life to come, when praise will be the whole of life. Things without breath or understanding, he adds, still praise God, because they are good and well ordered, and when we consider them, praise rises from us on their behalf.",
+      "cite": "Augustine, Expositions on the Psalms 148.1–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "On storm winds “fulfilling his word” (v. 8), Augustine answers people who say God rules the heavens but leaves the weather to chance, asking why, if God sends rain, he lets it fall on the sea while Africa thirsts. Fire, cloud, rain, snow and hail all go where God wills, he replies. If lightning strikes a mountain and spares a robber, perhaps God is still seeking the robber’s conversion.",
+      "cite": "Augustine, Expositions on the Psalms 148.8–9"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church chapter heading and footnotes for Psalm 148 (churchofjesuschrist.org study API, Dec 2026)",
+      "Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py --book Ps",
+      "b. Shabbat 118b and b. Chagigah 12b (Sefaria, William Davidson edition); Rashi on Shabbat 118b (Vilna, Hebrew) and on Psalms 148 (Judaica Press); Midrash Tehillim 148 (Hebrew, Sefaria)",
+      "Song of the Three Holy Children: Brenton (ebible.org eng-Brenton S3Y01, as ‘Prayer of Azarias’)",
+      "Augustine, Expositions on the Psalms 148 (NPNF 1.8, newadvent.org)",
+      "Onomasticon of Amenope: Wikipedia (date, 610 entries, section order); von Rad 1955 and Keel on Egyptian lists behind Ps 148 and Job 38: L. Sutton, Acta Theologica 44 (2024), n. 7 (scielo.org.za)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: no title; Hebrew, KJV and LXX all number it 148 with 14 verses.",
+      "VERIFIED (WLC, heb.py): hallel (1984) 12x at 148:1 (3), 2 (2), 3 (2), 4, 5, 7, 13, 14, including Hallelujah at 1 and 14 (Yah 3050 at 1, 14); 10 of them in vv. 1–7. vv. 5 and 13 both open yehallelu et shem YHWH ki (1984, 853, 8034, 3068, 3588). shem (8034) at 5, 13 (2). v. 13 al erets ve-shamayim (776, 8064). YHWH 4x (1, 5, 7, 13).",
+      "VERIFIED (KJV/LDS text): Psalm 148:1–14; 5:4; 33:9; 42:7; 119:89; Genesis 1:7, 21; 37:9; Isaiah 43:7; Daniel 12:3; Deuteronomy 4:19; 2 Kings 23:5, 11; Revelation 5:13; D&C 128:22–23.",
+      "VERIFIED (Church footnotes, Dec 2026): heading ‘Let all things praise the Lord: men and angels, the heavenly bodies, the elements and the earth…’; 4a waters → Gen 1:7; 5a → Ps 33:9; 5b TG Creation; 6a decree → Ps 119:89; 7a dragons HEB sea monsters; 11a judges OR rulers; 13a TG Celestial Glory. No JST change. D&C 128 is not footnoted; labeled thematic.",
+      "VERIFIED (online texts, Dec 2026): b. Shabbat 118b (R. Yosei, complete Hallel daily; blasphemy; pesukei dezimra); Rashi there: ‘two psalms of praise, Hallelu et Hashem min hashamayim, Hallelu El bekodsho’ (Hebrew, read by us); b. Chagigah 12b (Makhon storehouses of snow and hail; Ps 148:7–8; Rav Yehuda in Rav’s name, David brought them down, Ps 5:5 Heb; baraita of R. Yosei: storm on God’s arm, Ps 148:8, Deut 33:27); Rashi 148:8 (Chag. 12b); Midrash Tehillim 148 §1 (sun and moon = patriarchs/matriarchs, Gen 37:9; stars = righteous, Dan 12:3; each has a star by his deeds) and §2 (Isa 43:7; palace then city; tanninim first as greatest, Gen 1:21; deeps uncounted until Ps 42:8 Heb), Hebrew read by us; Brenton Song of Three 35–62 (list and refrain); Augustine 148.1–3 and 148.8–9 (Getulia thirsty; lightning and robber).",
+      "VERIFIED (secondary): Onomasticon of Amenope, composed end of 20th Dynasty (after Ramesses IX, c. 1100 BC), 610 entries, opening with sky, water, earth, then persons, offices, classes, towns, buildings, land, grains, drinks, meat (Wikipedia). Von Rad 1955 and Keel 1978 on Egyptian name-lists behind Ps 148 and Job 38–39 (Sutton 2024 n. 7). Shamash, Sin, Yarikh are standard deity identifications. Benedicite as a Christian canticle (Rule of Benedict 12, ‘canticle of blessing’) is standard.",
+      "CLASH CHECK (grep content/, Dec 2026): no other chapter uses the onomastica thesis, Shabbat 118b on pesukei dezimra, Midrash Tehillim 148, the Song of the Three or Augustine on Ps 148. psalms-036 uses Chagigah 12b for Aravot and Ps 36:9, a different passage from the Makhon storehouses used here; job-009/job-030 cite Hagigah 12b for other verses. psalms-045 mentions Yarikh only for his marriage; deuteronomy-004 covers Deut 4:19 in its own chapter. psalms-019 mentions Ps 148:14 inside a midrash on Ps 19; not repeated. 2 Kings 23 sun-horses are cited as Judah’s practice, not as the chapter’s main parallel. psalms-067 and psalms-005 use the Rule of Benedict for other psalms."
+    ]
+  }
+}
