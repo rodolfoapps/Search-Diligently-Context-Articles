@@ -106,15 +106,22 @@
       "group": "restoration",
       "source": "Church footnote to v. 8; D&C 123",
       "date": "LDS edition, 1979 (current); written March 1839",
-      "text": "At “king” in Tattenai’s letter the footnote cites Joseph Smith’s counsel from Liberty Jail that the Saints’ record of their wrongs be presented to the heads of government. Verse 17 shows how such an appeal could work under Persia: a written case, sent up to the king, decided by what the royal archive held. The footnote to 4:1 cites the opening of the same section.",
+      "text": "At “king” in Tattenai’s letter the footnote cites Joseph Smith’s counsel from Liberty Jail that the Saints’ record of their wrongs be presented to the heads of government. Verse 17 shows how such an appeal could work under Persia: a written case, sent up to the king, decided by what the royal archive held. The footnote to 4:1 cites the opening of the same section. Both appeals assume that a ruler, once properly informed from the record, will act justly.",
       "cite": "Ezra 5:8 footnote a; D&C 123:6"
+    },
+    {
+      "group": "restoration",
+      "source": "Bible Dictionary, “Haggai”",
+      "date": "LDS edition, 1979 (current)",
+      "text": "The Bible Dictionary places Haggai in Jerusalem about 520 B.C., citing Ezra 5:1 and 6:14, and says his preaching “produced the desired effect.” It summarizes his warning that the people’s worldly spirit had brought a curse on their labor, as an unclean touch pollutes what it meets (Haggai 2:10–14). In this reading the stalled temple of 4:24 was a symptom, and the prophets of v. 1 addressed the cause.",
+      "cite": "Bible Dictionary, “Haggai”; Haggai 1:14–15; 2:10–14"
     },
     {
       "group": "jewish",
       "source": "Rashi",
       "date": "11th century",
-      "text": "Rashi says what the chapter implies: in Darius’s second year Haggai and Zechariah told the Jews to build the temple without waiting for Darius’s authorization. He also identifies Sheshbazzar of v. 14 with Daniel, as he did at 1:8.",
-      "cite": "Rashi on Ezra 5:1, 14"
+      "text": "Rashi says what the chapter implies: in Darius’s second year Haggai and Zechariah told the Jews to build the temple without waiting for Darius’s authorization. He explains the timber of v. 8 as wood laid in the walls to reinforce the building so that it would endure, and he names the great king of v. 11 as Solomon. He also identifies Sheshbazzar of v. 14 with Daniel, as he did at 1:8.",
+      "cite": "Rashi on Ezra 5:1, 8, 11, 14"
     },
     {
       "group": "jewish",
@@ -134,7 +141,7 @@
       "group": "jewish",
       "source": "Song of Songs Rabbah",
       "date": "compiled c. 6th century AD",
-      "text": "The midrash reads the watchmen who strike the bride in Song of Songs 5:7 as Tattenai and his companions, who demanded to know who had allowed the rebuilding. Rabbi Abba bar Kahana contrasts the “great stones” of v. 8, which he takes as stones small enough to be rolled, with the stones of eight and ten cubits used in Solomon’s day (1 Kings 7:10).",
+      "text": "The midrash reads the watchmen who strike the bride in Song of Songs 5:7 as Tattenai and his companions, who demanded to know who had allowed the rebuilding. Rabbi Abba bar Kahana contrasts the “great stones” of v. 8, which he takes as stones small enough to be rolled, with the stones of eight and ten cubits used in Solomon’s day (1 Kings 7:10). The midrash thus hears the questioning of v. 3 as one more blow suffered by Israel on the way back to its house.",
       "cite": "Song of Songs Rabbah 5:7:1"
     },
     {
@@ -172,10 +179,10 @@
     "checks": [
       "VERIFIED (WLC, heb.py --book Ezra): 17 verses, KJV numbering identical; all Aramaic. bena (1124) 12x: 5:2, 3, 4, 8, 9, 11, 11, 11, 13, 15, 16, 17; bayit (1005) 12x: 5:2, 3, 8, 9, 11, 12, 13, 14, 15, 16, 17, 17; elah (426) 12x: 5:1, 2, 2, 5, 8, 11, 12, 13, 14, 15, 16, 17.",
       "VERIFIED (KJV/LDS text): Ezra 5:1–17; 4:24; 6:1–12; 9:7; Haggai 1:1–4, 15; 2:6–7, 10, 22; Zechariah 1:1; 1 Kings 7:10; Daniel 10:7; D&C 95:1–3, 8; 123:1, 6.",
-      "VERIFIED (Church footnotes, Dec 2026): 1a Zech. 8:9; 1b Ezra 6:14; 1c Zech. 1:1; 3a IE west of the Euphrates; 8a king → D&C 123:6; 13a Ezra 6:14 (letters inferred from order). No JST. D&C 95 (Kirtland, June 1, 1833; Saints chastened for failing to build the house) and D&C 123 (Liberty Jail, about March 22, 1839) per headings. D&C 95 is not footnoted to Ezra 5 and is labelled a thematic link, as the Ezra brief directs.",
+      "VERIFIED (Church footnotes, Dec 2026): 1a Zech. 8:9; 1b Ezra 6:14; 1c Zech. 1:1; 3a IE west of the Euphrates; 8a king → D&C 123:6; 13a Ezra 6:14 (letters inferred from order). No JST. D&C 95 (Kirtland, June 1, 1833; Saints chastened for failing to build the house) and D&C 123 (Liberty Jail, about March 22, 1839) per headings. D&C 95 is not footnoted to Ezra 5 and is labelled a thematic link, as the Ezra brief directs. Bible Dictionary “Haggai” (about 520 B.C.; preaching produced the desired effect; Haggai 2:10–14 uncleanness) read from the Church content API. Rashi on Ezra 5:8 (wood reinforces walls) and 5:11 (Solomon) checked on Sefaria.",
       "VERIFIED (online texts, Dec 2026): Rashi on 5:1 (to build without the authorization of King Darius) and 5:14 (Sheshbazzar = Daniel); b. Megillah 3a (Targum of the Prophets by Yonatan ben Uzziel from Haggai, Zechariah and Malachi; the land quaked; Daniel 10:7 men = these three); b. Yoma 9b and Sotah 48b (after Haggai, Zechariah and Malachi died the holy spirit departed; bat kol); Song of Songs Rabbah 5:7:1 (watchmen = Tattenai; R. Abba bar Kahana on gelal stones vs. stones of eight and ten cubits); Josephus Ant. 11.4.4–5 (‘more like to a citadel than a temple’; prophets; ‘did not intermit one day’); 1 Esdras 6:1, 3, 5, 18; Augustine CoG 18.35.",
       "VERIFIED (secondary): Tattannu, ‘governor of Across-the-River’, in a promissory note dated year 20 of Darius I, 502 BC (5 June per Wikipedia), drawn by Ungnad 1907. Behistun: nineteen battles, nine kings captured in one year. REVIEWER NOTE: sources differ on the tablet’s museum number and exact date; the identification of Tattannu with Ezra’s Tattenai is standard. ‘Kirtland Temple begun soon after’ follows the June 1833 start of construction (cornerstones July 23, 1833).",
-      "CLASH CHECK (Dec 2026): 1-chronicles-029 uses Behistun for Darius crediting Ahuramazda (and Gaumata), 2-chronicles-036 for copies sent to the provinces, ezra-006 (written in parallel) for the closing curse (§67); here only the nineteen battles and nine kings (column IV), not cited elsewhere. 2-chronicles-007 uses Haggai 1:9–11 and 2:17–19 for drought; not used. ezra-006 uses Clement, Stromata 1.21, so this chapter dropped its draft Clement entry. nehemiah-008 and joshua-005 use other statements on b. Megillah 3a (Onkelos; demons); here the Targum of the Prophets and the three prophets. 1-samuel-002 uses another statement of Yoma 9b (Shiloh). 2-samuel-007 uses D&C 95:1 for chastening in general; here 95:3, 8 for the temple delay. The Tattenai tablet, Song of Songs Rabbah 5:7, Antiquities 11.4.4–5, 1 Esdras 6:1–22 and City of God 18.35 appear nowhere else."
+      "CLASH CHECK (Dec 2026): 1-chronicles-029 uses Behistun for Darius crediting Ahuramazda (and Gaumata), 2-chronicles-036 for copies sent to the provinces, ezra-006 (written in parallel) for the closing curse (§67); here only the nineteen battles and nine kings (column IV), not cited elsewhere. 2-chronicles-007 uses Haggai 1:9–11 and 2:17–19 for drought; not used. ezra-006 uses Clement, Stromata 1.21, so this chapter dropped its draft Clement entry. nehemiah-008 and joshua-005 use other statements on b. Megillah 3a (Onkelos; demons); here the Targum of the Prophets and the three prophets. 1-samuel-002 uses another statement of Yoma 9b (Shiloh). 2-samuel-007 uses D&C 95:1 for chastening in general; here 95:3, 8 for the temple delay. The Tattenai tablet, Song of Songs Rabbah 5:7, Antiquities 11.4.4–5, 1 Esdras 6:1–22 and City of God 18.35 appear nowhere else. Bible Dictionary “Haggai” and Haggai 2:10–14 not cited elsewhere; 2-chronicles-007’s Haggai 2:17–19 avoided."
     ]
   }
 }
