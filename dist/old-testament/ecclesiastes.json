@@ -1,0 +1,2092 @@
+{
+  "book": "Ecclesiastes",
+  "outline": {
+    "sections": [
+      {
+        "id": "search",
+        "title": "The Preacher's search",
+        "range": "1:1-6:9",
+        "subsections": [
+          {
+            "id": "prologue",
+            "title": "Vanity of vanities",
+            "range": "1:1-1:11"
+          },
+          {
+            "id": "experiment",
+            "title": "The king's experiment",
+            "range": "1:12-2:26"
+          },
+          {
+            "id": "times",
+            "title": "A time for everything",
+            "range": "3:1-4:16"
+          },
+          {
+            "id": "counsel",
+            "title": "Words, wealth and enough",
+            "range": "5:1-6:9"
+          }
+        ]
+      },
+      {
+        "id": "limits",
+        "title": "What no one can know",
+        "range": "6:10-12:14",
+        "subsections": [
+          {
+            "id": "who-knows",
+            "title": "Who knows what is good?",
+            "range": "6:10-8:17"
+          },
+          {
+            "id": "no-one-knows",
+            "title": "Live while you can",
+            "range": "9:1-11:6"
+          },
+          {
+            "id": "youth-age",
+            "title": "Youth, age and the end",
+            "range": "11:7-12:8"
+          },
+          {
+            "id": "epilogue",
+            "title": "The end of the matter",
+            "range": "12:9-12:14"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "The Preacher, “the son of David, king in Jerusalem,” opens with his verdict: “vanity of vanities; all is vanity.” Then he asks what profit a man has from all his labour under the sun. A poem answers. Generations come and go, the sun rises and hurries back to rise again, the wind circles, the rivers run to a sea that never fills. The eye is never satisfied, nothing is new, and no one is remembered. In v. 12 the speaker turns king. He sets his heart to search out by wisdom everything done under heaven, and finds it all vanity and vexation of spirit. More wisdom only brings more grief.\n\nThe question of v. 3 sets the agenda for the whole book. The poem answers it from nature: everything moves and nothing is gained. The king will not take that answer on trust, and his own test of wisdom begins here and runs to the end of ch. 2.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. *Qoheleth* is a feminine participle from the verb “to assemble,” used as a title; the Greek *Ekklesiastes* means a member or speaker of an assembly."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem, in the voice of a king over Israel (v. 12) who surpasses all before him in wisdom (v. 16), as Solomon did (1 Kings 3:12)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. Psalm 144:4 says “Man is like to vanity,” using the same Hebrew word, *hevel*."
+        }
+      ],
+      "hermeneutics": "Complaining that everything has already been said was itself an old complaint. An Egyptian scribe named Khakheperre-sonb, writing in the Middle Kingdom (the surviving copy is on a writing board in the British Museum), wished for unknown phrases and new sayings, free of repetition, not the words the ancestors had spoken. He wanted to say something no one had said, and could not. Verses 8–10 take up the same weariness and widen it. Words fail (“man cannot utter it”), and so do events: whatever is done has been done before, and anything a man calls new “hath been already of old time.” The Egyptian scribe grieved over his words. The Preacher finds the same repetition in history itself.\n\nOn the coffin of Tabnit, a king of Sidon in the 6th century BC, a Phoenician curse warns anyone who opens it. May he have no offspring “among the living under the sun,” and no resting place with the shades of the dead. In that inscription “under the sun” means the world of the living, set against the dark place below. Ecclesiastes uses the same expression for the same territory. When the Preacher asks what profit a man has “under the sun” (v. 3), he is asking about life as it can be seen from this side of the grave. He leaves what lies beyond it as an open question for now (3:21).",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "Title: the words of the Preacher, son of David"
+        },
+        {
+          "range": "1:2-3",
+          "label": "Motto and question: all is vanity; what profit?"
+        },
+        {
+          "range": "1:4-7",
+          "label": "Earth, sun, wind and rivers go round and return"
+        },
+        {
+          "range": "1:8-11",
+          "label": "Never satisfied, nothing new, no one remembered"
+        },
+        {
+          "range": "1:12-15",
+          "label": "The king searches by wisdom: crooked cannot be made straight"
+        },
+        {
+          "range": "1:16-18",
+          "label": "Wisdom and folly tested: more knowledge, more sorrow"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "A poem (vv. 4–11), then two matching panels in the king's report (vv. 12–18), each ending in a proverb.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "1:12-13",
+              "text": "I the king gave my heart to seek by wisdom"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "1:16-17a",
+              "text": "I communed with my heart; gave my heart to know wisdom"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "1:14",
+              "text": "All is vanity and vexation of spirit"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "1:17b",
+              "text": "This also is vexation of spirit"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "1:15",
+              "text": "Proverb: the crooked cannot be made straight"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "1:18",
+              "text": "Proverb: much wisdom, much grief"
+            }
+          }
+        ],
+        "notes": [
+          "**Five breaths:** *hevel* (“vanity,” literally breath or vapor) comes five times in v. 2 alone, twice in the plural “vanities.”",
+          "**Going and returning:** in vv. 4–7 the verb “go” comes five times, and the wind and rivers both “return.” Nothing in the poem arrives anywhere.",
+          "**Under the sun:** the phrase first appears in v. 3. It comes 29 times in Ecclesiastes and nowhere else in the Bible."
+        ]
+      },
+      "unit": {
+        "current": [
+          "prologue",
+          "experiment"
+        ],
+        "notes": [
+          "Verses 1–11 are the book's prologue: a title, the motto “vanity of vanities,” and a poem. The same motto returns at 12:8, just before the epilogue, so it brackets everything the Preacher says. At v. 12 he introduces himself as king, and the royal experiment with wisdom, pleasure and work runs to 2:26.",
+          "**Back:** the king who has “more wisdom than all they that have been before me” (v. 16) recalls the promise at Gibeon that none like Solomon had come before him (1 Kings 3:12)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary (LDS edition)",
+          "date": "1979",
+          "text": "The Church's Bible Dictionary explains Koheleth as one who convenes an assembly. It says the book must be read in light of “under the sun,” which it glosses as “from a worldly point of view,” and that vanity here means transitory or fleeting. On this reading the Preacher describes how life looks to people on earth, and the book's lasting answer comes in chs. 11–12.",
+          "cite": "Bible Dictionary, “Ecclesiastes” and “Vanity”"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnotes gloss “vanity” in v. 2 as empty, fleeting, unsubstantial. They link the question of v. 3 to Jacob's plea in the Book of Mormon not to spend “your labor for that which cannot satisfy” (2 Nephi 9:51). The lost “remembrance” of v. 11 points to the Topical Guide entry on the Veil.",
+          "cite": "Ecclesiastes 1:2–3, 11, footnotes; 2 Nephi 9:51"
+        },
+        {
+          "group": "restoration",
+          "source": "Come, Follow Me: Old Testament",
+          "date": "2026",
+          "text": "The Church's 2026 study guide notes that Proverbs teaches that seeking wisdom makes life go well, while Ecclesiastes seems to answer that it is not that simple. It cites vv. 17–18, where the Preacher found vexation and grief in wisdom itself, and frames the book's question as whether meaning is possible in a world that seems vain and uncertain. It points to 12:13 as the truth the two books share.",
+          "cite": "Come, Follow Me: Old Testament 2026, September 7–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah and Talmud",
+          "date": "c. AD 200–500",
+          "text": "The rabbis disputed whether Ecclesiastes “defiles the hands,” their way of asking whether a book is holy scripture. The Mishnah records the schools of Shammai and Hillel on opposite sides, and Rabbi Akiva says that if there was any dispute, it was only about this book. A baraita reports that Rabbi Shimon ben Menasya called it Solomon's own wisdom rather than inspired; the answer given is that Solomon spoke far more than was written down, so what was kept must be inspired.",
+          "cite": "m. Yadayim 3:5; m. Eduyot 5:3; b. Megillah 7a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The sages sought to suppress Ecclesiastes because its sayings seemed to contradict each other. They kept it because it begins and ends with words of Torah. The beginning is v. 3: the school of Rabbi Yannai said a man has no profit “under the sun” but does have profit in the Torah, which existed “before the sun.” Rashi's commentary on the verse takes the same line.",
+          "cite": "b. Shabbat 30b; Rashi on Ecclesiastes 1:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The midrash counts seven “vanities” in v. 2, five words with the two plurals counted double, and links them to David's line “Man is like to vanity” (Psalm 144:4). Solomon, it says, explained what his father left unexplained: man is like the heat of the top pot in a stack of seven on the fire, the faintest of all.",
+          "cite": "Ecclesiastes Rabbah 1:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Aramaic paraphrase reads the book as Solomon's prophecy. He says “Vanity of vanities is this world!” because he foresaw by the spirit of prophecy that his son's kingdom would be divided and the temple destroyed. At v. 12 it tells how Ashmedai, king of the demons, drove the proud king from his throne, and Solomon wandered the towns weeping that he was once king, a story the Talmud also tells.",
+          "cite": "Targum on Ecclesiastes 1:2, 12 (Ginsburg, 1861); b. Gittin 68b"
+        },
+        {
+          "group": "early-christian",
+          "source": "Paul",
+          "date": "c. AD 57",
+          "text": "“The creature was made subject to vanity, not willingly” (Romans 8:20). The Greek word is *mataiotēs*, the word the Greek Bible uses for *hevel* in “vanity of vanities.” Paul does not cite Ecclesiastes, but many commentators hear the book behind the verse, which goes on to promise that creation will be set free.",
+          "cite": "Romans 8:20–21"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen",
+          "date": "c. AD 240",
+          "text": "In the prologue to his commentary on the Song of Songs, Origen assigns Solomon's three books to three stages of learning. Proverbs teaches conduct, Ecclesiastes teaches the nature of things, separating the vain from the useful so that the reader will give up vanity, and the Song teaches the love of God. Ecclesiastes becomes the middle step, where a reader learns how brittle passing things are.",
+          "cite": "Origen, Commentary on the Song of Songs, Prologue"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory Thaumaturgus",
+          "date": "c. AD 250",
+          "text": "A student of Origen who rewrote the whole book as a Greek paraphrase. He has Solomon address “the whole Church of God” and draws a contrast the Hebrew only implies. The sun, winds and rivers keep their appointed laws, he says, while the words and deeds of men have no measure.",
+          "cite": "Metaphrase of Ecclesiastes 1 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome says he first read Ecclesiastes in Rome with the young widow Blesilla, to teach her to think lightly of the world, and wrote his commentary in Bethlehem after her death. On v. 2 he grants that creation is good in itself. Set beside God, though, it is like a lamp, which no one notices once the sun has risen.",
+          "cite": "Jerome, Commentary on Ecclesiastes, preface and 1:2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 425",
+          "text": "Augustine reads the book as a full exposure of the vanity of this life, where the good and the wicked suffer alike. Solomon wrote it, he says, so that we might long for a life with no vanity under the sun, “but verity under Him who made the sun.” He reads the whole book toward its last verses on fearing God and the coming judgment.",
+          "cite": "City of God 20.3"
+        }
+      ]
+    },
+    "2": {
+      "overview": "The king tries pleasure. He tests mirth and wine, then builds on a royal scale: houses, vineyards, gardens and orchards, pools to water a forest, servants, herds, silver and gold, singers. He outdoes all before him in Jerusalem. Then he looks at it all and calls it vanity, with no profit under the sun. Wisdom is better than folly, as light is better than darkness, yet the wise man dies like the fool and is forgotten. He hates his work, because he must leave it to someone who may be a fool. He ends with what is left: eat, drink and enjoy your labour, for that comes from the hand of God.\n\nIn vv. 4–8 the king does everything “for myself,” and every verb is his own: I made, I built, I planted, I gathered. In v. 24 the subject changes. Food, drink and joy are not achievements but gifts, and the giver is God.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem, in the king's voice. The works match Solomon's in Kings: his houses (1 Kings 7:1), his gold (1 Kings 10:14–22), riches and wisdom above all kings (1 Kings 10:23)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. Jesus' rich fool says to his soul “eat, drink, and be merry” and dies that night, leaving his goods to others (Luke 12:16–21)."
+        }
+      ],
+      "hermeneutics": "Assyrian kings built gardens as monuments. On the Banquet Stele from Kalhu (about 879 BC), Ashurnasirpal II says he dug a canal from the Upper Zab, named it Patti-hegalli, “canal of abundance,” and watered orchards with it. He then lists the trees and plants he gathered from the lands he marched through and the mountains he crossed and planted in his garden: cedar, cypress, juniper, date palm, olive, pomegranate and many more. A park full of foreign trees in a dry land was proof of a king's reach. Verses 4–6 speak this royal language: vineyards, gardens and orchards with “all kind of fruits,” pools dug to water a growing wood. The difference comes in v. 11, where the king who built them looks back on his monuments and finds no profit in them.\n\nAn Akkadian satire from the early first millennium BC, the *Dialogue of Pessimism*, runs a test like this one. A master tells his slave what he plans to do: ride to the palace, dine, hunt, love a woman, sacrifice to his god, lend grain, do good for his country. The slave praises each plan, and when the master changes his mind he praises giving it up just as readily. At the end the master asks what, then, is good, and proposes that both their necks be broken and they be thrown into the river. Ecclesiastes 2 asks the same question in v. 3, “what was that good for the sons of men,” and tries the same range of pleasures and projects. It does not end at the river. Its answer in v. 24 is small but real: food, drink and work, received from God's hand.",
+      "breakdown": [
+        {
+          "range": "2:1-3",
+          "label": "Testing mirth, laughter and wine"
+        },
+        {
+          "range": "2:4-8",
+          "label": "Great works: houses, gardens, servants, treasure, singers"
+        },
+        {
+          "range": "2:9-11",
+          "label": "Greatest in Jerusalem, yet all vanity, no profit"
+        },
+        {
+          "range": "2:12-17",
+          "label": "Wisdom beats folly, but both die forgotten"
+        },
+        {
+          "range": "2:18-23",
+          "label": "Hating labour that must be left to another"
+        },
+        {
+          "range": "2:24-26",
+          "label": "Eat, drink and enjoy: a gift from God's hand"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence from the experiment to its verdict, then to what is left.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-11",
+            "text": "The experiment: pleasure and great works, judged vanity"
+          },
+          {
+            "label": "2",
+            "ref": "2:12-17",
+            "text": "Wisdom and folly meet the same end"
+          },
+          {
+            "label": "3",
+            "ref": "2:18-23",
+            "text": "Labour left to an heir"
+          },
+          {
+            "label": "4",
+            "ref": "2:24-26",
+            "text": "What God gives"
+          }
+        ],
+        "notes": [
+          "**For myself:** the Hebrew *li*, “for me,” comes eight times in vv. 4–8. The KJV shows it as “I builded me houses,” “I made me gardens.”",
+          "**Toil:** the root *amal*, labour, comes 13 times in the chapter, nine as a noun and four as a verb, all from v. 10 on. Once the building stops, the king talks of almost nothing else.",
+          "**I:** the pronoun *ani* comes 12 times. It disappears after v. 24, where God becomes the one who gives."
+        ]
+      },
+      "unit": {
+        "current": "experiment",
+        "notes": [
+          "The chapter finishes the royal experiment begun at 1:12. It ends as the first round of the search did, with “vanity and vexation of spirit” (v. 26; 1:14). After this the king's voice fades, and from ch. 3 the Preacher speaks as an observer of everyone's life.",
+          "**Forward:** v. 24 is the first of the book's refrains on eating, drinking and enjoying one's work as God's gift. It returns at 3:12–13, 5:18, 8:15 and 9:7, each time a little stronger."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnotes tie the king's experiment to Solomon's record. The houses of v. 4 point to his thirteen years of building his own house (1 Kings 7:1–12), and the gold of v. 8 to the gold of Ophir and the queen of Sheba's gifts (1 Kings 9:28; 10:10–14). They read the chapter as Solomon looking back on his own reign.",
+          "cite": "Ecclesiastes 2:4, 8, footnotes"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The mirth of v. 1 is linked to the Lord's command in the Doctrine and Covenants to cease from light speeches and from all laughter (D&C 88:121). The “eat and drink” of v. 24 is linked to the rich fool of Luke 12:19, who says “eat, drink, and be merry” on the night his soul is required. The footnotes set the verse beside its sharpest warning.",
+          "cite": "Ecclesiastes 2:1, 24, footnotes; D&C 88:121; Luke 12:19–20"
+        },
+        {
+          "group": "restoration",
+          "source": "Come, Follow Me: Old Testament",
+          "date": "2026",
+          "text": "The Church's study guide uses Ecclesiastes 1–2 to teach that mortal life is temporary. It asks readers why it is valuable to remember that much in this world is vanity, which it glosses as temporary and often unimportant. It then sends them to ch. 12 to find what gives life eternal value.",
+          "cite": "Come, Follow Me: Old Testament 2026, September 7–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi, following Midrash Tanchuma, explains how Solomon could plant “all kind of fruits” (v. 5) in one land. In his wisdom Solomon knew the veins of the earth, which one ran to Cush and which to a land of carobs, and planted pepper or carob over the right vein. All those veins, the midrash says, lead back to Zion, from which the world was founded (Psalm 50:2).",
+          "cite": "Rashi on Ecclesiastes 2:5 (citing Midrash Tanchuma)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The midrash gives v. 2 a face. Elisheba, Aaron's wife, had four joys on one day: her brother-in-law Moses was king, her brother Nahshon was a tribal prince, her husband was high priest, and her sons were priests. Then Nadab and Abihu offered strange fire and died, and her joy became mourning. “Of mirth, What doeth it?”",
+          "cite": "Ecclesiastes Rabbah 2:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Reish Lakish traced Solomon's fall through the book's own words. He first ruled the world, then only Israel (1:12), then only Jerusalem (1:1), and at last only his staff, for “this was my portion of all my labour” (v. 10). Rav and Shmuel disagreed whether “this” meant his staff or his cloak, the one thing left in the deposed king's hand.",
+          "cite": "b. Sanhedrin 20b; b. Gittin 68b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Targum makes the king's works pious. His houses become the temple and the hall of hewn stone where the Sanhedrin sat, and his vineyards supply wine for the altar. His gardens hold spice trees brought by spirits from India. The heir of v. 18 is Rehoboam, from whom Jeroboam will take ten tribes.",
+          "cite": "Targum on Ecclesiastes 2:4–5, 18 (Ginsburg, 1861)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "On v. 24 the rabbis lay down a rule for the whole book: every mention of eating and drinking in Ecclesiastes means Torah and good deeds. Rabbi Yona argues from 8:15, where joy goes with a man “the days of his life,” to the grave: there is no food in the grave, so the meal must be something that lasts.",
+          "cite": "Ecclesiastes Rabbah 2:24; 8:15"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory Thaumaturgus",
+          "date": "c. AD 250",
+          "text": "His paraphrase turns the king's pleasures into a confession. Yielding to every allurement of the eyes, Solomon made his will “the bond-slave of all miserable delights,” until he woke and saw his works as sinful. On v. 24 he disagrees with the rabbis and the later Fathers in advance: the perfect good, he writes, does not consist in eating and drinking, though food comes from God.",
+          "cite": "Metaphrase of Ecclesiastes 2 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory of Nyssa",
+          "date": "c. AD 380",
+          "text": "In his fourth homily on Ecclesiastes, Gregory stops at v. 7, “I got me servants and maidens,” and attacks slavery itself. God gave humans rule over animals, not over each other. He asks the slave owner for how many coins he valued the image of God, and who could sell what only God owns. Scholars call it the sharpest condemnation of slavery from the early church.",
+          "cite": "Homilies on Ecclesiastes 4 (on 2:7)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome gives v. 24 a spiritual reading. The good thing is to take true food and true drink, which he finds in the Scriptures and in the flesh and blood of the Lamb. His reading stands close to the rabbis' Torah and good deeds, with Christ in place of the law.",
+          "cite": "Jerome, Commentary on Ecclesiastes 2:24"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 425",
+          "text": "Augustine notes that the Preacher repeats and commends his sentence about eating and drinking. He asks what it can more credibly mean than a share in the table that Christ, priest after the order of Melchizedek, furnishes with his own body and blood. For him v. 24 points to the Eucharist.",
+          "cite": "City of God 17.20"
+        }
+      ]
+    },
+    "3": {
+      "overview": "“To every thing there is a season.” Fourteen pairs of opposites follow, from birth and death to war and peace. Then the Preacher reflects. God has made everything beautiful in its time and set the world in people's hearts, yet no one can find out his work from beginning to end. The best a person can do is rejoice, do good, and eat and drink as God's gift. What God does lasts forever. Then the Preacher sees wickedness in the place of judgment and trusts that God will judge. Men and beasts share one breath and one dust, and no one knows whether a man's spirit goes upward.\n\nThe poem is not advice on picking the right moment. The times are God's, and v. 11 is the key: people sense that there is a larger whole, but they cannot see it. The chapter lives between that sense and that limit.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. In v. 11 the KJV's “world” translates *olam*, which usually means a long age or eternity; the Church footnote renders it “the eternal.”"
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. Psalm 49:12, 20 also says that man “is like the beasts that perish,” and Genesis 3:19 stands behind “all turn to dust again” (v. 20)."
+        }
+      ],
+      "hermeneutics": "Egyptians kept calendars of lucky and unlucky days. The Cairo Calendar (Papyrus Cairo 86637), copied in the Ramesside period, the 13th–12th century BC, marks every day of the year good or bad, often each third of the day separately, and ties many days to events in the lives of the gods. It gives advice: on one day do not make offerings to your god, on another do not eat fish, and a child born on a bad day will be sickly. Time was something experts could look up. Ecclesiastes 3 also says each activity has its time, but it gives no table. Verse 11 says the opposite of what a calendar promises: no one can find out the work God does from beginning to end. The times are set, and they are God's to set.\n\nIn 432 BC Athens set up a monument for its soldiers who fell at Potidaea, now in the British Museum. Its verse says the upper air received their souls and the earth their bodies. The same pairing of sky and soul appears in Euripides, so it was a familiar Greek idea in the period when many scholars date Ecclesiastes. Verses 20–21 split the same way. The body's return to dust is certain, and it is said with the words of Genesis 3:19. The spirit's going upward is put as a question, “who knoweth,” neither denied nor affirmed. The book gives its own answer only at the end, in 12:7.",
+      "breakdown": [
+        {
+          "range": "3:1-8",
+          "label": "A time for everything: fourteen pairs of opposites"
+        },
+        {
+          "range": "3:9-11",
+          "label": "God's work beautiful in its time, beyond finding out"
+        },
+        {
+          "range": "3:12-15",
+          "label": "Joy is God's gift; what God does lasts forever"
+        },
+        {
+          "range": "3:16-17",
+          "label": "Wickedness in the courts; God will judge"
+        },
+        {
+          "range": "3:18-21",
+          "label": "Men and beasts: one breath, one dust"
+        },
+        {
+          "range": "3:22",
+          "label": "Rejoice in your work, for it is your portion"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern for the chapter; a poem of paired opposites (vv. 1–8) and then reflections on it.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-8",
+            "text": "The poem of times"
+          },
+          {
+            "label": "2",
+            "ref": "3:9-15",
+            "text": "God's work and man's portion"
+          },
+          {
+            "label": "3",
+            "ref": "3:16-22",
+            "text": "Judgment, death and the portion again"
+          }
+        ],
+        "notes": [
+          "**Time:** *et* comes 28 times in vv. 2–8, four to a verse for seven verses: fourteen pairs. With v. 1 and vv. 11 and 17 the chapter has it 31 times.",
+          "**Ends and middle:** the list opens with the two ends of a life, birth and death, and closes with war and peace. Peace is the last word of the poem.",
+          "**I know, who knows:** the Preacher says “I know” twice (vv. 12, 14), about joy as God's gift and about God's work lasting forever. The verb returns in v. 21 as a question: “Who knoweth the spirit of man?”"
+        ]
+      },
+      "unit": {
+        "current": "times",
+        "notes": [
+          "The king's voice is gone. From here to the end of ch. 4 the Preacher observes the world at large, moving from God's ordering of time (3:1–15) to the injustice and loneliness he sees among people (3:16–4:16). The section ends, like the king's experiment, with “vanity and vexation of spirit” (4:16).",
+          "**Forward:** the question of v. 21 is answered at the book's end, when the dust returns to the earth “and the spirit shall return unto God who gave it” (12:7)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "On “a time to be born, and a time to die” the footnotes point to Alma, who says God knows all the times appointed unto man (Alma 40:10). They also point to the vision of the dead, where choice spirits were prepared before birth to come forth in the due time of the Lord (D&C 138:53–56). D&C 42:48 adds that some are “appointed unto death,” and the footnotes read the poem's first pair as God's appointing.",
+          "cite": "Ecclesiastes 3:2, footnotes; Alma 40:10; D&C 138:53–56; D&C 42:48"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "For v. 11 the footnote gives the Hebrew as “He hath set the eternal in their heart,” without which man cannot find out God's work. On v. 14, where whatever God does lasts forever, the footnotes point to the Topical Guide on celestial marriage. They also cite Nephi's teaching that the course of the Lord is one eternal round (1 Nephi 10:19).",
+          "cite": "Ecclesiastes 3:11, 14, footnotes; 1 Nephi 10:18–19"
+        },
+        {
+          "group": "restoration",
+          "source": "Old Testament Student Manual, Kings–Malachi",
+          "date": "1982",
+          "text": "The Church's institute manual calls vv. 1–11 among the most quoted verses in the book and applies them to the order of a life. It quotes Elder Paul H. Dunn citing President Spencer W. Kimball's counsel to take life's experiences “in proper turn”: mission, courtship, temple marriage, schooling and family, then life's work.",
+          "cite": "Old Testament Student Manual: Kings–Malachi, 2-47"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The midrash reads the times in sacred history. There was a time for Adam to enter Eden and a time to leave it, a time for Noah to enter the ark and to come out, a time for circumcision to be given to Abraham. On v. 2 Rabbi Berekhya asks whether Solomon's wisdom amounts to saying people are born and die. His answer: happy is the one whose death is like his birth, as free of sin leaving the world as when he entered it.",
+          "cite": "Ecclesiastes Rabbah 3:1–2"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Targum fills the times with law and life. The time to kill is the time for judges to stone a rebellious son, the time to refrain from embracing is the seven days of mourning, and the time to cast away is throwing cargo overboard in a storm. On v. 11 it says the split of the kingdom was held back from the days of Sheba son of Bichri to Jeroboam's, so the temple could be built first. Ecclesiastes Rabbah gives the same reading.",
+          "cite": "Targum on Ecclesiastes 3:2–11 (Ginsburg, 1861); Ecclesiastes Rabbah 3:11"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The last words of v. 15 can be read “God seeks the pursued.” The midrash runs through Israel's story to show it: Abel was pursued by Cain and God chose Abel, Noah was pursued by his generation, Abraham by Nimrod, Isaac by the Philistines. Whoever the pursuer, righteous or wicked, God takes the side of the pursued.",
+          "cite": "Ecclesiastes Rabbah 3:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "A noblewoman asked Rabbi Yose ben Halafta what v. 21 means. He answered that all souls go up, but the souls of the righteous are placed in God's treasury and those of the wicked are cast down. His proof is Abigail's blessing on David, that his soul would be bound in the bundle of life while his enemies' souls are slung away (1 Samuel 25:29).",
+          "cite": "Ecclesiastes Rabbah 3:21"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi notes that the word for “world” in v. 11 is spelled without a vowel letter, so it can be read as “hidden.” God hid from people the day of their death, so that they would think it might come today or tomorrow and repent. If a man knew his death was near, Rashi says, he would neither build a house nor plant a vineyard. The Targum on the same verse also says God hid the day of death.",
+          "cite": "Rashi on Ecclesiastes 3:11; Targum on 3:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory Thaumaturgus",
+          "date": "c. AD 250",
+          "text": "His paraphrase adds an afterlife where v. 16 has only corrupt courts. He writes that the Preacher saw “in the lower parts the pit of punishment” for the impious and a different place for the pious. At v. 21 he keeps the doubt: it is uncertain whether the souls of men fly upward.",
+          "cite": "Metaphrase of Ecclesiastes 3 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome reports that the Hebrews read vv. 2–8 as Israel's history, and he lists their pairs. Israel had a time to be killed in Egypt and a time to be freed, a time for the temple to be destroyed under Nebuchadnezzar and rebuilt under Darius. He adds his own last pair: a time when God loved them and a time of hatred, after they raised their hands against Christ.",
+          "cite": "Jerome, Commentary on Ecclesiastes 3:2–8"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "On v. 21 Jerome denies that the Preacher puts men and beasts on the same footing after death. In Scripture, he argues, “who” marks something difficult, not something impossible. Few know where the spirit goes, but it can be known.",
+          "cite": "Jerome, Commentary on Ecclesiastes 3:21"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The Preacher looks at the oppressed, sees their tears, and twice says they had no comforter. He judges the dead better off than the living, and the unborn better off than both. Work, he sees, is driven by envy of one's neighbour; the fool folds his hands, but a quiet handful beats two hands full of striving. He sees a man alone, with neither son nor brother, who never stops working. Two are better than one: they lift each other up, keep warm, and stand together, and a threefold cord is not quickly broken. Last, a poor wise youth rises from prison to replace an old foolish king, but those who come later will not rejoice in him either.\n\nLoneliness runs through the chapter. The oppressed have no comforter and the toiler has no one to work for. The answer in vv. 9–12 is the plainest good the book has offered so far: company.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Verses 13–16 are among the hardest in the book: it is unclear who comes “out of prison” in v. 14 and who the “second child” of v. 15 is."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. Readers often compare v. 14 with Joseph, brought hastily out of the dungeon and set over all Egypt (Genesis 41:14, 41)."
+        }
+      ],
+      "hermeneutics": "Verses 9–12 have a forerunner more than a thousand years older. In the Sumerian poem *Gilgamesh and Huwawa*, Gilgamesh persuades his frightened companion Enkidu to go on with him against the monster of the cedar forest. Two people together will not perish, he says; a towed boat (or a grappling pole, in another translation) does not sink; no one can cut through something three-ply. The chain of reasons runs in the same order as here: two survive where one would fall, and then a threefold strand that does not break. In Sumer it is a hero's speech before a deadly adventure. In Ecclesiastes the same saying is put to work in ordinary life: a fall on the road, a cold night, an attack by a robber. Old wisdom about heroes has become advice for anyone.\n\nThe Ugaritic poem of Aqhat (14th–13th century BC) begins with King Danel praying for a son. Four times the poem lists what a son does: he sets up a stela for his father's ancestral god, takes his father's hand when he is drunk and carries him home, patches his roof when the rain comes in, and washes his clothes. A son was a man's help in old age and his memorial after death. The man of v. 8, with “neither child nor brother,” lacks exactly this, and so his endless work has no one to serve. Ecclesiastes does not say an heir solves the problem; in 2:18–19 the heir himself was cause for despair. It does name the empty place where that help should be.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "Tears of the oppressed; the dead and unborn better off"
+        },
+        {
+          "range": "4:4-6",
+          "label": "Envy drives work; better a quiet handful"
+        },
+        {
+          "range": "4:7-8",
+          "label": "The lone toiler with neither son nor brother"
+        },
+        {
+          "range": "4:9-12",
+          "label": "Two are better than one; a threefold cord"
+        },
+        {
+          "range": "4:13-16",
+          "label": "Poor wise youth, old foolish king, fame forgotten"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence through four observations, most capped by a “better than” saying.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-3",
+            "text": "Oppression: better the unborn"
+          },
+          {
+            "label": "2",
+            "ref": "4:4-8",
+            "text": "Envy and lonely toil: better a quiet handful"
+          },
+          {
+            "label": "3",
+            "ref": "4:9-12",
+            "text": "Companionship: better two than one"
+          },
+          {
+            "label": "4",
+            "ref": "4:13-16",
+            "text": "Rulers: better a poor wise youth"
+          }
+        ],
+        "notes": [
+          "**Better:** four “better than” sayings (vv. 3, 6, 9, 13) give the chapter its frame. The first prefers never being born; the last prefers a poor youth to a king.",
+          "**One and two:** in vv. 8–12 the Hebrew word for “one” comes six times and “two” three times, building up to the “threefold” cord of v. 12.",
+          "**No comforter:** the phrase is said twice in v. 1, once for the tears of the oppressed and once for the power of their oppressors."
+        ]
+      },
+      "unit": {
+        "current": "times",
+        "notes": [
+          "Chapter 4 closes the section that began at 3:1. Having said that God will judge the wickedness he saw in the courts (3:16–17), the Preacher now looks at what people suffer at one another's hands, and the section ends with “vanity and vexation of spirit” (v. 16). At 5:1 the voice changes to direct command.",
+          "**Back:** the youth who does better than the old king reverses the fear of 2:18–19, that a king's heir might be a fool."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnote on the saying in v. 9 points to Moses 3:24, where a man cleaves to his wife and they become one flesh, which reads the companionship of vv. 9–12 as marriage. The fool of v. 5 is linked to Jacob's warning about the learned who think they are wise (2 Nephi 9:28). The poor youth of v. 13 is linked to the Book of Mormon beatitude for the poor in spirit who come to Christ (3 Nephi 12:3).",
+          "cite": "Ecclesiastes 4:5, 9, 13, footnotes; Moses 3:24; 2 Nephi 9:28; 3 Nephi 12:3"
+        },
+        {
+          "group": "restoration",
+          "source": "Old Testament Student Manual, Kings–Malachi",
+          "date": "1982",
+          "text": "The Church's institute manual applies v. 13 to the need to keep growing. It quotes Brigham Young, who remembered converts baptized before him who expanded in knowledge and then stopped. He compared them to fruit trees in the East that ceased bearing after a few years. The old king “who will no more be admonished” becomes anyone who stops learning.",
+          "cite": "Old Testament Student Manual: Kings–Malachi, 2-48; Journal of Discourses 7:335"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "Daniel the tailor read v. 1 as the cry of the *mamzerim*, children of forbidden unions who were barred from marrying into Israel. Their parents sinned, yet they weep; the power of their oppressors is the court that enforces the law against them. God answers that he must comfort them himself, and in the world to come they will be pure gold. Leviticus Rabbah tells the same interpretation.",
+          "cite": "Ecclesiastes Rabbah 4:1; Leviticus Rabbah 32:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The midrash gives names to the dead whom v. 2 praises. They are the generation of Enosh and the generation of the Flood, while “the living who are still alive” are Sodom and Egypt. A later commentator explains that the first two groups are simply gone, while the others will rise at the end to face judgment.",
+          "cite": "Ecclesiastes Rabbah 4:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Targum turns the two companions into two righteous men in one generation, whose prayers raise each other from a sickbed. The two who keep warm in v. 11 are a man and his wife. Three righteous men at peace together are “like a chain that is woven of three-fold cords,” able to turn away punishment from the world.",
+          "cite": "Targum on Ecclesiastes 4:9–12 (Ginsburg, 1861)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The midrash first reads vv. 9–12 as two who study Torah together: if one forgets a law, the other restores it, and the threefold cord is the teacher who corrects them both. Rabbi Meir greeted a lone traveller as a dead man, two as quarrelers, and three as people at peace. Rabbi Yohanan made the two a husband and wife and the third strand God, who remembers them and gives them children.",
+          "cite": "Ecclesiastes Rabbah 4:9–12"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the lonely man of v. 8 as a scholar who takes no disciple, a bachelor who takes no wife, or a merchant who takes no partner. For the threefold cord he offers a family and a curriculum. A scholar whose son and grandson are also scholars will not lose the Torah from his line (Isaiah 59:21); a man trained in Scripture, Mishnah and good conduct will not quickly sin.",
+          "cite": "Rashi on Ecclesiastes 4:8, 12"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah and Targum",
+          "date": "c. AD 500–800",
+          "text": "The midrash makes the poor wise child the good inclination, which arrives at thirteen and is poor because few obey it. The old foolish king is the evil inclination, present from birth, obeyed by everyone and never willing to learn. The Targum takes the verse as history instead: the child is Abraham, who refused Nimrod's idols, and the old king is Nimrod.",
+          "cite": "Ecclesiastes Rabbah 4:13–14; Targum on Ecclesiastes 4:13–14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory Thaumaturgus",
+          "date": "c. AD 250",
+          "text": "His paraphrase praises those who have taken up a common life together, who double their good fortune and lighten each other's storms. The solitary man, he says, lives a life full of terror, not seeing that “it is not easy to snap the threefold cord.” His wording leans toward community life of a kind the monks would later adopt.",
+          "cite": "Metaphrase of Ecclesiastes 4 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome reads the two of v. 9 as a believer with Christ dwelling in him, which is better than living alone. The threefold cord is the fellowship of Father, Son and Holy Spirit, which is not quickly broken. It was broken in Judas, he says, when Satan entered him after the morsel.",
+          "cite": "Jerome, Commentary on Ecclesiastes 4:9–12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "On v. 13 Jerome reports that Origen and Victorinus took the poor and wise child to be Christ: a child (Isaiah 49:6), poor for our sakes (2 Corinthians 8:9), growing in wisdom (Luke 2:52). The old foolish king is the order Christ's kingdom replaces. So the same verse becomes Abraham for the Targum, the good inclination for the midrash, and Christ for these Christian readers.",
+          "cite": "Jerome, Commentary on Ecclesiastes 4:13–16"
+        }
+      ]
+    },
+    "5": {
+      "overview": "The voice turns to command. Go to the house of God ready to listen, not to offer the sacrifice of fools. Do not be rash with your mouth, for God is in heaven and you are on earth, so let your words be few. If you vow, pay; better not to vow than to vow and not pay, and do not tell “the angel” it was a mistake. Do not be amazed when officials oppress the poor, for each official has another watching over him.\n\nThen the Preacher turns to money. Whoever loves silver is never satisfied with it; more goods bring more mouths to eat them; the labourer sleeps sweetly while the rich man cannot. Hoarded riches can be lost in a bad venture, and everyone leaves the world as naked as he came. The chapter ends on the gift of God: to eat, drink, enjoy one's work, and be kept busy with the joy of the heart.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Verse numbers differ: KJV 5:1 is Hebrew 4:17, and KJV 5:2–20 are Hebrew 5:1–19. Jewish commentaries and the Vulgate follow the Hebrew numbers. The word for “province” in v. 8 (*medinah*) is a term of Persian-era administration."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. Verses 4–5 restate the law of vows in Deuteronomy 23:21–23, and v. 15 echoes Job 1:21; Paul makes the same point in 1 Timothy 6:7."
+        }
+      ],
+      "hermeneutics": "Egyptian scribes gave the same advice about the temple. The Instruction of Any, a New Kingdom teaching from Egypt's 18th Dynasty, tells its reader not to raise his voice in the house of the god, because the god hates shouting. He should pray with a loving heart whose words stay hidden, and the god will hear him and accept what he offers. Ecclesiastes shares the instinct: in God's presence a person should come near to listen and speak few words. The Preacher gives a different reason. Any appeals to what the god likes; Ecclesiastes appeals to distance: “God is in heaven, and thou upon earth” (v. 2).\n\nVerses 8–9 describe layers of officials, each watched by a higher one, until even the king depends on the produce of the field. Ptolemaic Egypt, which ruled Judea in the 3rd century BC, left a detailed picture of such a system. The papyrus archive of Zenon, agent of Apollonius, the finance minister of Ptolemy II, records Zenon's tour of Palestine around 259 BC and the minister's large estate at Beth Anath in Galilee. The letters show agents reporting on other agents, local strongmen resisting royal officials, and grain and oil collected for export. A Judean reader who knew that world would understand why the poor should not be surprised: their complaint passed through many hands, each with its own cut. The verses fit any bureaucratic empire, Persian or Greek, so the papyri illustrate the setting without fixing the book's date.",
+      "breakdown": [
+        {
+          "range": "5:1-3",
+          "label": "In God's house: listen, and let your words be few"
+        },
+        {
+          "range": "5:4-7",
+          "label": "Pay your vows; fear God"
+        },
+        {
+          "range": "5:8-9",
+          "label": "Officials watching officials; the king and the field"
+        },
+        {
+          "range": "5:10-12",
+          "label": "Lovers of silver are never satisfied"
+        },
+        {
+          "range": "5:13-17",
+          "label": "Riches hoarded and lost; naked we go"
+        },
+        {
+          "range": "5:18-20",
+          "label": "Eating and enjoyment as God's gift"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; two blocks of counsel follow one another, the first about speech before God, the second about wealth.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "5:1-7",
+            "text": "Words before God: listen, speak little, keep vows"
+          },
+          {
+            "label": "B",
+            "ref": "5:8-9",
+            "text": "Bridge: power and the field"
+          },
+          {
+            "label": "C",
+            "ref": "5:10-20",
+            "text": "Wealth: never enough, easily lost, enjoyed as a gift"
+          }
+        ],
+        "notes": [
+          "**Words:** in vv. 2–7 the Hebrew *davar* (“word”) comes four times, and the fool three times (vv. 1, 3, 4).",
+          "**Vows:** the verb “vow” comes four times in vv. 4–5, with the noun once.",
+          "**Riches:** *osher* (“riches”) marks the turns of the second block at vv. 13, 14 and 19."
+        ]
+      },
+      "unit": {
+        "current": "counsel",
+        "notes": [
+          "This chapter opens the section of counsel that runs to 6:9. After four chapters of observation, the Preacher gives direct advice for the first time, about worship and then about money.",
+          "**Back:** the closing verses (18–20) repeat the refrain of 2:24 and 3:12–13 that eating, drinking and enjoying one's work are a gift from God.",
+          "**Ahead:** 6:1–2 takes up the man who has riches but no power to enjoy them, the reverse of 5:19."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Old Testament Student Manual, Kings–Malachi",
+          "date": "1982",
+          "text": "The institute manual calls 5:1–17 the most positive verses in Ecclesiastes, written as brief proverbs. On v. 12 it quotes Elder Adam S. Bennion, who joked that he was glad he had not been rich. He added that happiness lies less in having work one loves than in loving the work one has to do.",
+          "cite": "Old Testament Student Manual: Kings–Malachi, 2-49, 2-50; Conference Report, Apr. 1955, 110–11"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnotes send the warning against rash words (v. 2) to Jesus's sayings on vain repetition in prayer and on idle words (Matthew 6:7; 12:36). The vow of v. 4 points to the law of freewill offerings in Leviticus 22:21, and v. 5 to the Topical Guide on honesty. The manual's study suggestions also list keeping your word as a lesson drawn from v. 4.",
+          "cite": "Ecclesiastes 5:2, 4, 5, footnotes; Old Testament Student Manual: Kings–Malachi, 2-61"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The midrash reads “keep thy foot” (v. 1) as a rule for the Temple Mount. No one may enter it with coins tied in his cloak, with dust on his feet, or with his money belt worn outside his clothes. Rabbi Yose ben Judah argued from Esther 4:2 that if no one entered a human king's gate in sackcloth, the house of the King of kings deserved more care.",
+          "cite": "Ecclesiastes Rabbah 4:17 (Hebrew numbering; KJV 5:1)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rabbi Meir took v. 2 as a rule for prayer: a person's words before God should always be few. On v. 5 the rabbis disagreed. Rabbi Meir held that better than both the one who vows and does not pay and the one who vows and pays is the one who does not vow at all; Rabbi Judah held that the best is the one who vows and pays.",
+          "cite": "b. Berakhot 61a; b. Chullin 2a; b. Nedarim 9a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The Talmud reads “the work of thine hands” in v. 6 as a person's sons and daughters. For the sin of unpaid vows, it says, a man's children die while young. The harsh reading shows how seriously the rabbis took a spoken promise to God.",
+          "cite": "b. Shabbat 32b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Targum makes the angel of v. 6 the “avenging angel” before whom no one will be able to plead error on the day of the great judgment. In v. 9 it pictures a revolt: when his subjects rise and the king flees into the countryside with nothing to eat, he becomes dependent on a labourer in the field.",
+          "cite": "Targum on Ecclesiastes 5:5, 8 (Hebrew numbering; KJV 5:6, 9; Ginsburg, 1861)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi makes the “angel” of v. 6 the collector who comes to claim the charity a person pledged in public, who must not be told it was pledged by mistake. In v. 10 he first gives a midrashic reading: whoever loves the commandments is never satisfied with them, as the Talmud says of Moses. Only then does he give the plain sense, that a lover of money cannot eat his money.",
+          "cite": "Rashi on Ecclesiastes 5:5, 9 (Hebrew numbering; KJV 5:6, 10)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "For v. 15 the rabbi Geniva told of a fox that found a fenced vineyard with one small gap. It fasted three days to squeeze in, ate until it was fat, and then had to fast three more days to squeeze out. Looking back, it asked what good the vineyard was, since one leaves it just as one entered; so is this world.",
+          "cite": "Ecclesiastes Rabbah 5:14 (Hebrew numbering; KJV 5:15)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Targum adds charity to the warnings about money. The lover of money has no praise in the world to come unless he has done charity with it. The good and comely portion of v. 18 includes keeping the words of the law and having compassion on the poor.",
+          "cite": "Targum on Ecclesiastes 5:9, 17 (Hebrew numbering; KJV 5:10, 18; Ginsburg, 1861)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory Thaumaturgus",
+          "date": "c. AD 250",
+          "text": "His paraphrase of vv. 1–3 urges a sparing tongue and a calm, balanced heart in speaking. Though we are far from heaven, he writes, “we speak in the hearing of God,” so it is good to speak without offence. The distance of v. 2 becomes a reason for care, not for carelessness.",
+          "cite": "Metaphrase of Ecclesiastes 5 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome explains that our words do not vanish into the air. They are carried at once to the Lord by the angel present with each person as a companion. So a person who promises God something and then neglects it provokes him, and the work of his hands is lost.",
+          "cite": "Jerome, Commentary on Ecclesiastes 5:5 (Vulgate numbering; KJV 5:6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Paul",
+          "date": "c. AD 60s",
+          "text": "The letter to Timothy warns against the love of money in words close to v. 15: “we brought nothing into this world,” and we can carry nothing out of it. Like the Preacher, it draws the lesson that food and clothing should be enough. The thought also stands behind Job 1:21.",
+          "cite": "1 Timothy 6:6–10; Job 1:21"
+        }
+      ]
+    },
+    "6": {
+      "overview": "The Preacher names a common evil: a man whom God has given riches, wealth and honour, lacking nothing he desires, yet not given the power to enjoy it, so that a stranger eats it. Even if a man fathers a hundred children and lives long, if his soul is not filled with good and he has no burial, a stillborn child is better off. It came in vanity, went in darkness, and never saw the sun, yet it has more rest than he. Live two thousand years without seeing good, and you still go to the one place all go.\n\nAll labour is for the mouth, but the appetite is never filled. Better what the eyes see than the wandering of desire. Then the chapter turns: what has been is already named, man cannot contend with one mightier than he, and no one knows what is good for man in a life that passes like a shadow.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. The word *nephesh* is translated “soul” (vv. 2, 3), “appetite” (v. 7) and “desire” (v. 9); its basic sense is throat or appetite, the living self that wants."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "None. Verse 3's “no burial” recalls the fate threatened on Jehoiakim, “the burial of an ass” (Jeremiah 22:19)."
+        }
+      ],
+      "hermeneutics": "Around 525 BC, King Eshmunazar II of Sidon was buried in a black stone sarcophagus, now in the Louvre. Its Phoenician inscription has him speak as a king carried off before his time, after a short span of days, the orphan son of a widow. It then curses anyone who opens the coffin: may such a person have no resting place with the shades, no burial in a grave, no son or offspring, no root below or fruit above, and no presence among the living under the sun. For a Phoenician king the worst fates were the ones vv. 3–5 list: no burial, no lasting line, and no name among the living. Ecclesiastes turns this upside down. A man may have a hundred children and a long life, and still be worse off than a stillborn child, if his soul is never filled with good.\n\nThe Babylonian creation epic *Enuma Elish* begins, in L. W. King's 1902 translation, “When in the height heaven was not named.” In the poem, to be named is to exist and to have a destiny fixed; before the gods had names, they had no fates. Verse 10 uses the same idea: “That which hath been is named already.” What exists has already been called into being and given its place by God, and man, himself named and known, cannot argue with the one who named him. The Preacher does not borrow the myth. He shares the ancient assumption that naming is an act of power, and he gives that power to God alone.",
+      "breakdown": [
+        {
+          "range": "6:1-2",
+          "label": "Wealth without the power to enjoy it"
+        },
+        {
+          "range": "6:3-5",
+          "label": "A hundred children, no burial: the stillborn is better"
+        },
+        {
+          "range": "6:6-9",
+          "label": "Two thousand years; the appetite never filled"
+        },
+        {
+          "range": "6:10-11",
+          "label": "Already named; no contending with the mightier"
+        },
+        {
+          "range": "6:12",
+          "label": "Who knows what is good for man?"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves from a case of wasted wealth to a general claim about desire, then turns at v. 10 to the questions that open the book's second half.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-6",
+            "text": "Case: a full life not enjoyed"
+          },
+          {
+            "label": "2",
+            "ref": "6:7-9",
+            "text": "Principle: desire is never filled"
+          },
+          {
+            "label": "3",
+            "ref": "6:10-12",
+            "text": "Turn: man's limits and the question “who knoweth?”"
+          }
+        ],
+        "notes": [
+          "**Soul:** *nephesh* comes four times (vv. 2, 3, 7, 9). It is the self that wants and is never satisfied.",
+          "**Good:** *tov* comes five times (vv. 3 twice, 6, 9, 12) and *hevel* five times (vv. 2, 4, 9, 11, 12), ending in the question “who knoweth what is good for man”."
+        ]
+      },
+      "unit": {
+        "current": [
+          "counsel",
+          "who-knows"
+        ],
+        "notes": [
+          "Verses 1–9 close the counsel on wealth begun in ch. 5; 6:2 is the reverse of 5:19, riches given without power to enjoy them. At v. 10 the second half of the book begins, organized around questions nobody can answer.",
+          "**Ahead:** “who knoweth what is good for man” (v. 12) sets the theme of chs. 7–8, and “who can tell a man what shall be after him” returns in 8:7 and 10:14."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Chapter heading and footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The chapter heading reads the whole chapter as a lesson about the soul: unless a man's soul is filled with good, his riches, wealth, honour and posterity are vanity. The footnote on “with vanity” in v. 4 offers “in transitoriness,” and v. 3's missing burial is linked to Isaiah 14:20 and Jeremiah 22:19. The Church's institute manual lists putting wealth and comfort in their proper perspective as a lesson from v. 2.",
+          "cite": "Ecclesiastes 6, chapter heading; 6:3, 4, footnotes; Old Testament Student Manual: Kings–Malachi, 2-61"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Targum spells out how a stranger eats the rich man's goods. The man dies without children because of his sins, his kinsman will not take up the inheritance, and his widow marries a stranger who consumes it. The untimely birth of v. 4 has its name covered in darkness because it has no merit and has not acquired a good name.",
+          "cite": "Targum on Ecclesiastes 6:2–4 (Ginsburg, 1861)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "The midrash gives the man of v. 3 a name. He is Cain, who fathered a hundred sons and lived many years, yet was never satisfied with what he owned. He had no burial because the Flood came and washed him away, as Genesis 7:23 says every living substance was destroyed from the face of the ground.",
+          "cite": "Ecclesiastes Rabbah 6:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi finds the man of vv. 2–3 in King Ahab. He had many sons and great wealth, but coveted another man's vineyard and was never satisfied; after he was killed, dogs devoured him. For Rashi the soul that is not filled is a man who is not happy with his portion, and who is not granted the power to give charity from it, so that a stranger does the good with his money.",
+          "cite": "Rashi on Ecclesiastes 6:2–3; 1 Kings 21–22"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. AD 600–800",
+          "text": "On v. 7 the midrash compares the soul to a princess married to a villager. Whatever he brings her, it means nothing to her, because she is a king's daughter. So the soul is never filled by food and drink, because it comes from above; it is satisfied only by Torah and good deeds.",
+          "cite": "Ecclesiastes Rabbah 6:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Ecclesiastes",
+          "date": "c. AD 500–800",
+          "text": "The Targum gives the poor man of v. 8 something to do: study the law of the Lord, so that he may know how to walk among the righteous in paradise. In v. 12 the same answer meets the Preacher's question. What does a man good in this world, except to study the Law, which is the life of the world?",
+          "cite": "Targum on Ecclesiastes 6:8, 12 (Ginsburg, 1861)"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah and Targum",
+          "date": "c. AD 500–800",
+          "text": "The midrash reads v. 10 as Adam. When God made him, the ministering angels mistook him for God and wanted to say “Holy” before him, so God cast sleep on him, and they knew he was a man. The Targum says that everything was named and known from the day the first Adam existed, and all is the decree of the Lord.",
+          "cite": "Ecclesiastes Rabbah 6:10; Targum on Ecclesiastes 6:10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory Thaumaturgus",
+          "date": "c. AD 250",
+          "text": "His paraphrase sharpens v. 8 into a sober observation: “righteousness of life leads a man to poverty.” The wise man is not held captive by the passions that drive the fool. Yet he often ends up poor, while curious eyes draw others on to empty show.",
+          "cite": "Metaphrase of Ecclesiastes 6 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome weighs several meanings of “no burial” in v. 3: the miser grudges the cost of a tomb, or is murdered for his money and left unburied. He prefers a third. The man has no good deeds by which those who come after can remember him, so he passes through life in silence like cattle.",
+          "cite": "Jerome, Commentary on Ecclesiastes 6:1–6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome also applies vv. 1–6 to Israel, to whom God gave the law, the prophets, the covenants, the promised land and the Saviour. Those gifts passed to a people from outside, as Matthew 21:43 says the kingdom would. Israel, who saw their good but did not enjoy it, prided themselves on Abraham. Yet Jerome adds that both peoples hasten to one place, the judgment of God.",
+          "cite": "Jerome, Commentary on Ecclesiastes 6:1–6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "For v. 7 Jerome finds a better sense in a man of the church learned in Scripture. All his labour is in his mouth, yet his spirit is never filled, because he always wants to learn more. The rabbis' princess-soul and Jerome's student both turn the unfilled appetite into a hunger for God's word.",
+          "cite": "Jerome, Commentary on Ecclesiastes 6:7–8"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 388",
+          "text": "Jerome reads v. 10 as a prophecy of the Saviour. Before he appeared in the body, his name was already written in the Scriptures and known to the prophets. Because he was a man, he says, the next clause fits the Son's words in John 14:28, that the Father is greater than he.",
+          "cite": "Jerome, Commentary on Ecclesiastes 6:10"
+        }
+      ]
+    },
+    "7": {
+      "overview": "A run of “better” sayings opens the chapter: a good name over precious ointment, the day of death over the day of birth, mourning over feasting, a wise man’s rebuke over the song of fools. The Preacher counsels patience, forbids longing for the former days, and tells the reader to take good days and bad as God sends them. Then he reports what he has seen: a just man perishing in his righteousness and a wicked man living long. He warns against being righteous or wicked over much, and ends with a bitter search that finds one man in a thousand and no woman, and humankind made upright but full of schemes.\n\nWatch the turn at v. 23. The teacher who has just handed out confident proverbs admits, “I said, I will be wise; but it was far from me.” The second half of the chapter is a report of a search that did not succeed.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose and proverb. Verse 1 opens with a pun the English loses: “name” is *shem* and “ointment” is *shemen*."
+        },
+        {
+          "label": "First audience",
+          "text": "Readers trained on proverbs. The “better … than” saying of vv. 1–14 is a stock form of Proverbs (Proverbs 15:16–17; 16:8)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "“There is not a just man upon earth … that sinneth not” (v. 20) echoes Solomon’s temple prayer (1 Kings 8:46). Proverbs 22:1 also sets a good name above riches."
+        }
+      ],
+      "hermeneutics": "Herodotus, writing in the 5th century BC, describes a Thracian people, the Trausi, who sat around a newborn child and lamented all the evils it would now have to suffer, but buried their dead with sport and rejoicing, saying how many ills the dead man had escaped (*Histories* 5.4). Verse 1, “the day of death than the day of one’s birth,” sounds like the same creed, and the idea was abroad in the Greek world of the Preacher’s likely date. Verses 2–4 give a different reason. The house of mourning is better because it is “the end of all men,” and the living take it to heart. The funeral is a lesson for the living, not a celebration of the dead man’s escape.\n\nAt Delphi the temple of Apollo carried two maxims that Plato says were in everyone’s mouth: “Know thyself” and “Nothing too much” (*Protagoras* 343b). Verses 16–17 can sound like a Hebrew version of the second: be not righteous over much, be not over much wicked. Readers have long heard a Greek golden mean in them. The Preacher gives his own grounds, though. Verse 18 says that “he that feareth God shall come forth of them all,” and v. 20 explains why over-righteousness is dangerous: no one on earth does good and never sins. The target is a pose of perfection, which v. 16 warns will destroy the one who keeps it up.",
+      "breakdown": [
+        {
+          "range": "7:1-4",
+          "label": "Better sayings: death, mourning and the end of all"
+        },
+        {
+          "range": "7:5-10",
+          "label": "Rebuke over song; patience over pride and anger"
+        },
+        {
+          "range": "7:11-14",
+          "label": "Wisdom as shelter; take good days and bad from God"
+        },
+        {
+          "range": "7:15-22",
+          "label": "The just perish: neither too righteous nor too wicked"
+        },
+        {
+          "range": "7:23-25",
+          "label": "Wisdom far off and exceeding deep"
+        },
+        {
+          "range": "7:26-29",
+          "label": "The search: the snaring woman, one man in a thousand"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from sayings to a personal search.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "7:1-14",
+            "text": "Better sayings and counsel"
+          },
+          {
+            "label": "2",
+            "ref": "7:15-22",
+            "text": "What I have seen: the just and the wicked"
+          },
+          {
+            "label": "3",
+            "ref": "7:23-29",
+            "text": "What I sought and did not find"
+          }
+        ],
+        "notes": [
+          "**Better:** the Hebrew *tov* (good, better) occurs 11 times in vv. 1–14, mostly in “better … than” sayings, and only three times in vv. 15–29.",
+          "**Find:** *matsa* (find) occurs 9 times from v. 14 to the end, seven of them in vv. 26–29. The chapter that began with sure answers ends counting what it could and could not find.",
+          "**Closing lines:** v. 14 ends with man finding “nothing after him,” and v. 24 asks, “who can find it out?” Each closes a stretch of thought on the limits of what can be found."
+        ]
+      },
+      "unit": {
+        "current": "who-knows",
+        "notes": [
+          "Chapter 7 belongs to 6:10–8:17, which the outline titles “Who knows what is good?” after the question of 6:12. The outline follows Addison Wright’s 1968 study, which marks the ends of this section’s units with the verdict that man cannot “find out” (7:14, 24, 29; 8:17).",
+          "**Back:** the proverbs of vv. 1–14 answer 6:12 with a list of what is “better.” **Forward:** 8:17 closes the section by admitting that even a wise man cannot find out the work of God."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnotes tie the chapter’s praise of wisdom to modern revelation. At v. 12, where wisdom gives life, they point to D&C 6:7: “Seek not for riches but for wisdom,” and the mysteries of God will be unfolded. Verse 20, on the just man who still sins, is linked to D&C 33:4, where the Lord says that none does good except a few.",
+          "cite": "Ecclesiastes 7:12, 20, footnotes; D&C 6:7; 33:4"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "At v. 25, “I applied mine heart to know,” the footnote points to Mosiah 12:27, where Abinadi tells King Noah’s priests that they have not applied their hearts to understanding and so are not wise. A second footnote on “wisdom” cites D&C 42:68: whoever lacks wisdom should ask of God, who gives liberally. The Preacher’s search by his own effort is set beside the promise of wisdom given in answer to asking.",
+          "cite": "Ecclesiastes 7:25, footnotes; Mosiah 12:27; D&C 42:68"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. 6th–8th century AD",
+          "text": "The midrash expands v. 1 into a long contrast. Fine oil runs downward and a good name rises; oil lasts a while and a name forever; oil costs money and a name is free; oil is for the rich and a name for rich and poor alike. Oil poured on a corpse spoils, and the midrash proves it from 10:1, where dead flies make the perfumer’s ointment stink.",
+          "cite": "Kohelet Rabbah 7:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The rabbis noticed that v. 3, “sorrow is better than laughter,” seems to contradict 2:2, and they list it among the reasons some sages wanted to withdraw the book. Their resolution: the sorrow is God’s displeasure with the righteous in this world, which is better than the laughter he laughs with the wicked by showering them with good things now.",
+          "cite": "b. Shabbat 30b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Elisha ben Abuyah, the sage who left the faith and was called Aher (“the Other”), asked Rabbi Meir what v. 14 means by God making “the one over against the other.” Meir said God made pairs in nature, mountains and hills, seas and rivers. Aher answered that Akiva had read it more sharply: God made the righteous and the wicked, Eden and Gehenna, and each person has a portion in both.",
+          "cite": "b. Hagigah 15a"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. 6th–8th century AD",
+          "text": "On v. 15, Shmuel the Small is asked why a righteous man perishes in his righteousness. God, he says, foresees that the man would later go bad and takes him while he is still righteous. Rabbi Yoshiya adds that God is patient with the wicked who live long, hoping for repentance or righteous children: Ahaz fathered Hezekiah, and Amon fathered Josiah.",
+          "cite": "Kohelet Rabbah 7:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. 6th–8th century AD",
+          "text": "In v. 27 “saith the preacher” has a feminine verb in Hebrew. Rabbi Yirmeya explains that the speaker is the holy spirit, which sometimes speaks in the masculine and sometimes in the feminine. On v. 28 the midrash gives a schoolroom reading of “one man among a thousand”: a thousand begin Scripture, a hundred go on to Mishnah, ten to Talmud, and one becomes fit to give rulings.",
+          "cite": "Kohelet Rabbah 7:27–28"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "Jerome first takes vv. 26–28 at face value as Solomon speaking from experience, since women had captured him (1 Kings 11:3–4). Then he offers spiritual readings: the “woman” may be sin in general, the devil, idolatry, or heresy luring the foolish with stolen bread. On v. 27 he notes that “counting one by one” describes how sins pile up, one added to another.",
+          "cite": "Jerome, Commentary on Ecclesiastes 7:26–28"
+        },
+        {
+          "group": "early-christian",
+          "source": "Metaphrase attributed to Gregory Thaumaturgus",
+          "date": "3rd century AD",
+          "text": "This Greek paraphrase of the whole book turns vv. 23–28 into Solomon’s confession. He received wisdom from God and afterward lost it, so that it fled from him into a measureless deep, and then, “seized with a fatal passion,” he learned what woman is. The paraphrase reads the chapter as the record of the king’s own fall.",
+          "cite": "Metaphrase of Ecclesiastes 7 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great",
+          "date": "c. AD 593–594",
+          "text": "In his *Dialogues* Gregory explains that the Preacher takes on many persons, voicing the thoughts of frail and tempted people before answering them by reason. His test case is this chapter: the book says it is good to eat and drink, and then that it is better to go to the house of mourning. The second saying, Gregory argues, is the true verdict, since v. 2 gives its reason, that mourning reminds the living of their end.",
+          "cite": "Dialogues 4.4; Ecclesiastes 2:24; 7:2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 416",
+          "text": "*The City of God* builds on v. 29 for its account of the fall. God, the author of natures and not of vices, “created man upright,” Augustine writes; man corrupted himself by his own will and then begot corrupted children. The verse’s two halves become his two states of humanity, as made and as fallen.",
+          "cite": "City of God 13.14"
+        }
+      ]
+    },
+    "8": {
+      "overview": "Wisdom makes a man’s face shine. The Preacher then advises a courtier: keep the king’s command for the sake of the oath, do not rush from his presence, and do not argue, since his word has power. Every matter has its time and judgment, yet no one knows what is coming, and no one has power over the day of death. He has seen the wicked buried with honor and soon forgotten, and he notes that delayed punishment emboldens evildoers. He knows it will be well with those who fear God, yet he sees the just treated like the wicked and the wicked like the just. So he commends eating, drinking and gladness, and ends by admitting that no one, however wise, can find out the work of God.\n\nNotice vv. 12–14. A confession of faith (“yet surely I know”) is set between two observations that seem to deny it, and the Preacher leaves all three standing.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. “Sentence” in v. 11 is *pitgam*, a Persian loanword found elsewhere in Hebrew only in Esther 1:20, and in the Aramaic of Ezra and Daniel."
+        },
+        {
+          "label": "First audience",
+          "text": "Readers who lived under kings and knew the dangers of a court. Verses 2–5 are a courtier’s rules of conduct."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The just who perish (7:15) and the call to eat, drink and enjoy one’s labor (2:24; 3:12–13; 5:18; 9:7)."
+        }
+      ],
+      "hermeneutics": "The Aramaic *Words of Ahiqar*, on a papyrus of the late 5th century BC found at Elephantine in Egypt, gives rules for standing before a king. Do not delay in his presence, it says, for his anger is swifter than lightning. If he commands a thing, “it is a burning fire; hasten, do it.” Why should wood strive with fire, or a man with a king, and who can stand before him? (Cowley, 1923). Verses 2–4 give the same rules: keep the king’s commandment, do not be hasty to go out of his sight, for no one may say to him, “What doest thou?” The Preacher adds a reason Ahiqar lacks, “the oath of God” (v. 2), and a limit on the king’s power: the wise man knows that a time of judgment is coming (v. 5).\n\nPersian kings did not release men from their wars. Herodotus tells how Oiobazos asked Darius to leave one of his three sons at home; Darius promised to leave all three behind and had them put to death (*Histories* 4.84). When the Lydian Pythios begged Xerxes to excuse his eldest son from the march on Greece, Xerxes had the son cut in two and marched the army between the halves (7.38–39). Readers under such kings knew what v. 8 means by “no discharge in that war.” The Preacher turns the image on death itself. No one can hold back the spirit, and no one can bargain for release on the day of death.",
+      "breakdown": [
+        {
+          "range": "8:1",
+          "label": "Who is as the wise man? Wisdom makes the face shine"
+        },
+        {
+          "range": "8:2-5",
+          "label": "Keep the king’s command; the wise discern time and judgment"
+        },
+        {
+          "range": "8:6-8",
+          "label": "No one knows what will be or rules the day of death"
+        },
+        {
+          "range": "8:9-11",
+          "label": "The wicked buried with honor; sentence long delayed"
+        },
+        {
+          "range": "8:12-14",
+          "label": "Well with those who fear God, yet the just suffer"
+        },
+        {
+          "range": "8:15",
+          "label": "Mirth commended: eat, drink and be merry"
+        },
+        {
+          "range": "8:16-17",
+          "label": "No one can find out the work of God"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from the court to the limits of knowledge.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "8:1-8",
+            "text": "The wise man before the king and before death"
+          },
+          {
+            "label": "2",
+            "ref": "8:9-14",
+            "text": "What I have seen: justice delayed and reversed"
+          },
+          {
+            "label": "3",
+            "ref": "8:15-17",
+            "text": "Enjoy what God gives; his work cannot be found out"
+          }
+        ],
+        "notes": [
+          "**Time and judgment:** *et* (time) and *mishpat* (judgment) stand together in vv. 5 and 6, and *et* returns in v. 9. The wise man knows there is a time; the next verses admit he cannot know when.",
+          "**Know:** *yada* (know) occurs 7 times in the chapter. The Preacher’s one firm “I know” (v. 12) sits among denials that anyone knows what shall be (v. 7).",
+          "**Fear God:** the root for fearing God occurs three times in vv. 12–13, inside the confession that is framed by the two troubling observations of vv. 10–11 and v. 14.",
+          "**Find:** v. 17 uses *matsa* (find) three times: man cannot find, he shall not find, the wise man shall not be able to find."
+        ]
+      },
+      "unit": {
+        "current": "who-knows",
+        "notes": [
+          "Verse 17 closes the section 6:10–8:17, “Who knows what is good?” Its triple “not find” is the last and fullest of the section’s closing verdicts. From 9:1 the key word shifts from finding to knowing: “no man knoweth.”",
+          "**Back:** “time and judgment” (vv. 5–6) recalls 3:17, where God judges because there is a time for every purpose, and v. 17 repeats 3:11, that no man can find out God’s work. **Forward:** the call to eat and drink with joy returns at 9:7."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnote on v. 1, where wisdom makes the face “shine,” points to D&C 50:24 and 84:45. In the first, light received from God grows “brighter and brighter until the perfect day”; in the second, truth is light and light is the Spirit of Christ. The Preacher’s glowing face becomes an image of growing light.",
+          "cite": "Ecclesiastes 8:1, footnote; D&C 50:24; 84:45"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "Verse 8, no power “in the day of death,” is linked to 2 Nephi 9:6, where Jacob teaches that death has passed upon all men and that a power of resurrection must therefore come. At v. 17, where even a wise man cannot find out God’s work, the footnotes cite 2 Nephi 9:28 on the learned who think they are wise, and D&C 76:9, where the wisdom of the wise shall perish.",
+          "cite": "Ecclesiastes 8:8, 17, footnotes; 2 Nephi 9:6, 28; D&C 76:9"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Qohelet",
+          "date": "early medieval (date debated)",
+          "text": "The Aramaic Targum reads the king of vv. 2–4 as God, the King who rules all the world. Keep his commands, do not swear falsely by his name, and in the time of his anger do not stop praying before him. When v. 4 asks who may say “What doest thou?”, the Targum’s answer is that God’s word is carried out at once.",
+          "cite": "Targum Qohelet 8:2–4"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Qohelet",
+          "date": "early medieval (date debated)",
+          "text": "On v. 14, where the just are treated like the wicked, the Targum claims to explain the riddle “by the holy spirit.” The righteous suffer in this world to clear away a small transgression, so that their reward in the world to come may be whole. The wicked prosper now to be paid in full for their small merits, and nothing is left for them afterward.",
+          "cite": "Targum Qohelet 8:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. 6th–8th century AD",
+          "text": "The midrash asks who “the wise man” of v. 1 is and gives several answers: God, Adam, Israel at Sinai, Moses, and the Torah scholar. In the last, a face shines when its owner can answer a question and changes when he cannot. It adds stories of sages whose faces glowed with learning, among them bar Pedaya and Rabbi Judah ben Ilai.",
+          "cite": "Kohelet Rabbah 8:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Verse 15, “I commended mirth,” seemed to contradict 2:2, “of mirth, What doeth it?” The rabbis resolved it by kinds of joy. The mirth commended here is the joy of a commandment, and the mirth dismissed is joy without one. The Divine Presence, they add, rests on a person only through such joy, never through gloom or idle laughter, as when Elisha called for a minstrel before he prophesied (2 Kings 3:15).",
+          "cite": "b. Shabbat 30b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi gives two readings of v. 2. In the first, the king is the King of the universe and the oath is the one Israel swore at Horeb. In the second, Jews should obey the gentile kings who rule them in taxes and labor, but only so far as obedience does not break their oath to God. He cites the three Hebrews before Nebuchadnezzar (Daniel 3:16), who treated him as king for tribute but not when he ordered them to worship idols.",
+          "cite": "Rashi on Ecclesiastes 8:2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "On vv. 2–4 Jerome first notes that the verses teach what Paul teaches, obedience to kings and rulers (Romans 13:1). He prefers a higher reading: the king is the Son, to whom the Father gives judgment, and his commands are to be kept. The Targum, read independently, also makes the king divine.",
+          "cite": "Jerome, Commentary on Ecclesiastes 8:2–4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 425",
+          "text": "In *The City of God* Augustine singles out v. 14, just men treated as the wicked and the wicked as the just, as the clearest case of what the book calls vanity. For him the verse shows that this life does not sort the righteous from the wicked, and so the sorting must come later, at the judgment of 12:14.",
+          "cite": "City of God 20.3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 420",
+          "text": "The Preacher’s repeated advice to eat and drink, Augustine says, cannot mean carnal feasting, since the same book prefers the house of mourning (7:2). He reads it as a pointer to the table of Christ, the priest after the order of Melchizedek, who serves his own body and blood. Here the Preacher’s commended mirth (v. 15) becomes a sign of the sacrament.",
+          "cite": "City of God 17.20"
+        },
+        {
+          "group": "early-christian",
+          "source": "Metaphrase attributed to Gregory Thaumaturgus",
+          "date": "3rd century AD",
+          "text": "The Greek paraphrase recasts v. 15 as a past mistake. “Once, indeed, I thought” that the chief good lay in eating and drinking, it has Solomon say, and he spent day and night on pleasures, only to learn that the true good cannot be found that way. Where the Hebrew commends mirth, the paraphrase repents of it.",
+          "cite": "Metaphrase of Ecclesiastes 8 (ANF 6)"
+        }
+      ]
+    },
+    "9": {
+      "overview": "The Preacher lays out what he has found: the righteous and the wise are in God’s hand, but one event comes to all, good and bad, clean and unclean, the one who sacrifices and the one who does not. While there is life there is hope, for a living dog is better than a dead lion; the dead know nothing and have no more portion under the sun. So eat your bread with joy, wear white, live joyfully with the wife you love, and work with all your might, because there is no work or wisdom in the grave. The race is not to the swift; time and chance happen to all. A poor wise man once saved a besieged city, and no one remembered him.\n\nNotice where the call to joy (vv. 7–10) stands. It comes straight after the bleakest lines in the book about the dead (vv. 5–6), and v. 10 gives death as its reason.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. “The grave” in v. 10 is *sheol*, the shadowy place of all the dead in Hebrew thought."
+        },
+        {
+          "label": "First audience",
+          "text": "Readers who expected the righteous to prosper. Verses 1–3 deny that anyone can read God’s favor from what happens to him."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "One event to wise and fool, man and beast (2:14–16; 3:19–20); eat, drink and be merry (8:15); wisdom stronger than mighty men in a city (7:19)."
+        }
+      ],
+      "hermeneutics": "In the Old Babylonian version of the *Epic of Gilgamesh*, on a tablet of the early 2nd millennium BC published by Bruno Meissner in 1902, Gilgamesh is running from death after his friend’s burial. A woman who keeps a tavern (named Siduri in the later version) tells him he will not find the life he seeks, since the gods kept life for themselves when they made mankind. So fill your belly, make merry day and night, “Let thy clothes be clean, Wash thy head,” care for the child who holds your hand, and let your wife rejoice in your embrace (Jastrow and Clay, 1920). Verses 7–9 follow nearly the same list: bread and wine, white garments, oil on the head, the wife you love. Scholars have compared the two since Meissner. The Preacher adds a line the alewife lacks, “God now accepteth thy works” (v. 7), so the pleasures come as God’s gift and not as a consolation for the gods’ refusal.\n\nThe Stele of the Vultures (Lagash, about 2450 BC, now in the Louvre) shows the god Ningirsu holding a great net packed with the bodies of naked men, the enemies of his city. In Mesopotamian art and myth the net was a god’s weapon, cast over his foes. Verse 12 keeps the picture and changes who is caught. The sons of men are “snared in an evil time” like fish and birds, and the swift, the strong and the wise of v. 11 are caught with everyone else. The Preacher names no one as the hunter.",
+      "breakdown": [
+        {
+          "range": "9:1-3",
+          "label": "One event to all: righteous and wicked alike"
+        },
+        {
+          "range": "9:4-6",
+          "label": "A living dog is better than a dead lion"
+        },
+        {
+          "range": "9:7-10",
+          "label": "Eat, drink, live joyfully; work with your might"
+        },
+        {
+          "range": "9:11-12",
+          "label": "Time and chance; men snared like fish and birds"
+        },
+        {
+          "range": "9:13-16",
+          "label": "The poor wise man who saved a little city"
+        },
+        {
+          "range": "9:17-18",
+          "label": "Quiet words of the wise; one sinner destroys much good"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from death’s equal lot to a story about wisdom.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "9:1-6",
+            "text": "One event: the dead know nothing"
+          },
+          {
+            "label": "2",
+            "ref": "9:7-10",
+            "text": "Therefore live and work now"
+          },
+          {
+            "label": "3",
+            "ref": "9:11-12",
+            "text": "Time and chance"
+          },
+          {
+            "label": "4",
+            "ref": "9:13-18",
+            "text": "An example: wisdom saves, then is forgotten"
+          }
+        ],
+        "notes": [
+          "**Under the sun:** the phrase occurs 6 times (vv. 3, 6, 9 twice, 11, 13), tying the chapter to life as it can be seen.",
+          "**One event:** *miqreh* (event, lot) appears in vv. 2 and 3, the same word used for the fate of wise and fool in 2:14–15.",
+          "**Wisdom:** *chokmah* occurs 6 times, all from v. 10 on. It is praised twice (vv. 16, 18) in the same verses that report it ignored."
+        ]
+      },
+      "unit": {
+        "current": "no-one-knows",
+        "notes": [
+          "Chapter 9 opens the section 9:1–11:6, “Live while you can.” Where 6:10–8:17 kept saying that man cannot find out, this section keeps saying that he does not know. *Yada* (know) occurs 11 times in 9:1–11:6, nine of them in denials, from “no man knoweth” (9:1) to “thou knowest not” (11:6).",
+          "**Back:** the call to eat and drink repeats 8:15. **Forward:** 11:9 picks up “walk in the ways of thine heart” with the reminder that God will bring all into judgment."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "Verse 3 ends with the living going “to the dead,” and the footnote points to Alma 40:11–12. An angel taught Alma that the spirits of all men, good or evil, are taken home to God who gave them life at death, and the righteous enter a state of rest called paradise. The footnote reads the Preacher’s silent dead beside a teaching about the spirit world.",
+          "cite": "Ecclesiastes 9:3, footnote; Alma 40:11–12"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "Verse 10 says there is no knowledge or wisdom in the grave. Its footnotes cite 2 Nephi 9:13, where the righteous rise with a perfect knowledge, D&C 130:18, where intelligence gained in this life rises with us in the resurrection, and Alma 34:33, which warns of the night of darkness when no labor can be performed. The last agrees with the Preacher’s urgency; the first two answer his claim about knowledge.",
+          "cite": "Ecclesiastes 9:10, footnotes; 2 Nephi 9:13; D&C 130:18; Alma 34:33"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "“Let thy garments be always white” (v. 8) is linked to Alma 5:21, where no one can be saved unless his garments are washed white through the blood of the Redeemer. The festive white clothes of the Preacher’s banquet become clothing made clean.",
+          "cite": "Ecclesiastes 9:8, footnote; Alma 5:21"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The Talmud ties v. 4 to David’s death. Told he would die on a Sabbath, David studied all that day so the angel of death could not take him, until a noise in his garden made him stop. His body lay in the sun, and Solomon asked the sages what to do. They told him to feed the hungry dogs at once but not to move his father’s body directly, and Solomon said: a living dog is better than a dead lion.",
+          "cite": "b. Shabbat 30a–b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rabbi Eliezer taught, “Repent one day before your death,” and when his students asked how anyone knows that day, he said: then repent today. The Talmud cites v. 8, garments always white. Yohanan ben Zakkai adds a parable of a king who invited servants to a feast without naming the hour; the wise dressed and waited at the door, the foolish went about their work and came in soiled. The story is close to Jesus’ parable of the ten virgins (Matthew 25:1–13).",
+          "cite": "b. Shabbat 153a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Qohelet",
+          "date": "early medieval (date debated)",
+          "text": "The Targum puts vv. 7–10 in the mouth of God speaking to the righteous in the world to come. Eat your bread with joy, he says, in return for the bread you gave the hungry poor, and drink the wine stored for you in Eden for the wine you mixed for the thirsty. Verse 10 becomes a call to give charity with all your strength, since after death only good deeds and charity help.",
+          "cite": "Targum Qohelet 9:7–10"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rami bar Abba reads vv. 14–15 as a parable of the soul. The little city is the body and its few men are the limbs; the great king is the evil inclination and its bulwarks are sins. The poor wise man is the good inclination, which saves the person, and yet no one remembers it when the evil inclination returns. The Targum reads the passage the same way, and Jerome heard it from his Hebrew teacher.",
+          "cite": "b. Nedarim 32b; Targum Qohelet 9:14–15"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "Jerome treats vv. 7–9 as a speech the Preacher puts in the mouth of worldly men, a rhetorical device: since there is nothing after death, feast, drink, wear white and enjoy whatever woman pleases you. He names Epicurus and the Cyrenaic philosophers as holding this view and rejects it. On vv. 14–15 he reports his Hebrew teacher’s reading of the city as a man, then offers his own: the city is the Church and the poor wise man is Christ.",
+          "cite": "Jerome, Commentary on Ecclesiastes 9:7–15"
+        },
+        {
+          "group": "early-christian",
+          "source": "Metaphrase attributed to Gregory Thaumaturgus",
+          "date": "3rd century AD",
+          "text": "The Greek paraphrase reaches the same conclusion as Jerome by a different route. It renders vv. 2–10 as opinions that “stole secretly” into Solomon’s mind and then labels them the reflections of fools. After the advice to eat, wear fresh clothes and enjoy life, it adds: these are the things men of vanity say. Both writers treat the passage as a voice the book quotes in order to answer it.",
+          "cite": "Metaphrase of Ecclesiastes 9 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great",
+          "date": "c. AD 593–594",
+          "text": "Gregory quotes v. 10 alongside Paul’s “now is the day of salvation” (2 Corinthians 6:2) to argue that as a person leaves this life, so he is presented at the judgment. He reads the verse as a warning to work while there is time, and goes on to discuss which small sins might still be cleansed after death.",
+          "cite": "Dialogues 4.39"
+        }
+      ]
+    },
+    "10": {
+      "overview": "Dead flies make the perfumer’s ointment stink, and a little folly does the same to a man known for wisdom. The fool shows himself on every road. Do not quit your post when a ruler is angry. The Preacher has seen folly raised high, servants on horses and princes on foot. Work has hazards: pits, walls, stones and wood all injure the careless. The fool talks endlessly and wears himself out. Woe to a land whose king is a child; blessed is the land whose princes eat at the proper time. Do not curse the king even in thought, for a bird will carry the word.\n\nThe sayings read like Proverbs, but most of them show how easily wisdom is undone: a little folly outweighs it (v. 1), the wrong people rise (vv. 6–7), and accidents strike the careful worker (vv. 8–9).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew sayings. The “babbler” of v. 11 is literally “the master of the tongue,” the usual term for a snake charmer."
+        },
+        {
+          "label": "First audience",
+          "text": "Readers living under rulers and their officials; vv. 4–7, 16–17 and 20 give advice for life at their mercy."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The digger falls into his own pit (Proverbs 26:27; Psalm 7:15); servants ruling princes (Proverbs 19:10); children as princes (Isaiah 3:4)."
+        }
+      ],
+      "hermeneutics": "Snake charming was a trade. The Brooklyn Papyrus, an Egyptian manual of the 6th century BC, lists snakes by their appearance and the effects of their bites and prescribes a treatment for each. It is thought to be a handbook of the priests of the scorpion goddess Serqet, who were called to treat snakebite. Israel knew such experts too: the psalmist’s deaf adder will not hear the charmers (Psalm 58:4–5), and Jeremiah threatens serpents “which will not be charmed” (8:17). Verse 11 draws the practical lesson. If the snake strikes before the spell is said, the charmer’s skill is worth nothing. The work hazards of vv. 8–11 make the same point, and the wisdom of v. 10 helps only if it is applied in time.\n\nChild kings were not hypothetical in the Preacher’s world. When Ptolemy V came to the throne of Egypt in 204 BC as a small boy, power passed to courtiers. Polybius says his guardian Agathocles spent most of the day and night drinking, along with the debauchery that goes with it, until an Alexandrian crowd stabbed him to death in the stadium (*Histories* 15.25–33). Ecclesiastes was probably written before this, so the episode is not its source, but it shows the kind of court v. 16 describes: a boy on the throne and princes who “eat in the morning,” feasting when they should be governing. Verse 17 sets out the alternative, princes who eat in due season, “for strength, and not for drunkenness.”",
+      "breakdown": [
+        {
+          "range": "10:1-3",
+          "label": "Dead flies: a little folly spoils a wise name"
+        },
+        {
+          "range": "10:4-7",
+          "label": "The ruler’s anger; folly set high, servants on horses"
+        },
+        {
+          "range": "10:8-11",
+          "label": "Work’s hazards: pit, wall, stones, wood, serpent"
+        },
+        {
+          "range": "10:12-15",
+          "label": "The fool’s many words and wearying labor"
+        },
+        {
+          "range": "10:16-17",
+          "label": "Woe to the land whose king is a child"
+        },
+        {
+          "range": "10:18-20",
+          "label": "Idle hands, money, and the bird that tells"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a collection of sayings in sequence, with rulers at either end.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "10:1-3",
+            "text": "Folly outweighs wisdom"
+          },
+          {
+            "label": "2",
+            "ref": "10:4-7",
+            "text": "Under a ruler"
+          },
+          {
+            "label": "3",
+            "ref": "10:8-15",
+            "text": "Hazards of work and words"
+          },
+          {
+            "label": "4",
+            "ref": "10:16-20",
+            "text": "Under a king"
+          }
+        ],
+        "notes": [
+          "**Fool and folly:** four Hebrew words for the fool and his folly occur 9 times (vv. 1, 2, 3 twice, 6, 12, 13, 14, 15). Wisdom and the wise appear only 4 times (vv. 1, 2, 10, 12).",
+          "**Rulers at the edges:** the ruler’s anger opens the advice (v. 4) and the king appears three times at the close (vv. 16, 17, 20). The proverbs about work and speech sit between them.",
+          "**Serpent:** *nachash* bites twice, the man who breaks a wall (v. 8) and the charmer who is too late (v. 11)."
+        ]
+      },
+      "unit": {
+        "current": "no-one-knows",
+        "notes": [
+          "Chapter 10 stands in the middle of 9:1–11:6, “Live while you can.” Its sayings carry the section’s refrain of not knowing: “a man cannot tell what shall be” (v. 14), and the fool “knoweth not how to go to the city” (v. 15).",
+          "**Back:** 9:18 ends with one sinner destroying much good, and 10:1 makes the same point with dead flies; the Church’s footnotes link the two verses. **Forward:** 11:1–6 turns from fools to the farmer and merchant who must act without knowing."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnotes join 10:1 and 9:18, a little folly and one sinner destroying much good, to Joshua 7, where Achan’s theft of the devoted things brings defeat on all Israel. They link the digger who falls into his own pit (v. 8) to Alma 30:60, the end of Korihor, which shows that the devil will not support his children at the last day.",
+          "cite": "Ecclesiastes 9:18; 10:1, 8, footnotes; Joshua 7:1, 11; Alma 30:60"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "At v. 12, the lips of a fool, the footnote cites 2 Nephi 9:28–29: when the learned think they are wise their wisdom is foolishness, though “to be learned is good” if they hearken to God. Princes who eat “not for drunkenness” (v. 17) are linked to the Topical Guide entry on the Word of Wisdom, and the child king of v. 16 to Isaiah 3:4.",
+          "cite": "Ecclesiastes 10:12, 16, 17, footnotes; 2 Nephi 9:28–29; Isaiah 3:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rav taught that the evil inclination is like a fly sitting between the two entrances of the heart, and proved it from v. 1, “dead flies.” A baraita on the next verse says each person has two kidneys, one advising good and one evil, and the good one is on the right, since “a wise man’s heart is at his right hand.” The Targum also makes the fly of v. 1 the evil inclination at the gates of the heart.",
+          "cite": "b. Berakhot 61a; Targum Qohelet 10:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "A court should sit until midday, the Talmud says, and it finds the rule in vv. 16–17: ministers of a proper land eat only after the work of Torah and judgment. A baraita then assigns the hours of the morning meal: the first hour for the Ludim, a ravenous people, the second for robbers, the third for idle heirs, the fourth for workers, and later hours for scholars and everyone else.",
+          "cite": "b. Shabbat 10a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Qohelet",
+          "date": "early medieval (date debated)",
+          "text": "The Targum gives vv. 16–17 names. The land is cursed when the wicked Jeroboam rules and abolishes the morning sacrifice, and its nobles eat before the offering is made. It is blessed when Hezekiah son of Ahaz reigns, a king strong in Torah, whose nobles eat at the fourth hour after the daily sacrifice.",
+          "cite": "Targum Qohelet 10:16–17"
+        },
+        {
+          "group": "jewish",
+          "source": "The rabbis on the broken hedge",
+          "date": "c. AD 200–500",
+          "text": "The rabbis read the “hedge” of v. 8 as the fence the sages built around the law. Rava taught that breaking a rabbinic decree is graver than many biblical prohibitions, citing the serpent’s bite. A baraita tells of Ben Dama, bitten by a snake, whose uncle Rabbi Ishmael would not let a follower of Jesus heal him; Ben Dama died before he could argue his case, and Ishmael praised him for not breaking the sages’ fence.",
+          "cite": "b. Eruvin 21b; b. Avodah Zarah 27b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Qohelet",
+          "date": "early medieval (date debated)",
+          "text": "The Targum explains the bird of v. 20. Each day the angel Raziel proclaims from heaven on Mount Horeb, and Elijah the priest flies through the air like an eagle, announcing to the earth what was done in secret. So do not curse the king even in the hidden places of your heart.",
+          "cite": "Targum Qohelet 10:20"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. 6th–8th century AD",
+          "text": "On v. 20 the midrash has God speak to the person who curses. I gave you eyes, ears, hands and feet as I gave the animals, it says, but I gave you speech and left the beasts silent, and with that gift you blaspheme me. The midrash reads the king of the verse as God, as the Targum does in ch. 8.",
+          "cite": "Kohelet Rabbah 10:20"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 420",
+          "text": "Augustine calls vv. 16–17 the most worthy passage in the book because it speaks of two cities and their kings. The youthful king is the devil, rash and proud, and his princes eat in the morning because they grab happiness now. The son of nobles is Christ, born of the holy patriarchs, and his princes wait for the season of a blessedness that does not deceive. Jerome reads the verses the same way.",
+          "cite": "City of God 17.20; Jerome, Commentary on Ecclesiastes 10:16–17"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "Jerome reads v. 11 two ways. The slanderer is a serpent that bites in secret, turning the tongue made for blessing into poison. Or the serpent is the devil, and the person he bites in secret who will not confess the wound cannot be helped, as a doctor cannot heal what a patient hides. The charmer’s skill fails in both readings because it comes too late.",
+          "cite": "Jerome, Commentary on Ecclesiastes 10:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "On v. 20 Jerome first takes the bird as exaggeration, the way people say walls have ears. Then he applies it inwardly: nothing impious should be thought even in the heart, because our words and thoughts are carried to heaven like birds. The Greek paraphrase attributed to Gregory Thaumaturgus also has swift, winged messengers carry everything to the one true King.",
+          "cite": "Jerome, Commentary on Ecclesiastes 10:20; Metaphrase of Ecclesiastes 10 (ANF 6)"
+        }
+      ]
+    },
+    "11": {
+      "overview": "Cast your bread on the waters, for you will find it after many days. Give a portion to seven and to eight, since you do not know what trouble is coming. Clouds full of rain will empty, and a tree lies where it falls, but whoever waits for perfect wind and weather will never sow or reap. No one knows how the wind blows or how bones grow in the womb, so sow in the morning and in the evening. Light is sweet; enjoy every year, but remember that the dark days will be many. The young man is told to rejoice and follow his heart, but to know that God will bring him into judgment.\n\nNot knowing is the reason to act. You give because you do not know what evil will come, and you sow because you do not know which seed will prosper. Uncertainty becomes advice to keep working.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. “Seven, and also to eight” (v. 2) is a numerical saying of a kind found in Proverbs 30:18 and Amos 1:3."
+        },
+        {
+          "label": "First audience",
+          "text": "Farmers, traders and the young: vv. 1–6 speak to those who must sow and invest without knowing the outcome, and vv. 9–10 address the “young man” directly."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Numbers 15:39 warns against seeking after “your own heart and your own eyes,” the language v. 9 uses. The call to remember continues at 12:1."
+        }
+      ],
+      "hermeneutics": "An Egyptian wisdom book in Demotic, the *Instruction of Ankhsheshonq*, known from a papyrus of the Ptolemaic period (British Museum 10508), has a near twin of v. 1. It tells the reader to do a good deed and throw it into the water, for when the water dries up he will find it again. The Egyptian saying is plainly about kindness repaid, which supports the old reading of v. 1 as generosity over the other common modern reading, a merchant sending goods overseas. The Preacher leaves the time open, “after many days,” and v. 2 gives the motive: you do not know what evil is coming, so spread your giving widely.\n\nThe Great Hymn to the Aten, from the reign of Akhenaten in the 14th century BC, praises the sun god as “Creator of the germ in woman,” who gives life to the son in his mother’s body and nurses him even in the womb (Breasted, 1912). For the hymn this hidden work is something to celebrate as the god’s care. Verse 5 points to the same hidden process, how the bones grow in a pregnant woman, and turns it into a limit. No one knows how a child forms, so no one knows “the works of God who maketh all.” Psalm 139:13–16 praises God’s work in the womb as the hymn does; the Preacher uses it to show how little anyone can predict before acting.",
+      "breakdown": [
+        {
+          "range": "11:1-2",
+          "label": "Cast your bread; give a portion to seven and eight"
+        },
+        {
+          "range": "11:3-4",
+          "label": "Clouds and fallen trees; the watcher never sows"
+        },
+        {
+          "range": "11:5-6",
+          "label": "God’s unknown work; sow morning and evening"
+        },
+        {
+          "range": "11:7-8",
+          "label": "Light is sweet; remember the days of darkness"
+        },
+        {
+          "range": "11:9-10",
+          "label": "Rejoice, young man, but know the judgment"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; two short units in sequence, the first on acting without knowing, the second on joy and youth.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "11:1-6",
+            "text": "Act, for you do not know"
+          },
+          {
+            "label": "2",
+            "ref": "11:7-10",
+            "text": "Rejoice, and remember"
+          }
+        ],
+        "notes": [
+          "**Thou knowest not:** *yada* with a negative occurs four times in vv. 1–6 (vv. 2, 5 twice, 6). Each one comes with a command to act: give, sow, do not hold back your hand.",
+          "**Remember:** *zakar* (remember) appears in v. 8 (the days of darkness) and again at 12:1 (thy Creator). The word ties this chapter to the poem on old age.",
+          "**Youth:** the “young man” and “the days of thy youth” in v. 9 return in 12:1, so vv. 7–10 begin the poem that runs to 12:8."
+        ]
+      },
+      "unit": {
+        "current": [
+          "no-one-knows",
+          "youth-age"
+        ],
+        "notes": [
+          "The chapter straddles two subsections. Verses 1–6 close 9:1–11:6, “Live while you can,” with the section’s last “thou knowest not.” Verse 7 begins the closing poem, “Youth, age and the end” (11:7–12:8), which moves from the sweetness of light to the darkening of old age.",
+          "**Back:** the joy of v. 9 repeats the counsel of 9:7–9. **Forward:** the judgment of v. 9 returns in the book’s last verse, 12:14."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "At v. 2, where no one knows what evil is coming, the footnote cites D&C 39:21: no one knows the day or the hour of the Lord’s coming, “but it surely shall come.” At v. 5, where no one knows the way of the spirit, it points to John 3:8, where Jesus says the wind blows where it will and so is everyone born of the Spirit. The Hebrew *ruach* in v. 5 can mean either wind or spirit.",
+          "cite": "Ecclesiastes 11:2, 5, footnotes; D&C 39:21; John 3:8"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The young man’s walk “in the ways of thine heart” (v. 9) is cross-referenced to Job 31:7, where Job swears his heart has not walked after his eyes. The closing warning, that God will bring all these things into judgment, is linked to the Topical Guide entry on the Last Judgment. The footnotes read the verse as a warning, with its permission held under judgment.",
+          "cite": "Ecclesiastes 11:9, footnotes; Job 31:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Qohelet",
+          "date": "early medieval (date debated)",
+          "text": "The Targum makes v. 1 a command to charity at sea. Give your bread to the poor who travel in ships on the face of the water, it says, and after many days you will find your reward in the world to come. Rashi cites this reading as an alternative to his own.",
+          "cite": "Targum Qohelet 11:1; Rashi on Ecclesiastes 11:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads v. 1 as kindness to someone you expect never to see again. His example is Jethro, who invited the stranger Moses to eat bread (Exodus 2:20), thinking him an Egyptian passing through. In the end Moses became his son-in-law and brought him under the wings of the Divine Presence, and his descendants sat in the Chamber of Hewn Stone.",
+          "cite": "Rashi on Ecclesiastes 11:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. 6th–8th century AD",
+          "text": "Rabbi Akiva tells of seeing a ship sink with a scholar aboard, only to find the man later in Cappadocia asking him questions. The scholar explained that as he boarded, he gave a loaf to a poor man who blessed him, and the waves passed him from one to another until they set him on dry land. Akiva applied v. 1 to him, and the midrash adds other sea stories, among them a ship freed from a dead calm after its passengers agreed to share their food, reported to Rabbi Eliezer and Rabbi Joshua in Rome. Like the Targum, it hears “waters” as the sea and “bread” as charity.",
+          "cite": "Kohelet Rabbah 11:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rabbi Joshua read v. 6, “in the evening withhold not thine hand,” as a rule for family: a man who had children in his youth should have more in old age. Rabbi Akiva applied it to teaching. He had twelve thousand pairs of students who died in one season, and then he went south, taught five new disciples, among them Rabbi Meir, and through them the Torah survived.",
+          "cite": "b. Yevamot 62b"
+        },
+        {
+          "group": "jewish",
+          "source": "Ecclesiastes Rabbah",
+          "date": "c. 6th–8th century AD",
+          "text": "Rabbi Shmuel bar Isaac says the sages wanted to withdraw the book because of v. 9. Moses said, “seek not after your own heart” (Numbers 15:39), while Solomon tells the young man to walk in the ways of his heart; was there no judgment and no Judge? When they read the end of the verse, that God will bring all into judgment, they said Solomon had spoken well.",
+          "cite": "Kohelet Rabbah 11:9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "Jerome reads v. 1 first as almsgiving: whoever gives to the needy sows bread itself and will find a larger harvest at the judgment. Then he applies it to teaching, sowing the bread of doctrine on the waters of listeners’ hearts, and links Isaiah 32:20, “Blessed are ye that sow beside all waters.” The Greek paraphrase attributed to Gregory Thaumaturgus also makes the verse a command to give to the needy.",
+          "cite": "Jerome, Commentary on Ecclesiastes 11:1; Metaphrase of Ecclesiastes 11 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "On v. 2 Jerome reads seven as the Old Testament, the Sabbath, and eight as the New, the day of resurrection, and cites Ezekiel’s temple, approached by seven steps and then eight (Ezekiel 40:22, 31). Believe both equally, he says. He also reports a Jewish reading: keep both the Sabbath, the seventh day, and circumcision on the eighth.",
+          "cite": "Jerome, Commentary on Ecclesiastes 11:2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great",
+          "date": "c. AD 593–594",
+          "text": "Gregory uses vv. 9–10 to show that the Preacher speaks in more than one voice. “Rejoice, O young man” voices the carnal mind, and the following verse corrects it by calling youth and pleasure vanity. The Talmud’s sages and Gregory read the verse the same way, though Gregory credits the correction to v. 10 and the sages to the end of v. 9.",
+          "cite": "Dialogues 4.4"
+        }
+      ]
+    },
+    "12": {
+      "overview": "Remember your Creator in the days of your youth, the Preacher says, before the evil days come. A poem follows in which old age and death come upon a great house: the lights darken, the keepers tremble, the grinders stop, the doors close, the almond tree blossoms and desire fails, until man goes to his long home and the mourners walk the streets. The silver cord snaps, the dust returns to the earth, and the spirit returns to God who gave it. “Vanity of vanities” (v. 8) closes his words as it opened them. Another voice speaks about the Preacher: he taught, weighed and set proverbs in order. It warns that making books has no end, and gives the conclusion: fear God and keep his commandments, for God will bring every work into judgment.\n\nWatch the shift at v. 9. The Preacher no longer speaks; someone speaks about him, commends his words, and adds the book’s final frame.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Jewish and Christian tradition read it as Solomon’s late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry (vv. 1–7) and prose (vv. 9–14). The epilogue speaks of “the preacher” in the third person, as an editor or student would."
+        },
+        {
+          "label": "First audience",
+          "text": "A student addressed as “my son” (v. 12), the way the father addresses his son in Proverbs 1–7."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Dust returning to the earth and breath to God (Genesis 2:7; 3:19; Job 34:14–15; Psalm 104:29); “vanity of vanities” (1:2)."
+        }
+      ],
+      "hermeneutics": "Diodorus of Sicily, writing in the 1st century BC, reports that the Egyptians called the houses of the living mere lodgings, since people stay in them only a short time, and the tombs of the dead eternal homes. So they spent little on furnishing houses and spared nothing on tombs (*Library of History* 1.51). Verse 5 uses the same idea: man goes to his “long home,” in Hebrew his house of eternity. Beside the Egyptian practice the line is stark. The Preacher describes no furnished tomb and no provision for the dead, only mourners in the street, and in v. 7 the dust returning to the earth and the spirit to God who gave it.\n\nAn Egyptian text of about 1200 BC, copied on the back of Papyrus Chester Beatty IV and known as “The Immortality of Writers,” praises the scribes of old. They built no pyramids of bronze, it says, but made their books and teachings their heirs, and their names live on after their tombs have crumbled. The epilogue speaks about writing from the other side. It commends the Preacher, who “set in order many proverbs” and wrote “words of truth” (vv. 9–10), and then warns that of making many books there is no end and much study wearies the flesh (v. 12). Here writing does not make the writer immortal. The book points past books to the fear of God and his judgment (vv. 13–14).",
+      "breakdown": [
+        {
+          "range": "12:1",
+          "label": "Remember thy Creator before the evil days"
+        },
+        {
+          "range": "12:2",
+          "label": "Before sun, moon and stars are darkened"
+        },
+        {
+          "range": "12:3-5",
+          "label": "The house fails: keepers, grinders, windows, almond tree"
+        },
+        {
+          "range": "12:6-7",
+          "label": "The silver cord snaps; dust to earth, spirit to God"
+        },
+        {
+          "range": "12:8",
+          "label": "Vanity of vanities, saith the preacher"
+        },
+        {
+          "range": "12:9-11",
+          "label": "The Preacher taught and set proverbs in order"
+        },
+        {
+          "range": "12:12-14",
+          "label": "Fear God and keep his commandments: the end"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a poem of three “before” clauses, a motto, and a two-part epilogue.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "12:1",
+            "text": "Remember, before the evil days"
+          },
+          {
+            "label": "2",
+            "ref": "12:2-5",
+            "text": "Before the lights darken"
+          },
+          {
+            "label": "3",
+            "ref": "12:6-7",
+            "text": "Before the cord is loosed"
+          },
+          {
+            "label": "4",
+            "ref": "12:8",
+            "text": "Vanity of vanities"
+          },
+          {
+            "label": "5",
+            "ref": "12:9-11",
+            "text": "Epilogue: the Preacher’s work"
+          },
+          {
+            "label": "6",
+            "ref": "12:12-14",
+            "text": "Epilogue: the conclusion"
+          }
+        ],
+        "notes": [
+          "**Before:** the Hebrew *ad asher lo* (“before,” KJV “while … not” and “or ever”) appears in vv. 1, 2 and 6. The poem of vv. 1–7 hangs on these three clauses and reaches its main point only in v. 7.",
+          "**Creator and giver:** the poem opens with “thy Creator” (v. 1) and closes with “God who gave it” (v. 7). Life is framed as something received and returned.",
+          "**And further:** *yoter* (“moreover,” “further”) opens v. 9 and v. 12, dividing the epilogue into a word about the Preacher and a word to the reader."
+        ]
+      },
+      "unit": {
+        "current": [
+          "youth-age",
+          "epilogue"
+        ],
+        "notes": [
+          "Verses 1–8 finish the poem on youth and age that began at 11:7. Verse 8 repeats the opening motto of 1:2, so “vanity of vanities” frames everything the Preacher says. *Hevel* (vanity) appears five times in 1:2 and three times in 12:8. Verses 9–14 stand outside that frame as an epilogue.",
+          "**Back:** v. 7 reverses Genesis 2:7, where God forms man from dust and breathes life into him, and echoes the curse of Genesis 3:19. **Forward:** the epilogue’s last word, judgment on every secret thing, is the frame the book asks its readers to keep."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Church footnotes and teaching",
+          "date": "1979",
+          "text": "The footnotes on v. 7 point to Topical Guide entries on the antemortal existence of man and on man as a spirit child of Heavenly Father. The Church teaches that each spirit lived with God before birth (Abraham 3:22–23) and returns to him at death. The footnote on man’s “long home” (v. 5) cites Alma 40:11, where the spirits of all men are “taken home to that God who gave them life,” wording close to v. 7.",
+          "cite": "Ecclesiastes 12:5, 7, footnotes; Alma 40:11; Abraham 3:22–23"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "“Remember now thy Creator in the days of thy youth” is linked to Alma 37:35, where Alma tells his son Helaman to learn wisdom in his youth and keep the commandments of God. The footnotes on v. 13 point to the Topical Guide on reverence, obedience and duty, and those on v. 14 to Jesus Christ as Judge.",
+          "cite": "Ecclesiastes 12:1, 13–14, footnotes; Alma 37:35"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The sages read vv. 2–5 as a map of the aging body. The sun and light are the forehead and nose, the moon the soul, the stars the cheeks; the keepers of the house are the ribs, the strong men the thighs, the grinders the teeth, the windows the eyes. The doors shut in the street are the body’s openings, the bird’s voice that wakes the old man is his light sleep, and the almond tree is the jutting hip bone.",
+          "cite": "b. Shabbat 151b–152a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "On “man goeth to his long home” (v. 5), Rabbi Isaac taught that each righteous person receives a dwelling in the world to come according to his honor. A king’s servants all enter a city by one gate, but each is lodged according to rank. All die alike; not all are rewarded alike.",
+          "cite": "b. Shabbat 152a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Qohelet",
+          "date": "early medieval (date debated)",
+          "text": "The Targum also reads vv. 2–6 as the failing body, and in v. 7 the spirit returns to stand in judgment before the LORD. It reads the “one shepherd” of v. 11 as Moses, who fed Israel with manna in the desert. On v. 13 it adds that every secret deed will be made known, so a person should not sin in secret, and if he does, should repent.",
+          "cite": "Targum Qohelet 12:2–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Kohelet Rabbah",
+          "date": "c. AD 600–800 (date debated)",
+          "text": "The midrash links v. 1 to Akavya ben Mahalalel’s teaching in the Mishnah: reflect on where you came from, where you are going, and before whom you will give account. Rabbi Joshua ben Levi of Sikhnin found all three in the one Hebrew word for “thy Creator.” Read as *borekha* it means your pit, your origin in a drop of fluid; as *be’erkha*, your well, the grave with its worms; as *bor’akha*, your Creator, the King of kings. Remember all three, the midrash says, while you still have your strength.",
+          "cite": "Kohelet Rabbah 12:1; m. Avot 3:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rava read v. 12 as a warning to heed the words of the scribes even more than the words of the Torah, and backed it with 10:8, the serpent that bites whoever breaks a hedge. On v. 9 he said Solomon taught the people with the Torah’s accent marks and explained each matter by comparison.",
+          "cite": "b. Eruvin 21b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "When Rabbi Yohanan reached v. 14, judgment on every secret thing, he wept. What hope has a servant whose master counts his unwitting faults like deliberate ones? Rav and Shmuel give examples of hidden wrongs: killing a louse or spitting where it disgusts another. The school of Rabbi Yannai applied the verse’s judgment of good deeds to giving charity in public, which shames the poor.",
+          "cite": "b. Hagigah 5a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 388",
+          "text": "Jerome reports that the Jews read vv. 1–7 as Israel’s history: enjoy your youth before the captivity, before Nebuchadnezzar comes, or Titus son of Vespasian; the darkened lights are its leaders and prophets, the shut doors the temple’s. Then he gives his own reading of the passage as old age and death, verse by verse. His commentary thus preserves both a national and a personal reading.",
+          "cite": "Jerome, Commentary on Ecclesiastes 12:1–7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Metaphrase attributed to Gregory Thaumaturgus",
+          "date": "3rd century AD",
+          "text": "The Greek paraphrase reads the darkening of v. 2 as the great and terrible day of God at the end of the world, when sun, moon and stars fail and the angels who guard the world are shaken. The good man departs rejoicing to his everlasting home, while the wicked fill their places with wailing. Where the Talmud saw one body aging, the paraphrase sees the cosmos ending.",
+          "cite": "Metaphrase of Ecclesiastes 12 (ANF 6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 425",
+          "text": "Augustine’s Latin Bible ended v. 13 “for this is every man,” and in *The City of God* he draws the lesson that whoever truly exists is a keeper of God’s commandments, and whoever is not is nothing. He reads v. 14 as proof of the last judgment, at which God will see even the person others despise.",
+          "cite": "City of God 20.3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great",
+          "date": "c. AD 593–594",
+          "text": "Gregory takes “Let us hear the conclusion” (v. 13) as the key to the whole book. Since the Preacher calls everyone to hear the end together, he must have spoken through the book in many persons, voicing the doubts of others before giving the true verdict at the close.",
+          "cite": "Dialogues 4.4"
+        }
+      ]
+    }
+  }
+}

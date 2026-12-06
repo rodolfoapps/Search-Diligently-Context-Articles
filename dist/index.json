@@ -225,10 +225,12 @@
           "slug": "psalms",
           "unit": "chapter",
           "chapters": 150,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/psalms.json",
+          "chaptersWithContent": 150,
+          "complete": true,
+          "status": {
+            "draft": 150
+          }
         },
         {
           "name": "Proverbs",
@@ -247,20 +249,24 @@
           "slug": "ecclesiastes",
           "unit": "chapter",
           "chapters": 12,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/ecclesiastes.json",
+          "chaptersWithContent": 12,
+          "complete": true,
+          "status": {
+            "draft": 12
+          }
         },
         {
           "name": "Song of Solomon",
           "slug": "song-of-solomon",
           "unit": "chapter",
           "chapters": 8,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/song-of-solomon.json",
+          "chaptersWithContent": 8,
+          "complete": true,
+          "status": {
+            "draft": 8
+          }
         },
         {
           "name": "Isaiah",

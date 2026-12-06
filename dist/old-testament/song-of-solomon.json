@@ -1,0 +1,1456 @@
+{
+  "book": "Song of Solomon",
+  "outline": {
+    "sections": [
+      {
+        "id": "first-half",
+        "title": "Longing and union",
+        "range": "1:1-5:1",
+        "subsections": [
+          {
+            "id": "longing",
+            "title": "The bride's longing",
+            "range": "1:1-2:7"
+          },
+          {
+            "id": "spring",
+            "title": "Spring and the night search",
+            "range": "2:8-3:5"
+          },
+          {
+            "id": "wedding",
+            "title": "The procession and the wedding",
+            "range": "3:6-5:1"
+          }
+        ]
+      },
+      {
+        "id": "second-half",
+        "title": "Loss, search and the seal",
+        "range": "5:2-8:14",
+        "subsections": [
+          {
+            "id": "second-search",
+            "title": "The second night search",
+            "range": "5:2-6:3"
+          },
+          {
+            "id": "praise",
+            "title": "Praise of the beloved",
+            "range": "6:4-8:4"
+          },
+          {
+            "id": "seal",
+            "title": "Love strong as death",
+            "range": "8:5-8:14"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "A woman longs for her lover's kisses and calls his love better than wine. She tells the daughters of Jerusalem that she is dark because the sun burned her while her brothers kept her working in the vineyards. She asks where he grazes his flock at noon and is told to follow the tracks of the sheep. He answers with praise: she is like a mare among Pharaoh's chariots. They trade images of nard, myrrh and henna, and end with their green bed under beams of cedar.\n\nThe book's first voice is the woman's, and she speaks most of the chapter. The Hebrew never names who is talking, but it marks gender. In v. 15 he calls her “fair” with a feminine form; in v. 16 she returns the word in the masculine. Hearing the chapter as a dialogue depends on catching those shifts.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. “Song of songs” is a Hebrew way of saying “the finest song.” The KJV's “camphire” (v. 14) is henna, as the Church's footnote notes, and “spikenard” (v. 12) is a fragrant ointment."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "No historical event. The poem's places are Jerusalem, the tents of Kedar in the Arabian desert, the vineyards of En-gedi by the Dead Sea, and the pastures where shepherds rest their flocks at noon."
+        }
+      ],
+      "hermeneutics": "Egypt has left the closest ancient parallels to this kind of poem. Four papyrus collections and an inscribed potsherd from about 1300–1150 BC hold love songs in which a man and a woman speak in turn, each in the first person, with the poet's voice breaking in now and then. Some open with the title “the beginning of the song of entertainment,” a phrase that also appears in tomb scenes of banquets and dancing. A listener who knew such songs needed no stage directions to follow Song 1. Voices alternate, and the hearer tracks them by what each says.\n\nThe woman compares her dark skin to “the tents of Kedar” (v. 5). Kedar was a tribe of the Arabian desert, counted among Ishmael's sons in Genesis 25:13. Jeremiah 49:29 pairs Kedar's “tents” with its “curtains,” just as v. 5 does, and Psalm 120:5 makes living in those tents a picture of exile. Desert tents were woven of goat hair, the material of the tabernacle's outer curtains (Exodus 26:7), and weathered dark. She gives her own reason for her color: field work under the sun (v. 6). Among the daughters of Jerusalem, that marked her as a laborer, and she claims beauty anyway.\n\nIn v. 9 the Hebrew is singular: “my mare” among Pharaoh's chariots. An Egyptian officer named Amenemhab recorded that during Thutmose III's siege of Kadesh in Syria (15th century BC), the defenders let a mare loose among the Egyptian chariot horses to throw them into confusion, and he ran it down on foot. Set beside that episode, the compliment is about effect more than elegance. Where she goes, the horses stop obeying their drivers.",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "Title: the song of songs, which is Solomon's"
+        },
+        {
+          "range": "1:2-4",
+          "label": "The woman: longing for his kisses, brought into the king's chambers"
+        },
+        {
+          "range": "1:5-6",
+          "label": "The woman to the daughters of Jerusalem: black but comely"
+        },
+        {
+          "range": "1:7-8",
+          "label": "The woman asks where he grazes; a reply: follow the flock"
+        },
+        {
+          "range": "1:9-11",
+          "label": "The man: a mare among Pharaoh's chariots; jewels promised"
+        },
+        {
+          "range": "1:12-14",
+          "label": "The woman: nard, myrrh, and henna from En-gedi"
+        },
+        {
+          "range": "1:15-17",
+          "label": "Each in turn: “thou art fair”; a bed under cedar beams"
+        },
+        {
+          "range": "2:1-7",
+          "label": "Rose and lily, the banqueting house, the first charge",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence through an exchange of voices.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1",
+            "text": "Title"
+          },
+          {
+            "label": "2",
+            "ref": "1:2-8",
+            "text": "Her longing and her search for him"
+          },
+          {
+            "label": "3",
+            "ref": "1:9-11",
+            "text": "His praise of her"
+          },
+          {
+            "label": "4",
+            "ref": "1:12-17",
+            "text": "Praise traded back and forth"
+          }
+        ],
+        "notes": [
+          "**Love and wine:** the word for love (*dodim*) and its relative “my beloved” come 5 times (vv. 2, 4, 13, 14, 16). “Wine” comes twice, both times as the thing love is better than (vv. 2, 4).",
+          "**Fair:** the adjective comes 4 times (vv. 8, 15 twice, 16), building to the paired praise that closes the chapter.",
+          "**King and shepherd:** the lover is “the king” in vv. 4 and 12 and a shepherd in vv. 7–8. Readers have long asked whether these are one man in two roles or two different men. The text does not say."
+        ]
+      },
+      "unit": {
+        "current": "longing",
+        "notes": [
+          "The first section runs 1:1–2:7 and ends with the woman charging the daughters of Jerusalem not to stir up love “till he please” (2:7). The same charge closes the next section (3:5) and returns near the end (8:4), so it marks the book's divisions. Chapter 1 opens the section with longing and ends with the couple together.",
+          "**Elsewhere:** 1 Kings 4:32 credits Solomon with a thousand and five songs; the Church's footnote on v. 1 points there. Psalm 45, a song for a royal wedding, shares the king, the perfumes and the virgins who attend the bride (Psalm 45:8, 14)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1832–33",
+          "text": "When Joseph Smith reached this book in his revision of the Bible, he made no changes to its text. His scribe wrote one line in the manuscript instead, which the Church prints at the head of this chapter: “the Songs of Solomon are not inspired writings.” The Church keeps the book in the Bible it publishes and prints the note with it. The note applies to every chapter of the book.",
+          "cite": "Old Testament Revision 2, p. 97; Song of Solomon 1, chapter footnote"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary",
+          "date": "LDS edition, 1979",
+          "text": "The Church's Bible Dictionary says it is doubtful that Solomon wrote the book and notes that its lyrical phrases are often quoted outside religion. It adds that Jews and Christians were at times reluctant to accept it into scripture because of its romantic content, and admitted it by reading it as an allegory of God's love for Israel and for the Church. The Jewish and Christian entries below show that allegory at work.",
+          "cite": "Bible Dictionary, “Song of Solomon”"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah",
+          "date": "c. AD 200",
+          "text": "The rabbis debated whether the Song, like other sacred books, “defiled the hands,” their term for a scroll's holiness. Rabbi Akiva would allow no doubt: no one in Israel ever disputed the Song, since the whole world was not as worthy as the day it was given to Israel. All the Writings are holy, he said, and the Song is the holy of holies. The real dispute, the mishnah adds, was over Ecclesiastes.",
+          "cite": "m. Yadayim 3:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Tosefta and Babylonian Talmud",
+          "date": "c. AD 250–500",
+          "text": "Rabbi Akiva also warned that whoever trills the Song in a banquet hall, treating it as an ordinary song, has no share in the world to come. The Talmud repeats the warning and has the Torah put on sackcloth to complain that God's children have made it a harp for revelers. The warnings show that people did sing the Song at feasts, the same setting the Egyptian love songs had (see Hermeneutics).",
+          "cite": "t. Sanhedrin 12:10; b. Sanhedrin 101a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800 (debated)",
+          "text": "The Aramaic Targum reads the whole Song as Israel's history, from the Exodus to the Messiah. The kisses of v. 2 are God speaking with Israel face to face when he gave the Torah. The dark skin of v. 5 is Israel's shame after the golden calf, and her comeliness returns when she builds the tabernacle. The cedar house of v. 17 becomes Solomon's temple and a greater one in the days of the Messiah.",
+          "cite": "Targum to Song of Songs 1:2, 5, 17"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "This midrash asks when “let him kiss me” was first said. One rabbi answers at the Red Sea, pointing to v. 9's mare among Pharaoh's chariots; others answer at Sinai. Rabbi Yohanan pictures an angel carrying each of the Ten Commandments to every Israelite and asking whether he accepted it; when he said yes, the angel kissed him on the mouth.",
+          "cite": "Song of Songs Rabbah 1:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi hears Israel singing the Song in exile, “in her widowhood,” longing for the love of earlier days. He gives the plain sense of v. 5 first: the woman is dark from the sun, not from birth, and could grow fair again in the shade. Then the allegory: Israel is dark in her own deeds and comely by the deeds of her fathers. He opens by citing Akiva's “holy of holies” from the Mishnah.",
+          "cite": "Rashi on Song 1:1, 2, 5–6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen",
+          "date": "c. AD 240",
+          "text": "Origen's commentary, the most influential of the early church, calls the book a marriage song written in the form of a drama. He read it as Christ and the Church, and as the Word and the soul, and he reported that the Jews let only readers of mature age hold it. Jerome, translating two of Origen's homilies on the Song in 383, wrote that Origen “has in the Song of Songs surpassed himself.”",
+          "cite": "Origen, Commentary on the Song, prologue; Jerome, Preface to Origen's Homilies on the Song (NPNF 2.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 420",
+          "text": "Augustine counts the Song among Solomon's prophetic books and calls it “a certain spiritual pleasure of holy minds” in the marriage of Christ and the Church. That pleasure is wrapped in allegory, he says, so that the Bridegroom will be desired more ardently and unveiled more joyfully. His Latin text of v. 4 has equity delighting the Bridegroom, where the KJV has the upright loving him.",
+          "cite": "City of God 17.20"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ambrose of Milan",
+          "date": "AD 377",
+          "text": "Ambrose quotes vv. 2–4 to young women weighing a vow of virginity and calls them the teaching of “the mystic song.” He follows the order of the verses: “She began with kisses, and so attained to the chamber.” The bride's movement from longing to the king's chambers becomes the soul's progress toward Christ.",
+          "cite": "Concerning Virgins 2.6.42"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bernard of Clairvaux",
+          "date": "1135–1153",
+          "text": "Bernard preached 86 sermons on the Song to his monks and spent several on v. 2 alone. He describes three kisses in order: of the feet, in repentance; of the hand, for grace to rise and do better; and only then of the mouth, in union with God. His ladder of kisses follows the same path Ambrose traced from kisses to chamber.",
+          "cite": "Sermons on the Song of Songs 3"
+        }
+      ]
+    },
+    "2": {
+      "overview": "The woman calls herself a rose of Sharon. He answers that she is a lily among thorns, and she calls him an apple tree among the trees of the wood. She tells of his banqueting house, asks for raisin cakes and apples to revive her because she is sick with love, and charges the daughters of Jerusalem not to stir up love before its time. A new scene follows. Her beloved comes bounding over the hills like a gazelle, looks in at her window, and calls her out into the spring. She ends with “My beloved is mine, and I am his.”\n\nIn vv. 10–14 the man's voice reaches us only through hers: she reports what her beloved “spake, and said unto me.” His invitation, “Rise up, my love, my fair one, and come away,” opens and closes the speech (vv. 10, 13). The whole spring scene is her memory of his words.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The flowers of v. 1 cannot be identified with certainty; the KJV's “rose” and “lily” are guesses. The Church's footnotes give “gazelle, fawn” for “hart” (v. 9) and “turtle-dove” for “turtle” (v. 12)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Spring in the land of Israel: the rains are over, early figs are forming and the vines are in blossom (vv. 11–13). Sharon is the coastal plain; the “mountains of Bether” (v. 17) are unidentified."
+        }
+      ],
+      "hermeneutics": "In the land of Israel almost all the rain falls between autumn and spring, and a long dry season follows. Verse 11 marks that turn: the rain is “over and gone.” Verses 12–13 then list the signs a farmer watched for. Blossoms appear, the first green figs form on the branches, the vines are in flower (the KJV's “tender grape”), and the turtledove is heard. The turtledove is a migrant that arrives in spring, so its call dates the scene as surely as the figs do. Roads that had been mud were dry again, and people could travel and work in the open. The invitation to “come away” is timed to that season, and a first hearer would have felt the timing without being told.\n\nEgyptian love songs of the 13th and 12th centuries BC treat love as a sickness that only the beloved can cure. In Papyrus Chester Beatty I a young man says his beloved does more for him than the physicians' remedies: seeing her is health. In Papyrus Harris 500 a lover plans to feign illness so that she will come with the neighbors who visit, knowing what really ails him. When the woman of v. 5 asks for raisin cakes and apples because she is “sick of love,” she speaks within the same convention. Food and fragrance can steady her, but the cure is his embrace in v. 6, and the charge of v. 7 follows at once.",
+      "breakdown": [
+        {
+          "range": "2:1",
+          "label": "The woman: a rose of Sharon, a lily of the valleys"
+        },
+        {
+          "range": "2:2",
+          "label": "The man: a lily among thorns"
+        },
+        {
+          "range": "2:3-6",
+          "label": "The woman: the apple tree, the banqueting house, sick of love"
+        },
+        {
+          "range": "2:7",
+          "label": "The woman's charge to the daughters of Jerusalem"
+        },
+        {
+          "range": "2:8-9",
+          "label": "The woman: her beloved leaps the hills to her lattice"
+        },
+        {
+          "range": "2:10-14",
+          "label": "She recalls his call: winter is past, come away"
+        },
+        {
+          "range": "2:15",
+          "label": "The little foxes that spoil the vines (speaker disputed)"
+        },
+        {
+          "range": "2:16-17",
+          "label": "The woman: “my beloved is mine”; turn like a gazelle"
+        },
+        {
+          "range": "3:1-5",
+          "label": "The night search, closed by the same charge",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern across the chapter; it moves in sequence, though vv. 8–17 are framed by the gazelle on the mountains.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-3",
+            "text": "Flowers and trees: each compares the other"
+          },
+          {
+            "label": "2",
+            "ref": "2:4-7",
+            "text": "The banqueting house and the charge"
+          },
+          {
+            "label": "3",
+            "ref": "2:8-14",
+            "text": "His arrival and his call into spring"
+          },
+          {
+            "label": "4",
+            "ref": "2:15-17",
+            "text": "Foxes, “my beloved is mine,” and his return"
+          }
+        ],
+        "secondary": [
+          {
+            "title": "Frame in vv. 8–17",
+            "type": "inclusio",
+            "frame": {
+              "open": {
+                "ref": "2:8-9",
+                "text": "Like a roe or a young hart, on the mountains"
+              },
+              "close": {
+                "ref": "2:17",
+                "text": "Be thou like a roe or a young hart upon the mountains"
+              }
+            },
+            "rows": [
+              {
+                "label": "1",
+                "ref": "2:10-13",
+                "text": "His call, opened and closed by “come away”"
+              },
+              {
+                "label": "2",
+                "ref": "2:14",
+                "text": "The dove in the clefts of the rock"
+              },
+              {
+                "label": "3",
+                "ref": "2:15-16",
+                "text": "The foxes; “my beloved is mine”"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "**Gazelle:** the Hebrew *tsevi* comes 3 times (vv. 7, 9, 17). It is sworn by in the charge, then becomes the picture of the lover arriving and, at the close, of the lover asked to return.",
+          "**Come away:** vv. 10 and 13 end with the same Hebrew words, “Rise up, my love, my fair one, and come away,” and the signs of spring sit between them.",
+          "**My beloved:** *dodi* comes 6 times (vv. 3, 8, 9, 10, 16, 17). Verse 16 returns later with the order reversed, “I am my beloved's, and my beloved is mine” (6:3), and once more in 7:10."
+        ]
+      },
+      "unit": {
+        "current": [
+          "longing",
+          "spring"
+        ],
+        "notes": [
+          "The chapter straddles two sections. Verses 1–7 close the first (1:1–2:7) with the charge to the daughters of Jerusalem. Verse 8 opens the second with a new scene, “The voice of my beloved!”, and that section runs on to the same charge in 3:5.",
+          "**Elsewhere:** Isaiah 35:1–2 makes the blossoming desert and “the excellency of Carmel and Sharon” signs of the LORD's glory. Jesus reads the season the same way the man does here: when the fig tree's branch is tender, “ye know that summer is nigh” (Matthew 24:32)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1832–33",
+          "text": "The JST manuscript's note that the Songs of Solomon are not inspired writings, printed with Song of Solomon 1, covers this chapter too. Joseph Smith made no changes to these verses, and the Church publishes no allegorical reading of the rose, the lily or the call into spring.",
+          "cite": "Song of Solomon 1, chapter footnote; Old Testament Revision 2, p. 97"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The Church's footnotes treat this chapter as nature poetry. They gloss “comfort me” as “refresh me” (v. 5), offer “gazelle, fawn” for the hart (v. 9), and send the turtledove of v. 12 to Jeremiah 8:7, where the turtle and the crane keep the time of their coming while God's people do not know his judgment. Verse 12 is also tagged to the Topical Guide's “Nature, Earth.”",
+          "cite": "Song of Solomon 2:5, 9, 12, footnotes; Jeremiah 8:7"
+        },
+        {
+          "group": "jewish",
+          "source": "4 Ezra (2 Esdras)",
+          "date": "c. AD 100",
+          "text": "Writing after Jerusalem's fall, the author has Ezra remind God that out of all the flowers of the world he chose one lily, and out of all the birds one dove. Then Ezra asks why God has handed his one people over to many. The lily among thorns (v. 2) and the dove of v. 14 have become names for Israel itself.",
+          "cite": "2 Esdras 5:23–28 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The Talmud notices that the charge “I adjure you” comes three times in the Song (2:7, 3:5, 8:4) and reads them as three oaths. Israel is not to go up to the land all at once “as a wall,” not to rebel against the nations, and the nations are not to oppress Israel too harshly. Rabbi Elazar reads the gazelles and hinds as a warning: keep the oath, or your flesh will be hunted like theirs.",
+          "cite": "b. Ketubot 110b–111a"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "The midrash gathers many readings of the lily among thorns (v. 2). For Rabbi Yitzhak it is Rebekah, a righteous woman raised among swindlers in Padan-aram. For Rabbi Eliezer it is Israel in Egypt, as hard for God to pluck out as a lily from a thornbush, and for Rabbi Huna it is Israel among the kingdoms: the wind bends the lily onto the thorns, but its stalk still points upward. The little foxes of v. 15, says Rabbi Yudan, are Esau and his nobles, the midrash's name for Rome.",
+          "cite": "Song of Songs Rabbah 2:2, 2:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800 (debated)",
+          "text": "The Targum sets vv. 8–13 on the night of the first Passover. God leaps over the mountains like a gazelle, stands behind Israel's wall, looks through the lattice and sees the blood on the doors; the winter that is past is the years of slavery. The dove in the rock (v. 14) is Israel trapped between Pharaoh's army and the sea. In v. 7 Moses charges Israel “by YY of Hosts” not to go up to Canaan before God's time, after the spies' report.",
+          "cite": "Targum to Song of Songs 2:7–14"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi hears v. 7 as Israel charging the nations not to lure her away from her beloved. On vv. 11–12 he keeps to the plain sense: winter's end opens the roads for travelers, and birds sing in Nisan, the month of Passover. He also says the midrashic readings he knows do not follow the order of the verses, and he sets out instead to read the Song as Solomon's prophecy running from the Exodus through Sinai, the tabernacle, the temple, the exiles and the second temple.",
+          "cite": "Rashi on Song 2:7, 11–12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 415",
+          "text": "Augustine's Latin Bible read v. 4 as the bride asking, “Order love within me.” He builds a definition of virtue on it: virtue is the order of love, since even love must be loved in its right place. The sons of God in Genesis 6, he says, broke that order when they turned to the daughters of men.",
+          "cite": "City of God 15.22"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "Preaching in Jerusalem beside the tomb of Christ, Cyril reads vv. 10–14 as the resurrection. The cave of the rock in v. 14 is the cave in front of the tomb, cut away when the emperor's church was built over it. The words “The winter is past” fix the season: spring, the first month of the Hebrews, when the Passover falls and Christ rose.",
+          "cite": "Catechetical Lecture 14.9–10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 393",
+          "text": "Jerome hears the bridegroom's call as the passing of the old law: the winter that is over is the Old Testament, and the flowers are the Gospel. The turtledove of v. 12, “the chastest of birds,” is a type of the Savior, since naturalists said it never takes another mate. He wrote this in his defense of virginity against the monk Jovinian.",
+          "cite": "Against Jovinianus 1.30"
+        }
+      ]
+    },
+    "3": {
+      "overview": "At night the woman looks for the one her soul loves and cannot find him. She gets up, goes through the streets and squares of the city, and asks the watchmen whether they have seen him. Just past them she finds him, holds him fast and brings him to her mother's house, then repeats her charge to the daughters of Jerusalem. A new scene follows. Something comes up from the wilderness like columns of smoke, scented with myrrh and frankincense: Solomon's litter, guarded by sixty warriors and made of Lebanon wood, silver, gold and purple. The daughters of Zion are called out to see the king.\n\nBoth halves end with a mother. The woman brings her beloved into “the chamber of her that conceived me” (v. 4), and the king wears the crown “wherewith his mother crowned him” on his wedding day (v. 11). A private night search and a public royal procession share that closing image.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. Verse 7 calls Solomon's conveyance a “bed”; v. 9 uses a rarer word (*appiryon*, KJV “chariot”), found only here in the Bible and probably borrowed from another language. Both describe a litter carried by bearers."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "A walled city at night, with watchmen making their rounds (vv. 2–3); then a royal wedding procession coming up from the wilderness, watched by the daughters of Zion (vv. 6–11)."
+        }
+      ],
+      "hermeneutics": "Myrrh and frankincense grew far to the south, in Arabia, and reached Israel by caravan across the desert. Pliny the Elder, writing in the first century AD, still describes southern Arabia as “the country of frankincense,” and Ezekiel 27:22 lists the merchants of Sheba bringing “chief of all spices.” Verse 6 even names the trader: the scent comes from “all powders of the merchant.” So when something comes up out of the wilderness wrapped in smoke and spice, a first hearer would expect a rich caravan. The poem turns that expectation. What arrives is the king himself, in a litter of Lebanon wood, with sixty armed men around him.\n\nBridegrooms in Israel wore crowns. Isaiah 61:10 pictures the bridegroom who “decketh himself with ornaments,” and the Mishnah records that the sages banned bridegrooms' crowns during the war against Vespasian (AD 66–70), which shows how ordinary the custom had been until then. The same passage mentions brides carried through the city in a litter. Verse 11 fits that world: the king wears a crown his mother set on him “in the day of his espousals.” The procession of vv. 6–11 is a wedding procession, though the poem never says who the bride is. The guards with swords “because of fear in the night” (v. 8) belong to the same picture, a wedding party traveling with an escort.",
+      "breakdown": [
+        {
+          "range": "2:8-17",
+          "label": "Spring: the beloved's call to come away",
+          "overflow": true
+        },
+        {
+          "range": "3:1-2",
+          "label": "The woman: by night she seeks him and finds him not"
+        },
+        {
+          "range": "3:3-4",
+          "label": "Past the watchmen she finds him and brings him home"
+        },
+        {
+          "range": "3:5",
+          "label": "The charge to the daughters of Jerusalem, repeated"
+        },
+        {
+          "range": "3:6",
+          "label": "An unnamed voice: who comes up from the wilderness?"
+        },
+        {
+          "range": "3:7-8",
+          "label": "Solomon's bed, guarded by sixty valiant men"
+        },
+        {
+          "range": "3:9-10",
+          "label": "The litter of Lebanon wood, silver, gold and purple"
+        },
+        {
+          "range": "3:11",
+          "label": "Daughters of Zion: see the king's wedding crown"
+        },
+        {
+          "range": "4:1-5:1",
+          "label": "The bridegroom's praise and the garden",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence through two scenes that belong to different sections.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-5",
+            "text": "The night search, ending in the charge"
+          },
+          {
+            "label": "2",
+            "ref": "3:6-11",
+            "text": "The royal procession and the wedding crown"
+          }
+        ],
+        "notes": [
+          "**Seek and find:** in vv. 1–4, “him whom my soul loveth” comes 4 times. The verb “seek” also comes 4 times (twice each in vv. 1–2), and “find” 4 times (vv. 1, 2, 3, 4). Three times the finding fails or is done to her; the last time she is the one who finds.",
+          "**Going about:** the same Hebrew verb describes her going about the city (v. 2) and the watchmen going about it (v. 3). They find her before she finds him.",
+          "**Solomon:** the name comes 3 times in the procession (vv. 7, 9, 11), each time with something that belongs to him: his bed, his litter, his crown."
+        ]
+      },
+      "unit": {
+        "current": [
+          "spring",
+          "wedding"
+        ],
+        "notes": [
+          "The chapter break falls inside the book's sections. Verses 1–5 close the section that began at 2:8 and end with the same charge as 2:7. Verse 6 opens the wedding section (3:6–5:1), which runs through the man's praise in ch. 4 to the garden of 5:1.",
+          "**Echoes:** a second night search in 5:2–8 goes worse; the watchmen strike her, and she does not find him. The question “Who is this that cometh up from the wilderness?” returns at 8:5, there of the woman leaning on her beloved."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1832–33",
+          "text": "The JST manuscript's note that the Songs of Solomon are not inspired writings, printed with Song of Solomon 1, applies here as well. The Church's edition adds no footnotes to this chapter, and no Restoration scripture quotes or interprets it. Latter-day Saint readers therefore meet the night search and the royal procession as poetry in the Bible, with no Restoration commentary attached.",
+          "cite": "Song of Solomon 1, chapter footnote; Old Testament Revision 2, p. 97"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah",
+          "date": "c. AD 200",
+          "text": "The Mishnah reads v. 11 as about God and Israel. The day of the king's wedding is the giving of the Torah, and the day of the gladness of his heart is the building of the temple. It quotes the verse at the end of its account of the two most joyful days of the year, when the daughters of Jerusalem went out in borrowed white clothes to dance in the vineyards.",
+          "cite": "m. Taanit 4:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800 (debated)",
+          "text": "The Targum reads the night search as Israel after the golden calf: the clouds of glory have withdrawn, and the people go around seeking the Presence. The watchmen are Moses, Aaron and the Levites who guard the tent of meeting. Solomon's bed is the temple, and its sixty mighty men suggest the sixty letters of the priestly blessing that surrounds Israel. The crown of v. 11 belongs to the temple's dedication at the Feast of Tabernacles.",
+          "cite": "Targum to Song of Songs 3:1–11"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "On v. 6 the midrash lists what Israel received in the wilderness: the Torah, the tabernacle, the Sanhedrin, the priesthood and the Levites. The columns of smoke are the pillars of cloud and fire and the smoke of the two altars, which went before the ark and burned up the snakes and scorpions in its path, so that the nations trembled. The myrrh is Abraham, first of the righteous as myrrh is first of the spices (Exodus 30:23).",
+          "cite": "Song of Songs Rabbah 3:6"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "Rabbi Shimon ben Yohai asks what it means that the king's mother crowned him. The answer is a parable: a king so loved his only daughter that he called her “my daughter,” then “my sister,” and at last “my mother.” So God called Israel his daughter (Psalm 45:10), his sister (Song 5:2) and, by a play on Isaiah 51:4, his mother. The crown is Israel's love for God.",
+          "cite": "Song of Songs Rabbah 3:11"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi sets the night search in the wilderness years, when God withdrew from Israel's midst after the golden calf and the spies. Solomon's bed is the tent of meeting and the ark carried through the desert, and the sixty mighty men are sixty myriads, the 600,000 men of fighting age. The crown is the tabernacle's blue, purple and scarlet hangings; the wedding day is Sinai, as in the Mishnah.",
+          "cite": "Rashi on Song 3:1–2, 7, 11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "Cyril reads vv. 1–4 as the women at Christ's tomb. Mary came while it was still dark (John 20:1), sought him and did not find him, and asked the angels, who stand for the watchmen of v. 3, whether they had seen him. Then she passed them and found him, and when the women took hold of his feet (Matthew 28:9) they fulfilled “I held him, and would not let him go.” Cyril adds 8:7 for good measure: many waters could not quench their love, though the one they sought was dead.",
+          "cite": "Catechetical Lecture 14.12–13"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ambrose of Milan",
+          "date": "AD 377",
+          "text": "Ambrose finds two lessons for consecrated virgins here. The sixty strong men with swords around the bed show that the holier a soul is, the more closely it is guarded, as angels guarded Elisha. In another book he reads Solomon's litter as the human body: wood is earth, silver water, gold fire, and the gems air, the four elements in which the soul rests.",
+          "cite": "Concerning Virgins 1.9.51; 3.5.21"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 393",
+          "text": "Jerome asks what sort of throne “our true Solomon,” the Prince of Peace, has, and what his attendants are like. His answer is the guard of vv. 7–8: men with swords on their thighs, like the left-handed judge Ehud, who cut down a fat king given over to the flesh. For Jerome the swords cut short the pleasures of the body.",
+          "cite": "Against Jovinianus 1.30"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bernard of Clairvaux",
+          "date": "1135–1153",
+          "text": "Bernard's 86 sermons on the Song, begun in 1135, had moved only from 1:1 to the opening verses of this chapter when he died in 1153. His last sermons turn on the bride seeking “by night” the one her soul loves. Later Cistercians, Gilbert of Hoyland and John of Ford, continued the series from where he stopped.",
+          "cite": "Sermons on the Song of Songs, final sermons"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The man praises the woman from her eyes downward: doves' eyes behind her veil, hair like a flock of goats on the slopes of Gilead, teeth like shorn sheep fresh from the washing, lips like a scarlet thread, a neck like the tower of David hung with shields. “Thou art all fair,” he says, and calls her to come with him from Lebanon and the dens of lions. Then he calls her “my sister, my spouse” and says her love has taken his heart. She is a garden locked up and a sealed spring, full of pomegranates and every kind of spice. In the last verse she answers him.\n\nHer answer turns on one word. She calls on the winds to blow upon “my garden,” then invites her beloved to come into “his garden” (v. 16). The garden he praised as closed she opens to him herself.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The KJV's “spouse” translates the Hebrew word for “bride,” “camphire” (v. 13) is henna, and the “tower of David builded for an armoury” (v. 4) renders a word found nowhere else in the Bible."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The places run from Gilead east of the Jordan to the northern peaks: Lebanon, Amana, Shenir and Hermon (v. 8). Shenir is the Amorite name for Hermon (Deuteronomy 3:9)."
+        }
+      ],
+      "hermeneutics": "The praise in vv. 1–7 follows a form found in ancient love poetry: the beloved's body described part by part, each part matched to an image. Egyptian love songs of the 13th and 12th centuries BC do the same, pairing body parts with flowers and animals; in Papyrus Harris 500 the woman is a lotus bud and her breasts are mandrakes. In 1873 J. G. Wetzstein described Syrian village weddings where songs of this kind, called *wasf* in Arabic, were still sung over bride and groom. The images were never meant to add up to a portrait. Teeth like shorn ewes coming up from the washing, each with its twin, speak of whiteness, evenness and nothing missing.\n\nFrom v. 9 he calls her “my sister, my spouse.” In the Egyptian songs lovers regularly call each other “sister” and “brother,” with no family tie meant. Verse 9 joins that word of closeness to the word for a bride, so a first hearer would hear affection and marriage together, not kinship.\n\nNo garden in Israel could grow everything in vv. 13–14. Henna, saffron and pomegranates were at home in the region, but nard came from India, as Pliny the Elder still reports, frankincense and myrrh from Arabia, and cinnamon and aloes from farther east. These were costly imports, the stuff of royal perfume and of the temple's holy anointing oil, which used myrrh, cinnamon and calamus (Exodus 30:23–24). The man gathers the most precious goods that trade could bring into one walled garden and gives it her name.",
+      "breakdown": [
+        {
+          "range": "3:6-11",
+          "label": "The royal wedding procession",
+          "overflow": true
+        },
+        {
+          "range": "4:1-5",
+          "label": "The man: her eyes, hair, teeth, lips, neck and breasts"
+        },
+        {
+          "range": "4:6-7",
+          "label": "The man: to the mountain of myrrh; “all fair”"
+        },
+        {
+          "range": "4:8",
+          "label": "The man: come with me from Lebanon, my spouse"
+        },
+        {
+          "range": "4:9-11",
+          "label": "The man: “my sister, my spouse,” her love and fragrance"
+        },
+        {
+          "range": "4:12-15",
+          "label": "The man: a garden enclosed, a fountain sealed"
+        },
+        {
+          "range": "4:16",
+          "label": "The woman: let my beloved come into his garden"
+        },
+        {
+          "range": "5:1",
+          "label": "The man enters his garden; the friends are invited to feast",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern across the chapter; it moves in sequence, though the opening praise is framed by “thou art fair.”",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-7",
+            "text": "Praise of her beauty"
+          },
+          {
+            "label": "2",
+            "ref": "4:8-11",
+            "text": "The call from Lebanon; “my sister, my spouse”"
+          },
+          {
+            "label": "3",
+            "ref": "4:12-15",
+            "text": "The garden and its spices"
+          },
+          {
+            "label": "4",
+            "ref": "4:16",
+            "text": "Her reply: come into the garden"
+          }
+        ],
+        "secondary": [
+          {
+            "title": "Frame in vv. 1–7",
+            "type": "inclusio",
+            "frame": {
+              "open": {
+                "ref": "4:1",
+                "text": "Behold, thou art fair, my love"
+              },
+              "close": {
+                "ref": "4:7",
+                "text": "Thou art all fair, my love; there is no spot in thee"
+              }
+            },
+            "rows": [
+              {
+                "label": "1",
+                "ref": "4:1-3",
+                "text": "Eyes, hair, teeth, lips, temples"
+              },
+              {
+                "label": "2",
+                "ref": "4:4-5",
+                "text": "Neck and breasts"
+              },
+              {
+                "label": "3",
+                "ref": "4:6",
+                "text": "Until the day break: the mountain of myrrh"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "**Bride:** the Hebrew *kallah* (KJV “spouse”) comes 6 times in the Song, all in 4:8–5:1 (vv. 8, 9, 10, 11, 12; 5:1). In vv. 9, 10, 12 and 5:1 it is paired with “my sister.”",
+          "**Lebanon:** the name comes 4 times (v. 8 twice, vv. 11, 15). She comes from Lebanon, her garments smell of Lebanon, and her garden's streams flow from Lebanon.",
+          "**Fair:** the adjective comes 3 times, twice in v. 1 and once in v. 7, marking where the praise begins and ends."
+        ]
+      },
+      "unit": {
+        "current": "wedding",
+        "notes": [
+          "The wedding section runs from the procession of 3:6 to 5:1. Chapter 4 is its heart, and 5:1 closes it with his answer to her invitation, “I am come into my garden,” and a call to the friends to eat and drink. A new night scene begins at 5:2.",
+          "**Echoes:** the man repeats part of this praise in 6:5–7 (hair, teeth, temples) and gives a fuller one in 7:1–9. Proverbs 5:15–18 uses the same image of a man's own fountain for faithfulness to “the wife of thy youth.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1832–33",
+          "text": "The JST manuscript's note that the Songs of Solomon are not inspired writings, printed with Song of Solomon 1, covers this chapter's praise and its garden as well. Joseph Smith changed none of its verses. No Restoration scripture quotes or alludes to these verses, so the Church's only comment on them is its footnotes.",
+          "cite": "Song of Solomon 1, chapter footnote; Old Testament Revision 2, p. 97"
+        },
+        {
+          "group": "restoration",
+          "source": "Church footnotes (LDS edition)",
+          "date": "1979",
+          "text": "The footnote on v. 9 explains that calling the beloved “my sister” is “an idiom to express tenderness” and applies the same reading to v. 12. Other notes tie “spouse” (v. 8) and “sister” (v. 9) to 5:1, gloss “camphire” as henna, and send “spikenard” back to 1:12. The notes read the chapter as love poetry and add no allegory.",
+          "cite": "Song of Solomon 4:8, 9, 13, footnotes"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Explaining why Jews pray facing the temple, the Talmud cites v. 4. The neck like the tower of David is built for *talpiyot*, a word found nowhere else, and Rabbi Avin divides it into *tel*, “hill,” and *piyot*, “mouths”: the hill toward which every mouth turns. A rare word in a love poem becomes the reason a scattered people faces Jerusalem in prayer; the midrash below hears the same word quite differently.",
+          "cite": "b. Berakhot 30a"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "The midrash reads *talpiyot* in v. 4 differently from the Talmud: it is the book spoken by many mouths, the Psalms, which tradition gave to ten authors from Adam to David's singers. On v. 13 it hears “thy plants” as “thy gifts,” like the pomegranates a man sends his betrothed. Israel brought God thirteen gifts for the tabernacle (Exodus 25:3–7), and God gave her thirteen in return, the fine clothing and jewels of Ezekiel 16:10–13.",
+          "cite": "Song of Songs Rabbah 4:4, 4:12–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800 (debated)",
+          "text": "The Targum turns the praise of the bride into praise of Israel at the temple's dedication. Her eyes are the leaders and the sages of the Sanhedrin, her teeth the priests, and her scarlet lips the high priest's prayer on the Day of Atonement, which turns sins like scarlet white as wool. The twin fawns of v. 5 are two redeemers to come, Messiah son of David and Messiah son of Ephraim, likened to Moses and Aaron. The sealed garden of v. 12 is the chastity of Israel's wives and daughters.",
+          "cite": "Targum to Song of Songs 4:1–5, 12"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads “Come with me from Lebanon” (v. 8) as God's promise to share Israel's exile. Lebanon is the temple: when Israel is exiled from it, God goes into exile with her, is distressed in her distress, and will return with her. The enclosed garden of v. 12 is the modesty of the daughters of Israel. He adds that the word for “spring” in that verse can mean either a fountain or a gate, so the line may also picture a locked gate.",
+          "cite": "Rashi on Song 4:8, 12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyprian of Carthage",
+          "date": "AD 256",
+          "text": "Arguing that baptism performed by heretics is invalid, Cyprian quotes vv. 12–13: the Church is a garden enclosed and a fountain sealed. Whoever is outside the Church cannot enter that garden or drink from that fountain, so he cannot give its water to anyone else. Firmilian of Caesarea, writing to Cyprian in the same dispute, uses the verse the same way.",
+          "cite": "Cyprian, Epistle 73.11; Firmilian, Epistle 74.15 (ANF numbering)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ambrose of Milan",
+          "date": "AD 377",
+          "text": "Ambrose applies the enclosed garden to consecrated virgins: in gardens like this the water of the pure fountain reflects the image of God, kept clear of the mud stirred up by spiritual beasts. Earlier in the same book he reads vv. 7–8 as the beauty of a soul given to God, unmoved amid the dens of lions and the mountains of leopards. The fragrance of her garments (vv. 10–11) is for him the progress of a virgin's life.",
+          "cite": "Concerning Virgins 1.7.38–39; 1.9.45"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 393",
+          "text": "Jerome links “there is no spot in thee” (v. 7) to Paul's church without spot or wrinkle (Ephesians 5:27). He reads the garden shut up and the fountain sealed (v. 12) as Mary, mother and virgin, and adds that no one was laid in Christ's new tomb before him or after. The pomegranates of v. 13 are for him all the virtues joined in virginity.",
+          "cite": "Against Jovinianus 1.30–31"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "Cyril reads the garden enclosed and the fountain sealed as Christ's tomb. It lay in a garden (John 19:41), and his enemies sealed it and set a guard (Matthew 27:66). The well of living waters of v. 15 is the Savior himself. The same two lines thus served three early readings: the Church (Cyprian), virginity and Mary (Ambrose, Jerome), and the sealed sepulchre (Cyril).",
+          "cite": "Catechetical Lecture 14.5"
+        }
+      ]
+    },
+    "5": {
+      "overview": "The chapter opens on the last line of the wedding scene: the man has come into his garden, and the guests are told to eat and drink (v. 1). Then a new night begins. The woman is half asleep when he knocks and asks her to open. She hesitates because she has already undressed, then rises, but when she opens the door he is gone. She searches the city, the watchmen beat her and take her veil, and she charges the daughters of Jerusalem to tell him she is lovesick. Asked what is so special about him, she describes him from head to legs (vv. 10–16).\n\nThe night search repeats 3:1–4 with one hard change. In chapter 3 she passes the watchmen and finds him. Here they strike her, and the chapter ends with him still missing. She holds him only in words, in the fullest description of the man anywhere in the Song.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The KJV's “sapphires” (v. 14, *sappir*) is most likely lapis lazuli, the deep blue stone; the “marble” of v. 15 may be alabaster. The portrait is built from costly materials."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "A walled city at night, with watchmen making their rounds (v. 7), as in 3:3. Verse 1 still belongs to the wedding night of 4:16."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The first night search (3:1–5); the woman's charge to the daughters of Jerusalem (2:7; 3:5; 8:4)."
+        }
+      ],
+      "hermeneutics": "Egyptian love songs of the New Kingdom, copied around 1300–1150 BC in papyri such as Harris 500 and Chester Beatty I, often place the lover outside a closed door. In one he wishes he were made doorkeeper of his sister's house; in another he imagines the bolt giving way. The shut-out lover at the door was a familiar scene in love poetry. The Song turns it around. The man knocks and puts his hand through the opening by the latch (v. 4), the door is hers to open, and her delay costs her: by the time she draws the bolt, he has gone (v. 6). What was usually the man's complaint becomes the woman's story of a moment missed.\n\nEgyptian texts describe the bodies of gods in precious materials. The *Book of the Heavenly Cow*, found in New Kingdom royal tombs, pictures the aging sun god Ra with bones of silver, flesh of gold and hair of lapis lazuli, and cult statues were made of the same things. The woman's portrait of the man uses that vocabulary. His head is fine gold, his arms are rods of gold set with gems, his body is ivory overlaid with lapis (the KJV's “sapphires”), and his legs are alabaster pillars on gold bases (vv. 11–15). A first hearer would picture something like a statue of a god or a king. She ends, though, with what no statue has: his mouth, “most sweet,” and the plain words “this is my friend” (v. 16).",
+      "breakdown": [
+        {
+          "range": "5:1",
+          "label": "The man: I have come into my garden; friends, feast"
+        },
+        {
+          "range": "5:2-3",
+          "label": "The woman: he knocks at night, but she has undressed"
+        },
+        {
+          "range": "5:4-6",
+          "label": "She opens to him, but he has gone"
+        },
+        {
+          "range": "5:7",
+          "label": "The watchmen strike her and take her veil"
+        },
+        {
+          "range": "5:8",
+          "label": "The woman: daughters of Jerusalem, tell him I am lovesick"
+        },
+        {
+          "range": "5:9",
+          "label": "The daughters of Jerusalem: what makes your beloved different?"
+        },
+        {
+          "range": "5:10-16",
+          "label": "The woman describes him, head to legs: “this is my friend”"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1",
+            "text": "The wedding feast closes"
+          },
+          {
+            "label": "2",
+            "ref": "5:2-6",
+            "text": "The knock, the delay, the empty doorway"
+          },
+          {
+            "label": "3",
+            "ref": "5:7-8",
+            "text": "The search and the beating"
+          },
+          {
+            "label": "4",
+            "ref": "5:9-16",
+            "text": "Question and portrait"
+          }
+        ],
+        "notes": [
+          "**Echo of 3:1–4:** “I sought him, but I could not find him” (v. 6) repeats 3:1–2, and “the watchmen that went about the city found me” (v. 7) repeats 3:3 word for word. The first search ended in finding; this one ends in wounds.",
+          "**Beloved:** the Hebrew *dod* (“beloved”) occurs 12 times in vv. 2–16, four of them in the daughters' question of v. 9. Her answer turns their word into a portrait.",
+          "**Head to foot:** this is the only full description of the man in the Song. It runs from head (v. 11) to legs (v. 15), then sums him up as a whole (vv. 15b–16)."
+        ]
+      },
+      "unit": {
+        "current": [
+          "wedding",
+          "second-search"
+        ],
+        "notes": [
+          "Verse 1 answers the woman's invitation in 4:16 (“Let my beloved come into his garden”) and closes the wedding section (3:6–5:1). Verse 2 opens the book's second half with a new night and a second search, which runs to 6:3.",
+          "**Back:** 3:1–5 is the first night search. **Forward:** the daughters' offer to help (6:1) gets an unexpected answer: she knows where he is, in his garden (6:2–3)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation manuscript",
+          "date": "c. 1832",
+          "text": "As noted at chapter 1, Joseph Smith's Bible revision made no changes to the Song, and a scribe's note on the manuscript marks the book as not inspired; the Church repeats that judgment in its Bible Dictionary. No Restoration scripture quotes this chapter. Its footnotes in the Latter-day Saint edition only link “my sister, my spouse” (v. 1) back to 4:8–9, and the Church publishes no allegorical reading of the night search.",
+          "cite": "Old Testament Revision 2, p. 97; Bible Dictionary, “Song of Solomon”; Song of Solomon 5:1, footnotes"
+        },
+        {
+          "group": "jewish",
+          "source": "Mekhilta de-Rabbi Ishmael (Rabbi Akiva)",
+          "date": "c. 3rd century AD",
+          "text": "Rabbi Akiva reads vv. 9–10 as a conversation between the nations and Israel. The nations ask what makes Israel's beloved better than any other, that Israel will die for him, and invite Israel to join them instead. Israel answers with the portrait that begins “My beloved is white and ruddy.” On hearing it, the nations ask where he has gone so that they can seek him too (6:1), and Israel replies that he is hers alone (6:3).",
+          "cite": "Mekhilta, Shirata 3 (on Exodus 15:2)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800",
+          "text": "The Aramaic paraphrase reads the Song as Israel's history, and this chapter is the exile. The sleeper of v. 2 is Israel in Babylon, roused by the voice of the prophets. The watchmen who strike her are the Chaldeans who took Jerusalem, and the veil they take is the royal crown of King Zedekiah. In vv. 10–16 Israel praises God, who by day is robed in white and busy with the Law, Prophets and Writings, and by night with the Mishnah.",
+          "cite": "Targum Song of Songs 5:2, 7, 10"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "The midrash hears Israel's confession in v. 2: asleep to the commandments but awake to acts of kindness, asleep to the Temple but awake in synagogues and houses of study. On “Open to me,” Rabbi Yasa has God ask Israel for an opening of repentance as small as the eye of a needle, promising in return an opening wide enough for wagons. Revelation 3:20 uses the same picture of the Lord knocking at the door.",
+          "cite": "Song of Songs Rabbah 5:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rabbi Joshua ben Levi applies v. 13 to Sinai. Every word from God's mouth filled the world with fragrance, and since the first word had already filled it, God brought a wind from his storehouses to carry each scent away and make room for the next. He also reads “lilies” (*shoshanim*) as “repeating ones” (*sheshonim*), so that each repeated word gave off its own perfume.",
+          "cite": "Shabbat 88b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi first reads the scene plainly, as a young wife grieving for the husband of her youth and searching for him, and calls the portrait of vv. 10–16 a description of a handsome young man. His allegory then runs through the last kings of Judah. The sleep is Israel's ease in the days of the First Temple, the hand at the door is the defeat of Ahaz (2 Chronicles 28:5–6), and her stirred heart is Hezekiah's repentance, which came too late to cancel the decree of exile (Isaiah 39:6–7). The watchmen are Nebuchadnezzar's armies, and the veil they strip away is the Temple itself, where the Targum saw Zedekiah's crown.",
+          "cite": "Rashi on Song of Songs 5:2, 7, 10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 22 to Eustochium",
+          "date": "AD 384",
+          "text": "Writing to a young Roman woman vowed to virginity, Jerome joins the knock of v. 2 to Revelation 3:20: when she prays in her room, Christ will come and ask her to open. She must not answer as the bride did, that she has undressed and washed her feet, or he may pass on while she lingers. The beating of v. 7 becomes a warning against seeking the Bridegroom in the streets, since even the bride was wounded and stripped there.",
+          "cite": "Jerome, Letter 22.25–26 (NPNF 2.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory of Nyssa, Homilies on the Song of Songs",
+          "date": "c. AD 391–394",
+          "text": "Gregory admits that v. 7 sounds like a lament, then argues that the bride is boasting. The watchmen are angels (Psalm 34:7), the blow is the rod that delivers a soul from death (Proverbs 23:13–14), and her wound is like the marks of the Lord Jesus that Paul bore (Galatians 6:17). Losing the veil uncovers the soul's beauty, and the soul's desire keeps reaching beyond whatever it has found.",
+          "cite": "Homily 12 (on Song 5:5–7)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Against Jovinian",
+          "date": "AD 393",
+          "text": "In his defense of virginity Jerome glosses v. 10 in one line: “white in virginity, ruddy in martyrdom.” The two colors of the beloved become the two crowns of the Church, and the sweetness of his mouth (v. 16) follows from them. Jerome then breaks off, saying it is not the time for him to expound, like a commentator, every mystery of virginity in the Song.",
+          "cite": "Against Jovinian 1.31 (NPNF 2.6)"
+        }
+      ]
+    },
+    "6": {
+      "overview": "The daughters of Jerusalem offer to help look for the beloved, and the woman answers that he has gone down to his garden and that he is hers (vv. 1–3). The man then praises her. She is as beautiful as Tirzah and Jerusalem and as awe-inspiring as an army with banners, and her eyes overwhelm him. He sets her above sixty queens and eighty concubines and repeats the praise the women of the court give her: she looks out like the dawn. It ends in obscure lines about a nut garden and a call to the Shulamite to return.\n\nThe search of chapter 5 ends without any scene of finding. Asked where he has gone, the woman simply knows, and her answer turns the refrain of 2:16 around: “I am my beloved's, and my beloved is mine.” The man's first long speech after the separation repeats his wedding-night praise (4:1–3), as if nothing had been lost.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. KJV 6:13 is 7:1 in the Hebrew Bible, so the Hebrew verse numbers of chapter 7 run one ahead of the KJV. Verse 12 is among the hardest lines in the book; “Amminadib” may be a phrase, “my noble people.”"
+        },
+        {
+          "label": "Setting (events)",
+          "text": "A garden of spices and lilies (v. 2), a walnut grove in a valley (v. 11), and a royal court of queens and concubines (vv. 8–9), with Tirzah and Jerusalem named for comparison (v. 4)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The praise of 4:1–3, repeated in vv. 5–7; the refrain “my beloved is mine” (2:16; 7:10); “Who is this” (3:6; 8:5)."
+        }
+      ],
+      "hermeneutics": "Verse 4 compares the woman to two cities. Jerusalem was Judah's capital. Tirzah was the royal city of the northern kingdom from Jeroboam's time until Omri moved his court to Samaria, around 880 BC (1 Kings 14:17; 16:23–24), and its site is usually identified with Tell el-Far'ah (North), near Nablus. Naming the two capitals side by side fits a poet who knew Tirzah as a seat of kings, and some scholars use the pair to argue that this poem is old. Others think Tirzah was chosen for its meaning, “pleasing,” which is how the Greek translators rendered it. Either way the comparison is to a capital's splendor: walls, palaces and the awe a fortified city inspires, which leads straight into “terrible as an army with banners.”\n\nThe first poem of the Egyptian love-song cycle in Papyrus Chester Beatty I (12th century BC) opens with the young man praising his beloved as the one and only, a sister without equal, lovelier than all women. He compares her to the star that rises at the start of a happy year, Sirius, whose dawn rising marked the Egyptian new year. Verses 9–10 make the same two moves. She is “but one,” set against queens and concubines, and she “looketh forth as the morning.” The parallel shows how familiar this kind of praise was in love poetry. The Song's own touch is in v. 9, where the praise comes from the royal women themselves, the kind of household a king like Solomon kept (1 Kings 11:3).",
+      "breakdown": [
+        {
+          "range": "6:1",
+          "label": "The daughters of Jerusalem: where has your beloved gone?"
+        },
+        {
+          "range": "6:2-3",
+          "label": "The woman: he is in his garden; I am his"
+        },
+        {
+          "range": "6:4-7",
+          "label": "The man: beautiful as Tirzah; the praise of chapter 4 repeated"
+        },
+        {
+          "range": "6:8-9",
+          "label": "The man: one dove above sixty queens and eighty concubines"
+        },
+        {
+          "range": "6:10",
+          "label": "The queens' praise: who looks forth like the dawn?"
+        },
+        {
+          "range": "6:11-12",
+          "label": "Down to the nut garden; the chariots of Amminadib (speaker disputed)"
+        },
+        {
+          "range": "6:13",
+          "label": "Return, O Shulamite: the dance of two camps (Hebrew 7:1)"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "An inclusio: “terrible as an army with banners” opens and closes the man's praise (vv. 4, 10).",
+        "frame": {
+          "open": {
+            "ref": "6:4",
+            "text": "Beautiful as Tirzah, terrible as an army with banners"
+          },
+          "close": {
+            "ref": "6:10",
+            "text": "Fair as the moon, terrible as an army with banners"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:5-7",
+            "text": "Eyes, hair, teeth, temples: lines from 4:1–3"
+          },
+          {
+            "label": "2",
+            "ref": "6:8-9",
+            "text": "Sixty queens, eighty concubines, and one dove"
+          }
+        ],
+        "notes": [
+          "**Reused lines:** vv. 5b–7 repeat 4:1b–3 with small changes: the goats from Gilead, the twin-bearing flock fresh from washing, the temples like a slice of pomegranate. The lips and speech of 4:3 are left out.",
+          "**One:** the Hebrew *achat* (“one”) opens both halves of v. 9, “one is my dove” and “one to her mother,” against the sixty, the eighty and the “without number” of v. 8.",
+          "**Two camps:** “two armies” in v. 13 is *mahanayim*, the name Jacob gave the place where God's camp met him (Genesis 32:2). Whether the line names a dance from that place or simply a dance between two rows is unclear."
+        ]
+      },
+      "unit": {
+        "current": [
+          "second-search",
+          "praise"
+        ],
+        "notes": [
+          "Verses 1–3 finish the second search (5:2–6:3): the daughters offer help and the woman answers with the refrain. Verse 4 begins the long section of praise (6:4–8:4), mostly in the man's voice and closed by the last charge to the daughters of Jerusalem (8:4).",
+          "**Back:** the praise reuses the wedding song of 4:1–3. **Forward:** the call to the Shulamite (v. 13) leads straight into the second description of her body, from the feet up (7:1–5)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 5:14",
+          "date": "March 1829",
+          "text": "In a revelation given at Harmony, Pennsylvania, while the Book of Mormon was being translated, the Lord speaks of his church coming forth out of the wilderness, clear as the moon, fair as the sun, and “terrible as an army with banners.” The words are those of v. 10, with the adjectives for sun and moon exchanged. The Church's footnote to D&C 5:14 points to this verse, so the woman who looks forth like the dawn becomes a figure for the church rising.",
+          "cite": "D&C 5:14, footnote c"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 105:31; 109:73",
+          "date": "1834; 1836",
+          "text": "The same words return twice more. In 1834, to the men of Zion's Camp, the Lord asks that his army be sanctified to become fair as the sun and clear as the moon, with banners terrible to all nations. In the Kirtland Temple dedicatory prayer (1836) the church is to come out of “the wilderness of darkness” and shine fair as the moon, clear as the sun, in the Song's own order. Each passage is footnoted to this verse and to the others.",
+          "cite": "D&C 105:31; 109:73, footnotes"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation manuscript",
+          "date": "c. 1832",
+          "text": "The manuscript note recorded at chapter 1 marks the Song as not inspired, and the Bible Dictionary repeats it. No Restoration scripture quotes or revises the rest of the chapter, and it carries no footnotes in the Latter-day Saint edition. The D&C borrows the language of v. 10 for the latter-day church without offering a reading of the chapter, and the Church publishes no allegory of the Song itself.",
+          "cite": "Old Testament Revision 2, p. 97; Bible Dictionary, “Song of Solomon”"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800",
+          "text": "The Aramaic paraphrase moves from exile to return. God goes down to Babylon (v. 2) and brings his people home through Cyrus, Ezra and Nehemiah, and the second Temple is built. The sixty queens and eighty concubines become sixty kings and eighty commanders gathered by the Greeks under Alexander against Jerusalem, and the Hasmoneans defeat them. The nations then say the people's deeds are like the dawn and their merits as bright as the sun, and that all the earth is in awe of them as it was of Israel's four bannered camps in the wilderness.",
+          "cite": "Targum Song of Songs 6:2, 8–10"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "Several rabbis count the women of v. 8. Rabbi Yitzhak makes the sixty queens the sixty tractates of the oral law, the eighty concubines the sections of the midrash on Leviticus, and the countless maidens the Tosefta. The one dove then stands for the law itself: the sages dispute with one another, yet all argue from one source. Others read the one dove as Abraham, the only child of her mother as Isaac, and the choice one as Jacob.",
+          "cite": "Song of Songs Rabbah 6:9"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi takes Tirzah (v. 4) two ways: as “pleasing,” when Israel does God's will, or as the beautiful city whose king Joshua defeated (Joshua 12:24). He reads the dark v. 12 as Israel's lament over the civil war of the Hasmonean brothers Hyrcanus and Aristobulus, when one of them brought in Rome. The Shulamite of v. 13 is the one “perfect” (*shalem*) in her faith, whom the nations call to turn away and join them.",
+          "cite": "Rashi on Song of Songs 6:4, 12; 7:1 (Hebrew)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyprian of Carthage, On the Unity of the Church",
+          "date": "AD 251",
+          "text": "Writing during a schism, Cyprian makes v. 9 a proof text for one Church. The Holy Spirit, he says, speaks in the person of the Lord: “My dove, my spotless one, is but one.” He then asks whether anyone who does not hold this unity can think he holds the faith. The single dove of the Song becomes the single body outside of which, for Cyprian, there is no Church.",
+          "cite": "On the Unity of the Church 4 (ANF 5)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory of Nyssa, Homilies on the Song of Songs",
+          "date": "c. AD 391–394",
+          "text": "Gregory's last homily ends with this verse. He reads the one perfect dove by Jesus' prayer “that they all may be one” (John 17:21): souls that grow toward the one Good are joined into a single whole. The dove's mother, he adds, can only be a dove, the Spirit that came down on Jesus at the Jordan, and queens and concubines alike praise her because every soul, whatever its starting rank, can reach the same goal.",
+          "cite": "Homily 15 (on Song 6:1–9)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Against Jovinian",
+          "date": "AD 393",
+          "text": "Jovinian had praised the married Solomon as an example. Jerome answers that he might as well have quoted v. 8, the sixty queens and eighty concubines, along with 1 Kings 11:3 on Solomon's seven hundred wives and three hundred concubines who turned his heart from the Lord. For Jerome, in this passage, the verse is plain evidence of Solomon's crowded household and of the excess that led him astray, and he makes nothing more of it.",
+          "cite": "Against Jovinian 1.24 (NPNF 2.6)"
+        }
+      ]
+    },
+    "7": {
+      "overview": "The woman is described from her sandaled feet to her hair: thighs like jewels, navel like a bowl, waist like a heap of wheat ringed with lilies, neck like an ivory tower, eyes like the pools of Heshbon, head like Mount Carmel (vv. 1–5). The man compares her to a palm tree and says he will climb it (vv. 6–9). She answers with the refrain, changed again, and invites him out to the fields and vineyards at blossom time, where the mandrakes give their scent and she has stored fruits for him (vv. 10–13).\n\nVerse 10 says “his desire is toward me.” The Hebrew *teshuqah* (“desire”) occurs only twice elsewhere in the Bible, both early in Genesis. In Genesis 3:16 the woman's desire is toward her husband, and he rules over her. Here desire runs from the man to the woman, and nobody rules.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry; KJV 7:1–13 is 7:2–14 in the Hebrew Bible. “Prince's daughter” (v. 1) shares the word *nadiv* (“noble”) with “Amminadib” in 6:12. Some images are uncertain, such as the king held “in the galleries,” probably “in the tresses” (v. 5)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The comparisons name places across the land: Heshbon east of the Jordan, a tower of Lebanon facing Damascus, Mount Carmel by the sea (vv. 4–5). Then fields, villages and vineyards in spring (vv. 11–12)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The descriptions of the woman in 4:1–7 and 6:4–7; the man's invitation in spring (2:10–13); the vine and pomegranates of 6:11."
+        }
+      ],
+      "hermeneutics": "Date palms bear fruit only if pollen from a male tree reaches the female flowers, and in the ancient Near East growers did this by hand. Herodotus, describing Babylonia in the 5th century BC, reports that farmers tied the fruit of the “male” palms onto the date-bearing trees; he thought gall-flies did the work, but he saw the practice correctly. Tending a palm meant climbing its bare trunk and gripping the fronds at the crown, where the date clusters hang. When the man says “I will go up to the palm tree” and take hold of its boughs (v. 8), he speaks the language of a date grower, and the woman as a tall palm with clusters (v. 7) is fruit that must be climbed to and gathered by hand. *Tamar*, the Hebrew for “palm,” was also a woman's name (Genesis 38:6; 2 Samuel 13:1).\n\nHeshbon, east of the Jordan, is usually identified with Tell Hesban in Jordan. Excavators there, beginning in 1968, uncovered a large plastered reservoir from the Iron Age inside the ancient town, about 17.5 meters square and some 7 meters deep as exposed. The expedition's director, Siegfried Horn, took it to be one of the pools of v. 4. Whether or not the poet had that reservoir in mind, a listener would picture still, deep water held in stone, a fit image for dark, calm eyes. The other comparisons in vv. 4–5 are also places: the tower of Lebanon facing Damascus and Mount Carmel. Her body is mapped onto the land from Heshbon in the east to Carmel on the sea.",
+      "breakdown": [
+        {
+          "range": "7:1-3",
+          "label": "Her feet, thighs, navel, waist and breasts described"
+        },
+        {
+          "range": "7:4-5",
+          "label": "Neck, eyes, nose and head: towers, pools, Carmel"
+        },
+        {
+          "range": "7:6-8",
+          "label": "The man: she is a palm tree; I will climb it"
+        },
+        {
+          "range": "7:9",
+          "label": "Her mouth like wine; the woman takes up his line"
+        },
+        {
+          "range": "7:10",
+          "label": "The woman: I am my beloved's; his desire is toward me"
+        },
+        {
+          "range": "7:11-13",
+          "label": "The woman: come out to the fields, vineyards and mandrakes"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from his praise to her invitation.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "7:1-5",
+            "text": "Description, feet to head"
+          },
+          {
+            "label": "2",
+            "ref": "7:6-9",
+            "text": "The palm tree"
+          },
+          {
+            "label": "3",
+            "ref": "7:10",
+            "text": "The refrain"
+          },
+          {
+            "label": "4",
+            "ref": "7:11-13",
+            "text": "Her invitation to the fields"
+          }
+        ],
+        "notes": [
+          "**Bottom to top:** the portrait climbs from feet (v. 1) to hair (v. 5), the reverse of the woman's portrait of the man in 5:11–15, which ran from head to legs. The speaker of vv. 1–5 is not named; some hear the man, others the onlookers of 6:13.",
+          "**The refrain, third form:** “My beloved is mine, and I am his” (2:16) became “I am my beloved's, and my beloved is mine” (6:3). Here it becomes “I am my beloved's, and his desire is toward me.”",
+          "**Back to the vineyard:** “let us see if the vine flourish” and the pomegranates bud (v. 12) repeats the Hebrew of 6:11, where he went down to look. Now she invites him to go and see together."
+        ]
+      },
+      "unit": {
+        "current": "praise",
+        "notes": [
+          "The whole chapter sits inside the section of praise (6:4–8:4). It turns in the middle: the man's description and the palm tree give way to the woman's answer and invitation, which carries on into her wish in 8:1–4.",
+          "**Back:** in 2:10–13 the man called her out to see the spring; here she calls him. **Forward:** the last charge to the daughters of Jerusalem (8:4) closes the section."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation manuscript",
+          "date": "c. 1832",
+          "text": "The note on the JST manuscript quoted at chapter 1 marks the Song as not inspired, and the Church's Bible Dictionary repeats that judgment. No Restoration scripture quotes or alludes to this chapter, and it carries no footnotes in the Latter-day Saint edition beyond its heading. The Church publishes no allegorical reading of these verses.",
+          "cite": "Old Testament Revision 2, p. 97; Bible Dictionary, “Song of Solomon”"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The Mishnah says a Sanhedrin sat in a half circle, like half a round threshing floor, so the judges could all see one another, and the Talmud finds the source of that rule in v. 2. The navel is the Sanhedrin, seated at the navel of the world in the Temple; the “round” goblet (*sahar*) recalls the moon, half of which the seating resembled. The belly ringed with lilies praises Israel, who will not break through even a fence of lilies, so strictly do they keep the law. Rav Kahana used the same phrase to answer a skeptic who doubted that husband and wife could keep the rules of separation: the Torah itself testifies that Israel is “set about with lilies.”",
+          "cite": "Sanhedrin 37a; Mishnah Sanhedrin 4:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud (Rabban Gamaliel)",
+          "date": "c. AD 500",
+          "text": "Asked by skeptics where the resurrection of the dead is taught, Rabban Gamaliel offers a proof from each part of the Bible, and his proof from the Writings is v. 9: wine “causing the lips of those that are asleep to speak.” The dead will rise and speak. His questioners answer with Rabbi Yohanan's teaching that a scholar's lips move in the grave whenever his teaching is repeated, so the verse proves nothing about resurrection.",
+          "cite": "Sanhedrin 90b"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "The midrash keeps the court in view for v. 4, as the Talmud had for v. 2. The eyes are the Sanhedrin, the eyes of the congregation, without whom Israel can do nothing. The pools of Heshbon are its reckonings (*heshbon* means “calculation”): thirty-six judges to acquit against thirty-five to condemn. The gate of Bath-rabbim, “daughter of many,” is the rule of following the majority, which the rabbis drew from Exodus 23:2.",
+          "cite": "Song of Songs Rabbah 7:5 (Hebrew numbering)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800",
+          "text": "Solomon speaks here by the spirit of prophecy. The beautiful feet in sandals are Israel going up to Jerusalem for the three pilgrim feasts, and the twin fawns are the two messiahs, son of David and son of Ephraim, likened to Moses and Aaron. At vv. 8–9 God resolves to test Daniel and his companions as Abraham was tested, and they accept the decree as Abraham did. For v. 10 Jerusalem says that while she walks in God's way his longing is for her, but when she strays the nations rule over her as a man rules his wife, the language of Genesis 3:16.",
+          "cite": "Targum Song of Songs 7:2, 4, 9–11 (Hebrew numbering)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi notices that the two portraits run in opposite directions. When Israel praised God in chapter 5, it went from his head down to his legs, because Israel wanted to draw his presence down from heaven to earth. When God praises Israel here, he starts with the feet and goes up to the head, because he wants to draw Israel up to himself. The feet, he adds, are the steps of the pilgrims going up to Jerusalem for the feasts, the same reading the Targum gives.",
+          "cite": "Rashi on Song of Songs 7:2 (Hebrew numbering)"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah",
+          "date": "c. AD 400–500",
+          "text": "Commenting on Genesis 3:16, the midrash lists four desires, each with the same Hebrew word: a woman's for her husband, the evil impulse's for Cain (Genesis 4:7), rain's for the earth, and God's for Israel, proved from v. 10, “his desire is toward me.” A second reading plays on the sound of the word: Israel is weary, yet still hopes for God's salvation and declares his oneness every day. Like the Targum, the midrash reads the Song's verse against Genesis 3:16, though here the desire is God's own, turned toward his people.",
+          "cite": "Genesis Rabbah 20:7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Against Jovinian",
+          "date": "AD 393",
+          "text": "Jerome's Latin rendered “prince's daughter” in v. 1 as a daughter of Aminadab, and he explains the name as “a people that offers itself willingly.” From that he draws a point about virginity: it is chosen, never compelled, so the steps of the Church in the beauty of chastity are praised. The same passage has just read 5:10 and 5:16 of the virgin bridegroom, so the praise of the woman's feet is the bridegroom's answer to the bride's praise of him.",
+          "cite": "Against Jovinian 1.31 (NPNF 2.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great, Pastoral Rule",
+          "date": "AD 590",
+          "text": "Gregory's handbook for bishops reads the bodily defects that barred a man from the priesthood in Leviticus 21 as defects of soul. A man with a small nose lacks discernment, since the nose tells sweet smells from foul. As proof that the nose stands for discernment he cites v. 4: the bride's nose is like the tower of Lebanon because the Church, from a height, picks out the attacks of vice coming from every side before they arrive.",
+          "cite": "Pastoral Rule 1.11 (NPNF 2.12)"
+        }
+      ]
+    },
+    "8": {
+      "overview": "The woman wishes he were her brother, so that she could kiss him in public without scorn and bring him to her mother's house; she repeats the embrace and the charge to the daughters of Jerusalem (vv. 1–4). Someone asks who comes up from the wilderness leaning on her beloved. Then come the book's best-known lines: set me as a seal on your heart, for love is strong as death; many waters cannot quench it, and no fortune can buy it (vv. 6–7). The brothers' talk of their little sister, her reply, Solomon's leased vineyard set against her own, and a last exchange close the book.\n\nThe Song never names God, except perhaps here. The KJV's “most vehement flame” (v. 6) is one Hebrew word, *shalhevetyah*, and its ending *-yah* may be the short form of the LORD's name, “a flame of Yah.” It may also be a way of saying “an intense flame.” Translators still divide.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The title names Solomon (1:1), though the Hebrew *lishlomoh* can mean “by,” “for” or “about” Solomon. The Talmud credits Hezekiah and his company with writing it down; scholars' dates range from Solomon's time to the Persian period."
+        },
+        {
+          "label": "Date written",
+          "text": "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. In v. 5 the Hebrew pronouns show the woman speaking to the man: she woke him under the apple tree where his mother bore him."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "A mother's house (v. 2), an apple tree (v. 5), the brothers' family talk of a marriage still to come (vv. 8–9), and a vineyard at Baal-hamon, a place otherwise unknown (v. 11)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "The embrace and charge of 2:6–7 and 3:5 (vv. 3–4); “Who is this that cometh” (3:6; 6:10); the closing call of 2:17 (v. 14)."
+        }
+      ],
+      "hermeneutics": "In the Baal myth from Ugarit (14th–13th century BC), the storm god's two great enemies are Yamm, the Sea, also called River, and Mot, Death. Baal defeats Sea, but Death swallows him, and he returns only after the goddess Anat destroys Mot. Verses 6–7 bring the same powers into a love poem. Love is as strong as Death (*mavet*), its jealousy as hard as Sheol, its sparks are *reshef* (the name of a Canaanite plague god, used here for flashes of fire), and “many waters” and floods, literally “rivers,” cannot put it out. In Israel these were no longer gods, but the words still carried the old weight. Against powers that in the myth even a god could not escape, the poem claims that love holds.\n\nAncient Near Eastern law regulated orchards worked by tenants. In the Laws of Hammurabi (about 1750 BC), a man who gives his date orchard to a gardener to pollinate takes two-thirds of the yield, and the gardener keeps one-third (§ 64); a gardener who neglects the work must pay a yield matched to his neighbor's (§ 65). Verses 11–12 assume the same kind of arrangement. Solomon lets out his vineyard to keepers, each owing a thousand pieces of silver, and the keepers keep two hundred. Isaiah 7:23 also counts a vineyard as “a thousand vines at a thousand silverlings.” The woman sets her own vineyard against this business: hers is “before me,” owed to no landlord and worked by no tenant, and Solomon may keep his thousand.",
+      "breakdown": [
+        {
+          "range": "8:1-2",
+          "label": "The woman: if only you were my brother"
+        },
+        {
+          "range": "8:3-4",
+          "label": "His embrace; the last charge to the daughters of Jerusalem"
+        },
+        {
+          "range": "8:5",
+          "label": "Who comes up from the wilderness? Under the apple tree"
+        },
+        {
+          "range": "8:6-7",
+          "label": "The woman: set me as a seal; love strong as death"
+        },
+        {
+          "range": "8:8-9",
+          "label": "The brothers: what shall we do for our little sister?"
+        },
+        {
+          "range": "8:10",
+          "label": "The woman: I am a wall, and I found peace"
+        },
+        {
+          "range": "8:11-12",
+          "label": "Solomon's leased vineyard and her own (speaker probably the woman)"
+        },
+        {
+          "range": "8:13",
+          "label": "The man: let me hear your voice"
+        },
+        {
+          "range": "8:14",
+          "label": "The woman: make haste, my beloved, like a gazelle"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter is a run of short pieces that echo the rest of the book.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "8:1-4",
+            "text": "Her wish, his embrace, the charge"
+          },
+          {
+            "label": "2",
+            "ref": "8:5-7",
+            "text": "Coming up from the wilderness; love strong as death"
+          },
+          {
+            "label": "3",
+            "ref": "8:8-12",
+            "text": "The brothers, the wall, the vineyards"
+          },
+          {
+            "label": "4",
+            "ref": "8:13-14",
+            "text": "The last exchange"
+          }
+        ],
+        "notes": [
+          "**Echoes of chapter 2:** the embrace and charge (vv. 3–4) repeat 2:6–7, and v. 14 repeats 2:17 with “mountains of spices” for “mountains of Bether.” The charge is now shorter. The roes and hinds are gone, and the Hebrew asks “why” (*mah*) they should stir up love.",
+          "**My vineyard:** “my vineyard, which is mine” (v. 12) is the same Hebrew as “mine own vineyard” in 1:6, and the verb “keep” (*natar*) occurs in the Song only in these two places, twice each. In chapter 1 she had not kept her own vineyard. Now she holds it.",
+          "**Peace and Solomon:** she becomes one who found *shalom*, “peace” (v. 10, KJV “favour”), just before Solomon (*Shelomoh*) is named in vv. 11–12, the last of his seven mentions in the book."
+        ]
+      },
+      "unit": {
+        "current": [
+          "praise",
+          "seal"
+        ],
+        "notes": [
+          "Verses 1–4 close the section of praise with the last charge to the daughters of Jerusalem. The question of v. 5 repeats 3:6 and opens the book's last section (8:5–14), a series of short pieces that ends with no wedding scene and no final union, only a call to the beloved to hurry away.",
+          "**Back:** the vineyard of 1:6 and the closing call of 2:17. **Elsewhere:** Isaiah's song of the vineyard (Isaiah 5:1–7) uses the same image for Israel."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation manuscript",
+          "date": "c. 1832",
+          "text": "The manuscript note recorded at chapter 1 marks the Song as not inspired, and the Bible Dictionary repeats it. The Latter-day Saint edition adds only a chapter heading taken from v. 7 (“Many waters cannot quench love”), a Topical Guide link to Cruelty at v. 6, and “gazelle, fawn” as alternatives for “roe” and “hart” in v. 14. The Church publishes no allegorical reading of the closing chapter.",
+          "cite": "Old Testament Revision 2, p. 97; Bible Dictionary, “Song of Solomon”; Song of Solomon 8, heading and footnotes"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The Talmud lists v. 6 among requests made improperly. Israel asked to be a seal on God's heart and arm, but heart and arm are sometimes seen and sometimes covered. God answered with something better, always in view: “Behold, I have graven thee upon the palms of my hands” (Isaiah 49:16).",
+          "cite": "Taanit 4a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum to the Song of Songs",
+          "date": "c. AD 600–800",
+          "text": "The Aramaic paraphrase ends at the end of days. Israel asks the King Messiah to be as a brother and to lead them up to the Temple, and binds tefillin on the left hand and head for v. 3. In v. 6 Israel asks to be set as a signet ring on God's heart and arm so as never to be exiled again, and God answers in v. 7 that even if all the nations gathered like the waters of the sea, they could not quench his love. The brothers of v. 8 become angels planning for the war against Gog.",
+          "cite": "Targum Song of Songs 8:1–3, 6–9"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of Songs Rabbah",
+          "date": "c. 6th century AD",
+          "text": "The little sister of v. 8 is read two ways. In one she is Israel: just as no one punishes a child for what it does, the Day of Atonement wipes away Israel's sins each year. In another, Rabbi Berekhya makes her Abraham, who did good deeds as a child, and “the day when she shall be spoken for” is the day Nimrod ordered him thrown into the furnace, a story Genesis itself does not tell.",
+          "cite": "Song of Songs Rabbah 8:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi takes Solomon's vineyard (v. 11) as Israel, as in Isaiah 5:7, and the keepers as the four kingdoms that ruled it, Babylon, Media, Greece and Edom, who took its fruit in taxes. On the day of judgment God will say the vineyard is still his, and the nations will hand back the thousand and add more. In v. 13 the one who dwells in the gardens is Israel scattered in exile, sitting in synagogues and houses of study while the angels listen.",
+          "cite": "Rashi on Song of Songs 8:11–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud (Resh Lakish)",
+          "date": "c. AD 500",
+          "text": "Rabbi Shimon ben Lakish reads the last two verses as a lesson for students. When two scholars listen to each other as they debate the law, God hears their voices, as v. 13 says: the companions hearken, “cause me to hear it.” When they do not listen to each other, they drive the divine Presence away from Israel, and v. 14 follows, where the beloved is told to hurry away. The book's open ending becomes a warning about how people study together.",
+          "cite": "Shabbat 63a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ambrose, On the Mysteries",
+          "date": "c. AD 390",
+          "text": "Explaining baptism to new Christians in Milan, Ambrose reads v. 5 from the Greek, where the woman comes up “made white”: the daughters of Jerusalem see the Church in her white baptismal robes and ask how one so dark is suddenly white. In v. 6 Christ asks the newly washed Church to set him as a seal on her heart, so that her faith and works show his image, and he prays that no persecution lessen the love that many waters cannot quench.",
+          "cite": "On the Mysteries 7.35, 41 (NPNF 2.10)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, Exposition on Psalm 122",
+          "date": "c. AD 407",
+          "text": "Preaching on the prayer for peace within Jerusalem's walls (Psalm 122:7), Augustine says the city's strength is its love and quotes v. 6. Fire, waves and the sword can be resisted, but no one resists death, and that is the measure of love's strength. He adds that “love creates a sort of death in us,” killing what we were so that we become what we were not, and cites Galatians 6:14 and Colossians 3:3.",
+          "cite": "Exposition on Psalm 122 (Vulgate 121), 12 (NPNF 1.8)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on First Corinthians",
+          "date": "c. AD 392",
+          "text": "Preaching on Paul's hymn to love (1 Corinthians 13), Chrysostom says that love makes the fierce gentle and the wanton chaste. A man who loves his own wife as he should will not even look at another woman, however inclined to lust he may be, and he cites v. 6 as proof that love is strong as death. Unfaithfulness, he concludes, comes from nothing but a lack of love. Among the early readers he is one of the few who applies the verse to love between husband and wife.",
+          "cite": "Homily 33 on 1 Corinthians, 9 (NPNF 1.12)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 22 to Eustochium",
+          "date": "AD 384",
+          "text": "Jerome's long letter on virginity ends with this chapter. He tells Eustochium to set her mind on paradise, where she will hear her Spouse ask to be set as a seal on her heart and arm, and where she will answer with v. 7, that many waters cannot quench love. The letter that began with the bride being brought into the king's chamber closes with the Song's own climax.",
+          "cite": "Letter 22.41 (NPNF 2.6)"
+        }
+      ]
+    }
+  }
+}
