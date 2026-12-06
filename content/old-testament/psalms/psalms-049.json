@@ -1,0 +1,197 @@
+{
+  "book": "Psalms",
+  "chapter": 49,
+  "status": "draft",
+  "overview": "A wisdom teacher calls the whole world, rich and poor together, to hear a riddle set to the harp. Why should he fear the powerful men who trust in their money? No one can pay God a ransom for a brother's life, the price is too high, and wise man and fool alike die and leave their wealth to others. They name their lands after themselves, yet they go down to the grave like sheep with death as their shepherd. “But God will redeem my soul from the power of the grave” (v. 15), for he will receive him. So the reader need not be afraid when a neighbor grows rich.\n\nWatch the refrain. Verses 12 and 20 say almost the same thing, but the closing line adds that the man in honor “understandeth not.” The psalm does not condemn wealth; it condemns wealth without understanding.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “A Psalm for the sons of Korah,” the Levite singers (see Psalm 48). The speaker presents himself as a teacher of wisdom (vv. 3–4)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. The psalm names no king, war or event. Its questions about the fate of the rich after death are shared with Job and Ecclesiastes and do not fix a date."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew wisdom poetry. The speaker calls it a *mashal* (“parable”) and a *chidah* (“dark saying,” riddle), sung on the harp (v. 4). *Selah* comes after vv. 13 and 15."
+    },
+    {
+      "label": "First audience",
+      "text": "Addressed to “all ye inhabitants of the world… rich and poor, together” (vv. 1–2), but sung in Israel's worship, where the poor faced richer neighbors who oppressed them (v. 5)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "No narrative setting. The scenes are a rich man's estate named after him, his funeral and his grave."
+    }
+  ],
+  "hermeneutics": "Assyrian kings named cities after themselves. Sargon II laid the foundations of Dur-Sharrukin, “Fortress of Sargon,” in 717 BC and moved his court there in 706, before it was finished. The next year he was killed in battle in Anatolia, and his army could not recover his body, so he received no proper burial. His son Sennacherib left the new capital and moved the government to Nineveh, about 20 km away. The city named for him was abandoned within a century. That is the pattern of vv. 11–12: “they call their lands after their own names,” and yet the man in honor “abideth not.”\n\nRich burials show the opposite hope. In the Royal Cemetery at Ur (about 2600 BC), excavated by Leonard Woolley in 1922–34, Queen Puabi was buried in gold, silver, lapis lazuli and carnelian, with a bull-headed lyre, and the death pits held armed guards and attendants laid out in rows. The tombs assume that wealth and servants can follow their owner below. Verse 17 answers: “when he dieth he shall carry nothing away,” and his glory will not go down after him. The Hebrew verb for “carry away” is *laqach*, “take,” the same verb used two verses earlier for God: “he shall receive me” (v. 15). The rich man takes nothing with him; the faithful man is taken by God.",
+  "breakdown": [
+    {
+      "range": "49:1-4",
+      "label": "Hear, all peoples: a riddle set to the harp"
+    },
+    {
+      "range": "49:5-9",
+      "label": "No one can ransom a brother from death"
+    },
+    {
+      "range": "49:10-12",
+      "label": "Wise and foolish die; their estates outlast them"
+    },
+    {
+      "range": "49:13-15",
+      "label": "Death shepherds the proud, but God redeems me"
+    },
+    {
+      "range": "49:16-20",
+      "label": "Do not fear the rich: they carry nothing away"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "After an opening call (vv. 1–4), two panels run in the same order, each ending in the refrain.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "49:5-9",
+          "text": "No man can redeem his brother"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "49:13-15",
+          "text": "But God will redeem my soul"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "49:10-11",
+          "text": "They leave their wealth to others"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "49:16-19",
+          "text": "He shall carry nothing away"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "49:12",
+          "text": "Refrain: man in honour “abideth not”"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "49:20",
+          "text": "Refrain: man in honour “understandeth not”"
+        }
+      }
+    ],
+    "notes": [
+      "**Redeem:** *padah* comes twice in v. 7 for what no man can do, and once in v. 15 for what God will do.",
+      "**Refrain:** “abideth” (*yalin*, v. 12) and “understandeth” (*yavin*, v. 20) differ by a single Hebrew letter. The Greek translators read “understands” both times.",
+      "**Take:** *laqach* in v. 15 (“receive me”) and v. 17 (“carry… away”) sets God's taking against the rich man's empty hands."
+    ]
+  },
+  "unit": {
+    "current": "korah",
+    "notes": [
+      "Psalm 49 closes the first Korah group in Book Two (42–49). After three psalms on God's city and kingship (46–48), it turns from the nations to the individual and from the city to the grave, and the next psalm (50, the first of Asaph) opens a new voice.",
+      "**Elsewhere:** Psalm 73 wrestles with the same prosperity of the wicked and ends with the same verb, “afterward receive me to glory” (73:24). Ecclesiastes 5:15 and Job 1:21 share the conviction that a man takes nothing with him."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "LDS edition chapter heading",
+      "date": "1979; 2013 edition",
+      "text": "The heading in the Church's edition summarizes the psalm in two claims: men cannot be ransomed or redeemed by wealth, for God alone can redeem a soul from the grave, and the glory of a rich man ceases with his death. The footnote on “the redemption of their soul is precious” (v. 8) points to the Topical Guide entry Worth of Souls.",
+      "cite": "Psalm 49 chapter heading; 49:8 footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes",
+      "date": "1979; 2013 edition",
+      "text": "The footnote on v. 15 gathers passages on redemption from death and the fall. Hosea 13:14 has God ransom his people from the power of the grave. Alma the Younger testifies that he has “been redeemed of the Lord” and is born of the Spirit (Mosiah 27:24–26). D&C 93:38, Moses 5:9 and the third Article of Faith speak of God redeeming all mankind from the fall through Christ, so the psalmist's personal hope is read as part of that larger plan.",
+      "cite": "Psalm 49:15 footnote a; Hosea 13:14; Mosiah 27:24–26; D&C 93:38; Moses 5:9"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "c. AD 300–900",
+      "text": "The midrash opens with Ecclesiastes 11:7, “Truly the light is sweet.” Rabbi Isaac says the sweet light is that of the world to come, which only those with good deeds will see, while Rabbi Abba says it is the Torah, which Proverbs 6:23 calls light. When God rewards Israel for its labor in Torah, Israel will tell the nations who mocked that labor to come and see the reward. That is why the psalm summons all peoples to hear “this,” and *zot*, “this,” is the Torah (Deuteronomy 4:44).",
+      "cite": "Midrash Tehillim 49:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi takes the riddle of v. 5 as a question: why should I fear in the day of judgment? Because the sins I tread under my heels, the ones I treat as minor, surround me and condemn me. On v. 11 he gives examples of men who named places after themselves: Cain named a city for his son Enoch (Genesis 4:17), Antiochus built Antioch, and Seleucus built Seleucia.",
+      "cite": "Rashi on Psalm 49:6, 12 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi; Ibn Ezra",
+      "date": "11th–12th century",
+      "text": "Rashi reads “he shall receive me” (v. 15) as a promise within this life: God will redeem me from going down to the grave, for he will take me while I live, to walk in his ways. Ibn Ezra, by contrast, calls this psalm very important, because it explains the light of the world to come and the undying soul of the wise. The two readings mark the range of Jewish interpretation of the verse, from deliverance in this life to life beyond death.",
+      "cite": "Rashi on Psalm 49:16; Ibn Ezra on Psalm 49:1 (Hebrew numbering)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Septuagint",
+      "date": "c. 3rd–2nd century BC",
+      "text": "The Greek reads v. 7 as a question: “A brother does not redeem, shall a man redeem?” In v. 11 it makes their graves their houses for ever, probably reading a Hebrew word for graves where the traditional Hebrew text has “inward thought.” Both refrains end alike: the man in honor understands not, and is like the senseless cattle.",
+      "cite": "Psalm 48:8, 12, 13, 21 LXX (Brenton)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "Working from the Greek question, Augustine asks who the brother is who, if he does not redeem, no man can. He answers that it is Christ, who said after his resurrection, “Go tell my brethren” (Matthew 28:10). Whoever calls God Father has Christ for a brother and need not fear in the evil day, because he relies neither on his own virtue nor on his riches.",
+      "cite": "Expositions on the Psalms, Psalm 49 (Latin 48), First Part, 8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "On v. 10, where wise and foolish perish together and leave their wealth to others, Augustine turns to the unjust steward of Luke 16, who made friends with his master's money before he lost his post. Boys put coins in a money-box they cannot see into and do not think them lost, he says, so place your riches in the hand of Christ by giving to the needy, and store in summer against the winter of the last day.",
+      "cite": "Expositions on the Psalms, Psalm 49 (Latin 48), First Part, 12; Luke 16:1–9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "On v. 14, where death feeds on them, his Latin reads that death is their shepherd. If Christ is life, he says, the devil is death, not because he is death itself but because death came through him. Unbelievers have death for their shepherd; believers have life for theirs, and the righteous will reign over the proud in the morning.",
+      "cite": "Expositions on the Psalms, Psalm 49 (Latin 48), Second Part, 1–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400–420",
+      "text": "On v. 17 he answers those who spend their money on a marble tomb as something they take with them. The body feels nothing of its fine linen and spices, he says, and the rich man of Luke 16 did not appear in the flames in his fine linen. Give something to the spirit, he says, and you have given something to the dead.",
+      "cite": "Expositions on the Psalms, Psalm 49 (Latin 48), Second Part, 6; Luke 16:19–24"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org: Psalm 49 heading and footnotes",
+      "Septuagint Psalm 48, Brenton (1851), ebible.org",
+      "Wikipedia ‘Sargon II’ and ‘Dur-Sharrukin’ (citing Elayi 2017; Frahm 2017); Wikipedia ‘Royal Cemetery at Ur’ (citing Woolley 1934)",
+      "Midrash Tehillim 49 (Hebrew, Sefaria; paraphrased); Rashi on Psalms 49 (Judaica Press, Sefaria); Ibn Ezra on Psalms 49 (Sefaria community translation; paraphrased)",
+      "Augustine, Expositions on the Psalms 49 (Latin 48), NPNF 1/8, newadvent.org"
+    ],
+    "checks": [
+      "NUMBERING: Hebrew counts the superscription as v. 1, so Hebrew 49:2–21 = KJV 49:1–20. Rashi, Ibn Ezra and Midrash references are given in Hebrew numbering. LXX is Psalm 48 (Brenton vv. 2–21); Augustine's Latin is Psalm 48.",
+      "VERIFIED (KJV/LDS text): Psalm 49:1–20; Psalm 73:24; Genesis 4:17; 5:24; Hosea 13:14; Mosiah 27:24–26; D&C 93:38; Moses 5:9; Ecclesiastes 5:15; Job 1:21; Matthew 28:10; Luke 16:19–24.",
+      "VERIFIED (WLC, heb.py --book Ps): padah (6299) at KJV v. 7 (twice) and v. 15; pidyon v. 8; Sheol (7585) KJV v. 14 (twice) and v. 15; yalin (3885) v. 12 vs yavin (995) v. 20; laqach (3947) vv. 15, 17; qirbam ‘inward thought’ v. 11 (LXX probably read qivram ‘their graves’); Selah after vv. 13, 15.",
+      "VERIFIED (Church footnotes, Dec 2026): heading as paraphrased; 5a IE persecutors; 8a TG Worth of Souls; 11a Gen. 4:17; 15a Hosea 13:14; Mosiah 27:24 (24–26); D&C 93:38; Moses 5:9; A of F 1:3; 15b TG Eternal Life.",
+      "VERIFIED (online texts, Dec 2026): Midrash Tehillim 49:1 (R. Yitzhak: sweet light of the world to come, Judg 5:31; R. Abba: Torah as light, Prov 6:23; Israel tells nations ‘see its reward’; zot = Torah, Deut 4:44); Rashi 49:6 (sins trodden with heels), 49:12 (Enoch, Antioch, Seleucia), 49:16 (take me in my lifetime to go in His ways); Ibn Ezra 49:1 (light of world to come, undying soul); LXX vv. 8, 12, 13, 21 as quoted; Augustine Enarr. 48, First Part 8 (brother = Christ, Matt 28:10; relies not on virtue or riches), 12 (unjust steward, money-box, store in summer), Second Part 1–3 (death their shepherd; devil = death; righteous reign in the morning), 6 (marble tomb; rich man in Luke 16).",
+      "VERIFIED (secondary): Dur-Sharrukin foundations 717, court moved 706, Sargon killed in Tabal 705, body not recovered, capital moved to Nineveh about 20 km south, abandoned a century later; Ur Royal Cemetery c. 2600 BC, Woolley 1922–34, Puabi's jewelry of gold, silver, lapis lazuli, carnelian; armed guards and attendants in death pits.",
+      "CLASH CHECK (Dec 2026): psalms-073 already uses b. Shabbat 31b on Ps 49:13 (fat on the kidneys), so it is omitted here; psalms-073 also makes the laqach/Enoch link for 73:24, so here laqach is used only for the contrast inside Ps 49 (vv. 15, 17). 2-kings-017 uses Dur-Sharrukin's cylinder for the deportees; here only the self-naming and Sargon's unburied death. ecclesiastes-003 cites Ps 49:12, 20 in passing. No other chapter uses the Ur Royal Cemetery, Midrash Tehillim 49, Rashi or Ibn Ezra on Psalm 49, or Augustine on Psalm 49."
+    ]
+  }
+}

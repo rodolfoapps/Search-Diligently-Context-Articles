@@ -1,0 +1,156 @@
+{
+  "book": "Psalms",
+  "chapter": 61,
+  "status": "draft",
+  "overview": "A voice calls to God “from the end of the earth,” its heart overwhelmed, asking to be led to a rock higher than itself. It remembers God as shelter and strong tower and asks to live in his tent for ever, under the cover of his wings (vv. 1–4). Then the tone turns. God has heard the singer’s vows and given him the inheritance of those who fear his name. The psalm prays for the king’s long life, asks that mercy and truth guard him, and promises praise every day as the vows are paid (vv. 5–8).\n\nThe speaker moves from “I” to “the king” and back again. With the title, David prays for himself in the third person. Without it, the same lines let anyone far from the temple pray for the king of David’s house, whoever he might be.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”), set “upon Neginah,” a stringed instrument. The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition places it in David’s reign, often during Absalom’s revolt; the prayer for the king (vv. 6–7) points to the monarchy, and some scholars read v. 2 as a voice from exile."
+    },
+    {
+      "label": "Language",
+      "text": "Biblical Hebrew poetry."
+    },
+    {
+      "label": "First audience",
+      "text": "Temple singers (the title is addressed “To the chief Musician”) and worshippers who prayed for the king."
+    }
+  ],
+  "hermeneutics": "Verses 6–7 borrow the language of royal courts. Kings across the region were wished endless life. New Kingdom pharaohs called their mortuary temples “mansions of millions of years,” and the Ramesseum at Thebes was named the House of Millions of Years of Ramesses II. Israel used the same courtesy: Bathsheba bows before David with “Let my lord king David live for ever” (1 Kings 1:31). The psalm asks the same for its king, years “as many generations” and a life “before God for ever,” but it names what will keep him alive. Mercy and truth are to be appointed as his guards, as in the proverb “Mercy and truth preserve the king” (Proverbs 20:28).\n\nThe speaker cries “from the end of the earth” (v. 2). An Israelite far from Jerusalem still prayed toward it. Solomon’s dedication prayer asks God to hear captives who pray toward their land, the chosen city and the house (1 Kings 8:47–48). Daniel prays three times a day at a window open toward Jerusalem (Daniel 6:10), and Jonah, cast out of God’s sight, says he will look again toward the holy temple (Jonah 2:4). Psalm 61 belongs to that kind of prayer. The singer is faint and far away, and what he asks for is to be back in God’s tent (v. 4).",
+  "breakdown": [
+    {
+      "range": "61:1-2",
+      "label": "A cry from the end of the earth"
+    },
+    {
+      "range": "61:3-4",
+      "label": "Shelter, tower, tent and wings"
+    },
+    {
+      "range": "61:5-7",
+      "label": "Vows heard; long life for the king"
+    },
+    {
+      "range": "61:8",
+      "label": "Praise for ever, vows paid daily"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the psalm moves in two halves, divided by the Selah after v. 4.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "61:1-4",
+        "text": "Plea from far away; trust in God’s shelter"
+      },
+      {
+        "label": "2",
+        "ref": "61:5-8",
+        "text": "Vows heard; prayer for the king; praise"
+      }
+    ],
+    "notes": [
+      "**Vows** open and close the second half: God has heard them (v. 5), and the singer will pay them day by day (v. 8). The Hebrew *neder* occurs only in those two verses.",
+      "**For ever** (*le‘olam*) links the halves: the singer will live in God’s tent for ever (v. 4), and the king will abide before God for ever (v. 7).",
+      "**Shift of person:** “I” (vv. 1–5, 8) gives way to “the king” and “his years” (vv. 6–7), then returns."
+    ]
+  },
+  "unit": {
+    "current": "david-second",
+    "notes": [
+      "Psalm 61 begins a run of four short prayers of David (61–64) between the *miktam* psalms (56–60) and the songs of praise that open at 65. Like its neighbors it calls God *Elohim*, never LORD.",
+      "**Back:** the prayer for the king echoes 21:4, where the king asked life and received “length of days for ever and ever.” **Forward:** Psalm 63 also ends with “the king” rejoicing in God (63:11), and 72 closes the collection with a prayer for the king."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "3rd–2nd century BC",
+      "text": "The Greek reads v. 2 as already answered: “thou liftedst me up on a rock, thou didst guide me” (Brenton 60:3). The title places the psalm among the hymns of David, and v. 7 ends with a question, which of them will seek out his mercy and truth? Augustine’s Latin follows the Greek, so early Christian readers heard the psalm as a prayer whose answer had begun.",
+      "cite": "Psalm 60:1, 3, 8 LXX (Brenton, 1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "c. 4th–6th century AD",
+      "text": "The Aramaic Targum makes vv. 6–7 openly messianic. Where the Hebrew asks God to add days to the days of the king, the Targum adds them to the days of the King Messiah, whose years will be like the generations of this world and of the world to come. A prayer for a Davidic king of the past becomes a hope for the coming son of David.",
+      "cite": "Targum Psalms 61:7 (Hebrew numbering; KJV 61:6)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yevamot",
+      "date": "c. AD 500",
+      "text": "The Talmud asks how anyone can dwell in God’s tent in two worlds at once, reading the plural of *le‘olamim* in v. 4 (Hebrew v. 5). Its answer: David asked that his teachings be repeated in his name in this world after he had gone to the next. Rabbi Yohanan adds that when a scholar is quoted by name, his lips move in the grave. The passage explains why Rabbi Yohanan was angry when a student taught his rulings without naming him.",
+      "cite": "Yevamot 96b–97a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Eruvin",
+      "date": "c. AD 500",
+      "text": "Rava bar Mari reads the word for “prepare” in v. 7 (*man*) as food portions: a man is enthroned before God for ever when he provides mercy and truth by feeding others. The Talmud uses this to explain why Rabbi Judah the Prince and Rabbi Akiva honored the wealthy. The verse becomes a reason to respect those who use wealth for others. Rashi reads the same word plainly as “prepared,” the verb used when God prepared a gourd for Jonah (Jonah 4:6).",
+      "cite": "Eruvin 86a"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "compiled c. 9th–13th century",
+      "text": "The midrash on Psalms asks how long a person should stand in prayer and answers with v. 2: until the heart grows faint, as in Psalm 102:1. It identifies the rock higher than I as Jerusalem, built ever higher like the temple’s winding stair (Ezekiel 41:7). The congregation of Israel tells God it does not want to live with the enemy but in his tent for ever. The midrash backs this with Psalm 84:10, where a day in God’s courts outweighs a thousand in the tents of wickedness.",
+      "cite": "Midrash Tehillim 61:2–3"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads the end of the earth as David’s distance from his troops in battle. On v. 6 he has David ask that, if he was destined to die young, days be added until he reaches seventy, the span of every generation (Psalm 90:10). He takes the tent of v. 4 as a share in this world and the world to come, the same two worlds the Talmud and the Targum find here.",
+      "cite": "Rashi on Psalm 61:3, 5, 7 (Hebrew numbering)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "Augustine asks what single man could cry from the ends of the earth, and answers that it is Christ’s body, the Church spread from east to west. He ties the verse to Psalm 2:8, where the Son is promised the uttermost parts of the earth as his possession. The voice is one because Christ is one, and the many members speak in it. The heart is vexed, he adds, because life in this sojourning cannot be without temptation, and no one is crowned who has not striven.",
+      "cite": "Exposition on Psalm 61 (LXX 60), 1–2 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "The sermon was preached on a day when the Gospel reading was Christ’s temptation in the wilderness (Matthew 4). Augustine takes the rock of v. 2 as Christ, citing “that Rock was Christ” (1 Corinthians 10:4) and the rock on which the Church is built (Matthew 16:18). Because Christ was tempted, the members overcome the devil in him. The tower of v. 3 is Christ again, a refuge the devil’s darts cannot follow.",
+      "cite": "Exposition on Psalm 61 (LXX 60), 3–4 (NPNF)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 415",
+      "text": "His Latin of v. 4 calls the speaker a sojourner in God’s tabernacle, and Augustine dwells on the word. In this life believers are sojourners who will one day be told to move on, but in the Father’s house there are mansions (John 14:2) where no one is told to leave. The Church must stay on earth a long time, he argues, to gather all her children, so she sojourns in the tent until the end of the world. Meanwhile she lives under the shade of God’s wings, protected from the heat of the world.",
+      "cite": "Exposition on Psalm 61 (LXX 60), 5 (NPNF)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV text via scripts/tools/showv.py",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Ps",
+      "churchofjesuschrist.org, Psalm 61 footnotes (2a–8a)",
+      "Septuagint Psalm 60 (Brenton 1844, ebible.org/eng-Brenton/PSA060.htm)",
+      "Targum Psalms 61:7 (Aramaic, Mikraot Gedolot, sefaria.org); b. Yevamot 96b–97a; b. Eruvin 86a (William Davidson ed.); Midrash Tehillim 61 (Feuer translation, sefaria.org); Rashi on Psalms 61 (Judaica Press, Rosenberg)",
+      "Augustine, Exposition on Psalm 61 (newadvent.org/fathers/1801061.htm)",
+      "Ramesseum ‘House of millions of years’ and New Kingdom mortuary temples as ‘mansions of millions of years’: Wikipedia ‘Ramesseum’ and ‘Mortuary temple’ (citing Wilkinson, Complete Temples of Ancient Egypt)"
+    ],
+    "checks": [
+      "NUMBERING: Hebrew 61:1 is the superscription, so Hebrew verse numbers run one ahead of the KJV. All references in the tabs use KJV numbers.",
+      "VERIFIED (WLC, heb.py --book Ps): neder (5088) 2x, Heb 61:6, 9 = KJV 61:5, 8; le‘olam (5769) 2x, Heb 61:5, 8 = KJV 61:4, 7; Selah (5542) 1x, Heb 61:5 = KJV 61:4; Elohim 3x (KJV vv. 1, 5, 7), YHWH 0x; title ‘al neginat.",
+      "VERIFIED (KJV text): Psalm 61:1–8; 2:8; 21:4; 63:11; 90:10; 102:1; 1 Kings 1:31; 8:47–48; Daniel 6:10; Jonah 2:4; Proverbs 20:28; Ezekiel 41:7; Matthew 16:18; 1 Corinthians 10:4; John 14:2 (Augustine); Psalm 84:10; Jonah 4:6.",
+      "VERIFIED (Church footnotes, Dec 2026): 61:2a TG Rock; 3a Prov. 18:10; 5a TG Vow; 7a Ps. 40:11; 8a Ps. 50:23. No Restoration scripture or JST change is footnoted, so the Restoration group is left out.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 60:1 (‘among the Hymns of David’), 60:3 (‘thou liftedst me up on a rock, thou didst guide me’), 60:8 (‘which of them will seek out his mercy and truth?’); Targum Ps 61:7 Aramaic ‘yomin ‘al yomei malka meshicha … hekh darei ‘alma hadein we-darei ‘alma de-ateh’ (my translation); Yevamot 96b–97a (Rav Yehuda in the name of Rav; Ps 61:5 two worlds; R. Yohanan in the name of R. Shimon b. Yohai, lips move in the grave; R. Yohanan’s anger at R. Elazar); Eruvin 86a (Rava bar Mari; man = portions; Rabbi and R. Akiva honored the wealthy); Midrash Tehillim 61:2 (R. Yehudah, until the heart faints, Ps 102:1), 61:3 (rock = Jerusalem, Ezek 41:7; Knesset Yisrael, Ps 61:5; Ps 26:8; Ps 84:11 Heb = KJV 84:10); Rashi 61:8 (man = preparation, Jonah 4:6); Rashi 61:3 (far from my men in battle), 61:5 (this world and the world to come), 61:7 (if decreed to die young, add days to seventy); Augustine Ps 61 §1–2 (one man, Church from east to west; Ps 2:8; life in this sojourning cannot be without temptation; none crowned except he has striven), §3 (Gospel of the temptation read; ‘in Him we overcome the devil’; Matt 16:18; 1 Cor 10:4), §4 (tower = Christ; devil’s darts), §5 (sojourner; ‘Remove’; mansions John 14:2; Church here even unto the end to gather all her sons; shade of wings).",
+      "VERIFIED (secondary): Ramesseum originally called ‘House of millions of years of Usermaatra-setepenra …’; New Kingdom mortuary temples called ‘mansions of millions of years’ (Wikipedia, citing Wilkinson 2000). REVIEWER NOTE: the Targum of Psalms is usually dated broadly (4th–6th century or later); the date given is approximate. Midrash Tehillim date is the usual broad range.",
+      "CLASH CHECK (Dec 2026): ruth-002 uses Isis’s protective wings, numbers-030 the Punic votive formula, 1-kings-001 the ‘let the king live’ cry as a structure note, joshua-020 and numbers-035 sanctuary asylum; none is used as this chapter’s point. 1 Kings 1:31 is cited here only as an example of the courtesy. ‘Mansions of millions of years’, Yevamot 96b, Eruvin 86a, the Targum’s King Messiah at 61:7 and Midrash Tehillim 61 appear in no other chapter."
+    ]
+  }
+}

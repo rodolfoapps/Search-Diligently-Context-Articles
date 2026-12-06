@@ -1,0 +1,171 @@
+{
+  "book": "Psalms",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "A blessed man is described first by what he refuses: he does not walk in the counsel of the ungodly, stand in the way of sinners, or sit in the seat of the scornful. His delight is the law of the LORD, which he meditates on day and night, and he is like a tree planted by rivers of water, green and fruitful in its season. The ungodly are chaff that the wind drives away. They will not stand in the judgment, and their way will perish, while the LORD knows the way of the righteous.\n\nThe first psalm is not a prayer. It has no title, names no speaker, and asks God for nothing. It stands at the door of the book as instruction, setting the reader at a fork between two kinds of life before a single prayer has been said.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "No superscription; the psalm names no author. Together with Psalm 2 it stands untitled at the head of Book One, which is otherwise headed by David’s name."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Many scholars think it was written or placed here as an introduction when the Psalter was collected, perhaps after the exile; others date it earlier."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The Church’s footnote glosses “law” (*torah*, v. 2) as “teaching, direction, doctrine.” Hebrew and KJV verse numbers agree in this psalm."
+    },
+    {
+      "label": "First audience",
+      "text": "Readers and singers of the collected Psalms. It addresses no one by name and describes rather than commands."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Jeremiah 17:5–8 sets the same tree planted by the waters beside a man who trusts in man, pictured as a shrub in the desert."
+    }
+  ],
+  "hermeneutics": "Trees beside water channels were the pride of irrigated lands. Ashurnasirpal II of Assyria (883–859 BC) records on his Banquet Stele that he dug a canal from the Upper Zab, cutting through a mountain to bring it, watered the meadows of the Tigris, and planted orchards with every kind of fruit tree around his new capital at Kalhu. In the hill country of Israel most trees lived on rain and suffered in a dry year. The tree of v. 3 is not wild. It is “planted” by “rivers of water,” channels that keep running when the rain stops, so its leaf stays green and it bears in its season. The picture is of a cultivated tree, set in place by someone who meant it to thrive, drawing on a source that does not depend on the weather.\n\nReading in the ancient world was normally done aloud. Joshua is told that the book of the law “shall not depart out of thy mouth” and that he is to meditate in it day and night (Joshua 1:8), the same pairing as v. 2. The king of Deuteronomy 17:18–19 was to keep his own copy of the law and read in it all the days of his life, and centuries later Philip could hear the Ethiopian reading Isaiah in his chariot (Acts 8:30). The man of v. 2 is not lost in silent thought. He is sounding out a written text again and again, so that study and recitation are one act and the words are learned by heart.",
+  "breakdown": [
+    {
+      "range": "1:1-2",
+      "label": "The blessed man: what he refuses and what he loves"
+    },
+    {
+      "range": "1:3",
+      "label": "Like a tree planted by rivers of water"
+    },
+    {
+      "range": "1:4-5",
+      "label": "The ungodly: chaff that will not stand in judgment"
+    },
+    {
+      "range": "1:6",
+      "label": "Two ways: one known by the LORD, one perishing"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: “way” frames the psalm, and inside the frame two unequal panels set the righteous against the ungodly.",
+    "frame": {
+      "open": {
+        "ref": "1:1",
+        "text": "Blessed is the man… nor standeth in the way of sinners"
+      },
+      "close": {
+        "ref": "1:6",
+        "text": "The way of the righteous… the way of the ungodly shall perish"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "1:1-3",
+        "text": "The righteous: refusals, delight, the tree"
+      },
+      {
+        "label": "2",
+        "ref": "1:4-5",
+        "text": "The ungodly: “not so,” chaff, no standing"
+      }
+    ],
+    "notes": [
+      "**Way:** the Hebrew *derek* comes in v. 1 and twice in v. 6. The psalm begins with the way the blessed man avoids and ends with the two ways, one known and one lost.",
+      "**Unequal panels:** the righteous get three verses and a full picture; the ungodly get the blunt “not so” (v. 4) and a single image, and they are gone.",
+      "**Alphabet:** in Hebrew the psalm’s first word begins with *aleph* and its last word with *tav*, the first and last letters of the alphabet."
+    ]
+  },
+  "unit": {
+    "current": "gateway",
+    "notes": [
+      "Psalms 1 and 2 form the gateway to the Psalter. Neither has a title, “Blessed” (*ashrei*) opens 1:1 and closes 2:12, and the way that perishes in 1:6 returns in 2:12, where the kings may “perish from the way.” Psalm 1 sets the reader before the law; Psalm 2 sets the nations before the LORD’s king. Book One also ends as it began, with “Blessed is he” (41:1) before its closing doxology.",
+      "**Back:** Moses sets before Israel “life and good, and death and evil” (Deuteronomy 30:15), the same two ways. **Forward:** Psalm 119 opens with “Blessed are the undefiled in the way” and spends 176 verses on delight in the law."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to “whatsoever he doeth shall prosper” (v. 3) gathers the Book of Mormon’s repeated covenant promise. King Benjamin tells his sons to keep the commandments so that they may prosper in the land (Mosiah 1:7), and the Lord’s word to Lehi, quoted in Alma 50:20, sets prospering against being cut off from his presence. The note adds Helaman 12:1, where the Lord prospers those who trust him, and D&C 9:13, so the psalm’s single line becomes a promise repeated across Restoration scripture.",
+      "cite": "Psalm 1:3, footnote; Mosiah 1:7; Alma 50:20; Helaman 12:1; D&C 9:13"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to “chaff” (v. 4) points, besides Job, Hosea and Psalm 83, to Mormon 5:16–18. Mormon says the descendants of his people, without Christ and God in the world, are “driven about as chaff before the wind,” and widens the picture to a ship tossed with no sail or anchor. The psalm’s image of the ungodly becomes his lament for a people who once had Christ for their shepherd.",
+      "cite": "Psalm 1:4, footnote; Mormon 5:16–18"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "Rabbi Yohanan teaches that every psalm dear to David opened with “happy” (*ashrei*) and closed with it, and he proves it from 1:1 and 2:12, so the first two psalms count as one. The Talmud needs that count twice. It makes “Let the words of my mouth” (19:14) come after eighteen psalms, matching the Eighteen Benedictions of the daily prayer, and it makes Psalm 104, the first to end with “Hallelujah,” David’s 103rd psalm.",
+      "cite": "b. Berakhot 9b–10a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Avodah Zarah",
+      "date": "c. AD 500",
+      "text": "One reading takes the three verbs of v. 1 as Abraham’s life: he did not walk in the counsel of the builders of Babel, stand with the sinners of Sodom, or sit with the Philistines, scoffers who made sport of Samson. On v. 2 Rava notes that the law is first “the law of the LORD” and then “his law,” because by study it comes to bear the student’s own name. Rabbi Judah the Prince adds that a person learns well only the part of the Torah his heart desires.",
+      "cite": "b. Avodah Zarah 18b–19a"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Pirkei Avot",
+      "date": "c. AD 200",
+      "text": "Rabbi Hananiah ben Teradion, a 2nd-century sage turns “the seat of the scornful” into a test for any company. If two people sit together and no words of Torah pass between them, he says, their gathering is a seat of scorners. The psalm’s scornful no longer need to be mockers; a table where God’s teaching is never mentioned already qualifies.",
+      "cite": "Avot 3:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Dead Sea Scrolls, 4QFlorilegium",
+      "date": "1st century BC",
+      "text": "A Qumran commentary on chosen texts quotes v. 1 and reads it of the last days. Its broken lines speak of those who turn aside from the way, and it ties the verse to Isaiah 8:11, where the prophet is told not to walk in the way of this people. The community read the blessed man as themselves, set apart from the rest of Israel, and the scroll moves straight on to Psalm 2.",
+      "cite": "4Q174 1–3 i 14–17"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1160–1235",
+      "text": "Kimhi of Provence, the great medieval commentator on the Psalms, calls this “an exceedingly important Psalm” and says David put it first because it lays out how a man should live and what becomes of the righteous and the wicked. He reads “shall not stand” (literally “rise”) in the judgment (v. 5) as the day of death: the wicked have no rising again, while the souls of the righteous join the righteous in glory. The chaff, he adds, not only vanishes but injures whatever it strikes.",
+      "cite": "Radak on Psalm 1:1, 4–5 (Finch, 1919)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Epistle of Barnabas",
+      "date": "c. AD 100",
+      "text": "Barnabas reads v. 1 beside Moses’ food laws. Not walking in the counsel of the ungodly, not standing in the way of sinners and not sitting in the seat of the scornful answer to the fish, swine and birds Moses forbade, each an animal that stands for a kind of person. In the next chapter he takes the tree “planted by the courses of waters” as baptism joined to the cross: believers go down into the water laden with sins and come up bearing fruit.",
+      "cite": "Barnabas 10:10; 11:6–8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392",
+      "text": "Augustine reads the blessed man as Christ, “the Lord Man,” and sets him against the earthly Adam, who consented to his deceived wife. The tree by the running waters is the Lord himself, though he allows it may be Wisdom, or a tree watered by the Holy Spirit. His Latin text, following the Greek, read “dust” where the Hebrew has chaff: the ungodly are dust blown from the face of the earth.",
+      "cite": "Expositions on the Psalms 1.1, 3–4"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Kraus, Psalms 1–59 (1988); Craigie, Psalms 1–50 (Word Biblical Commentary, 1983)",
+      "Ashurnasirpal II, Banquet Stele (RIMA 2 A.0.101.30), canal and orchards at Kalhu",
+      "Church footnotes and chapter heading, Psalm 1 (churchofjesuschrist.org, LDS edition)",
+      "b. Berakhot 9b–10a; b. Avodah Zarah 18b–19a; m. Avot 3:2 (Sefaria)",
+      "4Q174 (4QFlorilegium), via intertextual.bible and virtualreligion.net summaries",
+      "Radak on Psalms, trans. R. G. Finch (1919), Sefaria",
+      "Epistle of Barnabas (ANF, Roberts–Donaldson); Augustine, Expositions on the Psalms (NPNF 1.8), newadvent.org",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: Psalm 1 has no superscription; Hebrew and KJV verse numbers agree.",
+      "VERIFIED (WLC, heb.py --book Ps): derek (1870) in 1:1, 1:6 (2x) and 2:12; ashrei (835) only 1:1 and 2:12 in Pss 1–2; in Pss 1–41 ashrei at 1:1, 2:12, 32:1, 32:2, 33:12, 34:9, 40:5, 41:2 (Heb.), so Book One opens and closes its body with it; ’abad (6) 1:6 and 2:12; 1:1 first word ashrei (aleph), 1:6 last word to’ved (tav); 1:5 verb is qum (6965), not ’amad as in 1:1 (5975).",
+      "VERIFIED (KJV/LDS text, showv.py): Psalms 1:1–6; 2:12; 19:14; 41:1, 13; 104:35 (by Talmud reference); 119:1; Jeremiah 17:5–8; Joshua 1:8; Deuteronomy 17:18–19; 30:15; Acts 8:30; Isaiah 8:11; Mosiah 1:7; Alma 50:20; Helaman 12:1; D&C 9:13; Mormon 5:16–18.",
+      "VERIFIED (Church footnotes, Dec 2026): heading “Blessed are the righteous—The ungodly will perish”; 2b HEB “teaching, direction, doctrine”; 3b Gen. 39:3; Mosiah 1:7; Alma 50:20; Hel. 12:1; D&C 9:13; 4a Job 21:18; Ps. 83:13; Hosea 13:3; Morm. 5:16. No JST change. (Footnote letters inferred from page order.)",
+      "VERIFIED (online texts, Dec 2026): b. Berakhot 9b–10a (R. Yohanan via R. Shmuel bar Nahmani; Pss 1–2 one chapter; 18 chapters before 19:15 Heb.; 103 chapters before Halleluya, 104:35); b. Avodah Zarah 18b–19a (Abraham: generation of dispersion, Sodom, Philistines/Samson; Rabbi: learn what the heart desires; Rava: Torah first called God’s, then his); m. Avot 3:2 (R. Hananiah ben Teradion); 4Q174 quotes Ps 1:1 and 2:1–2 with interpretation of those who turn aside from the way (Isa 8:11 link per secondary summary); Radak on Ps 1 (Finch 1919: ‘an exceedingly important Psalm’; day of judgment = day of death; no rising again for the wicked; chaff harms what it strikes); Barnabas 10 (walk/stand/sit = fish/swine/birds) and 11 (‘planted by the courses of waters’; go down into water, come up bearing fruit); Augustine, Enarr. 1.1 (‘the Lord Man’; Adam), 1.3 (tree = the Lord; Wisdom; Holy Spirit), 1.4 (dust).",
+      "VERIFIED (secondary): Ashurnasirpal II canal from the Upper Zab, cut through a mountain, meadows of the Tigris irrigated, orchards of all kinds of fruit trees (Banquet Stele, c. 860s BC; Grayson’s translation quoted on uwm.edu and worldhistory.org). The canal’s name is not used because translations differ.",
+      "CLASH CHECK (Dec 2026): Amenemope’s two trees (proverbs-015) and Egyptian irrigation ‘by foot’ (deuteronomy-011) and winnowing (ruth-003) are avoided. 2-samuel-006 uses the Banquet Stele for the feast only; here it is used for the canal orchards. 4Q174 also appears in psalms-002 for its reading of Ps 2, a different point. No other chapter cites b. Avodah Zarah 18b–19a, Avot 3:2 or Barnabas 10–11."
+    ]
+  }
+}

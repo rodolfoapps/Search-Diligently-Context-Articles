@@ -1,0 +1,192 @@
+{
+  "book": "Psalms",
+  "chapter": 57,
+  "status": "draft",
+  "overview": "Twice the psalmist asks for mercy, and he takes refuge in the shadow of God's wings until the calamities pass. God will send from heaven and save him, sending out his mercy and his truth. For now he lies among lions, men whose teeth are spears and arrows and whose tongues are swords. A refrain lifts the eyes: “Be thou exalted, O God, above the heavens.” The enemies set a net and dug a pit, then fell into it themselves. His heart is fixed; he calls on his harp and lyre to wake, promises praise among the nations, and sings the refrain again.\n\nThe psalm passes through a night. In v. 4 the singer lies down among lions. In v. 8 he is the one who wakes early, before the dawn, with instruments in hand. Nothing outside has changed between the two verses, yet the man who lay down hunted gets up singing.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“Michtam of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "The title sets it “when he fled from Saul in the cave,” either Adullam (1 Samuel 22:1) or the cave near En-gedi (24:3). Scholarly proposals range from the early monarchy to after the exile."
+    },
+    {
+      "label": "Date of events",
+      "text": "David's flight from Saul, late 11th century BC by biblical chronology."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. *Al-taschith* means “Destroy not”; on *Michtam* see Psalm 56. The title is Hebrew v. 1, so Hebrew verse numbers run one ahead of the KJV."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Samuel 22:1 and 24:1–7; Psalm 142, also titled for the cave. Verses 7–11 reappear, with small changes, as Psalm 108:1–5."
+    }
+  ],
+  "hermeneutics": "Four psalm titles carry *Al-taschith*, “Destroy not” (57, 58, 59, 75). The words were a plea before they were a heading. Moses prays “destroy not thy people” after the golden calf (Deuteronomy 9:26), and David uses the same verb when he stops Abishai from killing the sleeping Saul: “Destroy him not” (1 Samuel 26:9). Isaiah 65:8 quotes a saying spoken over a cluster at the vintage, “Destroy it not; for a blessing is in it,” and many scholars think that line opened a harvest song whose tune these psalms borrowed. On that reading the heading names a melody. Its words still suit a psalm sung from a cave by a man who twice spared the king hunting him.\n\n“I myself will awake early” (v. 8) reads in Hebrew “I will awaken the dawn.” At Ugarit, on the Syrian coast, Dawn was a god. A ritual poem from the 13th century BC (KTU 1.23) tells how El fathered twin gods, Shahar and Shalim, Dawn and Dusk, whose names mark the edges of the day. Hebrew keeps the word as plain “dawn,” though Isaiah 14:12 still speaks of a “son of the morning” (*ben shachar*). In the psalm the dawn rouses nothing. The singer calls up his harp and lyre and wakes the dawn himself, as if the morning waited on his praise.",
+  "breakdown": [
+    {
+      "range": "57:1-3",
+      "label": "Refuge under thy wings; God sends from heaven"
+    },
+    {
+      "range": "57:4",
+      "label": "Lying among lions whose teeth are spears"
+    },
+    {
+      "range": "57:5",
+      "label": "Refrain: be thou exalted above the heavens"
+    },
+    {
+      "range": "57:6",
+      "label": "Net and pit: the hunters fall in"
+    },
+    {
+      "range": "57:7-10",
+      "label": "My heart is fixed: I will wake the dawn"
+    },
+    {
+      "range": "57:11",
+      "label": "Refrain repeated word for word"
+    }
+  ],
+  "structure": {
+    "type": "alternating",
+    "summary": "Alternating (A B A′ B′): two stanzas, each closed by the same refrain.",
+    "rows": [
+      {
+        "label": "A",
+        "ref": "57:1-4",
+        "text": "Refuge and danger: wings, mercy and truth, lions"
+      },
+      {
+        "label": "B",
+        "ref": "57:5",
+        "text": "Be thou exalted, O God, above the heavens"
+      },
+      {
+        "label": "A′",
+        "ref": "57:6-10",
+        "text": "Rescue and praise: the pit, the fixed heart, mercy and truth"
+      },
+      {
+        "label": "B′",
+        "ref": "57:11",
+        "text": "Be thou exalted, O God, above the heavens"
+      }
+    ],
+    "notes": [
+      "**Doubled words:** “be merciful unto me” twice in v. 1, “my heart is fixed” twice in v. 7, and “awake” three times in v. 8. The urgency of the plea returns as the urgency of praise.",
+      "**Mercy and truth:** the pair appears in each stanza. In v. 3 God sends them down to save; in v. 10 they reach up to the heavens and the clouds. The refrain stands between those two movements.",
+      "**Selah** falls at vv. 3 and 6, inside each stanza rather than at the refrain."
+    ]
+  },
+  "unit": {
+    "current": "david-second",
+    "notes": [
+      "Psalm 57 is the second of the *Michtam* psalms (56–60) and the first of three in a row titled “Destroy not” (57–59). It shares its opening plea with Psalm 56. Its title takes David from Gath back into Judah and into the cave, the next stage of the flight in 1 Samuel 22–24.",
+      "**Forward:** Psalm 108 joins vv. 7–11 of this psalm to Psalm 60:5–12, so its praise was sung again without the cave. **Back:** Psalm 142 is the other prayer titled “when he was in the cave.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes",
+      "date": "1979",
+      "text": "At “sing” in v. 7 the footnote points first to Psalm 108:1–5, where these verses are repeated. It then turns to Restoration songs of praise: Isaiah's call to sing to the Lord as the Book of Mormon quotes it (2 Nephi 22:5), Ammon's call to sing God's praise for the Lamanite converts (Alma 26:8), and the Lord's counsel to the pioneer camp to praise him with singing and music (D&C 136:28).",
+      "cite": "Psalm 57:7, footnote b; 2 Nephi 22:5; Alma 26:8; D&C 136:28"
+    },
+    {
+      "group": "restoration",
+      "source": "LDS edition footnotes; 1 Nephi 14",
+      "date": "1979; Book of Mormon, published 1830",
+      "text": "The footnote on the pit of v. 6 points to Nephi's vision, where the angel shows a great pit dug for the destruction of men that will be filled by those who dug it. The psalm's single trap becomes, in Nephi's account, the fate of the great and abominable church.",
+      "cite": "Psalm 57:6, footnote c; 1 Nephi 14:3"
+    },
+    {
+      "group": "jewish",
+      "source": "Aramaic Targum to Psalms",
+      "date": "date uncertain (late antiquity or early medieval)",
+      "text": "The Targum fills the cave with a story. Where David cries to the God who performs all things for him (v. 2), it reads a God who commanded the spider to finish weaving a web across the cave's mouth for David's sake, so that his pursuers would pass by. It also renders “the shadow of thy wings” as the shadow of God's Shekinah, his indwelling presence, and makes the refrain exalt God above the angels of heaven.",
+      "cite": "Targum Psalms 57:2–3, 6, 12 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash on Psalms",
+      "date": "compiled over centuries; final form medieval",
+      "text": "Why does David say “be merciful unto me” twice? Once, the midrash answers, that he not fall into Saul's hand, since Saul would not spare him. The second time that Saul not fall into his, lest his evil impulse persuade him to kill the king. Other answers follow: mercy to keep from sin, and mercy to repent if he did sin.",
+      "cite": "Midrash Tehillim 57:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "c. AD 500",
+      "text": "The Talmud says a lyre hung above David's bed. At midnight the north wind blew across it and it played by itself, and David rose and studied Torah until dawn. Asked how anyone knows this, Rav Yitzhak bar Adda cites v. 8: “Awake, psaltery and harp: I myself will awake early,” read as the lyre waking first and David waking the dawn.",
+      "cite": "b. Berakhot 3b–4a"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi draws the moral of the lyre story: David would not sleep until the third hour of the day as other kings did. “I will awaken the dawn,” he explains, means that David woke the dawn and the dawn did not wake him. He reads the lions of v. 4 as Abner and Amasa, leaders who failed to protest against Saul, and the men “set on fire” as the Ziphites, burning to slander David.",
+      "cite": "Rashi on Psalms 57:5, 9 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak and Ibn Ezra",
+      "date": "c. 1200; 12th century",
+      "text": "Kimhi admits that the meaning of the title words is no longer known. He suggests the psalm may have begun with a plea that God not let David be destroyed by Saul, and places its composition in the recesses of the cave as Saul came in. Ibn Ezra reads *Al-taschith* as the opening of a known poem whose tune was used, and hears in “in the cave” the point of the prayer: even in a cave, David has no refuge but God.",
+      "cite": "Radak on Psalms 57:1; Ibn Ezra on Psalms 57:1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Septuagint; Augustine, Expositions on the Psalms",
+      "date": "3rd–2nd century BC; c. AD 400–420",
+      "text": "The Greek title adds that the psalm was written “for a memorial,” and Augustine's Latin rendered its first words “corrupt not.” He reads the whole psalm as Christ's Passion, since the title also begins “at the end,” and the end is Christ. The doubled cry for mercy is Christ speaking in the flesh he took from us, the human part of him that cries for pity for our sake.",
+      "cite": "LXX Psalm 56:1 (Brenton); Expositions on the Psalms, Psalm 57 (Latin 56), 2–3, 5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "God sent from heaven his mercy and his truth (v. 3), Augustine says, and both are Christ, who said “I am the truth.” Mercy is his suffering with us, and truth his repaying us. The lions' whelps of the Latin are the common people, led astray by the lions, the chiefs who handed Jesus over.",
+      "cite": "Expositions on the Psalms, Psalm 57 (Latin 56), 8–9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "Augustine sets v. 6 against v. 7. His Latin, like the Hebrew, uses one verb for both: the enemies prepared a pit, and the psalmist answers that his heart is prepared. If they prepare a pit to oppress, he asks, shall I not prepare a heart to endure? He finds that prepared heart in Paul, who gloried in tribulations while in chains and hunger (Romans 5:3).",
+      "cite": "Expositions on the Psalms, Psalm 57 (Latin 56), 12–13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 400–420",
+      "text": "On “Awake up, my glory; awake, psaltery and harp” Augustine sees the Lord rising at dawn, the hour the Gospel gives for the resurrection (Mark 16:2). One body rose, he says, but two instruments wake: the psaltery, sounding from above, stands for Christ's miracles, and the harp, sounding from below, for his sufferings.",
+      "cite": "Expositions on the Psalms, Psalm 57 (Latin 56), 14"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition of Psalm 57 and footnotes (churchofjesuschrist.org content API)",
+      "Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py",
+      "Targum Psalms 57 (Mikraot Gedolot); Midrash Tehillim 57 (Buber); b. Berakhot 3b–4a; Rashi (Judaica Press), Radak and Ibn Ezra on Psalm 57 (all sefaria.org)",
+      "Septuagint Psalm 56 (Greek and Brenton 1851, ellopos.net); Augustine, Expositions on the Psalms, Psalm 57 (NPNF 1.8, newadvent.org/fathers/1801057.htm)",
+      "KTU 1.23 (“Birth of the Gracious Gods”; Shahar and Shalim): Pardee in COS 1.87; secondary summaries"
+    ],
+    "checks": [
+      "Hebrew numbering: title = Heb v. 1; Hebrew verse numbers run one ahead of the KJV (KJV v. 8 = Heb v. 9). JSON uses KJV numbers.",
+      "VERIFIED (WLC, heb.py): ‘ur (5782) three times in Heb 57:9 = KJV v. 8 (‘a‘irah shachar’); refrain Heb 57:6 and 57:12 identical except the article on ‘heavens’ (KJV identical); chesed (2617) and emet (571) together in Heb 57:4, 11 = KJV 3, 10; rum (7311) only in the two refrains; ‘channeni’ doubled in Heb 57:2. Selah at Heb 57:4, 7 = KJV 3, 6. kun (3559) three times: Heb 57:7 ‘hekinu’ (prepared a net) and twice in 57:8 ‘nakhon’ (my heart is fixed) = KJV 6–7.",
+      "VERIFIED (KJV/LDS text, showv.py): 1 Samuel 22:1; 24:3; 26:9; Deuteronomy 9:26; Isaiah 65:8; 14:12; Psalm 108:1–5; Psalm 142 title; 2 Nephi 22:5; Alma 26:8; D&C 136:28; 1 Nephi 14:3; Mark 16:2.",
+      "VERIFIED (Church content API): footnotes 6c (1 Ne. 14:3) and 7b (Ps. 108:1 (1–5); 2 Ne. 22:5 (5–6); Alma 26:8; D&C 136:28).",
+      "VERIFIED (sefaria.org, read directly): Targum Ps 57:2 (be-tilal shekhintakh), 57:3 (spider, ‘akkovita, web in the cave, ispelida), 57:6, 12 (above the angels of heaven); Midrash Tehillim 57:1 (two pleas; yetzer); b. Berakhot 3b (lyre, north wind, midnight) and 4a (Rav Yitzhak bar Adda citing Ps 57:9); Rashi 57:5, 9 (third hour; ‘I awaken the dawn, the dawn does not awaken me’; Abner and Amasa; Ziphites); Radak 57:1; Ibn Ezra 57:1.",
+      "VERIFIED (ellopos.net Septuagint): LXX 56:1 μὴ διαφθείρῃς … εἰς στηλογραφίαν … εἰς τὸ σπήλαιον; Brenton “Destroy not: by David, for a memorial, when he fled from the presence of Saul to the cave.”",
+      "VERIFIED (newadvent.org): Augustine Ps 57 §2 (the end is Christ), §3 (title ‘corrupt not’), §5 (‘Have pity on me’ is the flesh crying), §8 (mercy and truth sent = Christ; lions' whelps), §9, §§12–13 (pit prepared / heart prepared; Rom 5:3; 2 Cor 11:27), §14 (psaltery = miracles from above, harp = sufferings from below; rising at dawn).",
+      "VERIFIED (web): KTU 1.23, El fathers Shahar and Shalim (Dawn and Dusk); 13th-century tablet from Ugarit.",
+      "CLASH CHECK: 1-samuel-024 uses Midrash Tehillim 57:2 (the cut robe) and Augustine Ps 57 §§3–4 (cave = flesh); this file uses MT 57:1 and Augustine §§2, 5, 8, 14 and does not repeat the cave reading. ruth-002 uses Egyptian winged goddesses with Ps 57:1, so the wings image is not used in Hermeneutics here. 1-chronicles-027 mentions the lyre of Berakhot 3b in passing (council of war); here the point is Ps 57:9 as its proof text. Psalm 108 (another writer) repeats vv. 7–11: this file covers the dawn (KTU 1.23), the Berakhot lyre and Augustine's psaltery and harp on v. 8; the Psalm 108 writer should avoid these three or take a different angle."
+    ]
+  }
+}

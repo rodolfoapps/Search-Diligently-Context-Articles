@@ -1,0 +1,186 @@
+{
+  "book": "Psalms",
+  "chapter": 47,
+  "status": "draft",
+  "overview": "All peoples are called to clap their hands and shout to God, because the LORD Most High is a great King over all the earth. He subdued nations under Israel and chose its inheritance, the pride of Jacob whom he loved. Then “God is gone up with a shout” (v. 5), with the sound of a trumpet, and the call comes again, louder: sing praises to our King. God reigns over the nations from his holy throne, and the princes of the peoples gather around him.\n\nNotice who is gathered at the end. The psalm began with nations subdued under Israel’s feet (v. 3), but it closes with their princes assembled as “the people of the God of Abraham” (v. 9). The promise that all families of the earth would be blessed in Abraham (Genesis 12:3) stands behind that line.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “A Psalm for the sons of Korah,” with the note “To the chief Musician.”"
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Its picture of a king acclaimed with trumpets suits the monarchy, though some scholars date it after the exile."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; the title is verse 1 in Hebrew, so Hebrew verses run one ahead of the KJV. “Selah” (see Psalm 3) follows v. 4, just before God goes up."
+    },
+    {
+      "label": "First audience",
+      "text": "A festival crowd at the temple, though the call goes out to “all ye people,” every nation (v. 1)."
+    }
+  ],
+  "hermeneutics": "Israel made its kings with noise. When Solomon was anointed, the trumpet sounded and all the people said, “God save king Solomon” (1 Kings 1:39). At Joash’s crowning the people clapped their hands (2 Kings 11:12), and Jehu’s officers blew trumpets and cried, “Jehu is king” (2 Kings 9:13). Psalm 47 uses the whole ceremony for God: clapping (v. 1), shouting and the trumpet (v. 5), and the acclamation “God reigneth” (v. 8), the same Hebrew verb form as “Absalom reigneth” (2 Samuel 15:10). A crowd that had seen a coronation would know what it was doing when it sang this.\n\nIn 1922 the Norwegian scholar Sigmund Mowinckel proposed that Israel held an autumn festival at which the LORD was ritually enthroned, and he read Psalm 47 and the psalms that cry “The LORD reigneth” (93, 96, 97, 99) as its songs. He drew on the Babylonian New Year festival, where Marduk’s statue went out in procession and his kingship was proclaimed. Many scholars doubt a yearly enthronement in Israel, but the psalm does describe a procession. Verse 5 matches the day David brought up the ark of the LORD “with shouting, and with the sound of the trumpet” (2 Samuel 6:15). For the first hearers, “God is gone up” most likely meant the ark climbing Zion to its place.",
+  "breakdown": [
+    {
+      "range": "47:1-2",
+      "label": "Clap and shout: the LORD is great King"
+    },
+    {
+      "range": "47:3-4",
+      "label": "He subdued nations and chose our inheritance"
+    },
+    {
+      "range": "47:5",
+      "label": "God is gone up with a shout"
+    },
+    {
+      "range": "47:6-7",
+      "label": "Sing praises to our King"
+    },
+    {
+      "range": "47:8-9",
+      "label": "God reigns; the princes of the peoples gather"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels (A B C / A′ B′ C′): two stanzas, each a call to praise followed by “for” and a reason, hinged on v. 5.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "47:1",
+          "text": "Clap your hands, all ye people"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "47:6",
+          "text": "Sing praises, sing praises"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "47:2",
+          "text": "For the LORD is a great King over all the earth"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "47:7",
+          "text": "For God is the King of all the earth"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "47:3-4",
+          "text": "Peoples subdued; inheritance chosen"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "47:8-9",
+          "text": "God reigns; princes gathered to him"
+        }
+      }
+    ],
+    "notes": [
+      "**Hinge:** v. 5, “God is gone up,” stands between the panels, right after the Selah of v. 4. The first panel looks back on what God has done for Israel; the second looks out to the nations.",
+      "**Sing praises:** the Hebrew command *zammeru* comes five times in two verses, four in v. 6 and once in v. 7.",
+      "**King:** “King” comes three times (vv. 2, 6, 7), and v. 8 turns the noun into a verb: God reigns. “All the earth” closes the reason in each panel (vv. 2, 7)."
+    ]
+  },
+  "unit": {
+    "current": "korah",
+    "notes": [
+      "Psalm 47 is the middle of three Songs of Zion in the Korah collection (46–48). Psalm 46 ended with God saying he will be exalted among the heathen (46:10); Psalm 47 has the heathen clap. Psalm 48 then praises Zion as “the city of the great King” (48:2).",
+      "**Forward:** the cry “The LORD reigneth” opens a run of kingship psalms in Book Four (93; 96–99), which takes up the same theme for the whole earth."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church chapter heading and footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The heading reads: the Lord is King over all the earth; sing praises to his name, for he reigns over all. The footnote on “sitteth” (v. 8) points to D&C 88:13, where the light in all things is the power of God “who sitteth upon his throne,” in the bosom of eternity and in the midst of all things. Other footnotes link “King” (v. 7) to Zechariah 14:9, the LORD as king over all the earth, and “terrible” (v. 2) to D&C 1:9–10, the day the Lord comes to recompense every man.",
+      "cite": "Psalm 47 heading; footnotes 2a, 7a, 8b"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah",
+      "date": "c. AD 400–500",
+      "text": "Rabbi Yehudah bar Nahman read v. 5 as a scene from the New Year. When God goes up to sit in judgment, he goes up as *Elohim*, the name of justice. When Israel sounds the shofar, he rises from the throne of justice and sits on the throne of mercy, as the LORD, the name of mercy: “the LORD with the sound of a trumpet.” Midrash Tehillim gives the same teaching in the name of Resh Lakish.",
+      "cite": "Leviticus Rabbah 29:3; Midrash Tehillim 47"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Babylonian Talmud",
+      "date": "c. AD 200; c. AD 500",
+      "text": "The New Year service must include at least ten verses on God’s kingship, and the Talmud debates which ones count. Rabbi Yosei counts vv. 6–7 as two kingship verses; Rabbi Yehudah counts them as one, since “our King” names him King of Israel only, while “King of all the earth” is universal. Both agree that v. 8, God reigning over the nations from his holy throne, counts once.",
+      "cite": "Mishnah Rosh Hashanah 4:6; Rosh Hashanah 32b"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads the “princes of the people” (v. 9) as volunteers, those who offered themselves to be slain for the sanctification of God’s name. Abraham is named, he says, because he was the first volunteer, the first of the converts. He takes v. 3 as God striking other peoples in Israel’s place, a ransom like Egypt in Isaiah 43:3, and the trumpet of v. 5 as the shofar Israel will sound over its offerings when it is restored.",
+      "cite": "Rashi on Psalm 47:2–10 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older material",
+      "text": "The midrash opens with Proverbs 29:2: when the righteous rule the people rejoice, but when the wicked rule everyone groans and no one walks upright. The day one man rules another for harm is hard before God, it says. So all the peoples clap their hands when the LORD breaks the staff of the wicked (Isaiah 14:5); the nations are applauding their own release.",
+      "cite": "Midrash Tehillim 47"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, Dialogue with Trypho",
+      "date": "c. AD 155–160",
+      "text": "Justin quotes vv. 5–9 to Trypho as a prophecy of Christ, introducing them as the diapsalm of the forty-sixth psalm in his Greek numbering. The God who goes up with a shout is Christ, King of all the earth, and the trumpet and the shouting are his triumph. He sets the passage beside Psalm 99 (98 in his Bible), where the Lord reigns and sits between the cherubims, to show that Christ is called God and Lord of hosts.",
+      "cite": "Dialogue with Trypho 37"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "Athanasius uses this psalm (46 in his Greek numbering) twice in his survey of what the Psalter foretells. Verse 5 announces the Saviour’s bodily ascension into heaven, alongside Psalm 24’s everlasting doors. Verse 1, where his Greek read “all ye Gentiles” for “all ye people,” shows the calling of the Gentiles, a theme he also finds in Psalm 72’s kings bringing presents. One psalm thus gives him two articles of the creed’s story, the Ascension and the mission to the nations.",
+      "cite": "Letter to Marcellinus, on Psalm 46 (LXX)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392–420",
+      "text": "Augustine also hears v. 5 as the Ascension: the Lord Christ went up with jubilation while the disciples watched, and the Jews who had mocked him on the cross, he says, did not see him ascend. Jubilation, he explains, is joy too great to be put into words, the joy that carried the disciples out of themselves when the angels said, this same Jesus shall so come in like manner (Acts 1:11).",
+      "cite": "Exposition on Psalm 47 (LXX 46), 6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392–420",
+      "text": "Augustine reads the title through the name Korah, which he takes to mean “baldness,” and through Calvary, the place of a skull: the sons of Korah are the sons of the Bridegroom crucified there. He then links the psalm to the children who mocked Elisha with “Go up, thou bald head” (2 Kings 2:23–24). Those who mocked Christ on the cross, he says, were in effect telling him to go up, not knowing what they said, and v. 5 records that he did.",
+      "cite": "Exposition on Psalm 47 (LXX 46), 1"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church heading and footnotes from churchofjesuschrist.org (Psalms 47)",
+      "Hebrew text: Westminster Leningrad Codex via scripts/tools/heb.py",
+      "Mowinckel, Psalmenstudien II: Das Thronbesteigungsfest Jahwäs (1922); Mowinckel, The Psalms in Israel’s Worship (1962)",
+      "Leviticus Rabbah 29:3 (Sefaria Midrash Rabbah 2022); Midrash Tehillim 47 (Sefaria, Hebrew); Mishnah Rosh Hashanah 4:6 and b. Rosh Hashanah 32b (Sefaria, William Davidson ed.); Rashi on Psalms 47 (Sefaria, Judaica Press)",
+      "Justin Martyr, Dialogue 37; Augustine, Expositions on the Psalms (newadvent.org, ANF/NPNF)",
+      "Athanasius, Letter to Marcellinus (CSMV translation; fisheaters.com copy), paraphrased"
+    ],
+    "checks": [
+      "NUMBERING: Hebrew 47:1 is the superscription; Hebrew verse = KJV + 1 throughout.",
+      "VERIFIED (WLC, heb.py): zammeru (2167) 5x, Heb 47:7 (4x) and 47:8 (1x) = KJV vv. 6–7; melek (4428) 3x, Heb 3, 7, 8 (= KJV 2, 6, 7); malak (4427) 1x, Heb 9 (= KJV 8), same verb as 2 Sam 15:10 (malak Avshalom); erets 3x (KJV 2, 7, 9); Selah 1x after KJV v. 4; YHWH 2x (KJV 2, 5).",
+      "VERIFIED (showv.py): Psalms 47:1–9; 46:10; 48:2; 93:1; 96:10; 97:1; 99:1; Genesis 12:3; 1 Kings 1:39; 2 Kings 9:13; 11:12; 2 Samuel 6:15; 15:10; Isaiah 14:5; 43:3; Proverbs 29:2; Zechariah 14:9; D&C 1:9–10; 88:13; Acts 1:11.",
+      "VERIFIED (Church site): heading ‘The Lord is King over all the earth—Sing praises to His name, for He reigns over all’; footnotes 2a (Deut 7:21; D&C 1:9 (9–10)), 7a (Zech 14:9), 8b (Rev 7:15; D&C 88:13), 9a (Ps 89:18). No JST change.",
+      "VERIFIED (Sefaria): Lev. Rabbah 29:3 (R. Yehuda b. Nahman; Elohim = justice, YHWH = mercy; shofar moves God from throne of justice to throne of mercy); Midrash Tehillim 47 Hebrew (Prov 29:2; ‘one man rules another for harm’; Isa 14:5; same shofar teaching from R. Yehuda bar Nahman in the name of Resh Lakish); m. RH 4:6 (not fewer than ten kingship verses); b. RH 32b (R. Yosei vs R. Yehuda on Ps 47:7–8 Heb; agree on 47:9 Heb); Rashi on 47 (volunteers, Abraham first proselyte; Isa 43:3; shofar over offerings).",
+      "VERIFIED (newadvent): Justin, Dialogue 37 (‘in the diapsalm of the forty-sixth Psalm… God went up with a shout’; then Psalm 98 LXX); Augustine on Ps 47 (LXX 46) §6 (gone up with jubilation; Jews did not see him ascend; jubilation = joy that cannot be expressed in words; Acts 1:11). Athanasius (fisheaters copy): ‘again in 46, God is gone up…’ (Ascension) and ‘Psalm 46, O clap your hands together, all ye Gentiles’ (calling of the Gentiles).",
+      "REVIEWER NOTE: Mowinckel’s thesis is presented as his proposal, not as fact; the Akitu is mentioned only as his model. numbers-029 uses the Akitu for festival months, a different point.",
+      "CLASH CHECK (Dec 2026): ‘mowinckel’ and ‘enthronement festival’ appear in no other file; 2-kings-011 and 1-kings-001 discuss the coronations themselves, not their reuse for God; psalms-048 (another writer) covers Zion as the city of the great King, so this unit note only points to it."
+    ]
+  }
+}

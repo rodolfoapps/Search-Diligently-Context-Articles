@@ -1,0 +1,189 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 6,
+  "status": "draft",
+  "overview": "The Preacher names a common evil: a man whom God has given riches, wealth and honour, lacking nothing he desires, yet not given the power to enjoy it, so that a stranger eats it. Even if a man fathers a hundred children and lives long, if his soul is not filled with good and he has no burial, a stillborn child is better off. It came in vanity, went in darkness, and never saw the sun, yet it has more rest than he. Live two thousand years without seeing good, and you still go to the one place all go.\n\nAll labour is for the mouth, but the appetite is never filled. Better what the eyes see than the wandering of desire. Then the chapter turns: what has been is already named, man cannot contend with one mightier than he, and no one knows what is good for man in a life that passes like a shadow.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book names “the Preacher” (Qoheleth), “the son of David, king in Jerusalem” (1:1, 12). The Talmud credits Hezekiah and his company with writing it down; most scholars date its composition to the 5th–3rd century BC."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Jewish and Christian tradition read it as Solomon's late work; its Hebrew, with Persian loanwords such as *pardes* (2:5), leads most scholars to the Persian or early Hellenistic period."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew. The word *nephesh* is translated “soul” (vv. 2, 3), “appetite” (v. 7) and “desire” (v. 9); its basic sense is throat or appetite, the living self that wants."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "None. Verse 3's “no burial” recalls the fate threatened on Jehoiakim, “the burial of an ass” (Jeremiah 22:19)."
+    }
+  ],
+  "hermeneutics": "Around 525 BC, King Eshmunazar II of Sidon was buried in a black stone sarcophagus, now in the Louvre. Its Phoenician inscription has him speak as a king carried off before his time, after a short span of days, the orphan son of a widow. It then curses anyone who opens the coffin: may such a person have no resting place with the shades, no burial in a grave, no son or offspring, no root below or fruit above, and no presence among the living under the sun. For a Phoenician king the worst fates were the ones vv. 3–5 list: no burial, no lasting line, and no name among the living. Ecclesiastes turns this upside down. A man may have a hundred children and a long life, and still be worse off than a stillborn child, if his soul is never filled with good.\n\nThe Babylonian creation epic *Enuma Elish* begins, in L. W. King's 1902 translation, “When in the height heaven was not named.” In the poem, to be named is to exist and to have a destiny fixed; before the gods had names, they had no fates. Verse 10 uses the same idea: “That which hath been is named already.” What exists has already been called into being and given its place by God, and man, himself named and known, cannot argue with the one who named him. The Preacher does not borrow the myth. He shares the ancient assumption that naming is an act of power, and he gives that power to God alone.",
+  "breakdown": [
+    {
+      "range": "6:1-2",
+      "label": "Wealth without the power to enjoy it"
+    },
+    {
+      "range": "6:3-5",
+      "label": "A hundred children, no burial: the stillborn is better"
+    },
+    {
+      "range": "6:6-9",
+      "label": "Two thousand years; the appetite never filled"
+    },
+    {
+      "range": "6:10-11",
+      "label": "Already named; no contending with the mightier"
+    },
+    {
+      "range": "6:12",
+      "label": "Who knows what is good for man?"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves from a case of wasted wealth to a general claim about desire, then turns at v. 10 to the questions that open the book's second half.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "6:1-6",
+        "text": "Case: a full life not enjoyed"
+      },
+      {
+        "label": "2",
+        "ref": "6:7-9",
+        "text": "Principle: desire is never filled"
+      },
+      {
+        "label": "3",
+        "ref": "6:10-12",
+        "text": "Turn: man's limits and the question “who knoweth?”"
+      }
+    ],
+    "notes": [
+      "**Soul:** *nephesh* comes four times (vv. 2, 3, 7, 9). It is the self that wants and is never satisfied.",
+      "**Good:** *tov* comes five times (vv. 3 twice, 6, 9, 12) and *hevel* five times (vv. 2, 4, 9, 11, 12), ending in the question “who knoweth what is good for man”."
+    ]
+  },
+  "unit": {
+    "current": [
+      "counsel",
+      "who-knows"
+    ],
+    "notes": [
+      "Verses 1–9 close the counsel on wealth begun in ch. 5; 6:2 is the reverse of 5:19, riches given without power to enjoy them. At v. 10 the second half of the book begins, organized around questions nobody can answer.",
+      "**Ahead:** “who knoweth what is good for man” (v. 12) sets the theme of chs. 7–8, and “who can tell a man what shall be after him” returns in 8:7 and 10:14."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Chapter heading and footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The chapter heading reads the whole chapter as a lesson about the soul: unless a man's soul is filled with good, his riches, wealth, honour and posterity are vanity. The footnote on “with vanity” in v. 4 offers “in transitoriness,” and v. 3's missing burial is linked to Isaiah 14:20 and Jeremiah 22:19. The Church's institute manual lists putting wealth and comfort in their proper perspective as a lesson from v. 2.",
+      "cite": "Ecclesiastes 6, chapter heading; 6:3, 4, footnotes; Old Testament Student Manual: Kings–Malachi, 2-61"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Ecclesiastes",
+      "date": "c. AD 500–800",
+      "text": "The Targum spells out how a stranger eats the rich man's goods. The man dies without children because of his sins, his kinsman will not take up the inheritance, and his widow marries a stranger who consumes it. The untimely birth of v. 4 has its name covered in darkness because it has no merit and has not acquired a good name.",
+      "cite": "Targum on Ecclesiastes 6:2–4 (Ginsburg, 1861)"
+    },
+    {
+      "group": "jewish",
+      "source": "Ecclesiastes Rabbah",
+      "date": "c. AD 600–800",
+      "text": "The midrash gives the man of v. 3 a name. He is Cain, who fathered a hundred sons and lived many years, yet was never satisfied with what he owned. He had no burial because the Flood came and washed him away, as Genesis 7:23 says every living substance was destroyed from the face of the ground.",
+      "cite": "Ecclesiastes Rabbah 6:3"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi finds the man of vv. 2–3 in King Ahab. He had many sons and great wealth, but coveted another man's vineyard and was never satisfied; after he was killed, dogs devoured him. For Rashi the soul that is not filled is a man who is not happy with his portion, and who is not granted the power to give charity from it, so that a stranger does the good with his money.",
+      "cite": "Rashi on Ecclesiastes 6:2–3; 1 Kings 21–22"
+    },
+    {
+      "group": "jewish",
+      "source": "Ecclesiastes Rabbah",
+      "date": "c. AD 600–800",
+      "text": "On v. 7 the midrash compares the soul to a princess married to a villager. Whatever he brings her, it means nothing to her, because she is a king's daughter. So the soul is never filled by food and drink, because it comes from above; it is satisfied only by Torah and good deeds.",
+      "cite": "Ecclesiastes Rabbah 6:7"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Ecclesiastes",
+      "date": "c. AD 500–800",
+      "text": "The Targum gives the poor man of v. 8 something to do: study the law of the Lord, so that he may know how to walk among the righteous in paradise. In v. 12 the same answer meets the Preacher's question. What does a man good in this world, except to study the Law, which is the life of the world?",
+      "cite": "Targum on Ecclesiastes 6:8, 12 (Ginsburg, 1861)"
+    },
+    {
+      "group": "jewish",
+      "source": "Ecclesiastes Rabbah and Targum",
+      "date": "c. AD 500–800",
+      "text": "The midrash reads v. 10 as Adam. When God made him, the ministering angels mistook him for God and wanted to say “Holy” before him, so God cast sleep on him, and they knew he was a man. The Targum says that everything was named and known from the day the first Adam existed, and all is the decree of the Lord.",
+      "cite": "Ecclesiastes Rabbah 6:10; Targum on Ecclesiastes 6:10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gregory Thaumaturgus",
+      "date": "c. AD 250",
+      "text": "His paraphrase sharpens v. 8 into a sober observation: “righteousness of life leads a man to poverty.” The wise man is not held captive by the passions that drive the fool. Yet he often ends up poor, while curious eyes draw others on to empty show.",
+      "cite": "Metaphrase of Ecclesiastes 6 (ANF 6)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "AD 388",
+      "text": "Jerome weighs several meanings of “no burial” in v. 3: the miser grudges the cost of a tomb, or is murdered for his money and left unburied. He prefers a third. The man has no good deeds by which those who come after can remember him, so he passes through life in silence like cattle.",
+      "cite": "Jerome, Commentary on Ecclesiastes 6:1–6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "AD 388",
+      "text": "Jerome also applies vv. 1–6 to Israel, to whom God gave the law, the prophets, the covenants, the promised land and the Saviour. Those gifts passed to a people from outside, as Matthew 21:43 says the kingdom would. Israel, who saw their good but did not enjoy it, prided themselves on Abraham. Yet Jerome adds that both peoples hasten to one place, the judgment of God.",
+      "cite": "Jerome, Commentary on Ecclesiastes 6:1–6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "AD 388",
+      "text": "For v. 7 Jerome finds a better sense in a man of the church learned in Scripture. All his labour is in his mouth, yet his spirit is never filled, because he always wants to learn more. The rabbis' princess-soul and Jerome's student both turn the unfilled appetite into a hunger for God's word.",
+      "cite": "Jerome, Commentary on Ecclesiastes 6:7–8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "AD 388",
+      "text": "Jerome reads v. 10 as a prophecy of the Saviour. Before he appeared in the body, his name was already written in the Scriptures and known to the prophets. Because he was a man, he says, the next clause fits the Son's words in John 14:28, that the Father is greater than he.",
+      "cite": "Jerome, Commentary on Ecclesiastes 6:10"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church chapter heading and footnotes to Ecclesiastes 6 (churchofjesuschrist.org study API, LDS edition)",
+      "Old Testament Student Manual: Kings–Malachi (1982), ch. 2, 2-61 (churchofjesuschrist.org)",
+      "Kohelet Rabbah 6:3, 6:7, 6:10 (Sefaria Midrash Rabbah 2022); Rashi on Ecclesiastes 6 (Metsudah, Sefaria)",
+      "Targum to Ecclesiastes, trans. C. D. Ginsburg, Coheleth (London, 1861), via Sefaria",
+      "Gregory Thaumaturgus, Metaphrase of Ecclesiastes (ANF 6, newadvent.org)",
+      "Jerome, Commentary on Ecclesiastes (Migne PL 23; English by R. McGregor, sermonindex.net)",
+      "Eshmunazar II sarcophagus inscription, KAI 14 (Louvre AO 4806; translations in Rosenthal, ANET, and Gibson, Textbook of Syrian Semitic Inscriptions III)",
+      "Enuma Elish I.1–8, trans. L. W. King, The Seven Tablets of Creation (London, 1902)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Eccl): nephesh (5315) at 6:2, 3, 7, 9; tov (2896) at 6:3, 3, 6, 9, 12; hevel (1892) at 6:2, 4, 9, 11, 12; sava ‘filled’ (7646) at 6:3; shem ‘name’ (8034) at 6:4, 10; yada (3045) at 6:5, 8, 10, 12; shemesh (8121) at 6:1, 5, 12.",
+      "VERIFIED (KJV/LDS text): Ecclesiastes 6:1–12; 5:19; 8:7; 10:14; Jeremiah 22:19; Isaiah 14:20; John 14:28; 1 Kings 21:19; 22:38; Matthew 21:43.",
+      "VERIFIED (Church sources, Dec 2026): chapter heading (‘Unless a man’s soul is filled with good, his riches, wealth, honor, and posterity are vanity’); footnotes 6:3a (Isa. 14:20; Jer. 22:19), 6:4a (‘OR in transitoriness’); Student Manual 2-61 (‘Putting wealth and comfort in their proper perspective (see Ecclesiastes 6:2; 9:11)’).",
+      "VERIFIED (online texts, Dec 2026): Targum 6:2–4, 6:10; Kohelet Rabbah 6:3 (Cain, hundred sons, Flood), 6:7 (villager and princess; Torah and good deeds), 6:10 (Adam; angels say ‘Holy’; sleep); Rashi 6:2–3 (Ahab; dogs devoured him; not happy with his portion; no power to give charity, a stranger does); Targum 6:8, 12 (poor man studies the Law, ‘the life of the world’); Thaumaturgus ch. 6; Jerome on 6:1–6 (three meanings of no burial; Israel reading with Matt 21:43 and ‘our father was Abraham’), 6:7–8 (man of the church), 6:10 (Saviour’s name; Father greater).",
+      "VERIFIED (secondary): Eshmunazar II inscription: ‘carried off before my time’, short days, orphan son of a widow; curse of no resting place with the Rephaim, no burial, no son or seed, no root below or fruit above, no appearance among the living under the sun. Paraphrased. Enuma Elish I.1 quoted from King 1902 (public domain); naming and fixing destinies in I.7–8 paraphrased.",
+      "CLASH CHECK (Dec 2026): Eshmunazar II appears in judges-010, nehemiah-013 and ezra-003 only for its temples and gods, not the burial curse; ecclesiastes-001 uses the related Tabnit curse (‘among the living under the sun’) for 1:3. Enuma Elish appears in genesis-001, job-038 and others for Tiamat, Marduk and the bow, not the opening naming lines. Kohelet Rabbah 6:3, 6:7, 6:10 and Rashi’s Ahab reading appear nowhere else; genesis-002 uses Genesis Rabbah 8:1, not the angels-mistake story."
+    ]
+  }
+}

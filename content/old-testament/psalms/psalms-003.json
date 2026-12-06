@@ -1,0 +1,162 @@
+{
+  "book": "Psalms",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "David, fleeing from Absalom, counts his enemies: many rise against him, and many say God will not help him. He answers that the LORD is his shield, his glory and the lifter of his head, who heard his cry from the holy hill. He lay down, slept and woke, because the LORD sustained him, and now he will not fear ten thousands set against him. He calls on the LORD to arise and strike his enemies, and ends with salvation and a blessing on the LORD’s people.\n\nThe turn is a night’s sleep. Verses 1–2 come from a hunted man; by v. 5 he has slept and woken, and the fear of the opening has become “I will not be afraid” (v. 6). The last line blesses “thy people,” though many of them were following Absalom.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription names David (“A Psalm of David”). The Hebrew *ledawid* can mean “by,” “for” or “of” David."
+    },
+    {
+      "label": "Date written",
+      "text": "The title sets it during Absalom’s revolt (2 Samuel 15–18), late in David’s reign (traditionally c. 1010–970 BC). Many scholars regard the historical titles as later additions linking psalms to David’s life."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The superscription is v. 1 in Hebrew, so Hebrew verse numbers run one ahead of the KJV in this psalm."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "David’s flight from Jerusalem over the Mount of Olives and across the Jordan to Mahanaim (2 Samuel 15:30; 17:22–24)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Samuel 15–18 tells the revolt; the psalm itself names no event from it."
+    }
+  ],
+  "hermeneutics": "The history behind the title turns on one night. Ahithophel urged Absalom to send twelve thousand men “this night” and strike David while he was “weary and weak handed” (2 Samuel 17:1–2). Hushai’s counsel won a delay, and his message warned David not to lodge that night in the plains but to cross the Jordan at once; by morning light the whole company was over (17:16, 22). Read against that account, “I laid me down and slept; I awaked” (v. 5) is not a commonplace. On the night his enemies meant to catch him asleep, the king slept and was alive at dawn, and the “ten thousands of people” of v. 6 are the army Ahithophel wanted to send.\n\nAs he left, David sent the ark back into Jerusalem: if he found favor with the LORD, he said, the LORD would bring him back and show him the ark and its dwelling (2 Samuel 15:25). So the king was cut off from the sanctuary while his son held the city. Verse 4 still has the LORD answer “out of his holy hill,” from the place David had left behind.\n\n*Selah*, which closes vv. 2, 4 and 8, appears here for the first time. It occurs 71 times in the Psalms and three times in Habakkuk 3, and nowhere else, and its meaning is unknown. The Greek translators rendered it *diapsalma*, apparently an interlude in the music. Here it falls after the enemies’ taunt, after the answer from the holy hill, and at the end.",
+  "breakdown": [
+    {
+      "range": "3:1-2",
+      "label": "Many enemies: no help for him in God"
+    },
+    {
+      "range": "3:3-4",
+      "label": "The LORD my shield answers from his holy hill"
+    },
+    {
+      "range": "3:5-6",
+      "label": "Sleep, waking, and no fear of ten thousands"
+    },
+    {
+      "range": "3:7-8",
+      "label": "Arise, O LORD: salvation belongs to the LORD"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the psalm moves in four two-verse stanzas, three of them closed by *Selah*.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "3:1-2",
+        "text": "Complaint: the many and their taunt"
+      },
+      {
+        "label": "2",
+        "ref": "3:3-4",
+        "text": "Trust: shield, glory, an answer from the hill"
+      },
+      {
+        "label": "3",
+        "ref": "3:5-6",
+        "text": "Testimony: slept, woke, unafraid"
+      },
+      {
+        "label": "4",
+        "ref": "3:7-8",
+        "text": "Petition: arise, save, bless"
+      }
+    ],
+    "notes": [
+      "**Many:** the root for “many” runs three times through vv. 1–2 (“increased,” “many,” “many”), and v. 6 answers with “ten thousands,” a word from the same root.",
+      "**Rise and arise:** the enemies “rise up” against David (v. 1); he answers, “Arise, O LORD” (v. 7), with the same Hebrew verb.",
+      "**Help and salvation:** the taunt that there is “no help for him in God” (v. 2) uses the noun that returns in the last line, “Salvation belongeth unto the LORD” (v. 8), with “save me” between them (v. 7)."
+    ]
+  },
+  "unit": {
+    "current": "david-laments",
+    "notes": [
+      "Psalm 3 is the first psalm with a title and opens the run of David’s cries for help (Psalms 3–14). It is also the first of thirteen psalms whose titles name an event in David’s life (3, 7, 18, 34, 51, 52, 54, 56, 57, 59, 60, 63, 142). Placed straight after Psalm 2, it shows the LORD’s anointed king not enthroned on Zion but driven from it by his own son.",
+      "**Pair:** Psalm 3 lies down and wakes (v. 5); Psalm 4 ends lying down to sleep in peace (4:8). **Back:** the flight itself, 2 Samuel 15:13–30, where David goes up the Mount of Olives weeping."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to “trouble” (v. 1) sends the reader to David’s order to flee from Absalom (2 Samuel 15:14) and to the men who brought beds, basins, food and supplies to his weary company at Mahanaim (17:27–29). The notes to “shield” (v. 3) and “Salvation” (v. 8) point to the Topical Guide on divine protection and salvation. The footnotes read the psalm as David’s own prayer in that crisis, answered in part by hospitality across the Jordan. The same chapter of 2 Samuel that the first footnote cites also records the ark sent back to the city (15:25), the holy hill from which v. 4 says the answer came.",
+      "cite": "Psalm 3:1, 3, 8, footnotes; 2 Samuel 15:14; 17:27–29"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi, the most read Jewish commentator of the Middle Ages, takes the “many” of vv. 1–2 as men great in Torah, wisdom and wealth, among them Doeg and Ahithophel, who said there was no salvation for David because he had taken a married woman. On the blow to the cheek (v. 7) he calls it a blow of disgrace, citing Lamentations 3:30. He then gives a midrash that it was a sickness of the mouth, the choking by which Ahithophel died when he hanged himself (2 Samuel 17:23).",
+      "cite": "Rashi on Psalm 3:2–3, 8 (Heb.)"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1160–1235",
+      "text": "Kimhi says a title names the occasion even if the psalm was later sung in the sanctuary, and with the rabbis he places this one on the ascent of the Mount of Olives (2 Samuel 15:30). The “ten thousands” (v. 6) are the bulk of Israel who followed Absalom. He gives a midrash that the holy spirit left David in his distress and returned when he saw Hushai, who would defeat Ahithophel’s counsel. On *Selah* he reports that most commentators take it as “for ever” and Ibn Ezra as “truth,” while he treats it as a cue to raise the voice.",
+      "cite": "Radak on Psalm 3:1, 3, 6 (Heb.; Finch, 1919)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, First Apology",
+      "date": "c. AD 155",
+      "text": "Justin quotes v. 5 in the form “I lay down and slept, and rose again” and lists it among the words the prophetic Spirit speaks in the person of Christ. It comes right after the casting of lots for his garments and the piercing of his hands and feet (Psalm 22:16, 18), so for Justin the verse belongs with the crucifixion and what followed it. Where the Hebrew says “I awaked,” his text already says “rose again,” the language of resurrection.",
+      "cite": "First Apology 38"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Demonstration of the Apostolic Preaching",
+      "date": "c. AD 180–190",
+      "text": "Irenaeus argues from the text itself. David could not have said “I laid me down and slept: I awaked” of himself, since he was never raised after death, so the speaker must be the Spirit of Christ, who spoke in the other prophets as well. “Sleep” here means death, he says, because Christ rose again. His reasoning matches Peter’s on Psalm 16, where David is dead and buried and so must have spoken of another (Acts 2:29–31).",
+      "cite": "Demonstration 73 (Robinson, 1920)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Expositions on the Psalms",
+      "date": "c. AD 392",
+      "text": "Augustine reads the whole psalm as better suited to the Passion and Resurrection than to David’s flight, though he does not set the history aside. Sleeping and resting in v. 5 is Christ giving himself up to his Passion and to death, and being taken up is his rising. The broken “teeth of sinners” in v. 7 he takes as the chief men among sinners, by whose authority others are torn away from the fellowship of the upright, or else as words of cursing. Justin and Irenaeus had already read v. 5 of the Resurrection.",
+      "cite": "Expositions on the Psalms 3.1, 5, 7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "Athanasius’s letter teaches a reader to take each psalm as words for his own situation. If you are persecuted by your own family and opposed by many, he says, say Psalm 3, the psalm David spoke when his son rose against him. Elsewhere in the same letter he counts it among the psalms that show the plotting against Christ and Iscariot’s betrayal, so he holds David’s story and Christ’s together.",
+      "cite": "Letter to Marcellinus 17, 28"
+    },
+    {
+      "group": "early-christian",
+      "source": "Rule of Benedict",
+      "date": "c. AD 530",
+      "text": "Benedict’s rule for monks begins the night office with Psalm 3, said after the verse asking the Lord to open their lips (Psalm 51:15) and before the invitatory, Psalm 95. So monks rising in the dark, in the long nights of winter for which the order is first set out, began each day’s prayer with “I laid me down and slept; I awaked.” The psalm’s own testimony of a night survived became the waking prayer of a whole community.",
+      "cite": "Rule of Benedict 9"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Kraus, Psalms 1–59 (1988); Craigie, Psalms 1–50 (1983)",
+      "Church footnotes, Psalm 3 (churchofjesuschrist.org)",
+      "Rashi on Psalms (Rosenberg); Radak on Psalms (Finch 1919), Sefaria",
+      "Justin, First Apology 38 (ANF); Irenaeus, Demonstration 73 (J. A. Robinson, 1920, ccel.org); Augustine, Expositions on the Psalms 3 (NPNF 1.8)",
+      "Athanasius, Letter to Marcellinus (modern translation, paraphrased); Rule of Benedict (Doyle translation, paraphrased)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: the superscription is Heb. 3:1, so Heb. = KJV + 1 throughout (Heb. 3:2–9 = KJV 3:1–8). All JSON references use KJV numbers.",
+      "VERIFIED (WLC, heb.py --book Ps): rabbu (7231) Heb. 3:2; rabbim (7227) Heb. 3:2, 3:3 (= KJV 3:1–2, three ‘many’ words); rivevot (7233) Heb. 3:7 (= KJV 3:6); qum (6965) Heb. 3:2, 3:8 (= KJV 3:1, 3:7); yeshu’ah (3444) Heb. 3:3, 3:9 (= KJV 3:2, 3:8); hoshi’eni (3467) Heb. 3:8 (= KJV 3:7); selah (5542) Heb. 3:3, 5, 9 (= KJV 3:2, 4, 8); selah 71x in Psalms (1:1–150:6) and 3x in Habakkuk 3 (3:3, 9, 13).",
+      "VERIFIED (KJV/LDS text, showv.py): Psalm 3:1–8; 4:8; 51:15; 2 Samuel 15:13–30, 25; 17:1–2, 16, 22–24, 23, 27–29; superscription text from the Church site.",
+      "VERIFIED (Church footnotes, Dec 2026): entries 2 Sam. 15:14; 17:27 (27–29); TG Protection, Divine; TG Salvation on vv. 1, 3, 8. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Rashi on Ps 3 (great men such as Doeg and Ahithophel; ‘Because he was intimate with a married woman’; cheek = disgraceful blow; midrash: sickness of the mouth, Ahithophel strangled); Radak (Finch) on Ps 3 (title names occasion though later sung in sanctuary; Mount of Olives; holy spirit returned at sight of Hushai; Selah = ‘for ever’ / Ibn Ezra ‘truth’ / musical cue to raise sound); Justin, 1 Apol. 38; Irenaeus, Dem. 73 (‘I laid me down and slept: I awaked, for the Lord received me’; David not raised; Spirit of Christ; sleep = death); Augustine, Enarr. 3.1 (more applicable to the Passion and Resurrection), 3.5, 3.7 (teeth = chiefs of sinners; words of cursing); Athanasius, Marcellinus ¶17 and ¶28 (translation from johnsanidopoulos.com, paraphrased); Rule of Benedict 9 (Psalm 3 with Gloria, then Psalm 94 Vulgate = 95).",
+      "REVIEWER NOTE: Greek diapsalma for selah is standard LXX usage (not separately fetched). Selah count includes all 71 Psalms occurrences in the WLC.",
+      "CLASH CHECK (Dec 2026): b. Berakhot 7b on Psalm 3 (psalm not lament; relief that it was a son) is used in 2-samuel-015, and Rashi’s title homily repeats it, so both are left out. Augustine’s Absalom = Judas, ‘a father’s peace’ reading is used in 2-samuel-018; here only his readings of vv. 5 and 7 are used. 2-samuel-015 cites the footnote at 2 Sam 15:14 pointing to Psalm 3; here the Psalm’s own footnote is described. Ahithophel’s night plan is told in 2-samuel-017, but no chapter uses it to read Ps 3:5–6."
+    ]
+  }
+}

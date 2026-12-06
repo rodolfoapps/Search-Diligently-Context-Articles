@@ -1,0 +1,177 @@
+{
+  "book": "Psalms",
+  "chapter": 20,
+  "status": "draft",
+  "overview": "The people pray for their king on a day of trouble. May the LORD answer him, send help from the sanctuary in Zion, remember his offerings and fulfil his plans, so that they can shout for joy at his victory and raise their banners in God’s name. Then a single voice speaks: “Now know I that the LORD saveth his anointed” (v. 6). The psalm closes by setting armies that trust in chariots and horses against a people that remembers the LORD’s name, and with a last cry for help.\n\nThe turn comes with “Now” in v. 6. Before it, everything is wish and petition, a string of “may he” lines. After it, the speaker talks as though the answer has already come: the enemy is described as fallen (v. 8) while the battle still lies ahead.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “To the chief Musician, A Psalm of David.” The Hebrew *ledawid* can mean “by,” “for” or “of” David. In the psalm the king is spoken to; he does not speak."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Tradition assigns it to David; the setting is the monarchy, when a king of Judah went to war (before 586 BC)."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry; the Hebrew counts the title as v. 1, so its verse numbers run one ahead of the KJV. *Selah* (v. 3) is a musical or liturgical marker of uncertain meaning."
+    },
+    {
+      "label": "First audience",
+      "text": "The king, his army and the congregation at the sanctuary before battle, with sacrifices offered on the king’s behalf (v. 3)."
+    }
+  ],
+  "hermeneutics": "A papyrus known as Papyrus Amherst 63 preserves Aramaic texts written in Egyptian Demotic script, copied in Egypt in the 4th or 3rd century BC for a community of Aramaic speakers. In 1983 Charles Nims and Richard Steiner showed that one of its prayers is a version of vv. 1–5. It asks Horus, alongside other gods, to answer “in our troubles,” and it asks for help to come from Zephon, the sacred mountain of the north, where the psalm has Zion. Scholars still debate which way the borrowing ran, or whether both go back to an older shared prayer. Either way, a prayer of this shape was sung outside Israel, and the Israelite version stands out for what it fixes: one God, the God of Jacob, and one source of help, his sanctuary in Zion (vv. 1–2).\n\nChariots were the heavy weapon of the age, and kings boasted of them. Ramesses II’s account of the battle of Kadesh (about 1274 BC), carved on temple walls across Egypt, gives him a prayer when his troops desert him. He first reminds Amun of the temples, booty and tens of thousands of cattle he has given him, then declares that Amun helps him more than a million troops and a hundred thousand charioteers. Psalm 20 makes the same two moves. The people ask God to remember the king’s offerings (v. 3), and they set the LORD’s name against chariots and horses (v. 7). In Egypt the king makes his claim alone, in the thick of battle. In the psalm the congregation makes it for a king who stays silent, before the fighting starts.",
+  "breakdown": [
+    {
+      "range": "20:1-3",
+      "label": "May the LORD answer, send help from Zion, accept your offerings"
+    },
+    {
+      "range": "20:4-5",
+      "label": "Your heart’s desire granted; banners raised in God’s name"
+    },
+    {
+      "range": "20:6",
+      "label": "Now I know: the LORD saves his anointed"
+    },
+    {
+      "range": "20:7-8",
+      "label": "Chariots and horses fall; we rise and stand upright"
+    },
+    {
+      "range": "20:9",
+      "label": "Closing cry: save, LORD; answer when we call"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the LORD’s answering in the day of need opens and closes the psalm.",
+    "frame": {
+      "open": {
+        "ref": "20:1",
+        "text": "The LORD hear thee in the day of trouble"
+      },
+      "close": {
+        "ref": "20:9",
+        "text": "Let the king hear us when we call"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "20:2-5",
+        "text": "“May he”: help, remembrance, desire, banners"
+      },
+      {
+        "label": "2",
+        "ref": "20:6",
+        "text": "“Now know I”: the LORD saves his anointed"
+      },
+      {
+        "label": "3",
+        "ref": "20:7-8",
+        "text": "“Some… but we”: chariots against the name"
+      }
+    ],
+    "notes": [
+      "**Answer:** the Hebrew verb behind “hear” (*anah*, to answer) opens the psalm (v. 1), returns at the turn (“he will hear him,” v. 6) and closes it (v. 9), three times in all.",
+      "**Voices:** vv. 1–5 speak to the king as “thee”; v. 6 is one voice in the first person, perhaps a priest or prophet; vv. 7–9 are “we.”",
+      "**Name and saving:** the LORD’s name stands in v. 1, at the banners (v. 5) and against the chariots (v. 7). Words for saving cluster from the turn onward: “thy salvation” (v. 5), “saveth” and “saving strength” (v. 6), “Save” (v. 9)."
+    ]
+  },
+  "unit": {
+    "current": "temple-entry",
+    "notes": [
+      "Psalms 20 and 21 are a pair inside Psalms 15–24: a prayer for the king before battle and a thanksgiving after the victory. Both speak of the king’s heart’s desire (20:4; 21:2), of “salvation” and of the LORD’s strength. With Psalm 18 they form the royal ring around Psalm 19 at the group’s center.",
+      "**Links:** the warning against trusting chariots and horses returns in Isaiah 31:1, which the Church’s footnote to v. 7 cites, and the LORD’s “anointed” of v. 6 recalls the king of Psalm 2:2."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church footnotes (LDS edition)",
+      "date": "1979",
+      "text": "The footnote to “his anointed” (v. 6) points to Psalm 18:50 and to D&C 109:80, from the dedicatory prayer of the Kirtland Temple in 1836, which asks that “thine anointed ones” be clothed with salvation. The prayer applies to the Lord’s servants a title the psalm gives to the king. The footnote to “trust” (v. 7) sends readers to Isaiah 31:1.",
+      "cite": "Psalm 20:6, footnote a; 20:7, footnote a; D&C 109:80"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek translation divides v. 9 differently, so that it reads, in Brenton’s English, “O Lord, save the king,” and then asks the LORD to hear us whenever we call. The Hebrew accents instead join “the king” to the following verb, as the KJV does. The Latin followed the Greek, and the line *Domine salvum fac regem* became a standing prayer for rulers in Western churches, sung after services for centuries.",
+      "cite": "LXX Psalm 19:10 (Brenton); Psalm 20:9"
+    },
+    {
+      "group": "jewish",
+      "source": "Ibn Ezra and David Kimhi (Radak)",
+      "date": "12th–13th century",
+      "text": "Both medieval commentators ask who “the king” is in v. 9. Ibn Ezra notes that some join “the king” to “save,” but rejects it because the accent divides the line there; the King who answers, he says, is God, the true King, and David is his anointed. Radak agrees and adds that “LORD, save; the King will answer us on the day we call” was the cry the people raised in battle. On this reading the psalm’s last word belongs to God, not to the human king for whom the people have been praying.",
+      "cite": "Ibn Ezra on Psalms 20:10 (Heb.); Radak on Psalms 20:10 (Heb.)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum of Psalms",
+      "date": "late antiquity to early medieval",
+      "text": "The Aramaic Targum renders the closing cry of v. 9 as a prayer to God as King: the LORD is asked to redeem his people, and the mighty King to receive their prayer. Like the medieval commentators after it, the Targum makes the King who answers God himself rather than David, so the psalm ends with Israel turning from its human king to its divine one.",
+      "cite": "Targum Psalms 20:10 (Aramaic; KJV 20:9)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "Why does the psalm name the God of Jacob (v. 1), and not of Abraham or Isaac? Resh Lakish compares a woman in hard labor whose friends say: we do not know what to tell you, but may the One who answered your mother in her hard hour answer you. Jacob had called God the one “who answered me in the day of my distress” (Genesis 35:3), so David tells Israel that the God who answered their father will answer them. Radak repeats the reading and adds that Jacob knew more troubles than the other fathers.",
+      "cite": "Midrash Tehillim 20:2; also Radak on 20:2 (Heb.)"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tehillim",
+      "date": "medieval compilation of older rabbinic material",
+      "text": "Rabbi Joshua the priest counts nine verses in the psalm and matches them to the nine months of pregnancy, so that the psalm becomes a prayer for a woman in labor: may he answer you. Rabbi Shimon bar Abba notes that the psalm’s first line comes after eighteen psalms, if Psalms 1 and 2 count as one, matching the eighteen blessings said daily; the Talmud makes the same count end at 19:14.",
+      "cite": "Midrash Tehillim 20:1; b. Berakhot 9b"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi sets the psalm in David’s wars. David sent Joab and the army out and stayed in Jerusalem to pray for them, as his men urged him to help them from the city (2 Samuel 18:3). Without David’s prayer, Rashi says, Joab would not have won. The God of Jacob is named because he kept his promise to guard Jacob on his way, the offerings of v. 3 are the prayers David prays during the battle, and the chariots of v. 7 are the iron chariots of the enemy.",
+      "cite": "Rashi on Psalms 20:1–4 (Heb. 20:2–4)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine",
+      "date": "c. AD 400",
+      "text": "Augustine hears the prophet speaking to Christ. The day of trouble is the day Christ said, Father, glorify thy Son; the burnt offering is the cross, turned into the joy of the resurrection; and “his anointed” in v. 6 is the Christ the Lord raised up. With his Latin, he reads v. 9 as “O Lord, save the King,” the risen priest who now offers his people’s sacrifices in heaven. The chariots and horses of v. 7 become the pull of passing goods and proud honors, set against hope fixed on things eternal.",
+      "cite": "Augustine, Expositions on the Psalms 20 (Latin 19)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Athanasius, Letter to Marcellinus",
+      "date": "4th century",
+      "text": "Athanasius says the Psalter sings the history of the kings in this psalm (Greek 19), citing the chariots and horses of vv. 7–8. In his list of psalms for each need of the soul, he tells Marcellinus to use it when he sees others in tribulation, praying its words over them to encourage them.",
+      "cite": "Athanasius, Letter to Marcellinus 4, 17"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and LDS edition text via scripts/tools/showv.py; Church chapter heading and footnotes for Psalm 20 (churchofjesuschrist.org study API)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via scripts/tools/heb.py --book Ps",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton PSA019",
+      "Aramaic Targum to Psalms 20 (sefaria.org, Aramaic; read by us)",
+      "Midrash Tehillim 20 (Hebrew, sefaria.org, OYW); Rashi on Psalms 20 (Judaica Press); Ibn Ezra on Psalms 20 (Daat, Hebrew); Radak on Psalms 20 (Leipzig 1883, Hebrew), sefaria.org",
+      "Augustine, Expositions on the Psalms 20 (NPNF 1.8), newadvent.org; Athanasius, Letter to Marcellinus (trinityorthodox.ca PDF)",
+      "Papyrus Amherst 63: Nims and Steiner, ‘A Paganized Version of Psalm 20:2–6,’ JAOS 103 (1983); Wikipedia ‘Papyrus Amherst 63’ (secondary summary)",
+      "Kadesh poem: Lichtheim, Ancient Egyptian Literature II (1976), 65–66 (prayer to Amun, lines 95–120)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: Hebrew Ps 20 has 10 verses (title = v. 1); JSON uses KJV numbers (Heb. = KJV + 1).",
+      "VERIFIED (WLC, heb.py): anah (6030) 3x at Heb. 20:2, 7, 10 (KJV 1, 6, 9); shem (8034) 3x at Heb. 20:2, 6, 8 (KJV 1, 5, 7); yeshu‘ah (3444) Heb. 20:6 (KJV 5); yasha‘ (3467) Heb. 20:7, 10 (KJV 6, 9); yesha‘ (3468) Heb. 20:7 (KJV 6, ‘saving strength’).",
+      "VERIFIED (KJV/LDS text): Psalm 20:1–9; 2:2; 18:50; 21:2; Genesis 35:3; 2 Samuel 18:3; Isaiah 31:1; D&C 109:80.",
+      "VERIFIED (Church footnotes, Dec 2026): 2a sanctuary → Ps. 73:17; 6a anointed → Ps. 18:50; D&C 109:80; 7a trust → Isa. 31:1. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 19:10 (‘O Lord, save the king: and hear us in whatever day we call upon thee’); Ibn Ezra on 20:10 (accent/etnach; the King is God; David his anointed); Radak on 20:10 (battle cry; the King is God) and 20:2 (God of Jacob, Resh Lakish parable); Midrash Tehillim 20:1 (R. Yehoshua ha-Kohen nine verses / nine months; R. Shimon bar Abba eighteen psalms) and 20:2 (Resh Lakish parable; Gen 35:3), Hebrew read by us; Rashi on 20 (Joab; 2 Sam 18:3; offerings = prayers); Augustine Exp. Ps. 20.2–10; Athanasius §4 (kings, chariots) and §17 (Psalm 19 LXX for encouraging those in tribulation; modern translation, paraphrased).",
+      "VERIFIED (Targum, Aramaic read by us): Targum Ps 20:10 (Heb.) asks the LORD to redeem and the mighty King to receive the prayer; paraphrased, not quoted.",
+      "REVIEWER NOTE: Midrash Tehillim’s ‘nine verses’ counts the psalm without its title (KJV 9 verses). The ‘Domine salvum fac regem’ liturgical use is a standard fact, not checked against a primary liturgical source here. Papyrus Amherst 63 date given as 4th–3rd century BC because sources differ (Steiner: 4th c.; van der Toorn: early 3rd c.).",
+      "CLASH CHECK (grep content/, Dec 2026): Papyrus Amherst 63 is used nowhere else. exodus-014 uses the Kadesh poem for Ramesses fighting through Amun and routing the chariots; 1-chronicles-019 uses its chariot numbers. This chapter uses only the prayer’s two moves (reminding Amun of offerings; Amun better than a million troops and 100,000 charioteers), a different passage and point. 2-chronicles-014 cites Psalm 20:7 inside a midrash on Asa; Midrash Tehillim 20, Ibn Ezra and Radak on 20 are used nowhere else."
+    ]
+  }
+}

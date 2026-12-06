@@ -1,0 +1,229 @@
+{
+  "book": "Psalms",
+  "chapter": 89,
+  "status": "draft",
+  "overview": "The psalm opens with a vow to sing of the LORD's mercies and faithfulness and recalls the oath he swore to David (vv. 1–4). A hymn follows: no one in the heavenly council compares with the LORD, who rules the raging sea, broke Rahab, and founded the world (vv. 5–18). Then God's own oracle is quoted at length. David is anointed, made the firstborn, higher than the kings of the earth, and if his children sin they will be punished, but the covenant will never be broken (vv. 19–37). Suddenly: “But thou hast cast off.” The crown is in the dust, the walls are down, the king has lost in battle (vv. 38–45). The psalm ends asking “How long?” and “where are thy former lovingkindnesses?” (vv. 46–51), then blesses the LORD (v. 52).\n\nThe psalmist argues from God's own words. Verse 34 says he will not break the covenant; v. 39 says he has made it void. Neither half is softened.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The superscription reads “Maschil of Ethan the Ezrahite.” 1 Kings 4:31 names Ethan the Ezrahite among famous wise men; 1 Chronicles 15:17 names an Ethan among David's Levite singers."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. Verses 38–45 describe a Davidic king defeated and his crown thrown down; scholars connect them with the fall of Jerusalem in 586 BC or with an earlier defeat of a king of Judah."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry. The title is verse 1 in Hebrew, so Hebrew numbers run one ahead of the KJV. *Maschil* is a technical term of uncertain meaning, shared with Psalm 88."
+    },
+    {
+      "label": "First audience",
+      "text": "Judeans who had seen David's line humbled and needed words to bring God's sworn promise back before him."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Samuel 7:8–16 and 1 Chronicles 17:7–14 (Nathan's oracle); Psalm 132:11–12 (the oath to David); Jeremiah 33:20–21 (the covenant with David as sure as day and night)."
+    }
+  ],
+  "hermeneutics": "Hittite kings granted land and houses to loyal servants and wrote into the grant what would happen if an heir went wrong. A decree of Tudhaliya IV and Puduhepa for the descendants of the official Shahurunuwa says that if one of them angers the king, he may be forgiven or put to death as his master wishes, “but his house they will not take away” and give to someone else (Weinfeld's translation). The guilty heir is punished; the gift stays with the family. Verses 30–34 follow the same legal logic. If David's children forsake the law, God will visit their sin “with the rod,” but he will not take away his lovingkindness or break his covenant. That clause is what makes vv. 38–45 so sharp. The psalmist does not complain that the heirs were punished, which the grant allowed. He says the house itself has been taken.\n\nA letter found at Mari on the Euphrates, from about 1770 BC, passes on a prophecy from Adad, the storm god of Aleppo, to King Zimri-Lim. The god reminds the king that he brought him back to his father's throne and says, “the weapons with which I struck the sea I have given you.” Psalm 89 runs in the same order. The LORD rules the raging sea and breaks Rahab in pieces (vv. 9–10), then promises the king, “I will set his hand also in the sea, and his right hand in the rivers” (v. 25). The king shares in his God's victory over chaos. In vv. 43–44 that gift runs backward: God has turned the edge of the king's sword and has not made him stand in the battle.",
+  "breakdown": [
+    {
+      "range": "89:1-4",
+      "label": "Theme: mercy, faithfulness, and the oath to David"
+    },
+    {
+      "range": "89:5-14",
+      "label": "Hymn: none like the LORD; ruler of the sea"
+    },
+    {
+      "range": "89:15-18",
+      "label": "Blessed the people who walk in his light"
+    },
+    {
+      "range": "89:19-29",
+      "label": "The oracle: David anointed, made firstborn, throne forever"
+    },
+    {
+      "range": "89:30-37",
+      "label": "If his sons sin: punished, but the covenant stands"
+    },
+    {
+      "range": "89:38-45",
+      "label": "But thou hast cast off: covenant void, crown in dust"
+    },
+    {
+      "range": "89:46-51",
+      "label": "How long? Where are thy former lovingkindnesses?"
+    },
+    {
+      "range": "89:52",
+      "label": "Doxology closing Book Three"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: the lament (vv. 38–45) takes the oracle's promises (vv. 19–37) and reports each one reversed.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "89:20",
+          "text": "With my holy oil have I anointed him"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "89:38",
+          "text": "Thou hast been wroth with thine anointed"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "89:28",
+          "text": "My covenant shall stand fast with him"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "89:39",
+          "text": "Thou hast made void the covenant"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "89:21-23",
+          "text": "My hand with him; his foes beaten down"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "89:42-43",
+          "text": "His adversaries' right hand raised; his sword turned"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "89:29",
+          "text": "His throne as the days of heaven"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "89:44",
+          "text": "Cast his throne down to the ground"
+        }
+      }
+    ],
+    "notes": [
+      "**Seven and seven:** *chesed* (mercy, lovingkindness) and *emunah* (faithfulness) each occur seven times. They stand together in vv. 1, 2, 24, 33 and 49, from the opening vow to the closing question.",
+      "**The oath:** “sworn” (*shava*) comes at vv. 3, 35 and 49, at the start, at the height of the oracle, and in the final plea. “Covenant” comes four times (vv. 3, 28, 34, 39), and the fourth says it is void.",
+      "The hymn (vv. 5–18) sets up the argument: a God who rules the sea and whose throne rests on justice should be able to keep his word."
+    ]
+  },
+  "unit": {
+    "current": "korah-two",
+    "notes": [
+      "Psalm 89 closes Book Three. It pairs with Psalm 88, Heman's lament: both are *maschil* psalms of Ezrahites, one about a single man's darkness and this one about the fall of David's house. Verse 52 is the doxology that ends the book, like 41:13, 72:19 and 106:48.",
+      "**Back:** Book Two closed with Psalm 72's prayer for the king's endless reign; Book Three closes with that reign in ruins. **Forward:** Book Four opens with a prayer of Moses (Psalm 90) and then sings that the LORD reigns (93; 96–99), turning from the king of Judah to the King above him."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Church chapter heading and footnotes",
+      "date": "LDS edition, 1979",
+      "text": "The Church's heading calls this “a messianic psalm” and says God's Firstborn will be made higher than the kings of the earth. The footnote on “firstborn” in v. 27 points to the Topical Guide entries on the Firstborn, Christ's Davidic descent, and Jesus Christ as the Firstborn. Latter-day revelation uses the same title: “I was in the beginning with the Father, and am the Firstborn” (D&C 93:21).",
+      "cite": "Psalm 89 heading; 89:27a footnote; D&C 93:21"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnotes on the throne and the oath",
+      "date": "LDS edition, 1979",
+      "text": "The promises to establish David's seed and throne (v. 4) are linked to the Topical Guide on Christ's Davidic descent, his millennial reign, and the kingdom of God on earth. The oath of v. 35 is cross-referenced to 3 Nephi 21:4, where the Savior speaks of the covenant of the Father being fulfilled to the house of Israel. The footnotes carry the sworn promise past the fall of Judah's kings to Christ's reign.",
+      "cite": "Psalm 89:4a–b, 35a footnotes; 3 Nephi 21:4"
+    },
+    {
+      "group": "restoration",
+      "source": "Church footnote on the fallen crown",
+      "date": "LDS edition, 1979",
+      "text": "Verse 39, where God has profaned the king's crown by casting it to the ground, is cross-referenced to D&C 132:39. That revelation says David sinned only in the case of Uriah and his wife, and therefore “he hath fallen from his exaltation.” The footnote reads the psalm's thrown-down crown alongside David's own loss.",
+      "cite": "Psalm 89:39a footnote; D&C 132:39"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "In v. 19 the Greek has God speak in vision “to thy children” instead of to one holy one, and the main Greek text of v. 20 has David anointed with God's holy mercy instead of holy oil. It also numbers this psalm 88, one behind the Hebrew, as it does for most of the Psalter. The Greek title calls the author “Ætham the Israelite.”",
+      "cite": "LXX Psalm 88:1, 20–21 (Brenton, 1844)"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi hears the “joyful sound” of v. 15 as the shofar of the New Year, by which Israel appeases its Creator. The faithful witness in heaven (v. 37) is the sun and moon, which testify that David's kingdom lasts as long as they do (Jeremiah 33:20). When God casts off his anointed in v. 38, Rashi names the time: the days of Zedekiah, the last king of Judah.",
+      "cite": "Rashi on Psalm 89:16, 38, 39 (Hebrew numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak notes the rabbis' view that Ethan was Abraham, but by the plain sense takes him as the wise Ethan of Zerah's line named in 1 Kings. He says Ethan composed the psalm about the exile and centered it on David's kingdom, the horn of Israel, asking why it had not sprouted again. When the Messiah comes, he adds, the exiles will be gathered.",
+      "cite": "Radak on Psalm 89:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "On “but thou hast cast off” Radak insists the psalmist does not say God broke his oath. He is amazed at the length of the exile and speaks by way of appearance, as Moses did when he reminded God of his oath to Abraham (Exodus 32:13), as Isaiah did in asking why God made Israel err (Isaiah 63:17), and as Elijah did in saying God turned the people's hearts back (1 Kings 18:37).",
+      "cite": "Radak on Psalm 89:39 (Hebrew numbering)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Paul at Antioch in Pisidia",
+      "date": "c. AD 47–48 (Acts written c. AD 62–80)",
+      "text": "In his synagogue sermon Paul quotes God as saying, “I have found David the son of Jesse,” words drawn from v. 20 and joined to “a man after mine own heart” from 1 Samuel 13:14. He then says that of David's seed God has raised a Saviour, Jesus, according to his promise. The psalm's oracle becomes the setup for the gospel.",
+      "cite": "Acts 13:22–23"
+    },
+    {
+      "group": "early-christian",
+      "source": "Revelation",
+      "date": "c. AD 95",
+      "text": "John greets the churches from Jesus Christ, “the faithful witness, and the first begotten of the dead, and the prince of the kings of the earth.” Each title echoes this psalm: the faithful witness in heaven (v. 37) and the firstborn made higher than the kings of the earth (v. 27). The king the psalm saw thrown down is presented as already enthroned.",
+      "cite": "Revelation 1:5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "Augustine takes the name Ethan to mean “strong,” and says no one is strong except in hope of God's promises. At v. 38 he voices the reader's shock: God promised all this and has done the reverse. His answer is that the promises were made to David but fulfilled in David's seed, Christ, so the fall of the earthly kingdom did not cancel them.",
+      "cite": "Expositions on the Psalms 89.1, 33"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine of Hippo",
+      "date": "c. AD 392–420",
+      "text": "On v. 48, “What man is he that liveth, and shall not see death?”, Augustine answers with the risen Christ, who dies no more and over whom death has no dominion (Romans 6:9). He connects the verse with Peter's argument in Acts 2:29–31 that David's flesh saw corruption, so the promise of an undying king must point beyond him.",
+      "cite": "Expositions on the Psalms 89.37"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Church of Jesus Christ, Psalm 89 chapter heading and footnotes (churchofjesuschrist.org, footnote HTML)",
+      "D&C 93:21; 132:39; 3 Nephi 21:4 (LDS text via showv.py)",
+      "Brenton, The Septuagint Version (1844), ebible.org eng-Brenton Psalm 88",
+      "Rashi on Psalms 89 (Judaica Press); Radak on Psalms 89:1, 39 (Hebrew) (sefaria.org)",
+      "Augustine, Expositions on the Psalms 89 (NPNF, newadvent.org)",
+      "Weinfeld, “The Covenant of Grant in the Old Testament and in the Ancient Near East,” JAOS 90 (1970) 184–203, esp. 189–190 (Shahurunuwa decree) and on Ps 89",
+      "Töyräänvuori, “Weapons of the Storm God in Ancient Near Eastern and Biblical Traditions” (2012), Letter 1 = A.1968 (Durand 1993), with translation; Lewis 2011 on Ps 89:25",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: Hebrew 89:1 is the superscription; Hebrew numbers run one ahead of the KJV (Hebrew 89:2 = KJV 89:1). Rashi and Radak cites give Hebrew numbering.",
+      "VERIFIED (WLC, heb.py --book Ps): emunah (530) 7x at Hebrew 89:2, 3, 6, 9, 25, 34, 50 = KJV vv. 1, 2, 5, 8, 24, 33, 49; chesed (2617) 7x at Hebrew 89:2, 3, 15, 25, 29, 34, 50 = KJV vv. 1, 2, 14, 24, 28, 33, 49 (together in KJV vv. 1, 2, 24, 33, 49); berit (1285) 4x at Hebrew 89:4, 29, 35, 40 = KJV vv. 3, 28, 34, 39; shava (7650) 3x at Hebrew 89:4, 36, 50 = KJV vv. 3, 35, 49; Hebrew 89:53 (KJV v. 52) = 5 words, the doxology.",
+      "VERIFIED (KJV/LDS text): Psalm 89:1–52; 41:13; 72:19; 106:48; 132:11–12; 2 Samuel 7:8–16; 1 Chronicles 17:13; 1 Kings 4:31; 1 Chronicles 15:17; Jeremiah 33:20–21; Exodus 32:13; Isaiah 63:17; 1 Kings 18:37; 1 Samuel 13:14; Acts 13:22–23; Acts 2:29–31; Revelation 1:5; D&C 93:21; 132:39; 3 Nephi 21:4.",
+      "VERIFIED (Church site HTML, Dec 2026): heading “A messianic psalm—A song setting forth the mercy, greatness, justice, and righteousness of the Holy One of Israel—The Lord will establish David's seed and throne forever—God's Firstborn will be made higher than the kings of the earth.” Footnotes 4a TG Jesus Christ, Davidic Descent of; 4b TG Jesus Christ, Millennial Reign; Kingdom of God, on Earth; 27a TG Firstborn; Jesus Christ, Davidic Descent of; Jesus Christ, Firstborn; 35a 3 Ne. 21:4; 39a D&C 132:39 (37–39). No JST change. D&C 93:21 is this writer's cross-link, not the footnote.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX Ps 88:1 (“Ætham the Israelite”), 88:20 (“to thy children”), 88:21 (“holy mercy”; Alex. and Heb. oil); Rashi 89:16, 38, 39 Heb.; Radak 89:1 (Ethan = Abraham per rabbis; plain sense Ethan son of Zerah; on the exile; horn of Israel; Messiah gathers exiles) and 89:39 (wonder at the exile; Moses, Isaiah, Elijah spoke by way of likeness); Augustine Exp. Ps 89 §1 (Æthan = strong), §33 (promised and did the reverse; fulfilled in David's seed, Christ), §37 (v. 48; Rom 6:9; Acts 2:29).",
+      "VERIFIED (Weinfeld 1970 PDF): Tudhaliya IV and Puduhepa decree for Shahurunuwa's descendants: “whether he is to be forgiven or whether he is to be killed… but his house they will not take away and they will not give it to somebody else”; Weinfeld quotes Ps 89:20–35 as a grant. VERIFIED (Töyräänvuori PDF): Mari letter A.1968 from Nur-Sin, Adad of Aleppo: land given to Yahdun-Lim, taken when he abandoned the god; “On the throne of the house of your father I returned you, the weapons with which I struck the sea I have given you”; Lewis 2011 links it to the psalm's sea and rivers.",
+      "CLASH CHECK (Dec 2026): genesis-017 uses Weinfeld's Neo-Assyrian royal grants for “walk before me” (Abraham); this file uses a different text (the Hittite Shahurunuwa decree) for a different point (heirs punished, grant not revoked). 2-samuel-012 uses the same Mari letter of Nur-Sin for Adad's demand that the king do justice; this file uses its line about the weapons that struck the sea. 2-samuel-007 uses Augustine, City of God 17.9 on Ps 89's discipline clause; this file uses the Expositions for other points. leviticus-020 uses Ps 89:3 (“the world is built by kindness”) for Cain's marriage, and 1-kings-004 uses Bava Batra 15a (Ethan = Abraham); neither is repeated here beyond Radak's passing mention. Rahab as Egypt is treated in psalms-087; here Rahab is not discussed."
+    ]
+  }
+}

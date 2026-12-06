@@ -2,7 +2,7 @@
   "book": "Ecclesiastes",
   "chapter": 4,
   "status": "draft",
-  "overview": "The Preacher looks at the oppressed, sees their tears, and twice says they had no comforter. Power is all on the side of the oppressors. He judges the dead better off than the living, and the unborn better off than both. Work, he sees, is driven by envy of one's neighbour; the fool folds his hands, but a quiet handful beats two hands full of striving. Then he sees a man alone, with neither son nor brother, who never stops working and never asks for whom. Two are better than one: they lift each other up, keep warm, and stand together, and a threefold cord is not quickly broken. Last, a poor wise youth rises from prison to replace an old foolish king, and the crowds follow him, but those who come later will not rejoice in him either.\n\nLoneliness runs through the chapter. The oppressed have no comforter and the toiler has no one to work for. The answer in vv. 9–12 is the plainest good the book has offered so far: company.",
+  "overview": "The Preacher looks at the oppressed, sees their tears, and twice says they had no comforter. He judges the dead better off than the living, and the unborn better off than both. Work, he sees, is driven by envy of one's neighbour; the fool folds his hands, but a quiet handful beats two hands full of striving. He sees a man alone, with neither son nor brother, who never stops working. Two are better than one: they lift each other up, keep warm, and stand together, and a threefold cord is not quickly broken. Last, a poor wise youth rises from prison to replace an old foolish king, but those who come later will not rejoice in him either.\n\nLoneliness runs through the chapter. The oppressed have no comforter and the toiler has no one to work for. The answer in vv. 9–12 is the plainest good the book has offered so far: company.",
   "historicalContext": [
     {
       "label": "Author",
@@ -87,7 +87,7 @@
       "group": "restoration",
       "source": "Church footnotes (LDS edition)",
       "date": "1979",
-      "text": "The footnote on “Two are better than one” (v. 9) points to Moses 3:24, where a man cleaves to his wife and they become one flesh, which reads the companionship of vv. 9–12 as marriage. The fool of v. 5 is linked to Jacob's warning about the learned who think they are wise (2 Nephi 9:28). The poor youth of v. 13 is linked to the Book of Mormon beatitude for the poor in spirit “who come unto me” (3 Nephi 12:3).",
+      "text": "The footnote on the saying in v. 9 points to Moses 3:24, where a man cleaves to his wife and they become one flesh, which reads the companionship of vv. 9–12 as marriage. The fool of v. 5 is linked to Jacob's warning about the learned who think they are wise (2 Nephi 9:28). The poor youth of v. 13 is linked to the Book of Mormon beatitude for the poor in spirit who come to Christ (3 Nephi 12:3).",
       "cite": "Ecclesiastes 4:5, 9, 13, footnotes; Moses 3:24; 2 Nephi 9:28; 3 Nephi 12:3"
     },
     {
@@ -106,10 +106,24 @@
     },
     {
       "group": "jewish",
+      "source": "Ecclesiastes Rabbah",
+      "date": "c. AD 600–800",
+      "text": "The midrash gives names to the dead whom v. 2 praises. They are the generation of Enosh and the generation of the Flood, while “the living who are still alive” are Sodom and Egypt. A later commentator explains that the first two groups are simply gone, while the others will rise at the end to face judgment.",
+      "cite": "Ecclesiastes Rabbah 4:2"
+    },
+    {
+      "group": "jewish",
       "source": "Targum of Ecclesiastes",
       "date": "c. AD 500–800",
       "text": "The Targum turns the two companions into two righteous men in one generation, whose prayers raise each other from a sickbed. The two who keep warm in v. 11 are a man and his wife. Three righteous men at peace together are “like a chain that is woven of three-fold cords,” able to turn away punishment from the world.",
       "cite": "Targum on Ecclesiastes 4:9–12 (Ginsburg, 1861)"
+    },
+    {
+      "group": "jewish",
+      "source": "Ecclesiastes Rabbah",
+      "date": "c. AD 600–800",
+      "text": "The midrash first reads vv. 9–12 as two who study Torah together: if one forgets a law, the other restores it, and the threefold cord is the teacher who corrects them both. Rabbi Meir greeted a lone traveller as a dead man, two as quarrelers, and three as people at peace. Rabbi Yohanan made the two a husband and wife and the third strand God, who remembers them and gives them children.",
+      "cite": "Ecclesiastes Rabbah 4:9–12"
     },
     {
       "group": "jewish",
@@ -151,7 +165,7 @@
     "sources": [
       "Church footnotes to Ecclesiastes 4 (churchofjesuschrist.org study API, LDS edition)",
       "Old Testament Student Manual: Kings–Malachi (1982), ch. 2, 2-48 (churchofjesuschrist.org)",
-      "Kohelet Rabbah 4:1, 4:13–14; Leviticus Rabbah 32:8 (Sefaria Midrash Rabbah 2022); Rashi on Ecclesiastes 4 (Metsudah, Sefaria)",
+      "Kohelet Rabbah 4:1, 4:2 (with Etz Yosef note), 4:9–12, 4:13–14; Leviticus Rabbah 32:8 (Sefaria Midrash Rabbah 2022); Rashi on Ecclesiastes 4 (Metsudah, Sefaria)",
       "Targum to Ecclesiastes, trans. C. D. Ginsburg, Coheleth (London, 1861), via Sefaria",
       "Gregory Thaumaturgus, Metaphrase of Ecclesiastes (ANF 6, newadvent.org)",
       "Jerome, Commentary on Ecclesiastes (Migne PL 23; English by R. McGregor, sermonindex.net)",
@@ -164,9 +178,9 @@
       "VERIFIED (WLC, heb.py --book Eccl): tov (2896) 6x in 4:1–16; ‘better’ comparisons at vv. 3, 6, 9, 13 (v. 8 ‘good’ and the second in v. 9 ‘good reward’ are not comparisons); echad (259) 6x in vv. 8–12; shnayim (8147) in vv. 9, 11, 12 (and 4:3 ‘both’); menachem (5162) twice in v. 1; hut hamshullash ‘threefold cord’ in v. 12.",
       "VERIFIED (KJV/LDS text): Ecclesiastes 4:1–16; 2:18–19; Genesis 41:14, 41; Moses 3:24; 2 Nephi 9:28; 3 Nephi 12:3.",
       "VERIFIED (Church sources, Dec 2026): footnotes 4:5a (2 Ne. 9:28), 4:9a (Moses 3:24), 4:13a (3 Ne. 12:3); Student Manual 2-48 (Brigham Young, JD 7:335, fruit trees ceasing to bear).",
-      "VERIFIED (online texts, Dec 2026): Kohelet Rabbah 4:1 and Leviticus Rabbah 32:8 (Daniel the tailor; mamzerim; Sanhedrin; ‘pure gold’); Kohelet Rabbah 4:13–14 (good/evil inclination; Abraham and Nimrod); Targum 4:9–14; Rashi 4:8, 12, 13; Thaumaturgus Metaphrase ch. 4; Jerome on 4:9–12 (Christ within; Father, Son, Holy Spirit; Judas) and 4:13 (Origen and Victorinus: the child is Christ; Isa 49:6; 2 Cor 8:9; Luke 2:52).",
+      "VERIFIED (online texts, Dec 2026): Kohelet Rabbah 4:1 and Leviticus Rabbah 32:8 (Daniel the tailor; mamzerim; Sanhedrin; ‘pure gold’); Kohelet Rabbah 4:2 (Enosh and Flood; Sodom and Egypt), 4:9–12 (Torah partners; R. Meir’s greetings; R. Yohanan: husband, wife and God), 4:13–14 (good/evil inclination; Abraham and Nimrod); Targum 4:9–14; Rashi 4:8, 12, 13; Thaumaturgus Metaphrase ch. 4; Jerome on 4:9–12 (Christ within; Father, Son, Holy Spirit; Judas) and 4:13 (Origen and Victorinus: the child is Christ; Isa 49:6; 2 Cor 8:9; Luke 2:52).",
       "VERIFIED (secondary): ETCSL Gilgamesh and Huwawa A 107–116: ‘two people together will not perish… a grappling-pole does not sink… no one can cut through a three-ply cloth’; other translations give ‘towed boat’ and ‘three-ply rope’, so the entry names both readings. Aqhat filial-duty list repeated four times (stela for the ancestral god, hand when drunk, roof, clothes), per Pardee as reported and Majewski 2023.",
-      "CLASH CHECK (Dec 2026): Gilgamesh and Huwawa’s ‘two people together’ saying is not used elsewhere (proverbs-030 uses the Old Babylonian Yale tablet’s ‘who can go up to heaven’, 1-kings-012 the Sumerian Gilgamesh and Agga). Aqhat appears in deuteronomy-010, genesis-018/019/034 and 1-samuel-001 for Danel judging at the gate and his plea for a son; the filial-duty list used here appears nowhere else. Leviticus Rabbah 32:8 may be used by Leviticus 24 writers; checked: not in content/."
+      "CLASH CHECK (Dec 2026): Gilgamesh and Huwawa’s ‘two people together’ saying is not used elsewhere (proverbs-030 uses the Old Babylonian Yale tablet’s ‘who can go up to heaven’, 1-kings-012 the Sumerian Gilgamesh and Agga). Aqhat appears in deuteronomy-010, genesis-018/019/034 and 1-samuel-001 for Danel judging at the gate and his plea for a son; the filial-duty list used here appears nowhere else. Leviticus Rabbah 32:8 (Daniel the tailor) is not used elsewhere; leviticus-024 cites only Leviticus Rabbah 32:3–5 via Rashi."
     ]
   }
 }
