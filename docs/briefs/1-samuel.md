@@ -28,7 +28,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -52,9 +52,9 @@ Verify each through a reliable scholarly source and say so in `review.checks`.
 
 ## Restoration material that may bear on 1 Samuel (verify each)
 
-- **JST changes:** the Church's footnotes show JST changes for "an evil spirit from the LORD" (16:14–16, 23; 18:10; 19:9 → "not of the Lord"), and for "it repenteth me that I have set up Saul" (15:11, 35). Check each footnote and quote the JST wording exactly.
+- **JST changes:** the Latter-day Saint edition's footnotes show JST changes for "an evil spirit from the LORD" (16:14–16, 23; 18:10; 19:9 → "not of the Lord"), and for "it repenteth me that I have set up Saul" (15:11, 35). Check each footnote and quote the JST wording exactly.
 - **Asking for a king (ch. 8):** Ether 6:22–23 (the Jaredites ask for a king; the brother of Jared warns it "leadeth into captivity"); Mosiah 29:16–23. Deuteronomy 17 and Judges 9 already use parts of Mosiah 29 and 23; prefer Ether 6, or a Mosiah verse for a new point.
-- **"The LORD looketh on the heart" (16:7):** check the Church's footnotes; D&C 137:9 as a thematic link if not footnoted.
+- **"The LORD looketh on the heart" (16:7):** check the Latter-day Saint edition's footnotes; D&C 137:9 as a thematic link if not footnoted.
 - **"To obey is better than sacrifice" (15:22):** check footnotes.
 - **Saul offers the sacrifice (13:8–14):** priesthood authority; Hebrews 5:4; Article of Faith 5. Numbers 16 already used these for Korah, so find a new angle or a different text.
 - **Touching "the LORD's anointed" (24:6; 26:9–11):** D&C 121:16 ("lift up the heel against mine anointed"); verify.

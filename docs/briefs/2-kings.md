@@ -28,7 +28,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -49,7 +49,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 - **The fall of Samaria and the ten tribes (17):** 2 Nephi 29:13; 3 Nephi 15:15–16:3, 17:4; D&C 110:11; Article of Faith 10. State the Church's teaching on the scattering and gathering plainly.
 - **Josiah and the book of the law (22–23):** the brass plates contained "the five books of Moses" (1 Nephi 5:11); Lehi's contemporaries.
 - **The last kings (24–25):** Lehi left "in the commencement of the first year of the reign of Zedekiah" (1 Nephi 1:4); Jeremiah in prison (1 Nephi 7:14); Mulek, son of Zedekiah, survived and came to the promised land (Omni 1:15; Mosiah 25:2; Helaman 6:10; 8:21), set against 25:7 ("slew the sons of Zedekiah before his eyes"). State the Book of Mormon account plainly.
-- **JST 2 Kings:** check the Church's footnotes for changes; quote exactly.
+- **JST 2 Kings:** check the Latter-day Saint edition's footnotes for changes; quote exactly.
 
 ## Good sources for 2 Kings Traditions (verify each)
 

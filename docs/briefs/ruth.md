@@ -25,7 +25,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -45,7 +45,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 ## Leads (verify each)
 
-- **Restoration:** Matthew 1:5 (Ruth in Jesus' genealogy); the Church's footnotes to Ruth; a covenant-convert theme (e.g. Ruth 1:16 with Abraham 2:10 on adoption into Abraham's seed) only as a labelled thematic link, and only if it holds. If nothing fits a chapter, leave the group out.
+- **Restoration:** Matthew 1:5 (Ruth in Jesus' genealogy); the Latter-day Saint edition's footnotes to Ruth; a covenant-convert theme (e.g. Ruth 1:16 with Abraham 2:10 on adoption into Abraham's seed) only as a labelled thematic link, and only if it holds. If nothing fits a chapter, leave the group out.
 - **Jewish:** Ruth Rabbah; Bava Batra 14b; Yevamot 47b (Ruth's words as the model for receiving converts); Yevamot 76b–77a; Targum Ruth; Josephus, *Antiquities* 5.9 (Whiston); the reading of Ruth at Shavuot (verify source); Rashi.
 - **Early Christian:** Matthew 1:5; Ambrose, *Exposition of Luke* 3.30 (Ruth); Jerome, Letter 53; Theodoret, *Questions on Ruth*; Augustine.
 - **Hermeneutics background:** famine and migration to Moab; the *go'el* (redeemer) in Leviticus 25; sandal customs (Nuzi texts, verify); Bethlehem; the *hesed* vocabulary; the book's place after Judges (Christian order) versus in the Writings (Jewish order).

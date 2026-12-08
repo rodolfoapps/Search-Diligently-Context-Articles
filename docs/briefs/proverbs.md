@@ -29,7 +29,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -43,7 +43,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 - Date written: "Unknown. Its collections range from Solomon (10th century BC) to Hezekiah's scribes (about 700 BC); many scholars date the final editing to the Persian period."
 Verify any Talmud reference in these lines before relying on it.
 
-## Restoration material that may bear on Proverbs (verify each with showv.py and the Church's footnotes)
+## Restoration material that may bear on Proverbs (verify each with showv.py and the Latter-day Saint edition's footnotes)
 
 - **Wisdom (8):** Church teaching identifies Jesus Christ as Jehovah of the Old Testament; check footnotes to Proverbs 8:22–31 and state only what the Church publishes; D&C 93:29 (intelligence "was not created or made") and Abraham 3 as labelled links if footnoted.
 - **"Trust in the LORD with all thine heart" (3:5–6):** check footnotes; Alma 37:36–37 as a labelled link.

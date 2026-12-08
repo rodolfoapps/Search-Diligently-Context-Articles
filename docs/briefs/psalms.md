@@ -31,7 +31,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -45,10 +45,10 @@ If a finished chapter already makes **the same point** with it, pick something e
 - Date written: give the setting the title claims (e.g. 3: Absalom's revolt, 2 Sam 15–18) and, briefly, the scholarly range; for psalms with no clue, say "Unknown." 
 Verify any Talmud reference in these lines before relying on it.
 
-## Restoration material that may bear on Psalms (verify each with showv.py and the Church's footnotes)
+## Restoration material that may bear on Psalms (verify each with showv.py and the Latter-day Saint edition's footnotes)
 
-- **Messianic psalms the New Testament and Church cite:** Ps 2 (Acts 4:25–27; 13:33; Hebrews 1:5), 8 (Hebrews 2:6–9), 16 (Acts 2:25–31), 22 (Matthew 27:46; the Church's footnotes), 24 (temple entry; D&C 133 and temple teaching if footnoted), 40 (Hebrews 10:5–7), 45 (Hebrews 1:8–9), 69 (John 2:17; Romans 15:3). State these as the Church and the New Testament read them.
-- **JST changes:** the JST revises several psalms (e.g. Ps 11, 14, 24); check the Church's JST footnotes and appendix for each psalm and quote changes accurately.
+- **Messianic psalms the New Testament and Church cite:** Ps 2 (Acts 4:25–27; 13:33; Hebrews 1:5), 8 (Hebrews 2:6–9), 16 (Acts 2:25–31), 22 (Matthew 27:46; the Latter-day Saint edition's footnotes), 24 (temple entry; D&C 133 and temple teaching if footnoted), 40 (Hebrews 10:5–7), 45 (Hebrews 1:8–9), 69 (John 2:17; Romans 15:3). State these as the Church and the New Testament read them.
+- **JST changes:** the JST revises several psalms (e.g. Ps 11, 14, 24); check the Latter-day Saint edition's JST footnotes and appendix for each psalm and quote changes accurately.
 - **Book of Mormon/D&C quotations and echoes:** e.g. Ps 24:3–4 and Alma 5:19; Ps 51:17 and 3 Nephi 9:20 / 2 Nephi 2:7 ("broken heart and contrite spirit"); Ps 82:6 ("Ye are gods"; John 10:34; D&C 76:58 if footnoted); Ps 90 ("A Prayer of Moses"); Ps 110 (Melchizedek; Hebrews 5–7; Alma 13:14–19; JST Genesis 14:25–40; D&C 107:2–4); Ps 118:22 (the rejected stone; Matthew 21:42; Jacob 4:15–17); Ps 22 and 69 at the crucifixion; Ps 119 (the law); Ps 137; Ps 139. Verify every lead.
 - **Psalms 96, 105, 106:** 1 Chronicles 16:8–36 quotes them; read `1-chronicles-016.json` first and cover only what is new.
 - **Psalm 18 = 2 Samuel 22:** read `2-samuel-022.json` first and cover only what is new to the psalm. **Psalm 53 ≈ Psalm 14; Psalm 70 ≈ Psalm 40:13–17; Psalm 60:5–12 and 57:7–11 ≈ 108:** coordinate and don't repeat.

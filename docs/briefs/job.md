@@ -31,7 +31,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -45,7 +45,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 - Date written: "Unknown. Its setting is patriarchal and outside Israel (Uz); scholarly dates for its writing range from the 7th to the 4th century BC."
 Verify any Talmud reference in these lines before relying on it.
 
-## Restoration material that may bear on Job (verify each with showv.py and the Church's footnotes)
+## Restoration material that may bear on Job (verify each with showv.py and the Latter-day Saint edition's footnotes)
 
 - **D&C 121:10** ("thou art not yet as Job") and D&C 122:5–9 (Joseph Smith in Liberty Jail): direct links; decide which chapter carries which (e.g. ch. 1–2 for 121:10; chs. 16–19 or 23 for 122).
 - **"I know that my redeemer liveth" (19:25–26):** check footnotes; Restoration teaching on resurrection (Alma 11:42–45; Alma 40); the hymn is not scripture.

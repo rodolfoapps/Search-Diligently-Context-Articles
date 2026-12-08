@@ -18,7 +18,7 @@ Read `docs/BATCH_BRIEF.md` first and follow it, with these substitutions and add
 ## Standing rules (also in docs/WRITING_RULES.md)
 
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture speaks to a chapter, leave the group out rather than stretch; label any thematic link as one, and prefer direct uses (quotations, allusions, named references) over themes.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it.
 - **Medieval commentators** (Rashi, Ibn Ezra, Ramban) are allowed but should not crowd out ancient sources.
@@ -38,8 +38,8 @@ Read `docs/BATCH_BRIEF.md` first and follow it, with these substitutions and add
 - **Divorce (24:1):** Matthew 19:7–8; 3 Nephi 12:31–32.
 - **Blessings and curses tied to the land (28; 30):** 2 Nephi 1:7–9, 20; Ether 2:8–12. Use only where genuinely parallel.
 - **Joseph's blessing (33:13–17):** D&C 58:45 ("push the people together"); verify wording.
-- **The death of Moses (34):** Alma 45:19 ("the Lord took Moses unto himself"); the Church's Bible Dictionary, "Moses" (Moses translated); D&C 84:25; JST Deuteronomy 34:6 if the Church's footnotes show a change.
-- **JST Deuteronomy 10:1–2:** parallels JST Exodus 34:1–2 on the second tablets; check the Church's footnotes.
+- **The death of Moses (34):** Alma 45:19 ("the Lord took Moses unto himself"); the Church's Bible Dictionary, "Moses" (Moses translated); D&C 84:25; JST Deuteronomy 34:6 if the Latter-day Saint edition's footnotes show a change.
+- **JST Deuteronomy 10:1–2:** parallels JST Exodus 34:1–2 on the second tablets; check the Latter-day Saint edition's footnotes.
 - **The law written and kept (31:9–26):** 1 Nephi 5:11 ("the five books of Moses" on the brass plates); 2 Kings 22.
 - **Adding to or taking from the word (4:2; 12:32):** 2 Nephi 29:3–10 as a thematic link only, labelled.
 - **Moses on Nebo and the land seen (3:27; 34:1–4):** Moses 1 is a different vision; do not conflate.

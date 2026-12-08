@@ -30,7 +30,7 @@ Already used for Jericho-adjacent or conquest material that you should not repea
 ## Standing rules (also in docs/WRITING_RULES.md)
 
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture speaks to a chapter, leave the group out rather than stretch. Label thematic links as such, and prefer direct quotations or allusions.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones (Sefaria's English, Bruce's Origen, etc.).
 - **Citations in this brief are leads, not facts.** Check each before using it.
 - **The conquest and *herem*:** state what the text says plainly, without softening or sensationalizing. You may present scholarly readings (ancient conquest-account hyperbole, e.g. K. Lawson Younger) as scholarly views. Archaeological disputes (Jericho, Ai, Hazor) must give each side fairly and say where there's no consensus.
@@ -49,7 +49,7 @@ Already used for Jericho-adjacent or conquest material that you should not repea
 - **Covenant renewal at Shechem (24):** Mosiah 5–6 and Mosiah 18 as thematic links only, labelled. Exodus 24 already used Mosiah 5, so vary the angle.
 - **Joseph's bones (24:32):** Genesis 50:25; Exodus 13:19; Hebrews 11:22; 2 Nephi 3:4–5 (Joseph of Egypt's prophecy, as background only).
 - **Courage and the law day and night (1:8–9):** D&C 6:34–36 and D&C 68:6 as thematic links only.
-- **JST Joshua:** check the Church's footnotes before claiming any change.
+- **JST Joshua:** check the Latter-day Saint edition's footnotes before claiming any change.
 
 ## Good sources for Joshua Traditions (verify each)
 

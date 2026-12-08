@@ -16,8 +16,8 @@ Read `docs/BATCH_BRIEF.md` first and follow it, with these substitutions and add
 ## Historical Context: standard lines (adapt only with chapter evidence)
 
 - **Author, chs. 1–39:** "The book is headed “the vision of Isaiah the son of Amoz” (1:1), a prophet in Jerusalem under Uzziah, Jotham, Ahaz and Hezekiah (about 740–700 BC)." Add a chapter-specific clause if the chapter names him (e.g. 2:1, 6:1, 7:3, 13:1, 20:2).
-- **Author, chs. 40–66:** "The Church, following Jesus, the New Testament writers and the Book of Mormon, accepts Isaiah son of Amoz as author of the whole book; Nephi copied chs. 48–49 from the brass plates, taken from Jerusalem about 600 BC (1 Nephi 20–21). Most scholars assign chs. 40–55 to an unnamed prophet of the Babylonian exile and 56–66 to a later hand." Verify the 1 Nephi 20–21 references; shorten for 45 words max. State the Church's position plainly; give the scholarly view in one clause, without arguing.
-- **Date written:** chs. 1–39: "Isaiah's ministry, about 740–700 BC" plus the chapter's own dating clue (e.g. 6:1 “the year that king Uzziah died”; 14:28 “the year that king Ahaz died”; 20:1 Sargon's capture of Ashdod, 711 BC). Chs. 40–66: "The Church dates it to Isaiah's lifetime, as prophecy; scholars date chs. 40–55 to about 550–539 BC and 56–66 after 538 BC."
+- **Author, chs. 40–66:** "Jewish and Christian tradition, the New Testament and Latter-day Saint scripture credit Isaiah son of Amoz with the whole book; Nephi copied chs. 48–49 from the brass plates (1 Nephi 20–21). Most scholars assign chs. 40–55 to an unnamed exilic prophet." Give each view in the same plain voice.
+- **Date written:** chs. 1–39: "Isaiah's ministry, about 740–700 BC" plus the chapter's own dating clue (e.g. 6:1 “the year that king Uzziah died”; 14:28 “the year that king Ahaz died”; 20:1 Sargon's capture of Ashdod, 711 BC). Chs. 40–66: "Latter-day Saint and traditional Jewish and Christian readers date it to Isaiah’s lifetime, as prophecy; scholars date chs. 40–55 to about 550–539 BC and 56–66 after 538 BC."
 - **Parallel accounts:** always list Book of Mormon/D&C quotations of the chapter with references (see the table below), plus Bible parallels (2:2–4 ≈ Micah 4:1–3; chs. 36–39 ≈ 2 Kings 18–20).
 
 ## Restoration material (the centre of gravity for many chapters; verify every lead)
@@ -26,18 +26,18 @@ The Book of Mormon quotes about a third of Isaiah, often with differences from t
 
 - **Isa 2–14 = 2 Nephi 12–24** (Nephi's record, framed by 2 Nephi 11 and 25); e.g. 2 Ne 12:16 adds a line about “the ships of the sea”; 2 Ne 12:2 “the mountain of the Lord's house”; Isa 9:1 and 2 Ne 19:1 differ (“the Red Sea”). Check each variant.
 - **Isa 11:** D&C 113:1–6 (the stem of Jesse, the rod, the root); Moroni quoted Isa 11 to Joseph Smith and said it was about to be fulfilled (Joseph Smith—History 1:40). Also 2 Nephi 21 and 30:9–15.
-- **Isa 29:** 2 Nephi 26–27 (Nephi's adaptation, “a book that is sealed”), Joseph Smith—History 1:63–65 (Martin Harris and Charles Anthon), and the Church's footnotes on 29:4, 11–14.
+- **Isa 29:** 2 Nephi 26–27 (Nephi's adaptation, “a book that is sealed”), Joseph Smith—History 1:63–65 (Martin Harris and Charles Anthon), and the Latter-day Saint edition's footnotes on 29:4, 11–14.
 - **Isa 48–49 = 1 Nephi 20–21** (Nephi; 1 Ne 19:23 “liken all scriptures unto us”); 1 Nephi 22 interprets 49:22–23. 1 Ne 20:1 adds “or out of the waters of baptism.”
 - **Isa 50–51 (and 52:1–2) = 2 Nephi 7–8** (Jacob's sermon, 2 Ne 6–10; 2 Ne 6:6–7 quotes 49:22–23).
 - **Isa 52:** D&C 113:7–10 (“put on thy strength,” the loosed bands); 3 Nephi 16:18–20 and 20:32–45 (Jesus quotes 52:8–10, 1–3, 6–7, 11–15); Mosiah 12:20–24 and 15:13–18 (Abinadi on 52:7–10); 1 Ne 13:37.
 - **Isa 53 = Mosiah 14** (Abinadi before Noah's priests; Mosiah 15 interprets it). Also Mosiah 15:10–13 (“he shall see his seed”).
 - **Isa 54 = 3 Nephi 22** (Jesus quotes it; 3 Nephi 23:1–3: “great are the words of Isaiah”). 
 - **Isa 55:** 2 Nephi 9:50–51 and 26:25 echo 55:1–2.
-- **Other links:** Isa 1:18 (D&C 50:12?), 4:5–6 (D&C 45:63? check), 24:5 (D&C 1:15–16 “broken mine everlasting covenant”), 28:10, 13 (“line upon line,” 2 Nephi 28:30; D&C 98:12), 35 (D&C 133:29, check), 40:3 (D&C 33:10; 65:1?), 45:8? , 54:2 (“lengthen thy cords... strengthen thy stakes,” D&C 82:14; 101:21 — the source of “stake”), 60–62, 63:1–9 (D&C 133:46–53, the Lord in red apparel), 64:1–5 (D&C 133:40–45), 65:17–25 (D&C 101:23–31, Article of Faith 10; JST?), 66:… Verify each against the Church's footnotes before using.
+- **Other links:** Isa 1:18 (D&C 50:12?), 4:5–6 (D&C 45:63? check), 24:5 (D&C 1:15–16 “broken mine everlasting covenant”), 28:10, 13 (“line upon line,” 2 Nephi 28:30; D&C 98:12), 35 (D&C 133:29, check), 40:3 (D&C 33:10; 65:1?), 45:8? , 54:2 (“lengthen thy cords... strengthen thy stakes,” D&C 82:14; 101:21 — the source of “stake”), 60–62, 63:1–9 (D&C 133:46–53, the Lord in red apparel), 64:1–5 (D&C 133:40–45), 65:17–25 (D&C 101:23–31, Article of Faith 10; JST?), 66:… Verify each against the Latter-day Saint edition's footnotes before using.
 - **Jesus's commandment:** 3 Nephi 23:1 (“search these things diligently; for great are the words of Isaiah”) and 20:11. Use it once (Isaiah 1) and refer back; don't repeat in every chapter.
-- **JST changes** to Isaiah are few (e.g. 29, 42:19–23, others); check the Church's footnotes and appendix per chapter.
+- **JST changes** to Isaiah are few (e.g. 29, 42:19–23, others); check the Latter-day Saint edition's footnotes and appendix per chapter.
 
-State Church interpretations plainly (e.g. the Church reads Isaiah 53 as fulfilled in Jesus Christ; 7:14 Immanuel as Christ, per Matthew 1:23 and 2 Nephi 17:14 and the Church's footnotes). Don't invent Church interpretations of a verse the Church hasn't interpreted.
+Report Latter-day Saint readings plainly as Latter-day Saint readings (e.g. Latter-day Saints read Isaiah 53 as fulfilled in Jesus Christ; 7:14 Immanuel as Christ, per Matthew 1:23, 2 Nephi 17:14 and the Latter-day Saint edition’s footnotes). Don't invent Church interpretations of a verse the Church hasn't interpreted.
 
 ## New Testament
 
@@ -63,7 +63,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.

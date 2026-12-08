@@ -18,7 +18,7 @@ Read `docs/BATCH_BRIEF.md` first and follow it, with these substitutions and add
   - No Qur'an or other Islamic sources.
   - Every entry must actually discuss this chapter's material.
   - If you can't verify a source online, drop it and choose another.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly with no outside commentary.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Historical Context:** use 4–6 bullets.
   - **Author and Date written:** use the same wording across the whole book unless a chapter has its own evidence:
     - Author: "Not named in the text. Jewish and Christian tradition credits Moses; many scholars assign Leviticus to a priestly writer or school."
@@ -39,7 +39,7 @@ Read `docs/BATCH_BRIEF.md` first and follow it, with these substitutions and add
 - **Joseph Smith on sacrifice being restored:** "Instruction on Priesthood," 5 October 1840, Joseph Smith Papers. Verify the wording on josephsmithpapers.org before using it.
 - **Leviticus 19:18, "love thy neighbour as thyself":** Matthew 22:39; D&C 59:6; Mosiah 23:15 if relevant.
 - **Holiness and the temple:** D&C 97:15–17; D&C 109:20; D&C 124:38–39 (washings and anointings, in the context of the tabernacle).
-- **JST Leviticus:** changes are few. Check the Church's JST footnotes before claiming any.
+- **JST Leviticus:** changes are few. Check the Latter-day Saint edition's JST footnotes before claiming any.
 
 ## Good sources for Leviticus Traditions (verify each)
 

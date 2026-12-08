@@ -28,7 +28,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -49,7 +49,7 @@ As in 1 Samuel, 4QSam-a and the Septuagint often differ from the Masoretic text;
 - **David and Uriah (11–12):** D&C 132:39 ("in none of these things did he sin against me save in the case of Uriah and his wife; and, therefore he hath fallen from his exaltation"). State it plainly as scripture. `1-samuel-025.json` already uses D&C 132:39 and Jacob 2:24 for David's wives; here use it for Uriah, a different point.
 - **Joseph Smith on David's repentance:** Acts 2:29–34 (David's sepulchre, "not ascended") and Joseph Smith's teaching that a murderer like David could not obtain forgiveness but received a promise his soul would not be left in hell (discourse of 10 March 1844; verify wording on josephsmithpapers.org before quoting).
 - **Uzzah (6:6–7):** D&C 85:8 ("put forth his hand to steady the ark of God"). Direct allusion; verify.
-- **The Davidic covenant (7):** check the Church's footnotes; Isaiah 11:1 / D&C 113:1–6 (stem of Jesse); Jeremiah 23:5; Luke 1:32–33. JST changes in ch. 7 if footnoted.
+- **The Davidic covenant (7):** check the Latter-day Saint edition's footnotes; Isaiah 11:1 / D&C 113:1–6 (stem of Jesse); Jeremiah 23:5; Luke 1:32–33. JST changes in ch. 7 if footnoted.
 - **Zion (5:7, first use for Jerusalem's stronghold):** Moses 7:18–19 and D&C 97:21 ("the pure in heart") as a labelled thematic link.
 - **The census (24:1):** check whether the Church's footnote or JST changes the subject of "he moved David" (compare 1 Chronicles 21:1, "Satan stood up against Israel").
 - **JST 2 Samuel:** check footnotes for any changes (e.g. 12:13, 24:1, 24:16).

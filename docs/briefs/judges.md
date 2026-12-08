@@ -30,7 +30,7 @@ Put archaeology and ancient Near Eastern background in Hermeneutics, not in Trad
 ## Standing rules (also in docs/WRITING_RULES.md)
 
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture speaks to a chapter, leave the group out rather than stretch. Label thematic links as such, and prefer direct quotations, allusions and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it.
 - **Violence and abuse** (Ehud, Jael, Jephthah's daughter, Samson, the woman at Gibeah, the war on Benjamin, the abduction at Shiloh): state what the text says plainly and briefly, without softening or sensationalizing. You may note where the book itself judges events (e.g. "every man did that which was right in his own eyes").
@@ -47,7 +47,7 @@ Put archaeology and ancient Near Eastern background in Hermeneutics, not in Trad
 - **Gideon's signs (6:36–40):** D&C 63:7–12 (faith does not come by signs) as a thematic link; also Alma 30:43–50 (Korihor asks for a sign). Present carefully: Judges does not condemn Gideon's request.
 - **The angel's name is "secret"/"wonderful" (13:18):** Isaiah 9:6 uses the same Hebrew root; check footnotes.
 - **Hebrews 11:32** names Gideon, Barak, Samson, and Jephthah among the faithful.
-- **JST Judges:** check the Church's footnotes before claiming any change.
+- **JST Judges:** check the Latter-day Saint edition's footnotes before claiming any change.
 
 ## Good sources for Judges Traditions (verify each)
 

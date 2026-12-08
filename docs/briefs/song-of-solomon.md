@@ -29,7 +29,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 
 - **Archaeology and ancient Near Eastern background** go in Hermeneutics, not Traditions. Traditions is for how ancient and Restoration readers interpreted the chapter.
 - **Sources:** no Qur'an or Islamic sources. Every Traditions entry must actually discuss this chapter's material. If you can't verify something, drop it.
-- **Restoration positions** follow the Church's official teaching as published, stated plainly. If no Restoration scripture or Church footnote speaks to a chapter, leave the group out rather than stretch. Label thematic links as such; prefer direct quotations, allusions, JST changes and the Church's own footnote cross-references.
+- **Restoration positions:** follow docs/WRITING_RULES.md (“Latter-day Saint readings are one tradition among others”). Report them accurately and plainly as Latter-day Saint readings; never “the Church teaches.” If no Restoration scripture or Latter-day Saint edition footnote speaks to a chapter, leave the group out rather than stretch.
 - **Quoting:** quote only pre-1929 public-domain translations; paraphrase modern ones.
 - **Citations in this brief are leads, not facts.** Check each before using it; earlier briefs had wrong leads.
 - **Violence and hard passages** are stated plainly and briefly, without softening or sensationalizing.
@@ -43,7 +43,7 @@ If a finished chapter already makes **the same point** with it, pick something e
 - Date written: "Unknown. Tradition places it in Solomon's reign (10th century BC); its language, including a Persian loanword (*pardes*, 4:13), leads many scholars to a later date."
 Verify any Talmud reference in these lines before relying on it.
 
-## Restoration material that may bear on Song of Solomon (verify each with showv.py and the Church's footnotes)
+## Restoration material that may bear on Song of Solomon (verify each with showv.py and the Latter-day Saint edition's footnotes)
 
 - **Joseph Smith Translation:** the JST manuscript notes that "The Songs of Solomon are not inspired writings." The Church prints this in the Song 1 chapter footnote and the Bible Dictionary ("Song of Solomon"), not in the JST appendix. State it plainly in every chapter's Restoration group (one short entry per chapter, worded freshly for that chapter's content; quote the JST note in ch. 1 only and refer back to it afterward). Verify the exact wording and where the Church publishes it.
 - Check each chapter's Church footnotes for anything else; there will be little. Do not add allegorical Restoration readings the Church does not publish.
