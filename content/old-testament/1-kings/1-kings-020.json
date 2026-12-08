@@ -61,16 +61,40 @@
     "summary": "Parallel panels: two campaigns told on one pattern (Aramean boast, prophetic word, victory), followed by a prophetic coda (vv. 35–43).",
     "rows": [
       {
-        "left": { "label": "A", "ref": "20:1-12", "text": "Ben-hadad’s boast at Samaria" },
-        "right": { "label": "A′", "ref": "20:22-27", "text": "The Arameans’ claim: gods of the hills" }
+        "left": {
+          "label": "A",
+          "ref": "20:1-12",
+          "text": "Ben-hadad’s boast at Samaria"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "20:22-27",
+          "text": "The Arameans’ claim: gods of the hills"
+        }
       },
       {
-        "left": { "label": "B", "ref": "20:13-14", "text": "A prophet: “thou shalt know that I am the LORD”" },
-        "right": { "label": "B′", "ref": "20:28", "text": "A man of God: “ye shall know that I am the LORD”" }
+        "left": {
+          "label": "B",
+          "ref": "20:13-14",
+          "text": "A prophet: “thou shalt know that I am the LORD”"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "20:28",
+          "text": "A man of God: “ye shall know that I am the LORD”"
+        }
       },
       {
-        "left": { "label": "C", "ref": "20:15-21", "text": "Victory; Ben-hadad escapes on a horse" },
-        "right": { "label": "C′", "ref": "20:29-34", "text": "Victory; Ben-hadad spared by treaty" }
+        "left": {
+          "label": "C",
+          "ref": "20:15-21",
+          "text": "Victory; Ben-hadad escapes on a horse"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "20:29-34",
+          "text": "Victory; Ben-hadad spared by treaty"
+        }
       }
     ],
     "notes": [
@@ -89,15 +113,15 @@
   "traditions": [
     {
       "group": "restoration",
-      "source": "Church footnote to v. 3",
-      "date": "LDS edition of the King James Bible, 1979",
+      "source": "Latter-day Saint edition footnote to v. 3",
+      "date": "Latter-day Saint edition of the King James Bible, 1979",
       "text": "The footnote to Ben-hadad’s claim on Ahab’s gold, wives and children points to two letters of demand and threat in the Book of Mormon. Moroni warns Ammoron of God’s wrath and will exchange prisoners only for a man, his wife and his children (Alma 54:5–11). Lachoneus, “a just man,” refuses the robber Giddianhi’s threatening letter and has his people cry to the Lord for strength (3 Nephi 3:12). Ahab, by contrast, yields to the first demand and refuses only the second (v. 9).",
       "cite": "1 Kings 20:3 footnote a; Alma 54:7 (5–11); 3 Nephi 3:12"
     },
     {
       "group": "restoration",
-      "source": "Church footnote to v. 14",
-      "date": "LDS edition of the King James Bible, 1979",
+      "source": "Latter-day Saint edition footnote to v. 14",
+      "date": "Latter-day Saint edition of the King James Bible, 1979",
       "text": "The LORD promises victory through the young men of the provincial governors, and the footnote sends the reader to Helaman’s two thousand young soldiers, who had never fought. They tell him, “Father, behold our God is with us,” and go out against the Lamanites. In both stories a small band of untried young men is the instrument of deliverance (v. 15 counts 232 of them).",
       "cite": "1 Kings 20:14 footnote a; Alma 56:46 (43–49)"
     },
