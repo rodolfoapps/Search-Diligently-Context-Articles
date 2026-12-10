@@ -285,10 +285,12 @@
           "slug": "jeremiah",
           "unit": "chapter",
           "chapters": 52,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/jeremiah.json",
+          "chaptersWithContent": 52,
+          "complete": true,
+          "status": {
+            "draft": 52
+          }
         },
         {
           "name": "Lamentations",
