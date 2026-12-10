@@ -1,0 +1,205 @@
+{
+  "book": "Jeremiah",
+  "chapter": 36,
+  "status": "draft",
+  "overview": "In Jehoiakim's fourth year the LORD tells Jeremiah to write on a scroll every word he has spoken since the days of Josiah, in the hope that Judah will turn. Jeremiah is barred from the temple, so he dictates to Baruch, and Baruch reads the scroll there to the people on a fast day the next year. The princes hear it, grow afraid, send Baruch and Jeremiah into hiding and carry the words to the king.\n\nJehoiakim sits by the brazier in his winter house. As every three or four columns are read, he cuts them off with a scribe's knife and throws them into the fire, until the whole scroll is gone, and neither he nor his servants tear their garments. The LORD has Jeremiah dictate the scroll again, with “many like words” added (v. 32), and declares that Jehoiakim's body will be cast out to the heat by day and the frost by night.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The chapter is the book's own account of how it was first written: Jeremiah dictated and Baruch wrote (vv. 4, 18, 32). Most scholars credit the third-person story to Baruch or to editors close to Jeremiah."
+    },
+    {
+      "label": "Date of events",
+      "text": "The command comes in Jehoiakim's fourth year (v. 1), 605 BC, the year of Carchemish (46:2). The public reading falls in his fifth year, in the ninth month (v. 9), about December 604 BC."
+    },
+    {
+      "label": "First audience",
+      "text": "The people gathered for the fast (vv. 6, 9), then the princes in the scribe's chamber (v. 12), then the king and his court (v. 21)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Baruch reads from the chamber of Gemariah son of Shaphan, in the upper court at the entry of the new gate (v. 10). The king hears the scroll in his winter house, before a burning brazier (v. 22)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Jeremiah 45 gives the LORD's word to Baruch in the same year. 2 Kings 24:1–6 and 2 Chronicles 36:5–8 tell of Jehoiakim's reign; Jeremiah 22:18–19 gives the same sentence of a body unmourned and cast out."
+    }
+  ],
+  "hermeneutics": "The dates line up with the Babylonian Chronicle. It records Nebuchadnezzar's rout of the Egyptian army at Carchemish in 605 BC, Jehoiakim's fourth year (v. 1). In his first year as king, the chronicle says, he marched through the west and in the month Kislev took Ashkelon on the Philistine coast (see ch. 47). Kislev is the ninth month, so the fast of v. 9 fell in December 604 BC while a Babylonian army was sacking a city some forty miles away. Many scholars read the fast as Judah's response to that threat, and Jeremiah's scroll told the people who was coming.\n\nThe scroll was probably papyrus. Its “leaves” (v. 23) are literally “doors,” the columns of writing, and a roll cut column by column with a scribe's knife fits papyrus that would burn quickly in a brazier. In 1982 Yigal Shiloh's dig in the City of David found 51 bullae, lumps of clay pressed with a seal to close documents, in a building burned when the city fell. One reads “Gemaryahu son of Shaphan,” the name of the official in whose chamber Baruch read (v. 10). A 2024 survey of Jerusalem's bullae notes that the back of this one carries the imprint of papyrus fibers, the material such seals once tied shut.\n\nTwo other bullae seem to name men of this chapter: “Berekhyahu son of Neriyahu the scribe,” Baruch's full name (compare 32:12), and “Jerahmeel the king's son” (v. 26). Nahman Avigad published them in the late 1970s. They came from the antiquities market with no known find spot, and the Baruch bulla in particular has been both challenged as a forgery and defended.",
+  "breakdown": [
+    {
+      "range": "36:1-4",
+      "label": "Jeremiah dictates the scroll to Baruch"
+    },
+    {
+      "range": "36:5-8",
+      "label": "Baruch sent to read it in the temple"
+    },
+    {
+      "range": "36:9-10",
+      "label": "The reading on the fast day"
+    },
+    {
+      "range": "36:11-19",
+      "label": "The princes hear, fear and hide the writers"
+    },
+    {
+      "range": "36:20-26",
+      "label": "The king cuts and burns the scroll"
+    },
+    {
+      "range": "36:27-31",
+      "label": "A second scroll ordered and Jehoiakim sentenced"
+    },
+    {
+      "range": "36:32",
+      "label": "Baruch writes again, with many like words"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence through three readings, each to a higher audience, framed by two writings “from the mouth of Jeremiah” (vv. 4, 32).",
+    "frame": {
+      "open": {
+        "ref": "36:4",
+        "text": "Baruch wrote from the mouth of Jeremiah"
+      },
+      "close": {
+        "ref": "36:32",
+        "text": "Wrote therein from the mouth of Jeremiah"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "36:1-8",
+        "text": "The scroll written"
+      },
+      {
+        "label": "2",
+        "ref": "36:9-10",
+        "text": "First reading: the people"
+      },
+      {
+        "label": "3",
+        "ref": "36:11-19",
+        "text": "Second reading: the princes"
+      },
+      {
+        "label": "4",
+        "ref": "36:20-26",
+        "text": "Third reading: the king, who burns it"
+      },
+      {
+        "label": "5",
+        "ref": "36:27-32",
+        "text": "The scroll written again"
+      }
+    ],
+    "notes": [
+      "**Scroll and reading:** *megillah* comes 14 times and *qara'*, “read,” 13 times. “In the ears of” comes 10 times; the chapter keeps asking who hears.",
+      "**Two tearings:** the king “cut” the scroll (v. 23, *qara'*), but no one “rent their garments” (v. 24, the same verb).",
+      "**Fear:** the princes “were afraid” (v. 16, *pachad*); the king and his servants “were not afraid” (v. 24)."
+    ]
+  },
+  "unit": {
+    "current": "last-kings",
+    "notes": [
+      "Chapter 36 closes the subsection on Judah's last kings. It returns to Jehoiakim's fourth year, the date of 25:1 and 45:1, and tells how Jeremiah's words became a book. After the Rechabites who obeyed (ch. 35) comes a king who burns the word; from here the story of Zedekiah and the siege runs straight through chs. 37–39.",
+      "**Back:** Josiah, Jehoiakim's father, rent his clothes when Shaphan read him the book found in the temple (2 Kings 22:8–11). Shaphan's son Gemariah now hosts the reading (v. 10), and his grandson Michaiah reports it (v. 11). **Forward:** ch. 45 gives the LORD's word to Baruch from the same year."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "1 Nephi 5",
+      "date": "translated 1829",
+      "text": "Nephi reports that the brass plates his family brought out of Jerusalem held prophecies down to the start of Zedekiah's reign, and “many prophecies which have been spoken by the mouth of Jeremiah” (1 Nephi 5:13). Latter-day Saints read this as a sign that Jeremiah's words were already circulating in writing before 600 BC. This chapter shows how such a collection could begin: a scroll dictated in 605 BC and rewritten after the king burned it.",
+      "cite": "1 Nephi 5:13"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "1979",
+      "text": "At “I am shut up” (v. 5) the footnote gives the Hebrew sense, under arrest or in confinement, and points to D&C 122:6, counsel given to Joseph Smith in Liberty Jail in 1839. At v. 16, where the princes are afraid at the words, it points to Mosiah 4:1–2, where King Benjamin's hearers fall to the earth in the fear of the Lord. That is the response the scroll hoped for and the king refused.",
+      "cite": "Jeremiah 36:5 footnote a; 36:16 footnote a; D&C 122:6; Mosiah 4:1–2"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 10 (thematic)",
+      "date": "1828–29",
+      "text": "Latter-day Saint history has its own lost manuscript. When 116 pages of the Book of Mormon translation were lost in 1828, the revelation now in D&C 10 told Joseph Smith not to translate the same part again, since those who held the pages meant to alter them (vv. 10, 30–31). He was to translate instead a fuller record of the same period from the plates of Nephi (vv. 38–42). In Jeremiah the lost text is written again with more added; the link between the two is thematic.",
+      "cite": "D&C 10:10, 30–31, 38–42"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "In Josephus's retelling, Jeremiah himself reads the book to the people at the temple on the fast of the ninth month. The rulers take it from him and send him and Baruch away to hide; the king's scribe reads it aloud, and the king, angry, “tore it, and cast it into the fire.” He orders both men found and punished, but they escape.",
+      "cite": "Antiquities 10.6.2 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Moed Katan",
+      "date": "c. AD 500",
+      "text": "Learns from v. 24 that one who sees a sacred scroll burned must tear his garment, the act Jehoiakim's servants left undone. The Talmud says the scroll was Lamentations: the king heard the first four verses and answered each time that he was king, so they did not apply to him. At the fifth verse, which says Zion's adversaries have become chief, he cut out the divine names and burned them. Rav Huna rules that such a witness tears twice, for the parchment and for the writing, since v. 27 names both “the roll, and the words.”",
+      "cite": "b. Moed Katan 26a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah",
+      "date": "c. AD 500",
+      "text": "Baruch's answer to the princes, that Jeremiah spoke the words and he wrote them “with ink in the book” (v. 18), became a rule of scribal practice. The Talmud reasons from it that the scroll of Esther must be written in ink on parchment, as Baruch's was. Later tractates on scribes use the verse the same way for Torah scrolls, so a scene of dictation in a temple chamber set the standard for copying scripture.",
+      "cite": "b. Megillah 19a; Soferim 1:1; Sefer Torah 1:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah",
+      "date": "c. AD 500",
+      "text": "Explains the burning with a parable. When a king's letters reached his provinces, the people stood, bared their heads and read them in fear and trembling; when the letters reached the king's own province, its people read them, tore them and burned them. So Jehoiakim's court, closest to God's house, did what no distant province would dare. The midrash hears the Hebrew “and it came to pass” of Jeremiah 1:3 as a cry of woe over his reign.",
+      "cite": "Leviticus Rabbah 11:7"
+    },
+    {
+      "group": "jewish",
+      "source": "Lamentations Rabbah",
+      "date": "c. AD 500",
+      "text": "Asks why v. 32 says “many like words” were added. Rav Kahana matches each term to chapters of Lamentations, and the word “like” to chapter 3, which has three verses for every letter of the alphabet. On this reading the rewritten scroll added Lamentations 3, a poem that, alone in the book, speaks of being cast into a pit (3:53). Rashi on vv. 23 and 32 follows the same tradition.",
+      "cite": "Lamentations Rabbah 3:1; Rashi on Jeremiah 36:23, 32"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "c. AD 400",
+      "text": "In the preface to his Latin translation of Jeremiah from the Hebrew, Jerome says he has left out the book of Baruch, the scribe of this chapter, because the Jews neither read it nor have it. A book under Baruch's name circulated with Jeremiah in Greek, and Jerome's choice separated it from the Hebrew text.",
+      "cite": "Jerome, Preface to Jeremiah"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin",
+      "date": "1563",
+      "text": "Calvin notes that the king did not even let Jehudi finish, but seized the roll after three or four pages and cut it with a scribe's knife. Not content with tearing, he burned it, “as though he could abolish God's judgment together with the book.” Calvin also pictures Jeremiah's grief at seeing the labor God had commanded apparently wasted.",
+      "cite": "Commentaries on Jeremiah, on 36:22–23 (trans. Owen)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py",
+      "KJV and Restoration scripture (repo text); Latter-day Saint edition footnotes and chapter heading, churchofjesuschrist.org (Jeremiah 36)",
+      "Babylonian Chronicle ABC 5 (Grayson), translation at livius.org",
+      "N. Eames and Y. Garfinkel, survey of epigraphic bullae from Jerusalem, Jerusalem Journal of Archaeology 7 (2024) 140–192 (PDF)",
+      "Shiloh's 1982 bullae: COJS summary; N. Avigad, “Baruch the Scribe and Jerahmeel the King's Son,” IEJ 28 (1978), as cited; Y. Goren and E. Arie, BASOR 372 (2014); rejoinder by van der Veen, Deutsch and Barkay (2016), as summarized",
+      "Josephus, Antiquities, trans. Whiston (Project Gutenberg #2848)",
+      "Babylonian Talmud, William Davidson edition (Sefaria): Moed Katan 26a, Megillah 19a; Leviticus Rabbah 11:7 and Lamentations Rabbah 3:1 (Sefaria Midrash Rabbah, 2022); Rashi on Jeremiah, trans. Rosenberg (Sefaria)",
+      "Jerome, Preface to Jeremiah, English trans. K. Edgecomb (paraphrased)",
+      "Calvin, Commentaries on the Book of the Prophet Jeremiah, vol. 4, trans. Owen (CCEL)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text): Jer 36:1–32; 22:18–19; 25:1; 32:12; 45:1; 46:2; 2 Kgs 22:8–13; 24:1–6; 2 Chr 36:5–8; Lam 1:5; 3:53–55; 1 Ne 5:13; Mosiah 4:1–2; D&C 10:10, 30–31, 38–42; D&C 122:6–7.",
+      "VERIFIED (WLC, heb.py --book Jer): megillah (4039) 14x in ch. 36; qara' ‘read’ (7121) 13x; ozen (241) 10x; qara' ‘tear’ (7167) 2x (v. 23 yiqra'eha; v. 24); pachad (6342) 2x (16, 24); delatot (1817) ‘columns’ v. 23; ta'ar hassofer v. 23; ach (254) ‘brazier’ vv. 22–23; saraph (8313) 5x (25, 27, 28, 29, 32).",
+      "VERIFIED (LDS footnotes, churchofjesuschrist.org, Dec 2026): 4a Jer 45:1; 4b TG Scriptures, Writing of; 5a HEB under arrest or in confinement, D&C 122:6 (1–7); 10a Jer 26:24; 16a Mosiah 4:1 (1–2); 26a HEB the king. A further footnote to 1 Ne 3:27 appears near ‘hid’ (v. 26) but its letter pairing was not confirmed, so it is not used. D&C 10 is not footnoted; that entry is labeled thematic.",
+      "VERIFIED (online texts, Dec 2026): ABC 5 (Carchemish in Nabopolassar's 21st year; Ashkelon taken in Kislimu of Nebuchadnezzar's first year); Eames and Garfinkel 2024 (Gemaryahu [b]n Shaphan bulla, Shoham 2000b B2, papyrus reverse); Shiloh 1982, 51 bullae in a burned building; Berekhyahu and Jerahmeel bullae unprovenanced, Avigad 1978–79, Goren and Arie 2014 and the 2016 rejoinder; Josephus Ant. 10.6.2; b. MK 26a (rending for a burned scroll; Lam 1:1–5; divine names cut out; Rav Huna's two rents); Lamentations Rabbah 3:1 (Rav Kahana on ‘many like words’); Rashi 36:23, 32; b. Megillah 19a (ink on parchment from Jer 36:18); Soferim 1:1 and Sefer Torah 1:1 (ink for scrolls, tefillin and mezuzot, citing Jer 36:18; Cohen, Soncino); Leviticus Rabbah 11:7 (king's letters parable; vayhi as vai); Jerome's preface; Calvin on 36:22–23.",
+      "CLASH CHECK (grep content/old-testament/, Dec 2026): 2-kings-025 mentions the Gemaryahu bulla among the House of Bullae; the brief assigns it to this chapter, and here the new point is its papyrus back. jeremiah-047 uses ABC 5 for Ashkelon's fall; here it is used only for the date, with a cross-reference. jeremiah-045 uses Baruch 1:1–4 and 4 Baruch, so the book of Baruch is not used here; it mentions the Berekhyahu bulla only as not used. jeremiah-026 uses Josephus 10.6.2 for Jeremiah's trial; here the same section is used only for the scroll. jeremiah-041 uses b. Moed Katan 26a for tearing at the sight of Judah's ruined cities (41:5); here only the burned-scroll passage on the same page. Megillah 19a, Leviticus Rabbah 11:7, Lamentations Rabbah 3:1 and Jerome's preface appear nowhere else.",
+      "REVIEWER NOTE: ‘some forty miles’ from Jerusalem to Ashkelon is a straight-line estimate. Jerome's preface is paraphrased from a modern translation."
+    ]
+  }
+}
