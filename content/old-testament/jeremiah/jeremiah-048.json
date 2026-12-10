@@ -10,7 +10,7 @@
     },
     {
       "label": "Date written",
-      "text": "Jeremiah's ministry, about 627–585 BC (1:2–3). The oracle is undated. Moab's envoys were in Jerusalem early in Zedekiah's reign, weighing revolt against Babylon (27:3), and Josephus dates Nebuchadnezzar's war on Moab to 582 BC (see Traditions)."
+      "text": "Jeremiah's ministry, about 627–585 BC (1:2–3). The oracle is undated. Moab's envoys were in Jerusalem early in Zedekiah's reign, weighing revolt against Babylon (27:3), and Josephus dates Nebuchadnezzar's war on Moab to 582 BC (see chapter 43)."
     },
     {
       "label": "Language",
@@ -138,7 +138,7 @@
       "group": "jewish",
       "source": "Babylonian Talmud, Megillah and Shabbat",
       "date": "c. 500",
-      "text": "Two passages take v. 11 at its word. In the story of Vashti, the sages of Israel decline to judge her: since the exile, they tell Ahasuerus, their counsel has left them, so he should ask Ammon and Moab, who have stayed settled in their places like wine on its lees. Elsewhere the rabbis explain that Babylonian fowl are fatter than those of the land of Israel because they were never exiled, and cite the same verse.",
+      "text": "Two passages take v. 11 at its word. In the story of Vashti, the sages of Israel decline to judge her: since the exile, they tell Ahasuerus, their counsel has left them, so he should ask Ammon and Moab, who have stayed settled in their places like wine on its lees. Elsewhere the rabbis explain that Babylonian fowl are fatter than those of the land of Israel because they were never exiled, and cite the same verse. In both passages the image of undisturbed wine is turned into a plain observation about settled peoples.",
       "cite": "b. Megillah 12b; b. Shabbat 145b"
     },
     {
@@ -152,7 +152,7 @@
       "group": "early-christian",
       "source": "John Calvin",
       "date": "1563",
-      "text": "Calvin reads v. 10 as a word to the Chaldeans: God was arming Babylon to destroy Moab, and any soldier who held back would be cursed for doing God's work negligently. He complains that the verse is “very absurdly explained” when it is quoted as a general rule for ministers or magistrates, since the prophet speaks of one war and one command.",
+      "text": "Calvin reads v. 10 as a word to the Chaldeans: God was arming Babylon to destroy Moab, and any soldier who held back would be cursed for doing God's work negligently. He complains that the verse is “very absurdly explained” when it is quoted as a general rule for ministers or magistrates, since the prophet speaks of one war and one command. The curse, in his reading, falls on the soldier who spares Moab, not on the preacher who spares his hearers.",
       "cite": "Commentary on Jeremiah 48:10 (trans. Owen, 1850–55)"
     },
     {
@@ -161,13 +161,6 @@
       "date": "1563",
       "text": "On the closing promise of v. 47, Calvin says God was not chiefly concerned with the Moabites. He promises them pardon “as it were accidentally,” so that the Jews, seeing mercy reach even Moab, might be sure that God would at length be favorable to them. The kindness shown to an old enemy becomes, in his reading, a taste of God's fatherly favor toward Israel.",
       "cite": "Commentary on Jeremiah 48:47 (trans. Owen, 1850–55)"
-    },
-    {
-      "group": "other-ancient",
-      "source": "Josephus",
-      "date": "c. AD 94",
-      "text": "The Jewish historian gives the only dated account of Moab's fall. In the fifth year after Jerusalem was destroyed, the twenty-third of Nebuchadnezzar's reign, the king marched into Coele-Syria, then made war on the Ammonites and the Moabites, and after subduing them invaded Egypt. Jeremiah 52:30 records a deportation from Judah in that same year, which fits the campaign Josephus describes.",
-      "cite": "Antiquities 10.9.7 (Whiston)"
     }
   ],
   "review": {
@@ -176,7 +169,6 @@
       "Babylonian Talmud (William Davidson edition, Sefaria): Bava Batra 21a–b, Megillah 12b, Shabbat 145b; Mishnah Ketubot 4:4",
       "Genesis Rabbah 51:10 (Sefaria Midrash Rabbah, 2022)",
       "Calvin, Commentaries on the Book of the Prophet Jeremiah, vol. 5, trans. Owen (CCEL calcom21)",
-      "Josephus, Antiquities of the Jews, trans. Whiston (Project Gutenberg)",
       "The Descent of Ishtar, trans. Clifton Daggett Gray (1901), with Jastrow’s version",
       "Latter-day Saint edition of the KJV, Jeremiah 48 footnotes (churchofjesuschrist.org)",
       "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py"
@@ -185,10 +177,10 @@
       "VERIFIED (WLC, heb.py): Moab (4124) 34x in ch. 48; Chemosh (3645) at vv. 7, 13, 46; shadad (7703) 6x (vv. 1, 8, 15, 18, 20, 32); hoy (1945) at v. 1 and oy (188) at v. 46; halilim (2485) twice in v. 36, against kinnor (3658) in Isaiah 16:11. Hebrew and KJV verse numbers agree for ch. 48.",
       "VERIFIED (showv.py): Jeremiah 48:1–47; 27:3; 52:30; 49:22; 36:4, 32; Isaiah 15–16; 16:11; 24:17–18; Numbers 21:28–29; 24:17; 25:1; Amos 2:1–3; Zephaniah 1:12; 2:8–11; Ezekiel 25:8–11; 2 Kings 17:6; Deuteronomy 23:3; 25:19; Genesis 19:37–38; Ruth 3:6; 4:17; Matthew 9:23; Mosiah 12:29; Helaman 13:18, 31, 33.",
       "VERIFIED (churchofjesuschrist.org, footnote HTML): 7a works → Mosiah 12:29; 11b → Zeph 1:12; 12a HEB tilters; 36c riches → Hel 13:31 (18, 31, 33). The footnote dates are given as 1979, the edition's first printing.",
-      "VERIFIED (texts): LXX Jer 31 (Brenton) ends at 48:44; 31:40 has no eagle and 31:41 no ‘woman in her pangs’; 31:12 ‘bad leaders… cut his horns asunder’; LXX 30:16 has the eagle over Idumea. b. Bava Batra 21b (Joab cites both halves of 48:10). b. Megillah 12b (Ammon and Moab settled on lees). b. Shabbat 145b (Babylonian fowl not exiled, citing 48:11). Genesis Rabbah 51:10 (evrato/badav; R. Huna, R. Simon; Numbers 25:1; Ruth 3:6). m. Ketubot 4:4 (R. Yehuda: two flutes and a wailing woman). Josephus Ant. 10.9.7 (Whiston: fifth year after the destruction, 23rd of Nebuchadnezzar; Celesyria, Ammonites and Moabites, then Egypt). Calvin on 48:10 (‘very absurdly explained’) and 48:47 (CCEL: pardon ‘as it were accidentally’, so the Jews might be assured; ‘a taste of his paternal favor’). Targum Jonathan on 48:7 (palchohi, his worshipers), 48:11 (not exiled from place to place; wine kept on its lees), 48:36 (kinora and zemar abuvin davei), 48:47 (besof yomaya), Aramaic read directly.",
+      "VERIFIED (texts): LXX Jer 31 (Brenton) ends at 48:44; 31:40 has no eagle and 31:41 no ‘woman in her pangs’; 31:12 ‘bad leaders… cut his horns asunder’; LXX 30:16 has the eagle over Idumea. b. Bava Batra 21b (Joab cites both halves of 48:10). b. Megillah 12b (Ammon and Moab settled on lees). b. Shabbat 145b (Babylonian fowl not exiled, citing 48:11). Genesis Rabbah 51:10 (evrato/badav; R. Huna, R. Simon; Numbers 25:1; Ruth 3:6). m. Ketubot 4:4 (R. Yehuda: two flutes and a wailing woman). Calvin on 48:10 (‘very absurdly explained’) and 48:47 (CCEL: pardon ‘as it were accidentally’, so the Jews might be assured; ‘a taste of his paternal favor’). Targum Jonathan on 48:7 (palchohi, his worshipers), 48:11 (not exiled from place to place; wine kept on its lees), 48:36 (kinora and zemar abuvin davei), 48:47 (besof yomaya), Aramaic read directly.",
       "VERIFIED (Descent of Ishtar, public-domain translation): a flute of lapis lazuli played for Tammuz with wailing men and women.",
-      "NOTE: Josephus’s 23rd year of Nebuchadnezzar is 582/581 BC; Jeremiah 52:30 places a deportation of 745 Judeans in the same regnal year.",
-      "CLASH CHECK (Dec 2026): Isaiah 15–16 (isaiah-015, isaiah-016) already cover the Mesha Stele, Horonaim, the flight route, Eusebius’s Onomasticon entries, Genesis Rabbah 41:3, Numbers Rabbah 20:1, Sanhedrin 96b, Seder Olam 23, Targum on Isaiah, Ibn Ezra, Jerome’s letters, the Sefire treaty, the Lament for Ur and Sargon’s Ashdod annals; none is reused. isaiah-015’s ‘Jeremiah 48’ entry notes the borrowing of 48:5, 36–38, 45–47, so this chapter covers the new material (the pipes, the lees, the eagle, the LXX ending). The Mesha Stele (Kerioth altar-hearth in 2-samuel-023; Nebo vessels in 1-samuel-005 and deuteronomy-034) is deliberately not a point here. Rashi on 48:30 (Moab did not repay Abraham) is close to Genesis Rabbah 41:3 in isaiah-015 and was dropped. Ketubot 4:4 flutes, Bava Batra 21b, Megillah 12b’s Ammon/Moab line, Shabbat 145b’s fowl line, Genesis Rabbah 51:10 and Josephus Ant. 10.9.7 are not used elsewhere in content/old-testament."
+      "NOTE: Josephus Ant. 10.9.7 (Whiston) dates the war on Ammon and Moab to Nebuchadnezzar’s 23rd year (582/581 BC); jeremiah-043 already uses that passage as a Traditions entry, so here it is only a cross-reference in Historical Context.",
+      "CLASH CHECK (Dec 2026): Isaiah 15–16 (isaiah-015, isaiah-016) already cover the Mesha Stele, Horonaim, the flight route, Eusebius’s Onomasticon entries, Genesis Rabbah 41:3, Numbers Rabbah 20:1, Sanhedrin 96b, Seder Olam 23, Targum on Isaiah, Ibn Ezra, Jerome’s letters, the Sefire treaty, the Lament for Ur and Sargon’s Ashdod annals; none is reused. isaiah-015’s ‘Jeremiah 48’ entry notes the borrowing of 48:5, 36–38, 45–47, so this chapter covers the new material (the pipes, the lees, the eagle, the LXX ending). The Mesha Stele (Kerioth altar-hearth in 2-samuel-023; Nebo vessels in 1-samuel-005 and deuteronomy-034) is deliberately not a point here. Rashi on 48:30 (Moab did not repay Abraham) is close to Genesis Rabbah 41:3 in isaiah-015 and was dropped. Ketubot 4:4 flutes, Bava Batra 21b, Megillah 12b’s Ammon/Moab line, Shabbat 145b’s fowl line, and Genesis Rabbah 51:10 are not used elsewhere in content/old-testament."
     ]
   }
 }
