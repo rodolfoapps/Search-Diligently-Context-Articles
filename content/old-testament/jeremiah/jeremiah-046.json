@@ -1,0 +1,250 @@
+{
+  "book": "Jeremiah",
+  "chapter": 46,
+  "status": "draft",
+  "overview": "The oracles against the nations begin with Egypt, in two poems. The first is set at Carchemish on the Euphrates, where Pharaoh Necho's army met Nebuchadrezzar in 605 BC. It opens with orders to buckle on shields and mount the horses, then shows the same soldiers routed, Egypt that rose like the Nile now stumbling in the north with no balm to heal it. The second poem looks ahead to Babylon invading Egypt itself: its soldiers swept away, Pharaoh mocked as “but a noise,” the fair heifer handed to a people from the north. A prose ending promises that Egypt will be inhabited again and tells Jacob not to fear.\n\nEach poem moves from a show of strength to collapse, and both say why: “the LORD did drive them” (v. 15). The day at Carchemish is called “the day of the Lord GOD of hosts” (v. 10).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book is headed “the words of Jeremiah the son of Hilkiah” (1:1). Verse 1 heads the whole collection of oracles “against the Gentiles” (chs. 46–51) as the word of the LORD to Jeremiah."
+    },
+    {
+      "label": "Date written",
+      "text": "Jeremiah's ministry, about 627–585 BC (1:2–3). The first poem is dated to the fourth year of Jehoiakim (v. 2); the second (vv. 13–26) is undated."
+    },
+    {
+      "label": "Date of events",
+      "text": "The battle of Carchemish, summer 605 BC (v. 2). Verses 13–26 foretell a Babylonian attack on Egypt itself (compare 43:10–13)."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry, with prose headings (vv. 1–2, 13) and a prose note (v. 26)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Carchemish on the upper Euphrates, then Egypt's cities: Migdol and Tahpanhes on the eastern border, Noph (Memphis), and No (Thebes), city of the god Amon (v. 25)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Kings 23:29 and 2 Chronicles 35:20 (Necho marches to the Euphrates); 2 Kings 24:7 (Egypt shut out of Syria); Ezekiel 29–32 and Isaiah 19 (oracles against Egypt). Verses 27–28 repeat 30:10–11."
+    }
+  ],
+  "hermeneutics": "A Babylonian chronicle tablet in the British Museum describes the battle of v. 2. In Nabopolassar's 21st year the crown prince Nebuchadnezzar marched to Carchemish, crossed the Euphrates against the Egyptian army camped there, and “beat them to non-existence.” Survivors who had fled so fast that no weapon reached them were overtaken in the district of Hamath, “so that not a single man escaped to his own country.” Weeks later his father died, and Nebuchadnezzar took the throne. The poem says the same thing from the other side: the swift cannot flee, the mighty cannot escape, and the soldiers who cry “let us go again to our own people” (vv. 6, 16) never get home. Verse 2's “fourth year of Jehoiakim” is also Nebuchadnezzar's first (25:1).\n\nThe city itself shows what defeat looked like. Leonard Woolley, digging Carchemish for the British Museum before the First World War, found a burned house inside the town whose doorways were littered with hundreds of bronze and iron arrowheads, and human bones lay on the floors. In one room were four clay seal impressions bearing the cartouche of Necho, and near the bones a bronze ring with the cartouche of Psammetichus I, Necho's father. In another lay a bronze shield of Greek workmanship with a Gorgon's head, which Woolley thought one of the Greek mercenaries in Necho's mixed army may have carried. Verse 3 orders “buckler and shield,” v. 9 lists Egypt's foreign troops from Cush, Put and Lud, and v. 21 calls her soldiers “hired men.” The ruin at Carchemish puts Necho's officials and his hired soldiers in the city on the day the poem describes.",
+  "breakdown": [
+    {
+      "range": "46:1-2",
+      "label": "Headings: against the nations; Necho's army at Carchemish"
+    },
+    {
+      "range": "46:3-6",
+      "label": "Call to arms, then rout by the Euphrates"
+    },
+    {
+      "range": "46:7-12",
+      "label": "Egypt rises like the Nile and falls without cure"
+    },
+    {
+      "range": "46:13-17",
+      "label": "Second oracle: Babylon comes; Pharaoh is but a noise"
+    },
+    {
+      "range": "46:18-24",
+      "label": "The fair heifer handed to the people of the north"
+    },
+    {
+      "range": "46:25-26",
+      "label": "Amon of No, Pharaoh and Egypt's gods punished"
+    },
+    {
+      "range": "46:27-28",
+      "label": "Fear not, Jacob: corrected, not destroyed"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: two poems built on the same plan, from muster to rout to defeat, with a prose close. Not a chiasm.",
+    "frame": {
+      "open": {
+        "ref": "46:1-2",
+        "text": "Heading: Egypt's army at Carchemish"
+      },
+      "close": {
+        "ref": "46:25-28",
+        "text": "Prose close: Egypt punished, Jacob saved"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "46:3-4",
+          "text": "Call to arms: shields, horses, spears"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "46:14",
+          "text": "“Stand fast, and prepare thee”"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "46:5-6",
+          "text": "The mighty flee and stumble"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "46:15-16",
+          "text": "The valiant swept away, one upon another"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "46:7-10",
+          "text": "Egypt's boast; the LORD's day of vengeance"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "46:17-18",
+          "text": "Pharaoh a noise; “As I live, saith the King”"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "46:11-12",
+          "text": "No cure; the nations hear her shame"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "46:19-24",
+          "text": "Captivity; delivered to the north"
+        }
+      }
+    ],
+    "notes": [
+      "**North:** *tsafon* comes four times. Egypt falls “toward the north” (vv. 6, 10), and destruction comes “out of the north” (vv. 20, 24).",
+      "**Mighty men:** *gibbor* appears five times (vv. 5, 6, 9, 12 twice). In v. 12 one mighty man stumbles over another and both fall.",
+      "**Jeremiah's own phrase:** “fear was round about” (*magor missaviv*, v. 5) is the cry of 6:25 and 20:10 and the name Jeremiah gives Pashur (20:3). It returns against Kedar in 49:29."
+    ]
+  },
+  "unit": {
+    "current": "neighbors",
+    "notes": [
+      "Chapter 46 opens the oracles against the nations (chs. 46–51), which begin with Egypt and end with Babylon. In the Septuagint the same oracles stand in the middle of the book after 25:13, with Egypt second (see ch. 25).",
+      "**Links:** The heading “against the Gentiles” (v. 1) takes up Jeremiah's call as “a prophet unto the nations” (1:5), and Pharaoh is the first foreign king to drink the cup in 25:19. Verses 27–28 repeat 30:10–11, so the oracle against Egypt ends with a promise to Israel."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "1979",
+      "text": "At v. 27, “fear not thou, O my servant Jacob,” the footnote points to 3 Nephi 20:13, where the risen Jesus says the scattered remnants will be gathered from east, west, south and north, and to 3 Nephi 22:7, his quotation of Isaiah 54:7. The Book of Mormon reading thus extends the promise to Jacob's scattered descendants everywhere.",
+      "cite": "Jeremiah 46:27 footnote a; 3 Nephi 20:11–13; 22:6–8"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "1979",
+      "text": "Verse 15 asks why Egypt's valiant men were swept away and answers, “because the LORD did drive them.” The footnote links Mosiah 1:13 and Helaman 4:24–26, where the Nephites become weak like their enemies once the Lord no longer preserves them. Both passages read military collapse as the withdrawal of divine help.",
+      "cite": "Jeremiah 46:15 footnote a; Mosiah 1:13; Helaman 4:24–26"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "2nd century BC",
+      "text": "In the Greek this oracle is chapter 26, and it is shorter. Verse 26, with its promise that Egypt will afterward be inhabited as in the days of old, is missing. Verse 25 reads “I will avenge Ammon her son upon Pharao” and drops the list of Egypt's gods and kings, so the Greek ends the poem on punishment alone.",
+      "cite": "LXX Jeremiah 26:25–27 (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "Josephus tells the campaign behind v. 2. In Jehoiakim's fourth year Nebuchadnezzar marched to Carchemish to fight Necho, “under whom all Syria then was,” and Necho, who did not despise the threat, hurried to the Euphrates with a great force and lost many ten thousands. The Babylonian then took all Syria as far as Pelusium, except Judea. His account agrees with 2 Kings 24:7 and with the Babylonian Chronicle.",
+      "cite": "Josephus, Antiquities 10.6.1 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan and Rashi",
+      "date": "c. 4th–5th century AD; Rashi 11th century",
+      "text": "The Aramaic Targum renders “the multitude of No” in v. 25 as “the tumult of Alexandria,” naming the great Egyptian city of its own day. Rashi follows it, glossing No as “the great Alexandria,” and takes Amon as the ruler of the city instead of a god. Hebrew No is Thebes, but Alexandria was the Egypt that later Jewish readers knew.",
+      "cite": "Targum Jonathan on Jeremiah 46:25; Rashi on Jeremiah 46:25"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Rava finds three cups of punishment for Egypt in the three cups of Pharaoh's butler's dream (Genesis 40:11). Egypt drank one in Moses' day, one in the days of Pharaoh Necho, “who was defeated by Nebuchadnezzar,” and will drink one with the nations in the days of the Messiah. Carchemish becomes the middle act in a three-part history of Egypt's judgment.",
+      "cite": "Sotah 9a; Chullin 92a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Rabbi Elazar HaKappar reads v. 18, “as Tabor is among the mountains, and as Carmel by the sea, so shall he come,” as a promise about synagogues. Tabor and Carmel, by tradition, came to Sinai asking for the Torah to be given on them and were rewarded with a place in the land of Israel. All the more, he argues, will the synagogues and study halls of Babylonia one day be moved to the land.",
+      "cite": "Megillah 29a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "The rabbis use the taunt of v. 17, that Pharaoh “hath passed the time appointed,” in a ruling on court summonses. A date set for a hearing that passes is postponed and not cancelled, they argue, since the time had passed and still the next verse says, “so shall he come.” The verse becomes a precedent for setting a second date.",
+      "cite": "Moed Katan 16a"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. AD 400–500",
+      "text": "Verse 22 says Egypt's voice “shall go like a serpent.” The midrash reads it backward into Eden: when God told the serpent it would go on its belly, angels cut off its legs, and its cry carried from one end of the world to the other. The verse meant to describe Egypt ends up explaining the serpent.",
+      "cite": "Genesis Rabbah 20:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Synagogue lectionary",
+      "date": "medieval to present",
+      "text": "Verses 13–28 are read as the haftarah for the Torah portion Bo (Exodus 10:1–13:16), the last plagues and the first Passover, in both Ashkenazi and Sephardi practice. The pairing sets Nebuchadrezzar's blow against Egypt and its gods (v. 25) beside the LORD's judgment on all the gods of Egypt (Exodus 12:12), and closes with Jacob told not to fear.",
+      "cite": "Haftarah for Bo: Jeremiah 46:13–28"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Vulgate",
+      "date": "c. AD 390–405",
+      "text": "Translating from the Hebrew, Jerome makes v. 25 read “I will visit upon the tumult of Alexandria,” the same choice the Targum made. He renders No as Alexandria elsewhere too, at Ezekiel 30:14 and Nahum 3:8. Through the Vulgate and the Douay Bible this reading reached Christian readers for over a thousand years.",
+      "cite": "Vulgate, Jeremiah 46:25"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Berossus",
+      "date": "c. 290 BC",
+      "text": "A Babylonian priest writing in Greek, quoted by Josephus, tells the same campaign from Babylon's side. Nabopolassar, hearing that “the governor whom he had set over Egypt” and over Coele-Syria and Phoenicia had revolted, sent his young son Nebuchadnezzar, who beat him and won the country back. On news of his father's death Nebuchadnezzar left the captives, Jews among them, to his generals and hurried across the desert to Babylon. In this account Necho is a rebel governor, not a rival king.",
+      "cite": "Josephus, Against Apion 1.19 (Whiston)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint edition text via scripts/tools/showv.py; Latter-day Saint edition footnotes, churchofjesuschrist.org (Jeremiah 46)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible) via heb.py --book Jer",
+      "Babylonian Chronicle ABC 5 (BM 21946), obv. 1–11, Grayson's translation as given at livius.org",
+      "C. L. Woolley, Carchemish: Report on the Excavations at Djerabis, Part II: The Town Defences (British Museum, 1921), pp. 125–130 (House D), archive.org carchemishreport02brit",
+      "Brenton, Septuagint, Jeremias 26 (ebible.org)",
+      "Josephus, Antiquities 10.6.1 and Against Apion 1.19, trans. Whiston (penelope.uchicago.edu)",
+      "Targum Jonathan on Jeremiah 46:25 (Aramaic, Mikraot Gedolot, Sefaria); Rashi on Jeremiah 46:25 (Judaica Press, Sefaria)",
+      "b. Sotah 9a, Chullin 92a, Megillah 29a, Moed Katan 16a (William Davidson, Sefaria); Genesis Rabbah 20:5 (Sefaria Midrash Rabbah 2022)",
+      "Haftarah for Bo: Sefaria calendar API (Ashkenazi and Sephardi)",
+      "Vulgate Jeremiah 46:25 with Douay (vulgate.org)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: KJV and Hebrew agree in ch. 46 (46:1–28). LXX = Jeremias 26 (Brenton numbers 26:2–28, no v. 26).",
+      "VERIFIED (WLC, heb.py --book Jer): tsafon (6828) 4x: 46:6, 10, 20, 24; gibbor (1368) 5x: 46:5, 6, 9, 12, 12; magor (4032) + missaviv at 46:5; magor in Jer at 6:25, 20:4 (tool), 20:10, 46:5, 49:29 (KJV ‘fear on every side’ at 6:25, 20:10, 46:5, 49:29; name Magor-missabib at 20:3); 46:25 Amon (528) of No (4996); Mitsrayim (4714) 11x.",
+      "VERIFIED (KJV/LDS text): Jeremiah 46:1–28; 1:1–3, 5; 6:25; 20:3, 10; 25:1, 19; 30:10–11; 43:10–13; 49:29; 2 Kings 23:29; 24:7; 2 Chronicles 35:20; Ezekiel 30:14; Nahum 3:8; Exodus 12:12 (via footnote 43:12a); 3 Nephi 20:11–13; 22:6–8; Mosiah 1:13; Helaman 4:24–26.",
+      "VERIFIED (Latter-day Saint edition footnotes, Dec 2026, extracted with markers): 15a Mosiah 1:13, Hel 4:24 (24, 26); 25a D&C 1:33; 25b ‘HEB Amon of Thebes’; 25c Ezek 30:14, Nahum 3:8; 27a 3 Ne 20:13 (11–13), 22:7 (6–17). No JST change.",
+      "VERIFIED (ABC 5 obv. 1–11, livius.org): crossed the river against the Egyptian army in Karchemiš; ‘beat them to non-existence’; survivors ‘escaped from the defeat so quickly that no weapon had reached them’; overtaken in the district of Hamath ‘so that not a single man escaped to his own country’; Nabopolassar died 8 Abu; Nebuchadnezzar on the throne 1 Ululu.",
+      "VERIFIED (Woolley 1921, archive.org text pp. 125–130 and plate list): House D burnt; arrowheads ‘literally in hundreds’ in bronze and iron, especially in doorways; human bones in rooms 3 and 4; room 5, ‘Four clay seal-impressions of Necho’; bronze ring with cartouche of Psamtik I in room 4 near the bones; room 6, bronze shield with Gorgon's head, Ionian/orientalizing Greek work, ‘may have been carried by one of the Greek mercenaries in Necho's heterogeneous army’. Woolley dated the destruction 604 BC; the text says only that it was the Babylonian capture.",
+      "VERIFIED (online texts, Dec 2026): LXX Jer 26:2 (Nechao; Charmis), 26:25 (‘I will avenge Ammon her son upon Pharao, and upon them that trust in him’), no v. 26 (Brenton); Josephus Ant. 10.6.1 (‘under whom all Syria then was’; did not despise; lost many ten thousands; all Syria as far as Pelusium excepting Judea); Against Apion 1.19 (governor over Egypt, Celesyria and Phoenicia revolted; son ‘who was then but young’; father's death; captives of Jews, Phoenicians, Syrians; over the desert to Babylon); Targum Jonathan 46:25 ’itregushat Aleksandreya; Rashi 46:25 (Amon = prince; No = ‘the great Alexandria’); b. Sotah 9a and Chullin 92a (Rava: three cups; Pharaoh Neco defeated by Nebuchadnezzar); b. Megillah 29a (R. Elazar HaKappar; Tabor and Carmel came to Sinai; Babylonian synagogues); b. Moed Katan 16a (Jer 46:17; second date); Genesis Rabbah 20:5 (Jer 46:22; legs cut off; voice from end to end of the world); Sefaria calendar: haftarah of Bo = Jer 46:13–28 (Ashkenazi and Sephardi); Vulgate 46:25 ‘visitabo super tumultum Alexandriae’.",
+      "SECONDARY ONLY: Vulgate rendering of No as Alexandria at Ezekiel 30:14 and Nahum 3:8 (standard; not opened line by line). Targum Jonathan's date is approximate.",
+      "CLASH CHECK (grep content/old-testament/, Dec 2026): 2-kings-024 uses ABC 5 obv. 1–8 for the Hamath region and western tribute and rev. for 601 and 597 BC; this chapter uses only the pursuit (‘not a single man escaped to his own country’) and the accession, a different, chapter-specific detail. 2-chronicles-035 mentions Necho's goal at Carchemish without the chronicle or Woolley. Woolley's House D, Sotah 9a/Chullin 92a, Megillah 29a, Moed Katan 16a, Genesis Rabbah 20:5, the Bo haftarah, Targum/Vulgate ‘Alexandria’, LXX 26:25–26 and Josephus Ant. 10.6.1 are not used elsewhere. Against Apion 1.19 appears in 2-chronicles-036 only for the ‘seventy years’ line; here for the 605 campaign. The LXX order is left to ch. 25 (one clause in Unit)."
+    ]
+  }
+}
