@@ -31,22 +31,60 @@
   ],
   "hermeneutics": "“A dry wind of the high places in the wilderness” (v. 11) is the hot east wind off the desert that still strikes the land in spring and autumn. Farmers threshed on open floors and winnowed by tossing the grain into a gentle afternoon breeze from the sea, which carried off the chaff and let the kernels fall. A desert gale is useless for that. It blows away grain and chaff alike, so Jeremiah says it comes “not to fan, nor to cleanse.” The Hebrew verb for fanning, *zarah*, is the one he uses for the LORD winnowing Judah with a fan in 15:7.\n\nVerses 15–16 trace news down a real road. Dan was the northern limit of the land, as in the phrase “from Dan even to Beer-sheba” (Judges 20:1). Mount Ephraim, the hill country of the old northern kingdom, begins a few miles north of Jerusalem. A voice “from Dan” and then “from mount Ephraim” is a report of invasion coming closer along the north road toward the capital. The call to “go into the defenced cities” (v. 5) fits how war worked in Judah. Villages had no walls, so country people crowded into the fortified towns, while others hid in thickets and among the rocks (v. 29). The “watchers” of v. 16 are besiegers who take up their posts “as keepers of a field” (v. 17), set around a city the way guards were posted around a ripening crop.",
   "breakdown": [
-    { "range": "4:1-4", "label": "Conditions of return: a circumcised heart" },
-    { "range": "4:5-10", "label": "The alarm: a lion from the north" },
-    { "range": "4:11-18", "label": "Desert wind, whirlwind chariots, news from Dan" },
-    { "range": "4:19-22", "label": "Jeremiah's anguish at the sound of the trumpet" },
-    { "range": "4:23-28", "label": "Creation undone: the earth without form, and void" },
-    { "range": "4:29-31", "label": "The city deserted, Zion in labor" }
+    {
+      "range": "4:1-4",
+      "label": "Conditions of return: a circumcised heart"
+    },
+    {
+      "range": "4:5-10",
+      "label": "The alarm: a lion from the north"
+    },
+    {
+      "range": "4:11-18",
+      "label": "Desert wind, whirlwind chariots, news from Dan"
+    },
+    {
+      "range": "4:19-22",
+      "label": "Jeremiah's anguish at the sound of the trumpet"
+    },
+    {
+      "range": "4:23-28",
+      "label": "Creation undone: the earth without form, and void"
+    },
+    {
+      "range": "4:29-31",
+      "label": "The city deserted, Zion in labor"
+    }
   ],
   "structure": {
     "type": "sequence",
     "summary": "No strong pattern; the chapter moves in sequence, from the last call to repent through the alarm and the invasion to a vision of the land returned to chaos.",
     "rows": [
-      { "label": "1", "ref": "4:1-4", "text": "Last call to return" },
-      { "label": "2", "ref": "4:5-18", "text": "Alarm and invasion" },
-      { "label": "3", "ref": "4:19-22", "text": "The prophet's anguish" },
-      { "label": "4", "ref": "4:23-28", "text": "Vision of uncreation" },
-      { "label": "5", "ref": "4:29-31", "text": "Flight and the cry of Zion" }
+      {
+        "label": "1",
+        "ref": "4:1-4",
+        "text": "Last call to return"
+      },
+      {
+        "label": "2",
+        "ref": "4:5-18",
+        "text": "Alarm and invasion"
+      },
+      {
+        "label": "3",
+        "ref": "4:19-22",
+        "text": "The prophet's anguish"
+      },
+      {
+        "label": "4",
+        "ref": "4:23-28",
+        "text": "Vision of uncreation"
+      },
+      {
+        "label": "5",
+        "ref": "4:29-31",
+        "text": "Flight and the cry of Zion"
+      }
     ],
     "notes": [
       "**Repetition to watch:** “I beheld, and, lo” opens each of vv. 23–26, four times. The vision runs Genesis 1 backward: formless earth, no light, shaking mountains, no man, no birds, no fruitful land.",
@@ -114,15 +152,8 @@
       "group": "early-christian",
       "source": "Epistle of Barnabas",
       "date": "c. 96–135",
-      "text": "Barnabas quotes vv. 3–4 in short form, “sow not upon thorns, be ye circumcised to your Lord,” among his proofs that God wanted a circumcision of the heart. He sets beside it the saying that the Gentiles are uncircumcised in the flesh but this people in heart (Jeremiah 9:26).",
+      "text": "Barnabas quotes vv. 3–4 in short form, “sow not upon thorns, be ye circumcised to your Lord,” among his proofs that God wanted a circumcision of the heart. He sets beside it the saying that the Gentiles are uncircumcised in the flesh but this people in heart (Jeremiah 9:26). For Barnabas the fallow ground and the thorns describe a heart that must be cleared before God's word can take root.",
       "cite": "Epistle of Barnabas 9:4–5 (trans. Lightfoot)"
-    },
-    {
-      "group": "early-christian",
-      "source": "Justin Martyr",
-      "date": "c. 155–160",
-      "text": "In his dialogue with the Jew Trypho, Justin quotes vv. 3–4 in full, “Break up your fallow ground,” and the call to circumcise the foreskin of the heart. He argues that this circumcision is open to anyone of any nation who comes to know God and his Christ.",
-      "cite": "Justin Martyr, Dialogue with Trypho 28 (ANF 1)"
     },
     {
       "group": "early-christian",
@@ -144,7 +175,7 @@
       "KJV and Latter-day Saint scriptures (scripts/tools/showv.py); Latter-day Saint edition chapter heading and footnotes for Jeremiah 4 (churchofjesuschrist.org)",
       "Hebrew text: Westminster Leningrad Codex (scripts/tools/heb.py)",
       "Sefaria: Genesis Rabbah 2:4; Rashi on Jeremiah 4:7, 11 (Rosenberg); Radak on Jeremiah 4:10 (Hebrew); Abudarham, Rosh Hashanah (Hebrew)",
-      "Epistle of Barnabas, trans. Lightfoot (earlychristianwritings.com); Justin Martyr, Dialogue with Trypho 28 (ANF 1); Clement of Alexandria, The Instructor 3.2 (ANF 2), newadvent.org",
+      "Epistle of Barnabas, trans. Lightfoot (earlychristianwritings.com); Clement of Alexandria, The Instructor 3.2 (ANF 2), newadvent.org",
       "Jerome, In Hieremiam libri VI, Latin (CSEL, OpenGreekAndLatin csel-dev XML, stoa0162.stoa024)",
       "Holladay, Jeremiah 1 (Hermeneia); Lundbom, Jeremiah 1–20 (Anchor) for background facts"
     ],
@@ -152,9 +183,9 @@
       "VERIFIED (KJV/LDS text): Jeremiah 4:1–31; 1:13–15; 2:33; 5:10, 15–18; 6:22–26; 9:26; 15:7; 25:9; 30:6; Genesis 1:2; Deuteronomy 10:16; Judges 20:1; Romans 2:28–29; Moses 2:2; Abraham 4:2; Mosiah 5:13; Helaman 12:4.",
       "VERIFIED (Latter-day Saint edition): heading ‘Israel and Judah are called to repentance—Jeremiah laments for the miseries of Judah’; footnotes v. 22 ‘foolish’ Mosiah 5:13, Hel. 12:4; v. 23 ‘without form’ OR empty and desolate, ‘void’ Moses 2:2; v. 28 ‘repent’ HEB relent; v. 30 OR enlargest thine eyes. No JST.",
       "VERIFIED (WLC): ra'iti (7200) and hinneh (2009) four times each in 4:23–26; tohu wa-bohu together only Gen 1:2 and Jer 4:23; zarah (2219) and barar (1305) in 4:11; shofar (7782) at 4:5, 19, 21; lev (3820) ×6 at 4:9 ×2, 14, 18, 19 ×2; kalah (3617) at 4:27, 5:10, 5:18.",
-      "VERIFIED (online texts, Dec 2026): Genesis Rabbah 2:4 (Reish Lakish: tohu = Babylon, Jer 4:23; bohu = Media; darkness = Greece; deep = Edom; spirit = Messiah); Rashi 4:7 (lion = Nebuchadnezzar), 4:11 (not to winnow chaff, not for good but for evil, to exile men, women, children, livestock); Radak 4:10 (God's patience with false prophets is as if he misled; Targum ‘the false prophets mislead this people’); Saadia's ten reasons via Abudarham, reason 5 (destruction of the Temple, Jer 4:19); Barnabas 9 (‘sow not upon thorns, be ye circumcised to your Lord’; uncircumcised in heart); Justin, Dial. 28 (Jer 4:3–4; any nation that knows God and Christ); Clement, Instructor 3.2 (Jer 4:30 against cosmetics); Jerome on 4:23–26 (‘hoc uerum esse nunc totus orbis ostendit’).",
+      "VERIFIED (online texts, Dec 2026): Genesis Rabbah 2:4 (Reish Lakish: tohu = Babylon, Jer 4:23; bohu = Media; darkness = Greece; deep = Edom; spirit = Messiah); Rashi 4:7 (lion = Nebuchadnezzar), 4:11 (not to winnow chaff, not for good but for evil, to exile men, women, children, livestock); Radak 4:10 (God's patience with false prophets is as if he misled; Targum ‘the false prophets mislead this people’); Saadia's ten reasons via Abudarham, reason 5 (destruction of the Temple, Jer 4:19); Barnabas 9 (‘sow not upon thorns, be ye circumcised to your Lord’; uncircumcised in heart); Clement, Instructor 3.2 (Jer 4:30 against cosmetics); Jerome on 4:23–26 (‘hoc uerum esse nunc totus orbis ostendit’).",
       "REVIEWER NOTE: Jerome does not name Rome's fall in this passage; the 410 date is given as the setting of the commentary only. The east wind and winnowing practice are general background, not tied to a specific report. Barnabas verse numbering varies by edition (Lightfoot's text cited as 9:4–5).",
-      "CLASH CHECK (Dec 2026): jeremiah-006 uses Herodotus 1.103–106 and the Scythian hypothesis for the foe from the north, so it is not used here; kohl and eye paint (2-kings-009) are not used for v. 30. Berakhot 10b on ‘the walls of my heart’ (v. 19) is in 2-kings-004, so it is not used. isaiah-034 notes bohu in Gen 1:2, Isa 34:11 and Jer 4:23; here the point is the four ‘I beheld’ lines. genesis-001 uses Abraham 4:26 for the council of the Gods; Abraham 4:2 appears here only as the footnote reading. judges-002 uses Helaman 12:4 for its own verse; here it is tied to the v. 22 footnote. deuteronomy-010 and genesis-017 use Barnabas 9 for other points (Syrians circumcised, 9:6–8 on Abraham's 318). Genesis Rabbah 2:4, Rashi 4:7/4:11, Radak 4:10, Saadia's shofar reasons, Justin Dial. 28 and Instructor 3.2 are used nowhere else. psalms-067 uses Abudarham for the Omer, a different passage."
+      "CLASH CHECK (Dec 2026): jeremiah-006 uses Herodotus 1.103–106 and the Scythian hypothesis for the foe from the north, so it is not used here; kohl and eye paint (2-kings-009) are not used for v. 30. Berakhot 10b on ‘the walls of my heart’ (v. 19) is in 2-kings-004, so it is not used. isaiah-034 notes bohu in Gen 1:2, Isa 34:11 and Jer 4:23; here the point is the four ‘I beheld’ lines. genesis-001 uses Abraham 4:26 for the council of the Gods; Abraham 4:2 appears here only as the footnote reading. judges-002 uses Helaman 12:4 for its own verse; here it is tied to the v. 22 footnote. deuteronomy-010 and genesis-017 use Barnabas 9 for other points (Syrians circumcised, 9:6–8 on Abraham's 318). Genesis Rabbah 2:4, Rashi 4:7/4:11, Radak 4:10, Saadia's shofar reasons and Instructor 3.2 are used nowhere else. psalms-067 uses Abudarham for the Omer, a different passage. Justin, Dialogue 28 quotes Jer 4:3–4 but makes the same point in jeremiah-009 (on 9:25–26), so it was dropped here."
     ]
   }
 }
