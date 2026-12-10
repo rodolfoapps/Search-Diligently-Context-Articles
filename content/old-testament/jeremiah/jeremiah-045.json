@@ -105,8 +105,8 @@
       "group": "jewish",
       "source": "Babylonian Talmud, Megillah 14b–15a",
       "date": "c. AD 500",
-      "text": "A teaching lists eight prophets who were also priests and descended from Rahab of Jericho: Neriah and his son Baruch, Seraiah, Mahseiah, Jeremiah, his father Hilkiah, Hanamel and Shallum. Another counts Baruch among those who prophesied in the second year of Darius, with Haggai and Zechariah. Later tradition thus gave Baruch the prophetic rank the Mekhilta says he was refused, and a life long enough to see the return from exile.",
-      "cite": "Megillah 14b, 15a"
+      "text": "The Talmud counts Baruch among the prophets, and one teaching says he prophesied in the second year of Darius, alongside Haggai, Zechariah and Malachi's circle at the rebuilding of the temple. Later tradition thus gave Baruch the prophetic rank the Mekhilta says he was refused, and a life long enough to see the return from exile. The rest that v. 3 says he could not find is, on this reading, granted at last in the land.",
+      "cite": "Megillah 15a"
     },
     {
       "group": "jewish",
@@ -190,7 +190,8 @@
       "NOT USED: the Berechiah son of Neriah bulla (provenance and authenticity debated; likely used by the ch. 32 or 36 writer).",
       "CLASH CHECK (grep content/old-testament/, Dec 2026): colophons appear in other files only in other senses (no Lundbom/Jeremiah use); Mekhilta Pisha 1, Megillah 14b–16b on Baruch, 1 Baruch 1, and 4 Baruch's Baruch episodes are not used elsewhere. 2 Baruch appears in genesis-015, exodus-016, 2-kings-019/021, 2-chronicles-033 and job-041 for other passages; 2 Baruch 1–2 is used only here. Josephus 10.9.6 is used in jeremiah-043 only for the flight; here for Baruch. ABC 5 is used here only for the date; jeremiah-046 has the main use. The ch. 51 writer may use Lundbom's colophon thesis for Seraiah (51:59–64); re-check before approval.",
       "VERIFIED (online texts, Dec 2026): Sifra Bechukotai 4:1; y. Ketubot 2:10 and y. Sotah 1:3 (Zechariah ben Haqqatsav); Pirkei de-Rabbi Eliezer 53 (Ebed-melech identified with Baruch).",
-      "CLASH CHECK (grep content/old-testament/, Dec 2026): Sifra Bechukotai 4:1, y. Ketubot 2:10 / y. Sotah 1:3 and Pirkei de-Rabbi Eliezer 53 are not used elsewhere for these points."
+      "CLASH CHECK (grep content/old-testament/, Dec 2026): Sifra Bechukotai 4:1, y. Ketubot 2:10 / y. Sotah 1:3 and Pirkei de-Rabbi Eliezer 53 are not used elsewhere for these points.",
+      "CLASH FIX (Dec 2026): jeremiah-001 uses the Megillah 14b list of eight prophet-priests descended from Rahab, so this file drops that list and keeps only the Megillah 15a teaching on Baruch in Darius's second year."
     ]
   }
 }
