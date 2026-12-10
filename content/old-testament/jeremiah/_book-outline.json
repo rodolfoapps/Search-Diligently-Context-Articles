@@ -1,0 +1,46 @@
+{
+  "book": "Jeremiah",
+  "sections": [
+    {
+      "id": "judah-warned",
+      "title": "Warnings to Judah and Jerusalem",
+      "range": "1:1-25:38",
+      "subsections": [
+        { "id": "call", "title": "Jeremiah's call", "range": "1:1-1:19" },
+        { "id": "unfaithful-bride", "title": "Israel's unfaithfulness and the foe from the north", "range": "2:1-6:30" },
+        { "id": "temple-sermon", "title": "The temple sermon and laments for the people", "range": "7:1-10:25" },
+        { "id": "broken-covenant", "title": "The broken covenant and Jeremiah's complaints", "range": "11:1-20:18" },
+        { "id": "kings-prophets", "title": "Kings, false prophets and the seventy years", "range": "21:1-25:38" }
+      ]
+    },
+    {
+      "id": "prophet-and-hope",
+      "title": "The prophet's struggles and the promise of return",
+      "range": "26:1-45:5",
+      "subsections": [
+        { "id": "prophet-on-trial", "title": "Jeremiah against the false prophets", "range": "26:1-29:32" },
+        { "id": "consolation", "title": "The book of consolation and the new covenant", "range": "30:1-33:26" },
+        { "id": "last-kings", "title": "Zedekiah, the Rechabites and the burned scroll", "range": "34:1-36:32" },
+        { "id": "siege-fall", "title": "The siege and fall of Jerusalem", "range": "37:1-39:18" },
+        { "id": "after-fall", "title": "After the fall: Gedaliah, Egypt and Baruch", "range": "40:1-45:5" }
+      ]
+    },
+    {
+      "id": "nations",
+      "title": "Oracles against the nations",
+      "range": "46:1-51:64",
+      "subsections": [
+        { "id": "neighbors", "title": "Egypt, Philistia, Moab, Ammon, Edom and others", "range": "46:1-49:39" },
+        { "id": "babylon", "title": "Babylon's fall", "range": "50:1-51:64" }
+      ]
+    },
+    {
+      "id": "appendix",
+      "title": "Historical appendix",
+      "range": "52:1-52:34",
+      "subsections": [
+        { "id": "jerusalem-falls", "title": "Jerusalem falls; Jehoiachin released", "range": "52:1-52:34" }
+      ]
+    }
+  ]
+}
