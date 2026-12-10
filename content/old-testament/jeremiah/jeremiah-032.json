@@ -18,7 +18,7 @@
     },
     {
       "label": "Parallel accounts",
-      "text": "37:11–21 tells how Jeremiah came to be confined; 2 Kings 25:1–7 narrates the siege. 1 Nephi 7:14 says Jerusalem had cast Jeremiah into prison. Matthew 27:9–10 credits a field purchase to “Jeremy the prophet.”"
+      "text": "37:11–21 tells how Jeremiah came to be confined; 2 Kings 25:1–7 narrates the siege. 1 Nephi 7:14 remembers Jeremiah in prison (see ch. 37). Matthew 27:9–10 credits a field purchase to “Jeremy the prophet.”"
     }
   ],
   "hermeneutics": "Jeremiah's two deeds, one “sealed” and one “open” (v. 11), follow a safeguard far older than Israel. Old Babylonian contracts, from about 1900–1600 BC, were written on a clay tablet and then wrapped in a clay envelope that repeated the text and carried the seals of the parties and witnesses. The outer copy could be read at any time; if anyone disputed it, the envelope could be broken in court to check the original inside, which no one could have altered.\n\nLater scribes did the same on a single sheet. A Greek marriage contract from Elephantine in Egypt, dated 310 BC, is written twice on one papyrus. The upper copy was rolled and sealed against forgery, and the lower copy was left open for checking. Excavators found it in 1906 at the entrance of a house, standing in a jar with five other papyri. Jeremiah orders his deeds put “in an earthen vessel, that they may continue many days” (v. 14), and such storage could keep papyrus for centuries.\n\nFamily land was not supposed to leave the clan. When a man had to sell, his nearest kinsman had the right to redeem it (Leviticus 25:25), and Ruth 4 shows such a right offered and waived before witnesses at the gate. Hanameel does what the law expected, at the worst possible moment: Anathoth lay outside the walls in country the Babylonians held, and Jeremiah's own message was that the land would be lost (v. 3). Earlier, during a lull in the siege, he had set out for Benjamin “to separate himself thence” (37:12); some commentators connect that trip with this same family property.",
@@ -108,10 +108,10 @@
   "traditions": [
     {
       "group": "restoration",
-      "source": "1 Nephi 7",
-      "date": "about 600 BC (events)",
-      "text": "Nephi, telling of his brothers' return to Jerusalem soon after Lehi left, says the people “have rejected the prophets, and Jeremiah have they cast into prison.” The Book of Mormon thus remembers Jeremiah as a prisoner early in Zedekiah's reign (1 Nephi 1:4), before the confinement this chapter describes. The Bible records several earlier restraints, in the stocks (20:2), shut up from the temple (36:5), and in Jonathan's house (37:15), so readers have tied Nephi's remark to one of those rather than to the court of the prison (32:2).",
-      "cite": "1 Nephi 7:14; 1:4; 5:13"
+      "source": "Latter-day Saint edition footnotes on v. 39",
+      "date": "current edition",
+      "text": "The promise of one heart and one way (v. 39) is footnoted to the Topical Guide's entries on conversion and on spiritual rebirth. Latter-day Saint readers set it beside King Benjamin's people, who said the Spirit had wrought “a mighty change in us, or in our hearts” (Mosiah 5:2), and Alma's question to the church about that change (Alma 5:14). On this reading the everlasting covenant is kept from the inside, by changed hearts rather than by fear of punishment.",
+      "cite": "Jeremiah 32:39a; Mosiah 5:2; Alma 5:14"
     },
     {
       "group": "restoration",
@@ -138,7 +138,7 @@
       "group": "early-christian",
       "source": "Gospel of Matthew",
       "date": "1st century AD",
-      "text": "After Judas returns the thirty pieces of silver, the priests buy a potter's field to bury strangers, and Matthew calls this fulfilled “that which was spoken by Jeremy the prophet.” The words he quotes are mostly from Zechariah 11:12–13, the thirty pieces cast to the potter. Jeremiah supplies the field bought with weighed silver (this chapter) and the potter and his earthen vessels (chs. 18–19). Many interpreters think Matthew has fused the two prophets and named the greater one.",
+      "text": "After Judas returns the thirty pieces of silver, the priests buy a potter's field to bury strangers, and Matthew calls this fulfilled “that which was spoken by Jeremy the prophet.” The words he quotes are mostly from Zechariah 11:12–13, the thirty pieces cast to the potter. The potter and his earthen vessels come from chs. 18–19, and the ch. 19 resource treats that side; Jeremiah 32 supplies a field bought with silver weighed before witnesses. Many interpreters think Matthew has fused the two prophets and named the greater one.",
       "cite": "Matthew 27:3–10; Zechariah 11:12–13"
     },
     {
@@ -176,12 +176,12 @@
     ],
     "checks": [
       "VERIFIED (WLC, heb.py --book Jer): qanah (7069) 9x in ch. 32 (vv. 7 twice, 8 twice, 9, 15, 25, 43, 44); sadeh (7704) 7x (vv. 7, 8, 9, 15, 25, 43, 44); sefer (5612) 10x in chs. 30–33 (30:2; 32:10, 11, 12 twice, 14 three times, 16, 44); chatum (2856) in vv. 10, 11, 14, 44.",
-      "VERIFIED (KJV/LDS text, showv.py): Jeremiah 32:1–44; 1:1–3; 20:2; 30:2; 31:31–34; 33:1, 13; 36:5; 37:11–21; 38:28; 39:1; 50:5; 2 Kings 25:1–7; Leviticus 25:25; Ruth 4:7; Genesis 18:14; 23:16; Matthew 27:3–10; Zechariah 11:12–13; Hebrews 13:20; 1 Nephi 1:4; 5:13; 7:14; D&C 1:22; 45:9; 45:69; 66:2. Hebrews 13:20 is the only KJV New Testament verse with ‘everlasting covenant’ (searched .cache/src/new-testament.json).",
-      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading “Jeremiah is imprisoned by Zedekiah—The prophet purchases land to symbolize the return of Israel to their land—The Lord will gather Israel and make an everlasting covenant with them.” Footnotes 9a Gen 23:16; 12b OR deed; 37a D&C 45:69, TG Israel, Gathering of; 40a TG New and Everlasting Covenant; 44b HEB coastal plain.",
+      "VERIFIED (KJV/LDS text, showv.py): Jeremiah 32:1–44; 1:1–3; 20:2; 30:2; 31:31–34; 33:1, 13; 36:5; 37:11–21; 38:28; 39:1; 50:5; 2 Kings 25:1–7; Leviticus 25:25; Ruth 4:7; Genesis 18:14; 23:16; Matthew 27:3–10; Zechariah 11:12–13; Hebrews 13:20; 1 Nephi 7:14; Mosiah 5:2; Alma 5:14; D&C 1:22; 45:9; 45:69; 66:2. Hebrews 13:20 is the only KJV New Testament verse with ‘everlasting covenant’ (searched .cache/src/new-testament.json).",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading “Jeremiah is imprisoned by Zedekiah—The prophet purchases land to symbolize the return of Israel to their land—The Lord will gather Israel and make an everlasting covenant with them.” Footnotes 9a Gen 23:16; 12b OR deed; 37a D&C 45:69, TG Israel, Gathering of; 39a TG Conversion; Man, New, Spiritually Reborn; 40a TG New and Everlasting Covenant; 44b HEB coastal plain.",
       "VERIFIED (online texts, Dec 2026): P.Eleph. 1 found 12 Feb 1906 in the entrance of a Ptolemaic house in a standing jar with six papyri (this one included), written twice, only the upper part sealed, dated 310 BC (Berlin Papyrus Collection page; papyri.info gives 311/310); m. Bava Batra 10:1 (ordinary vs tied document, witnesses inside vs back; R. Hanina b. Gamliel; R. Shimon b. Gamliel on custom); Rashi 32:11 (deed confirmed in court ‘lest the witnesses die’; cites Bava Batra 160b), 32:12, 32:14; James 1920 (Origen in loc. suspects mistake or apocryphal writing; Jerome's quoted sentence); Augustine, Cons. Ev. 3.7.29–31 (codices without the name; field bought from his brother's son; earthen vessel and potter's field; burial of strangers).",
       "VERIFIED (secondary only): Old Babylonian envelope tablets repeat the contract and bear the seals; museum records via search results, not opened in full. Dating of P.Eleph. 1 differs between 311 and 310 BC; the Berlin museum's 310 is used.",
       "REVIEWER NOTE: Jeremiah 32:12 KJV ‘mine uncle's son’ follows the versions; the Hebrew lacks ‘son’ (Rashi's question). The link between 37:12 and the Anathoth field is a commentators' suggestion and is labeled as such.",
-      "CLASH CHECK (grep content/old-testament, Dec 2026): nehemiah-010 already uses Jer 32:10–14 with the Wadi Daliyeh (Samaria) papyri for sealed deeds as public contracts, so the Samaria papyri are not used here; isaiah-029 uses sealing for who may open a document. Elephantine appears in many files for marriage formulas, dating, the temple and Ahiqar, but no file uses P.Eleph. 1, the double-document format or the storage jar. No file uses Old Babylonian envelope tablets, m. Bava Batra 10:1, Matthew 27:9, Augustine's Cons. Ev. 3.7 or Hebrews 13:20. The ch. 18–19 writer may also use Matthew 27:9 for the potter (re-check)."
+      "CLASH CHECK (grep content/old-testament, Dec 2026): nehemiah-010 already uses Jer 32:10–14 with the Wadi Daliyeh (Samaria) papyri for sealed deeds as public contracts, so the Samaria papyri are not used here; isaiah-029 uses sealing for who may open a document. Elephantine appears in many files for marriage formulas, dating, the temple and Ahiqar, but no file uses P.Eleph. 1, the double-document format or the storage jar. No file uses Old Babylonian envelope tablets, m. Bava Batra 10:1, Matthew 27:9, Augustine's Cons. Ev. 3.7 or Hebrews 13:20. The ch. 18–19 writer may also use Matthew 27:9 for the potter (re-check). Per coordinator: jeremiah-019 uses Matthew 27:9–10 with Jerome's Letter 57.7, so Letter 57.7 is not used here (Jerome appears only via his Matthew commentary, as reported by James) and the Matthew entry points to ch. 19 for the potter's field; 1 Nephi 7:14 is left to ch. 37 and appears here only as a pointer in Parallel accounts."
     ]
   }
 }
