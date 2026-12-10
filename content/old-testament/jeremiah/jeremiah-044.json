@@ -170,7 +170,8 @@
       "Herodotus, Histories 2.30, 2.161–169, trans. G. C. Macaulay (Project Gutenberg)",
       "Elephantine petition to Bagavahya, 407 BC: TAD A4.7 = Cowley 30, trans. Moore (DEAPS, deaps.osu.edu)",
       "Rashi on Jeremiah 44:14, 19, 30; 46:13 (Judaica Press, Sefaria); Seder Olam 26 as cited by Rashi",
-      "Exodus Rabbah 8:2 and Genesis Rabbah 84:14 (Sefaria Midrash Rabbah 2022); y. Rosh Hashanah 4:7 (Guggenheimer); b. Shabbat 152a (William Davidson)"
+      "Exodus Rabbah 8:2 and Genesis Rabbah 84:14 (Sefaria Midrash Rabbah 2022); y. Rosh Hashanah 4:7 (Guggenheimer); b. Shabbat 152a (William Davidson)",
+      "Brenton, Septuagint, Jeremias 51 and 7 (ebible.org)"
     ],
     "checks": [
       "VERSE NUMBERING: KJV and Hebrew agree in ch. 44 (44:1–30).",
@@ -182,7 +183,9 @@
       "VERIFIED (online texts, Dec 2026): Rashi 44:14 (only fugitives: Jeremiah and Baruch returned; Nebuchadnezzar exiled them when Egypt was delivered to him in his 27th year, Ezek 29:17; Seder Olam ch. 26), 44:19 (without their knowledge; cakes ‘in her image’, molds in the shape of idols in the shape of a young lady), 44:30 (Jonathan: ‘the broken Pharaoh’); Exodus Rabbah 8:2 (four who made themselves gods: Hiram, Nebuchadnezzar, Pharaoh, Joash; Ezek 29:3; Jer 44:30); Genesis Rabbah 84:14 (Gen 37:20; ‘whose word will stand’, Jer 44:28); y. Rosh Hashanah 4:7 (no verses of Remembrance of calamity; Jer 44:21); b. Shabbat 152a (R. Meir; grind food with your teeth; Jer 44:17).",
       "PENDING: Seder Olam 26 itself not read (no English on Sefaria); the entry reports it as Rashi cites it.",
       "REVIEWER NOTE: Hophra's army in 37:5 is unnamed in the text; its identification with Hophra/Apries is standard. Exodus Rabbah's first part is commonly dated c. 10th century.",
-      "CLASH CHECK (grep content/old-testament/, Dec 2026): psalms-106 uses Elephantine's three-way temple collection and the Anath-Yahu oath, with Cowley's comparison to the queen of heaven of Jer 44:17; numbers-030 uses Jer 44:19, 25 (vows, ‘without our men’) and the kawwanim–kamanu link. Neither point is repeated here: this chapter uses only the Elephantine temple's pre-525 BC date and its place in Pathros, and the cakes appear only through Rashi's different reading of le-ha‘atsivah. 2-chronicles-010, ezra-006, nehemiah-009, 1-chronicles-003 and joshua-022 use other facts from the same 407 BC petition (Bagohi, Sanballat's sons, the fast, Johanan, the altar); the ‘our fathers built’/Cambyses line is not used elsewhere. Herodotus 2.161–169 (Apries) is not used elsewhere. The queen of heaven's identity is left to ch. 7 per the brief."
+      "CLASH CHECK (grep content/old-testament/, Dec 2026): psalms-106 uses Elephantine's three-way temple collection and the Anath-Yahu oath, with Cowley's comparison to the queen of heaven of Jer 44:17; numbers-030 uses Jer 44:19, 25 (vows, ‘without our men’) and the kawwanim–kamanu link. Neither point is repeated here: this chapter uses only the Elephantine temple's pre-525 BC date and its place in Pathros, and the cakes appear only through Rashi's different reading of le-ha‘atsivah. 2-chronicles-010, ezra-006, nehemiah-009, 1-chronicles-003 and joshua-022 use other facts from the same 407 BC petition (Bagohi, Sanballat's sons, the fast, Johanan, the altar); the ‘our fathers built’/Cambyses line is not used elsewhere. Herodotus 2.161–169 (Apries) is not used elsewhere. The queen of heaven's identity is left to ch. 7 per the brief.",
+      "VERIFIED (Brenton LXX): Jer 51:17–19 and 51:25 (= MT 44:17–19, 25) render the goddess as the ‘queen of heaven’, with the women's speech at 51:25; LXX 7:18 has ‘host of heaven’.",
+      "CLASH NOTE: the ch. 7 writer may also cite LXX 7:18 ‘host of heaven’; here it is used only to contrast with the Greek of ch. 44. Drop one if both survive."
     ]
   }
 }

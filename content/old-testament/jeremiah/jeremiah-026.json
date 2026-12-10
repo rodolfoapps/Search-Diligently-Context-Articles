@@ -147,7 +147,7 @@
     {
       "group": "jewish",
       "source": "Targum Jonathan",
-      "date": "c. AD 100–500",
+      "date": "compiled c. 4th–5th century AD",
       "text": "The Aramaic paraphrase read in synagogues does not call Jeremiah’s accusers prophets at all. In vv. 7, 8, 11 and 16 they are “scribes,” teachers of the law, standing beside the priests. Where the Septuagint calls them false prophets, the Targum denies them the title and gives them a profession, so that the only prophets left in the scene are Jeremiah, Micah and Urijah. It handles Hananiah differently in ch. 28.",
       "cite": "Targum Jonathan on Jeremiah 26:7, 8, 11, 16 (Aramaic, Sefaria)"
     },
@@ -189,7 +189,8 @@
       "Brenton, Septuagint (1844), Jeremias 33 (ebible.org)",
       "Josephus, Antiquities 10.6.2, trans. Whiston (Project Gutenberg #2848)",
       "Rashi on Jeremiah 26 (Sefaria, Rosenberg translation)",
-      "Ambrose, Concerning Repentance 2.5 (NPNF 2.10, newadvent.org); Jerome, Against the Pelagians 2.27 (NPNF 2.6, newadvent.org); Jerome, Commentary on Jeremiah, English excerpts compiled at sermonindex.net (ECF, Jer 26)"
+      "Ambrose, Concerning Repentance 2.5 (NPNF 2.10, newadvent.org); Jerome, Against the Pelagians 2.27 (NPNF 2.6, newadvent.org); Jerome, Commentary on Jeremiah, English excerpts compiled at sermonindex.net (ECF, Jer 26)",
+      "Targum Jonathan on Jeremiah 26 (Aramaic text, Sefaria)"
     ],
     "checks": [
       "VERIFIED (KJV/LDS text): Jeremiah 26:1–24; 7:1–15; 7:12–14; 25:1; 36:12; 40:5–6; Micah 1:1; 3:12; 2 Kings 22:12; 23:34–35; 24:8; Acts 8:22; 1 Nephi 1:4, 18–20; 3:17–18; Helaman 8:19–21; Mosiah 13:10; 17:1, 10.",
@@ -199,7 +200,8 @@
       "VERIFIED (Nissinen 2003 no. 139; Wikipedia): Lachish 3, Hoshaiah to Yaush; ‘commander of the army, Coniah son of Elnathan, has gone down to Egypt’; letter of Tobiah ‘from the prophet’ beginning with a warning; c. 588 BC (letters date just before 586). Torczyner–Jer 26:20–23 link is reported from Wikipedia’s note, not from Torczyner’s own edition. Identification of Elnathan son of Achbor with Nehushta’s father is presented as ‘some identify’.",
       "VERIFIED (texts): LXX Jer 33:7, 8, 11, 16 ‘false prophets’ (Brenton); Josephus Ant. 10.6.2 (trial after tribute withheld; ‘diviner against the king’; elders cite Micah ‘as well as many others’; no Urijah); Rashi on 26:1 (‘preceded the above chapter by four years’); Ambrose, Repentance 2.5.30–31 (quotes Jer 26:2–3 ‘perchance they will hearken’); Jerome, Against the Pelagians 2.27 (NPNF summary: ‘Jeremiah needed the help of Ahikam. How much more do we need that of God’).",
       "VERIFIED (secondary only): Jerome’s Commentary on Jeremiah on 26:11 and 26:20 via sermonindex.net’s English excerpts (Uriah’s ‘fear and flight and entry into Egypt are not signs of unfaithfulness’; priests harsher than civil leaders); the Latin (CCSL 74) was not checked. Jerome on 26:1 (chronological order) likewise via sermonindex.",
-      "CLASH CHECK (grep content/, Dec 2026): Lachish Ostracon 3 is used in 2-chronicles-021 for a prophet’s letter and in other files for literacy/‘As YHWH lives’; this chapter uses only its Coniah-son-of-Elnathan line and Torczyner’s comparison with Urijah. The Jeremiah brief assigns Lachish letters 4 and 6 to chs. 34 and 38; letter 3 is not assigned and is not used for either of those points. deuteronomy-023 mentions fugitive-return clauses generally (Idrimi–Pilliya); the Ramesses–Hattusili amnesty clause is used nowhere else. b. Makkot 24b (Uriah and Micah 3:12) is used in isaiah-008 and deliberately not repeated. Lehi’s contemporaneity is introduced in ch. 1; here only the specific footnoted verses are cited. The sermon itself is left to ch. 7."
+      "CLASH CHECK (grep content/, Dec 2026): Lachish Ostracon 3 is used in 2-chronicles-021 for a prophet’s letter and in other files for literacy/‘As YHWH lives’; this chapter uses only its Coniah-son-of-Elnathan line and Torczyner’s comparison with Urijah. The Jeremiah brief assigns Lachish letters 4 and 6 to chs. 34 and 38; letter 3 is not assigned and is not used for either of those points. deuteronomy-023 mentions fugitive-return clauses generally (Idrimi–Pilliya); the Ramesses–Hattusili amnesty clause is used nowhere else. b. Makkot 24b (Uriah and Micah 3:12) is used in isaiah-008 and deliberately not repeated. Lehi’s contemporaneity is introduced in ch. 1; here only the specific footnoted verses are cited. The sermon itself is left to ch. 7.",
+      "VERIFIED (Aramaic, Sefaria): Targum Jonathan on Jeremiah 26:7, 8, 11, 16 reads safraya, ‘scribes’, where the Hebrew has ‘prophets’; Micah and Urijah are still said to prophesy (mitnabbe, vv. 18, 20)."
     ]
   }
 }
