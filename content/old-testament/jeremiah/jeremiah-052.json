@@ -1,0 +1,189 @@
+{
+  "book": "Jeremiah",
+  "chapter": 52,
+  "status": "draft",
+  "overview": "Zedekiah rebels against Babylon, and Jerusalem is besieged for a year and a half. The king flees by night, is caught in the plains of Jericho, and is blinded at Riblah after watching his sons killed (vv. 1–11). Nebuzar-adan burns the temple and the city, the bronze pillars and the sea are broken up for their metal, and the chief priest and the city's leading men are put to death (vv. 12–27). The book ends in Babylon, where Jehoiachin is let out of prison after thirty-seven years and eats at the king's table (vv. 31–34).\n\nThe chapter tells Jerusalem's fall a second time, as history rather than prophecy. It leaves out the governorship of Gedaliah, already told at length in chapters 40–41, and adds what Kings lacks: a list of three deportations with exact counts of 3,023, 832 and 745 persons, “four thousand and six hundred” in all (vv. 28–30). The book of judgment closes on a captive king given a seat of honor.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "An appendix nearly identical to 2 Kings 24:18–25:30; 51:64 marks the end of Jeremiah's own words."
+    },
+    {
+      "label": "Date written",
+      "text": "Jeremiah's ministry, about 627–585 BC (1:2–3). The appendix was added after Jehoiachin's release in about 561 BC (v. 31), and its last verse looks back on the rest of his life (v. 34)."
+    },
+    {
+      "label": "Date of events",
+      "text": "Zedekiah reigned 597–586 BC. The siege began about January 588 BC and the city fell in 586 BC (587 by another reckoning). The deportations of vv. 28–30 fall in 597, 586 and about 582/581 BC."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem; Riblah in the land of Hamath, Nebuchadrezzar's field headquarters in Syria (vv. 9–10, 26–27); and the court of Babylon (vv. 31–34)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Kings 24:18–25:30; Jeremiah 39:1–10; 2 Chronicles 36:11–21. Verses 28–30 have no parallel in Kings."
+    }
+  ],
+  "hermeneutics": "Verses 28–30 read like a page from an archive. Each line gives a regnal year of Nebuchadrezzar, a group, and a count: 3,023 Jews in the seventh year, 832 persons “from Jerusalem” in the eighteenth, and 745 taken by Nebuzar-adan in the twenty-third. The figures are far smaller than the ten thousand captives of 2 Kings 24:14, and many scholars think they count only adult men or one class of captive. No Babylonian record can check them. The Babylonian Chronicle that reports the capture of Jerusalem in 597 runs only to Nebuchadnezzar's eleventh year; after it the surviving chronicles are silent until the reign of Neriglissar in 557 BC. The burning of the city in 586 and the third deportation, which may belong to the campaign against Ammon and Moab that Josephus describes (see chapter 48), are known only from the Bible and later writers.\n\nThe ration tablets from Nebuchadnezzar's palace show what “the kings that were with him in Babylon” (v. 32) were like. Besides the king of Judah and his sons, the lists issue oil to a king of Lydia and to two sons of Aga', king of Ashkelon, and to people from Tyre, Egypt, Media and Elam. Carpenters from Arwad, Byblos and Ionia, musicians from Ashkelon, and an Egyptian keeper of apes drew rations too. Jehoiachin was one hostage prince among many at a crowded court. When Evil-merodach set his throne above theirs, he was ranking him among real rivals for the king's favor.",
+  "breakdown": [
+    {
+      "range": "52:1-3",
+      "label": "Zedekiah's reign and rebellion"
+    },
+    {
+      "range": "52:4-11",
+      "label": "Siege and capture: Zedekiah blinded and imprisoned"
+    },
+    {
+      "range": "52:12-16",
+      "label": "Nebuzar-adan burns the temple and the city"
+    },
+    {
+      "range": "52:17-23",
+      "label": "Temple bronze broken up and carried away"
+    },
+    {
+      "range": "52:24-27",
+      "label": "Priests and officials put to death at Riblah"
+    },
+    {
+      "range": "52:28-30",
+      "label": "Three deportations: four thousand six hundred persons"
+    },
+    {
+      "range": "52:31-34",
+      "label": "Jehoiachin released and fed for life"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter follows Kings in order, from Zedekiah's accession to Jehoiachin's release, with one list added near the end.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "52:1-11",
+        "text": "Zedekiah's rebellion and capture"
+      },
+      {
+        "label": "2",
+        "ref": "52:12-23",
+        "text": "Temple and city burned; bronze removed"
+      },
+      {
+        "label": "3",
+        "ref": "52:24-27",
+        "text": "Executions at Riblah"
+      },
+      {
+        "label": "4",
+        "ref": "52:28-30",
+        "text": "The deportation list"
+      },
+      {
+        "label": "5",
+        "ref": "52:31-34",
+        "text": "Jehoiachin at the king's table"
+      }
+    ],
+    "notes": [
+      "**Two kings to the end:** “till the day of his death” closes Zedekiah's story in prison (v. 11), and “until the day of his death” closes Jehoiachin's at the king's table (v. 34). Kings has the phrase in neither place. One king ends in the dark, the other in favor.",
+      "**Captain of the guard:** Nebuzar-adan's title, *rav tabbachim*, comes eight times (vv. 12–30). After the king of Babylon he is the chapter's main actor.",
+      "**Bronze:** *nechoshet* appears nine times in vv. 11–22, from the fetters on Zedekiah to the pillars, the sea and the bases that no one could weigh (v. 20)."
+    ]
+  },
+  "unit": {
+    "current": "jerusalem-falls",
+    "notes": [
+      "The appendix stands alone after “Thus far are the words of Jeremiah” (51:64). It shows the book's opening coming true. Jeremiah prophesied “unto the carrying away of Jerusalem captive in the fifth month” (1:3), and in the fifth month Nebuzar-adan entered the city (52:12).",
+      "**Echoes:** the release of Jehoiachin also ends 2 Kings. In the Greek and English Bibles, Lamentations comes next and mourns the city whose fall this chapter records."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "1979",
+      "text": "The footnotes tie this chapter to the opening of the Book of Mormon, which begins in the first year of Zedekiah (v. 3; 1 Nephi 1:4). The carrying away of v. 15 is linked to what Lehi read in vision, that many “should be carried away captive into Babylon” (1 Nephi 1:13), and to Nephi's later notes that it came to pass (1 Nephi 10:13; 2 Nephi 25:10). The slaying of Zedekiah's sons (v. 10) points to Helaman 8:21, which says one son, Mulek, survived (see chapter 39).",
+      "cite": "Jeremiah 52 footnotes 3a, 10a, 15a; 1 Nephi 1:4, 13; 10:12–13; 2 Nephi 25:10; Helaman 8:21"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek translation lacks vv. 2–3, the verdict that Zedekiah did evil, and the whole deportation list of vv. 28–30, so it moves straight from the executions at Riblah to Jehoiachin's release. It dates that release to the twenty-fourth day of the month and adds that Evil-merodach shaved him, the step Joseph took before he went in to Pharaoh (Genesis 41:14).",
+      "cite": "LXX Jeremiah 52:1–4, 27–31 (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus says that once Nebuchadnezzar reached Babylon he kept Zedekiah in prison until he died and then “buried him magnificently.” He dedicated the temple vessels to his own gods and settled the captives in the land. He also freed the high priest from his bonds, Josedek, whose father Seraiah had just been executed at Riblah (v. 24).",
+      "cite": "Antiquities 10.8.5–7 (Whiston); 1 Chronicles 6:14–15"
+    },
+    {
+      "group": "jewish",
+      "source": "Seder Olam Rabbah",
+      "date": "c. AD 160",
+      "text": "This early chronicle brings the chapter's two kings together. In the same days that Jehoiachin was released, it says, Zedekiah died in prison, and the people lamented him as the king who had drunk the dregs left by all the generations before him. So Jeremiah's word that he would die in peace and be mourned (34:5) came true. From the two kings it draws a lesson: one in good fortune should not stop fearing trouble, and one in trouble should not despair of good.",
+      "cite": "Seder Olam Rabbah 28; Jeremiah 34:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Song of Songs Rabbah",
+      "date": "c. 6th century AD",
+      "text": "Rabbi Yohanan reads the captives of vv. 24–25 as the great court of Jerusalem. Kings counts five men who saw the king's face (2 Kings 25:19); with the chief priest, his deputy, the three doorkeepers, the officer and the sixty men of the land, they make seventy-one, the number of the Sanhedrin. Jeremiah's seven, the midrash says, add the two scribes of the judges.",
+      "cite": "Shir HaShirim Rabbah 3:7:3"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "Verse 16 leaves some of the poor of the land as vinedressers and husbandmen. Rav Yosef identified them: the vinedressers were balsam gatherers between Ein Gedi and Ramata, and the husbandmen were trappers of the snail used for blue dye, from the Ladder of Tyre to Haifa. Only a few poor people could live by such work, and the conqueror left them to it.",
+      "cite": "b. Shabbat 26a; Rashi on Jeremiah 52:16"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Evil-merodach “lifted up the head” of Jehoiachin (v. 31). Rashi gives two senses: he raised him to honor, or he counted him among the other kings, since the same idiom means to take a census, as in “take the sum” (Numbers 31:26). The second reading fits v. 32, where Jehoiachin's throne is set among the thrones of other kings.",
+      "cite": "Rashi on Jeremiah 52:31"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "A baraita on the authors of the Bible says Jeremiah wrote his own book and the book of Kings. On that view the prophet wrote both copies of this account, the one that ends Kings and the one appended to his prophecies.",
+      "cite": "b. Bava Batra 15a"
+    },
+    {
+      "group": "jewish",
+      "source": "Radak (David Kimhi)",
+      "date": "c. 1200",
+      "text": "Radak explains the note at 51:64, “Thus far are the words of Jeremiah,” differently. What follows is history, not prophecy, written by whoever put the book together, just as the end of Kings is. On another reading he offers, the note marks the point where Jeremiah's prophesying ended.",
+      "cite": "Radak on Jeremiah 51:64"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scriptures (scripts/tools/showv.py); Latter-day Saint edition heading and footnotes for Jeremiah 52, churchofjesuschrist.org study API (Dec 2026)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Jer",
+      "Septuagint, trans. Brenton, and Greek text, Jeremias 52 (ebible.org)",
+      "Josephus, Antiquities 10.8.5–7, trans. Whiston (1737), Project Gutenberg 2848",
+      "Seder Olam Rabbah 28 (Hebrew, Sefaria); Shir HaShirim Rabbah 3:7:3; b. Shabbat 26a; b. Bava Batra 15a (William Davidson edition); Rashi and Radak on Jeremiah (Sefaria)",
+      "Babylon palace ration lists (Weidner 1939): A. Alstola, Judeans in Babylonia (Brill, 2020, open access), ch. 2",
+      "Babylonian Chronicle ABC 5 (Grayson; livius.org); ABC 6 for Neriglissar"
+    ],
+    "checks": [
+      "VERSE NUMBERING: KJV and Hebrew agree in ch. 52 (52:1–34). The Septuagint lacks vv. 2–3 and 28–30.",
+      "VERIFIED (WLC, heb.py): ad yom moto (4194) at 52:11 and 52:34, absent from 2 Kgs 25:7, 30; tabbach (2876) 8x (vv. 12, 14, 15, 16, 19, 24, 26, 30); nechoshet (5178) 9x in vv. 11–22; galah (1540) at vv. 15, 27, 28, 30.",
+      "VERIFIED (showv.py): Jeremiah 52:1–34; 1:3; 34:5; 39:1–10; 51:64; 2 Kings 24:14; 25:7, 19, 30; 1 Chronicles 6:14–15; Genesis 41:14; Numbers 31:26; 1 Nephi 1:4, 13; 10:12–13; 2 Nephi 25:10; Helaman 8:21.",
+      "VERIFIED (churchofjesuschrist.org study API): footnotes 3a (… 1 Ne 1:4), 10a (Hel 6:10; 8:21), 15a (Jer 1:3; 1 Ne 1:13; 10:13; 2 Ne 25:10), 32b (Jer 27:3).",
+      "VERIFIED (texts): LXX Jer 52 (no vv. 2–3; 27 followed by 31; ‘four and twentieth day’; ‘shaved him’); Josephus Ant. 10.8.5 (prisoners), 10.8.7 (‘kept Zedekiah in prison until he died, and buried him magnificently’; vessels to his gods; ‘freed the high priest from his bonds’); Seder Olam 28 Hebrew (Zedekiah died bo ba-perek; lament ‘drank the dregs of all the generations’; Jer 34:5; lesson from Jehoiachin and Zedekiah); Shir HaShirim Rabbah 3:7:3 (60 + 11 = Sanhedrin; Jeremiah's seven add two scribes of the judges); b. Shabbat 26a:3 (Rav Yosef; balsam, Ein Gedi to Ramata; chilazon, Promontory of Tyre to Haifa); Rashi 52:16 (yogvim = diggers; rabbis: snail trappers), 52:31 (counted with the kings, Num 31:26); b. Bava Batra 15a; Radak 51:64.",
+      "VERIFIED (Alstola 2020, ch. 2): oil to people from Tyre, Judah, Ashkelon, Egypt, Media, Elam; a king of Lydia; two sons of Aga', king of Ashkelon; carpenters from Arwad, Byblos, Ionia; Ashkelonite musicians; Egyptian ape-keeper.",
+      "REVIEWER NOTE: Radak's second reading is attributed to Maimonides in his comment; the entry gives it without the name. Whether the 745 of v. 30 belong to the 582 campaign is an inference (see jeremiah-048). ‘Many scholars think they count only adult men’ is a common suggestion, not a fact. The siege start (‘about January 588 BC’) follows the tenth day of the tenth month of Zedekiah's ninth year (v. 4).",
+      "NOT USED (clash): Josephus Ant. 10.9.7 on the 23rd-year campaign (already in jeremiah-043 and jeremiah-048; pointed to instead). Seder Olam 26 / Rashi 52:30 on the 745 from Ammon and Moab (same fact as 10.9.7). Rashi 52:28 (2-kings-024). Ration-tablet date and Jehoiachin's sons' rations (2-kings-025, 1-chronicles-003). Ashkelon's capture in 604 (jeremiah-047). Josephus Ant. 10.8.6 high-priest list (1-chronicles-006). The bronze sea and the baptismal font (1-kings-007, 2-chronicles-004). Mulek's story (jeremiah-039 and 2-kings-025): one clause only.",
+      "CLASH CHECK (grep content/old-testament, Dec 2026): Josephus 10.8.7, Seder Olam 28, Shir HaShirim Rabbah 3:7, Shabbat 26a, the sons of Aga', the king of Lydia in the ration lists, and Rashi's ‘counted with the kings’ reading are used nowhere else. Bava Batra 15a is used widely for authorship; here only for Jeremiah and Kings, without the Lamentations clause reserved for chapter 9."
+    ]
+  }
+}
