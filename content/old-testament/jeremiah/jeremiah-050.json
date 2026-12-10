@@ -1,0 +1,224 @@
+{
+  "book": "Jeremiah",
+  "chapter": 50,
+  "status": "draft",
+  "overview": "Babylon is taken and her gods Bel and Merodach are shamed (v. 2). A nation out of the north comes against her (vv. 3, 9), and the empire that crushed Judah is left empty, like Sodom and Gomorrah (v. 40). Between the oracles of ruin come oracles of return. Israel and Judah walk home together, weeping, to join the LORD in a covenant “that shall not be forgotten” (vv. 4–5), and the scattered sheep are led back to Carmel, Bashan and Gilead (vv. 17–19).\n\nJeremiah had called Nebuchadnezzar the LORD's “servant” (25:9; 27:6) and had said that when the seventy years ended Babylon itself would be punished (25:12). This chapter announces that sentence. The words once spoken about the foe coming against Zion (6:22–24) are repeated almost exactly in vv. 41–43, now aimed at the daughter of Babylon. The pardon is as complete: Israel's iniquity will be sought for, and there shall be none (v. 20).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The book is headed “the words of Jeremiah the son of Hilkiah,” one of the priests of Anathoth (1:1). Many chapters were dictated to his scribe Baruch (36:4, 32)."
+    },
+    {
+      "label": "Date written",
+      "text": "Jeremiah's ministry, about 627–585 BC (1:2–3). The note at 51:59 ties the Babylon oracle to Zedekiah's fourth year, about 594/593 BC, though many scholars think parts of chs. 50–51 were added later."
+    },
+    {
+      "label": "Date of events",
+      "text": "Babylon fell to Cyrus of Persia in 539 BC. It was taken with little fighting and stayed a great city for generations (see Isaiah 21 and 47), so the emptiness of vv. 39–40 came slowly."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry under a one-verse prose heading (v. 1)."
+    },
+    {
+      "label": "First audience",
+      "text": "Judeans exiled to Babylon in 597 BC and those still in Judah under Zedekiah. The oracle was to be read aloud in Babylon itself (51:61)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Isaiah 13–14, 21 and 47 also foretell Babylon's fall. Verses 44–46 repeat the oracle on Edom (49:19–21) with Babylon's name. Revelation 17–18 reworks the Babylon oracle (see chapter 51)."
+    }
+  ],
+  "hermeneutics": "Verse 21 sends the attacker against “the land of Merathaim” and “the inhabitants of Pekod.” Both were real names. Babylonian texts call the lagoons at the head of the Persian Gulf the *nar marratu*, the “bitter river,” and the land beside them Marratu; Puqudu was an Aramean tribe east of the Tigris, which Ezekiel also lists among Babylon's peoples (Ezekiel 23:23). In Hebrew both names become puns. Merathaim sounds like “double rebellion,” and Pekod echoes *paqad*, “to visit” or “to punish,” the verb the chapter uses for Babylon's reckoning (vv. 18, 27, 31). Jeremiah takes Babylon's own map and makes its regions announce the verdict.\n\nThe judgment is also shaped to the land. Babylonia gets little rain. Herodotus, writing about a century after Cyrus took the city, says the grain was watered from the river “by hand or with swing-buckets,” and that the whole country was cut up by channels; in return the soil gave two-hundredfold, and in the best years three-hundredfold (Histories 1.193). That is why the poem cuts off “the sower” and the reaper (v. 16), and why its last blow is “a drought” upon her waters (v. 38). A drought would undo what made the empire rich. The footnote to v. 38 links the drying of the waters to the LORD's word to the deep in Isaiah 44:27, spoken just before Cyrus is named.",
+  "breakdown": [
+    {
+      "range": "50:1-3",
+      "label": "Babylon taken; Bel and Merodach put to shame"
+    },
+    {
+      "range": "50:4-7",
+      "label": "Israel and Judah seek Zion in a perpetual covenant"
+    },
+    {
+      "range": "50:8-16",
+      "label": "Flee Babylon: nations from the north besiege her"
+    },
+    {
+      "range": "50:17-20",
+      "label": "Scattered sheep brought home; their sins pardoned"
+    },
+    {
+      "range": "50:21-28",
+      "label": "Merathaim and Pekod: the hammer of the earth broken"
+    },
+    {
+      "range": "50:29-34",
+      "label": "Archers against the proud; Israel's strong Redeemer"
+    },
+    {
+      "range": "50:35-40",
+      "label": "Sword song: Babylon left to desert creatures"
+    },
+    {
+      "range": "50:41-46",
+      "label": "A people from the north; a lion from Jordan"
+    }
+  ],
+  "structure": {
+    "type": "alternating",
+    "summary": "Alternating: oracles of Babylon's ruin and of Israel's return take turns, and ruin has the last word.",
+    "rows": [
+      {
+        "label": "A",
+        "ref": "50:1-3",
+        "text": "Babylon taken, her gods shamed"
+      },
+      {
+        "label": "B",
+        "ref": "50:4-8",
+        "text": "Israel and Judah return; leave Babylon"
+      },
+      {
+        "label": "A′",
+        "ref": "50:9-16",
+        "text": "Nations from the north; walls thrown down"
+      },
+      {
+        "label": "B′",
+        "ref": "50:17-20",
+        "text": "Scattered sheep fed; sins not found"
+      },
+      {
+        "label": "A″",
+        "ref": "50:21-27",
+        "text": "Merathaim and Pekod; the hammer broken"
+      },
+      {
+        "label": "B″",
+        "ref": "50:28",
+        "text": "Fugitives declare vengeance in Zion"
+      },
+      {
+        "label": "A‴",
+        "ref": "50:29-32",
+        "text": "Archers against the proud one"
+      },
+      {
+        "label": "B‴",
+        "ref": "50:33-34",
+        "text": "The strong Redeemer pleads their cause"
+      },
+      {
+        "label": "A⁗",
+        "ref": "50:35-46",
+        "text": "Sword, drought, desert, the foe from the north"
+      }
+    ],
+    "notes": [
+      "**Sword song:** *chereb*, “sword,” is struck five times in vv. 35–37, on the Chaldeans, the princes, the liars, the horses and the treasures. Verse 38 swaps in *chorev*, “drought,” written with the same consonants.",
+      "**Measure for measure:** “as she hath done, do unto her” (v. 15) comes back in v. 29, “according to all that she hath done, do unto her.”",
+      "**Two openings:** “In those days, and in that time” begins both oracles of pardon and return (vv. 4, 20).",
+      "**Names:** Babylon is named 19 times and the Chaldeans 6 times."
+    ]
+  },
+  "unit": {
+    "current": "babylon",
+    "notes": [
+      "Chapters 50–51 are the last of the oracles against the nations (46:1) and the longest, a single oracle against one city. Babylon comes last, as it does in the list of nations made to drink the cup of wrath, where the king of Sheshach drinks after all the rest (25:26). The Greek Bible puts this oracle earlier, as its chapters 27–28 (see chapter 25).",
+      "**Echoes:** Isaiah 13–14 and 47 also mock Babylon and her gods. The call to leave the city (v. 8) returns in 51:6 and 51:45, and Revelation 18 takes it up for its own Babylon (see chapter 51)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition",
+      "date": "1979",
+      "text": "The chapter heading in the Latter-day Saint edition reads the chapter in two parts, Babylon's ruin and the return of scattered Israel “into the lands of their inheritance.” Footnotes tie vv. 4 and 19 to the Topical Guide entry on the gathering of Israel and v. 4 to Ezekiel 37:22, where Judah and Israel become one nation. The perpetual covenant of v. 5 is glossed as everlasting, the phrase Latter-day Saints use for the covenant restored in their own day, which D&C 66:2 calls the everlasting covenant written of by the prophets of old.",
+      "cite": "Jeremiah 50 heading; footnotes 4a–b, 5a, 19a; D&C 66:2"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 28",
+      "date": "published 1830",
+      "text": "The footnote to the shepherds of v. 6 points to 2 Nephi 28:12, where Nephi foresees latter-day churches corrupted by pride and false teachers. In the next verses all have gone astray except a few humble followers of Christ, and even they err because they “are taught by the precepts of men” (28:14). Latter-day Saints read Jeremiah's lost sheep and careless shepherds as a pattern that repeats, in Babylon's day and in the last days.",
+      "cite": "2 Nephi 28:12–14; Jeremiah 50:6 footnote a"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "In the Greek Bible this is chapter 27, and its wording differs in small ways. Verse 2 has Belus confounded and calls Merodach fearless and luxurious, and v. 8 tells the exiles to be as serpents rather than he-goats. Verse 21 names no places at all, so the puns on Merathaim and Pekod are gone. Verse 5 reads “the everlasting covenant shall not be forgotten,” the same sense the Latter-day Saint footnote gives.",
+      "cite": "LXX Jeremiah 27:2, 5, 8, 21 (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan",
+      "date": "c. 4th–5th century AD",
+      "text": "The Aramaic paraphrase read in the synagogue does not keep the wordplay of v. 21 either. It renders Merathaim as the land of the rebellious people and keeps Pekod as a place whose inhabitants are struck. One name becomes a charge and the other stays on the map. Pekod is the only one of the pair that the Targum, like Ezekiel 23:23, treats as a people that could be found and punished.",
+      "cite": "Targum Jonathan on Jeremiah 50:21"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi reads the two kings of v. 17 as two stages of one exile. Assyria carried off the ten tribes, and Babylon “hath broken his bones” by finishing off Judah and Benjamin. On v. 21 he explains Merathaim as the rebellious land and Pekod as a province, as in Ezekiel 23:23, and he hears the closing command as the charge given to Cyrus through Isaiah.",
+      "cite": "Rashi on Jeremiah 50:17, 21"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah",
+      "date": "c. 5th century AD",
+      "text": "The midrash takes “Israel is a scattered sheep” (v. 17) as a picture of one body. The sage Hizkiyah taught that when one limb of a sheep is struck all its limbs feel it, and so when one Israelite sins the whole people suffers. Rabbi Shimon bar Yochai added a parable of passengers in a ship, one of whom bores a hole under his own seat and tells the rest it is no concern of theirs.",
+      "cite": "Vayikra Rabbah 4:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Exodus Rabbah",
+      "date": "c. 10th–12th century",
+      "text": "The midrash reads vv. 33–34 with the Exodus. Israel's captors would not let them go, as Pharaoh would not, and when he finally released them he was like a man who sold an orchard for a maneh, only to learn it held trees and spices worth a hundred times as much. Then he cried out in regret, but by then “their Redeemer is strong.”",
+      "cite": "Shemot Rabbah 20:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud",
+      "date": "c. AD 500",
+      "text": "In its list of blessings for things one sees, the Talmud has a blessing for one who sees the graves of Israelites, praising God who formed them in judgment and will raise them in judgment. For one who sees the graves of gentiles it prescribes instead the words of v. 12, “Your mother shall be sore confounded.” Words first spoken over Babylon became the formula for the graves of any nation.",
+      "cite": "b. Berakhot 58b"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tanchuma",
+      "date": "c. 5th–9th century AD",
+      "text": "The midrash says that in this world sin increases through the evil inclination, but in the age to come God will take away the stony heart (Ezekiel 36:26). Then the promise of v. 20 will be fulfilled, and Israel's iniquity will be sought and not found. The pardon is read as a change of heart, not only a cancelled debt.",
+      "cite": "Midrash Tanchuma, Noach 13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Revelation",
+      "date": "c. AD 95",
+      "text": "John's vision gives Babylon the sentence of vv. 15 and 29. A voice from heaven says, “Reward her even as she rewarded you” (Revelation 18:6), and adds that she is to be paid double, in the cup she filled for others. Jeremiah's measure-for-measure verdict on one city becomes the verdict on the world's Babylon (see chapter 51).",
+      "cite": "Revelation 18:6; Jeremiah 50:15, 29"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scriptures (scripts/tools/showv.py); Latter-day Saint edition heading and footnotes for Jeremiah 50, churchofjesuschrist.org study API (Dec 2026)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible), via scripts/tools/heb.py --book Jer",
+      "Septuagint, trans. Brenton, Jeremias 27 (ebible.org)",
+      "Herodotus, Histories 1.193, trans. G. C. Macaulay (1890), Project Gutenberg 2707",
+      "Targum Jonathan and Rashi on Jeremiah (Mikraot Gedolot / Judaica Press, Sefaria)",
+      "Vayikra Rabbah 4:6; Shemot Rabbah 20:2; Midrash Tanchuma, Noach 13 (Sefaria); b. Berakhot 58b (William Davidson edition, Sefaria)",
+      "Merathaim / Marratu and Pekod / Puqudu: BDB; standard commentaries (Holladay, Jeremiah 2, Hermeneia 1989; Lundbom, Jeremiah 37–52, Anchor Bible 2004)"
+    ],
+    "checks": [
+      "VERSE NUMBERING: KJV and Hebrew agree in ch. 50 (50:1–46). The Septuagint numbers it chapter 27.",
+      "VERIFIED (WLC, heb.py): chereb (2719) 5x in 50:35–37 (vv. 35, 36, 36, 37, 37); chorev (2721) in v. 38; Babel (894) 19x and Kasdim (3778) 6x in ch. 50 (vv. 1, 8, 10, 25, 35, 45); paqad (6485) at 50:18 (2x), 31, 44 and pequddah (6486) at 50:27; Merathaim (4850) and Pekod (6489) in v. 21.",
+      "VERIFIED (showv.py): Jeremiah 50:1–46; 6:22–24; 25:9, 12, 26; 27:6; 49:19–21; 51:6, 45, 59–61; Isaiah 44:27; Ezekiel 23:23; 36:26; 37:22; 2 Nephi 28:12–14; D&C 66:2; Revelation 18:6.",
+      "VERIFIED (churchofjesuschrist.org study API): heading text; footnotes 4a (TG Israel, Gathering of), 4b (Ezek 37:22), 5a (OR everlasting), 6a (2 Ne 28:12), 19a (TG Israel, Gathering of), 38b (Isa 44:27; Jer 51:36). No JST change.",
+      "VERIFIED (texts): LXX Jer 27:2 (‘Belus is confounded; the fearless, the luxurious Maerodach is delivered up’), 27:5 (‘everlasting covenant shall not be forgotten’), 27:8 (‘as serpents before sleep’), 27:21 (no place names); Targum 50:21 (land of the rebellious people; inhabitants of Pekod); Rashi 50:17, 21; Vayikra Rabbah 4:6 (Hizkiya, sheep's limb; R. Shimon bar Yochai, hole in the ship); Shemot Rabbah 20:2 (orchard sold for a maneh; Jer 50:33–34); b. Berakhot 58b:5 (graves of gentiles, Jer 50:12); Tanchuma Noach 13:6 (stony heart; Jer 50:20); Herodotus 1.193 (Macaulay: ‘by hand or with swing-buckets’; channels; two-hundredfold, three-hundredfold).",
+      "REVIEWER NOTE: Marratu / nar marratu and Puqudu identifications rest on standard lexica and commentaries, not on a primary text read here. The Rashi entry's ‘Cyrus through Isaiah’ reading is his; no Isaiah verse is cited because Rashi gives none.",
+      "NOT USED: Ashkenazic Yom Kippur liturgy quoting 50:20 (date unverified; jeremiah-018 already uses the same Maariv ‘Yaaleh’ section). b. Taanit 7a on 50:36 (proverbs-027 uses the adjacent passage). Origen's homilies (text not reachable).",
+      "CLASH CHECK (grep content/old-testament, Dec 2026): Herodotus 1.193 appears only in song-of-solomon-007, for date palms; here for irrigation and yield. Merathaim, Pekod/Puqudu, Vayikra Rabbah 4:6, Shemot Rabbah 20:2, Tanchuma Noach 13 are used nowhere else. Berakhot 58b appears in job-009, psalms-031, psalms-125 for other blessings, not the graves of gentiles. Isaiah 13, 21, 45, 46, 47 use the Nabonidus Chronicle, Cyrus Cylinder, Herodotus 1.179, 1.183, 1.191, 3.92, 3.159 and Rev 18:2, 7–10, 15; none is reused. The Marduk Prophecy (1-samuel-004, 1-kings-013) is not used for v. 2."
+    ]
+  }
+}
