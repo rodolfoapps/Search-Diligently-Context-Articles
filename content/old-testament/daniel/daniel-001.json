@@ -1,0 +1,200 @@
+{
+  "book": "Daniel",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Nebuchadnezzar besieges Jerusalem, and the Lord gives King Jehoiakim and some of the temple vessels into his hand; the vessels go to the treasure house of his god in Shinar. The king's chief official, Ashpenaz, picks young men of royal and noble birth for three years of training in the learning and language of the Chaldeans, fed from the king's table. Four of them, from Judah, receive Babylonian names. Daniel resolves not to defile himself with the king's food and wine and asks for a ten-day trial of pulse and water. The four come out healthier than the rest, and when the king examines them he finds them ten times wiser than all his magicians.\n\nNotice who acts. The king besieges, appoints, renames and tests, but the narrator says three times that God gave: Jehoiakim into Nebuchadnezzar's hand (v. 2), Daniel into the official's favour (v. 9, “brought” in the KJV), and knowledge to the four (v. 17).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Chapters 1–6 tell of Daniel in the third person; chapters 7–12 are his first-person visions. Jewish and Christian tradition, Jesus's words in Matthew 24:15 and Latter-day Saint readers take Daniel as the author."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditional view: Daniel's own lifetime in the 6th century BC, the book complete under Cyrus (v. 21; 10:1). Scholarly view: the book was finished about 167–164 BC under Antiochus IV, from court stories that are older."
+    },
+    {
+      "label": "Date of events",
+      "text": "Jehoiakim's third year (v. 1), about 606/605 BC; Jeremiah 25:1 makes Jehoiakim's fourth year Nebuchadnezzar's first. Verse 21 reaches Cyrus's first year (539/538 BC), and the book ends in his third (10:1, about 536 BC)."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew. The book switches to Aramaic at 2:4 and returns to Hebrew at 8:1."
+    },
+    {
+      "label": "First audience",
+      "text": "Jews living under foreign kings, for whom the question was how to serve at a pagan court without ceasing to serve God."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Kings 24:1 and 2 Chronicles 36:6–7 (Jehoiakim; the temple vessels taken to Babylon); Isaiah 39:7 and 2 Kings 20:18 (Hezekiah's descendants to serve in Babylon's palace)."
+    }
+  ],
+  "hermeneutics": "Babylonian names carried gods. Belteshazzar is usually explained as Akkadian *Balatsu-usur*, “protect his life,” with a god's name understood, and Nebuchadnezzar later ties it to his god Bel (4:8). Abed-nego is “servant of Nego,” most likely Nabu, the god of scribes, with the name bent. Each of the four Hebrew names had held Israel's God, as El or as Yah. Renaming marked a new master: Pharaoh renamed Eliakim, and Nebuchadnezzar renamed Mattaniah (2 Kings 23:34; 24:17). The young men answer to Babylonian gods' names from here on, which makes their refusals in chs. 1 and 3 sharper.\n\n“Chaldeans” first named a people, the Kaldu tribes of southern Babylonia, from whom Nebuchadnezzar's own dynasty came. Later, and in Greek writers, it meant Babylon's learned diviners, and Daniel uses the word both ways (v. 4; 2:2). Their learning was written in cuneiform, in Akkadian and the old scholarly Sumerian, and much of it was omen lore: long series that read the future from stars, dreams and the livers of sacrificed sheep. Hundreds of letters and reports from such scholars to the Assyrian kings Esarhaddon and Ashurbanipal survive, advising them on almost daily signs. Three years of this schooling (v. 5) made a royal adviser, and that is the post the four win in v. 20.\n\nA Babylonian king's food was tied to the temples. Ritual texts describe meals set before the statues of the gods each day and then sent on to the king and the temple staff. Eating from the king's table also meant depending on him: Jehoiachin, released from prison, ate “continually before him” (2 Kings 25:29). Verse 8 calls the food defiling without saying which of these was the problem.",
+  "breakdown": [
+    {
+      "range": "1:1-2",
+      "label": "Jehoiakim and the temple vessels given into Nebuchadnezzar's hand"
+    },
+    {
+      "range": "1:3-5",
+      "label": "Noble youths chosen for three years of royal training"
+    },
+    {
+      "range": "1:6-7",
+      "label": "Four from Judah given Babylonian names"
+    },
+    {
+      "range": "1:8-10",
+      "label": "Daniel resolves not to defile himself; the official's fear"
+    },
+    {
+      "range": "1:11-16",
+      "label": "The ten-day test: pulse and water"
+    },
+    {
+      "range": "1:17-20",
+      "label": "God gives knowledge; the four found ten times better"
+    },
+    {
+      "range": "1:21",
+      "label": "Daniel continues to the first year of Cyrus"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: two kings frame the chapter, with the story of the four in between.",
+    "frame": {
+      "open": {
+        "ref": "1:1-2",
+        "text": "Nebuchadnezzar takes Jerusalem in Jehoiakim's third year"
+      },
+      "close": {
+        "ref": "1:21",
+        "text": "Daniel continues to the first year of Cyrus"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "1:3-7",
+        "text": "The king chooses, feeds and renames"
+      },
+      {
+        "label": "B",
+        "ref": "1:8-16",
+        "text": "Daniel's test of the king's food"
+      },
+      {
+        "label": "C",
+        "ref": "1:17-20",
+        "text": "God's gift of wisdom, proved before the king"
+      }
+    ],
+    "notes": [
+      "**God gave:** the Hebrew verb *natan* has God as its subject three times (vv. 2, 9, 17). The two other uses are the steward's: “let them give us pulse” (v. 12) and “gave them pulse” (v. 16).",
+      "**Ten:** ten days of testing (vv. 12, 14, 15) answer to “ten times better” (v. 20, literally “ten hands”).",
+      "**The king's food:** *pat-bag*, the king's portion, comes five times (vv. 5, 8, 13, 15, 16). It disappears once the four are fed on pulse, and the chapter ends not with Nebuchadnezzar but with Cyrus, who outlasts him."
+    ]
+  },
+  "unit": {
+    "current": "faithful-youths",
+    "notes": [
+      "The chapter introduces the cast of the court stories in chs. 1–6 and their test: service to a foreign king without disloyalty to God. It is in Hebrew, like chs. 8–12, so the two Hebrew blocks frame the Aramaic chapters 2–7. Verse 21's Cyrus looks ahead to 6:28 and 10:1.",
+      "**Echoes:** Isaiah 39:7 had foretold Hezekiah's descendants serving in Babylon's palace, and the Latter-day Saint edition's footnote on v. 3 points there. Joseph, another Hebrew at a foreign court, wins favour by interpreting dreams the court's magicians cannot (Genesis 41)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "current edition",
+      "text": "The footnotes tie Daniel's diet thematically to the Word of Wisdom, a revelation given to Joseph Smith at Kirtland in 1833 (D&C 89). “Defile” (v. 8) points to the Topical Guide entry Word of Wisdom, “pulse” (v. 12) is explained as foods made of seeds and grains with a link to D&C 89:14, and the fair countenances of v. 13 and the knowledge of v. 17 link to the revelation's promises of health and of “wisdom and great treasures of knowledge.” Daniel's rule concerned the king's food and wine; the link is one of theme, not of the same commandment.",
+      "cite": "Daniel 1:8b, 12a, 13a, 17a; D&C 89:14, 18–19"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus",
+      "date": "c. AD 93",
+      "text": "Josephus makes the four kinsmen of Zedekiah and has them refuse all flesh, asking for “pulse and dates” and anything else without meat. The food, he says, left their souls purer and fitter for learning and their bodies fit for hard work. He calls the steward Arioch, the name the captain of the guard bears in 2:14.",
+      "cite": "Antiquities 10.10.1–2 (trans. Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin 93b",
+      "date": "c. AD 500 (compiled)",
+      "text": "The rabbis count six virtues in v. 4. Rabbi Hama bar Hanina says “no blemish” meant not even the scar of a bloodletting, and that the “ability to stand” in the palace meant holding back laughter, talk, sleep and the call of nature for fear of the king. Rabbi Eliezer says all four were from Judah; Rabbi Shmuel bar Nahmani says only Daniel was, and the other three came from other tribes.",
+      "cite": "b. Sanhedrin 93b"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi asks how v. 1 can say the third year of Jehoiakim when Jeremiah 25:1 puts Nebuchadnezzar's first year in Jehoiakim's fourth. Following the chronicle Seder Olam, he reads it as the third year of Jehoiakim's rebellion (2 Kings 24:1), which was his eleventh year as king and Nebuchadnezzar's eighth. The captivity of v. 1 is then the one in which Jehoiakim died and Jehoiachin took the throne.",
+      "cite": "Rashi on Daniel 1:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Bava Batra 15a",
+      "date": "c. AD 500 (compiled)",
+      "text": "In the Talmud's list of who wrote each book, the men of the Great Assembly wrote Ezekiel, the Twelve, Daniel and Esther. Rashi suggests why: prophecy given outside the land of Israel was not written down there, so these books were written after the return. On this reading Daniel's words are his own, but the book took its form in Jerusalem.",
+      "cite": "b. Bava Batra 15a; Rashi there"
+    },
+    {
+      "group": "jewish",
+      "source": "Dead Sea Scrolls",
+      "date": "2nd–1st century BC copies",
+      "text": "Eight manuscripts of Daniel were found at Qumran, and the Florilegium (4Q174) quotes Daniel 12:10 as written “in the book of Daniel the prophet.” Matthew 24:15 calls him “Daniel the prophet” in the same way. Jerome later reports that the Jews of his day counted the book among the Writings, not the Prophets (see below).",
+      "cite": "4Q174 1–3 ii 3–4; Matthew 24:15"
+    },
+    {
+      "group": "jewish",
+      "source": "Greek Daniel",
+      "date": "2nd–1st century BC",
+      "text": "The Greek versions are longer than the Hebrew and Aramaic. They add a prayer and hymn in the furnace (see ch. 3), and two more stories: Susanna, where “a young youth whose name was Daniel” saves a wronged woman, and Bel and the Dragon, where he exposes Bel's priests. Theodotion's version sets Susanna first, as a story of Daniel's youth, before chapter 1.",
+      "cite": "Susanna 45; Bel and the Dragon 1–22"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hippolytus of Rome",
+      "date": "c. AD 204",
+      "text": "The earliest Christian commentary on Daniel says “the Lord gave” (v. 2) is written so that no one credits the capture to the strength of the captors, and “part of the vessels” shows a deportation meant to correct the nation, not ruin it. On v. 8 he praises the youths for not being seduced by delicate meats or the pleasures of wine, keeping their mouths pure so that pure speech could come from them. Their health after ten days, he adds, came from God's grace, not from what they ate.",
+      "cite": "Scholia on Daniel 1:2, 8, 12 (ANF 5)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian",
+      "date": "c. AD 210",
+      "text": "Defending the dry-food fasts of his circle against critics, Tertullian points to Daniel and his brethren, who chose vegetables and water over the royal dishes and came out handsomer and wiser. The wisdom God gave them in v. 17 included knowing how to seek revelation, and he links it to Daniel's three weeks without meat or wine before his last vision (10:2–3).",
+      "cite": "On Fasting 9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome",
+      "date": "c. AD 392",
+      "text": "In the preface to his Latin translation, Jerome notes that the churches read Daniel in Theodotion's Greek, not the Septuagint's, and that the book is written in Hebrew letters but largely in the Chaldean language, which cost him years of study. He adds that the Jews place Daniel among the Writings, not the Prophets, and that he kept the Greek additions only behind an obelus, the critic's mark for text not in the Hebrew.",
+      "cite": "Preface to Daniel (NPNF 2.6)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Collins, Daniel (Hermeneia, 1993); Goldingay, Daniel (Word Biblical Commentary 30, 1989); Montgomery, Daniel (ICC, 1927)",
+      "Latter-day Saint edition of the KJV, Daniel 1 heading and footnotes (churchofjesuschrist.org study API, Dec 2026)",
+      "Josephus, Antiquities 10.10.1–2 (Whiston, Project Gutenberg)",
+      "b. Sanhedrin 93b; b. Bava Batra 15a (William Davidson edition); Rashi on Daniel 1 (Judaica Press); Rashi on Bava Batra 15a (Sefaria Community Translation); all sefaria.org",
+      "4Q174 and the eight Qumran Daniel manuscripts (García Martínez, ‘Messianic Hopes in the Qumran Writings’; Flint, ‘The Daniel Tradition at Qumran’)",
+      "KJV Apocrypha (Project Gutenberg #124): Susanna 45; Bel and the Dragon",
+      "Hippolytus, Scholia on Daniel (ANF 5, newadvent.org 0502); Tertullian, On Fasting 9 (ANF 4, newadvent.org 0408); Jerome, Preface to Daniel (NPNF 2.6, ccel.org)",
+      "Oppenheim, Ancient Mesopotamia (1977), ‘The Care and Feeding of the Gods’; Parpola, SAA 10 and Hunger, SAA 8 (letters and reports of Assyrian court scholars)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Dan): natan (5414) at 1:2, 9, 12, 16, 17 (God as subject vv. 2, 9, 17); eser (6235) at 1:12, 14, 15, 20 (v. 20 eser yadot); pat-bag (6598) at 1:5 (two tokens, one phrase), 8, 13, 15, 16 = five occurrences; 1:7 names Belteshazzar (1095), Shadrach, Meshach, Abed-nego (5664); 2:4 ’aramit (762) marks the switch to Aramaic; 8:1 Hebrew again. Hebrew and KJV verse numbers agree in ch. 1.",
+      "VERIFIED (KJV/LDS text, showv.py): Daniel 1:1–21; 2:2, 14; 4:8; 10:1–3; 12:10; Jeremiah 25:1; 2 Kings 20:18; 23:34; 24:1, 17; 25:29; 2 Chronicles 36:6–7; Isaiah 39:7; Genesis 41:8, 45; Matthew 24:15; D&C 89:14, 18–21; Mosiah 9:9.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Daniel and certain Hebrews are trained in the court of Nebuchadnezzar—They eat plain food and drink no wine—God gives them knowledge and wisdom beyond all others.’ Footnotes 3b 2 Kgs 20:18; Isa 39:7; 8b Hosea 9:3, TG Word of Wisdom; 12a ‘IE foods made of seeds, grains, etc. Mosiah 9:9; D&C 89:14’; 13a D&C 89:18; 17a Dan 2:20, Jacob 4:8, Alma 12:9, D&C 89:19; 17c Gen 41:15.",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 10.10.1 (kinsmen of Zedekiah; names changed), 10.10.2 (‘pulse and dates’; abstain from living creatures; souls purer, fitter for learning; Arioch as the steward); b. Sanhedrin 93b (six virtues from Dan 1:4; R. Hama b. Hanina, bloodletting scratch; restraint from laughter, conversation, sleep, relieving themselves; R. Eliezer all from Judah, R. Shmuel b. Nahmani only Daniel); Rashi 1:1 (Jer 25:1; third year of rebellion, 2 Kgs 24:1; eighth year of Nebuchadnezzar; Seder Olam 24; eleventh year of Jehoiakim; Jehoiachin enthroned); b. Bava Batra 15a (Men of the Great Assembly wrote Ezekiel, Twelve, Daniel, Esther) and Rashi there (prophecy not written outside the Land; Daniel likewise); Hippolytus Scholia 1:2, 8, 12 (ANF); Tertullian De Jejunio 9 (Daniel and brethren, vegetables and water; 10:2–3 three weeks); Jerome, Preface (Theodotion read by the churches; Hebrew letters, Chaldee language; Hagiographa; obelus); Susanna 45 KJV Apocrypha.",
+      "VERIFIED (secondary): 4Q174 frgs. 1–3 ii 3–4 cites Dan 12:10 as ‘written in the book of Daniel the prophet’; eight Qumran manuscripts (1QDan a–b, 4QDan a–e, pap6QDan). Theodotion's placement of Susanna before ch. 1 is standard (Hippolytus also notes it stands ‘before the first book’). Uruk ritual texts: daily meals before the god, then sent to the king (Oppenheim). Belteshazzar = Balāṭsu-uṣur and Abed-nego = servant of Nabu are the usual explanations (Collins; Montgomery); Shadrach and Meshach are left unexplained as uncertain.",
+      "REVIEWER NOTE: per the brief, the traditional (6th century) and scholarly (c. 167–164 BC) dates are given side by side once, in Date written; Porphyry and Jerome's reply are left to daniel-009/011. The brief's suggested Date line says ‘Nebuchadnezzar's third year (1:1)’; 1:1 actually reads Jehoiakim's third year, so that wording is used. The Word of Wisdom entry is labelled a thematic link, as the brief asks.",
+      "CLASH CHECK (grep content/, Dec 2026): isaiah-039 uses Josephus Ant. 10.10.1 for the eunuchs fulfilling Isa 39:7, and 2-kings-020 uses Sanhedrin 93b's eunuch debate via Rashi; both are avoided here (10.10.2's diet and 93b's six virtues and tribes are used instead). jeremiah-046 and -025 use the Babylonian Chronicle and Berossus (Against Apion 1.19) for 605 BC; only the Jer 25:1 synchronism appears here, in Date of events. exodus-010 uses Thutmose III's royal hostages; not used. ezra-001 uses Bava Batra 15a for Ezra as Daniel's continuation; here the Great Assembly line on Daniel. No other file uses Hippolytus's Scholia, Tertullian On Fasting 9, Jerome's Daniel preface, 4Q174's ‘Daniel the prophet’ or Rashi on Daniel 1:1."
+    ]
+  }
+}
