@@ -29,7 +29,7 @@
   "breakdown": [
     {
       "range": "4:1-3",
-      "label": "Jonah angry: “I knew that thou art a gracious God”; take my life"
+      "label": "Jonah angry: “thou art a gracious God”; take my life"
     },
     {
       "range": "4:4",
@@ -95,7 +95,7 @@
     "current": "gourd",
     "notes": [
       "The chapter is the book's last subsection, Jonah's anger and the gourd. It mirrors ch. 2: there Jonah prayed from the fish and thanked God for his own rescue, here he prays against the rescue of others (v. 2). Each half of the book ends with God having the last word, to the fish (2:10) and to Jonah (v. 11).",
-      "**Looking back:** Elijah, too, sat under a desert tree and asked to die (1 Kings 19:4). **Looking forward:** in Jesus' parable the elder brother is angry at his father's mercy, and the father's plea is left unanswered (Luke 15:28–32)."
+      "**Looking back:** Elijah, too, sat under a desert tree and asked to die (1 Kings 19:4). **Looking forward:** in Jesus' parable the elder brother is angry at his father's mercy, and the story ends before we learn whether he goes in (Luke 15:28–32)."
     ]
   },
   "traditions": [
@@ -135,6 +135,13 @@
       "cite": "Radak on Jonah 4:1"
     },
     {
+      "group": "jewish",
+      "source": "Malbim",
+      "date": "19th century",
+      "text": "Meir Leibush Malbim reads the right and left hands of v. 11 as two kinds of worship: the right is the worship of the one God, the left the worship of nature and the stars. The people of Nineveh worshiped idols because they lacked the understanding to tell the two apart, and so should not be punished for it. And if the people sinned, he asks, what sin had the animals committed? Where Rashi makes the cattle a figure for foolish adults, Malbim takes them as real animals.",
+      "cite": "Malbim on Jonah 4:10–11"
+    },
+    {
       "group": "early-christian",
       "source": "Augustine",
       "date": "c. AD 403",
@@ -152,14 +159,14 @@
       "group": "early-christian",
       "source": "Augustine",
       "date": "c. AD 409",
-      "text": "Answering the same pagan questions as on the fish (see ch. 2), Augustine reads the booth and the gourd as figures. Jonah stands for Israel after the flesh, grieved at the salvation of the Gentiles; the gourd's shade is the promises and privileges of the Old Testament, “a shadow of things to come” (Colossians 2:17). The morning worm is Christ, who called himself “a worm, and no man” in Psalm 22, and whose gospel made that shade wither.",
+      "text": "Answering the same pagan questions as on the fish (see ch. 2), Augustine reads the booth and the gourd as figures. Jonah stands for Israel after the flesh, grieved at the salvation of the Gentiles; the gourd's shade is the promises and privileges of the Old Testament, a shadow of things to come in Paul's phrase (Colossians 2:17). The morning worm is Christ, who called himself “a worm, and no man” in Psalm 22, and whose gospel made that shade wither.",
       "cite": "Letter 102.35–37"
     }
   ],
   "review": {
     "sources": [
       "Church of Jesus Christ, Jonah 4 footnotes and Bible Dictionary “Jonah,” churchofjesuschrist.org study API, Dec 2026",
-      "b. Shabbat 21a (William Davidson ed.); Rashi on Jonah 4 (Judaica Press, Rosenberg); Radak on Jonah 4:1 and 1:3 (Sefaria Community Translation) — sefaria.org",
+      "b. Shabbat 21a (William Davidson ed.); Rashi on Jonah 4 (Judaica Press, Rosenberg); Radak on Jonah 4:1 and 1:3 (Sefaria Community Translation); Malbim on Jonah 4:10–11 (trans. Feinstein) — sefaria.org",
       "Augustine, Letters 71, 75 (Jerome's reply), 102 (NPNF, newadvent.org)",
       "Herodotus 2.94, trans. Macaulay (Project Gutenberg)",
       "Gilgamesh XI (Ea's rebuke of Enlil), trans. Kovacs, ancienttexts.org; compare genesis-008",
@@ -167,10 +174,10 @@
     ],
     "checks": [
       "OFFSET: none in ch. 4 (KJV = Heb. 4:1–11).",
-      "VERIFIED (WLC, heb.py --book Jonah): va-yera' (7489) + ra'ah gedolah (7451, 1419) at 4:1; ra'ah also 4:2, 4:6 (‘his grief’) and 3:10 twice; chus (2347) only 4:10, 4:11; manah (4487) 4x: Heb 2:1 (= KJV 1:17), 4:6, 4:7, 4:8; charah (2734) 4x: 4:1, 4:4, 4:9 twice; heitev (3190) 4:4, 4:9 twice; tov (2896) 4:3, 4:8; qiqayon (7021) 4:6, 6, 9, 10 (only in Jonah); nicham (5162) 4:2.",
+      "VERIFIED (WLC, heb.py --book Jonah): va-yera' (7489) + ra'ah gedolah (7451, 1419) at 4:1; ra'ah also 4:2, 4:6 (‘his grief’) and 3:10 twice; chus (2347) only 4:10, 4:11; manah (4487) 4x: Heb 2:1 (= KJV 1:17), 4:6, 4:7, 4:8; charah (2734) 4x: 4:1, 4:4, 4:9 twice; heitev (3190) 4:4, 4:9 twice; tov (2896) 4:3, 4:8; qiqayon (7021) 5x: 4:6 twice, 4:7, 4:9, 4:10 (only in Jonah); nicham (5162) 4:2.",
       "VERIFIED (KJV/LDS text, showv.py): Jonah 4:1–11; 3:10; Exodus 34:6–7; Joel 2:13; 1 Kings 19:4; Luke 15:28–32; 2 Nephi 26:33; Alma 26:37; Colossians 2:17; Psalm 22:6.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): Jonah 4 footnotes 2a TG Mercy; 2b HEB relentest; i.e., Jonah knew that God could revoke the calamity decreed, but expected He would do so even without the repentance of the people; 5a OR shelter; 6a OR castor bean plant; 8a Mosiah 7:31, 12:6; 9a TG Anger; 11a 2 Ne 26:33, Alma 26:37 (27, 37), TG Benevolence; 11b TG Worth of Souls; 11c TG Man, Natural. No JST change. Bible Dictionary ‘Jonah’: key in Jonah 3:10–4:11; ‘opposing a narrowmindedness that would confine the love of God to a single nation’; ‘a beautiful poem … pitying the little children of Nineveh.’",
-      "VERIFIED (online texts, Dec 2026): b. Shabbat 21a (kik oil; Shmuel's bird; cotton; Resh Lakish: seed of a plant like Jonah's kikayon; Rabba bar bar Hana: like the ricinus, grows in swamps, at shop entrances for shade, oil from seeds, sick of the West rest under its branches); Rashi 4:2 (if they repent You will not destroy them, and I will appear as a liar), 4:11 (children; adults with the intelligence of beasts who do not recognize who created them); Radak 4:1 (forty days not passed; told by spirit of prophecy that God turned from the decree because they repented); Augustine Ep. 71.5 (bishop; Jonah; tumult, especially among the Greeks; Jews of Oea consulted; bishop corrected the version); Ep. 75.22 (Jerome: old dispute about the gourd; ivy; LXX gourd, Aquila etc. ivy (kissos); Hebrew ciceion, Syriac ciceia; shrub, large leaves like a vine, small tree, own stem; put ivy not to differ from other translators); Ep. 102.35–37 (Jonah = carnal Israel grieved at salvation of Gentiles; gourd's shadow = promises of the OT, Col 2:17; morning worm = Christ, Ps 22 ‘a worm, and no man’); Herodotus 2.94 (castor-berry, kiki; sown along banks of rivers and pools; oil fit for burning, disagreeable smell); Gilgamesh XI (Ea to Enlil: flood without consideration; charge the violation to the violator; be compassionate lest mankind be cut off; lion, wolf, famine, Erra instead).",
+      "VERIFIED (online texts, Dec 2026): b. Shabbat 21a (kik oil; Shmuel's bird; cotton; Resh Lakish: seed of a plant like Jonah's kikayon; Rabba bar bar Hana: like the ricinus, grows in swamps, at shop entrances for shade, oil from seeds, sick of the West rest under its branches); Rashi 4:2 (if they repent You will not destroy them, and I will appear as a liar), 4:11 (children; adults with the intelligence of beasts who do not recognize who created them); Malbim 4:11 (right hand = worship of the one God, left = nature and stars; not punished for lack of understanding; what sin did the animals commit?), 4:10 (concern for what one needs); Radak 4:1 (forty days not passed; told by spirit of prophecy that God turned from the decree because they repented); Augustine Ep. 71.5 (bishop; Jonah; tumult, especially among the Greeks; Jews of Oea consulted; bishop corrected the version); Ep. 75.22 (Jerome: old dispute about the gourd; ivy; LXX gourd, Aquila etc. ivy (kissos); Hebrew ciceion, Syriac ciceia; shrub, large leaves like a vine, small tree, own stem; put ivy not to differ from other translators); Ep. 102.35–37 (Jonah = carnal Israel grieved at salvation of Gentiles; gourd's shadow = promises of the OT, Col 2:17; morning worm = Christ, Ps 22 ‘a worm, and no man’); Herodotus 2.94 (castor-berry, kiki; sown along banks of rivers and pools; oil fit for burning, disagreeable smell); Gilgamesh XI (Ea to Enlil: flood without consideration; charge the violation to the violator; be compassionate lest mankind be cut off; lion, wolf, famine, Erra instead).",
       "REVIEWER NOTE: Augustine's Letter 71 does not name the word; Jerome's reply (Letter 75 in Augustine's collection, Jerome's Letter 112) identifies it as gourd/ivy, so the entry says ‘a familiar word for the plant.’ Dates of Letters 71 (c. 403) and 75 (c. 404) and 102 (c. 409) are approximate. The castor plant's growth habit is general botany, not taken from a cited source.",
       "CLASH CHECK (grep content/, Dec 2026): exodus-034 lists Jonah 4:2 among echoes of the divine name; here it is used once in Unit. psalms-121 uses Jonah 4:8 for sunstroke and psalms-061 Rashi's ‘prepared’ (4:6) for Ps 61:7; neither is repeated. ezekiel-034 uses Yevamot 61a on Jonah 4:11 and adam; not used here. genesis-008 mentions Ea's rebuke of Enlil in passing; here the specific content (punish the sinner only; lion, wolf, famine, plague instead) is the point. 1-kings-008 and ecclesiastes-002 use Ashurnasirpal's Banquet Stele, so its 69,574 guests were not used for the 120,000. No other file uses Herodotus 2.94, Shabbat 21a's kikayon, Augustine Letters 71/75, or Letter 102.35–37."
     ]
