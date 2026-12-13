@@ -1,0 +1,213 @@
+{
+  "book": "Ezekiel",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "The last of Ezekiel's siege signs is acted on his own body. God tells him to take a sharp blade, use it as a barber's razor on his head and beard, and weigh the hair into thirds. One third he burns inside the city drawn on his brick (4:1) when the days of the siege are over, one he strikes with the blade round about it, and one he scatters to the wind. A few hairs he binds in his skirts, and even some of those go into the fire. Then God explains: “This is Jerusalem” (v. 5), set in the midst of the nations, and worse than all of them. Pestilence and famine, the sword and scattering will take its people by thirds.\n\nWatch the blade. The KJV calls it a “sharp knife,” but the Hebrew word is *ḥerev*, sword, the word that returns in vv. 2, 12 and 17. The razor the prophet turns on himself is the sword God turns on the city.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Ezekiel son of Buzi, a priest among the exiles “by the river of Chebar” (1:1–3). The book speaks in his own first-person voice; scholars debate how much was arranged by later editors."
+    },
+    {
+      "label": "Date written",
+      "text": "Ezekiel's ministry, 593–571 BC (1:2; 29:17), dated by the years of King Jehoiachin's exile. This sign is undated; it closes the series begun in ch. 4, between the call of 593 BC and the vision of 592 BC (8:1)."
+    },
+    {
+      "label": "Date of events",
+      "text": "The sign foretells the siege of 588–586 BC, when famine gripped the city (2 Kings 25:1–3), and the killing and scattering that followed its fall."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew prose: a sign-act (vv. 1–4) and its interpretation as an oracle of judgment (vv. 5–17)."
+    },
+    {
+      "label": "First audience",
+      "text": "The exiles at Tel-abib by the river Chebar (3:15), many of whom still expected Jerusalem to stand. Ezekiel was silent among them except when God gave him words (3:26–27)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Leviticus 26:22–33, whose covenant curses the chapter echoes; Jeremiah 21:9; 24:10 (sword, famine and pestilence); 2 Kings 25:1–12 (the siege and fall)."
+    }
+  ],
+  "hermeneutics": "Shaving the head and beard was a sign of mourning or of shame. Isaiah pictures Moab with “every beard cut off” (Isaiah 15:2), and eighty men came to Jerusalem after its fall “having their beards shaven” (Jeremiah 41:5). When the Ammonite king Hanun shaved half the beards of David's envoys, it was an insult worth a war (2 Samuel 10:4). Isaiah had already used the image for judgment: the Lord would shave Judah “with a razor that is hired,” the king of Assyria (Isaiah 7:20). For Ezekiel the act cost more. He was a priest (1:3), and priests were forbidden to shave the head or the corners of the beard (Leviticus 21:5; compare Ezekiel 44:20). The prophet makes himself unfit for the temple to show the temple's people what is coming. The word for barber, *gallab*, appears nowhere else in the Hebrew Bible.\n\nThe interpretation is built from the covenant curses of Leviticus 26. “I will scatter you among the heathen, and will draw out a sword after you” (Leviticus 26:33) returns in vv. 2 and 12. Parents eating their children (26:29; v. 10), wild beasts that rob families of their children (26:22; v. 17), and the broken “staff of bread” (26:26; v. 16) are all there. Ezekiel does not invent new punishments. He announces that the penalties written into Israel's covenant at Sinai have come due, and v. 9's claim that nothing like this has been done before or will be again says how fully they will be carried out.",
+  "breakdown": [
+    {
+      "range": "5:1-2",
+      "label": "Hair shaved and weighed: burned, struck, scattered"
+    },
+    {
+      "range": "5:3-4",
+      "label": "A few hairs in the skirts, and some of those burned"
+    },
+    {
+      "range": "5:5-6",
+      "label": "This is Jerusalem: set in the midst, worse than the nations"
+    },
+    {
+      "range": "5:7-10",
+      "label": "Judgment in the sight of the nations: fathers and sons"
+    },
+    {
+      "range": "5:11-12",
+      "label": "The sanctuary defiled: the thirds explained"
+    },
+    {
+      "range": "5:13-15",
+      "label": "Fury spent: a reproach and a taunt to the nations"
+    },
+    {
+      "range": "5:16-17",
+      "label": "Arrows of famine, evil beasts, pestilence and the sword"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "The sign of vv. 1–4 and God's reading of it in vv. 5–17. Verse 12 decodes v. 2 one third at a time.",
+    "rows": [
+      {
+        "left": {
+          "label": "Sign",
+          "ref": "5:2",
+          "text": "A third burned with fire in the midst of the city"
+        },
+        "right": {
+          "label": "Meaning",
+          "ref": "5:12",
+          "text": "A third die of pestilence and famine in the midst of thee"
+        }
+      },
+      {
+        "left": {
+          "label": "Sign",
+          "ref": "5:2",
+          "text": "A third struck with the blade round about"
+        },
+        "right": {
+          "label": "Meaning",
+          "ref": "5:12",
+          "text": "A third fall by the sword round about thee"
+        }
+      },
+      {
+        "left": {
+          "label": "Sign",
+          "ref": "5:2",
+          "text": "A third scattered in the wind, a sword drawn after them"
+        },
+        "right": {
+          "label": "Meaning",
+          "ref": "5:12",
+          "text": "A third scattered into all the winds, a sword drawn after them"
+        }
+      }
+    ],
+    "notes": [
+      "**Midst and round about:** “In the midst” (*betokh*) comes six times and “round about” eight. Jerusalem sits at the center with the nations in a ring around it (v. 5); judgment falls on it inside and out.",
+      "**The few in the skirts:** Verses 3–4 hold a small hope and then qualify it. Some hairs are kept, but even from those some are burned, and the fire spreads “into all the house of Israel.”"
+    ]
+  },
+  "unit": {
+    "current": "siege-signs",
+    "notes": [
+      "Chapters 4–5 are a run of sign-acts: the brick and its siege works (4:1–3), the days lying on each side (4:4–8), the siege rations (4:9–17), and the hair. This last sign is the only one God explains at length, and its explanation leads into the spoken oracles of chs. 6–7.",
+      "**Looking back:** “when the days of the siege are fulfilled” (v. 2) points to the days Ezekiel lay bound on his side (4:5–9). **Looking forward:** sword, famine, beasts and pestilence return as God's “four sore judgments” on Jerusalem (14:21)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes; 1 Nephi 1 and 7",
+      "date": "c. 600–590 BC; published 1830",
+      "text": "The footnote on “they have refused my judgments” (v. 6) points to the Book of Mormon's account of the same city in the same years. When Lehi testified of Jerusalem's wickedness, the Jews mocked him and sought his life (1 Nephi 1:19–20), and Nephi later says they “have rejected the prophets, and Jeremiah have they cast into prison” (1 Nephi 7:14). Latter-day Saints read Ezekiel in Babylon and Lehi in Jerusalem as witnesses to one refusal, a few years apart.",
+      "cite": "Ezekiel 5:6b footnote; 1 Nephi 1:18–20; 2:13; 7:14"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 29",
+      "date": "revealed 1830",
+      "text": "The footnote on “abominations” (v. 9) points to a revelation of September 1830, which says the great and abominable church will be cast down by devouring fire “according as it is spoken by the mouth of Ezekiel the prophet.” It closes with Ezekiel's oath formula, “as I live” (v. 11), and adds that abominations shall not reign. The revelation's own footnote points back to Ezekiel 5:9–11, so the judgment on Jerusalem becomes a pattern for the last days.",
+      "cite": "Ezekiel 5:9b footnote; D&C 29:21"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan; Rashi",
+      "date": "Targum early centuries AD; Rashi 11th century",
+      "text": "The Targum keeps the two blades of v. 1 together: take a sharp sword, and take it as a barber's razor. Rashi says the sword is Nebuchadnezzar's, used on Jerusalem the way a razor is used on hair. On *gallab* he notes that Scripture has no other word like it and gives Menahem ben Saruq's sense, barber.",
+      "cite": "Targum Jonathan on Ezekiel 5:1; Rashi on Ezekiel 5:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi gives each portion of hair a history. The first third died of famine in the city and the second was cut down fleeing around it. The third, scattered to the wind, are those who went down to Egypt with Johanan son of Kareah, where Nebuchadnezzar later struck them. The few bound in the skirts are the exiles who lived in Babylon, and those taken out again and burned are the false prophets Ahab and Zedekiah, whom the king of Babylon roasted in the fire (Jeremiah 29:21–22).",
+      "cite": "Rashi on Ezekiel 5:2–4"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah",
+      "date": "c. 5th century AD",
+      "text": "Rabbi Aivu reads v. 5 with the lily among thorns of Song of Solomon 2:2. A king's gardener who wants to pick a lily growing among thorns burns the thorns around it first. So God set Jerusalem in the midst of the nations, surrounded by hostile neighbors (Lamentations 1:17), and in the time to come he will burn what surrounds it (Isaiah 33:12). The verse that indicts the city in Ezekiel becomes a promise.",
+      "cite": "Vayikra Rabbah 23:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Pesikta Rabbati",
+      "date": "c. 6th–9th century",
+      "text": "In a long homily on the fall, the ministering angels plead for the city with the words of v. 5: is this not Jerusalem, the city set among the nations? God answers with the next verse, that she changed his judgments into wickedness more than the nations. Plea and answer go back and forth, each built from a verse of Scripture.",
+      "cite": "Pesikta Rabbati 27:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Sifra",
+      "date": "3rd century AD",
+      "text": "Leviticus 26:29 says twice that the people will eat their own children, and the Sifra asks why. Its answer comes from v. 10: in the siege, children would eat their fathers as well as fathers their children. The commentary on Leviticus reads Ezekiel as the curse fulfilled, then tells of a mother in the siege of Jerusalem to show it happened (Lamentations 2:20).",
+      "cite": "Sifra, Bechukotai 6:3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Commentary on Ezekiel",
+      "date": "c. AD 410–414",
+      "text": "Jerome reads the shaving as the stripping of a city's beauty: hair and beard are a man's honor, and what is left is naked and ugly. He takes the fire as famine and pestilence, the blade as the sword, and the wind as captivity. He then runs the thirds forward through the city's later sufferings, under Antiochus Epiphanes, Pompey, Vespasian and Titus, and finally Hadrian, after whom the city lost even its name.",
+      "cite": "Jerome, In Hiezechielem 2, on 5:1–4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Commentary on Ezekiel",
+      "date": "c. AD 410–414",
+      "text": "On v. 5 Jerome calls Jerusalem the navel of the earth, with Asia to the east, Europe to the west, Libya and Africa to the south, and Scythia, Armenia and Persia to the north. He links it to the psalm of God working salvation “in the midst of the earth” (Psalm 74:12) and reads it of Christ's passion. The city was set at the center to be an example to the nations; instead it followed theirs and outdid them.",
+      "cite": "Jerome, In Hiezechielem 2, on 5:5–6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Commentary on Ezekiel",
+      "date": "c. AD 410–414",
+      "text": "On the evil beasts of v. 17 Jerome turns to his own day. The present times show it too, he says: dogs turning on their masters, and bears and wolves spreading through lands emptied by war. Spiritually, he reads the beasts as quarrels and heresies that savage the church.",
+      "cite": "Jerome, In Hiezechielem 2, on 5:17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Revelation 6",
+      "date": "c. AD 95",
+      "text": "The footnote on v. 17 points to John's fourth horseman, Death on a pale horse. He is given power over a fourth part of the earth “to kill with sword, and with hunger, and with death, and with the beasts.” The list is Ezekiel's, in nearly the same order, and the fractions of this chapter become the fractions of the earth.",
+      "cite": "Ezekiel 5:17b footnote; Revelation 6:8"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)",
+      "Latter-day Saint edition of the KJV, Ezekiel 5 and D&C 29 (churchofjesuschrist.org); 1 Nephi 1, 2, 7",
+      "Targum Jonathan on Ezekiel 5 (Sefaria Community Translation); Rashi on Ezekiel 5 (Judaica Press, A. J. Rosenberg, via Sefaria)",
+      "Vayikra Rabbah 23:5; Pesikta Rabbati 27:1; Sifra, Bechukotai 6:3 (via Sefaria)",
+      "Jerome, Commentariorum in Hiezechielem libri XIV, book 2 (PL 25, Vallarsi, scanned at documentacatholicaomnia.eu; paraphrased)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text): Ezekiel 5:1–17; 1:1–3; 3:15, 26–27; 4:1–9; 14:21; 44:20; Leviticus 21:5; 26:22, 25, 26, 29, 33; Isaiah 7:20; 15:2; 33:12 (as cited); Jeremiah 21:9; 24:10; 29:21–22; 41:5; 2 Samuel 10:4; 2 Kings 25:1–3; Psalm 74:12; Revelation 6:8; 1 Nephi 1:18–20; 7:14; D&C 29:21.",
+      "VERIFIED (WLC): KJV and Hebrew verse numbers agree in ch. 5. 5:1 חרב חדה (‘sharp knife’) uses ḥerev (2719), which occurs 6 times in the chapter (5:1, 2, 2, 12, 12, 17); gallab (1532) occurs only at Ezek 5:1 (count looped over every book); betokh/tokh (8432) 6 times (vv. 2, 4, 5, 8, 10, 12); saviv (5439) 8 times (vv. 2, 5, 6, 7, 7, 12, 14, 15); shelishi (7992) 3 times each in vv. 2 and 12.",
+      "VERIFIED (Latter-day Saint edition footnotes, Dec 2026): heading; 5a 1 Ne 21:6, Alma 4:11; 39:11, D&C 103:9; 6b 1 Ne 1:19 (18–20); 2:13; 7:14; 9b D&C 29:21; 10a Jer 19:9, Lam 2:20; 11d Ezek 7:4; 20:17; 17b Ezek 14:21; 33:27; Rev 6:8. D&C 29:21 note on ‘abominations’ points back to Ezek 5:9 (9–11). No JST change.",
+      "VERIFIED (online texts, Dec 2026): Targum 5:1 (sharp sword, as a barber's razor); Rashi 5:1 (Nebuchadnezzar's sword; no similar word; Menahem: barber), 5:2–4 (famine; slain fleeing; Egypt with Johanan son of Kareah; Babylonian exiles; Ahab son of Kolaiah and Zedekiah son of Maaseiah); Vayikra Rabbah 23:5 (R. Aivu; lily; Lam 1:17; Isa 33:12); Pesikta Rabbati 27:1 (angels cite 5:5; God answers with 5:6); Sifra Bechukotai 6:3 (doubled ‘eat’; Ezek 5:10; Lam 2:20).",
+      "VERIFIED (Jerome, PL 25, read from page images): on 5:1–4 (hair and beard as manly beauty; fire = famine and pestilence; sword; wind = captivity; Antiochus, Pompey, Vespasian and Titus, Hadrian); on 5:5 (Jerusalem in medio mundi, umbilicus terrae; the four quarters; Ps 73:12 Vulg. = Ps 74:12 KJV; set as an example, followed the nations); on 5:17 (praesentia tempora: dogs, bears and wolves; heresies). Column numbers were not recorded precisely, so the cite gives book 2 only.",
+      "REVIEWER NOTE: Jerome's commentary was read from scanned Latin pages and is paraphrased, not quoted. The Pesikta Rabbati exchange is summarized from a long passage. The siege dates (588–586 BC) follow the Thiele chronology used in ezekiel-004 and -012.",
+      "CLASH CHECK (grep content/old-testament/, Dec 2026): ezekiel-004 already has a Restoration entry on Lehi (1 Ne 1:4; 2 Ne 1:4; 6:8) for the city's coming destruction; this entry is the 5:6 footnote and the theme of refusal (1 Ne 1:19–20; 7:14), a different point. 2-kings-003 uses Sanhedrin 39b on Ezek 5:7 (not used here). leviticus-026 notes Ezekiel's reuse of the Lev 26 curses; here that is developed in Hermeneutics only. 2-samuel-010 and 1-chronicles-019 treat Hanun's shaving; cited here in one clause. job-011 uses the Babylonian Map of the World with Babylon at the center, so it is not used for v. 5. genesis-010 (Jubilees 8) and song-of-solomon-007 (Sanhedrin 37a) treat the navel of the earth from other sources. Vayikra Rabbah 23:5, Pesikta Rabbati 27:1, Sifra Bechukotai 6:3, Rashi on Ezekiel 5 and Jerome on Ezekiel 5 appear nowhere else."
+    ]
+  }
+}
