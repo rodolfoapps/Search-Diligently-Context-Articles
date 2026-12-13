@@ -25,23 +25,56 @@
       "text": "Ezra 4:24–5:2 says the work ceased until Darius's second year, when Haggai and Zechariah prophesied. Ezra 3:8–13 tells of the earlier foundation; Zechariah 1:1 dates Zechariah's first word two months later."
     }
   ],
-  "hermeneutics": "Darius took the throne in 522 BC after killing Gaumata, the Magian he says had seized the kingship. In his inscription on the cliff at Behistun he claims to have put back what the usurper had taken: “The temples which Gaumâta, the Magian, had destroyed, I restored,” with the pastures, herds and households, “as it was in the days of old” (King and Thompson, 1907). The new king presented himself as a restorer. In his second year Haggai tells Judah that its own temple still lies waste.\n\nThe sixth month, Elul, fell in late summer. The grain was in, and the grapes, figs and olives were ripening. By the first of Elul the year's poor yield of grain was known, and the vintage and the olive pressing were weeks away. The list of v. 11 follows the farmer's year: corn, new wine, oil.\n\nFutility curses were a standard form in the region. A 9th-century BC statue from Tell Fekheriye in Syria, inscribed in Assyrian and Aramaic, curses anyone who damages it. May he sow and not reap; may he sow a thousand measures of barley and take back a fraction; may a hundred women bake bread in an oven and not fill it. The covenant curses of Deuteronomy 28:38–40 use the same pattern: “Thou shalt carry much seed out into the field, and shalt gather but little in.” Haggai uses the form backwards. The futility has already come, and he names its cause: the neglected house.",
+  "hermeneutics": "Darius took the throne in 522 BC after killing Gaumata, the Magian he says had seized the kingship. In his inscription on the cliff at Behistun he claims to have put back what the usurper had taken: “The temples which Gaumâta, the Magian, had destroyed, I restored,” with the pastures, herds and households, “as it was in the days of old” (King and Thompson, 1907). The new king presented himself as a restorer. In his second year Haggai tells Judah that its own temple still lies waste.\n\nThe sixth month, Elul, fell in late summer. The grain was in, and the grapes, figs and olives were ripening. By the first of Elul the year's poor yield of grain was known, and the vintage and the olive pressing were weeks away. The list of v. 11 follows the farmer's year: corn, new wine, oil.\n\nFutility curses were a standard form in the region. A 9th-century BC statue from Tell Fekheriye in Syria, inscribed in Assyrian and Aramaic, curses anyone who damages it. May he sow and not reap; may he sow a thousand measures of barley and take back a fraction; may a hundred women bake bread in an oven and not fill it. The covenant curses of Deuteronomy 28:38–40 use the same pattern: much seed carried out to the field, “but little in.” Haggai uses the form backwards. The futility has already come, and he names its cause: the neglected house.",
   "breakdown": [
-    { "range": "1:1", "label": "Date and address: Zerubbabel the governor, Joshua the high priest" },
-    { "range": "1:2-4", "label": "The time is not come: ceiled houses and a waste house" },
-    { "range": "1:5-6", "label": "Consider your ways: much sown, little brought in" },
-    { "range": "1:7-8", "label": "Consider your ways: go up, bring wood, build" },
-    { "range": "1:9-11", "label": "Because of mine house: the drought called on the land" },
-    { "range": "1:12-13", "label": "The people obey: “I am with you, saith the LORD”" },
-    { "range": "1:14-15", "label": "Spirits stirred: the work begins on the twenty-fourth day" }
+    {
+      "range": "1:1",
+      "label": "Date and address: Zerubbabel the governor, Joshua the high priest"
+    },
+    {
+      "range": "1:2-4",
+      "label": "The time is not come: ceiled houses and a waste house"
+    },
+    {
+      "range": "1:5-6",
+      "label": "Consider your ways: much sown, little brought in"
+    },
+    {
+      "range": "1:7-8",
+      "label": "Consider your ways: go up, bring wood, build"
+    },
+    {
+      "range": "1:9-11",
+      "label": "Because of mine house: the drought called on the land"
+    },
+    {
+      "range": "1:12-13",
+      "label": "The people obey: “I am with you, saith the LORD”"
+    },
+    {
+      "range": "1:14-15",
+      "label": "Spirits stirred: the work begins on the twenty-fourth day"
+    }
   ],
   "structure": {
     "type": "sequence",
     "summary": "Two dates frame the chapter: the word comes on the first day of the sixth month (v. 1) and the work begins on the twenty-fourth (v. 15). Between them stand an oracle and its answer.",
     "rows": [
-      { "label": "1", "ref": "1:1", "text": "Date and address" },
-      { "label": "2", "ref": "1:2-11", "text": "The oracle: consider your ways" },
-      { "label": "3", "ref": "1:12-15", "text": "The response: obedience, assurance and work" }
+      {
+        "label": "1",
+        "ref": "1:1",
+        "text": "Date and address"
+      },
+      {
+        "label": "2",
+        "ref": "1:2-11",
+        "text": "The oracle: consider your ways"
+      },
+      {
+        "label": "3",
+        "ref": "1:12-15",
+        "text": "The response: obedience, assurance and work"
+      }
     ],
     "notes": [
       "“Consider your ways” is literally “set your heart on your ways.” It comes twice here (vv. 5, 7) and three more times in ch. 2 (2:15, 18).",
@@ -123,14 +156,14 @@
       "group": "early-christian",
       "source": "Eusebius, Proof of the Gospel",
       "date": "c. AD 314–318",
-      "text": "Eusebius uses the date of v. 1 to fix the end of Jeremiah's seventy years. Citing Zechariah 1:12, he places their completion in the second year of Darius, when Haggai and Zechariah prophesied under Zerubbabel and Joshua the high priest.",
+      "text": "Eusebius uses the date of v. 1 to fix the end of Jeremiah's seventy years. Citing Zechariah 1:12, he places their completion in the second year of Darius, when Haggai and Zechariah prophesied under Zerubbabel and Joshua the high priest. For Eusebius the prophets' dated words mark the hinge between captivity and return, so that the rebuilding begins when the seventy years run out.",
       "cite": "Demonstratio Evangelica 8.2"
     },
     {
       "group": "early-christian",
       "source": "John Calvin",
       "date": "1559",
-      "text": "Calvin reads v. 6 as God's own hand on the people's labor: whatever they gathered slipped away, like money laid up in a “perforated bag.” Their poverty was not bad luck but a sign meant to bring them back to the work they had abandoned.",
+      "text": "Calvin reads v. 6 as God's own hand on the people's labor. Their land was barren, their eating did not satisfy, and even the money they earned and laid up vanished, as if cast into a “perforated bag.” He calls this a most manifest proof of God's wrath, sent to goad a people who had despised the prophets' warnings until they would see that God was justly displeased.",
       "cite": "Calvin, Commentary on Haggai 1:6"
     }
   ],
