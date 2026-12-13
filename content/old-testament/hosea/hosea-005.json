@@ -94,7 +94,7 @@
       "group": "restoration",
       "source": "Doctrine and Covenants 101:7–8",
       "date": "revealed December 1833",
-      "text": "The footnotes on vv. 6 and 15 link Hosea's withdrawn God to a revelation given after Latter-day Saints were driven from Jackson County, Missouri. There the Lord says the Saints were slow to hearken, so he is slow to answer their prayers in the day of their trouble. “In the day of their trouble, of necessity they feel after me,” he adds, which closely matches Hosea's “in their affliction they will seek me early.”",
+      "text": "The footnotes on vv. 6 and 15 link Hosea's withdrawn God to a revelation given after Latter-day Saints were driven from Jackson County, Missouri. There the Lord says the Saints were slow to hearken to him, so he is slow to answer their prayers in the day of their trouble. In their peace they esteemed his counsel lightly, he adds, but “in the day of their trouble, of necessity they feel after me,” close to Hosea's seeking in affliction. Both passages describe a God who lets distress do what invitation could not.",
       "cite": "D&C 101:7–8; Hosea 5:6a, 15b"
     },
     {
@@ -106,10 +106,24 @@
     },
     {
       "group": "jewish",
+      "source": "Exodus Rabbah 15:23",
+      "date": "c. 10th–12th century (compiled)",
+      "text": "The midrash reads the end of v. 1, “judgment is toward you,” as “justice is yours.” God says he gave justice to Israel alone, as he gave them righteousness, mercy, the sabbatical and jubilee years and the commandments, and as he warns only Israel against idols. A verse that summons the priests to trial becomes a sign of election: the people who received the law are the people judged by it.",
+      "cite": "Exodus Rabbah 15:23"
+    },
+    {
+      "group": "jewish",
       "source": "Rashi",
       "date": "11th century",
       "text": "Rashi reads the snare and net of v. 1 as a policy of Israel's kings. Sentries posted on the hills of Mizpah and Tabor stopped Israelites from making the pilgrimage to the Temple in Jerusalem. On v. 13 he identifies Ephraim's trip to Assyria with Hoshea son of Elah, Assyria's vassal who rebelled, and the appeal to king Jareb with Ahaz's bribe to Tiglath-pileser against Rezin and Pekah (2 Kings 16:8).",
       "cite": "Rashi on Hosea 5:1, 13"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan; Rashi",
+      "date": "Aramaic, final form c. 4th–5th century AD; 11th century",
+      "text": "Verse 7's “strange children” and its puzzling “now shall a month devour them” drew both readers. The Targum says they raised children from the daughters of the nations, so God will bring nations against them month after month to plunder the fruit of their land. Rashi also takes the strange children as the fruit of intermarriage, and the devouring month as Av, the month of Israel's great disasters.",
+      "cite": "Targum Jonathan on Hosea 5:7; Rashi on Hosea 5:7"
     },
     {
       "group": "jewish",
@@ -122,7 +136,7 @@
       "group": "jewish",
       "source": "Babylonian Talmud, Sukkah 52b",
       "date": "c. AD 500 (compiled)",
-      "text": "Rav Huna sets two verses side by side. In 4:12 a spirit of whoredoms “caused them to err,” as if it came from outside; in v. 4 the spirit of whoredoms is “in the midst of them.” The Gemara's answer is that the evil inclination first leads a person astray from without and in the end lives within, so the two chapters trace one progression.",
+      "text": "Rav Huna sets two verses side by side. In 4:12 a spirit of whoredoms has caused them to err, as if it came from outside; in v. 4 the spirit of whoredoms is “in the midst of them.” The Gemara's answer is that the evil inclination first leads a person astray from without and in the end lives within, so the two chapters trace one progression from temptation to habit.",
       "cite": "b. Sukkah 52b; Hosea 4:12"
     },
     {
@@ -151,7 +165,7 @@
     "sources": [
       "KJV and Latter-day Saint scripture text (showv.py); Westminster Leningrad Codex (heb.py --book Hos)",
       "Latter-day Saint edition of the KJV, Hosea 5 heading and footnotes (churchofjesuschrist.org study API, Dec 2026)",
-      "Genesis Rabbah 80:1 (Sefaria Midrash Rabbah); Rashi on Hosea 5:1, 13 (Rosenberg); Targum Jonathan on Hosea 5:1, 13, 15 (Aramaic); Radak on Hosea 5:13; b. Sukkah 52b (William Davidson edition); y. Berakhot 4:5 (Guggenheimer), all Sefaria",
+      "Genesis Rabbah 80:1 and Exodus Rabbah 15:23 (Sefaria Midrash Rabbah); Rashi on Hosea 5:1, 13 (Rosenberg); Targum Jonathan on Hosea 5:1, 13, 15 (Aramaic); Radak on Hosea 5:13; b. Sukkah 52b (William Davidson edition); y. Berakhot 4:5 (Guggenheimer), all Sefaria",
       "Vulgate Osee 5 (newadvent.org Bible); Gregory of Nazianzus, Oration 2.57 (NPNF 2.7, newadvent.org)",
       "Alt, ‘Hosea 5,8–6,6: Ein Krieg und seine Folgen in prophetischer Beleuchtung,’ Neue kirchliche Zeitschrift 30 (1919); Wolff, Hosea (Hermeneia, 1974); Andersen and Freedman, Hosea (Anchor Bible 24, 1980)"
     ],
@@ -160,7 +174,7 @@
       "VERIFIED (WLC, heb.py --book Hos): Ephraim (669) 9x in ch. 5 (vv. 3 x2, 5, 9, 11, 12, 13 x2, 14); Judah (3063) 5x (vv. 5, 10, 12, 13, 14); biqqesh (1245) at 5:6, 15; shuv (7725) at 5:4, 15; yada (3045) at 5:3, 4, 9; 5:8 shofar (7782); 5:10 massige gevul; 5:13 and 10:6 melek yarev (3377); 5:12 ash (moth) and raqav (rottenness).",
       "VERIFIED (KJV/LDS text): Hosea 5:1–15; 1:7; 4:1, 12; 6:1–3; 7:11; 8:9; 10:6; 2 Kings 15:19–20, 29; 16:5–9; 17:3–4; 18:19; Isaiah 7:1–9; Deuteronomy 19:14; 27:17; 1 Kings 9:3; D&C 101:7–8.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘The kingdoms of Judah and Israel will both fall because of their iniquities.’ Footnotes 6a D&C 101:7 (7–8); 8a HEB shofar, or ram's horn; 10a HEB boundary marker, Deut 19:14; 13c Hosea 10:6; 15b D&C 101:8.",
-      "VERIFIED (online texts, Dec 2026): Genesis Rabbah 80:1 (Yosei of Maon; priests, Israel, house of the Nasi; twenty-four gifts; Rabbi angry; Reish Lakish placates); Rashi 5:1 (sentries on Mizpah and Tabor against pilgrimage) and 5:13 (Hoshea son of Elah; Ahaz's bribe to Tiglath-pileser); Targum 5:13 (lemalka deyetei le'itpera lehon), 5:15 (asaleq shekhinti … limdor qudshi di bishmaya); Radak 5:13 (Yarev a city in Assyria, or Assyria had two names); Vulgate 5:1 ‘laqueus facti estis speculationi’ and 5:13 ‘ad regem ultorem’; Sukkah 52b (Rav Huna, Hosea 4:12 vs 5:4); y. Berakhot 4:5 (face upward, eyes downward; Hosea 5:15 vs 1 Kings 9:3); Gregory Or. 2.57 (‘a snare to the watchtower; and as a net spread upon Tabor’).",
+      "VERIFIED (online texts, Dec 2026): Genesis Rabbah 80:1 (Yosei of Maon; priests, Israel, house of the Nasi; twenty-four gifts; Rabbi angry; Reish Lakish placates); Rashi 5:1 (sentries on Mizpah and Tabor against pilgrimage) and 5:13 (Hoshea son of Elah; Ahaz's bribe to Tiglath-pileser); Targum 5:13 (lemalka deyetei le'itpera lehon), 5:15 (asaleq shekhinti … limdor qudshi di bishmaya); Radak 5:13 (Yarev a city in Assyria, or Assyria had two names); Vulgate 5:1 ‘laqueus facti estis speculationi’ and 5:13 ‘ad regem ultorem’; Sukkah 52b (Rav Huna, Hosea 4:12 vs 5:4); y. Berakhot 4:5 (face upward, eyes downward; Hosea 5:15 vs 1 Kings 9:3); Gregory Or. 2.57 (‘a snare to the watchtower; and as a net spread upon Tabor’). Exodus Rabbah 15:23 (Hosea 5:1 ‘justice is yours’; righteousness, mercy, sabbatical and jubilee years, mitzvot given only to Israel); Targum 5:7 (benin mibnat ammaya … yerach birach) and Rashi 5:7 (intermarried; the month of Av).",
       "VERIFIED (secondary): Gibeah, Ramah and Bethel in a line north of Jerusalem at about 3, 5 and 11 miles, and the Syro-Ephraimite setting of 5:8 (ESV Reformation Study Bible note; Faithlife Study Bible note via search). Assyrian royal title šarru rabû and the malki rav redivision are standard in Hosea commentaries (Wolff; Andersen-Freedman).",
       "PENDING: Alt's 1919 essay itself was not read online; the thesis is stated as found in the commentaries.",
       "CLASH CHECK (grep content/, Dec 2026): 2-kings-015 makes the Pul = Tiglath-pileser identification and the Menahem tax arithmetic; here only Menahem's tribute is named. isaiah-007 and 2-kings-016 treat the Syro-Ephraimite war from Jerusalem; Alt's Hosea thesis appears nowhere else. deuteronomy-019 and -027 use kudurru boundary stones and Amenemope; here only the Deuteronomy laws are cited. ezekiel-010 uses Rosh Hashanah 31a's ten journeys, which includes Hosea 5:15; not used here. Genesis Rabbah 80:1, Sukkah 52b (used in jeremiah-018 and isaiah-023 for other passages on the page), y. Berakhot 4:5 and Oration 2.57 are not used elsewhere for Hosea."

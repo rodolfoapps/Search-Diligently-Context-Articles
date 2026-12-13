@@ -126,23 +126,16 @@
     },
     {
       "group": "jewish",
-      "source": "1 Maccabees",
-      "date": "c. 100 BC",
-      "text": "The dying priest Mattathias, rallying his sons against Antiochus IV, reminds them of Israel's faithful heroes. Among them, Ananias, Azarias and Misael were saved out of the flame by believing, and Daniel was delivered from the mouth of lions.",
-      "cite": "1 Maccabees 2:59–60 (KJV Apocrypha)"
-    },
-    {
-      "group": "jewish",
       "source": "Babylonian Talmud",
       "date": "c. AD 500",
-      "text": "The rabbis ask where Daniel was and give three reasons God kept him away: so that no one would say the three were saved by Daniel's merit; because Daniel, whom the king had worshipped (2:46), kept away from a fire where the law's command to burn idols (Deuteronomy 7:25) might be applied to him; and because the king did not want it said that he had burned his own god. They also ask what became of the three, and one answer is that they went up to the land of Israel, married and had children. From v. 25, where the king names the three men before the angel, the Talmud teaches that the righteous are greater than the ministering angels.",
+      "text": "The rabbis ask where Daniel was and give three reasons God kept him away: so that no one would say the three were saved by Daniel's merit; because Daniel, whom the king had worshipped (2:46), kept away from a fire where the law's command to burn idols (Deuteronomy 7:25) might be applied to him; and because the king did not want it said that he had burned his own god. They also ask what became of the three, since the book never mentions them again. One rabbi says they died of the evil eye, another that they drowned in the spittle of nations mocking Israel for its idolatry, and the Sages that they went up to the land of Israel, married and had children. From v. 25, where the king names the three men before the angel, the Talmud teaches that the righteous are greater than the ministering angels.",
       "cite": "b. Sanhedrin 93a"
     },
     {
       "group": "jewish",
       "source": "Rashi",
       "date": "11th century",
-      "text": "Rashi reads the three men's answer in v. 16 as a distinction: in taxes and tribute you are our king, but in this you are only Nebuchadnezzar. He also reports a midrash that the image would not stand until the gold taken from Jerusalem was poured out at its base, and he takes the fourth figure as the angel Nebuchadnezzar had once seen strike Sennacherib's camp.",
+      "text": "Rashi reads the three men's answer in v. 16 as a distinction: in taxes and tribute you are our king, but in this you are only Nebuchadnezzar. He also reports a midrash that the image would not stand until the gold taken from Jerusalem was poured out at its base, and he takes the fourth figure as the angel Nebuchadnezzar had once seen strike Sennacherib's camp. On v. 27 he notes that the list of officials who saw the three come out is shorter than the list at the dedication, and explains that the missing ranks were the men burned at the furnace mouth.",
       "cite": "Rashi on Daniel 3:1, 16, 25"
     },
     {
@@ -151,13 +144,6 @@
       "date": "c. AD 93",
       "text": "Josephus retells the chapter briefly, with a trumpet as the signal to bow. He supposes the fire did not touch the three as if it knew they had been thrown in for no fault, and adds that God made their bodies superior to the fire. Their rescue commended them to the king as righteous men beloved of God.",
       "cite": "Antiquities 10.10.5 (trans. Whiston)"
-    },
-    {
-      "group": "early-christian",
-      "source": "Hebrews 11:34",
-      "date": "1st century AD",
-      "text": "The roll of faith in Hebrews moves from those who stopped the mouths of lions to those who “quenched the violence of fire,” without naming them. Readers have long heard Daniel and the three in those lines.",
-      "cite": "Hebrews 11:33–34"
     },
     {
       "group": "early-christian",
@@ -178,7 +164,7 @@
     "sources": [
       "Collins, Daniel (Hermeneia, 1993); Goldingay, Daniel (WBC 30, 1989); Montgomery, Daniel (ICC, 1927)",
       "Latter-day Saint edition of the KJV, Daniel 3 heading and footnotes (churchofjesuschrist.org study API, Dec 2026)",
-      "KJV Apocrypha: The Song of the Three Holy Children; 1 Maccabees 2 (Project Gutenberg #124)",
+      "KJV Apocrypha: The Song of the Three Holy Children (Project Gutenberg #124)",
       "b. Sanhedrin 93a (William Davidson ed., Sefaria); Rashi on Daniel 3 (Judaica Press, Sefaria)",
       "Josephus, Antiquities 10.10.5 (Whiston, Project Gutenberg)",
       "Hippolytus, Scholia on Daniel (ANF 5, newadvent.org); Jerome, Preface to Daniel (NPNF² 6, ccel.org)",
@@ -187,12 +173,12 @@
     ],
     "checks": [
       "VERIFIED (WLC, heb.py --book Dan): attun (861) 10x at 3:6, 11, 15, 17, 19, 20, 21, 22, 23, 26; tselem (6755) 12x in ch. 3, eleven for the statue and 3:19 tselem anpohi; haphel of qum (6966) 9x at 3:1, 2, 3 x2, 5, 7, 12, 14, 18, with peal at 3:3 (qa’amin) and 3:24 (qam); 3:25 lebar ’elahin (1247, 426); 3:1 sixty by six cubits, biq‘at dura; 3:2 ’achashdarpenaya (324); 3:5 qatros (7030), sabbeka (5443), pesanterin (6460), sumponyah (5481). Hebrew and KJV verse numbers agree for 3:1–30; KJV 4:1–3 = Aramaic 3:31–33.",
-      "VERIFIED (KJV/LDS text, showv.py): Daniel 3:1–30; 2:46, 49; 6:22; Isaiah 43:2; Exodus 1:17; Psalms 51:17; Jeremiah 52:29; Hebrews 11:33–34; 3 Nephi 28:21–22; 4 Nephi 1:32–33; Mosiah 17:13–20.",
+      "VERIFIED (KJV/LDS text, showv.py): Daniel 3:1–30; 2:46, 49; 6:22; Isaiah 43:2; Exodus 1:17; Psalms 51:17; Jeremiah 52:29; 3 Nephi 28:21–22; 4 Nephi 1:32–33; Mosiah 17:13–20.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): footnotes 6b Mosiah 17:13 (13–20); 18a Ex. 1:17; 25a Ps. 91:6, 3 Ne. 28:21; 27a Isa. 43:2, Heb. 11:34 (32–34), 4 Ne. 1:32; 5b sackbut and 5c dulcimer explained as instruments.",
-      "VERIFIED (online texts, Dec 2026): KJV Apocrypha Song of the Three 1–22 (prayer; v. 15 no prince, prophet, leader, burnt offering; v. 16 contrite heart and humble spirit), 23–27 (rosin, pitch, tow, small wood; 49 cubits; angel; moist whistling wind), 66 (Ananias, Azarias, Misael; out of the midst of the furnace); 1 Macc 2:59–60; Sanhedrin 93a (three reasons for Daniel's absence; they went up to Israel and married; righteous greater than ministering angels, since the king saw the righteous before the angel); Rashi 3:1, 16, 25; Josephus Ant. 10.10.5; Hippolytus Scholia 3:16 (Daniel smiling), 92 and 93; Jerome, Preface to Daniel (the Jewish teacher's mockery; additions under the obelus).",
+      "VERIFIED (online texts, Dec 2026): KJV Apocrypha Song of the Three 1–22 (prayer; v. 15 no prince, prophet, leader, burnt offering; v. 16 contrite heart and humble spirit), 23–27 (rosin, pitch, tow, small wood; 49 cubits; angel; moist whistling wind), 66 (Ananias, Azarias, Misael; out of the midst of the furnace); Sanhedrin 93a (three reasons for Daniel's absence; they went up to Israel and married; righteous greater than ministering angels, since the king saw the righteous before the angel); Rashi 3:1, 16, 25; Josephus Ant. 10.10.5; Hippolytus Scholia 3:16 (Daniel smiling), 92 and 93; Jerome, Preface to Daniel (the Jewish teacher's mockery; additions under the obelus).",
       "VERIFIED (secondary): court prism contents and date; Rim-Sin letter (YOS/BIN text) on tinūru and utūnu; Akkadian utūnu as the source of Aramaic attun; Persian origin of ’achashdarpan; Greek origin of the three instrument names.",
       "REVIEWER NOTE: the Aramaic is undated; the Greek date ‘eighteenth year’ is reported from the Greek versions (Hippolytus' scholion on 3:1 confirms it). The Rim-Sin letter and court prism details rest on secondary summaries.",
-      "CLASH CHECK (grep content/, Dec 2026): psalms-148 treats the Song of the Three's creation list and its use as the Benedicite canticle; here only its setting, the prose bridge and v. 66, with a pointer to Psalm 148. psalms-117 uses Pesachim 118a–b on Hananiah, Mishael and Azariah, and exodus-008 uses Pesachim 53b on the furnace and the frogs; neither used. jeremiah-029 uses Hammurabi's laws on burning, Jeremiah 29:22 and the Ahab and Zedekiah portion of Sanhedrin 93a; here the Rim-Sin letter and other parts of 93a. ezekiel-037 uses Sanhedrin 92b on the plain of Dura; not used. jeremiah-039 uses the court prism for officials' names; here only its order of ranks and the western kings."
+      "CLASH CHECK (grep content/, Dec 2026): psalms-148 treats the Song of the Three's creation list and its use as the Benedicite canticle; here only its setting, the prose bridge and v. 66, with a pointer to Psalm 148. psalms-117 uses Pesachim 118a–b on Hananiah, Mishael and Azariah, and exodus-008 uses Pesachim 53b on the furnace and the frogs; neither used. jeremiah-029 uses Hammurabi's laws on burning, Jeremiah 29:22 and the Ahab and Zedekiah portion of Sanhedrin 93a; here the Rim-Sin letter and other parts of 93a. ezekiel-037 uses Sanhedrin 92b on the plain of Dura; not used. jeremiah-039 uses the court prism for officials' names; here only its order of ranks and the western kings. daniel-006 (Hebrews 11:33–34; 1 Maccabees 2:51–60) and daniel-011 (1 Macc 2:59–60) treat those texts, so they are not repeated here; Hebrews 11:34 appears only in the unit note."
     ]
   }
 }
