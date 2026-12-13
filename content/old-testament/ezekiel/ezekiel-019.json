@@ -1,0 +1,184 @@
+{
+  "book": "Ezekiel",
+  "chapter": 19,
+  "status": "draft",
+  "overview": "Ezekiel is told to raise a lament for “the princes of Israel.” Their mother was a lioness who raised her cubs among lions. One cub learned to hunt and devour men until the nations caught him in a pit and led him with hooks to Egypt. She raised another, who ravaged cities until he too was netted, caged and brought to the king of Babylon. Then the picture changes. The mother was a vine by many waters, with strong branches fit for scepters, until she was torn up, dried by the east wind and replanted in a dry wilderness, where fire from one of her own branches burned her fruit.\n\nNotice the last line: “This is a lamentation, and shall be for a lamentation” (v. 14). A dirge is sung over the dead, yet Zedekiah still reigned in Jerusalem when Ezekiel spoke. The prophet mourns the royal house before its end.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Ezekiel son of Buzi, a priest among the exiles “by the river of Chebar” (1:1–3). The book speaks in his own first-person voice; scholars debate how much was arranged by later editors."
+    },
+    {
+      "label": "Date written",
+      "text": "Ezekiel's ministry, 593–571 BC (1:2; 29:17), dated by the years of King Jehoiachin's exile. The lament itself is undated; it stands between the dates of 8:1 (592 BC) and 20:1 (591 BC)."
+    },
+    {
+      "label": "Date of events",
+      "text": "Jehoahaz was taken to Egypt in 609 BC (2 Kings 23:31–34). Jewish tradition makes the second cub Jehoiakim; most modern scholars prefer Jehoiachin, exiled in 597 BC. The burned vine looks ahead to 586 BC."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew poetry in the rhythm of the funeral lament (*qinah*), a longer half-line answered by a shorter one."
+    },
+    {
+      "label": "First audience",
+      "text": "Exiles of Jehoiachin's deportation, who counted their years by his captivity (1:2) while his uncle Zedekiah ruled in Jerusalem."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "2 Kings 23:31–24:17 and 2 Chronicles 36:1–10 tell of the kings; Jeremiah 22:10–30 mourns Shallum, Jehoiakim and Coniah. Genesis 49:9 calls Judah a lion's whelp; Ezekiel 17 has the vine and the eagles."
+    }
+  ],
+  "hermeneutics": "Judah's court gave the king's mother a title and a public place. The books of Kings name the mother of nearly every king of Judah as he takes the throne, Jeremiah addresses “the king and … the queen” together (Jeremiah 13:18), and when Jehoiachin surrendered in 597 BC he went out to Nebuchadnezzar “he, and his mother” (2 Kings 24:12, 15). Exiles who had walked out of Jerusalem with that queen mother would hear “thy mother” as a royal office. One woman fits the poem closely. Hamutal of Libnah bore both Jehoahaz, the cub led to Egypt, and Zedekiah, the king then on the throne (2 Kings 23:31; 24:18). Whether the mother is Hamutal, the royal house or Judah itself, the lament is aimed at the son still reigning.\n\nAssyrian kings made a show of captured rulers. Esarhaddon (681–669 BC) records that he took Asuhili, king of Arzâ near the Brook of Egypt, in fetters to Assyria and seated him, bound, beside the citadel gate of Nineveh with bears, dogs and pigs. Ezekiel's second cub ends the same way: led with hooks, put in a cage (*sugar*, a word found only here in the Hebrew Bible) and brought to the king of Babylon “that his voice should no more be heard” (v. 9). In the palace art of Assyria the king hunted and killed lions to show his power. Here the lions of Judah are the trophies, put on display in the hunter's city.",
+  "breakdown": [
+    {
+      "range": "19:1",
+      "label": "Call to raise a lament for Israel's princes"
+    },
+    {
+      "range": "19:2-4",
+      "label": "The lioness and her first cub: caught and led to Egypt"
+    },
+    {
+      "range": "19:5-7",
+      "label": "A second cub: he ravages palaces and cities"
+    },
+    {
+      "range": "19:8-9",
+      "label": "Netted and caged: brought to the king of Babylon"
+    },
+    {
+      "range": "19:10-11",
+      "label": "The mother as a vine: strong rods for scepters"
+    },
+    {
+      "range": "19:12-14",
+      "label": "Uprooted and burned: no scepter left; the lament closes"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: “lamentation” opens and closes the poem around two matched lion panels and a vine in two halves.",
+    "frame": {
+      "open": {
+        "ref": "19:1",
+        "text": "Take up a lamentation for the princes of Israel"
+      },
+      "close": {
+        "ref": "19:14",
+        "text": "This is a lamentation, and shall be for a lamentation"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "19:2-4",
+        "text": "First cub: grows, hunts, caught in a pit, taken to Egypt"
+      },
+      {
+        "label": "A′",
+        "ref": "19:5-9",
+        "text": "Second cub: grows, hunts, caught in a pit, taken to Babylon"
+      },
+      {
+        "label": "B",
+        "ref": "19:10-11",
+        "text": "The vine flourishing by many waters"
+      },
+      {
+        "label": "B′",
+        "ref": "19:12-14",
+        "text": "The vine uprooted, dried, burned, replanted in the desert"
+      }
+    ],
+    "notes": [
+      "**Lamentation:** *qinah* comes three times (vv. 1, 14 twice). The whole poem keeps the dirge form and tells as past a downfall that was still partly ahead.",
+      "**Matched cubs:** each cub “learned to catch the prey” and “devoured men” (vv. 3, 6), and each is “taken in their pit” (vv. 4, 8) and led away with hooks (vv. 4, 9). The repeated lines make two reigns one story.",
+      "**Rod and scepter:** *matteh*, “rod,” comes four times (vv. 11, 12, 14 twice). The strong rods fit for scepters are broken, and the fire that ends the vine comes “out of a rod of her branches” (v. 14): the ruin starts inside the royal line."
+    ]
+  },
+  "unit": {
+    "current": "parables",
+    "notes": [
+      "Chapters 15–19 gather figures for Judah and its kings: the useless vine (ch. 15), the foundling bride (ch. 16) and the eagles and cedar (ch. 17), with ch. 18's teaching on personal responsibility between them. This lament closes the section; ch. 20 opens with a new date and elders who come to inquire.",
+      "**Looking back:** Jacob calls Judah “a lion's whelp” and promises that the scepter will not depart from him (Genesis 49:9–10). Here the lions are caught and the vine has “no strong rod to be a sceptre” (v. 14). **Looking forward:** the scepter returns in 21:27, “until he come whose right it is.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition heading and footnotes",
+      "date": "current edition",
+      "text": "The chapter heading reads the poem as a lament for the nation, taken captive by other nations and left like a vine “planted in dry and thirsty ground.” A note at v. 2 explains that the mother is Judah, the tribe from which the royal house came, and asks readers to recall Jacob's blessing of Judah (Genesis 49:8–12). The footnotes then name the cubs from the historical books: Jehoahaz for the first (2 Kings 23:33; 2 Chronicles 36:4), and for the second Jehoiakim, whom Nebuchadnezzar bound in fetters to carry to Babylon (Jeremiah 22:13; 2 Chronicles 36:6). Readers of the Latter-day Saint edition thus meet the reading Rashi and Calvin give below.",
+      "cite": "Ezekiel 19 heading; footnotes 2a, 3a, 4a–b, 6a, 9a"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes to vv. 8–14",
+      "date": "current edition",
+      "text": "At the net spread over the second cub (v. 8), a footnote points to Lamentations 4:20, where the LORD's anointed is “taken in their pits,” the same trap used of a later king. The vine replanted in the wilderness (v. 13) is tied to Jehoiachin's deportation with the queen mother and the court (2 Kings 24:15). The fire that goes out of the vine's own rod (v. 14) is linked to Jotham's fable, where fire comes out of the bramble king to devour the cedars (Judges 9:15), and to Zedekiah's broken oath to Babylon (Ezekiel 17:13).",
+      "cite": "Ezekiel 19 footnotes 8c, 13a, 14a–b"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan",
+      "date": "Aramaic; final form c. 4th–5th century AD",
+      "text": "The Aramaic translation turns the beasts into people: the mother is the Congregation of Israel, the lions are kings, and each cub “became a king.” The vine is Israel “when performing the Torah,” a condition the Hebrew does not state. Its uprooting becomes the exile of the house of the Shekhinah, and the east wind a king strong as the east wind. The last line names the speaker: the prophet said that this prophecy is a lament and will remain one.",
+      "cite": "Targum Jonathan on Ezekiel 19:2–14"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi hears the opening question addressed to Zedekiah: how great was your mother, that she was compared to a lioness. The cubs are Josiah's sons, Jehoahaz first and then Jehoiakim, and the lions she lay among are Judah's princes. The east wind is Nebuchadnezzar, its withered fruit the sons of Zedekiah he slaughtered, and the fire from the vine's own rod the sins of its kings and princes. He explains the pit as a hunter's trap covered with straw and the hooks as an iron ring through the nose.",
+      "cite": "Rashi on Ezekiel 19:2–14"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah 19:6",
+      "date": "c. 5th century AD",
+      "text": "The midrash tells how Jehoiakim was handed down from Jerusalem's wall to Nebuchadnezzar and finds the scene in v. 9. Rabbi Eliezer reads “with hooks” (*bachachim*) as though it were “alive” (*bachayim*), while Rabbi Shimon takes “that his voice should no more be heard” to mean he was handed over dead. Rabbi Yehoshua ben Levi joins them: he went down alive and died in their hands. The same passage reads v. 7, where the Hebrew for “desolate palaces” can mean “widows,” as Jehoiakim killing husbands and seizing their wives and wealth.",
+      "cite": "Leviticus Rabbah 19:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Leviticus Rabbah 22:6",
+      "date": "c. 5th century AD",
+      "text": "Rabbi Yohanan teaches that whoever robs a neighbor of even a perutah, the smallest coin, is counted as having taken his life. One of his proofs is v. 3: the young lion “learned to catch the prey; it devoured men.” Rashi reads the verse the same way, as the king robbing Israel, and adds from the figure that a beast which has once tasted human flesh never stops.",
+      "cite": "Leviticus Rabbah 22:6; Rashi on Ezekiel 19:3"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sotah 11b",
+      "date": "c. AD 500",
+      "text": "Explaining why the Hebrew women of Exodus 1:19 needed no midwives, the rabbis compare Israel to the animals of the field. Several tribes already have animal names in the blessings of Jacob and Moses: Judah the lion, Dan the serpent, Naphtali the hind, Benjamin the wolf. For the tribes without one, they cite v. 2, “thy mother … a lioness,” as covering the whole people. Exodus Rabbah gives the same argument, so a dirge for kings becomes a description of Israel's mothers.",
+      "cite": "b. Sotah 11b; Exodus Rabbah 1:16"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Lectures on Ezekiel",
+      "date": "1563–64",
+      "text": "Calvin takes the mother to be the whole nation and notes that the lion, praised in Jacob's blessing of Judah, here stands for cruelty. Her lying down among lions means Judah had mixed itself with the corruption of the nations it was chosen to stand apart from. With Rashi he names the cubs Jehoahaz and Jehoiakim. He also sets this dirge, given by God, against the people's own complaints, which bewailed their misery but never asked why it had come.",
+      "cite": "Calvin, Commentary on Ezekiel, vol. 2, Lectures 58–59 (on 19:1–5)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Greenberg, Ezekiel 1–20 (Anchor Bible 22, 1983); Block, The Book of Ezekiel 1–24 (NICOT, 1997)",
+      "Latter-day Saint edition of the KJV, Ezekiel 19 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Esarhaddon 1 (Nineveh A), RINAP 4, iii 39–42 (oracc.museum.upenn.edu/rinap/rinap4/Q003230)",
+      "Targum Jonathan on Ezekiel 19 (Sefaria Community Translation); Rashi on Ezekiel 19 (Judaica Press); Leviticus Rabbah 19:6, 22:6 and Exodus Rabbah 1:16 (Sefaria Midrash Rabbah, 2022); b. Sotah 11b (William Davidson ed.), all via sefaria.org",
+      "Calvin, Commentaries on the Book of the Prophet Ezekiel, vol. 2, trans. Thomas Myers (1850; ccel.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text, showv.py): Ezekiel 19:1–14; 1:1–3; 8:1; 17:13; 20:1; 29:17; 21:27; Genesis 49:8–10; 2 Kings 23:31–34; 24:6–18; 2 Chronicles 36:1–12; Jeremiah 13:18; 22:13; Lamentations 4:20; Judges 9:15; Exodus 1:19.",
+      "VERIFIED (WLC, heb.py --book Ezek): KJV and Hebrew verse numbers agree in ch. 19. qinah (7015) 3 times (19:1, 14 twice); matteh (4294) 4 times (vv. 11, 12, 14 twice); chachim (2397) in vv. 4 and 9; sugar (5474) only at 19:9 in the whole Hebrew Bible (looped heb.py count over every book); almenotav (490, ‘widows’) in v. 7; ‘learned to catch the prey … devoured men’ in vv. 3 and 6; ‘taken in their pit’ (7845, 8610) in vv. 4 and 8.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Ezekiel laments for Israel because she has been taken captive by other nations and has become like a vine planted in dry and thirsty ground.’ Footnotes 1a Jer 7:29; 2a ‘Reference is to Judah, of which the royal house came. (Recall Gen. 49:8–12.)’; 3a 2 Chr 36:1; 4a 2 Kgs 23:33; 4b 2 Chr 36:4; 6a Jer 22:13; 8a 2 Kgs 24:2; 8b Hel 4:26; 8c Lam 4:20; 9a 2 Chr 36:6; 9b HEB strongholds; 10a TG Vineyard of the Lord; 10b HEB in thy likeness; 12a 2 Chr 36:20; 12b Ezek 17:10; 13a 2 Kgs 24:15; 14a Judg 9:15; 14b Ezek 17:13. No JST change.",
+      "VERIFIED (RINAP 4 Esarhaddon 1 iii 39–42, via ORACC): Arzâ ‘in the district of the Brook of Egypt’; Asuhili thrown into fetters, brought to Assyria; ‘seated him … bound, near the citadel gate of Nineveh along with bear(s), dog(s), and pig(s).’",
+      "VERIFIED (online texts, Dec 2026): Targum 19:2–14 (Congregation of Israel; ‘became a king’; ‘when performing the Torah’; house of the Shechinah exiled; ‘The navi said: A lamentation is this prophecy’); Rashi 19 (addressed to Zedekiah; Jehoahaz, Jehoiakim; princes of Judah; pit covered with straw; iron ring through the nose; east wind = Nebuchadnezzar, slaughtered Zedekiah's sons; fire = iniquity of kings and princes; devoured men = robbed Israel; beast that tasted human flesh); Lev. Rabbah 19:6 (R. Eliezer bachachim/bachayim; R. Shimon dead; R. Yehoshua b. Levi both; v. 7 ‘ravished its widows’, biraniyot); Lev. Rabbah 22:6 (R. Yohanan, perutah, Ezek 19:3 among proofs); b. Sotah 11b and Exod. Rabbah 1:16 (animal comparisons, Ezek 19:2 for the rest); Calvin vol. 2 (nation as lioness; lion here = cruelty vs Gen 49:9; mixed with the Gentiles; Jehoahaz; Lecture 59 second lion = Jehoiakim; God-given lament vs people's blind complaints).",
+      "REVIEWER NOTE: the identity of the second cub is disputed (Jehoiakim: Rashi, Calvin, the Latter-day Saint footnotes; Jehoiachin or Zedekiah: many modern commentators, e.g. Greenberg, Block); Historical Context gives both. Hamutal as the ‘mother’ is a common modern suggestion, stated as one option. The qinah rhythm is the standard description of the poem's meter, not a count I ran. Calvin is grouped early-christian with the house convention for later Christian commentators (cf. jeremiah-034).",
+      "CLASH CHECK (grep content/old-testament, Dec 2026): psalms-035 uses Ezek 19:8 for pit-and-net hunting; here the pit appears only as Rashi's reading and a structure repetition, and Hermeneutics uses the queen mother and Esarhaddon's display of Asuhili (used nowhere else). genesis-049 and psalms-010 use Ashurbanipal's lion hunts; mentioned here only in passing, not as a parallel. jeremiah-013 uses the Assyrian queen mother Naqia; not used. 1-chronicles-003 uses a different part of Leviticus Rabbah 19:6 (Jeconiah's repentance); the bachachim/bachayim debate and v. 7 reading are new. exodus-001 uses a different passage of Sotah 11b (midwives as Jochebed and Miriam). jeremiah-022 uses Josephus 10.5.2 on Jehoahaz; not repeated."
+    ]
+  }
+}

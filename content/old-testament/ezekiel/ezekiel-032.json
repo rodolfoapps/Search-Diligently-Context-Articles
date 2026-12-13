@@ -1,0 +1,192 @@
+{
+  "book": "Ezekiel",
+  "chapter": 32,
+  "status": "draft",
+  "overview": "Two dated oracles close Ezekiel's words against Egypt. The first is a lament for Pharaoh, who took himself for a young lion of the nations but is a monster thrashing in the rivers. God will haul him out in his net, throw him on the open field for the birds and beasts, darken sun, moon and stars over him, and bring the sword of the king of Babylon on Egypt. The second sends Egypt down to the pit, where the fallen nations already lie in their graves: Asshur, Elam, Meshech and Tubal, Edom, the princes of the north and the Sidonians, all uncircumcised and slain by the sword.\n\nWatch the dead. Each nation is introduced with “There is” and described the same way, and Pharaoh, arriving last, is “comforted” to find himself in such company (v. 31). The great powers of the earth end as a row of graves.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Ezekiel son of Buzi, a priest among the exiles “by the river of Chebar” (1:1–3). The book speaks in his own first-person voice; scholars debate how much was arranged by later editors."
+    },
+    {
+      "label": "Date written",
+      "text": "Ezekiel's ministry, 593–571 BC (1:2; 29:17). Verse 1 is dated to the twelfth year, twelfth month, first day, about March 585 BC, after news of Jerusalem's fall had come (33:21). Verse 17 names no month; the Septuagint has the first."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew. Verses 2–16 are a funeral lament (*qinah*), named at both ends (vv. 2, 16); vv. 17–32 are a dirge for Egypt's descent."
+    },
+    {
+      "label": "First audience",
+      "text": "Judean exiles in Babylonia, who had looked to Egypt to save Jerusalem and had just heard that the city was taken."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Pharaoh as a river monster caught with hooks: Ezekiel 29:3–5. The descent to the pit: Ezekiel 26:19–21; 31:15–18; Isaiah 14:9–20. Babylon against Egypt: Jeremiah 46:13–26."
+    }
+  ],
+  "hermeneutics": "Egyptian kings were pictured as lions. The sphinx, a lion's body with the king's head, was a royal image, and New Kingdom art often shows the king as a sphinx trampling foreign enemies. Verse 2 grants Pharaoh the title he claimed, “a young lion of the nations,” and then takes it back: he is a creature of the water, churning the Nile's channels and fouling them with his feet. Egyptian tomb paintings show nobles hunting in the marshes, netting fish and fowl and harpooning the hippopotamus. Here God is the hunter, the net is his (v. 3), and the catch is the king.\n\nEgyptian royal religion promised the dead king a place among the stars. The Pyramid Texts, carved inside royal tombs from about 2400 BC, address him as a star rising in the sky; one spell calls him “this great star, the companion of Orion” (Utterance 466). Ezekiel reverses that hope. When Pharaoh is put out like a lamp, God covers the heavens, darkens the stars and hides the sun and moon (vv. 7–8), and the king goes down instead of up, to “the nether parts of the earth” (v. 18).\n\nEgyptians practiced circumcision. Jeremiah lists Egypt with Judah, Edom, Ammon and Moab as nations that circumcise (Jeremiah 9:25–26), and Herodotus reports the custom in Egypt (2.104). To lay Pharaoh “in the midst of the uncircumcised” (vv. 28, 32) was to bury him among foreigners Egypt despised and among the dishonored dead who fell by the sword.",
+  "breakdown": [
+    {
+      "range": "32:1-2",
+      "label": "Dated lament: a lion, or a monster in the seas"
+    },
+    {
+      "range": "32:3-6",
+      "label": "Caught in God's net, cast on the field"
+    },
+    {
+      "range": "32:7-10",
+      "label": "Sun, moon and stars darkened; kings tremble"
+    },
+    {
+      "range": "32:11-16",
+      "label": "Babylon's sword; Egypt's rivers run like oil"
+    },
+    {
+      "range": "32:17-21",
+      "label": "Second oracle: go down, lie with the uncircumcised"
+    },
+    {
+      "range": "32:22-23",
+      "label": "Asshur and her graves in the sides of the pit"
+    },
+    {
+      "range": "32:24-25",
+      "label": "Elam and her multitude bear their shame"
+    },
+    {
+      "range": "32:26-28",
+      "label": "Meshech and Tubal, apart from the fallen mighty"
+    },
+    {
+      "range": "32:29-30",
+      "label": "Edom, the princes of the north, the Sidonians"
+    },
+    {
+      "range": "32:31-32",
+      "label": "Pharaoh sees them and is comforted"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Two oracles in sequence: a lament framed by the word “lamentation” (vv. 2, 16), then a roll call of the dead built on refrains.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "32:1-16",
+        "text": "Lament: the monster caught and the heavens darkened"
+      },
+      {
+        "label": "2",
+        "ref": "32:17-21",
+        "text": "Egypt sent down to the pit"
+      },
+      {
+        "label": "3",
+        "ref": "32:22-30",
+        "text": "“There is…”: six nations in their graves"
+      },
+      {
+        "label": "4",
+        "ref": "32:31-32",
+        "text": "Pharaoh joins them"
+      }
+    ],
+    "notes": [
+      "**Refrains of the dead:** “uncircumcised” (*‘arelim*) comes ten times in vv. 19–32, and “slain” (*chalal*) fourteen times in vv. 20–32. “Terror” (*chittit*) appears seven times, usually as the terror these nations once caused “in the land of the living.”",
+      "**Roll call:** “There” (*sham*) opens five entries: Asshur (v. 22), Elam (v. 24), Meshech and Tubal (v. 26), Edom (v. 29), the princes of the north (v. 30).",
+      "**Multitude:** Pharaoh's “multitude” (*hamon*) is named ten times, and the chapter ends on it: “even Pharaoh and all his multitude” (v. 32)."
+    ]
+  },
+  "unit": {
+    "current": "egypt",
+    "notes": [
+      "The chapter holds the last two of the seven Egypt oracles (29:1–32:32) and closes the whole section against the nations that began in 25:1. Its catalogue of the dead gathers names from earlier oracles: Edom (25:12–14), the Sidonians (28:20–23) and Pharaoh's multitude (31:18). Ch. 33 turns back to Israel and records the news of Jerusalem's fall.",
+      "**Looking back:** the descent to “the pit” was first pronounced on Tyre (26:20) and on the cedar of ch. 31 (31:14–18); Isaiah 14:9–11 has the dead kings rise to greet the king of Babylon."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes; Joseph Smith—Matthew",
+      "date": "current edition; revision of Matthew 24, 1831",
+      "text": "The footnotes on v. 7 link the darkened heavens to Isaiah 13:10, Joel 2:10 and Matthew 24:29, and the stars to Joseph Smith—Matthew 1:33. That verse, from Joseph Smith's revision of Jesus' sermon on the Mount of Olives, keeps the sign: the sun darkened, the moon without light and the stars falling. The footnotes thus tie Egypt's funeral sky to the signs Jesus gave of his coming.",
+      "cite": "Ezekiel 32:7b–c footnotes; Joseph Smith—Matthew 1:33"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes; D&C 138",
+      "date": "current edition; vision of 1918",
+      "text": "The footnote on “the nether parts of the earth” (v. 18) points to the Topical Guide entry Spirits in Prison, and “hell” in v. 21 to Hell. Latter-day Saints read the biblical world of the dead as a spirit world where the dead await resurrection, with the “spirits in prison” of 1 Peter 3:19. Joseph F. Smith's vision of that world, now D&C 138, describes the place of the ungodly and unrepentant as one where “darkness reigned.”",
+      "cite": "Ezekiel 32:18a, 21a footnotes; 1 Peter 3:19; D&C 138:20–22"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek translators read v. 27 with different vowels and one letter changed, so the Hebrew mighty ones fallen “of the uncircumcised” become “the giants that fell of old.” That rendering links the warriors buried with their swords to the giants and the mighty men of old in Genesis 6:4. The Greek also dates the first oracle to the tenth month and the second to the first month (vv. 1, 17), where the Hebrew has the twelfth month and no month.",
+      "cite": "Ezekiel 32:1, 17, 27 LXX (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan",
+      "date": "Aramaic; final form c. 4th–5th century AD",
+      "text": "The Targum makes the river monster of v. 2 a king at war, rushing out with his armies and terrifying the nations with his allies. Where the Hebrew sends Egypt to lie with “the uncircumcised,” the Targum says “the wicked” (vv. 19, 21), a moral category in place of a ritual one. Rashi likewise reads v. 2 as a fish who should have stayed in his rivers but compared himself to a lion and went out to hunt on dry land.",
+      "cite": "Targum Jonathan on Ezekiel 32:2, 19, 21; Rashi on Ezekiel 32:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Midrash Tanhuma",
+      "date": "c. 5th–9th century AD",
+      "text": "Explaining the value of circumcision, the midrash says God promised Abraham that no circumcised man would go down to Gehenna. It then quotes vv. 18–30 as Ezekiel's own sight of the uncircumcised going down, nation by nation, to the pit. The chapter's repeated word “uncircumcised” becomes a teaching about the world to come.",
+      "cite": "Midrash Tanhuma, Lech Lecha 20"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat 149b",
+      "date": "c. AD 500 (compiled)",
+      "text": "In Rav's account of Nebuchadnezzar's arrival among the dead, the kings already there tremble, wondering whether he has come to rule over them or to be weak like them (Isaiah 14:10). A heavenly voice answers with the taunt of v. 19, “go down, and be thou laid with the uncircumcised,” and the Talmud concludes that Nebuchadnezzar has no higher standing in Gehenna than anyone else. Ezekiel's word to Pharaoh is put in God's mouth for the king who destroyed Jerusalem.",
+      "cite": "b. Shabbat 149b"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Avodah Zarah 10b",
+      "date": "c. AD 500 (compiled)",
+      "text": "In one of the stories of Rabbi Judah the Prince and the Roman Antoninus, the emperor asks whether he has any share in the world to come, since v. 29 places Edom, which the rabbis identified with Rome, among the dead with “her kings, and all her princes.” Rabbi answers from the wording: it says “her kings,” not all her kings. Some of Edom's rulers, Antoninus among them, would be spared, and the rabbis read a single word of Ezekiel's roll call as room for a righteous gentile ruler.",
+      "cite": "b. Avodah Zarah 10b"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi; Babylonian Talmud, Taanit 30b",
+      "date": "11th century; c. AD 500",
+      "text": "Rashi explains the swords laid under the warriors' heads (v. 27) as a sign that the sword had not overcome them; they died a natural death, so their sins were not atoned by being slain and stayed “upon their bones.” The Talmud uses the same half verse against anyone who eats meat or drinks wine at the last meal before the Ninth of Av, the fast for the temple's destruction.",
+      "cite": "Rashi on Ezekiel 32:27; b. Taanit 30b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Matthew and Revelation",
+      "date": "1st century AD",
+      "text": "The New Testament takes up the darkened sky of vv. 7–8, which Ezekiel shares with Isaiah 13:10 and Joel 2:10. Jesus says that after the tribulation the sun will be darkened, the moon will not give her light and the stars will fall. At the sixth seal John sees the sun turn black as sackcloth and the stars fall like unripe figs, a funeral sky for the whole world instead of for Egypt. Early Christian readers therefore heard the prophets' oracles against single nations as previews of a final judgment of all nations.",
+      "cite": "Matthew 24:29; Revelation 6:12–13"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Latter-day Saint edition of the KJV, Ezekiel 32 heading and footnotes (churchofjesuschrist.org study API, Dec 2026)",
+      "Pyramid Texts, Utterance 466 §882 (R. O. Faulkner, The Ancient Egyptian Pyramid Texts, 1969)",
+      "Herodotus, Histories 2.104; Jeremiah 9:25–26",
+      "Septuagint: Brenton (1844), ebible.org eng-Brenton EZK 32",
+      "Targum Jonathan on Ezekiel 32 (Sefaria Community Translation); Rashi on Ezekiel 32 (Judaica Press); Midrash Tanhuma, Lech Lecha 20 (Berman); b. Shabbat 149b, b. Avodah Zarah 10b, b. Taanit 30b (William Davidson edition), all via Sefaria",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Ezek): KJV and Hebrew verse numbers agree (32 verses). ‘arel (6189) 10x: vv. 19, 21, 24, 25, 26, 27, 28, 29, 30, 32; chalal (2491) 14x in vv. 20–32; chittit (2851) 7x: vv. 23, 24, 25, 26, 27, 30, 32; ‘erets chayyim with chay (2416) in vv. 23, 24, 25, 26, 27, 32; sham (8033) 5x: vv. 22, 24, 26, 29, 30; hamon (1995) 10x: vv. 12 twice, 16, 18, 20, 24, 25, 26, 31, 32; qinah (7015) vv. 2, 16; bor (953) 6x in vv. 18–30; v. 27 reads gibborim nophelim me‘arelim.",
+      "VERIFIED (KJV/LDS text, showv.py): Ezekiel 32:1–32; 29:3–5; 26:19–21; 25:12–14; 28:20–23; 31:14–18; 33:21; Isaiah 13:10; 14:9–20; Joel 2:10; Jeremiah 9:25–26; 46:13–26; Genesis 6:4; Matthew 24:29; Revelation 6:12–13; 1 Peter 3:19; Joseph Smith—Matthew 1:33; D&C 138:20–22.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Ezekiel laments for the fearful fall of Pharaoh and of Egypt.’ Footnotes 2a Isa 19:1, Ezek 31:2; 2b HEB monster; 7a HEB extinguish thee; 7b Isa 13:10, Joel 2:10, Matt 24:29; 7c JS—M 1:33; 9a JS—M 1:8; 18a TG Spirits in Prison; 21a TG Hell; 24a Jer 49:34; 27a Isa 14:18. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX 32:1 (tenth month), 32:17 (first month), 32:27 (‘giants that fell of old’); Targum 32:2 (dragon; armies), 32:19, 21 (‘the wicked’); Rashi 32:2 (should have stayed in rivers like a fish; compared himself to a lion), 32:27 (swords under heads = sword did not prevail; natural death; iniquity not expiated); Tanhuma Lech Lecha 20 (no circumcised man descends to Gehenna; quotes Ezek 32:18–30); Shabbat 149b (Rav; dead tremble; heavenly voice quotes Ezek 32:19 for Nebuchadnezzar); Avodah Zarah 10b (Antoninus; ‘her kings’, not all her kings); Taanit 30b (baraita: meat or wine before Ninth of Av, Ezek 32:27). Pyramid Texts Utterance 466 §882 ‘great star, the companion of Orion’ (Faulkner's wording).",
+      "REVIEWER NOTE: 32:1 ≈ 3 March 585 BC is the standard conversion (twelfth year counted from 597 BC). The sphinx-trampling motif and marsh-hunting tomb scenes are stated as general features of Egyptian art without naming a single object. The LXX's ‘of old’ in v. 27 implies me‘olam for me‘arelim; the ‘one letter changed’ is the usual explanation (Zimmerli, Block), stated here as the translators' reading. The D&C 138 entry is a Latter-day Saint reading linked through the Topical Guide, not a citation of Ezekiel by D&C 138.",
+      "CLASH CHECK (grep content/old-testament, Dec 2026): isaiah-014 uses Shabbat 149b for Isa 14:7 and the pun of 14:10; here only the heavenly voice quoting Ezek 32:19 is used, a different statement in the same passage. genesis-017 and deuteronomy-010 use Herodotus 2.104 and the Ankhmahor relief for circumcision in general; here Herodotus is one supporting clause for the insult of v. 32, and Ankhmahor is not used. job-009 uses Enuma Elish IV's net; not used for v. 3. isaiah-014's Gilgamesh underworld and Athtar are not used. Pyramid Texts, Tanhuma Lech Lecha 20, Avodah Zarah 10b's Antoninus passage and Taanit 30b on Ezek 32:27 appear in no other file. jeremiah-043's year-37 tablet (BM 33041) is not used."
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "book": "Ezekiel",
+  "chapter": 31,
+  "status": "draft",
+  "overview": "While Jerusalem is under siege, Ezekiel is sent to ask Pharaoh a question: whom are you like in your greatness? The answer is a parable. The Assyrian was a cedar in Lebanon, fed by the deep, so tall and fair that every tree in the garden of God envied it. Birds nested in its boughs and great nations lived in its shade. Because its heart was lifted up, God handed it to “the mighty one of the heathen,” who cut it down and left its branches on the mountains. When it went down to the grave the deep mourned, and the trees already below were comforted.\n\nThe last line turns the parable on its listener: “This is Pharaoh and all his multitude” (v. 18). The tree is a power that had fallen within living memory, and Egypt is told to see its own end in it. The question of v. 2 returns in v. 18 and now has its answer.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Ezekiel son of Buzi, a priest among the exiles “by the river of Chebar” (1:1–3). The book speaks in his own first-person voice; scholars debate how much was arranged by later editors."
+    },
+    {
+      "label": "Date written",
+      "text": "Ezekiel's ministry, 593–571 BC (1:2; 29:17), dated by the years of King Jehoiachin's exile. This oracle is dated to the eleventh year, third month, first day (v. 1), about June 587 BC, a year before Jerusalem fell."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew: a poem on the tree (vv. 2–9), then prose judgment (vv. 10–18). The Septuagint makes the tree a cypress and the garden of God a “paradise.”"
+    },
+    {
+      "label": "First audience",
+      "text": "Judean exiles in Babylonia, though the words are addressed to Pharaoh, likely Hophra (Jeremiah 44:30), whose army had briefly drawn the Babylonians away from Jerusalem (Jeremiah 37:5–7)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Other great-tree figures: Ezekiel 17:22–24 and Nebuchadnezzar's dream in Daniel 4:10–17. A tyrant's descent to the dead: Isaiah 14:8–20. Oracles on Egypt: Isaiah 19; Jeremiah 46."
+    }
+  ],
+  "hermeneutics": "Ezekiel's example was recent history. Nineveh fell to the Babylonians and Medes in 612 BC, and the last Assyrian king, Ashur-uballit II, held out at Harran. The Babylonian chronicle for 609 BC records him crossing back over the Euphrates with a large Egyptian army and failing to retake the city; after that Assyria disappears from the record (2 Kings 23 explains Josiah's death by this march). Egypt had sent troops north to hold the tree up and watched it fall. When Ezekiel asks Pharaoh “whom art thou like?” (v. 2), he points him to the ally Egypt could not save.\n\nBabylon had its own great tree that joined the levels of the world. In the Poem of Erra and Ishum, Marduk speaks of the *mēsu* tree, the wood from which the images of the gods were made, whose roots reached down through the waters to the underworld and whose crown rose to the heaven of the sky god Anu. Ezekiel's cedar has the same reach. The deep raises it up and its rivers water every tree of the field (v. 4), the Greek translators set its top among the clouds, and when it falls it goes down to the pit (vv. 14–17). A hearer in Babylon would know the picture of a tree that held the world together. Ezekiel shows it cut down, its boughs on the ground, and the nations that sheltered in its shade walking away (v. 12).",
+  "breakdown": [
+    {
+      "range": "31:1-2",
+      "label": "Dated word to Pharaoh: whom are you like?"
+    },
+    {
+      "range": "31:3-9",
+      "label": "The Assyrian as a cedar, envied by Eden's trees"
+    },
+    {
+      "range": "31:10-14",
+      "label": "Pride punished: the tree cut down and abandoned"
+    },
+    {
+      "range": "31:15-17",
+      "label": "Its descent to the grave; the deep mourns"
+    },
+    {
+      "range": "31:18",
+      "label": "This is Pharaoh: down among the uncircumcised"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the question of v. 2 is asked again in v. 18 and answered. Inside the frame the tree rises, falls and descends.",
+    "frame": {
+      "open": {
+        "ref": "31:2",
+        "text": "Whom art thou like in thy greatness?"
+      },
+      "close": {
+        "ref": "31:18",
+        "text": "To whom art thou thus like…? This is Pharaoh"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "31:3-9",
+        "text": "The tree's height, beauty and shade"
+      },
+      {
+        "label": "B",
+        "ref": "31:10-14",
+        "text": "Cut down for its lifted-up heart"
+      },
+      {
+        "label": "C",
+        "ref": "31:15-17",
+        "text": "Down to the grave with the slain"
+      }
+    ],
+    "notes": [
+      "**Water and shade:** “waters” (*mayim*) comes seven times (vv. 4, 5, 7, 14 twice, 15, 16). The deep that made the tree great is shut off at its death (v. 15). Its “shadow” shelters nations (v. 6), is abandoned (v. 12), and is still where its allies lived when they go down with it (v. 17).",
+      "**Eden:** the word comes four times (vv. 9, 16, 18 twice). The trees that envied the cedar in God's garden are found again below, “comforted in the nether parts of the earth” (v. 16).",
+      "**Up and down:** “his height” and “lifted up” in vv. 5 and 10 answer to “the nether parts of the earth” in vv. 14, 16 and 18."
+    ]
+  },
+  "unit": {
+    "current": "egypt",
+    "notes": [
+      "The chapter is the fifth of seven oracles against Egypt in chs. 29–32, each opened by “the word of the LORD came unto me” (29:1, 17; 30:1, 20; 31:1; 32:1, 17). Ch. 30 ended with Pharaoh's arm broken; this one moves from the battlefield to the grave, and ch. 32 completes the descent.",
+      "**Echoes:** the same figure of a tall tree felled by God appears in Ezekiel 17:22–24 and in Nebuchadnezzar's dream (Daniel 4:10–17). The pride of v. 10 matches Tyre's prince, whose heart was lifted up in Eden (28:2, 13, 17)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition heading and footnotes",
+      "date": "current edition",
+      "text": "The heading summarizes the chapter as Pharaoh's glory and fall compared to that of the Assyrians. The footnote on the lifted-up heart (v. 10) points to Isaiah 14:13–15, the king who said he would ascend above the stars, and to Ezekiel 28:17; Eden in v. 9 is linked to Tyre's Eden in 28:13. On v. 14 the footnote explains “the nether parts of the earth” as Hebrew for the earth underneath, that is, the grave.",
+      "cite": "Ezekiel 31 heading; 31:9a, 10a, 14a"
+    },
+    {
+      "group": "jewish",
+      "source": "Septuagint",
+      "date": "c. 2nd century BC",
+      "text": "The Greek translation of Ezekiel makes the Assyrian a cypress where the Hebrew has a cedar, and its top reaches into the clouds. It renders the garden of God as “the paradise of God” and the trees of Eden as the trees of God's paradise of delight (vv. 8–9). Through this rendering the word *paradise* entered Christian readings of the chapter.",
+      "cite": "Ezekiel 31:3, 8–9 LXX (Brenton)"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan",
+      "date": "Aramaic; final form c. 4th–5th century AD",
+      "text": "The Aramaic paraphrase drops the tree and names what it stands for. The waters that made it great become the warriors and supporters who made Assyria strong, and the trees of Eden become “the kings of the east” who trembled before it. In v. 18 Pharaoh goes down with those kings to lie among the wicked, the Targum's word where the Hebrew says “the uncircumcised.”",
+      "cite": "Targum Jonathan on Ezekiel 31:4, 9, 18; Rashi on 31:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Mekhilta of Rabbi Ishmael",
+      "date": "c. 3rd century AD",
+      "text": "Commenting on the Song of the Sea, the Mekhilta observes that scripture likens the great kingdoms to cedars, citing v. 3 for Assyria, Amos 2:9 for the Amorites and Daniel 4 for Babylon. Egypt, it says, is likened only to stubble that burns with a crackle and leaves nothing behind (Exodus 15:7). Ezekiel 31 is the reverse case, a chapter that does compare Pharaoh to the cedar, but only to fell him beside it.",
+      "cite": "Mekhilta de-Rabbi Ishmael, Shirah 6"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat 77b",
+      "date": "c. AD 500 (compiled)",
+      "text": "The sages asked how to spell a Mishnah word for coals that are dimming, with the soft letter alef or the guttural ayin. Rav Yitzhak bar Avdimi answered from v. 8, where the cedars in God's garden “could not hide him”: the verb there is spelled with an ayin and means to dim or overshadow. Ezekiel's cedar was so bright that the other trees could not dim it, and the rabbis took that verb as the model for a fire that is going dark.",
+      "cite": "b. Shabbat 77b"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. AD 400–500",
+      "text": "The rabbis used v. 9 to settle a question about Genesis 2:8: which was larger, Eden or the garden in it? Rabbi Judah said the garden was larger, because Ezekiel speaks of the trees of Eden that were in the garden of God. Rabbi Yose said Eden was larger, since Genesis plants the garden in Eden and sends a river out of Eden to water it.",
+      "cite": "Genesis Rabbah 15:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Exodus Rabbah",
+      "date": "c. 10th century AD (compiled from older material)",
+      "text": "The midrash reads the bridegroom's call in the Song of Songs, “come with me from Lebanon” (4:8), as God bringing Israel out of exile. Lebanon stands for the kingdoms of the world, and the proof text is v. 3: the Assyrian was a cedar in Lebanon. The cedar of Ezekiel's parable thus becomes the empire from which Israel will be led home.",
+      "cite": "Exodus Rabbah 23:5"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi names the “mighty one of the heathen” of v. 11 as Nebuchadnezzar, citing the rabbinic chronology that he conquered Nineveh in his first year. On v. 14 he hears a warning to lesser trees not to lift themselves over Israel. On v. 16 the kings who went down before Assyria take comfort, saying this one is like us also, the same scene as Isaiah 14:10.",
+      "cite": "Rashi on Ezekiel 31:11, 14, 16 (citing Seder Olam)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, the Vulgate",
+      "date": "c. AD 390–405",
+      "text": "Jerome's Latin translation follows the Greek in calling the garden *paradisus Dei*, the paradise of God. It renders the trees of Eden as *ligna voluptatis*, trees of pleasure, reading Eden by its Hebrew sense of delight, as he also did for the garden in Genesis 2:8. Medieval readers of the Latin Bible therefore met in Ezekiel a paradise full of trees and one tree taller than all the rest. The Douay-Rheims Bible kept the phrase in English, “trees of pleasure, that were in the paradise of God.”",
+      "cite": "Ezekiel 31:8–9, 16, 18 (Vulgate; Douay-Rheims)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gregory the Great",
+      "date": "c. AD 578–595",
+      "text": "In his commentary on Job, Gregory reads Behemoth, “the chief of the ways of God” (Job 40:19), as the first angel God created, and quotes vv. 8–9 for that angel's rank. The cedars, firs and plane trees of God's paradise are the hosts of heaven, none equal to him, and his many branches are the legions of angels set beneath him. Like Augustine on Isaiah 14 and Ezekiel 28, he reads a king's fall as the devil's fall through pride.",
+      "cite": "Moralia in Job 32.47 (Library of the Fathers, 1844–50)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Latter-day Saint edition of the KJV, Ezekiel 31 heading and footnotes (churchofjesuschrist.org study API, Dec 2026)",
+      "Babylonian Chronicle for 610–609 BC (Grayson, ABC 3), as summarized in 2-kings-023",
+      "Poem of Erra and Ishum, Tablet I, trans. Dalley, Myths from Mesopotamia (rev. 2000), 290–291 (paraphrased; via intertextual.bible guide 'The World Tree in Ancient Near Eastern and Biblical Traditions')",
+      "Septuagint: Brenton (1844), ebible.org eng-Brenton EZK 31",
+      "Targum Jonathan on Ezekiel 31 (Sefaria Community Translation); Rashi on Ezekiel 31 (Judaica Press, Sefaria); Mekhilta de-Rabbi Ishmael, Shirah 6 (Silverstein, Sefaria); Genesis Rabbah 15:2 and Exodus Rabbah 23:5 (Sefaria Midrash Rabbah, 2022)",
+      "Vulgate / Douay-Rheims Ezekiel 31 (biblia.com Douay-Rheims)",
+      "Gregory the Great, Moralia in Job, Book 32 (Library of the Fathers, lectionarycentral.com)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERIFIED (WLC, heb.py --book Ezek): KJV and Hebrew verse numbers agree (18 verses). mayim (4325) 7x: vv. 4, 5, 7, 14 twice, 15, 16; Eden (5731) 4x: vv. 9, 16, 18 twice; tsel (6738) 3x: vv. 6, 12, 17 (v. 3 has metsal, 6751); erez (730) vv. 3, 8; tachtit (8482) 3x: vv. 14, 16, 18; godel (1433) vv. 2, 7, 18; ‘arel (6189) only v. 18.",
+      "VERIFIED (KJV/LDS text, showv.py): Ezekiel 31:1–18; 17:22–24; 28:2, 13, 17; 29:1, 17; 30:1, 20; 32:1, 17; Daniel 4:10–17; Isaiah 14:8–20; Jeremiah 37:5–7; 44:30; Amos 2:9; Exodus 15:7; Song of Solomon 4:8; Job 40:19; Genesis 2:8–10.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Pharaoh’s glory and fall are compared to that of the Assyrians.’ Footnotes 2a Isa 19:1, Ezek 32:2; 3a Isa 10:5; 3b Isa 2:13; 9a Ezek 28:13; 10a Isa 14:13 (13–15), Ezek 28:17; 14a HEB the earth underneath; i.e., the grave. No JST change.",
+      "VERIFIED (online texts, Dec 2026): Brenton LXX 31:3 (cypress; top to the midst of the clouds), 31:8–9 (paradise of God; trees of God's paradise of delight); Targum 31:3, 9, 18 (kings of the east; ‘in the midst of the wicked’); Rashi 31:4 (quotes Jonathan: supporters), 31:9 (trees of Eden = praiseworthy kings), 31:11 (Nebuchadnezzar, Seder Olam ch. 24; conquered Nineveh in his first year), 31:14, 31:16 (‘This one is like us also’); Mekhilta Shirah 6 (kingdoms as cedars, Ezek 31:3, Amos 2:9, Dan 4; Egypt only as stubble); Gen. Rab. 15:2 (R. Judah garden larger, citing 31:9; R. Yose Eden larger); Exod. Rab. 23:5 (kingdoms called Lebanon, citing 31:3, on Song 4:8); Douay-Rheims 31:9 ‘trees of pleasure… paradise of God’; Gregory, Moralia 32 (section 47): Behemoth chief of the ways of God = first-created angel; quotes Ez 31:8–9; cedars, firs, planes = heavenly virtues; branches = legions.",
+      "VERIFIED (secondary): Erra I: Marduk's mēsu tree, wood for the gods' images, roots to the underworld, crown to the heaven of Anu (Dalley 2000 via intertextual.bible). Babylonian chronicle: Ashur-uballit with a large Egyptian army at Harran, 609 BC (quoted in 2-kings-023 from ABC 3).",
+      "REVIEWER NOTE: dates follow the usual conversion of Ezekiel's years from Jehoiachin's exile in 597 BC (e.g. Parker–Dubberstein tables as used by Block, Zimmerli); 31:1 ≈ 21 June 587 BC is a standard conversion, given here only as ‘about June 587’. Hophra is not named in Ezekiel; identification follows Jeremiah 44:30. Exodus Rabbah's date is approximate (compiled 10th–12th century from older material). The ‘Augustine on Isaiah 14 and Ezekiel 28’ cross-link refers to City of God 11.15, used in isaiah-014.",
+      "CLASH CHECK (grep content/old-testament, Dec 2026): 2-kings-023 uses the 609 BC chronicle for Necho's march and Josiah's death; here the same event is used for a different point (Egypt's failed support of the 'tree') and that chapter is named. psalms-092 and jeremiah-027 use the Wadi Brisa inscriptions; not used. proverbs-011 uses the Assyrian 'sacred tree' reliefs; not used. Erra's mēsu tree, Mekhilta Shirah 6, Gen. Rab. 15:2, Exod. Rab. 23:5 and Moralia 32.47 appear in no other file. isaiah-014 uses Shabbat 149b, Augustine City of God 11.15 and the Targum on Isa 14; none repeated here (only a pointer)."
+    ]
+  }
+}
