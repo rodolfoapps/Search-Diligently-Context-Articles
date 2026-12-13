@@ -129,6 +129,20 @@
     },
     {
       "group": "jewish",
+      "source": "Lamentations Rabbah",
+      "date": "c. 5th century AD",
+      "text": "The midrash explains v. 13 with a story: there were no mills in Babylon, so when Nebuchadnezzar took Jerusalem he loaded the young captives with millstones and made them carry them down to Babylon. It finds a hint in Isaiah 43:14, where the Hebrew word the KJV renders “nobles” (literally bars) sounds like the word for millstones.",
+      "cite": "Eikhah Rabbah 5:13; Isaiah 43:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Lamentations Rabbah",
+      "date": "c. 5th century AD",
+      "text": "On v. 19, “thy throne from generation to generation,” the midrash asks whether there is sitting without a throne, or a king without a queen. The commentators explain that God's reign is not complete until his throne, the temple, is rebuilt and his queen, Israel, is restored to him. The verse that praises God's endless reign is read as a plea for Zion's return.",
+      "cite": "Eikhah Rabbah 5:19"
+    },
+    {
+      "group": "jewish",
       "source": "Tractate Soferim",
       "date": "c. 8th century AD",
       "text": "Soferim describes how some congregations marked the Ninth of Av. They set the Torah scroll on the ground in a black wrapping and said v. 16, “The crown is fallen from our head,” and the reading went on as for a man whose dead lies before him. Some sat on the ground and rolled in ashes and did not greet one another all night.",
@@ -154,15 +168,15 @@
       "KJV and Latter-day Saint edition text (scripts/tools/showv.py); Latter-day Saint edition heading and footnotes via churchofjesuschrist.org study API (Lamentations 5), Dec 2026",
       "Hebrew text: Westminster Leningrad Codex (scripts/tools/heb.py --book Lam, --book Jer)",
       "Lament for Nippur, ETCSL 2.2.4 (etcsl.orinst.ox.ac.uk), paraphrased; saddle querns and grinding labor from E. Lang, ‘Maids at the grindstone’ (Journal of Lithic Studies) via search summary",
-      "Eikhah Rabbah 5:20–22 (Sefaria Midrash Rabbah, 2022); Rashi on Lamentations 5:22 (Metsudah Five Megillot, 2001); Aramaic Targum to Lamentations 5:22; Tractate Soferim 18:7; Siddur Ashkenaz; all via sefaria.org, paraphrased",
+      "Eikhah Rabbah 5:13, 5:19–22 (Sefaria Midrash Rabbah, 2022); Rashi on Lamentations 5:22 (Metsudah Five Megillot, 2001); Aramaic Targum to Lamentations 5:22; Tractate Soferim 18:7; Siddur Ashkenaz; all via sefaria.org, paraphrased",
       "Jerome, Preface to the Books of Samuel and Kings (NPNF 2.6, ccel.org)",
       "Douay-Rheims heading (1609/Challoner); Vulgate heading ‘Oratio Jeremiae prophetae’ and Holy Saturday lesson table via Cantus Index and Liber Usualis summaries; H. Thurston, “Tenebrae,” Catholic Encyclopedia (1912)"
     ],
     "checks": [
       "VERIFIED (WLC, heb.py): 22 verses, not acrostic (initials ז נ י מ ע מ א ע ב ע נ ש ב ז ש נ ע ע א ל ה כ); 145 words; tchon (2911) 5:13, cf. Judg 16:21 (2912); shuv (7725) twice at 5:21; ma'as (3988) twice at 5:22 and twice at Jer 14:19.",
-      "VERIFIED (KJV/LDS text, showv.py): Lamentations 5:1–22; 2 Kings 25:11–26; Exodus 11:5; Isaiah 47:2; Judges 16:21; Jeremiah 14:19; 31:18–20, 29; Ezekiel 18:2; Psalms 80:3, 7, 19; 85:4; Malachi 3:7; Leviticus 26:44; Isaiah 49:15; 63:11; Genesis 3:24; Mosiah 7:33; 13:13; D&C 98:47. KJV pronoun count: we/us/our in 16 of 22 verses (not in vv. 11–14, 18–19).",
+      "VERIFIED (KJV/LDS text, showv.py): Lamentations 5:1–22; 2 Kings 25:11–26; Exodus 11:5; Isaiah 47:2; Judges 16:21; Jeremiah 14:19; 31:18–20, 29; Ezekiel 18:2; Psalms 80:3, 7, 19; 85:4; Malachi 3:7; Leviticus 26:44; Isaiah 43:14; 49:15; 63:11; Genesis 3:24; Mosiah 7:33; 13:13; D&C 98:47. KJV pronoun count: we/us/our in 16 of 22 verses (not in vv. 11–14, 18–19).",
       "VERIFIED (churchofjesuschrist.org study API, Dec 2026): heading “Jeremiah recites in prayer the sorrowful condition of Zion.” Footnotes 7b sinned → Jer 31:29; Ezek 18:2; Mosiah 13:13; 21a Turn → Ps 51:10; 80:3; Jer 31:18; Mosiah 7:33; Morm 9:6; D&C 98:47; also 2a → Ps 79:1, Jer 39:8.",
-      "VERIFIED (online texts, Dec 2026): ETCSL 2.2.4 (‘When will it be restored?’ refrain in lines 1–11; Enlil orders Išme-Dagan to restore the E-kur's ziggurat and make it shine like the day); Rashi 5:22 (repeat preceding verse to end on consolation; so Isaiah, Trei Asar, Kohelet); Targum 5:22 (repeats the plea of 5:21); Eikhah Rabbah 5:22 (Resh Lakish: despising, no hope; anger, hope), 5:21 (incumbent on whom; Mal 3:7 vs Ps 85:5 Heb; kekedem = Adam, Gen 3:24; Moses, Isa 63:11), 5:20 (R. Yehoshua bar Avin: four expressions, answered by Lev 26:44 and Isa 49:15); Soferim 18:7 (Torah scroll on ground in black; Lam 5:16; as one whose dead lies before him; ashes, no greeting); Siddur Ashkenaz (Hashivenu when returning the Torah); Jerome preface (‘The Lamentations of Jeremiah, and his Prayer’ among the alphabetic divisions).",
+      "VERIFIED (online texts, Dec 2026): ETCSL 2.2.4 (‘When will it be restored?’ refrain in lines 1–11; Enlil orders Išme-Dagan to restore the E-kur's ziggurat and make it shine like the day); Rashi 5:22 (repeat preceding verse to end on consolation; so Isaiah, Trei Asar, Kohelet); Targum 5:22 (repeats the plea of 5:21); Eikhah Rabbah 5:13 (no mill in Babylon; captives loaded with mills; Isa 43:14 bariḥim/reḥayim), 5:19 (sitting without a throne, king without a queen; note: Temple and Israel), 5:22 (Resh Lakish: despising, no hope; anger, hope), 5:21 (incumbent on whom; Mal 3:7 vs Ps 85:5 Heb; kekedem = Adam, Gen 3:24; Moses, Isa 63:11), 5:20 (R. Yehoshua bar Avin: four expressions, answered by Lev 26:44 and Isa 49:15); Soferim 18:7 (Torah scroll on ground in black; Lam 5:16; as one whose dead lies before him; ashes, no greeting); Siddur Ashkenaz (Hashivenu when returning the Torah); Jerome preface (‘The Lamentations of Jeremiah, and his Prayer’ among the alphabetic divisions).",
       "SECONDARY ONLY: Vulgate heading and the Holy Saturday third lesson (Lam 5:1–11) from Cantus Index and Liber Usualis summaries; saddle-quern description is standard archaeology; the Nippur lament's restoration ending is paraphrased from ETCSL's English.",
       "CLASH CHECK (grep content/, Dec 2026): psalms-102 uses the Lament for Urim and the foxes of 5:18, and Makkot 24b's fox story is isaiah-008's, so neither is used. isaiah-055 uses 5:4's bought water; ezekiel-018 uses 5:7 and the second Article of Faith as its main treatment, so here only a pointer. psalms-080 cites 5:21 only as a footnote; psalms-033 and -038 mention the 22 verses only in passing. 2-chronicles-030 notes ‘give the hand’, so 5:6 is not developed. Grinding appears in judges-016 and elsewhere only as narrative; Ezra-003's kalû lament priests not used. Hashivenu, Resh Lakish on 5:22, Rashi's repetition note, Soferim 18:7 and ER 5:20–21 appear in no other file. Per coordinator note, Lamentations Rabbah Petichta 12, 25 and 1:22 (ezekiel-010 to -012) are not used."
     ]
