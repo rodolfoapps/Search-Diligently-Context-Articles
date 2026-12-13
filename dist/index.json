@@ -321,130 +321,156 @@
           "slug": "daniel",
           "unit": "chapter",
           "chapters": 12,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/daniel.json",
+          "chaptersWithContent": 12,
+          "complete": true,
+          "status": {
+            "draft": 12
+          }
         },
         {
           "name": "Hosea",
           "slug": "hosea",
           "unit": "chapter",
           "chapters": 14,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/hosea.json",
+          "chaptersWithContent": 14,
+          "complete": true,
+          "status": {
+            "draft": 14
+          }
         },
         {
           "name": "Joel",
           "slug": "joel",
           "unit": "chapter",
           "chapters": 3,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/joel.json",
+          "chaptersWithContent": 3,
+          "complete": true,
+          "status": {
+            "draft": 3
+          }
         },
         {
           "name": "Amos",
           "slug": "amos",
           "unit": "chapter",
           "chapters": 9,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/amos.json",
+          "chaptersWithContent": 9,
+          "complete": true,
+          "status": {
+            "draft": 9
+          }
         },
         {
           "name": "Obadiah",
           "slug": "obadiah",
           "unit": "chapter",
           "chapters": 1,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/obadiah.json",
+          "chaptersWithContent": 1,
+          "complete": true,
+          "status": {
+            "draft": 1
+          }
         },
         {
           "name": "Jonah",
           "slug": "jonah",
           "unit": "chapter",
           "chapters": 4,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/jonah.json",
+          "chaptersWithContent": 4,
+          "complete": true,
+          "status": {
+            "draft": 4
+          }
         },
         {
           "name": "Micah",
           "slug": "micah",
           "unit": "chapter",
           "chapters": 7,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/micah.json",
+          "chaptersWithContent": 7,
+          "complete": true,
+          "status": {
+            "draft": 7
+          }
         },
         {
           "name": "Nahum",
           "slug": "nahum",
           "unit": "chapter",
           "chapters": 3,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/nahum.json",
+          "chaptersWithContent": 3,
+          "complete": true,
+          "status": {
+            "draft": 3
+          }
         },
         {
           "name": "Habakkuk",
           "slug": "habakkuk",
           "unit": "chapter",
           "chapters": 3,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/habakkuk.json",
+          "chaptersWithContent": 3,
+          "complete": true,
+          "status": {
+            "draft": 3
+          }
         },
         {
           "name": "Zephaniah",
           "slug": "zephaniah",
           "unit": "chapter",
           "chapters": 3,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/zephaniah.json",
+          "chaptersWithContent": 3,
+          "complete": true,
+          "status": {
+            "draft": 3
+          }
         },
         {
           "name": "Haggai",
           "slug": "haggai",
           "unit": "chapter",
           "chapters": 2,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/haggai.json",
+          "chaptersWithContent": 2,
+          "complete": true,
+          "status": {
+            "draft": 2
+          }
         },
         {
           "name": "Zechariah",
           "slug": "zechariah",
           "unit": "chapter",
           "chapters": 14,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/zechariah.json",
+          "chaptersWithContent": 14,
+          "complete": true,
+          "status": {
+            "draft": 14
+          }
         },
         {
           "name": "Malachi",
           "slug": "malachi",
           "unit": "chapter",
           "chapters": 4,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/malachi.json",
+          "chaptersWithContent": 4,
+          "complete": true,
+          "status": {
+            "draft": 4
+          }
         }
       ]
     },

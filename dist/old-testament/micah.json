@@ -1,0 +1,1127 @@
+{
+  "book": "Micah",
+  "outline": {
+    "sections": [
+      {
+        "id": "judgment",
+        "title": "Judgment on Samaria and Jerusalem",
+        "range": "1:1-3:12",
+        "subsections": [
+          {
+            "id": "samaria-judah",
+            "title": "Samaria and the towns of Judah",
+            "range": "1:1-2:13"
+          },
+          {
+            "id": "rulers",
+            "title": "Rulers, prophets and priests",
+            "range": "3:1-3:12"
+          }
+        ]
+      },
+      {
+        "id": "hope",
+        "title": "Zion's future and the ruler from Bethlehem",
+        "range": "4:1-5:15",
+        "subsections": [
+          {
+            "id": "mountain",
+            "title": "The mountain of the LORD's house",
+            "range": "4:1-4:13"
+          },
+          {
+            "id": "bethlehem",
+            "title": "The ruler from Bethlehem",
+            "range": "5:1-5:15"
+          }
+        ]
+      },
+      {
+        "id": "controversy",
+        "title": "The LORD's controversy and mercy",
+        "range": "6:1-7:20",
+        "subsections": [
+          {
+            "id": "what-require",
+            "title": "What doth the LORD require",
+            "range": "6:1-6:16"
+          },
+          {
+            "id": "mercy",
+            "title": "Who is a God like thee",
+            "range": "7:1-7:20"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "The LORD comes out of his temple and treads on the high places of the earth, and the mountains melt under him like wax. The cause is the sin of Jacob, and Micah names it by its capitals: Samaria and Jerusalem. Samaria will become a heap of field stones, its images smashed and its temple wages burned. Then the prophet goes barefoot and stripped, howling, because the wound has reached Judah and the gate of Jerusalem. He mourns a string of towns by puns on their names and ends with children taken into captivity.\n\nNotice where the lament is set. Samaria is far to the north, but the towns of vv. 10–15 lie in the lowland hills around Micah's own home, Moresheth-gath (v. 14). The prophet grieves for his neighbors, and twice the disaster comes up “unto the gate of Jerusalem” (vv. 9, 12).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Micah the Morasthite (v. 1), from Moresheth-gath (v. 14) in Judah's western lowlands. Jeremiah 26:18 remembers him preaching in Hezekiah's days."
+        },
+        {
+          "label": "Date written",
+          "text": "The heading names Jotham, Ahaz and Hezekiah (v. 1), roughly 740–700 BC. Verses 6–7 look ahead to Samaria's fall in 722 BC; vv. 10–16 fit Sennacherib's invasion of 701 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. Verses 10–15 are a chain of wordplays on the names of Judean towns."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah, with the northern kingdom in view; the vision concerns “Samaria and Jerusalem” together (vv. 1, 5)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 17:5–6 (Samaria taken); 2 Kings 18:13–14 and 2 Chronicles 32:9 (Sennacherib at Lachish); 2 Samuel 1:20, “Tell it not in Gath,” echoed in v. 10; Psalm 97:5 (hills melting like wax)."
+        }
+      ],
+      "hermeneutics": "Micah's home lay in the Shephelah, the low hills between Judah's highlands and the Philistine plain. Moresheth-gath is usually placed at Tell ej-Judeideh, northeast of Lachish, and Achzib, Mareshah and Adullam are listed together among the lowland towns of Judah (Joshua 15:35, 44). In 701 BC this was the district Sennacherib's army worked through on its way toward Jerusalem. His annals add a detail the Bible leaves out: the towns he plundered he cut off from Hezekiah's land and gave to the Philistine kings of Ashdod, Ekron and Gaza. Micah's promise of an “heir” for Mareshah (v. 15), in Hebrew one who takes possession, was no figure of speech. His own district changed hands.\n\nLachish was the strongest fortress of the region, and Sennacherib made its fall the face of the whole campaign. He set up his headquarters there (2 Kings 18:14), and back in Nineveh he lined a single room of his palace with carved panels of the siege, the only battle he chose to show that way. Excavators at Tel Lachish found the burned city of 701 BC and the Assyrian siege ramp itself, the oldest yet found anywhere, with hundreds of arrowheads on the ramp and along the top of the wall. Micah's line to Lachish, “bind the chariot to the swift beast” (v. 13), tells a garrison town to harness its teams and run, and calls it “the beginning of the sin” for Zion. A Judean hearer knew which town would take the full weight of the attack.",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "Heading: Micah of Moresheth, three kings, two capitals"
+        },
+        {
+          "range": "1:2-4",
+          "label": "The LORD comes down; the mountains melt like wax"
+        },
+        {
+          "range": "1:5-7",
+          "label": "Samaria's sin: the city made a heap, its idols smashed"
+        },
+        {
+          "range": "1:8-9",
+          "label": "The prophet's wailing: the wound reaches Jerusalem's gate"
+        },
+        {
+          "range": "1:10-12",
+          "label": "Gath to Maroth: towns mourned by their names"
+        },
+        {
+          "range": "1:13-16",
+          "label": "Lachish to Adullam; children gone into captivity"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, from the LORD's coming against Samaria (vv. 2–7) to the prophet's lament for Judah's towns (vv. 8–16).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:2-4",
+            "text": "Summons and theophany"
+          },
+          {
+            "label": "2",
+            "ref": "1:5-7",
+            "text": "Charge and sentence: Samaria"
+          },
+          {
+            "label": "3",
+            "ref": "1:8-9",
+            "text": "The prophet mourns"
+          },
+          {
+            "label": "4",
+            "ref": "1:10-16",
+            "text": "Lament over the lowland towns"
+          }
+        ],
+        "notes": [
+          "**Puns on names:** Gath sounds like “declare,” Beth-le-Aphrah means “house of dust” and is told to roll in dust, Shaphir means “fair” and goes in shame, and Maroth, “bitter,” waits for good. Lachish rhymes with the Hebrew for a chariot team (v. 13), and the houses of Achzib become a lie (v. 14).",
+          "**“O inhabitant”:** the same Hebrew address, “dweller” (feminine), is spoken to five towns in a row: Saphir, Zaanan, Maroth, Lachish and Mareshah (vv. 11–15).",
+          "**Two capitals:** v. 5 asks two questions with one answer each, Samaria for Jacob and Jerusalem for Judah, and the second half of the chapter carries the danger south to “the gate of Jerusalem” (vv. 9, 12)."
+        ]
+      },
+      "unit": {
+        "current": "samaria-judah",
+        "notes": [
+          "The heading (v. 1) serves the whole book. Micah's three main sections each open with “Hear” (1:2; 3:1; 6:1), and the first runs through ch. 3. Chapters 1–2 form its opening part: judgment on the two capitals and the lowland towns, then on the land-grabbers of Judah, closing with the first promise of gathering (2:12–13).",
+          "**Back:** v. 10 borrows the first words of David's lament for Saul and Jonathan (2 Samuel 1:20), and Adullam (v. 15) was David's refuge (1 Samuel 22:1). **Forward:** Isaiah traces the Assyrian advance town by town toward Jerusalem in the same way (Isaiah 10:28–32)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "At Aphrah (v. 10) the footnote gives the name's meaning, dust or ashes, and adds that each city named in vv. 10–16 will meet a fate fitting the meaning of its name. The footnote on Micah's name (v. 1) points to Jeremiah 26:18, the one place outside his book where he is named. The heading reads the chapter as the downfall of Samaria and Jerusalem.",
+          "cite": "Micah 1 heading; 1:1a, 10b"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 49",
+          "date": "May 1831",
+          "text": "The footnote on the melting mountains (v. 4) sends the reader to Judges 5:5, Isaiah 64:3 and D&C 49:23, where the Saints are told to look for the heavens shaken, the valleys exalted and the mountains made low when the angel sounds his trumpet. The footnote on the LORD coming forth (v. 3) points to the Topical Guide on the Second Coming. Latter-day Saints therefore read Micah's theophany as a pattern for the Lord's coming at the end, as well as a judgment in Micah's day.",
+          "cite": "Micah 1:3a, 4a; D&C 49:23"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic paraphrase keeps God at a distance: he is “revealed from the place of the house of his Shekhinah” (v. 3) instead of leaving his place and coming down to tread on the earth. In v. 5 it drops the awkward phrase about the high places of Judah and asks plainly where the house of Judah sinned, answering, in Jerusalem, just as the house of Jacob sinned in Samaria. The capital is still named, but the word for the rival hilltop shrines is gone, so the verse no longer seems to call Jerusalem itself a high place.",
+          "cite": "Targum Jonathan on Micah 1:3, 5 (Aramaic, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi notices the wordplay. “Roll thyself” in v. 10 sounds like Philistia, and he says that throughout the lament, at Shaphir, Zaanan and the rest, the wording of the mourning follows the name of each town, the same point the Latter-day Saint footnote makes at Aphrah. He identifies Aphrah with Gideon's Ophrah of the Abiezrites (Judges 6:11) and dates the oracle on Achzib to the reign of Ahaz, when Judeans who looked to Pekah of Israel were let down.",
+          "cite": "Rashi on Micah 1:10, 14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 102a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Hanina bar Pappa reads v. 14 as a voice from heaven at Jeroboam's coronation. The northern tribes were giving parting gifts to the house of the man who killed the Philistine and won them Gath, David himself, and breaking away from his sons. So the houses of Achzib, the deceiver, will be a lie to the kings of Israel: they too will be deserted by their subjects. Rashi cites this passage on the same verse.",
+          "cite": "b. Sanhedrin 102a; Rashi on Micah 1:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah",
+          "date": "c. AD 400–500",
+          "text": "The midrash opens the story of Judah and Tamar with v. 15, “he shall come unto Adullam the glory of Israel.” One reading takes the glory of Israel as God coming to Adullam to punish. Another asks, with a sting, whether Judah, Israel's glory, should ever have gone down to Adullam and turned in to the Adullamite (Genesis 38:1). Micah's town list becomes a comment on the patriarch's choices.",
+          "cite": "Genesis Rabbah 85:1; Genesis 38:1"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius of Caesarea, Proof of the Gospel",
+          "date": "c. AD 315",
+          "text": "Eusebius quotes vv. 2–5 among prophecies of the fall of the Jewish nation at Christ's coming. The LORD who comes forth from his place is the Word of God coming down to earth, and the descent is proclaimed plainly. Taken literally, the mountains are Jerusalem and Zion, besieged and desolated after Christ came, and the melting valleys are the synagogues in every city, full of lament; taken spiritually, the Word came to dwell in exalted souls and drove out the powers that opposed him.",
+          "cite": "Demonstratio Evangelica 6.13 (Ferrar, 1920)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Sozomen",
+          "date": "c. AD 440",
+          "text": "The church historian reports that under Theodosius the remains of Habakkuk and then of Micah were found after a dream given to Zebennus, bishop of Eleutheropolis. Micah's tomb lay at a place called Berathsatia, ten stadia from Cela (the old Keilah). The local people, not knowing whose it was, called it the tomb of the faithful. Keilah stands beside Achzib and Mareshah in Joshua's list of lowland towns (Joshua 15:44), so the tradition kept Micah near the towns of his lament.",
+          "cite": "Ecclesiastical History 7.29 (NPNF)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 108",
+          "date": "AD 404",
+          "text": "In his memorial of Paula's pilgrimage, Jerome passes Moresheth, once famous for the tomb of the prophet Micah and now for its church. His route then skirts Mareshah and Lachish on the way to Egypt. Like Sozomen, he places Micah's grave in the lowland near Eleutheropolis, the district the lament of vv. 10–16 describes.",
+          "cite": "Letter 108.14 (NPNF)"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Woe to the men who lie awake planning and at first light take what they want: fields, houses, a man and his inheritance. God answers with a plan of his own against “this family.” Their fields will be divided among others, and no one will measure out a share for them in the LORD's congregation. The hearers tell the prophets to stop preaching such things. Micah answers that they strip peaceful travelers of their cloaks and drive women and children from their homes, and that a prophet promising wine and strong drink would suit them better. Then, without warning, God promises to gather the remnant of Israel like sheep in a fold, with a breaker, their king and the LORD going out before them.\n\nNotice how abruptly vv. 12–13 arrive. Nothing marks the change of tone, so readers have long argued whether they are God's promise, more threat, or the soothing words of the very prophets Micah has just mocked.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Micah of Moresheth (1:1). Verses 6–11 report his hearers' objections and his reply, so the chapter preserves one side of a live argument."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated, within Micah's ministry in the reigns of Jotham, Ahaz and Hezekiah (1:1), roughly 740–700 BC."
+        },
+        {
+          "label": "First audience",
+          "text": "The landowners and powerful men of Judah, “this family” (v. 3), who seized fields and houses."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Isaiah 5:8 (house to house, field to field); Amos 2:12 and 7:12–16 (prophets told not to prophesy); 1 Kings 21 (Naboth's vineyard); Micah 4:6–7 (the remnant gathered again)."
+        }
+      ],
+      "hermeneutics": "The lament Micah puts in the grabbers' mouths, “he hath divided our fields” (v. 4), described something Judah had just watched happen to its neighbor. After Samaria fell, the king of Assyria brought people from Babylon, Cuthah, Hamath and elsewhere and settled them in the cities of Samaria (2 Kings 17:24). Sargon II boasts of it in his own inscriptions: he resettled Samaria with people from lands he had conquered and made it more populous than before. Assyrian conquest meant that a family's ancestral fields were measured out to strangers. Men who had swallowed their neighbors' inheritances (v. 2) would see their own portion handed over by a foreign king, with no lot cast for them at all (v. 5).\n\nVerses 12–13 draw on the shepherd's daily round. Flocks spent the night in folds walled with field stones and often topped with thorn branches; the Latter-day Saint footnote gives “sheepfold” as the meaning of Bozrah in v. 12. In the morning the shepherd opened a gap, the lead animals pushed through, and the rest followed out to pasture. Micah's “breaker,” the one who makes the breach, is that first figure through the gap, with the king and the LORD at the head of the flock. To an audience of farmers the picture was ordinary, which is part of why its meaning was argued over. A crowded fold can be a picture of safety, or of a terrified people packed behind walls with the enemy outside.",
+      "breakdown": [
+        {
+          "range": "2:1-2",
+          "label": "Woe to those who plot at night and seize fields"
+        },
+        {
+          "range": "2:3-5",
+          "label": "The LORD's counter-plan: fields divided, no lot for them"
+        },
+        {
+          "range": "2:6-7",
+          "label": "“Prophesy ye not”: the hearers silence the prophets"
+        },
+        {
+          "range": "2:8-10",
+          "label": "Robes stripped, women evicted: this is not your rest"
+        },
+        {
+          "range": "2:11",
+          "label": "A prophet of wine and strong drink"
+        },
+        {
+          "range": "2:12-13",
+          "label": "The remnant gathered; the breaker goes up before them"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a woe oracle and its sentence (vv. 1–5) lead into a dispute with the hearers (vv. 6–11), and an unannounced promise closes the chapter (vv. 12–13).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-5",
+            "text": "Woe and sentence: measure for measure"
+          },
+          {
+            "label": "2",
+            "ref": "2:6-11",
+            "text": "Dispute over prophecy"
+          },
+          {
+            "label": "3",
+            "ref": "2:12-13",
+            "text": "Gathering and going out"
+          }
+        ],
+        "notes": [
+          "**Plan for plan:** the rich “devise” iniquity on their beds (v. 1), and the LORD answers, “against this family do I devise an evil” (v. 3), the same Hebrew verb. The word for evil occurs three times in vv. 1 and 3: the evil they work, the evil God plans, and “this time is evil.”",
+          "**“Prophesy”:** the verb in vv. 6 and 11 literally means to drip or drop words, and it comes five times: three times in the hearers' order to stop (v. 6) and twice for the drunken prophet they would accept (v. 11)."
+        ]
+      },
+      "unit": {
+        "current": "samaria-judah",
+        "notes": [
+          "The chapter closes the first part of the book (1:1–2:13). It turns from the towns of ch. 1 to the people who exploit them, then ends with the first promise in Micah. The next speech opens with “And I said, Hear” (3:1). The same order of judgment followed by hope comes again in chs. 3–5 and 6–7.",
+          "**Back:** Isaiah condemns those who join house to house and field to field (Isaiah 5:8), and Amaziah orders Amos to stop prophesying at Bethel (Amos 7:12–13). **Forward:** the gathered remnant returns in 4:6–7, and the king leading his people becomes the shepherd-ruler of 5:2–4."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes; Helaman 13",
+          "date": "current edition; c. 6 BC, published 1830",
+          "text": "The footnote on the prophet of v. 11 points to the Topical Guide on priestcraft and to Samuel the Lamanite's charge in Helaman 13. Samuel tells the Nephites that if a man comes saying do this and there is no iniquity, “do whatsoever your heart desireth,” they will receive him and call him a prophet. The Book of Mormon passage has the same shape as Micah's: a people who reject hard words and welcome a prophet who flatters them.",
+          "cite": "Micah 2:11a–b; Helaman 13:26–27"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 33 and 38",
+          "date": "October 1830; January 1831",
+          "text": "The footnotes on vv. 12–13 tie the promise to the latter-day gathering. At “gather” the reader is sent to D&C 33:6, where the Lord will gather his elect from the four quarters of the earth, and at “king” to D&C 38:21, where the Lord tells the Saints that in time they will have no king or ruler, “for I will be your king.” Latter-day Saints read the breaker and the king of v. 13 as the Lord leading his gathered people.",
+          "cite": "Micah 2:12a–b, 13a; D&C 33:6; 38:21"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Targum reads v. 11 as the reason for exile: because the people strayed after false prophets who taught them to drink and get drunk, they will go into exile with this generation. Where Micah mocks a drunkard's prophecy, the Targum names its result. It takes vv. 12–13 as comfort for the end, “at the last” God will gather the house of Jacob, and in v. 13 deliverers go up before them as at the beginning, a king leads at their head and breaks the enemies who oppress them.",
+          "cite": "Targum Jonathan on Micah 2:11–13 (Aramaic, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi takes the order of v. 6 as the people speaking to the prophets: do not prophesy reproof to them, lest disgrace overtake you, as Proverbs warns not to reprove a scorner (Proverbs 9:8). He notes that the verb for prophesying here is used for prophecy elsewhere, citing Amaziah's order to Amos (Amos 7:16). On v. 13 his breaker is the people's savior, who breaks down fences of thorns and hedges of briers to clear the road before them.",
+          "cite": "Rashi on Micah 2:6, 13"
+        },
+        {
+          "group": "jewish",
+          "source": "Jerusalem Talmud, Berakhot",
+          "date": "c. AD 400 (compiled)",
+          "text": "Rabbi Tanhum son of Rabbi Hiyya argues from this chapter that the words of the sages weigh more than the words of the prophets. Verse 6 shows that a prophet is sometimes told not to preach, and v. 11 that he may preach for wine and strong drink, while a sage must teach at all times. The Talmud compares them to two envoys sent by a king: of one he writes, do not believe him unless he shows my seal; of the other, believe him even without it. The prophet must give a sign (Deuteronomy 13:1), but the court's teaching is to be followed as it stands (Deuteronomy 17:11).",
+          "cite": "y. Berakhot 1:4 (Guggenheimer); Deuteronomy 13:1; 17:11"
+        },
+        {
+          "group": "jewish",
+          "source": "Abraham ibn Ezra",
+          "date": "c. 1150",
+          "text": "Ibn Ezra hears vv. 12–13 as the words of the lying prophets, not of God. When one sheep breaks out of the fold first, he says, the rest push out after it one by one, and so Israel follows the false prophet out to pasture. He finds support in what comes next: 3:5 begins “Thus saith the LORD concerning the prophets that make my people err,” and those, he says, are the men who had promised that God would surely gather them.",
+          "cite": "Ibn Ezra on Micah 2:12–13 (Hebrew, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "David Kimhi (Radak)",
+          "date": "c. AD 1200",
+          "text": "Radak reports that some take both verses as punishment, like what surrounds them: Judah will be herded into the fortified cities for fear of the enemy, packed in like the flocks of Bozrah. His father, Joseph Kimhi, read v. 13 as Zedekiah's flight in 586 BC, when a breach was made in the wall and the king fled before his men (2 Kings 25:4), while the LORD's presence had already left them. Radak then gives the opposite tradition too: the Targum reads comfort, and a midrash makes the breaker Elijah and their king the Branch, the son of David.",
+          "cite": "Radak on Micah 2:12–13 (Hebrew, Sefaria); 2 Kings 25:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah",
+          "date": "c. AD 400–500",
+          "text": "When Tamar's son pushes ahead of his twin, she asks how he has broken forth, and he is named Perez, the breach (Genesis 38:29). The midrash links that name to v. 13, “the breaker is come up before them”: every breaker will come from Perez. Perez heads the line that leads to David (Ruth 4:18–22), so the verse that Radak's midrash gives to Elijah and the son of David is traced back here to David's ancestor.",
+          "cite": "Genesis Rabbah 85:14; Genesis 38:29"
+        }
+      ]
+    },
+    "3": {
+      "overview": "Micah turns on Judah's leaders. The heads of Jacob ought to know justice, yet they skin the people and chop them up like meat for the pot; when they cry to the LORD, he will not answer. The prophets cry “Peace” to anyone who feeds them and declare war on anyone who does not, so night will fall on them, with no vision. Micah, by contrast, is full of power by the spirit of the LORD. A last speech gathers rulers, priests and prophets who work for bribes, fees and money while claiming the LORD is among them, and ends with Zion plowed like a field.\n\nNotice that the last verse was remembered. A century later, at Jeremiah's trial, elders quoted v. 12 almost word for word and recalled that Hezekiah sought the LORD instead of killing Micah (Jeremiah 26:18–19). The threat was remembered as one that repentance had turned aside.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Micah (1:1), speaking in the first person: “And I said” (v. 1), “But truly I am full of power” (v. 8)."
+        },
+        {
+          "label": "Date written",
+          "text": "Under Hezekiah, about 715–700 BC, if Jeremiah 26:18 dates this oracle; the book's heading spans Jotham to Hezekiah (1:1)."
+        },
+        {
+          "label": "First audience",
+          "text": "The heads and princes of Jacob, with Jerusalem's priests and prophets (vv. 1, 5, 9–11)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jeremiah 26:18 quotes v. 12; Jeremiah 6:14 and Ezekiel 13:10 (prophets crying peace); Amos 8:9 (the sun going down at noon); Isaiah 1:23 (princes who love gifts)."
+        }
+      ],
+      "hermeneutics": "Israelites expected to pay a seer. When Saul goes looking for lost donkeys, his first worry is what present to bring the man of God, and his servant offers a quarter shekel of silver (1 Samuel 9:7–8). Jeroboam's wife takes ten loaves, cakes and a jar of honey to the prophet Ahijah (1 Kings 14:3), and the king of Damascus sends Elisha forty camel-loads of goods (2 Kings 8:8–9). A gift for an oracle was ordinary courtesy. Micah's charge is that the payment had come to decide the answer: whoever “putteth not into their mouths” gets war (v. 5), and the prophets “divine for money” (v. 11). Amaziah's sneer at Amos, go to Judah “and there eat bread” (Amos 7:12), shows that the suspicion of prophets who preach for their supper was common.\n\nWhen the seers “cover their lips” (v. 7), they take up a gesture of disgrace and mourning. The leper with a skin disease was to cover his upper lip and cry “Unclean” (Leviticus 13:45). When Ezekiel's wife died, God told him not to cover his lips, the sign that he was forbidden the ordinary rites of mourning (Ezekiel 24:17, 22). Micah's prophets, who made their living by speaking, end up with their mouths hidden like mourners and outcasts, because “there is no answer of God.”",
+      "breakdown": [
+        {
+          "range": "3:1-3",
+          "label": "Rulers who should know justice devour the people"
+        },
+        {
+          "range": "3:4",
+          "label": "They will cry, and the LORD will hide his face"
+        },
+        {
+          "range": "3:5-7",
+          "label": "Prophets who cry peace for pay; night without vision"
+        },
+        {
+          "range": "3:8",
+          "label": "Micah: full of power by the spirit of the LORD"
+        },
+        {
+          "range": "3:9-11",
+          "label": "Judges for reward, priests for hire, prophets for money"
+        },
+        {
+          "range": "3:12",
+          "label": "Zion plowed, Jerusalem heaps, the temple hill a forest"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; three short oracles, each naming leaders and ending in their sentence, with Micah's own claim (v. 8) between the second and third.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-4",
+            "text": "Rulers: they devour; God will not hear"
+          },
+          {
+            "label": "2",
+            "ref": "3:5-7",
+            "text": "Prophets: they sell peace; no vision"
+          },
+          {
+            "label": "3",
+            "ref": "3:8",
+            "text": "Micah: power, judgment, might"
+          },
+          {
+            "label": "4",
+            "ref": "3:9-12",
+            "text": "All leaders: Zion plowed"
+          }
+        ],
+        "notes": [
+          "**Justice three times:** the Hebrew *mishpat* (KJV “judgment”) comes in vv. 1, 8 and 9. The rulers ought to know it (v. 1), Micah is full of it (v. 8), and the rulers abhor it (v. 9).",
+          "**Heads and prophets:** “heads” appears three times (vv. 1, 9, 11) and “prophets” three times (vv. 5, 6, 11). Verse 11 names both again with the priests, each with its own payment: reward, hire, money.",
+          "**Peace and war:** v. 5 turns on one pair. Fed prophets cry “Peace,” and against the man who does not feed them they “prepare war,” literally consecrate it, as if declaring a holy war."
+        ]
+      },
+      "unit": {
+        "current": "rulers",
+        "notes": [
+          "“And I said” (v. 1) opens a new speech after the promise of 2:12–13, and v. 12 closes the book's first section with the worst threat in it. The next verse in the Hebrew text, 4:1, picks up the same words, “the mountain of the house,” and turns them around: the hill that was to become a forest will be raised above every mountain.",
+          "**Forward:** elders quote v. 12 at Jeremiah's trial (Jeremiah 26:18; see Jeremiah 26), and after 586 BC Lamentations mourns Mount Zion desolate, with foxes walking on it (Lamentations 5:18)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Helaman 13",
+          "date": "c. 6 BC; published 1830",
+          "text": "The footnote on v. 8, where Micah declares Jacob's transgression, points to Samuel the Lamanite's complaint. When a prophet comes and testifies of your sins, Samuel tells the Nephites, you are angry with him and call him a false prophet and a sinner, “because he testifieth that your deeds are evil.” The two passages share a contrast: the prophet who names sin is rejected, while the one who flatters is welcomed (Micah 2:11; Helaman 13:27).",
+          "cite": "Micah 3:8c; Helaman 13:26"
+        },
+        {
+          "group": "restoration",
+          "source": "Mosiah 11; Latter-day Saint edition footnotes",
+          "date": "c. 150 BC; published 1830",
+          "text": "At v. 4, where the rulers cry and the LORD will not hear, the footnote points to Abinadi's warning to King Noah's people that when they cry, the Lord will be slow to hear. On the dark night that falls on the prophets (v. 6), the notes add D&C 112:23, where darkness covers the earth and gross darkness the minds of the people. The heading reads the chapter as a curse brought by priests who teach for hire and prophets who divine for money.",
+          "cite": "Micah 3 heading; 3:4a, 6a; Mosiah 11:24; D&C 112:23"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Targum makes the prophets of v. 5 explicitly “false prophets”: whoever feeds them meat, they prophesy peace over him. Micah's own claim in v. 8 becomes being filled with the strength of the spirit of prophecy from before the LORD. In v. 11 the leaders lean on the Memra, the LORD's Word, and say that his Shekhinah is among them. In v. 12 it spells out what the KJV calls “the mountain of the house”: the mount of the sanctuary house will become a thicket of the forest.",
+          "cite": "Targum Jonathan on Micah 3:5, 8, 11 (Aramaic, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Shabbat 139a and Yoma 9b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yose ben Elisha taught that when many troubles come on a generation, one should examine Israel's judges, since every calamity comes through them, and he quotes vv. 9–11. The Gemara adds that though they were wicked, they trusted in God, so God brought three calamities to match their three sins: Zion plowed, Jerusalem heaps, and the temple mount a forest (v. 12). Yoma 9b uses the same reading to explain why the First Temple fell, and its count of three bribes, fees and payments matches the three groups of v. 11. Shabbat 139a goes on to Isaiah's promise of restored judges (see Isaiah 1).",
+          "cite": "b. Shabbat 139a; b. Yoma 9b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Makkot 24b; Sifre Deuteronomy",
+          "date": "c. AD 500 (compiled)",
+          "text": "In the story of Rabbi Akiva laughing at a fox in the ruined Holy of Holies (see Isaiah 8), v. 12 is quoted as the prophecy of Uriah, the priest named in Isaiah 8:2. The earlier telling in Sifre Deuteronomy quotes the words in the form Jeremiah 26:18 gives them and still asks, what did Uriah say? The verse that Jeremiah's elders credit to Micah is here given to another man of the same generation of the eighth century, without explanation. Since this threat had come true, Akiva reasoned, Zechariah's promise of old men again sitting in Jerusalem's streets would come true too.",
+          "cite": "b. Makkot 24b; Sifre Deuteronomy 43; Isaiah 8:2; Zechariah 8:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Taanit 4:6",
+          "date": "c. AD 200",
+          "text": "Among the five disasters remembered on the Ninth of Av, the Mishnah lists the capture of Betar and the plowing of the city, the Romans' sign that Jerusalem would never be rebuilt. For readers who knew v. 12, “Zion shall be plowed as a field” had happened twice, once with the Babylonians and again after the revolt against Rome.",
+          "cite": "m. Taanit 4:6"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the cannibal picture of vv. 2–3 as butchery: the rulers crack the bones open to get at the marrow and break up the limbs the way cuts of meat are broken for the pot, and the caldron is the kind of kettle a household cooked in. On v. 5 the prophets “bite with their teeth” because they eat the flesh of fatted animals that the people who stray after them provide. When they are fed, they herald peace, so the bribe and the oracle are one transaction.",
+          "cite": "Rashi on Micah 3:3, 5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius of Caesarea, Proof of the Gospel",
+          "date": "c. AD 315",
+          "text": "Eusebius quotes vv. 9–12 and says the prophecy was fully fulfilled only after the treatment of Christ, centuries after Micah. In his own day, he writes, Mount Zion was a Roman farm like the rest of the country, and “with my own eyes I have seen the bulls plowing there.” Jerusalem itself, he adds, had become a storehouse of fruit where its old glory once stood. He treats the plowed hill as something a Christian visitor to Palestine could go and see, a visible proof set beside the written prophecy.",
+          "cite": "Demonstratio Evangelica 8.3 (Ferrar, 1920)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Right after the threat that the temple hill will become a forest, Micah sees it raised above every mountain. The nations climb it to learn the LORD's ways, he judges between them, and they beat their swords into plowshares. Every man sits under his own vine and fig tree, and no one frightens him. The LORD gathers the lame and the driven out into a remnant, and the old dominion comes back to the tower of the flock. Then the chapter returns to the present: Zion in labor pains, going out to Babylon and redeemed there, and many nations gathered to gloat over her.\n\nNotice what Micah's copy of the oracle says that Isaiah's does not. The strong nations being judged are “afar off” (v. 3), and v. 5 admits that for now “all people will walk every one in the name of his god,” while Israel walks in the name of the LORD.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Micah (1:1). Verses 1–3 appear almost word for word in Isaiah 2:2–4, so the vision belonged to Micah and his older contemporary Isaiah alike."
+        },
+        {
+          "label": "Date written",
+          "text": "Traditionally under Hezekiah, about 715–700 BC, when Babylon was a rebel ally of Judah (2 Kings 20:12). Many scholars date v. 10's journey to Babylon after the exile of 586 BC."
+        },
+        {
+          "label": "First audience",
+          "text": "Jerusalem, addressed as “daughter of Zion” (vv. 8, 10, 13), after the threats against its leaders in ch. 3."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Isaiah 2:2–4 and 2 Nephi 12:2–4 (vv. 1–3); Joel 3:10 (swords and plowshares reversed); 1 Kings 4:25 (every man under his vine); 3 Nephi 20:18–19 (vv. 12–13)."
+        }
+      ],
+      "hermeneutics": "The “strong hold of the daughter of Zion” in v. 8 is, in Hebrew, the Ophel, the name of the ridge between David's old city and the temple mount, where the palace and its fortifications stood. Micah's own kings worked on it: Jotham “on the wall of Ophel … built much” (2 Chronicles 27:3), and Manasseh later surrounded it and raised it “a very great height” (33:14). Micah gives this fortified hill a shepherd's name, “tower of the flock,” the kind of watchtower Jacob camped beside near Bethlehem (Genesis 35:21). The “first dominion” promised to it is the kingdom as David held it, and the shepherd picture leads straight into the ruler from Bethlehem in 5:2–4.\n\nThe last speech (vv. 11–13) borrows the threshing floor. Sheaves were piled on a flat, hard floor and oxen or sledges were driven over them until the grain came loose. The law forbade muzzling the ox at the work (Deuteronomy 25:4), and Amos condemns Damascus for threshing Gilead “with threshing instruments of iron” (Amos 1:3). The nations gather to stare at a ruined Zion, but they have only been piled up like sheaves. Zion becomes the ox, with a horn of iron and hoofs of brass, and treads them out. What the nations took by plunder, “their gain,” is then given to the Lord of the whole earth.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "The LORD's mountain raised; nations learn, judge, disarm"
+        },
+        {
+          "range": "4:4-5",
+          "label": "Every man under his vine; Israel walks in the LORD's name"
+        },
+        {
+          "range": "4:6-7",
+          "label": "The lame and outcast gathered into a remnant"
+        },
+        {
+          "range": "4:8",
+          "label": "Tower of the flock: the first dominion returns"
+        },
+        {
+          "range": "4:9-10",
+          "label": "Now: Zion in labor, taken to Babylon, redeemed there"
+        },
+        {
+          "range": "4:11-13",
+          "label": "Now: nations gathered as sheaves; Zion threshes them"
+        },
+        {
+          "range": "5:1",
+          "label": "Now: siege, and the judge of Israel struck on the cheek",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A vision of the last days (vv. 1–8), then speeches that each begin “now” (vv. 9, 11 and KJV 5:1) and move from present distress to rescue.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-5",
+            "text": "The mountain raised; peace among nations"
+          },
+          {
+            "label": "2",
+            "ref": "4:6-8",
+            "text": "The lame gathered; the kingdom restored"
+          },
+          {
+            "label": "3",
+            "ref": "4:9-10",
+            "text": "Now: labor pains and Babylon"
+          },
+          {
+            "label": "4",
+            "ref": "4:11-13",
+            "text": "Now: the nations threshed"
+          },
+          {
+            "label": "5",
+            "ref": "5:1",
+            "text": "Now: the judge struck"
+          }
+        ],
+        "notes": [
+          "**Now:** the Hebrew *attah* comes four times (vv. 9, 10, 11 and KJV 5:1, which is 4:14 in the Hebrew Bible). The last-days vision is answered by what Zion faces now.",
+          "**Gathering:** God gathers the lame and the outcast (v. 6), the nations gather against Zion (v. 11), and God gathers the nations like sheaves (v. 12).",
+          "**Beside Isaiah:** where Isaiah has all nations flowing and many people going, Micah has people flowing and many nations coming, and the judged nations are “strong … afar off.” Micah alone adds vv. 4–5."
+        ]
+      },
+      "unit": {
+        "current": "mountain",
+        "notes": [
+          "The chapter opens with the same words that ended ch. 3, “the mountain of the house,” and lifts up the hill that was to become a forest. It runs into 5:1, the third “now,” where the judge of Israel is struck on the cheek.",
+          "**Forward:** the struck judge in 5:1 sets up the ruler from Bethlehem in 5:2, and the remnant of v. 7 becomes the remnant of Jacob among the nations in 5:7–8."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "3 Nephi 20",
+          "date": "c. AD 34; published 1830",
+          "text": "Jesus quotes vv. 12–13 to the Nephites, right after his use of Micah 5:8–9 about the remnant of Jacob; in Micah, God gathers the hostile nations like sheaves so that Zion can thresh them. In Jesus' version God gathers his own people like sheaves into the floor, and the horn of iron and hoofs of brass belong to the people with whom the Father has covenanted, so the threshing is done by the gathered, not to them. He closes the quotation with a line of his own: “And behold, I am he who doeth it.”",
+          "cite": "3 Nephi 20:18–19; Micah 4:13a"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "1979 (English edition); revised 2013",
+          "text": "The heading reads the chapter as the last days, when the temple will be built, Israel will gather to it, and the Lord will reign in Zion. On v. 5, where every people walks in the name of its god, the footnote points to the eleventh Article of Faith, which allows all people to worship “how, where, or what they may,” and to D&C 134:7 on religious freedom. At v. 10 the journey to Babylon is linked to Lehi's vision of Jerusalem's captives (1 Nephi 1:13) and to Mulek's party, who left Jerusalem when Zedekiah was taken there (Omni 1:15). On the law going forth from Zion, the notes add D&C 58:13, where the testimony goes forth from Zion.",
+          "cite": "Micah 4 heading; 4:2c, 5a, 10b; Articles of Faith 1:11; D&C 58:13; 134:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Targum turns the tower of the flock in v. 8 into a person. It addresses the Messiah of Israel, “hidden because of the sins of the congregation of Zion,” and promises that the kingdom will come to him. It reads the Hebrew *ophel* as darkness, hence hiddenness, so the fortified hill becomes a Messiah kept out of sight until his people are fit to receive him. Another Targum places the Messiah's revealing at the tower of Edar itself, where Jacob camped (see Genesis 35).",
+          "cite": "Targum Jonathan on Micah 4:8 (Aramaic, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reports the Targum's Messiah on v. 8 and then offers a plainer reading: the tower of the flock is the temple and the Ophel a mighty tower, as in Isaiah 32:14. The “first dominion” is the whole kingdom of the house of David as it was before it split, and the limping and scattered ones of v. 6 gather to it. On v. 1 he pictures the peoples streaming together “like rivers flowing into the sea.”",
+          "cite": "Rashi on Micah 4:1, 8"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan and Rashi on v. 5",
+          "date": "4th–5th century AD; 11th century",
+          "text": "Where the KJV has all people walking every one in the name of his god, the Targum and Rashi after it supply a destination: the nations go to destruction because they worshipped idols. Rashi says plainly that he follows the Targum. Their reading turns v. 5 from a statement about the present, in which Israel holds to its God while others hold to theirs, into a threat. The Hebrew itself has no verb of destruction; it says only that the peoples walk.",
+          "cite": "Rashi on Micah 4:5; Targum Jonathan on Micah 4:5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155–160",
+          "text": "Justin quotes vv. 1–7 in full and says Trypho's teachers agree the passage speaks of the Christ, but hold that he has not yet come. Justin answers with two comings, one in suffering and one in glory. Christians, he says, once full of war, have already turned their weapons into plowshares. He reads the vine and fig tree of v. 4 as each man “possessing his own married wife” in peace.",
+          "cite": "Dialogue with Trypho 109–110 (ANF 1, newadvent.org)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius of Caesarea, Proof of the Gospel",
+          "date": "c. AD 315",
+          "text": "Eusebius takes vv. 1–4 as a picture of “the deepest peace,” with no more patchwork of separate governments and every farmer resting under his vine and fig tree. Such a state of things, he argues, came only under the Roman Empire from the Saviour's birth onward. For him that proves the prophet meant the time of Christ's coming, when the new law and word of the new covenant went out from Jerusalem. Where Ibn Ezra, reading Isaiah, found no age without war (see Isaiah 2), Eusebius found the promised peace already in the empire around him.",
+          "cite": "Demonstratio Evangelica 8.3 (Ferrar, 1920)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 108",
+          "date": "AD 404",
+          "text": "In his memorial to Paula, Jerome follows her pilgrimage from Bethlehem down to the tower of Edar, “the tower of the flock,” near the town. There, he writes, Jacob had fed his flocks, and there the shepherds keeping watch by night heard the angels sing glory to God (Luke 2:8–14). For Jerome, Micah's tower and the Christmas shepherds stood on the same ground, a link that ties v. 8 to the Bethlehem prophecy that follows in ch. 5.",
+          "cite": "Letter 108.10 (NPNF 2.6, newadvent.org)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "Jerusalem is under siege and its judge is struck on the cheek. Then Micah turns to little Bethlehem Ephratah, too small to count among Judah's clans, and promises that a ruler in Israel will come from it, one whose goings forth are from of old. Israel is given up until a woman in labor gives birth; then the ruler stands and feeds his flock in the LORD's strength, and he is their peace when the Assyrian invades. The remnant of Jacob will be among the nations like dew from the LORD and like a lion among sheep. In that day the LORD will cut off Israel's own horses, chariots, fortresses, sorcery and idols.\n\nNotice the verb “cut off.” In v. 9 it falls on Israel's enemies, and in vv. 10–13 it turns four times on what Israel trusts in.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Micah (1:1). Hebrew Bibles number KJV 5:1 as 4:14 and KJV 5:2–15 as 5:1–14."
+        },
+        {
+          "label": "Date written",
+          "text": "Traditionally under Hezekiah, about 715–700 BC, when Assyria was the threat named in vv. 5–6. Some scholars date the ruler oracle later."
+        },
+        {
+          "label": "First audience",
+          "text": "Besieged Jerusalem (v. 1), then the people promised a ruler from David's clan town (v. 2)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Matthew 2:5–6 and John 7:42 (v. 2); 3 Nephi 20:16–17 (vv. 8–9); 3 Nephi 21:12–21 (vv. 8–15); Isaiah 7:14 and 9:6–7 (a birth and a ruler)."
+        }
+      ],
+      "hermeneutics": "The KJV's “thousands of Judah” are clans. A tribe was divided into units called *eleph*, “thousand,” each in theory able to raise a thousand men. Gideon pleads that his *eleph*, the KJV's “family,” is the poorest in Manasseh and he the least in his father's house (Judges 6:15), and Samuel lines Israel up “by your tribes, and by your thousands” to choose a king (1 Samuel 10:19). Bethlehem was too small to count as a unit of its own. David came from there, the youngest of eight sons of “that Ephrathite of Beth-lehem-judah” (1 Samuel 17:12). The promise reaches past Jerusalem's palace to the starting point of the dynasty. Matthew's quotation reverses the sense, “not the least,” because the ruler's birth has made the town great.\n\nThe “seven shepherds, and eight principal men” of v. 5 use a pattern of Hebrew poetry: a number, then one more, meaning enough and to spare. Amos's “three transgressions … and for four” works the same way (Amos 1:3), and so does “give a portion to seven, and also to eight” (Ecclesiastes 11:2). The verse does not count leaders; it promises that Judah will have more than enough of them.\n\nThe list of things cut off in vv. 10–14 follows the law. Deuteronomy warns the king not to multiply horses (Deuteronomy 17:16), and the “soothsayers” and “witchcrafts” of v. 12 use the same Hebrew roots as the “observer of times” and “witch” banned in Deuteronomy 18:10.",
+      "breakdown": [
+        {
+          "range": "5:1",
+          "label": "Siege, and the judge of Israel struck on the cheek"
+        },
+        {
+          "range": "5:2",
+          "label": "Bethlehem Ephratah: the ruler whose goings forth are of old"
+        },
+        {
+          "range": "5:3-4",
+          "label": "Given up until she that travails brings forth; he feeds the flock"
+        },
+        {
+          "range": "5:5-6",
+          "label": "He shall be the peace: shepherds raised against Assyria"
+        },
+        {
+          "range": "5:7-9",
+          "label": "The remnant of Jacob: dew among peoples, lion among sheep"
+        },
+        {
+          "range": "5:10-15",
+          "label": "In that day: Israel's horses, forts, sorcery and idols cut off"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A humiliated judge (v. 1) is answered by a ruler from Bethlehem (vv. 2–6), whose people are pictured twice as the remnant (vv. 7–9), before a purge of Israel's own defenses (vv. 10–15).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1",
+            "text": "Judge struck"
+          },
+          {
+            "label": "2",
+            "ref": "5:2-6",
+            "text": "Ruler from Bethlehem; peace against Assyria"
+          },
+          {
+            "label": "3",
+            "ref": "5:7-9",
+            "text": "Remnant: like dew, like a lion"
+          },
+          {
+            "label": "4",
+            "ref": "5:10-15",
+            "text": "Israel purged; nations judged"
+          }
+        ],
+        "notes": [
+          "**Two similes:** vv. 7 and 8 open alike, with the remnant of Jacob “in the midst of many people,” then give opposite pictures, dew that waits for no one and a lion that no one can stop.",
+          "**Cut off:** the Hebrew *karat* comes five times, first on Israel's enemies (v. 9), then on Israel's horses, cities, witchcrafts and images (vv. 10–13).",
+          "**Judge and ruler:** the judge struck “with a rod” (v. 1) stands against the ruler who “shall stand and feed” in the LORD's strength (v. 4)."
+        ]
+      },
+      "unit": {
+        "current": "bethlehem",
+        "notes": [
+          "Verse 1 is the last of three speeches beginning “now” (4:9, 11), and Hebrew Bibles place it at the end of ch. 4. The remnant of vv. 7–8 picks up the remnant gathered in 4:7.",
+          "**Forward:** 6:1 opens a new speech, the LORD's lawsuit with his people, with no word about the ruler. The book's last verses return to the shepherd image (7:14)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "3 Nephi 21",
+          "date": "c. AD 34; published 1830",
+          "text": "Jesus quotes vv. 8–15 to the Nephites with changes that redirect the purge. In Micah the horses and chariots to be cut off are Israel's own, but Jesus puts a new line before them, “wo be unto the Gentiles except they repent,” so the horses, forts, sorceries and idols become the Gentiles'. He then adds that whoever will not repent and come to the Beloved Son will be cut off from among the LORD's people, and Micah's closing vengeance on the heathen falls on them as though they were heathen too. Small changes run through the quotation, such as witchcrafts cut off from the land rather than from the hand.",
+          "cite": "3 Nephi 21:12–21"
+        },
+        {
+          "group": "restoration",
+          "source": "3 Nephi 16 and 20; D&C 87",
+          "date": "c. AD 34; published 1830; 1832",
+          "text": "Twice before, Jesus uses the lion of v. 8 as a warning to the Gentiles: if they do not repent after receiving the gospel, the remnant of the house of Jacob will go through among them and tread them down (3 Nephi 16:15; 20:15–16). The footnote on v. 8 gathers these passages with D&C 87:5, where the remnants left in the land “shall vex the Gentiles with a sore vexation.” The heading speaks of the remnant triumphing gloriously over the Gentiles in the last days. In these passages the lion is no longer Judah resisting Assyria but scattered Israel standing among the nations.",
+          "cite": "Micah 5 heading; 5:8c; 3 Nephi 16:15; 20:15–17; D&C 87:5"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Matthew 3",
+          "date": "1831–1833",
+          "text": "In Joseph Smith's revision of Matthew's account, the scribes' answer to Herod quotes v. 2 with new words: out of Bethlehem a prince will be born, and out of it “shall come the Messiah, who shall save my people Israel.” The revision also says that Herod greatly feared, yet did not believe the prophets. The Latter-day Saint edition's footnote on v. 2 cites the revision beside Matthew 2:6.",
+          "cite": "JST Matthew 3:4–6; Micah 5:2c"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Targum names the ruler of v. 2 outright: “from you shall come forth before me the Messiah,” who will exercise dominion over Israel. His goings forth from of old become a name spoken from of old, from the days of eternity. Where the Hebrew speaks of the ruler's origins, the Targum speaks of a Messiah named before the world began, a teaching it shares with other rabbinic readings of Psalm 72:17 (see Psalm 72).",
+          "cite": "Targum Jonathan on Micah 5:1 (Heb.; KJV 5:2) (Aramaic, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi says Bethlehem was David's town and that by rights it should have been the lowliest of Judah's clans “because of the stigma of Ruth the Moabitess.” From it will come the Messiah son of David, the stone the builders rejected (Psalm 118:22). On the seven shepherds and eight princes he admits candidly that the rabbis named them in Sukkah but that he does not know where they found the names. The peace of v. 5, he says, will be a complete peace, unlike earlier redemptions that troubles followed.",
+          "cite": "Rashi on Micah 5:1, 4 (Heb.; KJV 5:2, 5)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah 52b",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Gemara names the seven shepherds of v. 5: David in the middle, Adam, Seth and Methuselah on his right, and Abraham, Jacob and Moses on his left. The eight princes are Jesse, Saul, Samuel, Amos, Zephaniah, Zedekiah, the Messiah and Elijah. The list turns Micah's poetic numbers into a council of Israel's founders and prophets, gathered around David to face the last enemy.",
+          "cite": "b. Sukkah 52b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 98b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rav taught that the son of David will not come until the Roman kingdom has spread over the whole land of Israel for nine months. His proof is v. 3: God gives them up “until the time that she which travaileth hath brought forth.” Once a span as long as a pregnancy has passed, redemption follows, so Micah's labor pains became a way of reckoning the Messiah's arrival.",
+          "cite": "b. Sanhedrin 98b"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, First Apology",
+          "date": "c. AD 155",
+          "text": "Justin quotes v. 2 for a Roman audience and adds a note of geography: Bethlehem is a village in Judea thirty-five stadia, about four miles, from Jerusalem. He tells his readers they can confirm the birth there from the census registers made under Cyrenius, the Quirinius of Luke 2:2. The prophecy is backed with what he presents as a public record.",
+          "cite": "First Apology 34 (ANF 1, newadvent.org)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen, Against Celsus",
+          "date": "c. AD 248",
+          "text": "Origen answers Celsus with v. 2 and with what visitors could see. At Bethlehem, he writes, people still show the cave where Jesus was born and the manger where he was wrapped, and the place is talked of even among those hostile to the faith. Before Jesus came, he adds, the chief priests and scribes taught that the Christ would be born in Bethlehem, though after his coming some tried to suppress that reading.",
+          "cite": "Contra Celsum 1.51 (ANF 4, newadvent.org)"
+        }
+      ]
+    },
+    "6": {
+      "overview": "The LORD calls the mountains to hear his case against his people. He asks what he has done to weary them, and answers by recalling what he did: brought them out of Egypt, sent Moses, Aaron and Miriam, and turned Balaam's curse in the days of Balak. A worshipper asks what would be enough, from yearling calves up to his own firstborn, and is told he already knows: to do justly, love mercy and walk humbly with his God. Then the LORD's voice cries to the city about short measures, rigged scales, violent rich men and lying tongues. They will eat and not be filled, sow and not reap, because they keep the statutes of Omri and the works of Ahab's house.\n\nNotice the voice of “O my people” (vv. 3, 5). The lawsuit opens as a hurt question, not an accusation.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Micah (1:1). Some scholars assign chs. 6–7 to a later disciple; the book's heading claims them for Micah."
+        },
+        {
+          "label": "Date written",
+          "text": "Not dated. The charges fit Judah in the late eighth century BC; the reference to Omri and Ahab (v. 16) suits a time when the northern kingdom's ways were still a live example."
+        },
+        {
+          "label": "First audience",
+          "text": "“His people” and “Israel” (v. 2), then “the city” (v. 9), most likely Jerusalem."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Numbers 22–24 (Balak and Balaam); 1 Samuel 15:22, Hosea 6:6 and Amos 5:21–24 (sacrifice and obedience); Deuteronomy 28:38–40 (futility curses); Matthew 23:23 (judgment, mercy, faith)."
+        }
+      ],
+      "hermeneutics": "The worshipper's offers in vv. 6–7 climb from the normal to the forbidden. Yearling calves were the standard burnt offering. Thousands of rams belong to a king's dedication, as when Solomon offered twenty-two thousand oxen and a hundred and twenty thousand sheep at the temple (1 Kings 8:63). Rivers of oil exaggerate further. The firstborn was no rhetorical flourish in Micah's Judah: Ahaz “made his son to pass through the fire” (2 Kings 16:3), and Manasseh after him did the same (21:6). The answer in v. 8 does not top the bid. It sets the whole scale aside for three things any Israelite already knew.\n\nVerses 14–15 are futility curses: eat and not be satisfied, sow and not reap, press olives and not anoint, tread grapes and not drink. The pattern was a standard way to end a covenant. The Law uses it (Leviticus 26:26; Deuteronomy 28:38–40), and an Aramaic treaty from Sefire in Syria, about 750 BC, curses a faithless vassal the same way, with mares suckling a foal that is never satisfied. Micah's hearers would recognize the language of a broken treaty.\n\n“The statutes of Omri” and “the house of Ahab” (v. 16) named the northern dynasty that Elijah fought. Its best-remembered crime was Naboth's vineyard, taken by false witnesses so the king could add it to his land (1 Kings 21). Micah had accused Judah's landowners of the same thing (2:2).",
+      "breakdown": [
+        {
+          "range": "6:1-2",
+          "label": "The mountains summoned to hear the LORD's case"
+        },
+        {
+          "range": "6:3-5",
+          "label": "O my people, what have I done? Egypt, Moses, Balaam"
+        },
+        {
+          "range": "6:6-7",
+          "label": "The worshipper's question: calves, rams, oil, firstborn"
+        },
+        {
+          "range": "6:8",
+          "label": "Do justly, love mercy, walk humbly with thy God"
+        },
+        {
+          "range": "6:9-12",
+          "label": "The city's scant measures, false balances, violent rich"
+        },
+        {
+          "range": "6:13-15",
+          "label": "Eat and not be filled, sow and not reap"
+        },
+        {
+          "range": "6:16",
+          "label": "The statutes of Omri: a desolation and a hissing"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A lawsuit in two halves: the LORD's case and the people's question (vv. 1–8), then the charge against the city and its sentence (vv. 9–16).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-5",
+            "text": "The LORD's case: what I have done"
+          },
+          {
+            "label": "2",
+            "ref": "6:6-8",
+            "text": "The answer: what the LORD requires"
+          },
+          {
+            "label": "3",
+            "ref": "6:9-12",
+            "text": "The charge: the city's fraud"
+          },
+          {
+            "label": "4",
+            "ref": "6:13-16",
+            "text": "The sentence: futility and desolation"
+          }
+        ],
+        "notes": [
+          "**Controversy:** the Hebrew *riv*, a lawsuit, appears twice in v. 2, “the LORD's controversy” and “a controversy with his people.”",
+          "**My people:** the phrase comes at vv. 3, 5 and 16, framing the case: the LORD pleads with his people, and at the end they bear their reproach.",
+          "**Five times not:** vv. 14–15 repeat the Hebrew “not” five times, a string of efforts each with no result."
+        ]
+      },
+      "unit": {
+        "current": "what-require",
+        "notes": [
+          "“Hear ye now” (v. 1) opens the book's third section, as “Hear” opened 1:2 and 3:1. Its pattern repeats the earlier ones: charge and sentence, then in ch. 7 hope.",
+          "**Back and forward:** the false measures of vv. 10–11 recall Amos 8:5, and the lament that follows in 7:1–6 shows the same society from the inside, where no one can be trusted."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "D&C 64; Latter-day Saint edition footnotes",
+          "date": "revealed 1831",
+          "text": "The footnote on v. 8 points to the revelation that says, “the Lord requireth the heart and a willing mind,” promising that the willing and obedient will eat the good of the land of Zion. The heading reads the chapter the same way: the people have not served the Lord in spirit and in truth and must act righteously, love mercy and walk humbly before him. On the worshipper's offers in v. 7 the notes add 1 Samuel 15:22 and Hebrews 10:6, where God has no pleasure in burnt offerings.",
+          "cite": "Micah 6 heading; 6:7a, 8a; D&C 64:34; 1 Samuel 15:22; Hebrews 10:6"
+        },
+        {
+          "group": "restoration",
+          "source": "Alma 29",
+          "date": "c. 76 BC; published 1830",
+          "text": "On v. 4, where the LORD recalls bringing Israel out of Egypt, the footnote sends the reader to Alma's psalm. Alma, having wished he were an angel who could cry repentance to every people, turns instead to memory: “I have always remembered the captivity of my fathers,” and the same God who delivered them out of Egypt delivered his own people from bondage. Micah's God uses remembered deliverance as evidence in his lawsuit; Alma uses it to steady his own work.",
+          "cite": "Micah 6:4a; Alma 29:11–12"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Targum gives each leader named in v. 4 a role: Moses to teach the tradition of the judgments, Aaron to atone for the people, and Miriam to instruct the women. On v. 8 it reads “love mercy” as loving acts of kindness, the rabbinic *gemilut chasadim*, and “walk humbly” as being modest to walk in the fear of God. Where the Hebrew simply lists the three leaders, the Targum turns them into a pattern of teaching, atonement and instruction that covers the whole people.",
+          "cite": "Targum Jonathan on Micah 6:4, 8 (Aramaic, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Makkot 24a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Simlai counts 613 commandments given to Moses and then traces how later prophets gathered them into fewer principles: David into eleven and Isaiah into six (see Psalm 15; Isaiah 33). Then “Micah came and established the 613 mitzvot upon three,” the three of v. 8. The chain goes on to two and then to one (see Amos 5). In this list Micah's verse is the point where the whole law first fits into a single sentence, and each of his three clauses stands for a whole field of commandments.",
+          "cite": "b. Makkot 24a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah 49b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Elazar explains each clause of v. 8. To do justly is justice; to love mercy is acts of kindness; and to walk humbly with God is to bury the poor dead and escort a poor bride to her wedding canopy without fanfare. The Gemara draws a conclusion from the lesser to the greater: if duties done before crowds, like funerals and weddings, must be done humbly, then charity and study, done in private, should be more private still.",
+          "cite": "b. Sukkah 49b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi takes “walk humbly” as walking discreetly with God, and adds a teaching from the Pesikta. When one person wrongs another, making peace needs witnesses and public appeasement. God asks only that the sinner return to him privately, between the two of them. On this reading v. 8 answers vv. 6–7 directly: the worshipper offered a public spectacle, and God asked for something no one else would see.",
+          "cite": "Rashi on Micah 6:8"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew 23",
+          "date": "1st century AD",
+          "text": "Jesus condemns scribes and Pharisees who tithe mint, anise and cummin but have left “the weightier matters of the law, judgment, mercy, and faith.” The list closely resembles v. 8, with justice and mercy named first and faith in place of walking humbly with God. Jesus does not drop the tithe, though; he tells them they ought to have done both. He ranks outward observance below the inward duties without abolishing it.",
+          "cite": "Matthew 23:23"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, The City of God",
+          "date": "AD 413–426",
+          "text": "Augustine quotes vv. 6–8 in his discussion of sacrifice. God does not require sacrifices for their own sake, he argues, but the things they signify: the outward offering is a sign of the inward sacrifice of a contrite heart and a life given to God. Micah's worshipper, offering more and more animals, had mistaken the sign for the thing.",
+          "cite": "City of God 10.5 (NPNF 1.2, newadvent.org)"
+        },
+        {
+          "group": "early-christian",
+          "source": "The Reproaches (Improperia)",
+          "date": "liturgical; earliest manuscript c. AD 880",
+          "text": "The Good Friday Reproaches, sung during the veneration of the cross in the Roman rite, open with the Latin of v. 3: *Popule meus, quid feci tibi?*, “O my people, what have I done to thee?” Christ speaks from the cross, recalling in Micah's manner what he did for Israel, the Exodus and the manna, and setting beside each gift the suffering he received in return. The Catholic Encyclopedia dates the first part to an antiphonary of Senlis around 880 and the rest to the eleventh century.",
+          "cite": "Catholic Encyclopedia (1910), “Improperia,” newadvent.org"
+        }
+      ]
+    },
+    "7": {
+      "overview": "Micah laments like a gleaner who comes after the harvest and finds no cluster left: the godly man has perished, rulers and judges take bribes, and no one can trust a friend, a wife, or a son. Then he turns: “I will look unto the LORD.” Jerusalem speaks to her enemy, admitting her sin but sure that the LORD will bring her out to the light. A promise of rebuilt walls and of exiles returning from Assyria to Egypt follows, then a prayer that God will shepherd his flock in Bashan and Gilead as in the days of old. The book ends in praise: who is a God like thee, who pardons iniquity and casts all sins into the depths of the sea?\n\nNotice how the last question echoes the prophet's name. *Micah* means “Who is like the LORD?”, and the book closes by asking it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Micah (1:1). Many scholars treat vv. 8–20 as a later liturgy added to Micah's lament; others read the whole chapter as his."
+        },
+        {
+          "label": "Date written",
+          "text": "Not dated. Verses 1–6 fit Micah's own time; the rebuilt walls and returning exiles of vv. 11–12 are dated by some after 586 BC."
+        },
+        {
+          "label": "First audience",
+          "text": "Jerusalem and Judah; in vv. 8–10 the city speaks in the first person to an enemy who asked “Where is the LORD thy God?”"
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Matthew 10:35–36 and Luke 12:53 (v. 6); Exodus 34:6–7 and Jonah 4:2 (vv. 18–19); Luke 1:55, 72–73 (v. 20)."
+        }
+      ],
+      "hermeneutics": "Micah's opening picture comes from the end of harvest. The Law told farmers not to strip their vines or go back over them; what was left belonged to the poor, the stranger, the fatherless and the widow (Leviticus 19:10; Deuteronomy 24:21). Micah comes like one of those gleaners after the pickers have finished and finds no cluster and no early fig. The prophet who demanded justice for the poor is now the poor man at the edge of the vineyard, and what he cannot find is a good man (v. 2).\n\nVerses 5–6 assume the Israelite household, where several generations lived together under the father. Sons brought their wives home, so a daughter-in-law lived beside her mother-in-law, and a man's “house” meant the whole working family. When Micah says that a man's enemies are the men of his own house, he means the people he ate, worked and slept beside. The failure he described among rulers and judges (v. 3) has reached the smallest unit of society.\n\nThe prayer of v. 14 names Bashan and Gilead, rich pasture east of the Jordan famous for its cattle. Those were among the first lands Israel lost to Assyria: Tiglath-pileser III took Gilead and carried the eastern tribes away in the 730s BC (2 Kings 15:29; 1 Chronicles 5:26). Asking that the flock feed there “as in the days of old” asks for the return of what the empire had taken in Micah's own lifetime.",
+      "breakdown": [
+        {
+          "range": "7:1-4",
+          "label": "The gleaner's lament: no good man, bribed rulers"
+        },
+        {
+          "range": "7:5-6",
+          "label": "Trust no friend; a man's enemies are his own house"
+        },
+        {
+          "range": "7:7-10",
+          "label": "I will look unto the LORD: Zion answers her enemy"
+        },
+        {
+          "range": "7:11-13",
+          "label": "Walls rebuilt; exiles coming from Assyria to the river"
+        },
+        {
+          "range": "7:14-17",
+          "label": "Prayer: feed thy flock; wonders as from Egypt"
+        },
+        {
+          "range": "7:18-20",
+          "label": "Who is a God like thee? Sins cast into the sea"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A lament (vv. 1–6) turns at v. 7 into a sequence of confidence, promise, prayer and hymn, each answering the despair of the opening.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "7:1-6",
+            "text": "Lament: no one to trust"
+          },
+          {
+            "label": "2",
+            "ref": "7:7-10",
+            "text": "Confidence: the LORD my light"
+          },
+          {
+            "label": "3",
+            "ref": "7:11-13",
+            "text": "Promise: walls and returning exiles"
+          },
+          {
+            "label": "4",
+            "ref": "7:14-17",
+            "text": "Prayer: shepherd thy people"
+          },
+          {
+            "label": "5",
+            "ref": "7:18-20",
+            "text": "Hymn: who is like thee?"
+          }
+        ],
+        "notes": [
+          "**The name:** the hymn opens *mi el kamokha*, “Who is a God like unto thee?” The question is a play on the prophet's own name, *Mikhah*, “Who is like the LORD?”",
+          "**From Sinai:** “pardoneth iniquity” and “transgression” (v. 18) repeat the Hebrew of the LORD's self-description at Sinai, forgiving iniquity and transgression (Exodus 34:7).",
+          "**Mercy:** the Hebrew *chesed* appears in Micah only at 6:8 (“love mercy”), 7:18 and 7:20. What God asks of his people in ch. 6 is what he is praised for at the end."
+        ]
+      },
+      "unit": {
+        "current": "mercy",
+        "notes": [
+          "The book's third section, opened by the lawsuit of ch. 6, ends here in hope, as the first two ended with promise (2:12–13; chs. 4–5). The remnant of v. 18 picks up the remnant of 2:12, 4:7 and 5:7–8, and the shepherd prayer of v. 14 recalls the ruler who feeds the flock (5:4).",
+          "**Forward:** the next book, Nahum, is an oracle against Nineveh, the Assyria of v. 12."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "1979 (English edition); revised 2013",
+          "text": "The heading reads the chapter as a promise that though Israel has rebelled, the Lord will have mercy on them in the last days and pardon their iniquities. The footnotes link v. 18's God who “delighteth in mercy” to Jeremiah 9:24, where the LORD delights in lovingkindness, judgment and righteousness. Beside v. 19's compassion they place D&C 64:2, where the Lord tells the early Saints he wills that they overcome the world and so will have compassion on them.",
+          "cite": "Micah 7 heading; 7:18c, 19a; Jeremiah 9:24; D&C 64:2"
+        },
+        {
+          "group": "restoration",
+          "source": "2 Nephi 29",
+          "date": "c. 550 BC; published 1830",
+          "text": "On the oath to Abraham in v. 20 the footnote points to Nephi's prophecy of the gathering. There the Lord promises that Israel will be gathered home to the lands of its possessions and his word gathered in one, and that he will show those who fight his word that he covenanted with Abraham “that I would remember his seed forever.” Micah ends the book on the oath to the fathers; Nephi makes the same oath the reason for a latter-day book.",
+          "cite": "Micah 7:20a; 2 Nephi 29:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Rosh Hashanah 17a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Gemara reads vv. 18–19 phrase by phrase. Rabbi Eliezer takes v. 19's subduing of iniquities as God pressing down the side of merits on the scale, so that people in the middle are not condemned. Rava reads “passeth by the transgression” as a rule of reciprocity: whoever lets go of the wrongs done to him has all his own sins passed over. Rav Aha bar Hanina adds a caution from the words about the remnant of his heritage: the pardon is for a remnant, not for every member of the inheritance, like a fat tail that hides a thorn.",
+          "cite": "b. Rosh Hashanah 17a"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Sotah 9:15",
+          "date": "c. AD 200",
+          "text": "The Mishnah's last paragraph describes the generation in the footsteps of the Messiah: insolence will grow, the face of the generation will be like a dog's face, and then it quotes v. 6 almost word for word, a son disgracing his father and a man's enemies being his own household. Its conclusion matches Micah's turn in v. 7: there is no one left to rely on but our Father in heaven.",
+          "cite": "m. Sotah 9:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Targum fills in v. 20 from Genesis. The truth to Jacob is what God swore to him at Bethel, the mercy to Abraham is what he swore between the pieces of the covenant, and the oath to the fathers becomes a plea: remember for us the binding of Isaac, who was bound on the altar before you. On v. 14 it asks God to feed his people by his Word in the world that is to be renewed.",
+          "cite": "Targum Jonathan on Micah 7:14, 20 (Aramaic, Sefaria)"
+        },
+        {
+          "group": "jewish",
+          "source": "Tashlikh",
+          "date": "custom recorded by the 15th century",
+          "text": "On the afternoon of Rosh Hashanah many Jews go to a river, sea or pond and recite vv. 18–20, taking its name from v. 19, “thou wilt cast,” *tashlikh*. The earliest description comes from the Rhineland rabbi Jacob Moellin, the Maharil (d. 1427), who also forbade throwing bread to the fish, at least on the Sabbath. Later custom shakes out the pockets over the water as a sign of sins cast into the depths of the sea.",
+          "cite": "Maharil, Minhagim (Hilkhot Rosh Hashanah)"
+        },
+        {
+          "group": "jewish",
+          "source": "Yom Kippur afternoon reading",
+          "date": "Talmudic reading; addition by later custom",
+          "text": "The Talmud assigns Jonah as the prophetic reading of the Yom Kippur afternoon service (see Jonah 1). By later custom, the reading does not end with Jonah's last verse but adds vv. 18–20, so the fast day's reading closes with God pardoning iniquity and casting sins into the sea. The same three verses also end the reading for the Sabbath of Return between the New Year and Yom Kippur (see Hosea 14).",
+          "cite": "b. Megillah 31a; Ashkenazi and Sephardi lectionary custom"
+        },
+        {
+          "group": "jewish",
+          "source": "Moses Cordovero, Tomer Devorah",
+          "date": "16th century",
+          "text": "The Safed kabbalist's short treatise on imitating God opens with vv. 18–20, finding in their phrases thirteen attributes of mercy that match the thirteen of Exodus 34. Each attribute is then made a rule of conduct: as God bears insult and still sustains the one who offends him, so a person should bear wrongs and keep doing good to the one who did them. For Cordovero the book's last hymn is a pattern for human behavior as well as praise.",
+          "cite": "Tomer Devorah, ch. 1"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew 10; Luke 12",
+          "date": "1st century AD",
+          "text": "Jesus takes up v. 6 when he warns the Twelve that he came “not to send peace, but a sword,” to set a man at variance against his father, the daughter against her mother and the daughter-in-law against her mother-in-law. Micah's picture of a society breaking down becomes the cost of discipleship, with families divided over loyalty to Jesus. Luke's version runs the divisions both ways, father against son and son against father.",
+          "cite": "Matthew 10:34–36; Luke 12:53"
+        },
+        {
+          "group": "early-christian",
+          "source": "Luke 1",
+          "date": "1st century AD",
+          "text": "The two songs at the start of Luke's Gospel close the way Micah does. Mary's song ends with God remembering his mercy “as he spake to our fathers, to Abraham,” and Zacharias praises God for performing the mercy promised to the fathers and the oath sworn to Abraham. The footnotes on v. 20 point to both passages.",
+          "cite": "Luke 1:54–55, 72–73; Micah 7:20b"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Against Heresies",
+          "date": "c. AD 180",
+          "text": "Irenaeus quotes v. 19, “He will turn again, and will have compassion upon us,” to show that the one who saves is God himself, not a lesser power. He credits the verse to Amos, a slip of memory among the Twelve. His point is that only the God who was offended can cast sins into the depths of the sea.",
+          "cite": "Against Heresies 3.20.4 (ANF 1, newadvent.org)"
+        }
+      ]
+    }
+  }
+}

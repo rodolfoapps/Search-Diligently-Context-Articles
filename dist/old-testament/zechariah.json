@@ -1,0 +1,2226 @@
+{
+  "book": "Zechariah",
+  "outline": {
+    "sections": [
+      {
+        "id": "night-visions",
+        "title": "Night visions",
+        "range": "1:1-6:15",
+        "subsections": [
+          {
+            "id": "horsemen-horns",
+            "title": "Horsemen, horns and the measuring line",
+            "range": "1:1-2:13"
+          },
+          {
+            "id": "joshua-lampstand",
+            "title": "Joshua and the lampstand",
+            "range": "3:1-4:14"
+          },
+          {
+            "id": "scroll-crowning",
+            "title": "Flying scroll, ephah, chariots and crowning",
+            "range": "5:1-6:15"
+          }
+        ]
+      },
+      {
+        "id": "fasts",
+        "title": "Questions about fasting",
+        "range": "7:1-8:23",
+        "subsections": [
+          {
+            "id": "fasts",
+            "title": "Fasts turned to feasts",
+            "range": "7:1-8:23"
+          }
+        ]
+      },
+      {
+        "id": "burdens",
+        "title": "Two burdens",
+        "range": "9:1-14:21",
+        "subsections": [
+          {
+            "id": "king-shepherds",
+            "title": "The king on an ass and the shepherds",
+            "range": "9:1-11:17"
+          },
+          {
+            "id": "pierced-day",
+            "title": "The pierced one and the day of the LORD",
+            "range": "12:1-14:21"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "In the second year of Darius, Zechariah calls the returned exiles to turn back to the LORD and not to be like their fathers, who ignored the former prophets and were overtaken by the words they despised (vv. 1–6). Three months later he sees by night a man on a red horse standing among myrtle trees, with red, speckled and white horses behind him. The riders have patrolled the earth and found it quiet. The angel of the LORD asks how long Jerusalem must wait after seventy years, and God answers with comfort: his house will be built and Judah's cities will prosper again. A second vision shows four horns that scattered Judah and four craftsmen sent to throw them down.\n\nWatch the verb “turn.” The call of v. 3, “Turn ye unto me … and I will turn unto you,” is answered in the vision itself: “I am returned to Jerusalem with mercies” (v. 16).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah son of Berechiah, son of Iddo (v. 1). Ezra 5:1 calls him “the son of Iddo,” and Nehemiah 12:16 lists a Zechariah as head of Iddo's priestly house. Many scholars assign chs. 9–14 to a later hand."
+        },
+        {
+          "label": "Date written",
+          "text": "Verse 1: the eighth month of Darius I's second year, about October–November 520 BC. The night visions are dated 24 Shebat (v. 7), about mid-February 519 BC, two months after Haggai's last dated word (Haggai 2:20)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose with short poetic oracles (vv. 14–17). The Hebrew Bible numbers vv. 18–21 as 2:1–4, so Jewish sources cite the horns and craftsmen as Zechariah 2."
+        },
+        {
+          "label": "First audience",
+          "text": "Returned exiles in Jerusalem and Judah under the governor Zerubbabel and the high priest Joshua, with the temple's foundation laid and the building barely begun again (Haggai 1:1; Ezra 5:1–2)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezra 5:1 and 6:14 credit Haggai and Zechariah with moving the rebuilding; Haggai 1–2 is dated to the same year. Malachi 3:7 repeats the promise of v. 3."
+        }
+      ],
+      "hermeneutics": "Verse 7 names the month “Sebat.” That is Shabatu, a month of the Babylonian calendar, which the Jews brought home from exile with names such as Chisleu (7:1), Nisan and Adar. Older books number the months or use older names: Abib for the month of the exodus, Zif and Bul for the founding and finishing of Solomon's temple (Exodus 13:4; 1 Kings 6:1, 38). Zechariah dates God's word by a Persian king's year and a Babylonian month. The date line itself tells the hearers that Judah has no king of its own.\n\nThe riders' report, “all the earth sitteth still, and is at rest” (v. 11), lands at a pointed moment. Darius had spent his first years putting down revolts across the empire (see Ezra 5), and by early 519 BC his realm was quiet. Two months earlier Haggai had promised Zerubbabel that God would shake the heavens and “overthrow the throne of kingdoms” (Haggai 2:21–22). The patrol finds no shaking. The angel's “how long” (v. 12) is the question of a people whose hopes had risen with a crisis that passed, and God's answer is anger at nations “at ease” (v. 15), not news of their fall.\n\nIn Israel's own speech a horn meant strength: Moses blesses Joseph with horns to push the peoples (Deuteronomy 33:17), and the prophet Zedekiah made iron horns to act out Ahab's victory (1 Kings 22:11). The answer to the horns is workmen. When Nebuchadnezzar took Jerusalem in 597 BC he carried off “all the craftsmen and smiths” (2 Kings 24:14), with the same Hebrew word, *charash*, that v. 20 uses. Babylon had emptied Judah of its builders. In the vision God's builders come to break the nations' power.",
+      "breakdown": [
+        {
+          "range": "1:1-6",
+          "label": "Date and call: turn to me, unlike your fathers"
+        },
+        {
+          "range": "1:7-11",
+          "label": "First vision: a rider among the myrtles; the earth at rest"
+        },
+        {
+          "range": "1:12-13",
+          "label": "The angel asks how long; good and comfortable words"
+        },
+        {
+          "range": "1:14-17",
+          "label": "Oracle: jealous for Zion, the house to be built"
+        },
+        {
+          "range": "1:18-19",
+          "label": "Second vision: four horns that scattered Judah"
+        },
+        {
+          "range": "1:20-21",
+          "label": "Four craftsmen come to cast the horns down"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a dated call to repent is followed by two visions, each built the same way: the prophet sees, asks, and is answered.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1-6",
+            "text": "Call: turn, and I will turn"
+          },
+          {
+            "label": "2",
+            "ref": "1:7-11",
+            "text": "Vision: horses patrol the quiet earth"
+          },
+          {
+            "label": "3",
+            "ref": "1:12-17",
+            "text": "Question and answer: how long? I am returned"
+          },
+          {
+            "label": "4",
+            "ref": "1:18-21",
+            "text": "Vision: horns and craftsmen"
+          }
+        ],
+        "notes": [
+          "**Turning:** the verb *shuv* comes five times in vv. 1–17: twice in God's offer (v. 3), in the old prophets' call (v. 4), in the fathers' late repentance (v. 6), and in God's own return to Jerusalem (v. 16).",
+          "**The title:** “the LORD of hosts” comes nine times in vv. 1–17, three of them in v. 3 alone.",
+          "**The guide:** “the angel that talked with me” first appears in v. 9. He questions and explains in every vision that follows, so the visions read as a dialogue as much as a picture."
+        ]
+      },
+      "unit": {
+        "current": "horsemen-horns",
+        "notes": [
+          "Verses 1–6 stand apart, dated three months before the visions, and serve as a preface to all of chs. 1–8; the call to hear “the former prophets” returns in 7:7–12. The night visions begin at v. 7 and run to 6:8, opening and closing with horses sent through the earth.",
+          "**Looking back:** the seventy years of v. 12 are Jeremiah's (Jeremiah 25:11; 29:10). **Looking forward:** “I am returned” (v. 16) comes back in 8:3, “I am returned unto Zion.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading; Bible Dictionary",
+          "date": "current edition",
+          "text": "The heading sums up the chapter as a call to Judah to repent and a vision that Judah's cities and the temple will be rebuilt. The Latter-day Saint Bible Dictionary reads the riders as reporting on the nations “in the interests of Jerusalem,” the horns as every power that has scattered Israel, and the craftsmen as the divine agencies that will counter and destroy them. It dates Zechariah's ministry to Darius I's second through fourth years, 520–518 BC. Its outline divides the book at the end of ch. 8: visions of the future of God's people in chs. 1–8, prophecies of the Messiah and of the events before his Second Coming in chs. 9–14.",
+          "cite": "Zechariah 1 heading; Bible Dictionary, “Zechariah” 1(a)–(c)"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 88:63",
+          "date": "revealed 1832–33",
+          "text": "The Latter-day Saint edition's footnote on “Turn” in v. 3 points to this revelation: “Draw near unto me and I will draw near unto you.” The promise has Zechariah's two-sided shape, the people moving first and God answering in kind, and the next words promise that whoever seeks diligently will find. James 4:8 and Malachi 3:7 carry the same pattern within the Bible.",
+          "cite": "Zechariah 1:3, footnote a; D&C 88:63"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi opens his commentary with an admission. Zechariah's visions are like dreams that need an interpreter, and their true sense cannot be known until the teacher of righteousness comes; he will try to reconcile the verses one by one, following the Targum. On v. 5 he has God answer the obvious retort that the prophets died too: their end proves nothing against them, since their words overtook the fathers. Jerome had called the book the most obscure of the Twelve seven centuries earlier (see below).",
+          "cite": "Rashi on Zechariah 1:1 (introduction)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 93a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yohanan reads “by night” as the hour when God meant to turn the whole world to darkness for want of righteous people, and the red horse as his intent to turn it to blood. Then he looked on Hananiah, Mishael and Azariah, the myrtles (*hadassim*, from which Esther's other name, Hadassah, is drawn), standing in “the bottom,” which he takes as Babylon, and was appeased. Rav Pappa concludes that a white horse in a dream is a good sign. Rashi notes the reading but says the chapter's own sequence does not fit it.",
+          "cite": "b. Sanhedrin 93a; Esther 2:7; Rashi on Zechariah 1:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic, compiled by c. AD 400",
+          "text": "The Aramaic paraphrase read in synagogues sets the myrtles “in Babylon” and turns the four horns of v. 18 into four kingdoms that scattered Judah, Israel and Jerusalem. The craftsmen stay craftsmen, sent to break the kingdoms of the nations. Rashi follows the same historical line, reading the red rider as vengeance on the Chaldeans, Media and Persia. In v. 3 the Targum turns the bare “turn ye unto me” into a return to God's worship, and has him turn back by his Word to do them good.",
+          "cite": "Targum Jonathan on Zechariah 1:8; 2:1–4 (Heb.); Rashi on Zechariah 1:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah 52b",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud asks who the four craftsmen are, citing the verse as Zechariah 2:3. Rav Hana bar Bizna, in the name of Rabbi Shimon Hasida, answers: Messiah son of David, Messiah son of Joseph, Elijah, and the righteous priest of the age to come. Rav Sheshet objects from the verse that calls these the horns that scattered Judah; sent to the end of the verse, where the craftsmen cast down the horns of the nations, he yields to Rav Hana as the greater expert in aggadah.",
+          "cite": "b. Sukkah 52b"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah, prologue",
+          "date": "AD 406",
+          "text": "Jerome calls Zechariah “the most obscure” of the Twelve and the longest. He names those who wrote before him: Origen, two volumes reaching a third of the way into the book; Hippolytus; and Didymus the Blind, who dictated a commentary at Jerome's own request. All of them, Jerome says, read allegorically and barely touched the history, so he will mix the history of the Hebrews with the spiritual reading of the Christians.",
+          "cite": "Jerome, Commentarii in Zachariam, prologue (PL 25)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome on the rider and the myrtles",
+          "date": "AD 406",
+          "text": "Jerome reports that the Hebrews take the rider on the red horse to be the angel Michael, avenger of Israel's sins (compare Daniel 10:21), and the myrtles in the deep to be the prophets and saints living among the captives; the white horses stand for the Medes and Persians, under whom the temple was restored. His own reading sees in the red rider the one whose garments are red in Isaiah 63:2, who rides a white horse in Revelation. The Greek text has him stand “between two shady mountains,” which Jerome takes as the Old and New Testaments, thick with leaves because so much in them is hidden.",
+          "cite": "Jerome, Commentarii in Zachariam 1:8 (PL 25); Isaiah 63:2; Septuagint Zechariah 1:8"
+        }
+      ]
+    },
+    "2": {
+      "overview": "In the third vision a man with a measuring line sets out to measure Jerusalem. Another angel sends word to stop him: Jerusalem will spread like open villages, too full of people and cattle for walls, and the LORD himself will be a wall of fire around her and the glory in her midst. The vision then gives way to a summons. The scattered are called to flee the land of the north and escape from Babylon, for whoever touches them touches the apple of God's eye. The chapter ends in song: the LORD will come and dwell in Zion, many nations will join themselves to him, and all flesh is told to be silent before him.\n\nNotice the voice in vv. 8–11. Three times a speaker says the LORD of hosts “hath sent me,” and twice he adds that when it happens “ye shall know” it. The promise is staked on the messenger.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah (see ch. 1). In vv. 8–11 the speaker who says the LORD “hath sent me” may be the prophet or the angel; commentators differ."
+        },
+        {
+          "label": "Date written",
+          "text": "Part of the night visions dated 24 Shebat in Darius's second year (1:7), about February 519 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew: a vision report (vv. 1–5), then poetic oracles (vv. 6–13). The Hebrew Bible numbers KJV 2:1–13 as 2:5–17, so Jewish sources cite “Sing and rejoice” (v. 10) as 2:14."
+        },
+        {
+          "label": "First audience",
+          "text": "Returnees in a small, unwalled Jerusalem, and the many Jews still living in Babylon (v. 7)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 40:3 (a man with a line measures the temple); Revelation 11:1 and 21:15–16 (the temple and the holy city measured). Isaiah 48:20 also calls the exiles to flee Babylon."
+        }
+      ],
+      "hermeneutics": "Jerusalem in Zechariah's day was small. Persian-period remains are thin and lie mostly on the old ridge of the City of David; scholars' estimates for the city run from a few hundred residents (Israel Finkelstein) to about 1,500 in the next century (Oded Lipschits). Its wall stayed broken and its gates burned until Nehemiah rebuilt them in 445 BC (Nehemiah 1:3; 2:17). In the ancient world a city without walls was a ruin or a village. Verse 4 uses *perazot*, the word Esther 9:19 uses for unwalled country towns. The first hearers knew Jerusalem's lack of walls as its shame; the vision turns it into a sign that no wall could hold the people coming.\n\nThe call to “deliver thyself, O Zion, that dwellest with the daughter of Babylon” (v. 7) went to Jews living in a city that had just risen against Darius and been retaken (see Ezra 5 for Darius's revolts). Herodotus tells a later Greek version: the Babylonians prepared in secret, killed most of their own women to save food, and mocked the Persians from their walls, and the siege dragged on for a year and seven months (3.150–152). His details are doubtful, but the picture of Babylon as a city under Persian siege fits the years just before this vision. To the exiles “flee from the land of the north” (v. 6) was practical advice as well as prophecy, with the shaking of Babylon in plain view.",
+      "breakdown": [
+        {
+          "range": "2:1-2",
+          "label": "Third vision: a man goes out to measure Jerusalem"
+        },
+        {
+          "range": "2:3-5",
+          "label": "Tell this young man: no walls, a wall of fire"
+        },
+        {
+          "range": "2:6-9",
+          "label": "Flee from the north; escape, O Zion, from Babylon"
+        },
+        {
+          "range": "2:10-12",
+          "label": "Sing, daughter of Zion: I will dwell in thy midst"
+        },
+        {
+          "range": "2:13",
+          "label": "Be silent, all flesh, before the LORD"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a short vision (vv. 1–5) is followed by two oracles, a summons to flee (vv. 6–9) and a call to sing (vv. 10–13).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-5",
+            "text": "Vision: the measuring line stopped"
+          },
+          {
+            "label": "2",
+            "ref": "2:6-9",
+            "text": "Summons: Ho, flee, deliver thyself"
+          },
+          {
+            "label": "3",
+            "ref": "2:10-13",
+            "text": "Song: I come, I will dwell in thy midst"
+          }
+        ],
+        "notes": [
+          "**In the midst:** the word *tokh*, “midst,” comes four times: the people and cattle “therein” (v. 4), the glory “in the midst of her” (v. 5), and “I will dwell in the midst of thee” twice (vv. 10–11).",
+          "**Sent:** “hath sent me” comes three times (vv. 8, 9, 11). The full line “ye shall know that the LORD of hosts hath sent me” (vv. 9, 11) returns in 4:9 and 6:15.",
+          "**Ho:** the summons opens with the cry *hoy* three times in vv. 6–7, the KJV's “Ho, ho” and the unrendered call before “Deliver thyself.”"
+        ]
+      },
+      "unit": {
+        "current": "horsemen-horns",
+        "notes": [
+          "The measuring line is the third night vision and closes the first group, which began at 1:7; the answer of 1:16, “a line shall be stretched forth upon Jerusalem,” is acted out here. The silence of v. 13 clears the stage for the vision of Joshua in the divine court (ch. 3).",
+          "**Looking back:** “I will dwell in the midst of thee” recalls the tabernacle promise of Exodus 25:8. **Looking forward:** many nations joining the LORD (v. 11) returns in 8:20–23."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading; Bible Dictionary",
+          "date": "current edition",
+          "text": "The heading reads the chapter as a latter-day gathering: Judah will gather to Jerusalem, the people will come from the land of the north, and the Lord will dwell among them. The footnote on “north” points to the Topical Guide entry on the ten lost tribes. The Bible Dictionary sums up the third vision in one line: the city “shall be immeasurable and overflow with people.” The footnotes tie the Lord's dwelling in Zion (v. 10) to Leviticus 26:12 and to the Topical Guide on the Millennium, reading it as the Lord's reign on earth.",
+          "cite": "Zechariah 2 heading; 2:6, footnote a; Bible Dictionary, “Zechariah” 1(d)"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 133",
+          "date": "revealed November 1831",
+          "text": "In a revelation given as an appendix to the Doctrine and Covenants, the Lord calls his people: “Go ye out of Babylon; gather ye out from among the nations,” from the four winds and from one end of heaven to the other. The footnote on “four” in v. 6 points there, so Zechariah's call to the scattered of the four winds is heard again as a latter-day summons. Revelation 18:4, footnoted at v. 7, also repeats the call to come out of Babylon.",
+          "cite": "D&C 133:5–7, 14; Zechariah 2:6c, 7a; Revelation 18:4"
+        },
+        {
+          "group": "restoration",
+          "source": "1 Nephi 22:3–4",
+          "date": "c. 588–570 BC; published 1830",
+          "text": "The footnote on “spread you abroad” (v. 6) points to Nephi's explanation of Isaiah, where most of the tribes have been led away and are “scattered to and fro upon the isles of the sea.” Latter-day Saints read the scattering of v. 6, to the four winds of heaven, as wider than the exile in Babylon, a dispersion that includes Lehi's own family.",
+          "cite": "1 Nephi 22:3–4; Zechariah 2:6b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bava Batra 75b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Hanina bar Pappa says God wished to give Jerusalem a fixed measure, which is why the man goes out with his line. The ministering angels protested that cities of the nations have no set limits, so Jerusalem, which holds God's name, his temple and the righteous, should not be measured either. At once the angel is told to run to the young man: Jerusalem will be inhabited without walls. Reish Lakish then multiplies the gardens and towers God will add to the city.",
+          "cite": "b. Bava Batra 75b (citing Zechariah 2:5–8 Heb.)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic, compiled by c. AD 400",
+          "text": "The Targum keeps God at one remove. Instead of the LORD being a wall of fire, his *Memra*, his Word, will be to Jerusalem a wall of fire round about, and he will make his *Shekhinah*, his dwelling presence, rest in her midst; in v. 10 he “is revealed” rather than coming. Zion of v. 7 becomes the congregation of Zion living in the province of Babylon. Verse 13's “all flesh” becomes “all the wicked,” who come to an end before the LORD.",
+          "cite": "Targum Jonathan on Zechariah 2:9, 11, 14 (Heb.)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi identifies the man with the line as the angel who talked with Zechariah, and the one sent to stop him as bringing a decision of the heavenly court that Jerusalem will have no limit. It will be settled like open villages so that all who come can live there, and it will grow day by day. On the obscure “after the glory” of v. 8 he passes on a midrash: after God repays Esau for the honor Esau showed his father. He hears the “Ho, ho” of v. 6 as a herald's call to assemble, as the Targum renders it.",
+          "cite": "Rashi on Zechariah 2:7–9, 12 (Heb.)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155–160",
+          "text": "Justin quotes vv. 10–13 together with 3:1–2 as Zechariah's veiled “mystery of Christ.” Later he takes v. 11, many nations joined to the Lord, as fulfilled in the Christians, a people flourishing like new grain after Christ's death. Near the end he turns v. 8 on his hearers: if touching even those displeasing to God is touching the apple of God's eye, how much worse to scoff at his beloved. In Dialogue 115 he insists that the Joshua of the following verses is a figure of Christ, not only the priest of the return (see ch. 3).",
+          "cite": "Dialogue with Trypho 115, 119, 137"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "AD 406",
+          "text": "Jerome reports the Hebrews' view that the angel going forth is Michael and the one coming to meet him Gabriel. The Greek translators read “without walls” as “abundantly fruitful,” and Jerome applies the verse to the church, a city of men and cattle that some read as Jews and Gentiles, others as the learned and the simple. The prophet is called a “young man,” he says, because beside angels all human nature is childhood.",
+          "cite": "Jerome, Commentarii in Zachariam 2:3–5 (PL 25)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation 11 and 21",
+          "date": "c. AD 95",
+          "text": "John is given a reed to measure the temple (11:1), and later “he that talked with me,” Zechariah's title for his guide, measures the holy city with a golden reed (21:15–16). Zechariah's measurer is stopped because the city will be too great to measure. John's city is measured foursquare, yet its gates are never shut (21:25). Revelation 11 also borrows Zechariah's olive trees and lampstands (see ch. 4).",
+          "cite": "Revelation 11:1; 21:15–16, 25"
+        }
+      ]
+    },
+    "3": {
+      "overview": "Zechariah sees Joshua the high priest standing before the angel of the LORD, with Satan, the accuser, at his right hand to accuse him. The LORD rebukes the accuser: Joshua is “a brand plucked out of the fire.” Joshua's filthy garments are taken off, his iniquity is declared gone, and at the prophet's own request a clean mitre is set on his head. The angel then charges Joshua: if he walks in God's ways he will govern God's house and have a place among those who stand in the heavenly court. Joshua and his fellows are signs of what is coming. God will bring “my servant the BRANCH,” a stone with seven eyes lies before Joshua, and the land's iniquity will be removed in one day.\n\nNotice that the accuser never speaks. His case is dismissed before any charge is heard, and the cleansing comes by a word of command, with no sacrifice offered.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah (see ch. 1). In v. 5 the prophet speaks into his own vision, asking for the clean mitre, the only time he does so."
+        },
+        {
+          "label": "Date written",
+          "text": "The fourth night vision, dated with the series to about February 519 BC (1:7). It lacks the usual question to the angel, and some scholars think it was set into the series later."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose: a scene in the heavenly court (vv. 1–5) and an oracle (vv. 6–10). Hebrew and KJV verse numbers agree. “Satan” renders *ha-satan*, “the adversary,” a title with the article (see 1 Chronicles 21)."
+        },
+        {
+          "label": "First audience",
+          "text": "The returned community and its priests, led by Joshua son of Jehozadak (Haggai 1:1), whose father had been carried into exile (1 Chronicles 6:15)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Job 1:6–12 and 2:1–7 (the satan in the heavenly court); Jude 9 (“The Lord rebuke thee”); Jeremiah 23:5 and 33:15 (the Branch; see those chapters)."
+        }
+      ],
+      "hermeneutics": "Joshua's family had come through the fire in plain fact. When Jerusalem fell, the Babylonians took Seraiah the chief priest to Riblah and executed him (2 Kings 25:18–21). His son Jehozadak was carried to Babylon (1 Chronicles 6:14–15), and Jehozadak's son Joshua grew up there and came back to build the altar with Zerubbabel (Ezra 3:2). Amos had used “a firebrand plucked out of the burning” for a people barely spared (Amos 4:11). A high priest raised in an unclean land, serving at an altar with no temple around it, was exactly the man whose fitness an accuser might question.\n\nPriests served in “holy garments … for glory and for beauty” (Exodus 28:2), and soiled clothing would bar a man from the altar. The high priest's turban carried a gold plate engraved “like the engravings of a signet” with HOLINESS TO THE LORD, so that Aaron might “bear the iniquity of the holy things” (Exodus 28:36–38). Zechariah's vision uses the same words. The new mitre is “clean” (*tahor*), the adjective used of that gold plate, and the stone before Joshua is engraved with the same verb and noun, “I will engrave the graving thereof” (v. 9). The first hearers would recognize the high priest's regalia being restored piece by piece.\n\nThe last promise, iniquity removed “in one day” (v. 9), had a known setting. Once a year, on the Day of Atonement, the high priest made atonement “to cleanse you, that ye may be clean from all your sins” (Leviticus 16:30, 34). Joshua's cleansing points ahead to a single day when the whole land would be cleansed, and the vine and fig tree of v. 10 are the old picture of peace in Solomon's day (1 Kings 4:25; Micah 4:4).",
+      "breakdown": [
+        {
+          "range": "3:1-2",
+          "label": "Joshua before the angel; the LORD rebukes Satan"
+        },
+        {
+          "range": "3:3-5",
+          "label": "Filthy garments removed; a clean mitre set on him"
+        },
+        {
+          "range": "3:6-7",
+          "label": "The charge: walk in my ways and keep my courts"
+        },
+        {
+          "range": "3:8",
+          "label": "Men of a sign: my servant the BRANCH"
+        },
+        {
+          "range": "3:9-10",
+          "label": "The stone with seven eyes; iniquity removed in one day"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a court scene and a change of clothes (vv. 1–5) lead into an oracle with a condition (v. 7) and a promise (vv. 8–10).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-2",
+            "text": "Accusation rebuked"
+          },
+          {
+            "label": "2",
+            "ref": "3:3-5",
+            "text": "Garments changed, iniquity passed away"
+          },
+          {
+            "label": "3",
+            "ref": "3:6-7",
+            "text": "If thou wilt walk in my ways"
+          },
+          {
+            "label": "4",
+            "ref": "3:8-10",
+            "text": "The BRANCH, the stone, one day"
+          }
+        ],
+        "notes": [
+          "**Accuser and accusing:** the noun *satan* comes three times in vv. 1–2, and v. 1 adds the verb from the same root, “to resist him,” which the Latter-day Saint edition's footnote glosses as “accuse.” The accuser's name is his work.",
+          "**Iniquity:** *avon* comes twice, first Joshua's own, caused “to pass from thee” (v. 4), then the land's, removed “in one day” (v. 9). The cleansing of one man becomes a sign for the whole land.",
+          "This is the only night vision with no question from the prophet to the angel, and the only one in which he speaks into the scene (v. 5)."
+        ]
+      },
+      "unit": {
+        "current": "joshua-lampstand",
+        "notes": [
+          "Chapters 3 and 4 form a pair at the center of the night visions: the high priest cleansed here, and in ch. 4 the lampstand flanked by two olive trees, “the two anointed ones” (4:14), priest and governor. The BRANCH of v. 8 returns at Joshua's crowning in 6:12.",
+          "**Looking back:** the Branch is Jeremiah's name for a righteous heir of David (Jeremiah 23:5; 33:15; see those chapters). **Looking forward:** the accuser before God returns as “the accuser of our brethren” in Revelation 12:10."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as messianic: Zechariah speaks of the Messiah, the Branch will come, and at the Second Coming iniquity will be removed in one day. The footnotes give the Hebrew of “Satan” as the Adversary or Accuser and of “resist” as accuse, render the “fair mitre” as a clean or pure cap, and explain “these that stand by” as the heavenly messengers. The BRANCH is linked to the Topical Guide on Jesus Christ's descent from David.",
+          "cite": "Zechariah 3 heading; 3:1b–c, 5a, 7c, 8a"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Zechariah”",
+          "date": "current edition",
+          "text": "The Latter-day Saint Bible Dictionary calls this “the beautiful vision” and suggests it may mirror the people's own feelings: their low state had woken a sense of sin and a fear that the Lord had not truly come back to them. The vision comforts them that his favor and forgiveness work through the ministries among them. Those ministries, it adds, are types of a more perfect one, when through the Branch the Lord removes the land's iniquity in one day.",
+          "cite": "Bible Dictionary, “Zechariah” 1(e); Jeremiah 23:5; 33:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 93a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Was it Joshua's habit to wear filthy garments? Rav Pappa answers that the garments stand for his sons, who married women unfit to marry priests, while he did not rebuke them. The same page explains the brand plucked from the fire with a story of Joshua cast into Nebuchadnezzar's furnace beside two false prophets (see Jeremiah 29). Both readings tie the vision to Joshua's real household, and Ezra 10:18 does name sons of Joshua among the priests with foreign wives.",
+          "cite": "b. Sanhedrin 93a; Ezra 10:18"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic, compiled by c. AD 400",
+          "text": "The Targum makes the same reading part of its translation. Joshua had sons who took wives not fit for the priesthood, the angel orders those wives put out of his house, and with the clean mitre “they married him to a wife fit for the priesthood.” The promise of access among those who stand by becomes a promise that God will raise him at the resurrection of the dead and let him walk among the seraphim. The BRANCH of v. 8 is rendered as God's servant the Messiah, who will be revealed.",
+          "cite": "Targum Jonathan on Zechariah 3:3–5, 7–8"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi has the accuser charge Joshua over his sons' foreign wives, citing Ezra 10:18. He takes the BRANCH as Zerubbabel, a governor of little account at the Persian court whose greatness God will make sprout until the king grants the temple. The seven eyes on one stone mean the foundation will be enlarged sevenfold, as God's eyes are set on it. On the “one day” of v. 9 he admits, “I do not know what day.”",
+          "cite": "Rashi on Zechariah 3:1, 8–9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jude 9",
+          "date": "1st century AD",
+          "text": "Jude borrows the LORD's rebuke of v. 2 for the archangel Michael, who would not bring a railing accusation against the devil when they disputed over the body of Moses but said only, “The Lord rebuke thee.” Zechariah's court scene supplies both the words and the pattern of an accuser silenced by God's rebuke. Deuteronomy 34 has the dispute over Moses' body itself.",
+          "cite": "Jude 9; Zechariah 3:2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155–160",
+          "text": "Justin knows a Jewish reading close to the Talmud's: Joshua wore filthy garments because he had taken a harlot for a wife. He reads the scene instead as the Christians' own, since the high priest bears the name Jesus in Greek: believers in Jesus have been stripped of the filthy garments of their sins, and when the devil resists them God's power rebukes him. They are now “the true high priestly race of God,” he says, citing Malachi's pure offering among the Gentiles.",
+          "cite": "Dialogue with Trypho 115–116; Malachi 1:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian",
+          "date": "c. AD 200–210",
+          "text": "Tertullian sees Christ, “the true High Priest of the Father,” in Joshua and in the very name Jesus, dressed twice over for two comings. First he wears sordid garments, the lowliness of suffering flesh, while the devil resists him through his temptation and through Judas; then he is stripped of them and given the robe and the clean mitre of his second coming in glory. Against the Jewish reading he argues that Jozadak's son never wore sordid clothes or lost his priesthood.",
+          "cite": "Against Marcion 3.7; An Answer to the Jews 14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "AD 406",
+          "text": "Jerome first gives the Hebrews' reading: the priest is Jozadak's son, and the adversary stands at his right, not his left, because the charge was true, since Joshua too had taken a foreign wife, as Ezra and Malachi show. Then he reports the Christian case that the figure is Christ, noting that this passage alone omits “son of Josedec,” the name Joshua carries everywhere else. Satan at his right hand becomes the tempter of the Gospels, opposing Christ's powers.",
+          "cite": "Jerome, Commentarii in Zachariam 3:1–5 (PL 25); Ezra 10:18; Malachi 2:11"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The angel wakes Zechariah “as a man that is wakened out of his sleep” and shows him a lampstand all of gold, with a bowl on top, seven lamps fed by pipes, and an olive tree on either side. Before explaining it, the angel gives a word for Zerubbabel: “Not by might, nor by power, but by my spirit.” His hands laid the foundation of the house and will finish it, and those who despised the day of small things will rejoice to see the plummet in his hand. The seven lamps are the eyes of the LORD, and the two olive trees are “the two anointed ones” who stand by the Lord of all the earth.\n\nNotice how long the explanation is held back. Twice the angel asks, “Knowest thou not what these be?” (vv. 5, 13), and the word to the builder comes first, before the meaning of the lamps and trees.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah (see ch. 1). Verse 9 names the prophet's credential: when the temple is finished, “thou shalt know that the LORD of hosts hath sent me.”"
+        },
+        {
+          "label": "Date written",
+          "text": "The fifth night vision, dated with the series to about February 519 BC (1:7). The temple was finished on 3 Adar of Darius's sixth year, about March 515 BC (Ezra 6:15)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. “The two anointed ones” (v. 14) is literally “the two sons of fresh oil,” the oil of the lamps and the olive press, not the word used for anointing kings."
+        },
+        {
+          "label": "First audience",
+          "text": "Zerubbabel son of Shealtiel, governor of Judah and grandson of King Jeconiah (Haggai 1:1; 1 Chronicles 3:17–19), and the builders of the second temple."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Exodus 25:31–37 (the tabernacle lampstand); 2 Chronicles 16:9 (eyes that run to and fro); Revelation 11:4 (two olive trees and two candlesticks); Revelation 5:6 (seven eyes sent into all the earth); D&C 77:15."
+        }
+      ],
+      "hermeneutics": "The tabernacle lampstand had six branches out of a central shaft and seven lamps along the top (Exodus 25:31–37). Zechariah's is built differently. A bowl sits on top of it, the seven lamps stand on or around it, and the Hebrew gives “seven and seven” spouts to the lamps, which Rashi counts as forty-nine. Clay lamps of the period were open saucers with a lip pinched to hold a wick; lamps with seven pinched spouts on one bowl have been found at Tel Dan and Tell Dothan. They are rare, and the excavators took them for lamps used in worship. The first hearers could picture a bowl of oil burning at many points at once, fed without a hand to fill it from olive trees standing beside it.\n\n“The day of small things” (v. 10) had a history behind it. When the foundation was laid after the first return, the old men who remembered Solomon's temple wept aloud while others shouted for joy (Ezra 3:12), and Haggai asked, “is it not in your eyes in comparison of it as nothing?” (Haggai 2:3). Work then stalled for some sixteen years until Darius's second year (Ezra 4:24), and the Persian governor Tattenai came to ask who had authorized the building (Ezra 5:3). A governor of David's line held only what the Persian king allowed him. To such a builder the oracle says that the work will be finished by God's spirit, not by an army or by strength. Rashi applies the “great mountain” of v. 7 to Tattenai and his colleagues, the opposition that would be leveled before Zerubbabel.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "The prophet woken: a lampstand of gold and two olive trees"
+        },
+        {
+          "range": "4:4-5",
+          "label": "What are these? Knowest thou not?"
+        },
+        {
+          "range": "4:6-7",
+          "label": "To Zerubbabel: not by might, but by my spirit"
+        },
+        {
+          "range": "4:8-10",
+          "label": "His hands began the house and will finish it"
+        },
+        {
+          "range": "4:11-14",
+          "label": "The olive trees: the two anointed ones"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: the vision and its interpretation (vv. 1–5, 10b–14) wrap around an oracle to Zerubbabel (vv. 6b–10a).",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "4:1-6a",
+            "text": "Vision of the lampstand; the prophet asks"
+          },
+          {
+            "label": "B",
+            "ref": "4:6b-10a",
+            "text": "Oracle: Zerubbabel and the temple"
+          },
+          {
+            "label": "A′",
+            "ref": "4:10b-14",
+            "text": "Meaning: the eyes of the LORD and the two anointed ones"
+          }
+        ],
+        "notes": [
+          "Verse 10b, “they are the eyes of the LORD,” answers the question of v. 4, so many scholars think the oracle of vv. 6b–10a was set into the vision. Either way, the builder stands in the middle of the lamp vision.",
+          "**Counted words:** “seven” comes four times (three in v. 2, once in v. 10) and “two” five times (vv. 3, 11, 12 twice, 14).",
+          "**A delayed answer:** the angel twice answers a question with a question, “Knowest thou not what these be?” (vv. 5, 13), and the prophet twice says, “No, my lord.”"
+        ]
+      },
+      "unit": {
+        "current": "joshua-lampstand",
+        "notes": [
+          "The lampstand pairs with the cleansing of Joshua in ch. 3 at the middle of the night visions. Joshua the priest was the subject there; here Zerubbabel the governor gets his oracle, and the two olive trees stand for both. The next pair of visions, the flying scroll and the ephah (ch. 5), turns from the leaders to the land.",
+          "**Looking back:** the seven lamps recall the tabernacle lampstand (Exodus 25:37). **Looking forward:** Revelation 11:4 makes the two olive trees and two candlesticks the two witnesses."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 77:15",
+          "date": "revealed March 1832",
+          "text": "In questions and answers on the book of Revelation, Joseph Smith asks what the two witnesses of Revelation 11 are, the “two olive trees” of Zechariah 4. The answer: two prophets to be raised up to the Jewish nation in the last days, to prophesy to the Jews after they have gathered and built Jerusalem. The Latter-day Saint edition's footnote on “anointed” in v. 14 points to Revelation 11:3 and D&C 77:15, so Latter-day Saints read Zechariah's two anointed ones forward to that latter-day pair.",
+          "cite": "D&C 77:15; Revelation 11:3–4; Zechariah 4:14, footnote a"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading; Bible Dictionary",
+          "date": "current edition",
+          "text": "The heading keeps to the history: Zerubbabel will lay the foundation of the house of the Lord and finish it, “the temple of Zerubbabel.” The Bible Dictionary reads the oil as a symbol of the Spirit, through which, and not by might or power, Israel's work and destiny will be accomplished. It takes the two “sons of oil” as the priestly and royal rule, Joshua and Zerubbabel, and suggests the lamps may be the light the people shed or the light shed among them.",
+          "cite": "Zechariah 4 heading; Bible Dictionary, “Zechariah” 1(f)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 31a; haftarah cycle",
+          "date": "c. AD 500; later custom",
+          "text": "The Talmud assigns “the lamps of Zechariah” as the reading from the Prophets on the Sabbath of Hanukkah; if the festival has a second Sabbath, the lamps of Solomon (1 Kings 7:40–50) are read. The passage runs from the song of 2:10 (Hebrew 2:14) to the shout of grace in 4:7, so the words not by might, nor by power, are heard each year at the feast of the temple's rededication. The same reading goes with Numbers 8, where Aaron is told to light the seven lamps, so the synagogue hears Zechariah's lampstand beside Moses' twice a year.",
+          "cite": "b. Megillah 31a; haftarot for Hanukkah and Beha'alotekha (Zechariah 2:14–4:7 Heb.)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic, compiled by c. AD 400",
+          "text": "In v. 6 the Targum has “not by an army and not by strength, but by my Word.” The great mountain of v. 7 becomes the foolish kingdom, to be leveled before Zerubbabel, and the headstone becomes a person: God will reveal his Messiah, whose name was spoken from of old, and he will rule over all kingdoms. The sons of oil of v. 14 are rendered the two sons of the great ones, the leaders of the people.",
+          "cite": "Targum Jonathan on Zechariah 4:6–7, 14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 24a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yitzhak reads the two parts of the vision as two schools of sages. The two sons of oil are the scholars of the land of Israel, who treat each other gently in debate, like olive oil, which is not bitter. The two olive trees are the scholars of Babylonia, bitter to one another in argument, like the olive itself.",
+          "cite": "b. Sanhedrin 24a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi pictures the olives pressing themselves into golden vats and the oil running by itself from vats to bowl to lamps. The forty-nine pipes and lamps hint at the light of the age to come, sevenfold the sevenfold light of creation's days. As the oil makes itself, so the house will be built without Zerubbabel's own power: God will put his spirit on Darius, who will order the work and pay for it (Ezra 6:7–8), and the two anointed ones are the horns of priesthood and kingship.",
+          "cite": "Rashi on Zechariah 4:2–3, 6–7, 14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation 1, 5 and 11",
+          "date": "c. AD 95",
+          "text": "John draws on this vision three times. Seven golden candlesticks stand for seven churches (1:20), and the Lamb has seven eyes that are “the seven Spirits of God sent forth into all the earth” (5:6), as Zechariah's seven are the LORD's eyes running through the earth. The two witnesses of 11:4 are the two olive trees and the two candlesticks standing before the God of the earth, so Zechariah's one lampstand becomes two, each a witness.",
+          "cite": "Revelation 1:20; 5:6; 11:3–4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Victorinus of Pettau, Commentary on the Apocalypse",
+          "date": "c. AD 260–304",
+          "text": "Victorinus, the earliest Latin commentator on Revelation, says John named the two olive trees so that readers who had not understood them in Zechariah might understand them here. He quotes v. 14 and explains that they stand before the Lord of the earth because they are in paradise. They are Elijah and, as “all our ancients” believed, Jeremiah, whose call to be a prophet to the nations was never fulfilled in his lifetime; Hippolytus had named Enoch and Elijah instead.",
+          "cite": "Victorinus, Commentary on the Apocalypse 11.3–4; Hippolytus, On Christ and Antichrist 43"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "AD 406",
+          "text": "Jerome asks why the angel would not answer the first question about the olive trees. Perhaps the prophet was not worthy of the greater things and asked again about the lesser branches, though the Hebrews say he got no answer because he had not asked rightly. Jerome lays out how each Greek translator rendered “sons of oil”: Symmachus kept oil, Aquila gave “brightness,” the Septuagint “fatness,” and Theodotion “clearness.”",
+          "cite": "Jerome, Commentarii in Zachariam 4:11–14 (PL 25)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "Zechariah sees a flying roll, twenty cubits long and ten wide. It is the curse going out over the whole land against the thief and against whoever swears falsely by God's name; it will lodge in their houses and consume them, timber and stones. Next comes an ephah, a grain measure, going out. A round lid of lead is lifted, and inside sits a woman, named “wickedness”; the angel thrusts her back down and seals the mouth with the lead weight. Two women with the wind in their wings, like a stork's, lift the ephah between earth and heaven and carry it to the land of Shinar, where a house will be built for it and it will be set on its own base.\n\nNotice the direction of travel. Most of the visions bring help toward Jerusalem; these two carry evil away from it. The curse goes into the guilty houses, and wickedness itself is shipped back to Babylon.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah (see ch. 1)."
+        },
+        {
+          "label": "Date written",
+          "text": "The sixth and seventh night visions, dated with the series to about February 519 BC (1:7)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. In v. 6 the Hebrew reads “this is their eye,” which the KJV renders “resemblance”; the Greek translators read “their iniquity,” a difference of one similar letter."
+        },
+        {
+          "label": "First audience",
+          "text": "The returned community, busy with its own houses while the temple lay unfinished (Haggai 1:4), and with land and goods to be sorted out among neighbors."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 2:9–10 (a scroll written within and without); Leviticus 16:21–22 (Israel's sins carried away on the goat); Revelation 17:3–5 and 18:2 (a woman named Babylon)."
+        }
+      ],
+      "hermeneutics": "A scroll twenty cubits by ten, about thirty feet by fifteen, is impossibly large; real scrolls were a hand's breadth or two high. The size has a match. The porch in front of Solomon's temple measured twenty cubits by ten (1 Kings 6:3), so the curse is as large as the temple's entrance. The two crimes it names belong together in Israel's law. When goods left in a neighbor's keeping disappeared and no thief was found, the case was settled by “an oath of the LORD” between the two parties (Exodus 22:7–11). Theft and the false oath that covers it were the classic sins of people sorting out property after an upheaval.\n\nThe ephah was a standard grain measure, a little over half a bushel by common estimates, and a byword for cheating: Amos condemns those “making the ephah small, and the shekel great” (Amos 8:5; compare Deuteronomy 25:14–15; Micah 6:10–11). Babylon policed its measures too. Hammurabi's laws order that a woman who kept a tavern and gave short value in drink for the grain or silver she took be convicted and thrown into the water (§108). A woman hidden in a measuring basket would have struck the first hearers as a picture of fraud caught and sealed in.\n\nShinar is Babylonia, the plain where Babel was built (Genesis 11:2). In Babylon a god's image lived in its temple, set on its pedestal in the inner shrine. Isaiah mocks the idol that worshipers “set … in his place, and he standeth” (Isaiah 46:7). The ephah is going to a house of its own, to be set “upon her own base” (v. 11): wickedness will receive a shrine like an idol, in the land from which the exiles had just been called home.",
+      "breakdown": [
+        {
+          "range": "5:1-2",
+          "label": "Sixth vision: a flying roll, twenty cubits by ten"
+        },
+        {
+          "range": "5:3-4",
+          "label": "The curse on the thief and the false swearer"
+        },
+        {
+          "range": "5:5-6",
+          "label": "Seventh vision: an ephah going forth"
+        },
+        {
+          "range": "5:7-8",
+          "label": "A woman named wickedness, sealed under lead"
+        },
+        {
+          "range": "5:9-11",
+          "label": "Two winged women carry the ephah to Shinar"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: two visions of something going forth, each named and each sent to a house.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "5:1-2",
+              "text": "A flying roll is seen"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "5:5-7",
+              "text": "An ephah is seen going forth"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "5:3",
+              "text": "“This is the curse”"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "5:8",
+              "text": "“This is wickedness”"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "5:4",
+              "text": "It enters the thief's house"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "5:9-11",
+              "text": "A house built for it in Shinar"
+            }
+          }
+        ],
+        "notes": [
+          "**Going forth:** the verb *yatsa* comes six times (vv. 3, 4, 5 twice, 6, 9). The visions are about movement out of the land.",
+          "**This is:** the angel labels what is seen with the feminine *zot*, “this is,” six times in vv. 3–8. The ephah itself is named five times in vv. 6–10.",
+          "**House:** “house” comes three times in v. 4, the thief's and the perjurer's house consumed, and once in v. 11, the house built for wickedness in Shinar."
+        ]
+      },
+      "unit": {
+        "current": "scroll-crowning",
+        "notes": [
+          "The flying roll and the ephah open the last group of visions, which ends with the chariots and the crowning of Joshua (ch. 6). After the leaders are cleansed and confirmed in chs. 3–4, these visions cleanse the land itself, first of its sinners, then of wickedness as such.",
+          "**Looking back:** Ezekiel's scroll was also written on both sides with woe (Ezekiel 2:10), and Babel stood in Shinar (Genesis 11:2). **Looking forward:** Revelation pictures Babylon as a woman and a habitation of every foul spirit (Revelation 17:5; 18:2)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Zechariah”; Latter-day Saint edition heading",
+          "date": "current edition",
+          "text": "The heading says only that an angel reveals truths to Zechariah by symbolic representations. The Latter-day Saint Bible Dictionary takes the flying roll as the curse that will fall on sin in the land and the ephah as the removing of the people's sin to Shinar, “the land of their foes.” It cross-references Leviticus 16:21, where Aaron confesses Israel's sins over the live goat and sends it into the wilderness, reading the ephah as a scapegoat carried east.",
+          "cite": "Zechariah 5 heading; Bible Dictionary, “Zechariah” 1(g)–(h); Leviticus 16:21"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 42:20",
+          "date": "revealed February 1831",
+          "text": "The footnote on “cut off” in v. 3 points to the revelation Latter-day Saints call “the law” of the church, which forbids stealing and says the thief who will not repent “shall be cast out.” Zechariah's curse cuts off the thief and the perjurer from the land; the revelation keeps the same sin and the same removal from the community but adds the condition of repentance, and the next verse there turns to lying.",
+          "cite": "D&C 42:20; Zechariah 5:3, footnote b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Eruvin 21a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud says David, Job and Ezekiel all spoke of the breadth of the Torah, but Zechariah was the first to give its measure. A flying scroll must be doubled, so it opens to twenty cubits by twenty; it is written inside and out, like Ezekiel's, so peeled apart it comes to forty by twenty. From God's span in Isaiah 40:12 the rabbis then work out that the whole world is a tiny fraction of the Torah, which Rashi gives as one part in 3,200.",
+          "cite": "b. Eruvin 21a; Rashi on Zechariah 5:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 24a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yohanan, in the name of Rabbi Shimon ben Yohai, reads the ephah carried to Shinar as flattery and arrogance going down to Babylonia. The Talmud adds that arrogance did not stay there: the verse says a house was to be built for it in Shinar, not that it was, and it moved on to Elam. In Yoma 69b the same lead lid seals away the urge to idolatry (see Nehemiah 9).",
+          "cite": "b. Sanhedrin 24a; b. Yoma 69b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic, compiled by c. AD 400",
+          "text": "The Targum turns the whole second vision into history. The ephah becomes the people who bought and sold with a false measure, and the woman becomes their guilt, for which they were exiled and other peoples settled in their place. The two winged women become two provinces, nations that carried them swiftly into exile, and the house in Shinar becomes a place in the province of Babylon where they will stay until their time comes.",
+          "cite": "Targum Jonathan on Zechariah 5:6–11"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi has the scroll come out of the Holy of Holies, and its twenty by ten cubits are the size of the entrance it passes through. The ephah is measure for measure: those who made the ephah small are punished inside an ephah, and the lead in its mouth silences the voice that robbed the poor. The two women are Babylon and the Chaldeans, the doubled kingdom of Nebuchadnezzar, following Midrash Psalms on the four kingdoms that each came in pairs.",
+          "cite": "Rashi on Zechariah 5:2, 6, 8, 11"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint",
+          "date": "3rd–2nd century BC",
+          "text": "The Greek translation reads a flying “sickle” instead of a scroll, taking the Hebrew *megillah* as if it were a word for a reaping hook, and in v. 6 reads “this is their iniquity” for the Hebrew “their eye,” a difference of one similar letter. Greek-reading Christians therefore met a sickle of judgment flying over the earth, and later interpreters such as Jerome had to account for both readings side by side.",
+          "cite": "Septuagint Zechariah 5:1–2, 6 (as reported by Jerome)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "AD 406",
+          "text": "Jerome sets out the renderings: the Hebrew *megillah*, a scroll; Aquila and Theodotion, a skin; Symmachus, a head of a book, as in “in the volume of the book it is written of me”; the Septuagint, a flying sickle. On the scroll reading, it is the book in which everyone's sins are written, like Daniel's books opened at the judgment; on the sickle reading he turns to the sickle of Revelation 14. The stork of v. 9, he reports, the Hebrews take as a kite, a bird of prey that stalks the farmyard.",
+          "cite": "Jerome, Commentarii in Zachariam 5:1–3, 9 (PL 25); Daniel 7:10; Revelation 14:14–16"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation 17–18",
+          "date": "c. AD 95",
+          "text": "John is carried into the wilderness and sees a woman on a scarlet beast, with “MYSTERY, BABYLON THE GREAT” written on her forehead. Fallen Babylon becomes the habitation of devils and the hold of every foul spirit (18:2). Zechariah's wickedness, a woman given a house in Babylon, is the older picture behind John's. John hears a voice calling God's people to come out of her (18:4), the same direction of travel as Zechariah's vision, away from Babylon.",
+          "cite": "Revelation 17:3–5; 18:2"
+        }
+      ]
+    },
+    "6": {
+      "overview": "In the eighth and last night vision, four chariots come out from between two mountains of bronze, drawn by red, black, white and dappled horses. The angel calls them the four spirits, or winds, of heaven, going out from the Lord of all the earth. They patrol the world, and those sent to the north country have set God's spirit at rest there.\n\nThen comes an act, not a vision. Zechariah is to take silver and gold from three men just arrived from Babylon, make crowns, and set one on the head of Joshua the high priest. Over him he announces a man named the BRANCH, who will grow up from his place, build the temple, bear royal glory and rule on his throne, with a priest on his throne beside him and peace between the two. The crowns are kept in the temple as a memorial, and those far off will come and build, if Judah will truly obey.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah (see ch. 1)."
+        },
+        {
+          "label": "Date written",
+          "text": "The last night vision and the crowning, dated with the series to about February 519 BC (1:7), while the temple was being rebuilt."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. “Spirits” in v. 5 is *ruchot*, also “winds,” and “crowns” in vv. 11 and 14 is plural, though Joshua receives only one."
+        },
+        {
+          "label": "First audience",
+          "text": "Builders in Jerusalem led by the governor Zerubbabel and the high priest Joshua, and exiles still arriving from Babylon with gifts for the work (v. 10)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Zechariah 1:8–11 (the first vision's horses); 3:8 (the BRANCH); Jeremiah 23:5 and 33:15 (the Branch of David); Revelation 6:2–8 (four horses of four colors)."
+        }
+      ],
+      "hermeneutics": "The chariots come from “between two mountains” of bronze (v. 1). Some commentators compare the cylinder seals of Mesopotamia, where the sun god Shamash rises at dawn between two mountains, as if through the gates of heaven. The comparison is theirs, not the text's, but the sense is close: heaven's agents go out through these gates. The horses are “the four spirits of the heavens” (v. 5), and the Hebrew *ruchot* also means winds, the four directions of the compass. Cyrus's own cylinder calls him “king of the four quarters” of the world. In Zechariah the four quarters belong to “the Lord of all the earth,” and his chariots patrol them.\n\nThe crowning puzzles. The word for crowns is plural (vv. 11, 14), yet only Joshua is crowned. The oracle over him announces someone else, “the man whose name is The BRANCH” (v. 12), the servant whom Joshua and his fellows were told to expect (3:8). The name comes from Jeremiah, who had promised a righteous Branch for David (Jeremiah 23:5; 33:15; see the notes on those chapters). Here the Branch will build the temple and sit on a throne, and “a priest upon his throne” will be with him, with “the counsel of peace … between them both” (v. 13). Many scholars think the passage first envisioned Zerubbabel, of David's line, with Joshua beside him, and that his name dropped out later; others take the Branch as a future king from the start.\n\nThe silver and gold came from exiles arriving from Babylon, the kind of freewill gift the returning community expected (Ezra 1:4, 6; 7:16). The crowns were kept in the temple “for a memorial” (v. 14). The visions end on a condition taken almost word for word from Deuteronomy: this will happen “if ye will diligently obey the voice of the LORD” (v. 15; Deuteronomy 28:1).",
+      "breakdown": [
+        {
+          "range": "6:1-3",
+          "label": "Eighth vision: four chariots from bronze mountains"
+        },
+        {
+          "range": "6:4-8",
+          "label": "The four winds of heaven patrol the earth"
+        },
+        {
+          "range": "6:9-11",
+          "label": "Silver and gold from the exiles; Joshua crowned"
+        },
+        {
+          "range": "6:12-13",
+          "label": "The BRANCH builds the temple; priest and throne"
+        },
+        {
+          "range": "6:14-15",
+          "label": "Crowns kept as a memorial; the far off come"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Sequence: a vision of heaven's chariots going out to the earth, then a sign-act in Jerusalem that turns the visions toward the building of the temple.",
+        "notes": [
+          "**Going forth:** *yatsa*, “go forth,” comes seven times in vv. 1–8, and in v. 7 the horses are told three times to “walk to and fro through the earth,” the words used of the first vision's riders (1:10–11). The eighth vision answers the first.",
+          "**Build:** *banah*, “build,” comes three times (vv. 12, 13, 15): the Branch builds, he builds again, and the far off come to build.",
+          "**Names:** the donors are Heldai and Josiah in v. 10, but Helem and Hen in v. 14; Tobijah and Jedaiah stay the same."
+        ]
+      },
+      "unit": {
+        "current": "scroll-crowning",
+        "notes": [
+          "The chariots close the eight night visions that began with horses among the myrtles (1:8). Then the crowning gathers up the leaders of chs. 3–4: the priest Joshua and the BRANCH of 3:8 stand together, as the two olive trees did (4:14). The next unit opens two years later with a question about fasting (ch. 7).",
+          "**Looking back:** Jeremiah 23:5 and 33:15 (the Branch). **Looking forward:** Revelation 6:2–8 (four horsemen) and Hebrews 5–7 (a priest who is also a king)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "1979 edition",
+          "text": "The heading says Zechariah crowns Joshua “in similitude of Christ, the Branch,” and that Christ will be a priest upon His throne forever. The footnote on v. 12 gives a fuller rendering of the Hebrew: Branch is his name, and from beneath him one shall branch forth, and he shall build the temple of Jehovah. Other footnotes send the reader to Hebrews 1:14 for the spirits of v. 5 and to Isaiah 60:10, where strangers build Zion's walls, for v. 15. Latter-day Saints read the scene as a type, the high priest standing in for the one who would hold both offices.",
+          "cite": "Zechariah 6 heading; footnotes 5a, 12a–b, 15a"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Zechariah”; D&C 77:8",
+          "date": "current edition; revealed March 1832",
+          "text": "The Bible Dictionary takes the horses as agencies by which God subdues the nations, “called also winds,” and points to Revelation 7:1, where four angels hold the four winds. Joseph Smith's explanation of that verse calls them four angels sent from God with power over the four parts of the earth, to save life and to destroy. The dictionary reads the crowning as a prophecy that the Branch will truly build the temple and be a crowned priest.",
+          "cite": "Bible Dictionary, “Zechariah” 1(i)–(j); D&C 77:8; Revelation 7:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic, compiled by c. AD 400",
+          "text": "The Targum has Zechariah make a single “great crown” for Joshua. In v. 12 it names the coming figure outright: behold the man, Messiah is his name, who is destined to be revealed and to grow great and to build the temple. The priest of v. 13 becomes a high priest on his own throne, and the crowns of v. 14 become a praise and a memorial for the donors.",
+          "cite": "Targum Jonathan on Zechariah 6:11–14"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the chariots as heaven's commission to the four kingdoms: Babylon, Media and Persia, Greece, and Edom (Rome) in turn, with the red horses given no errand because Babylon had already fallen. The north country quieted God's spirit when Belshazzar's line was destroyed. The Branch, he says, is Zerubbabel, whose greatness grew little by little; some apply the verse to the King Messiah, but he holds that the whole context concerns the Second Temple.",
+          "cite": "Rashi on Zechariah 6:1–8, 12"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Middot 3:8",
+          "date": "c. AD 200",
+          "text": "Describing the temple porch, the Mishnah says golden chains hung from its beams, and the young priests climbed them to look at the crowns in the windows above. It cites v. 14 for those crowns, kept for Helem, Tobijah, Jedaiah and Hen. Rashi takes v. 14 from this passage: the gifts of silver and gold were remembered by the crowns that hung in the heights of the temple. The memorial lasted as long as the Second Temple stood.",
+          "cite": "m. Middot 3:8; Rashi on Zechariah 6:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Philo of Alexandria, On the Confusion of Tongues",
+          "date": "c. AD 40",
+          "text": "Philo read v. 12 in the Greek, where the BRANCH is *anatolē*, “rising” or “the East,” and quotes it as “Behold, a man whose name is the East!” The name is odd for a man of body and soul, he says, but fits the incorporeal being who is the divine image, the eldest son whom the Father of the universe caused to rise. Philo makes no messianic claim; the rising is the Logos, the Word through whom the world was patterned.",
+          "cite": "Philo, De Confusione Linguarum 62–63 (Zechariah 6:12 LXX)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 160",
+          "text": "Justin also reads the Greek “East” and applies it to Christ. Christ's word, he says, shines brighter than the sun and sinks into the depths of heart and mind, so the psalm says his name will rise above the sun, and Zechariah calls him the East. In a later list of Christ's titles in the prophets he counts “the East by Zechariah” beside the Star of Moses, the Child of Isaiah and the Son of man of Daniel, one name among many for the same person.",
+          "cite": "Justin, Dialogue 121, 126; Psalm 72:17 (LXX)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "AD 406",
+          "text": "Jerome notes that *atarot* is plural, so two or more crowns were made, and one set on Joshua. He passes on the Hebrew teachers' view that the Branch was Zerubbabel, raised from captivity to rule and build, so that the royal tribe and the Levitical line governed together in peace. He also explains the names: Helem means dream and Hen means grace. The Branch, he adds, is spelled with *tsade*, and the Greek calls it “rising” or “shoot.”",
+          "cite": "Jerome, Commentarii in Zachariam 6:9–15 (PL 25)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation 6; Hebrews 5–7",
+          "date": "1st century AD",
+          "text": "John sees four horses, white, red, black and pale, ride out when the Lamb opens the first four seals, a sequence that echoes Zechariah's colored teams. Hebrews makes Christ “a priest for ever after the order of Melchisedec” (5:6), king of righteousness and priest at once. Christian readers saw Zechariah's priest on a throne fulfilled there. Revelation's riders bring conquest, war, famine and death, where Zechariah's teams bring rest.",
+          "cite": "Revelation 6:2–8; Hebrews 5:6; 7:1–3; Psalm 110:4"
+        }
+      ]
+    },
+    "7": {
+      "overview": "Nearly two years after the night visions, men are sent to Jerusalem to ask the priests and prophets a practical question. For seventy years Judah has wept and fasted in the fifth month, the month the temple burned. Now that a new temple is rising, should they keep doing it?\n\nThe LORD answers with questions of his own. When they fasted in the fifth and seventh months, was it for him? When they ate and drank, was it not for themselves? Then he repeats what the earlier prophets said while Jerusalem still stood: judge truly, show mercy and compassion to one another, do not oppress the widow, the fatherless, the stranger or the poor, and do not plot evil in your hearts. Their fathers turned a stubborn shoulder and made their hearts hard as stone, so when they cried out, God did not listen, and the pleasant land was left desolate. The fast itself is answered in ch. 8.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah (see ch. 1)."
+        },
+        {
+          "label": "Date written",
+          "text": "The fourth day of the ninth month, Chisleu, in Darius's fourth year (v. 1): early December 518 BC, about three years before the temple was finished (Ezra 6:15)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Verse 2 reads literally “Bethel sent Sharezer and Regem-melech,” making the town the sender; the KJV takes *Bet-El* as “the house of God.”"
+        },
+        {
+          "label": "First audience",
+          "text": "The delegation and, through them, “all the people of the land” and the priests (v. 5), who had kept fasts of mourning since Jerusalem fell in 586 BC."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Isaiah 58:3–7 (the fast God chooses); Jeremiah 52:12–13 (the temple burned in the fifth month); Zechariah 8:18–19 (the fasts answered)."
+        }
+      ],
+      "hermeneutics": "The question came at a turning point. In December 518 BC the temple walls were going up but the house would not be finished until early 515 (Ezra 6:15). The fast of the fifth month mourned the day Nebuzaradan burned the first temple (Jeremiah 52:12–13; see 2 Kings 25), and the seventh-month fast mourned the murder of Gedaliah (see Jeremiah 41). With a new temple nearly built, a fast for the old one could look out of date. The askers wanted a ruling from the priests, as the law expected for questions of practice, and from the prophets.\n\nThe senders are a surprise. Read as the Hebrew stands, the town of Bethel sent the delegation. Bethel had been Jeroboam's royal shrine, the rival of Jerusalem, where he set up a golden calf (1 Kings 12:29). Its men had now come back from exile (Ezra 2:28), and they were asking Jerusalem's priests how to worship. The envoys' names point to Babylon. Sharezer is a shortened Akkadian name meaning “protect the king,” the pattern of Belshazzar (see Daniel 5), and a son of Sennacherib bore it (2 Kings 19:37). Regem-melech has no agreed explanation. Exiles commonly carried Babylonian names; Zerubbabel's own name is usually explained as “seed of Babylon.”\n\nThe LORD does not rule on the calendar. He sends them back to “the former prophets” (vv. 7, 12), and his summary of their message is the law's list of the unprotected: widow, fatherless, stranger and poor (Exodus 22:21–22; Deuteronomy 24:17). Hearts made “as an adamant stone” (v. 12) is *shamir*, the stone Ezekiel says is harder than flint (Ezekiel 3:9). The “pleasant land” of v. 14, *erets chemdah*, is the land Jeremiah says God meant to give his children (Jeremiah 3:19).",
+      "breakdown": [
+        {
+          "range": "7:1-3",
+          "label": "Bethel's envoys ask about weeping in the fifth month"
+        },
+        {
+          "range": "7:4-7",
+          "label": "Did ye fast unto me? Hear the former prophets"
+        },
+        {
+          "range": "7:8-10",
+          "label": "Execute true judgment; oppress not the widow"
+        },
+        {
+          "range": "7:11-12",
+          "label": "Fathers who stopped their ears, hearts like adamant"
+        },
+        {
+          "range": "7:13-14",
+          "label": "They cried and were not heard: the land desolate"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Sequence: a question, a counter-question, the old command restated, and the history of its refusal, which ends where the fasting began, in a desolate land.",
+        "notes": [
+          "**Hearing:** *shama*, “hear,” comes four times in vv. 11–13: they refused to hear, they would not hear the law, and when they cried God would not hear. Verse 13 turns the refusal back on them.",
+          "**Crying:** *qara*, “cry” or “call,” comes three times (vv. 7, 13 twice). The LORD cried by the prophets; then he cried and they did not hear; then they cried and he did not hear.",
+          "**The former prophets:** named twice (vv. 7, 12), they frame the command of vv. 9–10."
+        ]
+      },
+      "unit": {
+        "current": "fasts",
+        "notes": [
+          "Chapters 7–8 form one unit, dated two years after the visions. The question about fasting (7:1–3) is answered only at the end, when the fasts of the fourth, fifth, seventh and tenth months become feasts of joy (8:18–19). Between them, ch. 7 looks back at why Judah fell, and ch. 8 turns to the promises for Jerusalem.",
+          "**Looking back:** Isaiah 58:3–7 (the fast God chooses); Jeremiah 7:5–7 (justice to the stranger, fatherless and widow). **Looking forward:** Matthew 6:16–18 (fasting in secret)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "1979 edition",
+          "text": "The heading reads the chapter as a rebuke of “hypocrisy in fasts” and a call to show mercy and compassion and live godly lives. The footnote on v. 5 sends the reader to Jesus' warning against fasting to be seen, both in Matthew 6:16 and in his sermon at the temple in Bountiful (3 Nephi 13:16). The footnote on v. 7 points to D&C 84:57, where the church is under condemnation until it remembers “the former commandments.”",
+          "cite": "Zechariah 7 heading; footnotes 5a, 7a; Matthew 6:16; 3 Nephi 13:16; D&C 84:57"
+        },
+        {
+          "group": "restoration",
+          "source": "Mosiah 4 and other footnotes on v. 10",
+          "date": "c. 124 BC (Book of Mormon)",
+          "text": "The footnote on “poor” in v. 10 points to King Benjamin's sermon, where he tells his people not to turn away the beggar and to impart of their substance to the poor (Mosiah 4:16–26). It also cites Proverbs 22:22, Helaman 4:12 and D&C 42:30. Benjamin ties the duty to a reason Zechariah does not give: care for the poor is how one retains “a remission of your sins from day to day” (Mosiah 4:26).",
+          "cite": "Zechariah 7:10, footnote b; Mosiah 4:16–26; Proverbs 22:22; Helaman 4:12; D&C 42:30"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Zechariah”",
+          "date": "current edition",
+          "text": "The Latter-day Saint Bible Dictionary sums up chapters 7–8 in one line: the Lord does not care whether men fast or eat; he wants them to execute judgment and show mercy, citing 7:8–10. Latter-day Saints, who keep a monthly fast and give its cost to the poor, read that line as a caution about fasting without the offering. The dictionary does not condemn fasting; its point is the order of priorities in Zechariah's reply.",
+          "cite": "Bible Dictionary, “Zechariah” 1(k)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi makes Sharezer and Regem-melech righteous men who sent to their kinsmen in Bethel, asking them to pray in Jerusalem on their behalf and to ask the priests whether to keep weeping in Av now that the temple had been built. The seventh-month fast, he says, is the Fast of Gedaliah. On v. 7 he explains that the words of reproof the people ignored brought the destruction, and that is why they fast. The *shamir* of v. 12 is the legendary worm stronger than flint, which split stone when shown to it.",
+          "cite": "Rashi on Zechariah 7:2–3, 5, 7, 12"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic, compiled by c. AD 400",
+          "text": "The Targum has the envoys sent “to Bethel” to pray before the LORD, and it changes the second group they consult. The Hebrew says the priests and the prophets; the Targum says the priests who serve in the sanctuary and the scribes. For the Targum's readers, questions of practice belonged to the teachers of the law, and prophecy had ceased. It also turns “separating myself” into withholding the soul from delights.",
+          "cite": "Targum Jonathan on Zechariah 7:2–3"
+        },
+        {
+          "group": "jewish",
+          "source": "Radak (David Kimhi)",
+          "date": "c. 1200",
+          "text": "Radak names the prophets the envoys asked as Haggai, Zechariah and Malachi. He thinks the questioners were still in Babylon and of little faith: they had heard the temple was built but did not believe it would stand against its enemies, so they were in no hurry to go up. The answer of v. 5, in his reading, is that the fasts came from their sins; if they did justice, there would be no need to fast at all. Radak also explains why only two fasts are named: the fifth month saw the destruction, and the seventh the murder of Gedaliah, which he calls a second destruction.",
+          "cite": "Radak on Zechariah 7:3, 5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "AD 406",
+          "text": "Jerome reports that the Hebrews took Sharezer and Regem-melech to be Persian officers of King Darius who feared God. Having heard that the temple was rebuilt, they asked whether to keep the old weeping and fasting or to turn their mourning into joy. Jerome dates the fifth-month fast to the Roman July, when Nebuchadnezzar overthrew Jerusalem. He adds that fasting and weeping are called a sanctifying, as when Joel bids the priests sanctify a fast, because abstinence heals the wounds of the sinner.",
+          "cite": "Jerome, Commentarii in Zachariam 7:1–3 (PL 25)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome on 7:5–10",
+          "date": "AD 406",
+          "text": "On the answer Jerome says God is not appeased by fasting or eating but by good works, and he quotes Paul: “meat commendeth us not to God” (1 Corinthians 8:8). He finds the people anxious about when to fast and mourn though God had already told them, through Isaiah, what fast he chose: loosing the bands of wickedness and feeding the hungry.",
+          "cite": "Jerome, Commentarii in Zachariam 7:4–10 (PL 25); Isaiah 58:6–7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew 6; James 1",
+          "date": "1st century AD",
+          "text": "Jesus tells his disciples to fast without a sad face, anointing the head and washing, so that only the Father in secret sees it (Matthew 6:16–18). James defines pure religion in Zechariah's terms: to visit the fatherless and widows in their affliction (James 1:27). Christian readers took both as the same correction Zechariah gave, the outward fast judged by the inward life. Neither passage forbids the fast; both put mercy first.",
+          "cite": "Matthew 6:16–18; James 1:27"
+        }
+      ]
+    },
+    "8": {
+      "overview": "Short sayings, nearly all opening “Thus saith the LORD of hosts,” answer the men who asked in 7:3 whether to keep weeping in the fifth month. God has come back to Zion. Old men with staffs and children at play will fill Jerusalem's streets, and exiles will come home from east and west. The temple builders are told to let their hands be strong, for a people that was a curse among the nations will become a blessing. Then the prophet lists what they must do: speak truth, judge with truth and peace, plan no evil. The four fasts will become feasts, and people from many cities will come to seek the LORD in Jerusalem.\n\nThe answer to the fasting question comes only in v. 19, and it carries a condition: “therefore love the truth and peace.” The fasts turn to feasts for a people who keep the commands of vv. 16–17.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zechariah son of Berechiah, son of Iddo (1:1), who prophesied beside Haggai while the temple was rebuilt (Ezra 5:1; 6:14)."
+        },
+        {
+          "label": "Date written",
+          "text": "The sayings continue the word dated to the fourth day of the ninth month in Darius's fourth year (7:1), late 518 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose oracles."
+        },
+        {
+          "label": "First audience",
+          "text": "The returned community at Jerusalem, two years into rebuilding the temple (v. 9), and the men sent from Bethel to ask about the fasts (7:2–3)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Haggai 2:15–19 (no harvest before the foundation was laid); Isaiah 2:2–3 and Micah 4:1–2 (nations going up to seek the LORD). The JST reads “gather” for “save” in vv. 7 and 13."
+        }
+      ],
+      "hermeneutics": "Each of the four fasts marked a stage of Babylon's conquest. The siege began in the tenth month (2 Kings 25:1), the wall was breached in the fourth (Jeremiah 39:2), the temple burned in the fifth (2 Kings 25:8–9), and Gedaliah, the governor left in charge, was murdered in the seventh (2 Kings 25:25). For about seventy years (7:5) Judah's calendar had carried the city's ruin. With a new temple rising, men from Bethel asked whether the mourning should end. Zechariah keeps the dates but changes what they mean: the anniversaries of loss are to become days of “joy and gladness.”\n\nThe Jerusalem of 518 BC was small. Surveys of its Persian-period remains put the population somewhere between a few hundred and about 1,500, on a ridge that had once held a royal city. Decades later Nehemiah still found the city “large and great: but the people were few” (Nehemiah 7:4) and had a tenth of the people chosen by lot to live there (Nehemiah 11:1). Old men leaning on staffs and streets full of children (vv. 4–5) picture what the hearers lacked, a city full enough to hold every generation, and v. 6 admits it would seem “marvellous” to them.\n\nIn Akkadian, to “seize the hem” (*sissikta ṣabātu*) of a god, a king or a patron was a fixed way of saying that one sought protection or submitted as a client, and Mari officials sent a prophet's hair and hem along with his oracle to vouch for him. Hebrew knows the gesture as well: Saul grips Samuel's robe and it tears (1 Samuel 15:27), and Ruth asks Boaz to spread his skirt over her (Ruth 3:9). Ten foreigners holding the corner (*kanaf*) of one Jew's garment are asking to come under the protection of his God.",
+      "breakdown": [
+        {
+          "range": "8:1-3",
+          "label": "Jealous for Zion: the LORD returns to dwell in Jerusalem"
+        },
+        {
+          "range": "8:4-8",
+          "label": "Old and young in the streets; exiles brought home"
+        },
+        {
+          "range": "8:9-13",
+          "label": "Let your hands be strong: from curse to blessing"
+        },
+        {
+          "range": "8:14-17",
+          "label": "As I purposed evil, so now good: speak truth"
+        },
+        {
+          "range": "8:18-19",
+          "label": "The four fasts become cheerful feasts"
+        },
+        {
+          "range": "8:20-22",
+          "label": "Many cities say, Let us go and seek the LORD"
+        },
+        {
+          "range": "8:23",
+          "label": "Ten men take hold of a Jew's skirt"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; ten sayings, each opening “Thus saith the LORD,” move from God's return to the nations' coming.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "8:2",
+            "text": "Jealous for Zion"
+          },
+          {
+            "label": "2",
+            "ref": "8:3",
+            "text": "Returned to dwell in Jerusalem"
+          },
+          {
+            "label": "3",
+            "ref": "8:4-5",
+            "text": "Old and young in the streets"
+          },
+          {
+            "label": "4",
+            "ref": "8:6",
+            "text": "Marvellous in mine eyes?"
+          },
+          {
+            "label": "5",
+            "ref": "8:7-8",
+            "text": "Gathered from east and west"
+          },
+          {
+            "label": "6",
+            "ref": "8:9-13",
+            "text": "Let your hands be strong"
+          },
+          {
+            "label": "7",
+            "ref": "8:14-17",
+            "text": "Good in place of evil; the commands"
+          },
+          {
+            "label": "8",
+            "ref": "8:19",
+            "text": "Fasts become feasts"
+          },
+          {
+            "label": "9",
+            "ref": "8:20-22",
+            "text": "Many cities come to pray"
+          },
+          {
+            "label": "10",
+            "ref": "8:23",
+            "text": "Ten men take hold"
+          }
+        ],
+        "notes": [
+          "**Ten sayings:** *koh amar*, “thus saith,” opens vv. 2, 3, 4, 6, 7, 9, 14, 19, 20 and 23, and “LORD of hosts” comes 18 times in 23 verses. The headings at vv. 1 and 18 split the sayings seven and three, setting the fasts and the nations apart as the close.",
+          "**Strong hands:** “let your hands be strong” opens and closes the address to the builders (vv. 9, 13). The same verb, *chazaq*, returns twice in v. 23 as “take hold”: the nations grip as firmly as the builders were told to work.",
+          "**Truth:** *emet* comes five times (vv. 3, 8, 16 twice, 19), from the “city of truth” to the closing command to love truth and peace."
+        ]
+      },
+      "unit": {
+        "current": "fasts",
+        "notes": [
+          "Chapters 7–8 form one unit, framed by the Bethel question about weeping in the fifth month (7:3) and its answer in v. 19. Chapter 7 looks back at the former prophets and a land laid waste; this chapter turns the same themes forward. Together they close the dated half of the book (1:1, 7; 7:1). The undated “burden” of 9:1 begins the second half.",
+          "**Looking forward:** the nations' pilgrimage of vv. 20–23 returns at the book's end, when survivors of all nations go up yearly to keep the feast of tabernacles (14:16). **Looking back:** v. 8 repeats the covenant formula of Jeremiah 31:33."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading sets the chapter in the last days: Jerusalem restored, Judah gathered, and the Lord blessing his people beyond anything in the past. A footnote ties the covenant words of v. 8 to D&C 42:9, where the Saints wait to be gathered in one at the New Jerusalem, “that ye may be my people.” Another sends the nations of v. 22 to 2 Nephi 12:3, Nephi's copy of Isaiah's nations going up to the mountain of the Lord.",
+          "cite": "Zechariah 8 heading; 8:8a, 22a; D&C 42:9; 2 Nephi 12:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Rosh Hashanah 18b",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud asks how the prophet can call the same days both fasts and feasts. Rav Pappa answers with three conditions: when there is peace and the temple stands they are days of joy, when Israel is persecuted they are fasts, and when there is neither, a community may fast or not as it wishes. Only the Ninth of Av stays binding, because so many disasters fell on that day. The same page's link between the seventh-month fast and Gedaliah is treated under 2 Kings 25.",
+          "cite": "b. Rosh Hashanah 18b"
+        },
+        {
+          "group": "jewish",
+          "source": "David Kimhi (Radak)",
+          "date": "c. AD 1200",
+          "text": "Radak names the four days as they were kept in his time: the seventeenth of Tammuz, the ninth of Av, the fast of Gedaliah and the tenth of Tevet. He adds that the fasts went on through the Second Temple period because the ten tribes had not returned, so the promise was still waiting. He reads “love the truth and peace” as a condition: the feasts come if the commands are kept.",
+          "cite": "Radak on Zechariah 8:18–19"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi takes “the judgment of truth and peace” (v. 16) to mean compromise, a ruling both parties can accept. The Talmud gives the same reading in the name of Rabbi Joshua ben Korha, who asks what kind of judgment can contain peace. On v. 17 Rashi says the prophet was warning against the baseless hatred that later brought down the Second Temple.",
+          "cite": "Rashi on Zechariah 8:16–17; b. Sanhedrin 6b"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Avot 1:18",
+          "date": "c. AD 200",
+          "text": "Rabban Simeon ben Gamaliel says the world stands on three things, justice, truth and peace, and proves it from v. 16. The saying closes the first chapter of Pirkei Avot, a collection of the sages' maxims. Zechariah's command to the builders of 518 BC became the rabbis' summary of what holds the world together.",
+          "cite": "m. Avot 1:18"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Shabbat 32b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Resh Lakish reads v. 23 as the reward for wearing the fringes commanded in Numbers 15:38. The word for “skirt” is the corner of a garment, where the fringes hang, so ten men from each of the seventy nations seize each corner, 2,800 for a four-cornered garment, and they will serve the faithful in the world to come. Rashi repeats the arithmetic in his comment on the verse.",
+          "cite": "b. Shabbat 32b; Rashi on Zechariah 8:23"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah 52a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Judah teaches that at the end of days God will slaughter the evil inclination before the righteous and the wicked. To the righteous it looks like a high mountain, and they weep that they were able to climb it; to the wicked it looks like a hair, and they weep that they could not step over it. God will wonder with them, and the proof is v. 6: if it is marvellous in the remnant's eyes, it is marvellous in his. Rashi cites the passage on the verse.",
+          "cite": "b. Sukkah 52a; Rashi on Zechariah 8:6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "c. AD 406",
+          "text": "Jerome reads v. 23 two ways. The Jew whose hem is grasped is the Lord himself, of Judah, and the number ten suits him because the letter that begins the name Jesus, iota or yod, stands for ten among both Greeks and Hebrews. Or the Jew is the apostles, Jews by birth, whom believers of every language follow because God is with them. He sets the verse beside Isaiah 4:1, where seven women take hold of one man, and reads the seven as churches.",
+          "cite": "Jerome, Commentary on Zechariah 2 (on 8:20–23); Isaiah 4:1"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospel of John",
+          "date": "late 1st century AD",
+          "text": "At the last Passover of Jesus's ministry some Greeks who had come up to worship approach Philip, a disciple with a Greek name, and ask, “Sir, we would see Jesus.” Philip brings Andrew and the two take the request to Jesus, who answers that the hour has come. Christian readers have often set the scene beside v. 23, foreigners taking hold of a Jew because they have heard God is with him, though John does not cite the verse.",
+          "cite": "John 12:20–23"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "lectures published 1559",
+          "text": "Calvin notes that the nations come with no arms and no compulsion: ten men surrender themselves to follow one Jew of their own accord. “From all languages” enlarges the wonder, since people who cannot understand each other are joined by the hidden power of the Spirit. The nations could not seek God, he adds, without following the Jews who went before them.",
+          "cite": "Calvin, Commentaries on Zechariah, Lecture 151 (on 8:23)"
+        }
+      ]
+    },
+    "9": {
+      "overview": "A “burden” of the LORD falls on Israel's neighbours: Hadrach and Damascus, Hamath, Tyre and Sidon, then the Philistine cities, whose survivors will become like a clan in Judah. God camps around his house so no oppressor passes through. Then Zion is told to rejoice: her king comes, just and having salvation, lowly, riding an ass's colt. He cuts off chariot and war horse, speaks peace to the nations, and rules from sea to sea. Prisoners are freed by the blood of the covenant, Judah and Ephraim become God's bow and arrows against the sons of Greece, and his people shine like the stones of a crown.\n\nThe king of v. 9 does not fight. The LORD does the conquering in vv. 1–8 and 13–15, and the king arrives on a peaceable animal at a city God has already defended.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Chapters 9–14 name no author and open “the burden of the word of the LORD” (9:1; 12:1). Tradition reads them as Zechariah's; many scholars credit a later “Second Zechariah.” Matthew 27:9 assigns words of ch. 11 to Jeremiah (see Jeremiah 32)."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. On the traditional view, after 518 BC; scholarly proposals range from the 8th century BC to the Greek period after Alexander (332 BC)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry: an oracle of judgment on the neighbours (vv. 1–8), then promises to Zion (vv. 9–17)."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah after the return, still waiting for Ephraim, the old northern tribes (vv. 10, 13), and for prisoners held abroad (vv. 11–12)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Matthew 21:1–11 and John 12:12–16 quote v. 9 at Jesus's entry into Jerusalem; Mark 11:1–11 and Luke 19:29–40 tell the entry without the quotation."
+        }
+      ],
+      "hermeneutics": "The places of vv. 1–8 run north to south along a road armies used. Hadrach is Hatarikka, a district near Hamath in Assyrian records; then come Damascus, Hamath, Tyre and Sidon, and the Philistine cities Ashkelon, Gaza, Ekron and Ashdod. In 333–332 BC Alexander came down that road after beating Darius III at Issus. His general Parmenio took Damascus, Sidon opened its gates, Tyre held out on its island for seven months (see Ezekiel 26), and Gaza, held for Persia by its commander Batis, fell after two months. Many scholars read the oracle against that march, and v. 13 names “Greece” (*Yavan*, the Ionians); others place it in the Assyrian campaigns of the 8th century. Either way the hearers knew this as the conquerors' road toward Jerusalem, and in v. 8 God camps at his house so that no one passes through.\n\nRiding an ass was no mark of poverty. David had Solomon ride his own mule to be anointed king (1 Kings 1:33, 38), and the judge Jair's thirty sons rode thirty ass colts (Judges 10:4). At Mari in the 18th century BC the governor Bahdi-Lim urged King Zimri-Lim not to ride a horse but to go in a chariot or on mules, and so honour his royal dignity. The horse was the animal of war, and v. 10 cuts off “the chariot from Ephraim, and the horse from Jerusalem.” A king on a colt comes as a ruler of peace who has no need of cavalry.",
+      "breakdown": [
+        {
+          "range": "9:1-4",
+          "label": "Burden on Hadrach, Damascus, Hamath, Tyre and Sidon"
+        },
+        {
+          "range": "9:5-7",
+          "label": "The Philistine cities humbled; a remnant joins Judah"
+        },
+        {
+          "range": "9:8",
+          "label": "God encamps about his house"
+        },
+        {
+          "range": "9:9-10",
+          "label": "Thy King cometh, lowly, riding upon an ass"
+        },
+        {
+          "range": "9:11-12",
+          "label": "Prisoners of hope freed by the covenant's blood"
+        },
+        {
+          "range": "9:13-15",
+          "label": "Judah and Ephraim as God's bow against Greece"
+        },
+        {
+          "range": "9:16-17",
+          "label": "Saved as a flock; stones of a crown"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a march of judgment (vv. 1–8) gives way to the king's coming (vv. 9–10) and the people's rescue (vv. 11–17).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "9:1-8",
+            "text": "God marches south and guards his house"
+          },
+          {
+            "label": "2",
+            "ref": "9:9-10",
+            "text": "The king comes in peace"
+          },
+          {
+            "label": "3",
+            "ref": "9:11-17",
+            "text": "Prisoners freed; God fights; the flock saved"
+          }
+        ],
+        "notes": [
+          "**Two arrivals:** God comes as a warrior in vv. 1–8 and 14–15, “seen over them” with lightning and trumpet; the king comes lowly in v. 9. The verb *yasha*, “save,” ties them: the king is “having salvation” (v. 9), and the LORD “shall save them” (v. 16).",
+          "**Weapons taken over:** chariot, horse and “battle bow” are cut off in v. 10, and in v. 13 God bends Judah as his own bow and fills it with Ephraim. The people lose their arms and become God's.",
+          "**The call to rejoice** in v. 9 repeats 2:10, “Sing and rejoice, O daughter of Zion: for, lo, I come.”"
+        ]
+      },
+      "unit": {
+        "current": "king-shepherds",
+        "notes": [
+          "Chapter 9 opens the first of two “burdens” (9:1–11:17 and 12:1–14:21), each with its own heading, and begins the subsection that runs to the shepherd story of ch. 11. The dated visions and sermons of chs. 1–8 give way to undated poetry, and the gathering of Judah and Ephraim goes on in ch. 10.",
+          "**Looking back:** the king's rule from sea to sea and from the river to the ends of the earth (v. 10) repeats Psalm 72:8, and his colt recalls Judah's ruler who binds his ass's colt to the vine (Genesis 49:10–11)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading says Zechariah “speaks as the Messiah” and reads v. 9 as his coming, having salvation, lowly and riding upon an ass. The footnotes on v. 9 send the reader to each Gospel's account of the entry into Jerusalem: Matthew 21, John 12, Mark 11 and Luke 19. The heading also takes Judah and Ephraim in v. 13 as instruments of the Lord.",
+          "cite": "Zechariah 9 heading; 9:9a–f"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on vv. 11–12",
+          "date": "current edition",
+          "text": "The prisoners sent forth from the waterless pit are linked to the Topical Guide entries on salvation for the dead and on temple work, so Latter-day Saint readers can take v. 11 as a picture of the dead set free by Christ's covenant blood. The “prisoners of hope” of v. 12 point to Moroni 7:41, where Mormon teaches that hope comes through the atonement of Christ and the power of his resurrection, to be raised unto life eternal.",
+          "cite": "Zechariah 9:11a–d, 12a; Moroni 7:41"
+        },
+        {
+          "group": "jewish",
+          "source": "Sifre Deuteronomy, cited by Rashi",
+          "date": "3rd century AD; Rashi 11th century",
+          "text": "Rabbi Judah son of Ilai read “Hadrach” as a name of the Messiah, from Hebrew words for sharp and soft: sharp toward the nations, soft toward Israel. Rabbi Yose, whose mother came from Damascus, protested that he knew a real place called Hadrach. He took “Damascus shall be the rest thereof” to mean that Jerusalem will one day reach as far as Damascus. The Assyrian records now confirm Rabbi Yose's town.",
+          "cite": "Sifre Deuteronomy 1; Rashi on Zechariah 9:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 98a",
+          "date": "c. AD 500 (compiled)",
+          "text": "King Shapur of Persia mocked the rabbi Shmuel: you say your Messiah comes on a donkey, so I will send him my best horse. Shmuel asked whether Shapur had a horse of a thousand colours, for the Messiah's donkey would be finer still. The same page sets v. 9 against the clouds of Daniel 7:13 (see Daniel 7).",
+          "cite": "b. Sanhedrin 98a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Berakhot 56b",
+          "date": "c. AD 500 (compiled)",
+          "text": "In the Talmud's long list of dream signs, one who sees a donkey in a dream should expect salvation, and the proof is v. 9: the king comes “having salvation,” riding upon an ass. The same list makes grapes and a white horse good omens, but only the donkey is tied to a verse about deliverance. The reading shows how firmly the animal had become joined to the coming king.",
+          "cite": "b. Berakhot 56b"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah 98:9",
+          "date": "c. AD 400–500",
+          "text": "On Jacob's blessing of Judah, “binding his foal unto the vine, and his ass's colt” (Genesis 49:11), the rabbis say the foal and the ass point to the one of whom v. 9 says, lowly and riding upon an ass. The Messiah will gather Israel's exiles and give the nations thirty commandments, drawn from the thirty pieces of 11:12 (see ch. 11). Justin, below, joins the same two verses.",
+          "cite": "Genesis Rabbah 98:9"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi says v. 9 can mean nothing but the King Messiah, because no ruler of the Second Temple period ruled “from sea even to sea.” The ass is a sign of humility, and the chariots are cut off because they will not be needed. On v. 13 he sees the Greeks taking the kingdom from Persia and Judah fighting them in the days of the Hasmoneans.",
+          "cite": "Rashi on Zechariah 9:9–10, 13"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew and John",
+          "date": "1st century AD",
+          "text": "Both Gospels quote v. 9 at Jesus's entry into Jerusalem. Matthew brings an ass and her colt and keeps the prophet's “meek,” but leaves out “just, and having salvation”; John has a single young ass and opens with “Fear not.” John adds that the disciples understood only after Jesus was glorified that these things had been written of him.",
+          "cite": "Matthew 21:1–7; John 12:14–16"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr",
+          "date": "c. AD 155",
+          "text": "Justin reads v. 9 with Genesis 49:11, the same pair Genesis Rabbah uses. The two animals foretell two peoples: the ass that bore the harness was Israel under the law, and the unharnessed colt was the Gentiles. In the same chapter he quotes 13:7, the shepherd struck and the sheep scattered.",
+          "cite": "Dialogue with Trypho 53"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius of Caesarea",
+          "date": "c. AD 315",
+          "text": "Eusebius argues that no Jewish king after the return fits the prophecy, so it belongs to Christ. He takes Ephraim in v. 10 as a name for the whole Jewish nation, whose chariots and horses lost their power at his coming, and he finds the peace spoken to the nations in the Roman peace that began under Augustus. He adds Aquila's Greek rendering, “he shall speak peace to the Gentiles.”",
+          "cite": "Demonstration of the Gospel 9.17; 8.4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 425",
+          "text": "Augustine quotes vv. 9–10 as a prophecy of Christ and the church. On v. 11 he admits that readers may differ over the waterless pit, but he takes it as the depth of human misery, dry and barren, without streams of righteousness, from which Christ's blood draws prisoners out.",
+          "cite": "City of God 18.35"
+        }
+      ]
+    },
+    "10": {
+      "overview": "Ask the LORD for rain in the season of the latter rain, the prophet says, for the idols and diviners have spoken lies, and the people have wandered like sheep with no shepherd. God's anger burns against the shepherds. He will make Judah his war horse, and from Judah will come the corner, the nail, the battle bow and every ruler. He will strengthen Judah and save the house of Joseph, whistle for his scattered people, and bring them back from Egypt and Assyria into Gilead and Lebanon until there is no room for them. As at the Exodus he will pass through the sea and bring down the pride of Assyria and the sceptre of Egypt.\n\nThe chapter is about Joseph as much as Judah. The northern tribes, lost to Assyria two centuries before, are named in vv. 6–7, and they are the ones gathered in vv. 8–10.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Unnamed, like all of chs. 9–14 (see ch. 9)."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. Egypt and Assyria (vv. 10–11) may be the old lands of exile, or, for scholars who date the chapter to the Greek period, names for the Ptolemaic and Seleucid kingdoms."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah after the return, still waiting for the scattered northern tribes, “the house of Joseph” (v. 6) and Ephraim (v. 7)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jeremiah 23:1–8 and Ezekiel 34 (false shepherds and a gathered flock). The Latter-day Saint edition links Ephraim (v. 7) to D&C 133:32."
+        }
+      ],
+      "hermeneutics": "Rain decided everything in Judah's hill country. The early rain of autumn softened the ground for ploughing, and the “latter rain” of March and April filled the grain before harvest (Deuteronomy 11:14). Haggai had tied a drought of 520 BC to the unbuilt temple (Haggai 1:10–11). In the Ugaritic Baal epic, the goddess Athirat announces that once Baal has his palace he will appoint the season of his rains, give his voice in the clouds, and send lightning to the earth. Verse 1 claims those powers for the LORD, who makes the “bright clouds,” and v. 2 sets against him the teraphim and the diviners, the household images and omen readers people consulted about weather and harvest.\n\nJoseph's tribes had been gone a long time. Tiglath-pileser III took Gilead and Galilee in 733 BC and carried their people to Assyria (2 Kings 15:29); his own inscriptions describe the annexed districts on the border of Bit-Humri, “the house of Omri,” his name for Israel. Samaria fell in 722 and its people were settled in upper Mesopotamia and Media (2 Kings 17:6). When v. 10 brings them home “into the land of Gilead and Lebanon,” it names the first Israelite lands lost, east of the Jordan and in the far north. Verse 11's passage through the sea and the drying of the river retell the Exodus and the crossing of the Jordan for a second return.",
+      "breakdown": [
+        {
+          "range": "10:1-2",
+          "label": "Ask rain of the LORD; idols and diviners lie"
+        },
+        {
+          "range": "10:3-5",
+          "label": "Against the shepherds: Judah made God's war horse"
+        },
+        {
+          "range": "10:6-7",
+          "label": "Judah strengthened, Joseph saved, Ephraim rejoicing"
+        },
+        {
+          "range": "10:8-10",
+          "label": "Hissed for, sown among nations, brought home"
+        },
+        {
+          "range": "10:11-12",
+          "label": "Through the sea: Assyria and Egypt brought down"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves from false guidance (vv. 1–3) to new leaders (vv. 4–5) and a second exodus (vv. 6–12).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "10:1-3",
+            "text": "No shepherd; God visits his flock"
+          },
+          {
+            "label": "2",
+            "ref": "10:4-5",
+            "text": "Leaders come out of Judah"
+          },
+          {
+            "label": "3",
+            "ref": "10:6-12",
+            "text": "Judah and Joseph gathered and strengthened"
+          }
+        ],
+        "notes": [
+          "**Out of him:** v. 4 repeats *mimmennu*, “out of him,” four times. Corner, nail, battle bow and every ruler come from Judah, answering the flock of v. 2 that had no shepherd.",
+          "**Strength and return:** the verb *gavar*, “strengthen,” frames vv. 6–12, beginning with Judah and ending with all the people (vv. 6, 12). Inside the frame *shuv*, “bring again, turn again,” comes three times (vv. 6, 9, 10).",
+          "**Mighty men:** *gibbor* describes Judah in v. 5 and Ephraim in v. 7, so the north receives the same strength as the south."
+        ]
+      },
+      "unit": {
+        "current": "king-shepherds",
+        "notes": [
+          "The chapter carries on the promise to Judah and Ephraim from 9:13–17 and moves the shepherd theme of vv. 2–3 toward ch. 11, where God's own shepherd is hired, paid off and rejected. Its closing line, walking “in his name” (v. 12), ends the hopeful poetry before 11:1 turns to lament.",
+          "**Looking back:** the gathering from Egypt and Assyria repeats Isaiah 11:11–16 and Hosea 11:11. **Looking forward:** Jesus pities the crowds, scattered “as sheep having no shepherd” (Matthew 9:36)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as a scattering and a gathering: Judah and Joseph will be scattered in far countries, and the Lord will hiss for them, gather them and redeem them. Footnotes on v. 9, “I will sow them among the people,” and on Assyria in v. 10 point to the Topical Guide's entry on the ten lost tribes. Another sends the sowing of v. 9 to 13:7, where the sheep are scattered.",
+          "cite": "Zechariah 10 heading; 10:9a, 10a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 133",
+          "date": "revealed November 1831",
+          "text": "The footnote on Ephraim in v. 7 points to this revelation's account of the return of those in the north countries. They come with a highway cast up in the great deep, bring their rich treasures to “the children of Ephraim, my servants,” and are crowned with glory in Zion by Ephraim's hands. Zechariah's Ephraim rejoicing “as through wine” becomes, for Latter-day Saint readers, the tribe that receives the returning tribes.",
+          "cite": "D&C 133:26–34; Zechariah 10:7a"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote on v. 4",
+          "date": "current edition",
+          "text": "The footnote glosses “the corner” as the cornerstone and links it to Psalm 118:22 and to Jesus's use of that psalm in Matthew 21:42, the stone the builders rejected. Read that way, v. 4 names Christ as the cornerstone who comes out of Judah. The nail is linked to Isaiah 22:23, the peg fastened in a sure place.",
+          "cite": "Zechariah 10:4a–b; Psalm 118:22; Matthew 21:42; Isaiah 22:23"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic translation turns the images of v. 4 into offices. Out of Judah comes “his king,” out of him “his anointed,” the word for Messiah, out of him the strength of his battle, and out of him all his leaders together. A verse about building parts becomes a promise of a royal and messianic line from Judah, the same reading the Latter-day Saint footnote gives the corner.",
+          "cite": "Targum Jonathan on Zechariah 10:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit 9b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Resh Lakish proves from v. 1 that rain can fall for the sake of one person, since God gives “to every one grass in the field.” Rabbi Yose son of Rabbi Hanina adds that God prepares a separate cloud for each righteous person, so the prayer of v. 1 can be answered one field at a time. The rabbis then define the “bright clouds”: flying clouds, which Rav Pappa explains as a thin cloud under a thick one, a sign that rain is near.",
+          "cite": "b. Taanit 9b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads v. 3 against the Greek kingdom. The shepherds who kindle God's anger are the kings of Greece, and the goats are their princes, since Daniel calls the king of Greece a rough he-goat (Daniel 8:21). The house of Joseph of v. 6 is saved where Assyria had exiled it, in Halah and Habor (2 Kings 17:6), and the “Lebanon” of v. 10 is the temple. On vv. 8–9 he says God whistles as a signal to those who stray, and sows Israel among the nations as a farmer sows a little seed to reap a great harvest.",
+          "cite": "Rashi on Zechariah 10:3, 6, 8–10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospels of Matthew and Mark",
+          "date": "1st century AD",
+          "text": "Matthew says Jesus was moved with compassion on the crowds, because they fainted and were scattered abroad as sheep having no shepherd, and Mark uses nearly the same words before the feeding of the five thousand. The phrase goes back to Moses's prayer for a leader in Numbers 27:17 and returns in Ezekiel 34:5. It describes the flock of v. 2, troubled “because there was no shepherd,” and in Mark Jesus answers the need himself, first teaching the crowd many things and then feeding it.",
+          "cite": "Matthew 9:36; Mark 6:34; Numbers 27:17"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "c. AD 406",
+          "text": "Jerome reports a reading that finds vv. 3–5 fulfilled under the Maccabees, who trod the Macedonians down like mire. On that reading the corner is royal power, the nail is the priesthood, like Eliakim fastened as a nail in Isaiah 22, and the battle bow is the brave men, since Judas Maccabaeus and his family were both rulers and priests. Christian readers, he adds, apply the verses to times of persecution, and in v. 9 he sees a scattering that is a sowing, not a loss.",
+          "cite": "Jerome, Commentary on Zechariah 2 (on 10:3–9)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "lectures published 1559",
+          "text": "Calvin notes that scattering was a curse in Moses's threats, but in v. 9 God turns the word around: he will sow his people, so the dispersion becomes seed. The result, he says, was that Jews lived in every part of Asia, Greece and Italy, their synagogues became the first lodgings of the gospel, and the apostles found people ready for it wherever they went. In v. 11 he hears an allusion to the first redemption at the Red Sea and the Jordan.",
+          "cite": "Calvin, Commentaries on Zechariah, Lecture 156 (on 10:9–11)"
+        }
+      ]
+    },
+    "11": {
+      "overview": "Lebanon is told to open its doors so fire can devour its cedars, and the shepherds howl because their glory is spoiled. Then the LORD tells the prophet to feed “the flock of the slaughter,” sheep whose buyers kill them without guilt and whose own shepherds do not pity them. He takes two staves, Beauty and Bands, cuts off three shepherds in one month, and gives the flock up. He breaks Beauty, ending a covenant with the peoples, and asks for his wages. They weigh out thirty pieces of silver, and the LORD tells him to cast that “goodly price” to the potter in his house. He breaks Bands, the brotherhood of Judah and Israel, and takes up the gear of a foolish shepherd who will devour the flock.\n\nThe wage is the turning point. The people value the shepherd at thirty shekels, and God answers with bitter irony before the prophet throws the silver away.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Unnamed (see ch. 9). From v. 4 the prophet speaks in the first person and acts out the part of a shepherd."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. Interpreters have matched the three shepherds of v. 8 to rulers from the eighth century BC to the second, which shows how little the text fixes its own setting."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. A short poem (vv. 1–3), then first-person prose describing a sign-act (vv. 4–17), closing with a poetic woe (v. 17)."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah after the return, under leaders the chapter calls buyers, sellers and shepherds who do not pity the flock (v. 5)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 37:15–28 (two sticks joined, where Zechariah breaks his staves); Ezekiel 34 and Jeremiah 23:1–4 (false shepherds). Matthew 26:15 and 27:3–10 apply vv. 12–13 to Judas (see Jeremiah 32)."
+        }
+      ],
+      "hermeneutics": "Thirty shekels had a known value. Exodus 21:32 sets it as the damages a master receives when an ox gores his slave, so the people price their shepherd as a slave. Erica Reiner showed in 1968 that in Sumerian and Akkadian texts “thirty shekels” could also be a stock phrase for a trifling sum. Either way, the LORD's reply is sarcastic. The Hebrew of v. 13 calls it *eder hayyeqar*, “the magnificence of the price,” and plays on the same root in the next words, *yaqarti*, “I was valued.”\n\nWhere the silver goes is less certain. The Hebrew has *hayyotser*, “the potter,” or more widely one who shapes something; Aquila's Greek kept “potter,” and Matthew follows that word into the potter's field. The Septuagint and Symmachus read “the furnace,” and the Aramaic Targum has the silver given into the hand of the temple treasurer. Medieval Jewish commentators explain that reading as *ha'otsar*, “the treasury,” since the two words differ by one weak letter. A metal-caster at the temple would join these readings. In 2 Kings 22:9 Josiah's men *hittiku* the silver found in the house, a verb that means poured out or melted (KJV “gathered”) before it was paid to the workmen. Some scholars therefore take the *yotser* as the founder who melted temple gifts into ingots. On any reading the prophet throws his wages into God's house, and God receives the insult himself.",
+      "breakdown": [
+        {
+          "range": "11:1-3",
+          "label": "Lebanon's cedars burn; the shepherds howl"
+        },
+        {
+          "range": "11:4-6",
+          "label": "Feed the flock of slaughter that buyers kill"
+        },
+        {
+          "range": "11:7-8",
+          "label": "Two staves, Beauty and Bands; three shepherds cut off"
+        },
+        {
+          "range": "11:9-11",
+          "label": "The flock given up; Beauty broken"
+        },
+        {
+          "range": "11:12-13",
+          "label": "Thirty pieces of silver cast to the potter"
+        },
+        {
+          "range": "11:14",
+          "label": "Bands broken between Judah and Israel"
+        },
+        {
+          "range": "11:15-17",
+          "label": "The foolish shepherd and the woe on him"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A lament (vv. 1–3) introduces two shepherd acts: the prophet as God's shepherd, rejected and paid off (vv. 4–14), then as a worthless shepherd (vv. 15–17).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "11:1-3",
+            "text": "Cedars and shepherds lament"
+          },
+          {
+            "label": "2",
+            "ref": "11:4-14",
+            "text": "The good shepherd's staves broken"
+          },
+          {
+            "label": "3",
+            "ref": "11:15-17",
+            "text": "The foolish shepherd"
+          }
+        ],
+        "notes": [
+          "**Shepherding:** the root *ra'ah*, “shepherd, feed,” comes nine times in vv. 3–16, for the howling shepherds, the prophet who feeds, and the foolish shepherd who will not.",
+          "**Two staves:** *maqqel*, “staff,” comes at vv. 7, 10 and 14. The staves are named together in v. 7 and broken one at a time, Beauty in v. 10 and Bands in v. 14, with the wage scene between them."
+        ]
+      },
+      "unit": {
+        "current": "king-shepherds",
+        "notes": [
+          "Chapter 9 brought the king, and ch. 10 promised to replace the false shepherds. Here the shepherd God sends is valued at a slave's price, and the flock is handed to a worse one. That rejection prepares for ch. 12, where the house of David looks on the one they pierced.",
+          "**Looking back:** Zechariah breaks what Ezekiel 37:16–22 joined, the stick of Judah and the stick of Joseph. **Looking forward:** the woe on the idol shepherd (v. 17) leads to 13:7, where the sword wakes against God's shepherd."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as prophecy of the Messiah: he will be betrayed for thirty pieces of silver, and they will be cast to the potter in the house of the Lord. Footnotes send “thirty” to the Topical Guide on the betrayal of Jesus Christ, “silver” to Luke 22:5, and “potter” to Matthew 27:7. “Prised” in v. 13 points to the Topical Guide's prophecies about Christ.",
+          "cite": "Zechariah 11 heading; 11:12a–b, 13a–b"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on vv. 11 and 17",
+          "date": "current edition",
+          "text": "In v. 11 the poor of the flock “that waited upon me” are given an alternative rendering, those who watched for the shepherd. The footnote on the idol shepherd of v. 17 sends readers to Jeremiah 23:1, the woe on pastors who destroy and scatter the sheep. The two notes mark the small faithful remnant and the leaders who fail it.",
+          "cite": "Zechariah 11:11a, 17a; Jeremiah 23:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma 39b",
+          "date": "c. AD 500 (compiled)",
+          "text": "In the forty years before the Second Temple fell, the Talmud says, the sanctuary doors kept opening by themselves. Rabban Yohanan ben Zakkai rebuked the building: he knew it would be destroyed, because Zechariah had already said “Open thy doors, O Lebanon.” The Talmud explains that the temple is called Lebanon because it whitens Israel's sins, from *lavan*, “white.”",
+          "cite": "b. Yoma 39b; Zechariah 11:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit 9a",
+          "date": "c. AD 500 (compiled)",
+          "text": "A baraita identifies the three shepherds of v. 8 as Moses, Aaron and Miriam, then notices the problem: they did not die in one month, since Miriam died in Nisan, Aaron in Av and Moses in Adar. Its answer is that the gifts given through them all ceased when Moses died, so it was as if all three had died together. (The Numbers 20 resource treats the gifts themselves.)",
+          "cite": "b. Taanit 9a; Zechariah 11:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Hullin 92a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud reads the thirty pieces of silver as thirty righteous people in the land of Israel, alongside fifteen in Babylonia, in whose merit the world endures. Rabbi Yehuda makes them thirty righteous among the nations. Ulla makes them the thirty commandments the descendants of Noah took on, of which, he says, they keep only three.",
+          "cite": "b. Hullin 92a; Zechariah 11:12–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan and Rashi",
+          "date": "Targum c. 4th–5th century AD; Rashi 11th century",
+          "text": "The Targum turns the wage into people: they did God's will with a few men, and the prophet is told to write down the record of their deeds and lay it in the temple under the hand of the treasurer. Rashi follows it, naming Daniel, Hananiah, Mishael, Azariah and Ezekiel among the few, and reads “potter” as the keeper of the treasury. He also admits the limits of his reading: he has seen many explanations of this prophecy and cannot reconcile them.",
+          "cite": "Targum Jonathan on Zechariah 11:12–13; Rashi on 11:12–13"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospel of Matthew",
+          "date": "1st century AD",
+          "text": "Matthew has the chief priests covenant to pay Judas thirty pieces of silver, and after Judas throws the silver down in the temple they buy the potter's field with it. Because blood money may not go into the treasury, the treasury and the potter, two readings of v. 13, meet in one story. For Matthew's naming of Jeremiah as the source, see Jeremiah 32.",
+          "cite": "Matthew 26:15; 27:3–10 (27:6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius, Proof of the Gospel",
+          "date": "c. AD 314–318",
+          "text": "Eusebius sets vv. 7–14 beside the Gospels and notes that Luke and Mark speak only of money, while Matthew's thirty pieces agree with Zechariah. He compares the Greek versions: the Septuagint and Symmachus have the silver cast into the furnace, Aquila to the potter. He suggests the house of God may itself be called a furnace, since fire tries every man's work.",
+          "cite": "Eusebius, Demonstratio Evangelica 10.4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "c. AD 406",
+          "text": "Jerome reports another commentator who made the three shepherds of v. 8 the priests, prophets and kings of Judah, cut off together after the Passion. His own answer is Moses, Aaron and Miriam: Miriam died in Nisan, and in that same month, at the waters of Meribah, Moses and Aaron were sentenced not to enter the land. One shepherd fell by death and two by a sentence of death to come.",
+          "cite": "Jerome, Commentary on Zechariah 3 (on 11:8); Numbers 20"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome on v. 13",
+          "date": "c. AD 406",
+          "text": "Jerome explains that the Hebrew *yotser* means a shaper, and that he had once translated it “statuary” because the word was ambiguous. He reads the command as “cast my price to the Potter,” the Creator and Maker of all. The Lord calls it a goodly price in mockery, since his people valued him at thirty pieces of silver.",
+          "cite": "Jerome, Commentary on Zechariah 3 (on 11:12–13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "lectures published 1559",
+          "text": "Calvin hears God speaking in high displeasure, paid as one would hire a swineherd. The thirty pieces stand for the ceremonies the Jews thought would satisfy God, when he wanted their whole hearts. “Cast it to the potter” means let it buy bricks to patch the temple they treated as an idol, for God will not take so unworthy a price.",
+          "cite": "Calvin, Commentaries on Zechariah, Lecture 158 (on 11:12–13)"
+        }
+      ]
+    },
+    "12": {
+      "overview": "A second “burden” opens with the LORD who stretches out the heavens and forms the spirit of man. All nations gather against Jerusalem, and he makes the city a cup of trembling and a burdensome stone that cuts whoever lifts it. He strikes the horses with madness, makes Judah's governors a fire among sheaves, saves the tents of Judah first, and makes the feeblest in Jerusalem like David. Then he pours on David's house and Jerusalem the spirit of grace and supplications. They look on “me whom they have pierced” and mourn for him as for an only son, as great as the mourning of Hadadrimmon, each family apart and their wives apart.\n\nThe chapter turns at v. 10. Rescue comes first and grief after it, and the grief is for someone the rescued people themselves have pierced.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Unnamed. Chapter 12 opens a second “burden of the word of the LORD” (12:1; compare 9:1), which runs to the end of the book."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. Interpreters read it as Persian-period hope, as a Greek-period text, or as a prophecy of the last days with no historical anchor."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose with poetic lines, organised by the refrain “in that day.”"
+        },
+        {
+          "label": "First audience",
+          "text": "Judah and Jerusalem after the return, small and exposed, with a house of David still remembered but no reigning king."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 38–39 and Joel 3 (nations gathered against Jerusalem); Isaiah 51:17–23 (the cup of trembling). John 19:37 and Revelation 1:7 cite v. 10; D&C 45:47–53 places the scene at the Second Coming."
+        }
+      ],
+      "hermeneutics": "The verb in v. 10, *daqar*, is not a word for wounding in general. It is what Phinehas does with his javelin (Numbers 25:8) and what Saul asks his armourbearer to do with a sword (1 Samuel 31:4): to run someone through. The Hebrew also shifts person in mid-sentence: they look upon “me whom they have pierced” and then mourn “for him.” Readers have split over whether the one pierced is God himself or someone so closely his that the blow lands on God. The Septuagint read “because they mocked me,” as if from *raqad*, “dance,” since *d* and *r* look much alike in Hebrew script. Eusebius's Greek text has both words, and John follows “pierced.”\n\nThe names in v. 11 are older than the prophet. Hadad was the Aramaean storm god, and Rimmon was the god worshipped in Damascus (2 Kings 5:18), a name commonly linked to Akkadian *rammanu*, “thunderer,” a title of Adad. Some scholars read “the mourning of Hadadrimmon” as a ritual lament for a dying god, like the weeping for Tammuz (Ezekiel 8:14). Others take it as a place in the plain of Megiddo, where Josiah fell and was mourned for generations (2 Chronicles 35:22–25). The Septuagint read *rimmon* as “pomegranate” and translated a grove cut down in the plain. In vv. 12–13 each great house mourns beside a lesser branch, David with Nathan, his son (2 Samuel 5:14), and Levi with Shimei, Levi's grandson (Numbers 3:17–18).",
+      "breakdown": [
+        {
+          "range": "12:1",
+          "label": "The burden, from the maker of heaven and man's spirit"
+        },
+        {
+          "range": "12:2-3",
+          "label": "Jerusalem a cup of trembling and a burdensome stone"
+        },
+        {
+          "range": "12:4-6",
+          "label": "Horses struck; Judah's governors a fire among sheaves"
+        },
+        {
+          "range": "12:7-9",
+          "label": "Judah saved first; the feeble made like David"
+        },
+        {
+          "range": "12:10",
+          "label": "Spirit poured out; they look on the one pierced"
+        },
+        {
+          "range": "12:11-14",
+          "label": "Great mourning, every family apart"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Two movements: God defends Jerusalem against the nations (vv. 1–9), then Jerusalem mourns the one it pierced (vv. 10–14).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "12:1-9",
+            "text": "The nations fail against Jerusalem"
+          },
+          {
+            "label": "2",
+            "ref": "12:10-14",
+            "text": "Jerusalem mourns the pierced one"
+          }
+        ],
+        "notes": [
+          "**In that day:** *bayyom hahu* comes seven times, at vv. 3, 4, 6, 8 (twice), 9 and 11. The last one moves the refrain from battle to mourning.",
+          "**House of David:** David is named at vv. 7, 8 (twice), 10 and 12. The royal house is raised “as God” in v. 8 and is first to mourn in v. 12.",
+          "**Apart:** *levad*, “apart,” comes eleven times in vv. 12–14. The grief is so complete that every family and every wife mourns alone."
+        ]
+      },
+      "unit": {
+        "current": "pierced-day",
+        "notes": [
+          "Chapters 12–14 form the second burden, a sequence of “in that day” scenes. The shepherd valued at thirty pieces (ch. 11) returns here as one who is pierced, and in 13:7 as the shepherd struck by the sword. The fountain opened in 13:1 answers the mourning of 12:10–14.",
+          "**Looking back:** the poured-out spirit recalls Ezekiel 39:29 and Joel 2:28. **Looking forward:** Revelation 1:7 joins v. 10 to Daniel 7:13, the one who comes with clouds."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading sets the chapter in the final great war, when all nations are engaged at Jerusalem and the Jews then look upon the Lord, whom they crucified. Footnotes on v. 10 point to the Topical Guide on Christ's Second Coming and his crucifixion, link “mourn” to Jeremiah 50:4 and “only” to Amos 8:10, and send the mourning tribes of v. 12 to Matthew 24:30.",
+          "cite": "Zechariah 12 heading; 12:10c–f, 12a"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on vv. 1 and 10",
+          "date": "current edition",
+          "text": "The footnote on “formeth the spirit of man within him” (v. 1) points to the Topical Guide on man's antemortal existence, reading the verse as God forming spirits. The pouring out of v. 10 is linked to Ezekiel 39:29 and to two latter-day promises, the endowment to be poured out on the faithful (D&C 105:12) and the blessing poured out after the Kirtland Temple's dedication (D&C 110:10).",
+          "cite": "Zechariah 12:1b, 10a; D&C 105:12; 110:10"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 45",
+          "date": "revealed March 1831",
+          "text": "Section 45 describes the Lord setting his foot on the Mount of Olives and the Jews looking on him and asking about his wounds. Its next line is the mourning of Zechariah 12: “then shall they lament because they persecuted their king.” The Latter-day Saint edition links the section to Zechariah at 13:6 and 14:4, and ch. 13's resource treats the wounds.",
+          "cite": "D&C 45:51–53"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan and Rashi",
+          "date": "Targum c. 4th–5th century AD; Rashi 11th century",
+          "text": "The Targum makes v. 10 a prayer: they will beg before God because of their wanderings. Rashi gives the plain sense as Israel looking to God to protest over those of their people whom the nations ran through and killed in exile. He then notes that the sages applied the verse to the Messiah son of Joseph, who is slain.",
+          "cite": "Targum Jonathan on Zechariah 12:10; Rashi on 12:10"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah 52a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud uses v. 12 to justify a building change. At the end-of-days mourning, men and women mourn apart, when grief leaves little room for temptation; how much more must they be kept apart at the joyful water-drawing of Sukkot, where it has much room. The temple court therefore had a women's balcony. The same page's Messiah son of Joseph appears in the Psalm 2 and D&C 45 resources.",
+          "cite": "b. Sukkah 51b–52a; Zechariah 12:12"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi and Radak on v. 3",
+          "date": "11th–13th centuries",
+          "text": "Both explain the “burdensome stone” as a heavy load men must lift and carry. Rashi pictures a stone a ruler orders men to carry on their shoulders, so heavy that all who bear it are gashed. Radak adds that it gashes their hands while they heave it from the ground, as strong men find when they test themselves on it.",
+          "cite": "Rashi and Radak on Zechariah 12:3"
+        },
+        {
+          "group": "early-christian",
+          "source": "John and Revelation",
+          "date": "late 1st century AD",
+          "text": "John quotes v. 10 when a soldier's spear pierces Jesus's side on the cross, and adds it to the scripture fulfilled by his unbroken bones. Revelation joins the verse to Daniel's coming with clouds: every eye will see him, “and they also which pierced him.” One writer places the looking at the cross and the other at the return.",
+          "cite": "John 19:34–37; Revelation 1:7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155–160",
+          "text": "Justin builds his scheme of two advents on this chapter. In the first Christ was pierced, and in the second his hearers will know the one they pierced, and their tribes will mourn tribe by tribe, the women apart and the men apart. Earlier in the same dialogue he credits the words to Hosea, one of the twelve prophets, a slip of memory or of his source.",
+          "cite": "Justin, Dialogue 14, 32"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome on v. 3",
+          "date": "c. AD 406",
+          "text": "Jerome explains the burdensome stone from custom. In Judaean villages, he says, round stones of great weight were set out for young men to lift, some to the knee, some to the navel, some to the shoulders or over the head. On the Athenian acropolis, by the statue of Minerva, he had seen a bronze ball he could barely move, used to test athletes before they competed.",
+          "cite": "Jerome, Commentary on Zechariah 3 (on 12:3)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome on v. 11",
+          "date": "c. AD 406",
+          "text": "Jerome locates Hadadrimmon as a town near Jezreel, called Maximianopolis in his day, in the plain where Josiah was wounded. Josiah was the people's one hope after sinful kings, and Jerome links his death to Lamentations 4:20, “the anointed of the LORD, was taken.” So, he says, the mourning will be renewed in Jerusalem for the crucified Saviour.",
+          "cite": "Jerome, Commentary on Zechariah 3 (on 12:11); Lamentations 4:20"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "lectures published 1559",
+          "text": "Calvin takes the piercing first as a figure: by long rebellion the people had wounded God himself, and repentance means seeing that one has been at war with him. John's citation, he says, is still most true, because the spear in Christ's side was the visible sign that the one pierced was the God who had spoken by the prophets.",
+          "cite": "Calvin, Commentaries on Zechariah, Lectures 161–162 (on 12:10)"
+        }
+      ]
+    },
+    "13": {
+      "overview": "In that day a fountain will be opened for the house of David and Jerusalem, for sin and for uncleanness. God will cut off the names of the idols and remove the prophets and the unclean spirit from the land. A man who still prophesies will be thrust through by his own father and mother. Prophets will be ashamed of their visions and stop wearing the rough garment. One will say he is only a farmer, and when asked about the wounds in his hands, he will say he got them in the house of his friends. Then the LORD calls the sword against his shepherd, the man who is his fellow: strike him and the sheep scatter. Two parts of the land are cut off, and the third is refined like silver.\n\nThe chapter ends with the covenant restored. The refined third calls on God's name, and he answers, “It is my people.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Unnamed; part of the second burden of chs. 12–14 (see ch. 9)."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. The end of prophecy in vv. 2–6 fits a time when written scripture was replacing living prophets, as many date the closing chapters of the book."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose (vv. 1–6) and a short poem (vv. 7–9)."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah after the return, where claims to prophesy had become suspect (compare Nehemiah 6:12–14)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 36:25 (clean water sprinkled); Deuteronomy 13:6–10 and 18:20 (the law against false prophets); Matthew 26:31 and Mark 14:27 (v. 7); D&C 45:51–53 (the wounds in his hands)."
+        }
+      ],
+      "hermeneutics": "Cutting oneself belonged to ecstatic prophecy around Israel. The prophets of Baal on Carmel cut themselves with knives and lancets till the blood gushed out (1 Kings 18:28), and Israel was forbidden to cut itself (Deuteronomy 14:1). In the second century AD Apuleius describes the priests of the Syrian goddess dancing through the villages and wounding their arms; one, claiming divine possession, then whips himself bloody. Against that background the questioner in v. 6 suspects the scars of a prophet's frenzy. The wounds are “between thine hands,” on the chest or back, and the man blames “the house of my friends.” That word, *me'ahavim*, “lovers,” is the one Hosea uses for the gods Israel chased (Hosea 2:5, 7). The disguised prophet's excuse may half confess what it hides. His mantle in v. 4 is the *adderet*, the word for Elijah's mantle, and his denial, “I am no prophet,” reverses Amos 7:14.\n\nThe shepherd of v. 7 is called “the man that is my fellow.” The noun *amit* comes otherwise only in Leviticus, eleven times, for the neighbour whose rights the law protects. God uses a word for an equal and companion of the very shepherd he orders struck. The verb of v. 3, where parents “thrust through” the false prophet, is *daqar* again, the word of 12:10.",
+      "breakdown": [
+        {
+          "range": "13:1",
+          "label": "A fountain opened for sin and uncleanness"
+        },
+        {
+          "range": "13:2-3",
+          "label": "Idols and false prophets cut off from the land"
+        },
+        {
+          "range": "13:4-6",
+          "label": "Prophets ashamed; the wounds in his hands"
+        },
+        {
+          "range": "13:7",
+          "label": "Awake, O sword: strike the shepherd"
+        },
+        {
+          "range": "13:8-9",
+          "label": "Two parts cut off; the third refined"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Two units: the land cleansed of idols and false prophecy (vv. 1–6), then a poem on the struck shepherd and the refined remnant (vv. 7–9).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "13:1-6",
+            "text": "Cleansing the land of idols and prophets"
+          },
+          {
+            "label": "2",
+            "ref": "13:7-9",
+            "text": "Shepherd struck, remnant refined"
+          }
+        ],
+        "notes": [
+          "**In that day:** the refrain of ch. 12 continues at vv. 1, 2 and 4, then stops when the poem begins in v. 7.",
+          "**Prophet:** *navi* comes at vv. 2, 4 and 5. It names the class removed (v. 2), the prophets ashamed (v. 4), and the man who denies being one (v. 5).",
+          "**Covenant formula:** v. 9 closes with both halves of the covenant, “It is my people” and “The LORD is my God,” as in Hosea 2:23."
+        ]
+      },
+      "unit": {
+        "current": "pierced-day",
+        "notes": [
+          "The fountain of v. 1 answers the mourning of 12:10–14, and the piercing of the false prophet in v. 3 uses the same verb as 12:10. The poem of vv. 7–9 belongs with the shepherd chapters, and some scholars think it once followed 11:17. Its refined third leads into ch. 14, where half the city goes into captivity before the LORD fights for Jerusalem.",
+          "**Looking forward:** Jesus quotes v. 7 on the way to Gethsemane (Matthew 26:31), and Malachi 3:3 takes up the refiner of v. 9."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter at the Second Coming: the Jews gain forgiveness and ask the Lord, “What are these wounds in Thine hands?” Footnotes on v. 6 point to the Topical Guide on Christ's crucifixion, mission, Second Coming and betrayal, and the fountain of v. 1 to the entry on baptism. The questioned prophet of vv. 5–6 thus becomes the Lord himself.",
+          "cite": "Zechariah 13 heading; 13:1a, 6a–b"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 45",
+          "date": "revealed March 1831",
+          "text": "The footnote on “wounded” sends readers to D&C 45:52, where the Jews look on the Lord and ask about the wounds in his hands and in his feet. He answers in Zechariah's words, the wounds received in the house of his friends, and then names himself: “I am Jesus that was crucified.” The revelation adds the feet and gives the reply to the Lord, not to a shamed prophet, and the next verse turns to the weeping of Zechariah 12.",
+          "cite": "D&C 45:51–53; Zechariah 13:6b"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on vv. 7–9",
+          "date": "current edition",
+          "text": "The man who is God's fellow receives the alternative rendering “who stands next to me,” and the struck shepherd is linked to Matthew 26:31 and Mark 14:27 and to the Topical Guide on Christ the Good Shepherd. The third part “left” in v. 8 points to Joseph Smith—Matthew 1:44, one taken and the other left. The refining of v. 9 points to the refiner's fire of 3 Nephi 24:2 and D&C 128:24.",
+          "cite": "Zechariah 13:7a–b, 8a, 9a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi and Targum Jonathan on vv. 1–2",
+          "date": "Targum c. 4th–5th century AD; Rashi 11th century",
+          "text": "Following the Targum, Rashi explains the fountain of v. 1 as forgiveness, God cleansing his people as with the sprinkling water and the ashes of the red heifer (Numbers 19:9). The “unclean spirit” of v. 2 is the evil inclination, and the prophets removed with it are the false prophets.",
+          "cite": "Rashi on Zechariah 13:1–2"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on vv. 4–7",
+          "date": "11th century",
+          "text": "Rashi says the hairy mantle was the dress of those who led the people astray, wrapped like righteous men so their lies would be believed. The wounds “between thine hands” are between the shoulders, where sinners are flogged, and the friends are those who loved him and set him straight. He reads the shepherd of v. 7 as the king of the wicked nation that rules Israel in exile, as the Targum does.",
+          "cite": "Rashi on Zechariah 13:4, 6–7"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Rosh Hashanah 16b–17a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The school of Shammai divides humanity at the judgment into the wholly righteous, the wholly wicked and those in between. The middle group goes down to Gehenna, cries out and comes up, as v. 9 says: “I will bring the third part through the fire.” The school of Hillel answers that God, abundant in kindness, tilts the scale toward mercy, and limits the verse to a narrower group of sinners.",
+          "cite": "b. Rosh Hashanah 16b–17a; 1 Samuel 2:6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospels of Matthew and Mark",
+          "date": "1st century AD",
+          "text": "On the Mount of Olives after the Last Supper, Jesus tells the disciples they will all be offended because of him that night, quoting v. 7 in the first person: “I will smite the shepherd.” Zechariah's command to the sword becomes God's own act, and the scattered sheep are the disciples who flee at the arrest. Mark follows the quotation with Peter's protest that he will not be offended, and Jesus's answer that he will deny him three times.",
+          "cite": "Matthew 26:31, 56; Mark 14:27–30"
+        },
+        {
+          "group": "early-christian",
+          "source": "Epistle of Barnabas",
+          "date": "c. AD 100–130",
+          "text": "Barnabas says the Son of God came in the flesh so that the sins of those who persecuted the prophets might be summed up in him. He quotes v. 7 to show that the suffering was foretold: when God smites the shepherd, the sheep of the flock will be scattered. Christ willed to suffer, he adds, because it was necessary that he suffer on the tree.",
+          "cite": "Barnabas 5:11–13"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "c. AD 406",
+          "text": "Jerome reads vv. 3–6 of a false prophet condemned by his parents, who gives up the prophet's sackcloth and goes back to farming under Adam's curse. He even voices the question of v. 6 in terms of a gibbet and hands pierced with nails, yet the answer remains the prophet's: he was rightly condemned by parents who loved him. On v. 7 he notes that the Gospel has God strike the shepherd himself, while Zechariah commands the sword.",
+          "cite": "Jerome, Commentary on Zechariah 3 (on 13:3–7)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "lectures published 1559",
+          "text": "Calvin knows the Christian reading that finds Christ's wounds in v. 6 and rejects it. Some apply the verse to Christ because it mentions wounds in the hands, he says, “but this is very puerile,” since the passage plainly speaks of false teachers. For him the scars mark repentance: men who once deceived the people now accept punishment from their friends without complaint.",
+          "cite": "Calvin, Commentaries on Zechariah, Lecture 164 (on 13:6)"
+        }
+      ]
+    },
+    "14": {
+      "overview": "The day of the LORD comes. All nations gather against Jerusalem, the city is taken, and half its people go into captivity. Then the LORD goes out to fight. His feet stand on the Mount of Olives, the mountain splits east and west, and the people flee through the new valley as they fled the earthquake in Uzziah's day. Light is neither clear nor dark, and at evening it is light. Living waters flow from Jerusalem to both seas, summer and winter, and the LORD is king over all the earth. A plague strikes the attackers. The survivors of the nations go up each year to worship the King and keep the feast of tabernacles, and those who refuse get no rain. On that day even horse bells and cooking pots are holy.\n\nThe book ends with worship, not war. Its last scene is the nations at Jerusalem's feast and holiness spread to every pot in Judah.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Unnamed; the close of the second burden (chs. 12–14; see ch. 9)."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. The memory of Uzziah's earthquake (v. 5), about two centuries before Zechariah, shows the writer looking back to a famous event of the eighth century BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose, organised by “in that day.”"
+        },
+        {
+          "label": "First audience",
+          "text": "Judah and Jerusalem after the return, a small province in a world of empires, keeping the feasts of Leviticus 23 at a rebuilt temple."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 38–39 and Joel 3 (the last battle); Ezekiel 47:1–12 and Joel 3:18 (water from Jerusalem); Isaiah 66:23 (all flesh worshipping); Acts 1:11–12; D&C 45:47–53; 133:19–20."
+        }
+      ],
+      "hermeneutics": "The Mount of Olives is the ridge that closes Jerusalem's view to the east, across the Kidron valley from the temple, and the road to Jericho and the Jordan goes over it. David left the city by it in flight (2 Samuel 15:30), and Ezekiel saw the glory leave by it (Ezekiel 11:23). A cleft running east and west would open a road out through the very hill that blocks it. The earthquake of Uzziah's day was remembered long after (see Amos 1 and 2 Kings 15), and the Jordan rift beneath the region still produces strong quakes. The living water of v. 8 goes to “the former sea” and “the hinder sea,” which in Hebrew are the sea in front and the sea behind, because Hebrew directions face east: the Dead Sea and the Mediterranean. It flows “in summer and in winter,” which no stream near Jerusalem did, since the Kidron runs only after winter rain.\n\nThe feast of tabernacles fell at the end of the dry season, when the autumn rains were awaited, so the penalty of v. 17 matches the feast: no pilgrimage, no rain. Egypt needs its own clause (v. 18), because Egypt watered its fields from the Nile, not from the sky (Deuteronomy 11:10), and the threat of drought means little there. The words “Holiness unto the LORD” were engraved on the gold plate on the high priest's forehead (Exodus 28:36). In v. 20 they appear on harness bells, and in v. 21 every cooking pot in Judah is as holy as the temple's altar bowls. The last line removes the Canaanite, a common word for a trader (Proverbs 31:24), from the house of the LORD.",
+      "breakdown": [
+        {
+          "range": "14:1-2",
+          "label": "Nations take Jerusalem; half goes into captivity"
+        },
+        {
+          "range": "14:3-5",
+          "label": "The LORD's feet on Olivet; the mountain splits"
+        },
+        {
+          "range": "14:6-7",
+          "label": "Neither day nor night; light at evening"
+        },
+        {
+          "range": "14:8-11",
+          "label": "Living waters, one LORD, Jerusalem raised and safe"
+        },
+        {
+          "range": "14:12-15",
+          "label": "Plague and panic among the attacking nations"
+        },
+        {
+          "range": "14:16-19",
+          "label": "The nations keep the feast of tabernacles"
+        },
+        {
+          "range": "14:20-21",
+          "label": "Holiness on horse bells and every pot"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Four movements: the city's fall and the LORD's coming (vv. 1–5), a new creation of light, water and kingship (vv. 6–11), the enemies struck (vv. 12–15), and the nations at worship (vv. 16–21).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "14:1-5",
+            "text": "Jerusalem taken; the LORD comes to Olivet"
+          },
+          {
+            "label": "2",
+            "ref": "14:6-11",
+            "text": "Light, living water, one King"
+          },
+          {
+            "label": "3",
+            "ref": "14:12-15",
+            "text": "The attackers struck"
+          },
+          {
+            "label": "4",
+            "ref": "14:16-21",
+            "text": "The nations at the feast; all things holy"
+          }
+        ],
+        "notes": [
+          "**In that day:** *bayyom hahu* comes seven times (vv. 4, 6, 8, 9, 13, 20, 21), the last two in the closing holiness scene.",
+          "**Half:** *chatsi* comes six times. Half the city goes captive (v. 2), the mountain splits into halves (v. 4), and the water flows half east and half west (v. 8).",
+          "**King and feast:** the LORD is called king at vv. 9, 16 and 17, and *chag*, “feast,” comes at vv. 16, 18 and 19. The kingship of v. 9 becomes a pilgrimage the nations make every year."
+        ]
+      },
+      "unit": {
+        "current": "pierced-day",
+        "notes": [
+          "The chapter closes the second burden and the book. The mourning of ch. 12 and the refining of ch. 13 end with the LORD present on Olivet and king over all the earth. The nations who came to fight in 12:3 and 14:2 now come to worship, completing the promise of 8:20–23 that many peoples would seek the LORD in Jerusalem.",
+          "**Looking forward:** Revelation 22:1 takes up the river of v. 8, and in Acts 1:11–12 the angels promise Christ's return from the mountain called Olivet."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter at the Second Coming: the Lord will fight for Israel, his feet will stand on the Mount of Olives, and he will be king over all the earth. Footnotes link the Mount of Olives to D&C 45:48 and the earthquake to Amos 1:1. The saints who come with him (v. 5) point to 1 Thessalonians 4:14 and the Joseph Smith Translation of 4:17, and the king of v. 9 to Christ's millennial reign.",
+          "cite": "Zechariah 14 heading; 14:4c, 5a–b, 9a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 45 and 133",
+          "date": "revealed March and November 1831",
+          "text": "Section 45 repeats v. 4: the Lord sets his foot on the mount, it cleaves in two, and earth and heavens shake. Section 133 widens the scene, so the Lord stands “upon the mount of Olivet, and upon the mighty ocean,” and also on the islands of the sea and the land of Zion. In 45:53 the Jews' recognition follows directly, the scene of Zechariah 12–13.",
+          "cite": "D&C 45:48–53; 133:20"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on vv. 12–16",
+          "date": "current edition",
+          "text": "The plague that consumes the attackers' flesh (v. 12) is linked to D&C 29:18–19, where flies and maggots eat the flesh of the wicked and their eyes fall from their sockets. The nations' yearly worship (v. 16) points to Isaiah 66:23 and D&C 133:39, worship of him who made heaven, earth and the fountains of waters. The feast is tied to Ezra 3:4 and Nehemiah 8:14, where the returned exiles kept tabernacles.",
+          "cite": "Zechariah 14:12a, 16a, 16c; D&C 29:18–19; 133:39"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 31a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud fixes the readings for Sukkot. On its first festival day the Torah reading is the festivals of Leviticus 22–23, and the haftarah is Zechariah 14, “Behold, the day of the LORD cometh,” chosen because it names the feast of tabernacles. The synagogue still reads it on that day, so the nations' pilgrimage of v. 16 is heard each year at the feast it describes.",
+          "cite": "b. Megillah 31a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Avodah Zarah 3a, with Rashi",
+          "date": "c. AD 500 (compiled); Rashi 11th century",
+          "text": "In the age to come the nations ask for a second chance to keep the Torah, and God gives them one easy commandment, the sukkah, because it costs nothing. Each builds a sukkah on his roof, but God makes the sun blaze, and each kicks his booth and walks out. Rashi on v. 16 cites the passage, so the nations' feast of Zechariah becomes their test.",
+          "cite": "b. Avodah Zarah 3a; Rashi on Zechariah 14:16"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Pesachim 50a, on v. 6",
+          "date": "c. AD 500 (compiled)",
+          "text": "The sages puzzle over *yeqarot weqippa'on*, read as precious and then slight. Rabbi Elazar says the sun's light, precious now, will be slight in the age to come; Rabbi Yohanan says the hardest tractates of purity law, weighty now, will be easy then. Rabbi Yehoshua ben Levi says it means people honored here and lowly there, and tells of his son, who nearly died and reported seeing “an inverted world.”",
+          "cite": "b. Pesachim 50a; Zechariah 14:6"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Pesachim 50a, on vv. 9 and 20–21",
+          "date": "c. AD 500 (compiled)",
+          "text": "If the LORD will be one “in that day,” is he not one now? Rav Nahman bar Yitzhak answers that in this world God's name is written one way and pronounced another, but in the age to come it will be read as it is written. The same page reads the horse bells of v. 20 as ornaments consecrated to the temple, and the “Canaanite” of v. 21 as *ein kan ani*, “there is no poor man here.”",
+          "cite": "b. Pesachim 50a; Zechariah 14:9, 20–21"
+        },
+        {
+          "group": "early-christian",
+          "source": "Acts of the Apostles",
+          "date": "late 1st century AD",
+          "text": "After the ascension two men in white tell the apostles that this same Jesus will come again in the same way they saw him go. Luke then names the place: the apostles return to Jerusalem from the mount called Olivet, a sabbath day's journey away. Readers have long joined the promise to v. 4, where the LORD's feet stand on that mountain.",
+          "cite": "Acts 1:11–12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius, Proof of the Gospel",
+          "date": "c. AD 314–318",
+          "text": "Eusebius reads vv. 5–9 of the Passion. The light that fails is the darkness from the sixth hour to the ninth, and “towards evening it shall be light” is the daylight that returned. The Greek's frost and cold, he says, is confirmed when Peter warms himself at the fire because it was cold, and the living water from Jerusalem is the gospel going out to all nations.",
+          "cite": "Eusebius, Demonstratio Evangelica 10.7; John 18:18"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Zechariah",
+          "date": "c. AD 406",
+          "text": "Jerome records that the earthquake came when Uzziah tried to take the priesthood for himself and was struck with leprosy (2 Chronicles 26). He notes that the Septuagint has the valley stopped up where the Hebrew has the people flee, and that Symmachus, whom he follows, translates Azal as “near.” Spiritually, the four-way split separates the circumcision on the left from the Christian people on the right, and the two Testaments are joined but, as “near” implies, more neighbors than one.",
+          "cite": "Jerome, Commentary on Zechariah 3 (on 14:4–5)"
+        }
+      ]
+    }
+  }
+}

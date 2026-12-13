@@ -1,0 +1,749 @@
+{
+  "book": "Jonah",
+  "outline": {
+    "sections": [
+      {
+        "id": "flight",
+        "title": "Flight and return",
+        "range": "1:1-2:10",
+        "subsections": [
+          {
+            "id": "sea",
+            "title": "The storm and the fish",
+            "range": "1:1-1:17"
+          },
+          {
+            "id": "prayer",
+            "title": "Jonah's prayer",
+            "range": "2:1-2:10"
+          }
+        ]
+      },
+      {
+        "id": "nineveh",
+        "title": "Nineveh and the gourd",
+        "range": "3:1-4:11",
+        "subsections": [
+          {
+            "id": "repentance",
+            "title": "Nineveh repents",
+            "range": "3:1-3:10"
+          },
+          {
+            "id": "gourd",
+            "title": "Jonah's anger and the gourd",
+            "range": "4:1-4:11"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "The word of the LORD sends Jonah son of Amittai to cry against Nineveh, “that great city.” Jonah sets off the other way, down to Joppa and onto a ship bound for Tarshish. The LORD sends a great wind. The sailors cry each to his own god and throw the cargo overboard while Jonah sleeps below. Their lots fall on him, and he tells them he is a Hebrew who fears the God who made the sea and the dry land. At his own word they throw him in, the sea goes still, and the crew ends up sacrificing to the LORD. A great fish swallows Jonah.\n\nNotice which way Jonah keeps moving. He goes down to Joppa, down into the ship, and down into its hold, where he falls fast asleep (vv. 3, 5). The foreign sailors pray instead, and by v. 16 they fear the LORD, the very thing Jonah claimed for himself (v. 9).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Not named. The book tells of “Jonah the son of Amittai” (v. 1) in the third person; he is the prophet of Gath-hepher in 2 Kings 14:25. The Latter-day Saint Bible Dictionary assigns the book to “some later writer.”"
+        },
+        {
+          "label": "Date written",
+          "text": "Debated. Tradition places it in or near Jonah's lifetime; many scholars date it after the exile from its Hebrew. Some readers take it as history and others as a teaching story about a real prophet, and both readings are old."
+        },
+        {
+          "label": "Date of events",
+          "text": "In the reign of Jeroboam II of Israel, about 793–753 BC (2 Kings 14:23–25)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose. The Hebrew text counts the KJV's 1:17 as 2:1, so its chapter 1 has sixteen verses."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Joppa, the port on Israel's coast, and the open Mediterranean on the way to Tarshish. Nineveh, where Jonah was sent, lay on the Tigris in Assyria."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 14:25 (Jonah's prophecy for Jeroboam). Jesus' “sign of the prophet Jonas” draws on v. 17 (Matthew 12:39–40; see ch. 2)."
+        }
+      ],
+      "hermeneutics": "Nineveh lay on the Tigris, roughly 900 km (550 miles) northeast of Joppa. Tarshish lay at the far end of the sea in the opposite direction. Where exactly is still argued. A Phoenician inscription from Nora in Sardinia (about 800 BC) names it, and some scholars take Tarshish to be Sardinia itself, about 2,400 km from Joppa; others place it at Tartessos in southern Spain, about 3,800 km away. Either way, Tarshish was the western rim of the known world. Jonah buys passage to the most distant place a ship from Joppa could reach.\n\nJoppa itself was not an Israelite harbor. Sennacherib's annals of 701 BC list it among the towns of the king of Ashkelon, and a Sidonian king's sarcophagus of the 5th century BC thanks the Persian “lord of kings” for the gift of “Dor and Joppa.” A ship there would most likely be Phoenician, and Phoenician sailors took their gods to sea. Herodotus describes the dwarf-shaped images they carried on the prows of their warships (3.37). The crew that “cried every man unto his god” (v. 5) had those gods on board, which is why the captain expects Jonah to call on his (v. 6).\n\nSailors also believed that one guilty passenger could sink a ship. An Athenian speech of about 420 BC reminds the jury that many a man with unclean hands has boarded with the innocent and destroyed them along with himself (Antiphon, *On the Murder of Herodes* 82), and Aeschylus makes the same point in *Seven against Thebes*. The lots (v. 7) and the questions (v. 8) follow that logic. What the crew does next does not: they row hard to save the man who brought the storm, and pray not to be charged with “innocent blood” (vv. 13–14).",
+      "breakdown": [
+        {
+          "range": "1:1-2",
+          "label": "The commission: arise, go to Nineveh and cry against it"
+        },
+        {
+          "range": "1:3",
+          "label": "Jonah flees: down to Joppa, a ship for Tarshish"
+        },
+        {
+          "range": "1:4-6",
+          "label": "The great wind: sailors pray, Jonah sleeps in the hold"
+        },
+        {
+          "range": "1:7-10",
+          "label": "The lot falls on Jonah: “I am an Hebrew”"
+        },
+        {
+          "range": "1:11-13",
+          "label": "“Cast me forth into the sea”; the men row in vain"
+        },
+        {
+          "range": "1:14-16",
+          "label": "Prayer, Jonah overboard, calm, and the sailors' sacrifice"
+        },
+        {
+          "range": "1:17",
+          "label": "A great fish swallows Jonah for three days and nights"
+        }
+      ],
+      "structure": {
+        "type": "chiasm",
+        "summary": "Chiasm in vv. 4–16 (Lohfink; Magonet), centered on Jonah's confession in v. 9, between the commission (vv. 1–3) and the fish (v. 17).",
+        "center": "X",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:4-5",
+            "text": "Storm; the sailors fear and cry each to his god",
+            "indent": 0
+          },
+          {
+            "label": "B",
+            "ref": "1:5-6",
+            "text": "Jonah asleep; “arise, call upon thy God”",
+            "indent": 1
+          },
+          {
+            "label": "C",
+            "ref": "1:7-8",
+            "text": "Lots cast; questions put to Jonah",
+            "indent": 2
+          },
+          {
+            "label": "X",
+            "ref": "1:9",
+            "text": "“I fear the LORD … which hath made the sea”",
+            "indent": 3
+          },
+          {
+            "label": "C′",
+            "ref": "1:10-11",
+            "text": "The men fear greatly; what shall we do?",
+            "indent": 2
+          },
+          {
+            "label": "B′",
+            "ref": "1:12-13",
+            "text": "Jonah: cast me into the sea; the men row",
+            "indent": 1
+          },
+          {
+            "label": "A′",
+            "ref": "1:14-16",
+            "text": "They cry to the LORD, fear him, sacrifice",
+            "indent": 0
+          }
+        ],
+        "notes": [
+          "**Fear rises:** the sailors “were afraid” (v. 5), then in Hebrew “feared a great fear” (v. 10), then feared the LORD with a great fear (v. 16). Jonah's “I fear the LORD” sits at the center.",
+          "**Counted words:** *gadol*, “great,” comes seven times in the KJV chapter: the city, the wind, the tempest, the fear, the tempest again, the fear again, the fish. One verb, “hurl,” comes four times: the LORD hurls the wind, the sailors hurl the cargo and then Jonah, and Jonah asks to be hurled (vv. 4, 5, 12, 15).",
+          "**Arise, call:** God's command “Arise … cry” (v. 2) comes back from the captain's mouth, “arise, call upon thy God” (v. 6), with the same two Hebrew verbs."
+        ]
+      },
+      "unit": {
+        "current": "sea",
+        "notes": [
+          "The book has two halves that open alike: “the word of the LORD came unto Jonah” (1:1), and again “the second time” (3:1). This chapter is the first scene of the first half, the flight by sea. It ends with v. 17, which in Hebrew opens ch. 2, tying the fish to the prayer that follows.",
+          "**Looking back:** 2 Kings 14:25 is the only other Old Testament notice of Jonah. **Looking forward:** at the same port Peter has the vision that sends him to the Gentile Cornelius (Acts 10:5, 9–20)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "The footnotes set Jonah's flight beside other attempts to leave God's presence: Psalm 139:7, which asks where anyone could flee from it, and Moses 4:14, where Adam and Eve hide “from the presence of the Lord God” among the trees. The word “flee” is also linked to the Topical Guide's Procrastination. On v. 17 the note points to Matthew 16:4 and to the Topical Guide's types of Christ, a reading taken up in ch. 2.",
+          "cite": "Jonah 1:3a–b, 17a; Psalm 139:7; Moses 4:14"
+        },
+        {
+          "group": "restoration",
+          "source": "1 Nephi 18",
+          "date": "voyage about 590 BC; published 1830",
+          "text": "The footnotes on the tempest (v. 4) and on the captain's plea to pray (v. 6) point to Nephi's crossing. When Laman and Lemuel bound Nephi, the compass stopped working, and a storm drove the ship back for four days while all feared being “swallowed up in the depths of the sea.” The brothers released him, Nephi prayed, and the storm ceased. In both stories rebellion on board brings the storm, but on Nephi's ship it is the faithful man who is thrown into bonds.",
+          "cite": "1 Nephi 18:9–21; Jonah 1:4a, 6a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "A baraita lists the Yom Kippur readings: Leviticus 16 and Isaiah 57:14–58:14 in the morning, then in the afternoon Leviticus 18 with the book of Jonah as the prophetic reading. Synagogues still read the whole book at the afternoon service of the Day of Atonement, the day Israel fasts and confesses, from the call in 1:1 to God's closing question in 4:11. The choice is usually explained by Nineveh's repentance in ch. 3, but the reading begins here, with a prophet who runs from his task and a crew of foreigners who pray while he sleeps.",
+          "cite": "Megillah 31a"
+        },
+        {
+          "group": "jewish",
+          "source": "Mekhilta de-Rabbi Ishmael",
+          "date": "c. 3rd century AD",
+          "text": "Asks how anyone could flee from God, citing Psalm 139:7–10, and answers that Jonah meant only to leave the land of Israel, where the divine presence is revealed to prophets. He knew the Gentiles were quick to repent and did not want their response to shame unrepentant Israel. The Mekhilta says he defended the honor of the son, Israel, but not of the Father; Rabbi Yohanan adds that Jonah boarded the ship meaning to give his life, as v. 12 shows, like Moses offering himself for Israel.",
+          "cite": "Mekhilta, Pischa 1"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "c. 1st–4th century AD",
+          "text": "The Aramaic paraphrase has Jonah run from prophesying in the LORD's name, not from the LORD himself, and it renders Tarshish simply as “the sea.” The sailors plead with their objects of worship and see that these are no use, and Jonah calls himself a Jew. Like the Mekhilta, the Targum will not let a prophet think he can outrun God.",
+          "cite": "Targum Jonathan on Jonah 1:3, 5, 9"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "8th century",
+          "text": "Gives Jonah a history: he once foretold Jerusalem's destruction, God relented, and the people called him a lying prophet, so he would not be made a liar before the nations too. The storm strikes only his ship while others sail on in calm, and the crew are men of the seventy nations, each with his god in his hand. They lower Jonah into the sea to his knees and then to his neck, the storm stopping each time, before they let him go; afterward the sailors go up to Jerusalem and become proselytes.",
+          "cite": "Pirkei de-Rabbi Eliezer 10"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "His retelling, set in the reign of Jeroboam (see 2 Kings 14), sends the ship to “Tarsus, in Cilicia,” the city in southeastern Asia Minor. The sailors suspect a passenger, “as is usual in such cases,” and at first refuse to throw overboard a stranger who had trusted them with his life. He leaves out the sailors' sacrifice and vows, and he says the fish put Jonah ashore on the Euxine, the Black Sea.",
+          "cite": "Antiquities 9.10.2"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rabbi Yohanan, arguing that the prophets were wealthy, reads “he paid the fare thereof” (v. 3) as the hire of the whole ship, and Rabbi Romanus sets the price at four thousand gold dinars. Pirkei de-Rabbi Eliezer reads the same clause another way: passengers usually paid on landing, but Jonah paid in advance, glad that a ship had turned up.",
+          "cite": "Nedarim 38a; Pirkei de-Rabbi Eliezer 10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "Teaching new converts about the resurrection, Cyril sets Jonah beside Jesus. Both were sent to preach repentance, but Jonah fled while Jesus came willingly; both slept in a ship in a storm. The sailors told Jonah to call on his God and the disciples cried “Lord, save us,” and where Jonah asked to be thrown into the sea, Jesus rebuked the wind. The Latter-day Saint edition's footnote on the tempest likewise points to Matthew 8:24.",
+          "cite": "Catechetical Lectures 14.17; Matthew 8:24–26"
+        }
+      ]
+    },
+    "2": {
+      "overview": "From inside the fish Jonah prays, and the prayer is a psalm of thanks. He cried “out of the belly of hell,” he says, and was heard. He was thrown into the deep, the waves passed over him, weeds wrapped his head, and he sank to the bottoms of the mountains, where the earth's bars closed behind him. Then the LORD brought his life up from corruption, and his prayer reached the holy temple. He ends with a vow and a confession, “Salvation is of the LORD,” and the LORD speaks to the fish, which vomits him out on dry land.\n\nNotice when the thanks come. Jonah is still inside the fish, yet he speaks of the rescue as already done. In the psalm the sea is the pit of death, and the fish is the way out of it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "See ch. 1. The prayer is in Jonah's own voice; many scholars think the psalm is an older poem that the storyteller set into the book."
+        },
+        {
+          "label": "Date of events",
+          "text": "As in ch. 1, under Jeroboam II of Israel, about 793–753 BC (2 Kings 14:25)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry (vv. 2–9) inside a prose frame (vv. 1, 10). The Hebrew text numbers these verses 2:2–11, because the KJV's 1:17 is 2:1 there."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "At sea, inside the great fish, on the voyage from Joppa toward Tarshish (1:3). The fish puts Jonah out on an unnamed shore."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Lines shared with the Psalms: Psalm 120:1 (v. 2), 42:7 (v. 3), 31:22 (v. 4), 18:6 (v. 7), 3:8 (v. 9). Matthew 12:40 and Luke 11:30 make Jonah a sign (see Traditions)."
+        }
+      ],
+      "hermeneutics": "Israel had a set way to give thanks after a rescue. The person who had been saved came to the temple with a thanksgiving offering (Leviticus 7:12–16), told the worshippers how he had cried out in danger and been heard, and paid the vows he had made: “I will pay my vows unto the LORD” (Psalm 116:18). Jonah's psalm follows that order, from distress and cry to rescue, temple and vows, and v. 9 names the offering itself, *todah*, “thanksgiving.” A first hearer would know it as a song for the temple courts. Jonah sings it far from the temple, before he has even reached land. The sailors, meanwhile, have already offered their sacrifice and made their vows (1:16).\n\nJoppa had a sea monster of its own. Greek writers placed the legend of Andromeda there, the princess chained to a rock as food for a creature from the sea until Perseus freed her. Josephus says the marks of her chains could still be seen on the rocks of Joppa's harbor (*Jewish War* 3.9.3). Pliny reports that the Roman aedile Marcus Scaurus displayed at Rome the bones of Andromeda's monster, brought from Joppa: over forty feet long, with ribs taller than an Indian elephant and a backbone a foot and a half thick (*Natural History* 9.4). For people around the Mediterranean, a giant creature of the sea off Joppa was a familiar idea. In Jonah the creature has no will of its own. The LORD “prepared” it (1:17), and when the LORD speaks to it, it obeys (v. 10).",
+      "breakdown": [
+        {
+          "range": "2:1",
+          "label": "Jonah prays to the LORD from the fish's belly"
+        },
+        {
+          "range": "2:2",
+          "label": "“I cried … and he heard me”: out of the belly of hell"
+        },
+        {
+          "range": "2:3-4",
+          "label": "Cast into the deep; yet looking toward the holy temple"
+        },
+        {
+          "range": "2:5-6",
+          "label": "Down to the bottoms of the mountains; life brought up"
+        },
+        {
+          "range": "2:7",
+          "label": "Fainting, he remembers the LORD; the prayer reaches the temple"
+        },
+        {
+          "range": "2:8-9",
+          "label": "Idols forsaken; sacrifice, vows, “Salvation is of the LORD”"
+        },
+        {
+          "range": "2:10",
+          "label": "The LORD speaks; the fish vomits Jonah onto dry land"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: a prose frame (vv. 1, 10) around a thanksgiving psalm that sinks twice and then rises.",
+        "frame": {
+          "open": {
+            "ref": "2:1",
+            "text": "Jonah prayed … out of the fish's belly"
+          },
+          "close": {
+            "ref": "2:10",
+            "text": "The LORD spake unto the fish"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "2:2",
+            "text": "I cried, and he heard"
+          },
+          {
+            "label": "B",
+            "ref": "2:3-4",
+            "text": "Cast into the deep; I will look toward thy temple"
+          },
+          {
+            "label": "B′",
+            "ref": "2:5-6",
+            "text": "Waters to the soul, down to the mountains' roots; brought up"
+          },
+          {
+            "label": "A′",
+            "ref": "2:7-9",
+            "text": "My prayer came into thy temple; vows and salvation"
+          }
+        ],
+        "notes": [
+          "**Down, then up:** the psalm's lowest point is “I went down to the bottoms of the mountains” (v. 6). It is the book's fourth *yarad*, “go down,” after Joppa, the ship and the hold (1:3, 5), and the same verse turns: God “brought up” his life.",
+          "**Twice to the temple:** at the end of the first descent Jonah says he will “look again toward thy holy temple” (v. 4); at the end of the second his prayer comes “into thine holy temple” (v. 7).",
+          "**The sailors' words:** v. 9 uses the pair from 1:16, sacrifice (*zavach*) and vow (*nadar*), the only two places either verb occurs in the book. The “dry land” of v. 10 is what the sailors could not row to (1:13)."
+        ]
+      },
+      "unit": {
+        "current": "prayer",
+        "notes": [
+          "The prayer is its own subsection and closes the first half of the book. The narrator's lines around it carry the story: the LORD “prepared” the fish (1:17) and now “spake unto the fish” (v. 10). From the dry land the word comes to Jonah “the second time” (3:1), and the second half begins.",
+          "**Looking back:** Psalm 139:8 had already said it: “if I make my bed in hell, behold, thou art there.” **Looking forward:** the man who sang “Salvation is of the LORD” will be angry when the LORD saves Nineveh (4:1–3)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "At the belly of hell (v. 2) the footnote points to Alma 36:18, where Alma, “encircled about by the everlasting chains of death,” cries to Jesus for mercy. At the word remembered (v. 7) it points to Psalm 107:6 and to Helaman 12:3, where Mormon observes that people will not remember the Lord unless he chastens them. Both links read Jonah's pit as a pattern for a soul that turns to God in distress.",
+          "cite": "Jonah 2:2b, 7a; Alma 36:18; Helaman 12:3; Psalm 107:6"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint Bible Dictionary",
+          "date": "current edition",
+          "text": "The entry on Jonah says that when Jesus was asked for a sign he gave the sign of the prophet Jonah, the event in Jonah's life being “a foreshadowing of Jesus' own death and resurrection.” It cites Matthew 12:39–41, 16:4 and Luke 11:29–30. The edition's footnote on brought up (v. 6) points the same way, to the Topical Guide's prophecies about Jesus Christ.",
+          "cite": "Bible Dictionary, “Jonah”; Jonah 2:6a"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "8th century",
+          "text": "Here the fish's eyes are windows and a pearl lights its belly. Jonah saves the fish from Leviathan by showing the seal of Abraham's covenant, and in return it tours him through the deep, each sight matched to a line of the psalm: the paths of the Red Sea for the weeds, the earth's pillars for its bars, then Sheol and Gehinnom. Beneath the temple he sees the foundation stone and is told to pray there. He is answered only when he vows to haul up Leviathan for the feast of the righteous, which is how the midrash reads “I will pay that that I have vowed” (v. 9).",
+          "cite": "Pirkei de-Rabbi Eliezer 10"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Following the midrash, Rashi notices that the fish is *dag*, masculine, in 1:17 but *dagah*, feminine, in v. 1. In the roomy male fish Jonah felt no need to pray, he explains, so God had it spit him into a female crowded with young, and there, cramped, he prayed.",
+          "cite": "Rashi on Jonah 2:1 (KJV 1:17)"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah",
+          "date": "c. AD 200",
+          "text": "On public fast days for rain the leader added blessings to the daily prayer, each ending with someone God had once answered. The sixth asks that the One who answered Jonah in the belly of the fish answer the congregation as well, in a list that runs from Abraham on Moriah to David and Solomon in Jerusalem. Jonah's cry from the deep became a model for a whole community in danger.",
+          "cite": "Taanit 2:4"
+        },
+        {
+          "group": "jewish",
+          "source": "3 Maccabees",
+          "date": "c. 1st century BC",
+          "text": "In this Greek Jewish book the aged priest Eleazar, facing the Egyptian king's elephants, recalls God's past rescues: the three young men in the furnace, Daniel among the lions, and Jonah “pining away in the belly of the sea-bred monster.” God looked on him, Eleazar says, and restored him to the sight of his own people. It is one of the oldest Jewish readings of the fish as a rescue.",
+          "cite": "3 Maccabees 6:6–8 (Brenton)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew 12",
+          "date": "1st century AD",
+          "text": "Asked for a sign, Jesus refuses all but the sign of the prophet Jonas. As Jonah was three days and three nights in the belly of the “whale” (Greek *ketos*, the Septuagint's word for the fish), so the Son of man will be three days and three nights in “the heart of the earth.” Jonah's own phrase in v. 3 is, in Hebrew, the heart of the seas. Matthew 16:4 repeats the saying without explaining it.",
+          "cite": "Matthew 12:38–40; 16:4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Luke 11",
+          "date": "1st century AD",
+          "text": "Luke's version makes Jonah himself the sign, “as Jonas was a sign unto the Ninevites,” and says nothing of the fish or the three days. In both Gospels Jesus adds that the men of Nineveh will rise in the judgment and condemn his generation, because they repented when Jonah preached (ch. 3). Readers have taken the sign as the rescue from the fish, as the preaching, or as both together.",
+          "cite": "Luke 11:29–32; Matthew 12:41"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "Cyril hears the psalm as Christ speaking through Jonah. Jonah is inside a fish yet says he is in hell, Cyril notes, because he is a type of Christ who would go down into Hades, and he speaks of the mountains around him because Christ would lie in a tomb cut in rock. The line about those who “observe lying vanities” (v. 8) becomes the guards who were paid to say the body had been stolen.",
+          "cite": "Catechetical Lectures 14.20"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 409",
+          "text": "A pagan inquirer, writing through the priest Deogratias, reported that educated pagans laughed at a man swallowed with his clothes on. Augustine answers that anyone who believes Christ rose on the third day should not balk at a living man kept alive in a sea creature's belly, and he points to the huge ribs of a sea beast on public display at Carthage. He insists the event really happened and was recorded because it signified something.",
+          "cite": "Letter 102.30–34"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 420",
+          "text": "In *City of God* he groups Jonah with Micah and Joel as prophets who spoke of the New Testament. Jonah, he says, prophesied Christ's death and resurrection “not so much by speech as by his own painful experience,” swallowed and given back on the third day.",
+          "cite": "City of God 18.30"
+        }
+      ]
+    },
+    "3": {
+      "overview": "The word comes to Jonah a second time, and this time he goes. Nineveh is “an exceeding great city of three days' journey.” Jonah walks a day into it and cries a message of five Hebrew words: “Yet forty days, and Nineveh shall be overthrown.” The people believe God at once, proclaim a fast and put on sackcloth, from the greatest to the least. When word reaches the king, he rises from his throne, lays aside his robe and sits in ashes. His decree orders man and beast to fast, wear sackcloth, cry to God and turn from violence, in case God will turn too. God sees what they do and does not bring the evil he had spoken.\n\nNotice how little Jonah says and how much Nineveh does. His sentence names no God and offers no way out. The king supplies both, with the same hope the ship's captain voiced in 1:6, “that we perish not” (v. 9).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "See ch. 1."
+        },
+        {
+          "label": "Date of events",
+          "text": "Set under Jeroboam II of Israel, about 793–753 BC (2 Kings 14:25). The book does not name the king of Nineveh."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose, with the king's decree quoted in full (vv. 7–9)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Nineveh, on the east bank of the Tigris across from modern Mosul in northern Iraq."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jeremiah 18:7–8 (a nation turns, and God repents of the evil); Joel 2:14 (“Who knoweth if he will return and repent”). Matthew 12:41 and Luke 11:32 (the men of Nineveh at the judgment)."
+        }
+      ],
+      "hermeneutics": "Nineveh at its height was huge for its day. Sennacherib (704–681 BC), who made it Assyria's capital, enclosed about 7 square km (some 1,700 acres) inside a wall 12 km (7.5 miles) around, with fifteen gates. Even so, a walker could cross it in a few hours. A “three days' journey” (v. 3) does not fit the walled city, and it may not mean a crossing at all. It may take in the whole district, since Genesis 10:11–12 counts Nineveh, Calah and Resen together as “a great city,” or it may mean the time needed to go through the city street by street. In the early 8th century, when Jonah lived, Assyria's kings still lived at Calah (Nimrud), about 30 km downstream. The Nineveh that later generations knew was larger than the one Jonah would have walked into.\n\nPutting animals into the fast (vv. 7–8) would not have struck ancient hearers as absurd. Herodotus reports that when the Persian cavalry commander Masistius fell in 479 BC, the whole Persian army mourned by cutting off their own hair and that of their horses and pack animals (9.24). In the Jewish book of Judith, the people of Jerusalem put sackcloth on their cattle as well as themselves when they cry to God (Judith 4:10). A household's animals shared its fate and could share its mourning. The king's decree counts the beasts as part of the city that may perish, and God's last word in the book counts them too (4:11).",
+      "breakdown": [
+        {
+          "range": "3:1-2",
+          "label": "The word a second time: arise, go to Nineveh"
+        },
+        {
+          "range": "3:3-4",
+          "label": "Jonah enters the city: “Yet forty days”"
+        },
+        {
+          "range": "3:5",
+          "label": "The people believe God, fast and put on sackcloth"
+        },
+        {
+          "range": "3:6",
+          "label": "The king leaves his throne for sackcloth and ashes"
+        },
+        {
+          "range": "3:7-9",
+          "label": "The decree: man and beast fast, cry and turn"
+        },
+        {
+          "range": "3:10",
+          "label": "God sees their works and does not bring the evil"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, each step answered by the next.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-2",
+            "text": "The word, a second time"
+          },
+          {
+            "label": "2",
+            "ref": "3:3-4",
+            "text": "Jonah goes and cries"
+          },
+          {
+            "label": "3",
+            "ref": "3:5",
+            "text": "The people believe and fast"
+          },
+          {
+            "label": "4",
+            "ref": "3:6-9",
+            "text": "The king and his decree"
+          },
+          {
+            "label": "5",
+            "ref": "3:10",
+            "text": "God sees and relents"
+          }
+        ],
+        "notes": [
+          "**Turning:** *shuv*, “turn,” comes four times in vv. 8–10. The people are to turn from their evil way; perhaps God will turn and repent and turn from his anger; they turn. *Ra'ah*, “evil,” comes three times, once for their evil way and twice for the evil God had threatened (vv. 8, 10). One word names both.",
+          "**Echo of the ship:** the king's “that we perish not” (v. 9) is the captain's hope in 1:6, three identical Hebrew words. Both men speak a “perhaps” about a God they do not know.",
+          "**Overthrown:** the verb in v. 4, *haphak*, is the one used three times for Sodom and Gomorrah (Genesis 19:21, 25, 29)."
+        ]
+      },
+      "unit": {
+        "current": "repentance",
+        "notes": [
+          "The chapter opens the second half of the book with the words of 1:1–2, now “the second time,” and this time Jonah obeys. Its subsection is Nineveh's repentance; ch. 4 turns back to Jonah. Read side by side, chs. 1 and 3 match: a command, a threat of death, Gentiles who pray, and a God who spares.",
+          "**Looking forward:** the reprieve does not last. Nahum announces that Nineveh “is laid waste” (Nahum 3:7), and Zephaniah that God will make it “a desolation” (Zephaniah 2:13). It fell to the Babylonians and Medes in 612 BC."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1830–1833",
+          "text": "The revision recasts the king's question around the people's own act: who can tell whether, if we will repent and turn unto God, he will turn away his fierce anger. In v. 10 the people turned from their evil way and repented, and God turned away the evil he had said he would bring on them. Repentance stays on the human side, as in the JST's change at Exodus 32:12, “Thy people will repent of this evil.” At the closing words of v. 10 the footnote adds D&C 56:4, where the Lord says he commands and revokes as it seems good to him.",
+          "cite": "JST Jonah 3:9–10; Jonah 3:10d; D&C 56:4"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "The footnotes give the Hebrew of v. 3 as great city to God and read the three days' journey as a walk “through greater Nineveh with its environs.” At the people's belief (v. 5) they point to Alma 31:5, where preaching the word proves more powerful than the sword. At sackcloth (v. 6) they point to Abinadi's warning that his people must repent in sackcloth and ashes or not be heard (Mosiah 11:25).",
+          "cite": "Jonah 3:3a–b, 5a, 6a; Alma 31:5; Mosiah 11:25"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah",
+          "date": "c. AD 200",
+          "text": "On a public fast the ark was carried into the town square, ashes were put on it and on the leaders' heads, and the eldest rebuked the people. Scripture does not say God saw Nineveh's sackcloth and fasting, he told them, but that “God saw their works, that they turned from their evil way” (v. 10). He joined it to Joel 2:13, which tells Israel to rend the heart and not the garments. The verse became the rabbis' standing proof that a fast without changed conduct does nothing.",
+          "cite": "Taanit 2:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Jerusalem Talmud",
+          "date": "c. AD 400",
+          "text": "Not every rabbi admired Nineveh. Resh Lakish called its repentance a trick: the people shut calves inside and their mothers outside so that both bellowed, and told God that if he had no mercy on them they would have none on the animals. Rabbi Yohanan says they gave back stolen goods they held in their hands but not what was locked away in chests and cupboards. Both views sit beside the Mishnah's praise of Nineveh's works.",
+          "cite": "y. Taanit 2:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The Talmud asks why Jonah was not a false prophet, since Nineveh still stood after forty days. Its answer is that he was told only that Nineveh would be “overturned,” and did not know whether that meant for evil or for good. The city's wickedness was overturned, so the word came true.",
+          "cite": "Sanhedrin 89b"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "8th century",
+          "text": "This midrash makes the king of Nineveh the Pharaoh of the Exodus, whom God delivered from among the dead, as a lesson in the power of repentance. When Jonah came, Pharaoh rose from his throne, put on sackcloth and had men, women, children and animals separated, so that the infants cried for their mothers. God then held back his anger for forty years, one for each of Jonah's forty days, until Nineveh sinned again and perished.",
+          "cite": "Pirkei de-Rabbi Eliezer 43"
+        },
+        {
+          "group": "jewish",
+          "source": "Tobit",
+          "date": "c. 3rd–2nd century BC",
+          "text": "Tobit, an Israelite exile living in Nineveh, tells his son on his deathbed to leave for Media, because he believes what Jonah said of Nineveh, “that it shall be overthrown.” Before the son dies he hears that Nineveh has fallen. For Tobit, Jonah's threat was postponed, not cancelled.",
+          "cite": "Tobit 14:4, 8, 15 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "His retelling has Jonah preach that Nineveh would soon lose its dominion over Asia, and then simply says that “he returned.” Josephus reports no fast, no king in sackcloth and no reprieve, and he skips ch. 4 entirely. What his readers learn of Nineveh's repentance they learn from elsewhere.",
+          "cite": "Antiquities 9.10.2"
+        },
+        {
+          "group": "early-christian",
+          "source": "1 Clement",
+          "date": "c. AD 96",
+          "text": "Writing from Rome to Corinth, Clement lists those to whom God gave a place of repentance. Noah preached it, and Jonah proclaimed destruction to the Ninevites, who repented, appeased God by prayer and were saved, “although they were aliens” to God's covenant. Jesus had already made the men of Nineveh witnesses against his own generation (Matthew 12:41; see ch. 2).",
+          "cite": "1 Clement 7.6–7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian",
+          "date": "c. AD 207",
+          "text": "Marcion pointed to v. 10 as proof that the God of the Old Testament admits fault and changes his mind. Tertullian answers that the “evil” God turned from was a judge's penalty, not a moral wrong, and that God's repenting means a change of sentence in answer to a change in the people. He quotes Jonah's own words in 4:2 as proof that mercy belonged to this God from the start. The JST meets the same verse by rewording it.",
+          "cite": "Against Marcion 2.24"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 420",
+          "text": "The Greek Septuagint has Jonah cry “Yet three days” where the Hebrew says forty. Augustine thinks Jonah said forty but holds that the Spirit spoke through both: three points to Christ's rising on the third day, and forty to the forty days he spent with his disciples before ascending. Nineveh, brought down by penitence, stands for the Church of the Gentiles.",
+          "cite": "City of God 18.44"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Nineveh's rescue makes Jonah furious. Now he says why he fled: he knew the LORD is “a gracious God, and merciful, slow to anger,” one who relents from threatened harm. He asks to die. The LORD answers with a question: “Doest thou well to be angry?” Jonah goes out east of the city, makes a booth and waits to see what will happen. God makes a plant grow up to shade his head, and Jonah is very glad of it. At dawn God sends a worm to kill the plant and a scorching east wind, and Jonah again wishes to die. God asks the same question, and Jonah answers that he is angry enough to die. God's reply ends the book: you pitied a plant you did not grow; should I not spare Nineveh, with more than 120,000 people and much cattle?\n\nNotice that the book ends on that question. Jonah never answers it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "See ch. 1."
+        },
+        {
+          "label": "Date of events",
+          "text": "Directly after ch. 3, under Jeroboam II of Israel, about 793–753 BC (2 Kings 14:25)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose, almost all of it dialogue between Jonah and God."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "A booth on the east side of Nineveh (v. 5), within sight of the city."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Exodus 34:6–7 (the LORD's name, echoed in v. 2); Joel 2:13 (the same words)."
+        }
+      ],
+      "hermeneutics": "The plant is the *qiqayon* (v. 6), named nowhere else in the Bible. Herodotus, describing Egypt in the 5th century BC, says the people of the marshes anoint themselves with oil from the castor-berry, which the Egyptians call *kiki*, and the Hebrew name looks like the same word (2.94). He says they sowed the plant along rivers and pools and pressed its berries for an oil that burned as well as olive oil but smelled foul. The castor plant is a fast-growing shrub with broad leaves, the kind of cheap, quick shade a man could sit under. God's point turns on that: Jonah grieves over a weed he did not plant or tend, which “came up in a night, and perished in a night” (v. 10).\n\nBabylon's flood story raises, near its end, the question this chapter closes on. In tablet XI of *Gilgamesh*, after the flood, the god Ea rebukes Enlil for sending it without consideration. Let the sinner bear his sin and the offender his offense, Ea says, but be merciful, so that the people are not cut off. A lion or a wolf, a famine or a plague could have thinned the people instead. There the argument for sparing a population passes from one god to another after the damage is done. In Jonah it comes from the one God, before the overthrow, to his own prophet, and it rests on the people's ignorance of right and left and on the animals (v. 11), not on what they deserve.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "Jonah angry: “thou art a gracious God”; take my life"
+        },
+        {
+          "range": "4:4",
+          "label": "The LORD's question: “Doest thou well to be angry?”"
+        },
+        {
+          "range": "4:5",
+          "label": "Jonah sits in a booth east of the city to watch"
+        },
+        {
+          "range": "4:6",
+          "label": "God prepares a gourd for shade; Jonah is exceeding glad"
+        },
+        {
+          "range": "4:7-8",
+          "label": "A worm kills the gourd; east wind and sun; Jonah faints"
+        },
+        {
+          "range": "4:9",
+          "label": "The question again: “I do well to be angry, even unto death”"
+        },
+        {
+          "range": "4:10-11",
+          "label": "The gourd and the great city: should not I spare Nineveh?"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: two scenes of anger, each followed by the same question from God; the second ends in God's last word.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "4:1-3",
+              "text": "Nineveh spared: Jonah angry, “better for me to die”"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "4:6-8",
+              "text": "Gourd gone: Jonah faint, “better for me to die”"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "4:4",
+              "text": "“Doest thou well to be angry?”"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "4:9-11",
+              "text": "“Doest thou well to be angry for the gourd?” and God's answer"
+            }
+          }
+        ],
+        "notes": [
+          "**Evil turned on Jonah:** v. 1 says literally that “it was evil to Jonah, a great evil,” the same *ra'ah* Nineveh turned from and God relented of in 3:10. The gourd is to save him “from his grief” (v. 6), again *ra'ah*. God's verb in the book's last verse is *chus*, “pity” or “spare,” which he first uses of Jonah's own feeling for the plant (v. 10).",
+          "**Prepared:** one verb, *manah*, runs through the book's surprises: God “prepared” the fish (1:17), the gourd (v. 6), the worm (v. 7) and the east wind (v. 8).",
+          "**Anger:** *charah*, “be angry,” comes four times (vv. 1, 4, 9 twice)."
+        ]
+      },
+      "unit": {
+        "current": "gourd",
+        "notes": [
+          "The chapter is the book's last subsection, Jonah's anger and the gourd. It mirrors ch. 2: there Jonah prayed from the fish and thanked God for his own rescue, here he prays against the rescue of others (v. 2). Each half of the book ends with God having the last word, to the fish (2:10) and to Jonah (v. 11).",
+          "**Looking back:** Elijah, too, sat under a desert tree and asked to die (1 Kings 19:4). **Looking forward:** in Jesus' parable the elder brother is angry at his father's mercy, and the story ends before we learn whether he goes in (Luke 15:28–32)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote",
+          "date": "current edition",
+          "text": "At “repentest thee of the evil” (v. 2) the footnote gives the Hebrew sense as relentest and adds a reading of Jonah's complaint. Jonah knew God could revoke a decreed calamity, it says, but expected him to do so even without the people's repentance. On this reading Jonah's anger is at a mercy he thought would come too easily. The JST changes at 3:9–10 likewise tie the reprieve to the people's repentance (see ch. 3).",
+          "cite": "Jonah 4:2b"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint footnotes and Bible Dictionary",
+          "date": "current edition",
+          "text": "At “should not I spare Nineveh” (v. 11) the footnotes point to 2 Nephi 26:33, where all are alike unto God, Jew and Gentile, and to Alma 26:37, where God is mindful of every people in whatever land. The Bible Dictionary finds the key to the book in 3:10–4:11 and reads it as opposing a narrowness that would confine God's love to one nation. It also calls the book a beautiful poem, pointing to God's pity for the little children of Nineveh.",
+          "cite": "Jonah 4:11a; 2 Nephi 26:33; Alma 26:37; Bible Dictionary, “Jonah”"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The rabbis discuss *kik* oil, which may not be used for Sabbath lamps. Resh Lakish says it is pressed from the seed of a plant like Jonah's *qiqayon*, and Rabba bar bar Hana reports that he has seen Jonah's plant: it grows in swamps, shopkeepers set it at their doors for shade, its seeds give oil, and the sick of the land of Israel rest under its branches. Its plant like the ricinus matches the castor plant behind Herodotus' *kiki* (see Hermeneutics).",
+          "cite": "Shabbat 21a; Mishnah Shabbat 2:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "On v. 2, Rashi has Jonah explain that he knew God would spare the city if it repented, and he himself would look like a liar, the reason Pirkei de-Rabbi Eliezer also gives for his flight (see ch. 1). On v. 11 he reads those who cannot tell right hand from left as young children, and the “much cattle” as adults with no more understanding than beasts, who do not know who made them.",
+          "cite": "Rashi on Jonah 4:2, 11"
+        },
+        {
+          "group": "jewish",
+          "source": "Radak (David Kimhi)",
+          "date": "c. 1200",
+          "text": "Radak asks how Jonah could know Nineveh had been spared when the forty days had not yet run out. His answer is that God told him by the spirit of prophecy that the decree was withdrawn, because the people had turned from their evil way. Abraham ibn Ezra, a generation earlier, says only that what displeased Jonah was that God relented.",
+          "cite": "Radak on Jonah 4:1; Ibn Ezra on Jonah 4:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Malbim",
+          "date": "19th century",
+          "text": "Meir Leibush Malbim reads the right and left hands of v. 11 as two kinds of worship: the right is the worship of the one God, the left the worship of nature and the stars. The people of Nineveh worshiped idols because they lacked the understanding to tell the two apart, and so should not be punished for it. And if the people sinned, he asks, what sin had the animals committed? Where Rashi makes the cattle a figure for foolish adults, Malbim takes them as real animals.",
+          "cite": "Malbim on Jonah 4:10–11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 403",
+          "text": "Writing to Jerome, Augustine warns him about his new Latin translation from the Hebrew. When a bishop at Oea in North Africa read Jerome's version of v. 6, where a familiar word for the plant had been changed, the congregation rioted, the Greeks loudest of all, and the local Jews told the bishop the old version was right. The bishop restored the old reading to keep his flock.",
+          "cite": "Letter 71.5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 404",
+          "text": "Jerome replies that the dispute must be the old one over the gourd. The Septuagint has gourd, Aquila and others have ivy, and the Hebrew has *ciceion*, a shrub with large vine-like leaves that quickly grows to the size of a small tree and stands on its own stem. Writing ciceia would mean nothing to Latin readers and gourd was not in the Hebrew, so he chose ivy to agree with the other translators. The Latter-day Saint edition's footnote on v. 6 offers castor bean plant.",
+          "cite": "Augustine, Letter 75.22; Jonah 4:6a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 409",
+          "text": "Answering the same pagan questions as on the fish (see ch. 2), Augustine reads the booth and the gourd as figures. Jonah stands for Israel after the flesh, grieved at the salvation of the Gentiles; the gourd's shade is the promises and privileges of the Old Testament, a shadow of things to come in Paul's phrase (Colossians 2:17). The morning worm is Christ, who called himself “a worm, and no man” in Psalm 22, and whose gospel made that shade wither.",
+          "cite": "Letter 102.35–37"
+        }
+      ]
+    }
+  }
+}

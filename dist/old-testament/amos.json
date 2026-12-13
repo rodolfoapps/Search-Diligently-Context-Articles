@@ -1,0 +1,1563 @@
+{
+  "book": "Amos",
+  "outline": {
+    "sections": [
+      {
+        "id": "nations-israel",
+        "title": "Oracles on the nations and Israel",
+        "range": "1:1-6:14",
+        "subsections": [
+          {
+            "id": "nations",
+            "title": "Three transgressions, and four",
+            "range": "1:1-2:16"
+          },
+          {
+            "id": "hear-word",
+            "title": "Hear this word",
+            "range": "3:1-6:14"
+          }
+        ]
+      },
+      {
+        "id": "five-visions",
+        "title": "Five visions and restoration",
+        "range": "7:1-9:15",
+        "subsections": [
+          {
+            "id": "visions-amaziah",
+            "title": "Visions and Amaziah",
+            "range": "7:1-8:14"
+          },
+          {
+            "id": "altar-restoration",
+            "title": "The altar struck and David's tent raised",
+            "range": "9:1-9:15"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Amos, a herdsman from Tekoa in Judah, dates his words to the reigns of Uzziah and Jeroboam, “two years before the earthquake.” The LORD roars from Zion, and the pastures and the top of Carmel wither. Then come oracles against Israel's neighbors, each opening the same way: “For three transgressions … and for four.” Damascus threshed Gilead with iron; Gaza and Tyre handed whole populations over to Edom; Edom hunted down its brother with the sword; Ammon ripped open pregnant women to push its border. Each crime draws the same sentence, fire on the walls and palaces.\n\nThe charges are war crimes and slave trading. None of these nations had the law of Moses, yet Amos holds them to a standard of plain decency, and his hearers would have agreed with every verdict. That agreement is the trap that springs in ch. 2.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos, “among the herdmen of Tekoa” (v. 1), who later says he was no prophet's son but a herdman and gatherer of sycomore fruit (7:14). Scholars debate how much of the book was shaped by later editors in Judah."
+        },
+        {
+          "label": "Date written",
+          "text": "Dated by two kings, Uzziah of Judah and Jeroboam II of Israel, and “two years before the earthquake” (v. 1), usually placed about 760 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry under a prose heading (v. 1); each oracle opens with the messenger formula “Thus saith the LORD.”"
+        },
+        {
+          "label": "First audience",
+          "text": "The northern kingdom of Israel in its prosperous years under Jeroboam II, who had pushed its borders back to Hamath (2 Kings 14:25). Amos preached at Bethel (7:10–13)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 14:23–29 and 15:1–7 (the two kings); Zechariah 14:5 remembers the earthquake “in the days of Uzziah.” Joel 3:16 matches v. 2."
+        }
+      ],
+      "hermeneutics": "The date line assumes the hearers remembered an earthquake. Two centuries later Zechariah could still speak of how the people “fled from before the earthquake in the days of Uzziah” (Zechariah 14:5). At Hazor in Galilee, Yigal Yadin's excavators in the late 1950s found an eighth-century layer, Stratum VI, with tilted and fallen walls, leaning pillars and collapsed roofs over smashed jars, lying beneath the burn layer of the Assyrian conquest of 732 BC. Similar damage has been reported at other sites in Israel and Jordan, and many date it to about 760 BC and tie it to Amos, though the link is not proved. A book that later speaks of the land trembling and doorposts shaking (8:8; 9:1) opens by reminding its readers of the day the ground actually moved.\n\nAmos is called a *noqed* (v. 1). The Bible uses the word once more, for Mesha king of Moab, who paid Israel's king a hundred thousand lambs and the wool of a hundred thousand rams (2 Kings 3:4). Texts from Ugarit use the same word for herdsmen listed beside priests, men who managed flocks for a palace or temple. The title points to a breeder or stockman with some standing, which fits his later retort to Amaziah that he did not need prophecy for a living (7:12–14).\n\nThe crime of Damascus has a record in Kings. Under Hazael, Aram took Gilead and Bashan (2 Kings 10:32–33) and left Jehoahaz fifty horsemen and ten chariots, “like the dust by threshing” (2 Kings 13:7). Elisha had wept that Hazael would rip up Israel's pregnant women (2 Kings 8:12), the charge Amos lays on Ammon in v. 13.",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "Heading: Amos of Tekoa, two years before the earthquake"
+        },
+        {
+          "range": "1:2",
+          "label": "The LORD roars from Zion; Carmel withers"
+        },
+        {
+          "range": "1:3-5",
+          "label": "Damascus: Gilead threshed with iron"
+        },
+        {
+          "range": "1:6-8",
+          "label": "Gaza: a whole captivity handed to Edom"
+        },
+        {
+          "range": "1:9-10",
+          "label": "Tyre: captives sold, the brotherly covenant forgotten"
+        },
+        {
+          "range": "1:11-12",
+          "label": "Edom: the sword against his brother"
+        },
+        {
+          "range": "1:13-15",
+          "label": "Ammon: the pregnant women of Gilead"
+        },
+        {
+          "range": "2:1-16",
+          "label": "Moab, Judah, and at last Israel",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern beyond a repeated oracle form; the oracles move from nation to nation.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:3-5",
+            "text": "Damascus (full form)"
+          },
+          {
+            "label": "2",
+            "ref": "1:6-8",
+            "text": "Gaza (full form)"
+          },
+          {
+            "label": "3",
+            "ref": "1:9-10",
+            "text": "Tyre (short form)"
+          },
+          {
+            "label": "4",
+            "ref": "1:11-12",
+            "text": "Edom (short form)"
+          },
+          {
+            "label": "5",
+            "ref": "1:13-15",
+            "text": "Ammon (full form)"
+          }
+        ],
+        "notes": [
+          "**The form:** each oracle runs “Thus saith the LORD,” “for three transgressions … and for four,” “I will not turn away the punishment,” a charge introduced by “because,” and fire on the city's walls or palaces.",
+          "**Full and short forms:** the oracles on Damascus, Gaza and Ammon add a second sentence of punishment and close with “saith the LORD.” Tyre and Edom stop after the fire. Some scholars take the short oracles as later additions; others see deliberate variety.",
+          "**Verse 2** works as a motto for the book: the LORD's roar returns when “the lion hath roared” in 3:8."
+        ]
+      },
+      "unit": {
+        "current": "nations",
+        "notes": [
+          "Verse 1 heads the whole book and v. 2 states its theme. The oracles that follow run without a break to 2:16, eight of them built on the same formula, and a new address begins with “Hear this word” at 3:1.",
+          "**Looking back:** Joel, just before Amos in the Hebrew order of the Twelve, has the same line, “The LORD also shall roar out of Zion” (Joel 3:16). **Looking forward:** Isaiah, Jeremiah and Ezekiel each gather long collections of oracles against the nations (Isaiah 13–23; Jeremiah 46–51; Ezekiel 25–32)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary (Latter-day Saint edition), “Amos”",
+          "date": "current edition",
+          "text": "The Latter-day Saint Bible Dictionary glosses the name Amos as “burden” and places Tekoa twelve miles south of Jerusalem, while noting that his ministry was in the northern kingdom. It dates Uzziah's death to about 740 BC and Jeroboam II's to about 750 BC. Its summary of the book singles out the warning that the Lord speaks through his prophets (3:7) and the teaching that sacrifices lose their meaning when offered in place of a righteous life (5:21–27).",
+          "cite": "Bible Dictionary, “Amos”"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter simply as the Lord's judgments upon Syria, the Philistines, Tyre, Edom and Ammon. The footnote on “the earthquake” points to Zechariah 14:5, and the one on Gilead's threshing to 2 Kings 13:7. Hazael's name is linked to Elisha's prophecy of his cruelty (2 Kings 8:12) and to his conquests (10:32; 13:3), so the reader meets the oracle on Damascus against the history Kings tells.",
+          "cite": "Amos 1 heading; 1:1c, 3a, 4a"
+        },
+        {
+          "group": "jewish",
+          "source": "Sifre on Deuteronomy",
+          "date": "3rd century AD",
+          "text": "The Sifre opens by setting the first words of several books side by side. The heading words of Amos, it observes, cannot mean all that Amos said, since he prophesied about more rulers than any of his fellow prophets, from Damascus to Tyre. It reads “words” as words of rebuke and proves the point from 4:1, the cows of Bashan who crush the needy, which it applies to the conduct of the courts. Deuteronomy itself begins “These be the words,” so the Sifre reads Moses' farewell and Amos's book as opening the same way.",
+          "cite": "Sifre Deuteronomy 1"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan to the Prophets",
+          "date": "c. AD 100–400",
+          "text": "The Aramaic translation makes Amos “an owner of flocks” from Tekoa, a man of property, and Rashi compares Mesha of Moab, the only other *noqed* in the Bible. It also calls Uzziah king of the tribe of the house of Judah. In v. 2, as Rashi reports, it turns the shepherds' pastures into the dwellings of kings and the top of Carmel into the strength of their fortified cities, so the poem becomes a threat to rulers.",
+          "cite": "Targum Jonathan on Amos 1:1–2; Rashi on 1:1–2"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on the earthquake",
+          "date": "11th century",
+          "text": "Rashi dates the earthquake to the day Uzziah was struck with leprosy, when he went into the temple to burn incense (2 Chronicles 26:16–21). He identifies it with the moving of the doorposts in Isaiah's vision (Isaiah 6:4), so Amos's quake and Isaiah's call fall on one day. Josephus also ties a great earthquake to Uzziah's intrusion into the sanctuary (see 2 Kings 15).",
+          "cite": "Rashi on Amos 1:1; Isaiah 6:4; Zechariah 14:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on Gaza and Tyre",
+          "date": "11th century",
+          "text": "Rashi takes the “whole captivity” of v. 6 to be Israelite refugees, so thoroughly rounded up that none escaped. Citing the Sifre, he says Israel's neighbors did the same on every side when the Second Temple fell, standing on the roads to seize those who fled. For Tyre's “brotherly covenant” (v. 9) he points to the league of Hiram and Solomon, who called each other brother (1 Kings 5:12; 9:13).",
+          "cite": "Rashi on Amos 1:6, 9; Sifre Deuteronomy 322"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on Kir",
+          "date": "11th century",
+          "text": "On Aram's exile to Kir (v. 5), Rashi notes the fulfillment under Ahaz, when the Assyrian king took Damascus and carried its people to Kir (2 Kings 16:9). He then states a rule for all the oracles against nations: prophets who came before Sennacherib, such as Isaiah and Amos, foretold the Assyrian sword, while Jeremiah and Ezekiel foretold Nebuchadnezzar's. Amos 9:7 later names Kir as the place Aram first came from.",
+          "cite": "Rashi on Amos 1:5; 2 Kings 16:9; Amos 9:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on Edom and Ammon",
+          "date": "11th century",
+          "text": "For Edom's sword against his brother (v. 11), Rashi recalls Edom's threat to meet Israel with the sword when Moses asked to pass through its land (Numbers 20:18), a grudge it never let go. Following Genesis Rabbah, he places Bozrah between Moab and Edom and notes that it gave Edom a king, Jobab of Bozrah (Genesis 36:33). Ammon's atrocity in v. 13, he says, had a purpose: with the women's unborn children killed, no heir would be left to contest Ammon's claim to Gilead, and he hears the same grievance in Jeremiah 49:1, which asks whether Israel has no heir.",
+          "cite": "Rashi on Amos 1:11–13; Genesis Rabbah 83:3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius and Jerome on Tekoa",
+          "date": "c. AD 330; AD 404",
+          "text": "Eusebius's gazetteer of biblical places lists Tekoa as a village about twelve miles from Jerusalem, the home of Amos, and says his tomb was still shown there. Jerome, who translated the gazetteer into Latin, describes his friend Paula returning to Jerusalem “through Tekoa the home of Amos” on her pilgrimage. For both writers the prophet's village, beside the “wilderness of Tekoa” (2 Chronicles 20:20), was a place a pilgrim could still visit and a grave could still be pointed out.",
+          "cite": "Eusebius, Onomasticon, “Eltheke” entry; Jerome, Letter 108.12"
+        }
+      ]
+    },
+    "2": {
+      "overview": "The pattern of ch. 1 runs on. Moab burned the bones of Edom's king to lime, and Judah, Amos's own country, despised the law of the LORD; both get the fire. The eighth oracle falls on Israel, and here the formula swells. In place of one crime there is a list: the innocent sold for silver and the needy for a pair of shoes, father and son going in to the same girl, garments taken in pledge spread out beside altars, the wine of fines drunk in the house of their god. God recalls what he did for them, the Amorite destroyed, the exodus, prophets and Nazirites raised up, and what they did in return. The punishment is a rout in which no soldier escapes.\n\nWatch the order. Israel's hearers could cheer as Amos circled their enemies and came at last to Judah. Then the last and longest oracle lands on them.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos of Tekoa (1:1). Many scholars take the Judah oracle (vv. 4–5), with its language of law and commandments, as a later addition made in Judah; others defend it as his."
+        },
+        {
+          "label": "Date written",
+          "text": "Mid-8th century BC, under Jeroboam II (1:1)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry; the Israel oracle (vv. 6–16) adds a recital of God's acts (vv. 9–11) to the usual charge and sentence."
+        },
+        {
+          "label": "First audience",
+          "text": "Israel at the height of Jeroboam II's prosperity, when a few grew rich while debtors lost land, clothing and freedom (vv. 6–8)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Amos 8:6 repeats the sale of the poor “for a pair of shoes.” Numbers 21:21–25 tells the Amorite defeat recalled in v. 9; Amos 7:10–13 acts out “Prophesy not” (v. 12)."
+        }
+      ],
+      "hermeneutics": "Egypt's Execration Texts, from the early second millennium BC, wrote the names of enemies on clay bowls and figurines that were then smashed or buried: rulers of Nubia, of Asiatic towns in Canaan and Syria, of Libya, and at the end Egyptians who might rebel. In 1950 Aage Bentzen proposed that Amos 1–2 follows that ritual shape, cursing the surrounding peoples before turning on those at home. The geographic orders differ, and many scholars, Hans Walter Wolff among them, see no real link. The comparison still shows how the form would have sounded. A string of curses on foreign enemies was welcome at a shrine, and its last entry was the dangerous one.\n\nA pair of shoes (v. 6; 8:6) may be more than a cheap price. In contracts from Nuzi in northern Mesopotamia a pair of shoes changed hands to make an irregular transfer of property valid, and in Ruth 4:7 a shoe passed between kinsmen to confirm a redemption (see Ruth 4). Some scholars, following E. A. Speiser's 1940 study of the Nuzi shoes, read Amos's line the same way: the poor were losing their land under cover of a legal token.\n\nVerse 8 assumes Israel's pledge law. A creditor who took a poor man's cloak had to return it by sundown, because it was “his covering only” to sleep in (Exodus 22:26–27; Deuteronomy 24:12–13). Amos's creditors keep the cloaks and lie on them at the altar feasts, and the wine they drink there was paid as fines.",
+      "breakdown": [
+        {
+          "range": "1:3-15",
+          "label": "Damascus, Gaza, Tyre, Edom and Ammon",
+          "overflow": true
+        },
+        {
+          "range": "2:1-3",
+          "label": "Moab: a king's bones burned into lime"
+        },
+        {
+          "range": "2:4-5",
+          "label": "Judah: the law of the LORD despised"
+        },
+        {
+          "range": "2:6-8",
+          "label": "Israel: the poor sold, the girl, the pledged garments"
+        },
+        {
+          "range": "2:9-11",
+          "label": "What God did: the Amorite, the exodus, prophets and Nazirites"
+        },
+        {
+          "range": "2:12",
+          "label": "What Israel did: wine for Nazirites, silence for prophets"
+        },
+        {
+          "range": "2:13-16",
+          "label": "No escape for the swift, the strong or the mighty"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern inside the chapter; it completes a series of eight oracles, seven and then one more, the shape of the “three … and four” formula.",
+        "rows": [
+          {
+            "label": "1–5",
+            "ref": "1:3-15",
+            "text": "Five foreign nations"
+          },
+          {
+            "label": "6",
+            "ref": "2:1-3",
+            "text": "Moab"
+          },
+          {
+            "label": "7",
+            "ref": "2:4-5",
+            "text": "Judah"
+          },
+          {
+            "label": "8",
+            "ref": "2:6-16",
+            "text": "Israel: charge, history, sentence"
+          }
+        ],
+        "notes": [
+          "**Seven fires:** “I will send a fire” (or “kindle a fire”) comes seven times, from Damascus (1:4) to Judah (2:5). Israel gets no fire; its sentence is a rout.",
+          "**The eighth formula:** “I will not turn away the punishment thereof” comes eight times (1:3 to 2:6), once per nation.",
+          "**Seven who fail:** vv. 14–16 name seven kinds of fighter who cannot get away: the swift, the strong, the mighty, the archer, the swift of foot, the horseman and the bravest. “Deliver himself” comes three times (vv. 14–15)."
+        ]
+      },
+      "unit": {
+        "current": "nations",
+        "notes": [
+          "The oracle on Israel closes the series that began at 1:3, and its final “in that day” (v. 16) ends the unit; “Hear this word” at 3:1 opens the next. Verse 10's “I brought you up from the land of Egypt” returns in 3:1, linking the two sections.",
+          "**Looking back:** vv. 9–10 recall Sihon's defeat (Numbers 21:24) and the forty years (Numbers 14:33). **Looking forward:** the command “Prophesy not” (v. 12) is acted out when Amaziah orders Amos home to Judah (7:12–13); Isaiah hears the same demand in Judah (Isaiah 30:10)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "1 Nephi 17",
+          "date": "c. 592–591 BC; published 1830",
+          "text": "A thematic link. Nephi, answering brothers who doubt he can build a ship, retells the exodus and the conquest that vv. 9–10 recall. The peoples driven out of the land, he says, were not less choice by birth than Israel; they had rejected every word of God and were “ripe in iniquity,” and the Lord “esteemeth all flesh in one.” Amos argues from the same history to the opposite end, that the gift of the land puts Israel on trial too.",
+          "cite": "1 Nephi 17:32–35; Amos 2:9–10"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan to the Prophets",
+          "date": "c. AD 100–400",
+          "text": "The Aramaic renders the formula as forgiveness: for three sins of Israel, and for four, “I will not forgive them.” It also makes the sale of the needy a scheme so that the buyers may inherit, turning the pair of shoes into land. In vv. 11–12 the Nazirites become teachers of the law, whom Israel led astray with wine, so the sin is silencing instruction as well as prophecy. The same reading of forgiveness for three sins and not a fourth appears in the Talmud (see Job 33).",
+          "cite": "Targum Jonathan on Amos 2:6, 11–12"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on the poor and the pledges",
+          "date": "11th century",
+          "text": "Rashi reads v. 6 as corrupt judges who take bribes to condemn the innocent. Taking up the Targum, he explains the shoes from the Hebrew root for locking: the judges pervert a poor man's case so that he must sell the field lying between theirs, and they buy it cheap to fence in all their land. On v. 8 he says the creditors turned pledged garments into dining couches beside an idol's altar and bought their wine with money exacted as fines.",
+          "cite": "Rashi on Amos 2:6, 8"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on the dust and the girl",
+          "date": "11th century",
+          "text": "Rashi reads the rich who “pant after the dust” (v. 7) as men consumed by greed: wherever they walk upon the earth, every thought turns to the heads of the poor and how to take what they have. The meek turn aside from their own road out of fear, as Job 24:4 says. The girl to whom father and son both go is, in his reading, a betrothed maiden, already pledged to another man (compare Deuteronomy 22:23–24).",
+          "cite": "Rashi on Amos 2:7; Job 24:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "8th–9th century",
+          "text": "This midrash finds the sale of v. 6 in Joseph's story. His brothers sold him to the Ishmaelites for twenty pieces of silver, each took two, and they spent them on shoes, “as it is said” in Amos: they sold the righteous for silver and the needy for a pair of shoes. The Testament of Zebulun tells of the same sandals (see Genesis 37), so two Jewish traditions heard Amos's line as Israel's oldest sin repeated.",
+          "cite": "Pirkei de-Rabbi Eliezer 38; Genesis 37:28"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on Moab and the Amorite",
+          "date": "11th century",
+          "text": "Rashi says the king of Edom fell into Moab's hands, and the Moabites burned his bones and plastered the walls of a house with the lime, a disgrace God avenged though the victim was not an Israelite. On the Amorite whose fruit was destroyed from above and roots from beneath (v. 9), he offers two midrashic readings: the nation's heavenly princes and earthly princes, or the hornet of the conquest (Sotah 36a).",
+          "cite": "Rashi on Amos 2:1, 9; b. Sotah 36a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on “Prophesy not”",
+          "date": "11th century",
+          "text": "Rashi explains why wine silenced the Nazirites: a drunken man is forbidden to give rulings, so giving them wine kept them from instructing the people. For “Prophesy not” (v. 12) he points straight to Amaziah, the priest of Bethel, who told Amos to flee to Judah (7:12). The book's later story, the priest of the king's sanctuary sending the herdsman home, becomes Rashi's example of the charge.",
+          "cite": "Rashi on Amos 2:12; Amos 7:12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Arguing that Jesus fulfilled the Creator's prophecies, Tertullian asks why Christ needed a traitor or a price when he could have been seized openly. His answer is that such a Christ would not fulfill the prophecies, for Amos had written: “The righteous one did they sell for silver.” He then ties the thirty pieces and the potter's field to Matthew's citation of Jeremiah, so the betrayal fulfills two prophets at once.",
+          "cite": "Against Marcion 4.40; Matthew 26:15; 27:9–10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 53",
+          "date": "AD 394",
+          "text": "In a letter to Paulinus of Nola surveying the books of the Bible, Jerome says Amos, though only a herdsman from the country, cannot be explained in a few words. Who, he asks, can do justice to the three transgressions and four of Damascus, Gaza, Tyre, Edom, Moab and Ammon, and “in the seventh and eighth place” of Judah and Israel? He counts the series as the chapter's structure does, seven and then an eighth, with Judah and Israel placed together at the end of the list.",
+          "cite": "Jerome, Letter 53.8"
+        }
+      ]
+    },
+    "3": {
+      "overview": "A new section opens: “Hear this word.” Of all the families of the earth God has known Israel alone, and for that very reason he will punish it (v. 2). A chain of questions follows, each naming an effect that cannot happen without its cause: two walking together, a lion roaring over prey, a snare springing shut, a trumpet sounding in a city. The chain ends on the prophet. The Lord does nothing without revealing his secret to the prophets; the lion has roared, so who can keep from prophesying? Ashdod and Egypt are then summoned to look down on the violence stored up in Samaria's palaces. An enemy will strip the land, the rescued will be scraps, and Bethel's altars and the great houses will fall.\n\nVerse 7 sits inside an argument. Amos is defending his right to speak: the disaster he announces is the lion's roar, and the man who hears it has no choice.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos of Tekoa (1:1). The prose v. 7 interrupts the poetic chain, and some scholars take it as an editor's comment; others read it as Amos's own hinge."
+        },
+        {
+          "label": "Date written",
+          "text": "Mid-8th century BC, under Jeroboam II (1:1)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry, with rhetorical questions (vv. 3–8) and a summons to witnesses (vv. 9, 13)."
+        },
+        {
+          "label": "First audience",
+          "text": "Israel, “the whole family which I brought up from the land of Egypt” (v. 1), and in particular the rich of Samaria and the worshipers at Bethel."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Amos 6:1–8 and 1 Kings 22:39 on Samaria's luxury; 2 Kings 23:15–16 on the end of Bethel's altar; Revelation 10:7 echoes v. 7."
+        }
+      ],
+      "hermeneutics": "A herdsman's law stands behind v. 12. If a wild beast killed an animal in a shepherd's care, he brought what was left as evidence and owed nothing for it (Exodus 22:13); Jacob complains that Laban made him pay anyway (Genesis 31:39). Two shin bones or a scrap of ear prove only that the sheep is dead. Amos uses his trade's rule for Samaria's survivors: what is pulled out of the lion's mouth will be proof of the loss, a corner of a bed and a piece of a couch.\n\nTwo houses for two seasons were a mark of royalty. Bar-Rakib of Sam'al, a vassal of Tiglath-pileser III in what is now southern Turkey, wrote on a building stone about 730 BC that earlier kings had made do with Kilamuwa's palace as both winter and summer palace, and that he built a new one. Jeremiah shows King Jehoiakim sitting in his “winterhouse” before a fire (Jeremiah 36:22). In Samaria the rich had copied the habit of kings, and Amos sets both houses side by side for destruction (v. 15).\n\nThe summons of v. 9 makes sense on the ground. Omri had built Samaria on a single hill he bought from Shemer (1 Kings 16:24), and higher hills stand around it. Foreigners called to the “mountains of Samaria” could look down into the capital, at the palaces where wealth taken by force was stored (v. 10).",
+      "breakdown": [
+        {
+          "range": "3:1-2",
+          "label": "You only have I known: therefore I will punish you"
+        },
+        {
+          "range": "3:3-6",
+          "label": "Questions of cause and effect: lion, snare, trumpet"
+        },
+        {
+          "range": "3:7-8",
+          "label": "The secret revealed to the prophets; the lion has roared"
+        },
+        {
+          "range": "3:9-10",
+          "label": "Ashdod and Egypt summoned to see Samaria's violence"
+        },
+        {
+          "range": "3:11-12",
+          "label": "An adversary; what the shepherd saves from the lion"
+        },
+        {
+          "range": "3:13-15",
+          "label": "Bethel's altars and the great houses fall"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a thesis (vv. 1–2), a chain of questions (vv. 3–8), then a summons to witnesses and a sentence (vv. 9–15).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-2",
+            "text": "Chosen, therefore judged"
+          },
+          {
+            "label": "2",
+            "ref": "3:3-6",
+            "text": "Seven questions of cause and effect"
+          },
+          {
+            "label": "3",
+            "ref": "3:7-8",
+            "text": "The prophet's compulsion"
+          },
+          {
+            "label": "4",
+            "ref": "3:9-12",
+            "text": "Witnesses summoned to Samaria"
+          },
+          {
+            "label": "5",
+            "ref": "3:13-15",
+            "text": "Altars and houses destroyed"
+          }
+        ],
+        "notes": [
+          "**Seven questions:** vv. 3–6 ask seven questions, each expecting “no,” and the seventh brings in God: can evil befall a city “and the LORD hath not done it?” Verse 8 adds two more that answer the whole chain.",
+          "**The lion:** *aryeh* comes three times, roaring over prey (v. 4), roaring as God speaks (v. 8) and holding the remains (v. 12). The image returns from 1:2.",
+          "**Known:** the verb of v. 2, “you only have I known,” comes back in v. 10: Samaria knows not to do right."
+        ]
+      },
+      "unit": {
+        "current": "hear-word",
+        "notes": [
+          "“Hear this word” (3:1) opens the book's second section, and the call returns at 4:1 and 5:1, with woes at 5:18 and 6:1, until the visions begin at 7:1. This first address states the case that the others develop: election brings judgment.",
+          "**Looking back:** v. 2 turns the claim of Deuteronomy 7:6, a special people “above all people,” into the ground of punishment. **Looking forward:** the altar of Bethel, threatened in v. 14, is torn down by Josiah a century later (2 Kings 23:15)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and Joseph Smith Translation",
+          "date": "current edition; JST 1830–1833",
+          "text": "The heading makes v. 7 the chapter's theme: “The Lord reveals His secrets unto His servants the prophets,” and Israel is overwhelmed because it rejects them. Footnotes give two Joseph Smith Translation changes. In v. 6 the Lord has not *known* the evil in a city, where the KJV says *done*, and in v. 7 he does nothing *until* he reveals his secret, where the KJV has *but*. The first change answers the question of God causing evil; the second makes revelation come before the act.",
+          "cite": "Amos 3 heading; 3:6b, 7a (JST Amos 3:6–7)"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith, “Baptism” editorial",
+          "date": "Times and Seasons, 1 September 1842",
+          "text": "In an editorial Joseph Smith published as editor of the *Times and Seasons*, he argues that Jesus set apostles and prophets in the church because the grand rule of heaven was that nothing should be done on earth without revealing the secret to the prophets, citing Amos 3:7. He applies it to Paul, who after his vision was sent to Ananias to learn what he must do (Acts 9:6, 10–17). Latter-day Saints have since quoted the verse as the plainest biblical statement of their belief in living prophets.",
+          "cite": "Times and Seasons 3 (1 Sept 1842): 905"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on v. 7",
+          "date": "current edition",
+          "text": "The footnotes gather Restoration passages on prophets and seers. Ammon tells King Limhi that a seer is a revelator and a prophet also, by whom secret things are made manifest (Mosiah 8:16–17), and Alma says the Savior's coming would be made known to just and holy men by angels (Alma 13:26). D&C 132:7 is linked too, the statement that there is never but one on the earth at a time who holds the keys of the sealing power. The Topical Guide entry “Restoration of the Gospel” is listed with them.",
+          "cite": "Amos 3:7b, 7d; Mosiah 8:16–17; Alma 13:26; D&C 132:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Avodah Zarah 4a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Opponents of the rabbis once tormented Rav Safra because he could not explain v. 2: who vents his anger on the one he loves? Rabbi Abbahu came to his rescue with a parable. A man who lent money to a friend and to an enemy collects from the friend little by little and from the enemy all at once. God punishes Israel for each sin as it comes, so that the debt never piles up into ruin.",
+          "cite": "b. Avodah Zarah 4a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on “known”",
+          "date": "11th century",
+          "text": "Rashi glosses “known” in v. 2 as “loved”: I loved you, and you rebelled against me, therefore I will punish you. He adds that the Sages read the verse another way in Avodah Zarah, the passage of the creditor’s parable. The two readings agree that the bond is the reason for the judgment, not an exemption from it.",
+          "cite": "Rashi on Amos 3:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on the questions",
+          "date": "11th century",
+          "text": "Rashi reads vv. 3–8 as Amos's reply to those who told the prophets, “Prophesy not” (2:12). Do prophets speak from their own minds without being commanded? Two do not travel together unless they have agreed. The lion is Nebuchadnezzar, or in another reading the holy spirit that comes upon the prophets like a roar, and God does not put a harsh word in a prophet's mouth unless the sentence has already been decreed.",
+          "cite": "Rashi on Amos 3:3–8"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum and Rashi on the bed's corner",
+          "date": "Targum c. AD 100–400; Rashi 11th century",
+          "text": "The Targum reads the end of v. 12 as political: those who sit in Samaria in the strength of rule and trust in Damascus. Rashi connects it with Jeroboam II's partial rescue of Israel from Aram (2 Kings 14:27). He also reports, from Rabbi Menahem's explanation of Seder Olam, a reading of “the corner of a bed”: only an eighth of Israel would be left, one of a bed's eight half-corners, while the rest went into exile beyond Damascus (5:27).",
+          "cite": "Targum Jonathan on Amos 3:12; Rashi on 3:12"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on the houses",
+          "date": "11th century",
+          "text": "Rashi explains the winter house and summer house of v. 15 plainly: the wealthy were delicate and built two homes, one for each season. The houses of ivory, following the Targum, were paneled with ivory. Kings had already credited Ahab with an ivory house in Samaria (1 Kings 22:39), and the Latter-day Saint edition's footnote on v. 15 points there, so the threat falls on a city that had lived in that style for a century.",
+          "cite": "Rashi on Amos 3:15; 1 Kings 22:39"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation 10",
+          "date": "c. AD 95",
+          "text": "John sees a mighty angel who cries out like a roaring lion, and seven thunders answer (Revelation 10:3). The angel then swears that in the days of the seventh trumpet the mystery of God will be finished, “as he hath declared to his servants the prophets” (10:7). The pairing of a lion's roar with God's secret told to his servants follows Amos 3:7–8, now applied to the end of history.",
+          "cite": "Revelation 10:3, 7"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Amos addresses the rich women of Samaria as “kine of Bashan,” cows from the best pasture in the land, who crush the needy and tell their husbands to bring more drink. They will be dragged out through the breaches in the wall with hooks. Then he mocks the pilgrims at Bethel and Gilgal: come and sin, bring your sacrifices and tithes, and make sure everyone hears about your freewill offerings. A list follows of disasters God has already sent, hunger, drought, blight and locusts, plague and war, an overthrow like Sodom's, and five times the verdict returns: “yet have ye not returned unto me.” The chapter ends with a command, “prepare to meet thy God,” and a hymn to the one who forms the mountains.\n\nThe disasters are in the past tense. Amos reads Israel's recent troubles as warnings already given, so the meeting of v. 12 is what remains when warnings have failed.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos of Tekoa (1:1). The hymn of v. 13, like 5:8–9 and 9:5–6, may quote an older hymn or be an editor's addition; scholars differ."
+        },
+        {
+          "label": "Date written",
+          "text": "Mid-8th century BC, under Jeroboam II (1:1)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry: an oracle against Samaria's women (vv. 1–3), a mock call to worship (vv. 4–5), a five-part refrain (vv. 6–11) and a hymn (v. 13)."
+        },
+        {
+          "label": "First audience",
+          "text": "Wealthy households of Samaria and pilgrims to the shrines of Bethel and Gilgal."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Leviticus 26:14–39 and Deuteronomy 28:15–68 list the same covenant curses; Haggai 2:17 repeats the refrain of v. 9."
+        }
+      ],
+      "hermeneutics": "Bashan was the high basalt plateau east of the Sea of Galilee, well watered and famous for its herds. Moses' song praises its rams (Deuteronomy 32:14), a psalmist calls his enemies “strong bulls of Bashan” (Psalm 22:12), and Ezekiel's list of fatted animals for God's feast ends with “fatlings of Bashan” (Ezekiel 39:18). A herdsman calling Samaria's women cows of Bashan named them as the best-fed animals in the country, fattened on what the poor produced.\n\nThe worship mocked in vv. 4–5 bends real temple rules. Leavened loaves could come with a thank offering and be eaten (Leviticus 7:13), but leaven was never to be burned on the altar (Leviticus 2:11), and Amos's verb for “offer” is the one used for burning. The tithe was brought at the end of every third year (Deuteronomy 14:28); the Hebrew of v. 4 says every three days, with sacrifices every morning. The exaggeration pictures pilgrims competing to give more and wanting it known.\n\nThe disasters of vv. 6–11 match the curses that closed Israel's covenant: heaven as brass, blasting and mildew, locusts, the sword and pestilence, bread by weight that does not satisfy (Leviticus 26:19–26; Deuteronomy 28:22–23, 38). Near Eastern treaties ended with similar lists of famine and plague for a vassal who broke faith. Amos speaks as if the curses had already been delivered and the vassal kept ignoring the notices.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "The cows of Bashan led away with hooks"
+        },
+        {
+          "range": "4:4-5",
+          "label": "Come to Bethel and transgress"
+        },
+        {
+          "range": "4:6",
+          "label": "Hunger: yet have ye not returned"
+        },
+        {
+          "range": "4:7-8",
+          "label": "Drought: rain on one city and not another"
+        },
+        {
+          "range": "4:9",
+          "label": "Blasting, mildew and the palmerworm"
+        },
+        {
+          "range": "4:10",
+          "label": "Pestilence and the sword"
+        },
+        {
+          "range": "4:11",
+          "label": "Overthrown like Sodom: a brand from the burning"
+        },
+        {
+          "range": "4:12-13",
+          "label": "Prepare to meet thy God; the LORD is his name"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A refrain: five disasters, each closed by “yet have ye not returned unto me,” then a turn (v. 12) and a hymn (v. 13).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:6",
+            "text": "Hunger"
+          },
+          {
+            "label": "2",
+            "ref": "4:7-8",
+            "text": "Drought"
+          },
+          {
+            "label": "3",
+            "ref": "4:9",
+            "text": "Blight and locust"
+          },
+          {
+            "label": "4",
+            "ref": "4:10",
+            "text": "Plague and sword"
+          },
+          {
+            "label": "5",
+            "ref": "4:11",
+            "text": "Overthrow like Sodom"
+          },
+          {
+            "label": "6",
+            "ref": "4:12-13",
+            "text": "Therefore: prepare to meet thy God"
+          }
+        ],
+        "notes": [
+          "**The refrain:** *shuv*, “return,” closes each of the five strokes (vv. 6, 8, 9, 10, 11), always with “saith the LORD.” The sixth paragraph breaks the pattern: no disaster is named, only “thus will I do unto thee.”",
+          "**Hymn:** v. 13 ends “The LORD, The God of hosts, is his name,” the first of three hymn fragments in the book (5:8–9; 9:5–6) that end in a similar line.",
+          "**Frame:** the chapter opens with women who say to their lords “Bring” (v. 1) and closes with God who declares to man his thought (v. 13)."
+        ]
+      },
+      "unit": {
+        "current": "hear-word",
+        "notes": [
+          "The second “Hear this word” (v. 1) begins with Samaria's women and widens to all Israel, ending in the summons of v. 12. The third address opens at 5:1 with a lament, as if the meeting had already gone badly.",
+          "**Looking back:** v. 11 recalls the overthrow of Sodom and Gomorrah (Genesis 19:24–25). **Looking forward:** Zechariah calls Joshua the high priest “a brand plucked out of the fire” (Zechariah 3:2), and Haggai repeats the refrain of v. 9 for the returned exiles: “yet ye turned not to me” (Haggai 2:17)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Helaman 12",
+          "date": "c. 6 BC; published 1830",
+          "text": "The footnote on the refrain “yet have ye not returned” points to Mormon's comment in Helaman 12:3. Unless the Lord chastens his people with afflictions, death, terror, famine and pestilence, Mormon writes, they will not remember him. He reads the same pattern Amos describes from the other side: the disasters are the Lord's way of being remembered, and they often fail too.",
+          "cite": "Amos 4:6b; Helaman 12:3"
+        },
+        {
+          "group": "restoration",
+          "source": "Alma 12 and 34",
+          "date": "c. 82–74 BC; published 1830",
+          "text": "A thematic link; the footnotes do not connect them. In the Book of Mormon the summons of v. 12, to prepare to meet God, becomes the purpose of mortal life. Alma calls this life a probationary state, “a time to prepare to meet God,” and Amulek tells the Zoramites that this life is the time for men to prepare to meet God (Alma 34:32). Amos's summons to a nation becomes an invitation to each person.",
+          "cite": "Alma 12:24; 34:32"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote on tithes",
+          "date": "current edition",
+          "text": "The footnote on “tithes” in v. 4 points to Deuteronomy 14:28 and to D&C 119:4, the 1838 revelation that makes one-tenth of one's interest annually a standing law. A second footnote gives the Hebrew for “years” as days, the exaggeration discussed in Hermeneutics. Latter-day Saint readers meet Amos's mocking of tithe-paying beside their own law of tithing.",
+          "cite": "Amos 4:4b–c; D&C 119:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum and Rashi on the cows",
+          "date": "Targum c. AD 100–400; Rashi 11th century",
+          "text": "The Targum avoids the insult and calls them “rich in possessions” on the mountain of Samaria. Rashi identifies them as the wives of the princes and officers. Both keep the charge, the needy crushed for the sake of drink, and point it at the families who held power. The Sifre on Deuteronomy applies the same verse to the courts (see Amos 1).",
+          "cite": "Targum Jonathan on Amos 4:1; Rashi on 4:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Shabbat 32b–33a",
+          "date": "c. AD 500 (compiled)",
+          "text": "In a list of sins and their punishments, the Talmud says that robbery brings locusts and famine, and proves it by reading v. 1 and then v. 6, the cows of Bashan followed by cleanness of teeth, and the palmerworm of v. 9. Rava gives the cows a face: they are like the women of Mehoza, a Babylonian trading town, who eat without working and push their husbands to steal. The chapter's order is read as cause and effect.",
+          "cite": "b. Shabbat 32b–33a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on Bethel and Gilgal",
+          "date": "11th century",
+          "text": "Rashi hears vv. 4–5 as the sales pitch of Baal's priests, who boast that idolatry is easier than the Torah. The Torah forbids leaving sacrifice overnight, but here the offering waits until morning; the Torah limits when lesser offerings may be eaten, but here the tithe of cattle lasts three days; the Torah bans leaven from the altar, but here the thank offering is offered with leaven. Amos's opening, “Come … and transgress,” is like telling a scoundrel to carry on until his measure is full.",
+          "cite": "Rashi on Amos 4:4–5"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit 6b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Is rain on one city and not another a blessing or a curse? Rav Hisda says partial rain does not fulfill the curse of a shut heaven, but the Talmud raises v. 7 against him, where Rav reads both fields as cursed: one rots and the other withers. The answer is that Amos speaks of a flood in one place, since “rained upon” means a place of rain, while ordinary rain in one region is a blessing.",
+          "cite": "b. Taanit 6b; Rashi on Amos 4:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Shabbat 10a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The rabbis use v. 12 for how to dress for prayer: one must prepare to meet God, so a man ties his belt before he prays. Rava bar Rav Huna put on expensive socks to pray, citing the verse, while Rava took off his cloak and clasped his hands like a slave before his master. Rav Kahana did each in turn: humble dress when the world was suffering, fine clothes when there was peace.",
+          "cite": "b. Shabbat 10a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ambrose, On the Holy Spirit",
+          "date": "AD 381",
+          "text": "Opponents who denied the Spirit's divinity cited v. 13 in the Greek, where God “creates spirit,” as proof that the Holy Spirit was a creature. Ambrose answers that the order of the verse shows Amos is speaking of the world's making, thunder and wind, and that “spirit” there means wind. If anyone insists on a spiritual sense, he adds, the verse speaks of Christ's coming and the human nature he took.",
+          "cite": "On the Holy Spirit 2.6.48–50"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Where the Hebrew has God declaring to man “what is his thought,” the Greek version reads that he announces to men his Christ. Augustine quotes vv. 12–13 in that form as one of Amos's prophecies of the gospel, beside 9:11. Ambrose's opponents and Augustine both worked from the Greek, which gave this verse a weight in Christian debate it never had among Hebrew readers.",
+          "cite": "City of God 18.28"
+        }
+      ]
+    },
+    "5": {
+      "overview": "Amos sings a funeral lament over a nation still alive: the virgin of Israel is fallen and none will raise her, and a town that sends out a thousand will keep a hundred. Between the lines of the dirge come appeals: seek the LORD and live, not Bethel, Gilgal or Beer-sheba. A hymn praises the maker of the Pleiades and Orion. The charges are courtroom crimes, the honest witness hated in the gate, bribes taken, grain levied from the poor. Those who long for the day of the LORD are told it will be darkness. God hates their feasts and will not hear their songs; let judgment run down as waters. The chapter ends with Israel's wilderness idols and exile beyond Damascus.\n\nWatch the word “seek.” It comes four times in Hebrew (vv. 4, 5, 6, 14), and its object moves from “me” to “the LORD” to “good.” To seek God, in Amos, is to do justice in the gate.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos of Tekoa (1:1). Some scholars assign the hymn (vv. 8–9) and the wilderness verses (vv. 25–27) to later hands; others read the chapter as his."
+        },
+        {
+          "label": "Date written",
+          "text": "Mid-8th century BC, under Jeroboam II (1:1); exile “beyond Damascus” (v. 27) came with Assyria's conquest of Samaria in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. Verse 2 is a *qinah*, a funeral dirge, in the limping rhythm of a longer line followed by a shorter one."
+        },
+        {
+          "label": "First audience",
+          "text": "The house of Israel, called “the house of Joseph” (v. 6), and pilgrims to Bethel, Gilgal and Beer-sheba."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Acts 7:42–43 quotes vv. 25–27 from the Greek. Isaiah 1:11–17, Hosea 6:6 and Micah 6:6–8 make the point of vv. 21–24."
+        }
+      ],
+      "hermeneutics": "The names in v. 26 are Mesopotamian. A Babylonian incantation series, *Šurpu* (tablet II, line 180), names the gods Sakkut and Kayamanu side by side, and *kayamanu*, “the steady one,” is a Babylonian name for Saturn. The Hebrew consonants match, but the vowels later scribes gave them, *sikkut* and *kiyyun*, follow the pattern of *shiqquts*, “abomination,” a common way of mocking a foreign god's name. The Greek translators read the first word as “tent” and the following word as Moloch, and their Raiphan became Stephen's “Remphan” (Acts 7:43); the KJV's “tabernacle of your Moloch” comes from that line. Whether Sakkut was itself a star god is now debated, but the verse itself speaks of “the star of your god.”\n\nMost streams in Israel are wadis, torrents after the winter rains and dry gullies by summer. Job compares faithless friends to such brooks, which vanish “when it is hot” (Job 6:15–17). Verse 24 asks for the other kind, a *nachal etan*, a stream that never fails, which the KJV renders “a mighty stream.” Justice was not to come in a flood at festival time and then dry up. The image fits its setting: the feasts of vv. 21–23 came and went with the calendar, and Amos asks for something that keeps flowing between them.",
+      "breakdown": [
+        {
+          "range": "5:1-3",
+          "label": "A dirge: the virgin of Israel is fallen"
+        },
+        {
+          "range": "5:4-6",
+          "label": "Seek me and live, not Bethel"
+        },
+        {
+          "range": "5:7",
+          "label": "Judgment turned to wormwood"
+        },
+        {
+          "range": "5:8-9",
+          "label": "Hymn: the maker of the Pleiades and Orion"
+        },
+        {
+          "range": "5:10-13",
+          "label": "Bribes and the poor turned aside in the gate"
+        },
+        {
+          "range": "5:14-15",
+          "label": "Seek good; perhaps the remnant of Joseph"
+        },
+        {
+          "range": "5:16-17",
+          "label": "Wailing in the streets and vineyards"
+        },
+        {
+          "range": "5:18-20",
+          "label": "The day of the LORD is darkness"
+        },
+        {
+          "range": "5:21-24",
+          "label": "Feasts hated; let judgment run down as waters"
+        },
+        {
+          "range": "5:25-27",
+          "label": "Wilderness idols; exile beyond Damascus"
+        }
+      ],
+      "structure": {
+        "type": "chiasm",
+        "summary": "Chiasm in vv. 1–17, as J. de Waard (1977) and many after him lay it out, with the hymn at the center; vv. 18–27 follow as a woe.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "5:1-3",
+            "text": "Lament over Israel",
+            "indent": 0
+          },
+          {
+            "label": "B",
+            "ref": "5:4-6",
+            "text": "Seek the LORD and live",
+            "indent": 1
+          },
+          {
+            "label": "C",
+            "ref": "5:7",
+            "text": "Justice turned to wormwood",
+            "indent": 2
+          },
+          {
+            "label": "D",
+            "ref": "5:8-9",
+            "text": "Hymn: “The LORD is his name”",
+            "indent": 3
+          },
+          {
+            "label": "C′",
+            "ref": "5:10-13",
+            "text": "Justice denied in the gate",
+            "indent": 2
+          },
+          {
+            "label": "B′",
+            "ref": "5:14-15",
+            "text": "Seek good and live",
+            "indent": 1
+          },
+          {
+            "label": "A′",
+            "ref": "5:16-17",
+            "text": "Wailing in every street",
+            "indent": 0
+          }
+        ],
+        "center": "D",
+        "notes": [
+          "**At the center:** the hymn's last words in Hebrew are “The LORD is his name” (v. 8), set between two accusations of corrupted justice.",
+          "**Seek and live:** *darash* comes four times (vv. 4, 5, 6, 14), and “live” three times (vv. 4, 6, 14), all in the B panels.",
+          "**Justice and righteousness:** the pair *mishpat* and *tsedaqah* stands in v. 7, turned to wormwood, and again in v. 24, flowing like water; *mishpat* comes a third time in v. 15."
+        ]
+      },
+      "unit": {
+        "current": "hear-word",
+        "notes": [
+          "The third “Hear ye this word” (v. 1) opens with a dirge, and “Woe” at v. 18 begins a new movement that runs on into 6:1, “Woe to them that are at ease in Zion.” The subsection that began at 3:1 continues through ch. 6.",
+          "**Looking back:** v. 25's forty years recall 2:10, and the hymn of vv. 8–9 continues 4:13. **Looking forward:** Amos's day of darkness returns in Zephaniah's “day of darkness and gloominess” (Zephaniah 1:15) and in Joel 2:2."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 45",
+          "date": "March 1831",
+          "text": "The footnote on “the day of the LORD” (v. 18) points to D&C 45:39–42, where the one who fears the Lord will be looking forth for the great day of the Lord. The revelation keeps Amos's darkness, with signs in the heavens and the sun darkened (compare Joseph Smith—Matthew 1:33), but for the faithful the day is something to watch for. Amos warns those who desire it; the revelation commends those who fear God and look for it.",
+          "cite": "Amos 5:18b–c; D&C 45:39–42; Joseph Smith—Matthew 1:33"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Mormon on the remnant of Joseph",
+          "date": "c. 588–544 BC; published 1830",
+          "text": "The footnote on “the remnant of Joseph” (v. 15) points to Lehi's words that he descends from Joseph who was carried into Egypt, and that Joseph was promised a righteous branch from his loins (2 Nephi 3:4–5). Jacob adds that the Lord led Lehi's people out of Jerusalem to raise up a righteous branch from the loins of Joseph (Jacob 2:25). Latter-day Saints read Amos's hope for Joseph's remnant alongside the Book of Mormon peoples.",
+          "cite": "Amos 5:15b; 2 Nephi 3:4–5; Jacob 2:25"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Makkot 24a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Simlai counts 613 commandments given to Moses and then shows the prophets reducing them: David to eleven (Psalm 15), Micah to three, Isaiah to two. Amos came and set them all on one, “Seek ye me, and ye shall live” (v. 4). Rav Nahman bar Yitzhak objects that the verse may mean seek me through the whole Torah, and gives the single principle to Habakkuk 2:4 instead.",
+          "cite": "b. Makkot 23b–24a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on Beer-sheba",
+          "date": "11th century",
+          "text": "Rashi notices that v. 5 says “pass not to Beer-sheba,” not “seek not” or “enter not,” and concludes there was no idol at Beer-sheba itself. A northern pilgrim heading south could still turn toward Jerusalem until he passed it; beyond Beer-sheba lay the road to the calves of Bethel or Dan, the road 8:14 swears by. On v. 4 he takes “seek me” to mean the pilgrimage to Jerusalem.",
+          "cite": "Rashi on Amos 5:4–5; Amos 8:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 98b",
+          "date": "c. AD 500 (compiled)",
+          "text": "In a discussion of the Messiah's coming, Rabbi Simlai explains v. 18 with a fable. A rooster and a bat were waiting for daylight, and the rooster said: I long for the light because it is my time to be active, but what use is light to you? Those who are at home in the dark, like the bat, have no reason to want the day. Rashi on v. 18 points to this parable.",
+          "cite": "b. Sanhedrin 98b; Rashi on Amos 5:18"
+        },
+        {
+          "group": "jewish",
+          "source": "Pirkei de-Rabbi Eliezer",
+          "date": "8th–9th century",
+          "text": "This midrash opens its story of Joseph with v. 19, the man who reaches home, leans on the wall and is bitten by a serpent. Jacob came home to Canaan after escaping Laban and Esau, and there the serpent bit him: Shechem, son of Hamor, who seized Dinah (Genesis 34). The verse becomes a picture of disaster that strikes after the danger seems past.",
+          "cite": "Pirkei de-Rabbi Eliezer 38; Genesis 34:1–2"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum and Rashi on vv. 24–25",
+          "date": "Targum c. AD 100–400; Rashi 11th century",
+          "text": "The Targum reads v. 24 as a promise: justice “shall be revealed like water,” and Rashi explains that the justice they had hidden and concealed will stream out among them. On v. 25 he argues from the Sifre that in the wilderness Israel offered only one Passover, the one in Numbers 9, so sacrifice was never God's first demand. Verse 26 then returns to punishment: Israel will carry its idols into exile.",
+          "cite": "Targum Jonathan on Amos 5:24; Rashi on 5:24–26"
+        },
+        {
+          "group": "jewish",
+          "source": "Damascus Document",
+          "date": "1st century BC (Qumran copies)",
+          "text": "This sectarian rule quotes vv. 26–27 in its own form, with the exile going from the tents of Damascus, and reads every word as its community. The “tabernacle of the king” is the books of the Law, the king is the congregation, and the images are the books of the prophets. The star is the interpreter of the Law who came to Damascus (compare Numbers 24). The group read Amos's threat of exile as the story of its own founding.",
+          "cite": "Damascus Document 7:14–19 (Schechter 1910)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Acts 7",
+          "date": "c. AD 60–90",
+          "text": "Stephen, defending himself before the council, quotes vv. 25–27 in the Greek: Israel turned to the host of heaven, took up “the tabernacle of Moloch,” and worshiped the star of Remphan. Two changes stand out. He links the passage to the golden calf, and he moves the exile “beyond Babylon,” so the threat covers Judah's captivity as well as Israel's.",
+          "cite": "Acts 7:41–43"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus of Lyons",
+          "date": "c. AD 180",
+          "text": "Against teachers who said the law came from a lesser god, Irenaeus quotes Stephen's use of vv. 25–26. Because Israel made the calf and turned to the host of heaven, the law of sacrifices was adapted to a people in servitude, given by the same God Christians worship. Amos's question, did you bring me sacrifices in the wilderness, becomes evidence that the ritual law was a concession.",
+          "cite": "Against Heresies 4.15.1; Acts 7:38–43"
+        }
+      ]
+    },
+    "6": {
+      "overview": "A second woe (after 5:18) falls on the leaders who feel safe on Zion and on the hill of Samaria. Amos sends them to look at Calneh, Hamath and Gath, then describes their evenings: ivory beds, lambs and calves, songs, wine by the bowl, fine oils, and no grief for Joseph's ruin. They will be the first into exile. God swears that he hates Jacob's pride and his palaces; houses will be emptied of their dead, and no one will dare to name the LORD. The chapter ends with a nation raised up to press Israel from Hamath to the river of the wilderness.\n\nWatch the word “first.” These men are the “chief” of the nations (v. 1) and anoint themselves with the “chief” ointments (v. 6), both *reshit*, the first or best. So they will go captive “with the first that go captive” (v. 7), at the head of the line. Those who claimed first place keep it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos, “among the herdmen of Tekoa” in Judah (1:1), preaching in the northern kingdom."
+        },
+        {
+          "label": "Date written",
+          "text": "Under Jeroboam II of Israel (about 786–746 BC) and Uzziah of Judah, “two years before the earthquake” (1:1). The chapter itself is undated."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry: a woe oracle (vv. 1–7), then an oath of the LORD and its results (vv. 8–14)."
+        },
+        {
+          "label": "First audience",
+          "text": "The ruling class of Samaria, with Zion named beside it (v. 1), at the height of Jeroboam's conquests (2 Kings 14:25, 28)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Amos 3:15 and 4:1 (houses of ivory; the women of Samaria); Isaiah 5:11–12 and 28:1 (wine and music at Israel's feasts). 2 Nephi 28:24 repeats “at ease in Zion.”"
+        }
+      ],
+      "hermeneutics": "Beds of ivory were royal goods. When Adad-nirari III of Assyria shut up Mari', king of Damascus, in his own city around 796 BC, the tribute he recorded on a slab at Calah listed silver, gold, copper and iron, then “an ivory bed” and a couch inlaid with ivory, received in the palace of Damascus. Samaria had the same kind of furniture; excavators there recovered a large hoard of carved Phoenician-style ivory inlays (see 1 Kings 22). The men of v. 4 slept on what kings handed over as the price of defeat. A generation before Amos, such furniture had been carried out of a neighboring capital as plunder, and his hearers' bedrooms held the same.\n\nJeroboam II had won back land east of the Jordan, from “the entering of Hamath” southward (2 Kings 14:25, 28). Two towns in that territory were Lo-debar in Gilead, where Mephibosheth was hidden in David's day (2 Samuel 9:4), and Karnaim in Bashan, the Ashteroth Karnaim of Genesis 14:5. The KJV translates both names in v. 13, so the boast reads “a thing of nought” and “horns.” Hebrew hearers heard two towns lately taken in battle. Lo-debar sounds like “no thing,” and Karnaim means “a pair of horns,” the old picture of a strong animal's power. Amos lets the soldiers keep their victories but renames them: they are delighted with Nothing, and they credit the Horns to their own strength. Verse 14 answers with a nation that will afflict them over the whole span they had just won.",
+      "breakdown": [
+        {
+          "range": "6:1-3",
+          "label": "Woe to the secure in Zion and Samaria"
+        },
+        {
+          "range": "6:4-6",
+          "label": "The feast: ivory beds, lambs, music, wine and oil"
+        },
+        {
+          "range": "6:7",
+          "label": "First into exile; the banquet ends"
+        },
+        {
+          "range": "6:8-11",
+          "label": "The LORD swears: the city given up, its houses emptied"
+        },
+        {
+          "range": "6:12-14",
+          "label": "Horses on rock, boasting of horns, a nation raised up"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a woe oracle (vv. 1–7) and an oath oracle (vv. 8–14), framed by the name Hamath (vv. 2, 14).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-3",
+            "text": "Woe to the secure"
+          },
+          {
+            "label": "2",
+            "ref": "6:4-6",
+            "text": "The banquet"
+          },
+          {
+            "label": "3",
+            "ref": "6:7",
+            "text": "The banquet removed"
+          },
+          {
+            "label": "4",
+            "ref": "6:8-11",
+            "text": "The oath and the empty houses"
+          },
+          {
+            "label": "5",
+            "ref": "6:12-14",
+            "text": "Absurd questions; the invader"
+          }
+        ],
+        "notes": [
+          "**Frame:** “Hamath the great” (v. 2) is the city the leaders are told to compare themselves with; “the entering in of Hemath” (v. 14), the same Hebrew name, is where the invasion will start.",
+          "**Stretched out:** the rare verb *saruach* describes the men who “stretch themselves” on couches (v. 4) and returns in v. 7, where the banquet (*marzeah*) of the sprawlers is taken away.",
+          "**Hush:** the survivor's “Hold thy tongue” (v. 10) is one word, *has*, which returns at 8:3, where the dead are cast out “with silence.” The oath “by the excellency of Jacob” in 8:7 answers v. 8, where God abhors that same excellency, or pride."
+        ]
+      },
+      "unit": {
+        "current": "hear-word",
+        "notes": [
+          "The chapter closes the oracles that began “Hear this word” (3:1; 4:1; 5:1). It is the second of two woes, after “Woe unto you that desire the day of the LORD” (5:18), and the last speech before the visions open with “Thus hath the Lord GOD shewed unto me” (7:1).",
+          "**Looking across:** Isaiah, a younger contemporary, says woe to “the drunkards of Ephraim” (Isaiah 28:1) and to feasts with harp and wine where no one regards the work of the LORD (Isaiah 5:11–12)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "2 Nephi 28",
+          "date": "c. 559–545 BC; published 1830",
+          "text": "Nephi, describing the churches of the last days, warns of people the devil lulls into carnal security, so that they say, “All is well in Zion; yea, Zion prospereth.” He then pronounces woe on whoever is at ease in Zion, the opening words of v. 1, and on whoever cries that all is well. The Latter-day Saint edition's footnote on v. 1 links the two passages. Amos aimed the line at Samaria's rulers; Nephi turns it on a future people who feel safe in their religion.",
+          "cite": "2 Nephi 28:21, 24–25; Amos 6:1a"
+        },
+        {
+          "group": "restoration",
+          "source": "Mosiah 11 and D&C 3",
+          "date": "c. 160 BC (events); revealed July 1828",
+          "text": "The footnote on v. 13 points to two Restoration passages about strength claimed as one's own. King Noah's people drive off a Lamanite raid and then “did boast in their own strength,” saying fifty of them could stand against thousands. In D&C 3, given after the loss of the first 116 manuscript pages, a man who boasts in his own strength and sets at naught the counsels of God must fall. Both read as commentary on Israel's boast that it took its horns by its own power.",
+          "cite": "Amos 6:13a; Mosiah 11:19; D&C 3:4"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on v. 5",
+          "date": "current edition; D&C 136 given January 1847",
+          "text": "Against the revelers who invent instruments “like David,” the footnotes send the reader to the instruments David made for the Levites to praise the LORD (1 Chronicles 23:5) and to the instruments of David at Hezekiah's temple service (2 Chronicles 29:25–28). They add D&C 136:28, given to the Saints at Winter Quarters: “praise the Lord with singing, with music, with dancing.” The contrast is between music offered to God and music made for the feast, the same line Rashi draws below.",
+          "cite": "Amos 6:5a–b; 1 Chronicles 23:5; 2 Chronicles 29:25–28; D&C 136:28"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint",
+          "date": "3rd–2nd century BC",
+          "text": "The Greek translators read the drinkers of v. 6 as men who drink “strained wine,” filtered of its dregs, the finest kind. In v. 7 they read the banquet differently, and the line becomes a promise that “the neighing of horses shall be removed from Ephraim.” Clement of Alexandria quotes the strained wine below.",
+          "cite": "Amos 6:6–7 LXX (Brenton)"
+        },
+        {
+          "group": "jewish",
+          "source": "Leviticus Rabbah",
+          "date": "c. AD 400–500",
+          "text": "The midrash expounds vv. 1–7 line by line. The secure in Zion are Judah and Benjamin, the secure of Samaria the ten tribes, and Calneh and Hamath become cities of the rabbis' own world, Ctesiphon and Hamath of Antioch. The eaters of lambs drag the whole flock before them to choose the fattest, and the banquet of v. 7 is explained as thirteen hot springs, one for each tribe and one for all, taken away for their sins until only one remained.",
+          "cite": "Leviticus Rabbah 5:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Shabbat 62b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Shmuel identifies the chief ointments of v. 6 as balsam oil, and two rabbis disagree about the bowls: vessels with several spouts for drinking together, or cups tossed from hand to hand. The Gemara then asks why the Sages refused a decree banning balsam in mourning for the Temple, when the verse condemns men who anoint themselves and are “not grieved for the affliction of Joseph.” The answer becomes a rule: after the destruction the Sages restricted pleasures that bring joy, not those that only bring comfort. Amos's banquet became a test case for how Jews should live while mourning.",
+          "cite": "b. Shabbat 62b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "c. 2nd–5th century AD",
+          "text": "The Aramaic paraphrase makes the bowls of v. 6 silver bowls and the beds of v. 4 couches inlaid with elephant tooth. On the hard v. 10, where a survivor is hushed because the LORD's name may not be mentioned, it adds the reason: while they were alive they did not pray in the name of the LORD. Rashi follows it, so the silence becomes the penalty for a name they never used.",
+          "cite": "Targum Jonathan on Amos 6:4, 6, 10; Rashi on Amos 6:10"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads vv. 1–2 as a quarrel about borrowed customs. Israel was called first of the nations but took up the nations' ordinances, so God asks whether Calneh (Babylon), Hamath (Antioch) or Gath, chief of the Philistine lords, were any better than Samaria and Jerusalem. On v. 5 he grants that the revelers thought their instruments were like David's, but David's music was for the sake of Heaven and theirs was for pleasure.",
+          "cite": "Rashi on Amos 6:1, 2, 5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria",
+          "date": "c. AD 195",
+          "text": "In his handbook of Christian conduct, Clement argues against imported luxuries at the table and calls Amos as a witness. The Holy Spirit, he says, pronounced the rich wretched for their luxury, those who “drink strained wine, and recline on an ivory couch.” A little later he lists couches with silver feet and ivory inlay among the things a Christian household should give up as proofs of tasteless luxury.",
+          "cite": "The Instructor (Paedagogus) 2.2–3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, On Christian Doctrine",
+          "date": "c. AD 426",
+          "text": "Answering readers who found the Bible's style crude, Augustine takes his example from a prophet who said he was a herdsman (7:14) and quotes vv. 1–6 in Jerome's Latin. He points out the craft: the names of places are set in it “as with lamps,” the clauses about beds, couches, lambs and calves fall into balanced periods, and the address turns from “you” to “they.” He calls the use of Joseph's name for the whole people, where one expects “brother,” a touch of marvelous beauty, and concludes that such eloquence flowed from the divine mind, not from rules of art.",
+          "cite": "On Christian Doctrine 4.7.15–21"
+        }
+      ]
+    },
+    "7": {
+      "overview": "Amos reports three visions. Locusts strip the late crop and Amos begs, “O Lord GOD, forgive”; fire eats up the great deep, and he begs again. Both times the LORD relents. In the third vision the Lord stands on a wall with a plumbline and sets it among his people: this time he will not pass by. Then the narrative breaks in. Amaziah, priest of Bethel, reports to King Jeroboam that Amos is conspiring against him and tells the prophet to go home to Judah and earn his bread there. Amos answers that he was no prophet, but a herdman and a tender of sycomore figs whom the LORD took from the flock, and he pronounces ruin on Amaziah's house.\n\nNotice where the story sits. It follows directly on the line “I will rise against the house of Jeroboam with the sword” (v. 9), so the priest's charge of conspiracy reads as the court's answer to the third vision.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos (1:1). The visions are in his own voice; vv. 10–17, the book's only story about him, speak of him in the third person."
+        },
+        {
+          "label": "Date written",
+          "text": "Under Jeroboam II (about 786–746 BC), while the king was still alive (vv. 10–11)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew: three first-person vision reports (vv. 1–9) and a prose narrative with a closing oracle (vv. 10–17)."
+        },
+        {
+          "label": "First audience",
+          "text": "Worshipers at Bethel, “the king's chapel” (v. 13), with Jeroboam told of the words by message from his priest (v. 10)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Bethel, the royal sanctuary of the northern kingdom since Jeroboam I set a golden calf there (1 Kings 12:28–29), about eleven miles north of Jerusalem."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Kings 13:1–5, another man of God from Judah crying against Bethel's altar. JST Amos 7:3, 6 rewords the LORD's relenting."
+        }
+      ],
+      "hermeneutics": "Amaziah's alarm had a precedent everyone knew. Jeroboam's own dynasty began when Elisha sent one of the sons of the prophets to Ramoth-gilead to anoint Jehu, an army commander, behind a closed door. Jehu then “conspired against Joram” (2 Kings 9:14), killed him and destroyed Ahab's house, about 841 BC. When a prophet at the royal shrine announced that God would rise against the house of Jeroboam with the sword (v. 9), the priest used the same word, “conspired” (v. 10). In living memory prophets had not only foretold a change of dynasty in Israel; they had started one. Kings had promised Jehu's line four generations on the throne (2 Kings 10:30). Jeroboam was the third, and his son Zachariah reigned six months before Shallum “conspired against him” and killed him (2 Kings 15:8–12).\n\nAmos calls himself a *boles* of sycomores (v. 14), a tender of the sycomore fig, a tree unrelated to the English sycamore. Writing about the tree in Egypt around 300 BC, Theophrastus says its fruit “cannot ripen unless it is scraped”; growers scraped it with iron claws, and it ripened in four days. The Greek translators of Amos used the same word, “scraping.” The tree also needs warmth: Kings and Chronicles place sycomores in the low plains (1 Kings 10:27; 1 Chronicles 27:28), not in the cold hill country around Tekoa. Amos either went down to the lowland for seasonal work or held groves there. Either way he names hard, practical work with his hands, against Amaziah's assumption that a prophet is a professional who eats bread at a shrine (v. 12).",
+      "breakdown": [
+        {
+          "range": "7:1-3",
+          "label": "First vision: locusts; Amos pleads and the LORD relents"
+        },
+        {
+          "range": "7:4-6",
+          "label": "Second vision: fire devours the deep; relents again"
+        },
+        {
+          "range": "7:7-9",
+          "label": "Third vision: the plumbline; no more passing by"
+        },
+        {
+          "range": "7:10-11",
+          "label": "Amaziah reports Amos to Jeroboam as a conspirator"
+        },
+        {
+          "range": "7:12-13",
+          "label": "Amaziah: go home to Judah, not to Bethel"
+        },
+        {
+          "range": "7:14-15",
+          "label": "Amos: no prophet, a herdman sent by the LORD"
+        },
+        {
+          "range": "7:16-17",
+          "label": "Sentence on Amaziah's house and on Israel"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: two visions of disaster turned back, then two object visions with no reprieve. Amaziah's story (vv. 10–17) interrupts the second pair; the fifth vision (9:1–4) stands alone.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "7:1-3",
+              "text": "Locusts; “forgive”; the LORD relents"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "7:4-6",
+              "text": "Fire; “cease”; the LORD relents"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "7:7-9",
+              "text": "Plumbline: “what seest thou?”"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "8:1-3",
+              "text": "Summer fruit: “what seest thou?”"
+            }
+          }
+        ],
+        "notes": [
+          "The first pair repeats “by whom shall Jacob arise? for he is small” (vv. 2, 5). The second pair repeats “Amos, what seest thou?” and “I will not again pass by them any more” (7:8; 8:2). Once Amos must name what he sees, he stops interceding.",
+          "**Not again:** God's “I will not again” (*lo osif od*, v. 8) comes back in Amaziah's mouth: “prophesy not again any more” (*lo tosif od*, v. 13). The priest silences the prophet in the words God has just used to end his patience.",
+          "**The plumbline:** *anakh* comes four times in vv. 7–8 and nowhere else in the Bible. Some read it as “tin,” from the Akkadian *annaku*; the Septuagint has “adamant.”"
+        ]
+      },
+      "unit": {
+        "current": "visions-amaziah",
+        "notes": [
+          "A new formula opens the book's last section: “Thus hath the Lord GOD shewed unto me” (7:1, 4; 8:1; “Thus he shewed me,” 7:7). The visions run to 9:4, and the story of Amaziah is set between the third and fourth, so 7:1–8:14 forms one subsection.",
+          "**Looking back:** Amos is the second prophet from Judah to cry against Bethel; a man of God did so under Jeroboam I (1 Kings 13:1–2). His pleas recall Moses, after whose prayer “the LORD repented of the evil” (Exodus 32:14). **Looking forward:** the sword against Jeroboam's house falls on his son (2 Kings 15:10)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "translated 1830–1833",
+          "text": "Twice, in vv. 3 and 6, the KJV says that the LORD repented and the disaster would not happen. The Joseph Smith Translation, printed in the Latter-day Saint edition's footnotes, rewords both verses so that the repenting belongs to Israel: “Jacob shall repent for this, therefore I will not utterly destroy him,” and in v. 6, Jacob shall repent of his wickedness. The same footnotes cross-reference Genesis 6:6 and Numbers 23:19, one saying God repents and the other that he does not. In the JST the two reprieves become promises that wait on Israel's repentance.",
+          "cite": "JST Amos 7:3, 6 (Amos 7:3a, 3b, 6a)"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on vv. 14–15",
+          "date": "current edition",
+          "text": "Against Amos's protest that he was neither a prophet nor a prophet's son, the footnote cites Joseph Smith's account of himself as “an obscure boy” of fourteen who earned a scanty living by daily labor yet drew bitter persecution from the leaders of the sects. The next verse, where the LORD takes Amos from following the flock, is tied to the Topical Guide entries Called of God and Priesthood, Keys of. Latter-day Saints read the pair as the pattern of a prophet called from outside the religious establishment of his day.",
+          "cite": "Amos 7:14a, 15a–b; Joseph Smith—History 1:22–23"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint",
+          "date": "3rd–2nd century BC",
+          "text": "The Greek text sees in v. 1 a brood of locusts coming in the morning and “one young locust, Gog the king,” reading the king's mowings as the name of the invader of Ezekiel 38–39. The plumbline of vv. 7–8 becomes adamant, a wall of adamant with adamant in the Lord's hand, and in v. 9 the high places of Isaac become altars of laughter, a play on Isaac's name. Amos is a goatherd who scrapes sycomore fruit (v. 14), the practice Theophrastus describes.",
+          "cite": "Amos 7:1, 7–9, 14 LXX"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "c. 2nd–5th century AD",
+          "text": "The Aramaic paraphrase turns Amos's two pleas into intercession: forgive now the sins of the remnant of Jacob; who will stand and pray for their sins, for they are wandering? Where the Hebrew says the LORD repented, it says he turned back his anger. The wall and plumbline of vv. 7–8 become a wall of judgment with judgment in God's hand, and Amaziah is the chief official of Bethel rather than its priest.",
+          "cite": "Targum Jonathan on Amos 7:2–3, 5–8, 10; Rashi on Amos 7:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi on the king's mowings",
+          "date": "11th century",
+          "text": "Rashi explains the timing of the first vision. The latter growth is the crop that shoots up with the late rains, and the king's mowings were the cutting of the king's young grain as fodder for his animals before it formed stalks, as the Targum also renders it. The locusts come after the king has taken his share and just as the people's own crop begins to grow.",
+          "cite": "Rashi on Amos 7:1; Targum Jonathan on Amos 7:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Nedarim 38a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yohanan taught that all the prophets were wealthy, and proved it from Moses, Samuel, Amos and Jonah. For Amos he cites v. 14 as Rav Yosef rendered it in Aramaic, the wording of the Targum: I am an owner of flocks and I have sycomores in the lowland. On this reading Amos tells Amaziah that he needs no prophet's bread, because he has property of his own. The Targum adds that he afflicts himself because of the sins of Israel, and Rashi takes up the same reading of a man who never prophesied for pay.",
+          "cite": "b. Nedarim 38a; Targum Jonathan on Amos 7:14; Rashi on Amos 7:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi, citing the Pesikta",
+          "date": "11th century",
+          "text": "Rashi explains *boles* as inspecting the sycomores, deciding which to cut back for new branches and which to keep for beams, and suggests the word is a softened form of a verb for searching. He accounts for the softening with a tradition from the Pesikta: Amos was named Amos because he was “burdened” (*amus*) in his tongue, a stammerer, and Israel called him by a Greek word for tongue-tied. The tradition sets Amos beside Moses, who said he was “slow of speech” (Exodus 4:10).",
+          "cite": "Rashi on Amos 7:14 (Pesikta de-Rav Kahana)"
+        },
+        {
+          "group": "jewish",
+          "source": "Lives of the Prophets",
+          "date": "1st century AD",
+          "text": "This collection of short biographies of the prophets, Jewish in origin and preserved by Christians, says that Amos came from Tekoa and was killed by the son of Amaziah, the priest of Bethel. He made his way back to his own land before he died and was buried there. The book of Amos never says how the clash at Bethel ended; the legend supplies the ending of a persecuted prophet.",
+          "cite": "Lives of the Prophets 7 (Amos)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 53",
+          "date": "AD 394",
+          "text": "In the survey of the Bible that Jerome sent to Paulinus of Nola (see ch. 2), he runs through the visions of this chapter and the next: Amos sees the maker of the grasshopper, then the Lord standing upon a wall “daubed or made of adamant,” then the basket of apples. The double description puts Jerome's own Latin from the Hebrew, a plastered wall, beside the Septuagint's wall of adamant. A translator who knew both texts kept both readings rather than choose.",
+          "cite": "Letter 53.8 (NPNF II.6)"
+        }
+      ]
+    },
+    "8": {
+      "overview": "In the fourth vision Amos sees a basket of summer fruit, and the LORD tells him the end has come for Israel: temple songs will turn to howling, and the dead will be thrown out in silence. Then Amos turns on merchants who wait for the new moon and sabbath to pass so they can sell grain by a small measure and a heavy weight, buy the poor for silver and a pair of shoes, and sell the sweepings of the wheat. God swears never to forget. The land will heave like the Nile, the sun will set at noon, and feasts will become mourning as for an only son. Last comes a famine, not of bread but of hearing the words of the LORD.\n\nNotice who receives that famine. One chapter earlier, Bethel's priest ordered the prophet to stop prophesying there (7:12–13). Now those who silenced the word will run from sea to sea seeking it in vain.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos (1:1); the vision of vv. 1–3 is reported in his own voice."
+        },
+        {
+          "label": "Date written",
+          "text": "Under Jeroboam II (about 786–746 BC), before the Assyrian conquests that ended the northern kingdom in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew: a vision report built on a pun (vv. 1–3), then oracles of judgment (vv. 4–14)."
+        },
+        {
+          "label": "First audience",
+          "text": "Traders and worshipers of northern Israel, who swore by the shrines of Samaria, Dan and Beer-sheba (v. 14)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Amos 2:6 (the poor sold for shoes, repeated in v. 6); 9:5 (v. 8 repeated); Ezekiel 7:2–6 (the end is come); Micah 3:6 (the sun goes down over the prophets)."
+        }
+      ],
+      "hermeneutics": "A small limestone tablet found at Gezer in 1908, usually dated to the 10th century BC, sets out the farmer's year in eight lines: two months of gathering, two of sowing, two of late sowing, a month of hay, a month of barley harvest, a month of harvest and finishing, two months of vines, and last, a month of summer fruit. The calendar writes that last word *qs*, Amos's *qayits* without its middle letter, and spelled that way it looks exactly like *qets*, “end.” Summer fruit, figs above all, was the last crop of the agricultural year. So the pun of v. 2 on *qayits* and *qets*, “end” (see Ezekiel 7), had a farmer's logic as well as a sound: the basket held the year's final harvest, and after it the year closed.\n\nAssyrian scribes named each year after an official and kept lists of these eponyms with a note on the year's events. For the year of Bur-Sagale, governor of Guzana, the list records a revolt in the city of Assur and “an eclipse of the sun” in the month Simanu. Astronomers fix it to 15 June 763 BC, a near-total eclipse in northern Assyria shortly before noon, and it anchors the dates of the whole Assyrian chronology. It fell in Jeroboam's reign, within a few years of Amos's preaching. Many scholars hear it behind v. 9, “I will cause the sun to go down at noon,” though the link cannot be proved. Either way, Amos's hearers lived in a world where a darkened sun at midday was recorded by royal scribes and read as an omen against kings.",
+      "breakdown": [
+        {
+          "range": "8:1-3",
+          "label": "Fourth vision: a basket of summer fruit; the end"
+        },
+        {
+          "range": "8:4-6",
+          "label": "Merchants who wait out the sabbath to cheat"
+        },
+        {
+          "range": "8:7-8",
+          "label": "The LORD swears; the land heaves like the Nile"
+        },
+        {
+          "range": "8:9-10",
+          "label": "The sun down at noon; feasts turned to mourning"
+        },
+        {
+          "range": "8:11-12",
+          "label": "A famine of hearing the words of the LORD"
+        },
+        {
+          "range": "8:13-14",
+          "label": "The young faint; those who swear by idols fall"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the fourth vision (vv. 1–3) is followed by oracles joined by “in that day” (vv. 3, 9, 13) and “the days come” (v. 11).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "8:1-3",
+            "text": "Summer fruit and the end"
+          },
+          {
+            "label": "2",
+            "ref": "8:4-6",
+            "text": "The merchants' words"
+          },
+          {
+            "label": "3",
+            "ref": "8:7-10",
+            "text": "The oath: quake, darkness, mourning"
+          },
+          {
+            "label": "4",
+            "ref": "8:11-12",
+            "text": "Famine of the word"
+          },
+          {
+            "label": "5",
+            "ref": "8:13-14",
+            "text": "Thirst, and the fall of the oath-takers"
+          }
+        ],
+        "notes": [
+          "**Silence:** the vision ends with the dead cast out “with silence” (v. 3), and the oracles end in a famine of the word (vv. 11–12). Ezekiel takes up the cry of v. 2 for Judah (Ezekiel 7:2–6).",
+          "**Two oaths:** the merchants talk about the sabbath (v. 5); God answers with an oath of his own (v. 7). The traders end the chapter swearing by the sin of Samaria and the god of Dan (v. 14).",
+          "**Earlier lines repeated:** v. 6 repeats 2:6, the poor bought for silver and the needy for shoes, and v. 8 returns almost word for word in 9:5. The famine and thirst of v. 11 come back in v. 13, where the young faint for thirst."
+        ]
+      },
+      "unit": {
+        "current": "visions-amaziah",
+        "notes": [
+          "The fourth vision closes the pair begun with the plumbline (7:7–9), with the same question and the same verdict, “I will not again pass by them any more.” The oracles after it end this subsection; the fifth vision, without dialogue, opens ch. 9.",
+          "**Looking back:** in Samuel's boyhood “the word of the LORD was precious” and there was no open vision (1 Samuel 3:1), and a psalm laments that “there is no more any prophet” (Psalm 74:9). Amos 5:5 had already warned Israel not to cross to Beer-sheba."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint study aids on vv. 11–12",
+          "date": "current edition",
+          "text": "The Latter-day Saint edition ties the famine of v. 11 to the Topical Guide entries Apostasy of Israel and Apostasy of the Early Christian Church, and to Revelation 12:6, where the woman flees into the wilderness. The Guide to the Scriptures lists the verse under the apostasy of the early Christian church. In that reading the famine is the long loss of revelation and priesthood authority after the apostles, and the seekers who run to and fro without finding are those who looked for the word before the Restoration. D&C 86:3 uses the same wilderness picture for a church driven out by apostasy.",
+          "cite": "Amos 8:11a, 11c; Guide to the Scriptures, “Apostasy”; Revelation 12:6; D&C 86:3"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on vv. 2, 9–10",
+          "date": "current edition",
+          "text": "The footnote on “end” in v. 2 sends the reader to Ezekiel 7:2, where the same cry falls on Judah. On v. 9 the darkened earth in the clear day is linked to Luke 23:44, the darkness over all the earth from the sixth hour to the ninth at the crucifixion, and the mourning for an only son in v. 10 to Zechariah 12:10. The pairing matches the oldest Christian reading of these verses (see Irenaeus below).",
+          "cite": "Amos 8:2a, 9b, 10c; Luke 23:44; Zechariah 12:10"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Shabbat 138b–139a",
+          "date": "c. AD 500 (compiled)",
+          "text": "When the Sages gathered in the vineyard at Yavneh after the Temple's fall, they said the Torah was destined to be forgotten from Israel and cited vv. 11–12. They read “the word of the LORD” three ways, as law, as the end of days and as prophecy, all to be lost, and pictured a woman carrying a loaf of priestly bread from synagogue to study house to ask whether it was pure, with no one able to tell her. Rabbi Shimon ben Yohai objected that the Torah will never be forgotten (Deuteronomy 31:21); the verse means that no one will find a clear ruling and a clear teaching in one place. Like the Latter-day Saint reading, this one hears the famine as a loss long after Amos, here a loss of certainty rather than of the text.",
+          "cite": "b. Shabbat 138b–139a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "c. 2nd–5th century AD",
+          "text": "The Aramaic paraphrase makes the famine of v. 11 a hunger, not to eat or drink, but to receive the word of the LORD. In v. 12 the wanderers go to seek teaching from before the LORD, the word the rabbis used for Torah learning. In v. 2 the basket holds the last of the summer crop, and what arrives is the punishment of the end.",
+          "cite": "Targum Jonathan on Amos 8:2, 11–12"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Following the Targum, Rashi reads the new moon and sabbath of v. 5 as calendar events, not holy days. The merchants are waiting for the year to be lengthened with an extra month and for the sabbatical year, when stored grain grows scarce and dear; then they will open their granaries, lend to the poor at interest and take their fields. The small ephah and great shekel mean selling by a short measure and taking payment by a heavy weight.",
+          "cite": "Rashi on Amos 8:5; Targum Jonathan on Amos 8:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum and Rashi on v. 14",
+          "date": "2nd–11th century AD",
+          "text": "The Targum names what Israel swears by: the idol that is in Dan, and the customs of Beer-sheba, using a Greek loanword, *nimusin* (laws). Rashi identifies the god of Dan as one of the two calves Jeroboam set up, one at Bethel and one at Dan (1 Kings 12:29). The oath “Thy god, O Dan, liveth” is read as a vow sworn by a calf.",
+          "cite": "Targum Jonathan on Amos 8:14; Rashi on Amos 8:14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus of Lyons",
+          "date": "c. AD 180",
+          "text": "Collecting prophecies of Christ's suffering, Irenaeus says that those who wrote vv. 9–10 “plainly announced that obscuration of the sun” which came at the crucifixion from the sixth hour onward. He takes the second half, feasts turned to mourning and songs to lamentation, as the festivals of the law changed to grief when Jerusalem was handed over to the Gentiles. He sets beside it Jeremiah 15:9, where the mother's sun goes down while it is yet day, and a generation later Cyprian put the same verses in his list of testimonies to the darkness at the Passion.",
+          "cite": "Against Heresies 4.33.12; Cyprian, Testimonies 2.23"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "1559",
+          "text": "Calvin reads v. 9 as metaphor, the prophet's picture of punishments near at hand that would turn Israel's prosperity to darkness. “It was not, it is certain, the eclipse of the sun,” he writes, and the prophet did not mean one. He wrote three centuries before Henry Rawlinson identified the Assyrian eclipse; the modern argument over the eclipse of 763 BC (see Hermeneutics) returns to a question he had set aside.",
+          "cite": "Commentary on Amos 8:9 (trans. Owen, 1846)"
+        }
+      ]
+    },
+    "9": {
+      "overview": "In the fifth vision Amos sees the Lord standing by the altar and ordering the pillars struck until the shrine falls on the worshipers. No one escapes: not into Sheol, nor heaven, nor the top of Carmel, nor the bottom of the sea, nor exile. Then God asks whether Israel is any different to him from the Cushites, since he also brought the Philistines from Caphtor and the Arameans from Kir. The sinful kingdom will be destroyed, but not the house of Jacob utterly; Israel will be shaken as in a sieve. Last, God promises to raise up the fallen tabernacle of David, and the land yields so much that the plowman overtakes the reaper.\n\nNotice how the ending undoes an earlier curse. Amos 5:11 said Israel had built houses it would not live in and planted vineyards whose wine it would not drink. Verse 14 promises both.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Amos (1:1). Many scholars assign vv. 11–15 to a later hand; Jewish and Christian tradition, and Acts 15, read them as his."
+        },
+        {
+          "label": "Date written",
+          "text": "Under Jeroboam II (about 786–746 BC). Scholars who see vv. 11–15 as later date them after 586 BC, when David's house had fallen."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew: a vision (vv. 1–4), a hymn (vv. 5–6), oracles of judgment (vv. 7–10) and promises of restoration (vv. 11–15)."
+        },
+        {
+          "label": "First audience",
+          "text": "Northern Israel at its sanctuaries; the closing promises address the house of David and Israel in exile (vv. 11, 14)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Acts 15:16–17 quotes vv. 11–12 in their Greek form. Amos 8:8 (v. 5); Psalm 139:7–10 (vv. 2–3); Leviticus 26:5 and Joel 3:18 (v. 13)."
+        }
+      ],
+      "hermeneutics": "Amos sets Israel's exodus beside two other migrations his hearers took for granted. The Philistines had come “from Caphtor,” usually identified with Crete (see Deuteronomy 2:23), and new evidence supports an origin across the sea. A 2019 study of ancient DNA from Ashkelon found that infants buried under houses of the early Iron Age, the first Philistine generations, carried ancestry related to European populations, most plausibly from Greece, Crete, Sardinia or Iberia, which the Late Bronze Age people of the site lacked. In later Iron Age burials the signal had faded into the local population. The sample is small and genes are not identity, but the result fits the memory of newcomers from overseas. Amos's point is that their arrival was as much God's doing as Israel's own.\n\nCush, the Nile valley south of Egypt, was the far edge of Israel's world. Ahasuerus ruled “from India even unto Ethiopia” (Esther 1:1), Isaiah pictures envoys in papyrus boats from “beyond the rivers of Ethiopia” (Isaiah 18:1–2), and Jeremiah could take the Cushite's skin as something no one changes (Jeremiah 13:23). Within a generation of Amos, Cush became a great power: its king Piye marched north about 728 BC and began the dynasty that ruled Egypt and sent Tirhakah against Sennacherib (2 Kings 19:9). Amos's question puts Israel, proud of its election and its exodus, on a level with the most distant people his hearers could name.",
+      "breakdown": [
+        {
+          "range": "9:1-4",
+          "label": "Fifth vision: the Lord at the altar; no escape"
+        },
+        {
+          "range": "9:5-6",
+          "label": "Hymn: the LORD who touches the land and it melts"
+        },
+        {
+          "range": "9:7-8",
+          "label": "Israel like the Cushites; the sinful kingdom destroyed, not utterly"
+        },
+        {
+          "range": "9:9-10",
+          "label": "Sifted among the nations like grain in a sieve"
+        },
+        {
+          "range": "9:11-12",
+          "label": "David's fallen tabernacle raised; Edom and the nations"
+        },
+        {
+          "range": "9:13-15",
+          "label": "Plowman overtakes reaper; Israel planted for good"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; judgment (vv. 1–10) turns to restoration (vv. 11–15) at “In that day.”",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "9:1-4",
+            "text": "The altar and the pursuit"
+          },
+          {
+            "label": "2",
+            "ref": "9:5-6",
+            "text": "Hymn to the LORD of hosts"
+          },
+          {
+            "label": "3",
+            "ref": "9:7-10",
+            "text": "Israel among the nations; the sieve"
+          },
+          {
+            "label": "4",
+            "ref": "9:11-12",
+            "text": "The tabernacle of David raised"
+          },
+          {
+            "label": "5",
+            "ref": "9:13-15",
+            "text": "Harvest, return, planting"
+          }
+        ],
+        "notes": [
+          "**Caphtor twice:** the “lintel” of v. 1 is *kaphtor*, the capital on top of a pillar; v. 7 brings the Philistines from *Kaphtor*, spelled the same way. The word that brings the shrine down also names the land God brought a foreign people from.",
+          "**Thence:** “thence” (*misham*) comes five times in vv. 2–4, through Sheol, heaven, Carmel, the sea and captivity.",
+          "**Fallen and raised:** Amos's lament had said “The virgin of Israel is fallen; she shall no more rise” (5:2). Verse 11 answers with the same two verbs: God will raise up (*aqim*, twice) the tabernacle that is fallen (*nofelet*)."
+        ]
+      },
+      "unit": {
+        "current": "altar-restoration",
+        "notes": [
+          "The fifth vision has no dialogue and no plea; the Lord simply speaks. With it the series of visions that began at 7:1 ends, and the book closes with its only promises of restoration. “The top of Carmel” (v. 3) appears in Amos only here and at 1:2, where it withers when the LORD roars from Zion.",
+          "**Looking back:** “I brought up Israel out of the land of Egypt” (v. 7) echoes the words Jeroboam I spoke over his calves (1 Kings 12:28). **Looking across:** the abundance of v. 13 reverses the covenant blessing of Leviticus 26:5 into an overflowing harvest, and Joel 3:18 shares its mountains dripping with wine."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition; D&C 101 and 103 revealed 1833–1834",
+          "text": "The chapter heading reads vv. 9–15 as Israel sifted among the nations and, in the last days, gathered into its own land, which becomes productive. The footnote on “build” in v. 14 points to revelations given after the Saints were driven from Jackson County, Missouri, promising that the scattered would return to “build up the waste places of Zion.” The footnote on v. 11 points to Acts 15:16. Latter-day Saints thus read the promise both for the Jews and for the latter-day gathering of Zion.",
+          "cite": "Amos 9 heading; 9:11a, 14c; D&C 101:18; 103:11"
+        },
+        {
+          "group": "restoration",
+          "source": "2 Nephi 6 and 3 Nephi 20",
+          "date": "c. 559–545 BC and AD 34; published 1830",
+          "text": "The footnotes on vv. 8 and 15 point to the Book of Mormon. Jacob, quoting an angel, says scattered Israel “shall not be suffered to perish” but will be gathered to the lands of its inheritance once it comes to know its Redeemer, a match for God's promise not to destroy the house of Jacob utterly. At Bountiful the risen Jesus repeats the Father's covenant to give Israel again the land of their fathers, the land of Jerusalem, as an inheritance forever, the pledge of v. 15 that they will never again be pulled up.",
+          "cite": "Amos 9:8c, 15c; 2 Nephi 6:11; 3 Nephi 20:29"
+        },
+        {
+          "group": "jewish",
+          "source": "Haftarah for Acharei Mot",
+          "date": "synagogue custom",
+          "text": "In the Ashkenazi cycle vv. 7–15 are read after Acharei Mot (Leviticus 16–18), the portion that ends by warning that the land will vomit out Israel as it vomited out the nations before them (Leviticus 18:24–28). The pairing sets “Are ye not as children of the Ethiopians unto me” beside the law's reminder that Israel's hold on the land is conditional. The reading still ends with Israel planted, never to be pulled up. Sephardi communities read Ezekiel 22 instead.",
+          "cite": "Haftarah of Acharei Mot (Ashkenazi): Amos 9:7–15; Leviticus 18:24–28"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "c. 2nd–5th century AD",
+          "text": "The Targum moves the fifth vision to Jerusalem. Amos sees the glory of the LORD lift from the cherub and rest on the altar, and the command to strike is explained: if Israel does not return to the Torah, the lamp will go out, King Josiah will be killed, the house destroyed and its vessels carried into captivity. In v. 7 the comparison becomes affection, “like beloved children” you are counted before me, and the Philistines come from Cappadocia, as in the Septuagint, and Aram from Cyrene.",
+          "cite": "Targum Jonathan on Amos 9:1, 7; Amos 9:7 LXX"
+        },
+        {
+          "group": "jewish",
+          "source": "Damascus Document",
+          "date": "1st century BC (Qumran copies)",
+          "text": "The rule of a sectarian community, known from Qumran and from a copy in the Cairo Genizah, joins Amos 5:26–27 to v. 11. Quoting the exile of “Siccuth your King” to Damascus, it explains that “the books of the Law are the Tent of the King,” as God said he would raise up the tent of David that is fallen. The community read itself as the remnant that went to Damascus and restored the Law. Another Qumran text, the Florilegium (4Q174), joins the same verse to the Davidic promise of 2 Samuel 7.",
+          "cite": "CD A 7:14–16 (Charles 1913, ch. 9); 4Q174 1–2 i"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 96b–97a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rav Nahman asks Rabbi Yitzhak whether he has heard when *bar nifli* will come. Who is that, asks Rabbi Yitzhak; the Messiah, says Rav Nahman, citing v. 11 and its word *nofelet*, “fallen,” so that the Messiah is the son of the fallen. The exchange opens the Talmud's long discussion of the generation in which the son of David comes.",
+          "cite": "b. Sanhedrin 96b–97a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Following the Targum, which renders the tabernacle of David as the kingdom of the house of David that will rule over all kingdoms, Rashi explains “that day” as the day destined for the redemption, after all the punishments of the chapter have fallen. Where Acts and the Damascus Document read the booth as a gathered community or as the Law, the Targum and Rashi keep it as David's kingdom restored.",
+          "cite": "Rashi on Amos 9:11; Targum Jonathan on Amos 9:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Acts 15:16–17",
+          "date": "council c. AD 49",
+          "text": "At the council in Jerusalem, after Peter tells how God first visited the Gentiles, James cites vv. 11–12 to show that the prophets agree. His wording follows the Greek, that “the residue of men might seek after the Lord,” where the Hebrew has Israel possessing the remnant of Edom. The Greek translators had read *edom* as *adam* (mankind) and *yirshu* (they possess) as *yidreshu* (they seek). James concludes that Gentile believers should not be burdened with circumcision.",
+          "cite": "Acts 15:13–19; Amos 9:11–12 LXX"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom",
+          "date": "c. AD 400",
+          "text": "Preaching on James's speech, Chrysostom asks what kind of raising up the prophet meant, since Jerusalem was not raised but thrown down. He answers that David's kingdom does stand, because David's offspring now reigns everywhere and is sung in every part of the world. Buildings and a city, he argues, are worth nothing without people to obey, and nothing is lost by the city's ruin when all are willing to give their very souls.",
+          "cite": "Homilies on Acts 33"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine lists Amos among the prophets who spoke of Christ and quotes vv. 11–12 in the Septuagint form that Acts uses, ending with the residue of men seeking the Lord and all the nations on whom his name is invoked. He sets the verses beside Hosea's promise that Israel will seek “David their king” in the latter days (Hosea 3:5), which he reads of Christ, born of David's seed.",
+          "cite": "City of God 18.28"
+        }
+      ]
+    }
+  }
+}

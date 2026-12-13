@@ -1,0 +1,2258 @@
+{
+  "book": "Daniel",
+  "outline": {
+    "sections": [
+      {
+        "id": "court-stories",
+        "title": "Daniel at the Babylonian and Persian courts",
+        "range": "1:1-6:28",
+        "subsections": [
+          {
+            "id": "faithful-youths",
+            "title": "Faithful youths at court",
+            "range": "1:1-1:21"
+          },
+          {
+            "id": "kingdoms-dream",
+            "title": "The dream of the four kingdoms",
+            "range": "2:1-2:49"
+          },
+          {
+            "id": "furnace",
+            "title": "The fiery furnace",
+            "range": "3:1-3:30"
+          },
+          {
+            "id": "tree-dream",
+            "title": "The king made like a beast",
+            "range": "4:1-4:37"
+          },
+          {
+            "id": "writing-wall",
+            "title": "The writing on the wall",
+            "range": "5:1-5:31"
+          },
+          {
+            "id": "lions-den",
+            "title": "The den of lions",
+            "range": "6:1-6:28"
+          }
+        ]
+      },
+      {
+        "id": "visions",
+        "title": "Daniel's visions",
+        "range": "7:1-12:13",
+        "subsections": [
+          {
+            "id": "four-beasts",
+            "title": "Four beasts and the Son of man",
+            "range": "7:1-7:28"
+          },
+          {
+            "id": "ram-goat",
+            "title": "The ram and the he-goat",
+            "range": "8:1-8:27"
+          },
+          {
+            "id": "seventy-weeks",
+            "title": "Prayer and the seventy weeks",
+            "range": "9:1-9:27"
+          },
+          {
+            "id": "last-vision",
+            "title": "The last vision: kings of north and south",
+            "range": "10:1-12:13"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Nebuchadnezzar besieges Jerusalem, and the Lord gives King Jehoiakim and some of the temple vessels into his hand; the vessels go to the treasure house of his god in Shinar. The king's chief official, Ashpenaz, picks young men of royal and noble birth for three years of training in the learning and language of the Chaldeans, fed from the king's table. Four of them, from Judah, receive Babylonian names. Daniel resolves not to defile himself with the king's food and wine and asks for a ten-day trial of pulse and water. The four come out healthier than the rest, and when the king examines them he finds them ten times wiser than all his magicians.\n\nNotice who acts. The king besieges, appoints, renames and tests, but the narrator says three times that God gave: Jehoiakim into Nebuchadnezzar's hand (v. 2), Daniel into the official's favour (v. 9, “brought” in the KJV), and knowledge to the four (v. 17).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Chapters 1–6 tell of Daniel in the third person; chapters 7–12 are his first-person visions. Jewish and Christian tradition, Jesus's words in Matthew 24:15 and Latter-day Saint readers take Daniel as the author."
+        },
+        {
+          "label": "Date written",
+          "text": "Traditional view: Daniel's own lifetime in the 6th century BC, the book complete under Cyrus (v. 21; 10:1). Scholarly view: the book was finished about 167–164 BC under Antiochus IV, from court stories that are older."
+        },
+        {
+          "label": "Date of events",
+          "text": "Jehoiakim's third year (v. 1), about 606/605 BC; Jeremiah 25:1 makes Jehoiakim's fourth year Nebuchadnezzar's first. Verse 21 reaches Cyrus's first year (539/538 BC), and the book ends in his third (10:1, about 536 BC)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. The book switches to Aramaic at 2:4 and returns to Hebrew at 8:1."
+        },
+        {
+          "label": "First audience",
+          "text": "Jews living under foreign kings, for whom the question was how to serve at a pagan court without ceasing to serve God."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 24:1 and 2 Chronicles 36:6–7 (Jehoiakim; the temple vessels taken to Babylon); Isaiah 39:7 and 2 Kings 20:18 (Hezekiah's descendants to serve in Babylon's palace)."
+        }
+      ],
+      "hermeneutics": "Babylonian names carried gods. Belteshazzar is usually explained as Akkadian *Balatsu-usur*, “protect his life,” with a god's name understood, and Nebuchadnezzar later ties it to his god Bel (4:8). Abed-nego is “servant of Nego,” most likely Nabu, the god of scribes, with the name bent. Each of the four Hebrew names had held Israel's God, as El or as Yah. Renaming marked a new master: Pharaoh renamed Eliakim, and Nebuchadnezzar renamed Mattaniah (2 Kings 23:34; 24:17). The young men answer to Babylonian gods' names from here on, which makes their refusals in chs. 1 and 3 sharper.\n\n“Chaldeans” first named a people, the Kaldu tribes of southern Babylonia, from whom Nebuchadnezzar's own dynasty came. Later, and in Greek writers, it meant Babylon's learned diviners, and Daniel uses the word both ways (v. 4; 2:2). Their learning was written in cuneiform, in Akkadian and the old scholarly Sumerian, and much of it was omen lore: long series that read the future from stars, dreams and the livers of sacrificed sheep. Hundreds of letters and reports from such scholars to the Assyrian kings Esarhaddon and Ashurbanipal survive, advising them on almost daily signs. Three years of this schooling (v. 5) made a royal adviser, and that is the post the four win in v. 20.\n\nA Babylonian king's food was tied to the temples. Ritual texts describe meals set before the statues of the gods each day and then sent on to the king and the temple staff. Eating from the king's table also meant depending on him: Jehoiachin, released from prison, ate “continually before him” (2 Kings 25:29). Verse 8 calls the food defiling without saying which of these was the problem.",
+      "breakdown": [
+        {
+          "range": "1:1-2",
+          "label": "Jehoiakim and the temple vessels given into Nebuchadnezzar's hand"
+        },
+        {
+          "range": "1:3-5",
+          "label": "Noble youths chosen for three years of royal training"
+        },
+        {
+          "range": "1:6-7",
+          "label": "Four from Judah given Babylonian names"
+        },
+        {
+          "range": "1:8-10",
+          "label": "Daniel resolves not to defile himself; the official's fear"
+        },
+        {
+          "range": "1:11-16",
+          "label": "The ten-day test: pulse and water"
+        },
+        {
+          "range": "1:17-20",
+          "label": "God gives knowledge; the four found ten times better"
+        },
+        {
+          "range": "1:21",
+          "label": "Daniel continues to the first year of Cyrus"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: two kings frame the chapter, with the story of the four in between.",
+        "frame": {
+          "open": {
+            "ref": "1:1-2",
+            "text": "Nebuchadnezzar takes Jerusalem in Jehoiakim's third year"
+          },
+          "close": {
+            "ref": "1:21",
+            "text": "Daniel continues to the first year of Cyrus"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:3-7",
+            "text": "The king chooses, feeds and renames"
+          },
+          {
+            "label": "B",
+            "ref": "1:8-16",
+            "text": "Daniel's test of the king's food"
+          },
+          {
+            "label": "C",
+            "ref": "1:17-20",
+            "text": "God's gift of wisdom, proved before the king"
+          }
+        ],
+        "notes": [
+          "**God gave:** the Hebrew verb *natan* has God as its subject three times (vv. 2, 9, 17). The two other uses are the steward's: “let them give us pulse” (v. 12) and “gave them pulse” (v. 16).",
+          "**Ten:** ten days of testing (vv. 12, 14, 15) answer to “ten times better” (v. 20, literally “ten hands”).",
+          "**The king's food:** *pat-bag*, the king's portion, comes five times (vv. 5, 8, 13, 15, 16). It disappears once the four are fed on pulse, and the chapter ends not with Nebuchadnezzar but with Cyrus, who outlasts him."
+        ]
+      },
+      "unit": {
+        "current": "faithful-youths",
+        "notes": [
+          "The chapter introduces the cast of the court stories in chs. 1–6 and their test: service to a foreign king without disloyalty to God. It is in Hebrew, like chs. 8–12, so the two Hebrew blocks frame the Aramaic chapters 2–7. Verse 21's Cyrus looks ahead to 6:28 and 10:1.",
+          "**Echoes:** Isaiah 39:7 had foretold Hezekiah's descendants serving in Babylon's palace, and the Latter-day Saint edition's footnote on v. 3 points there. Joseph, another Hebrew at a foreign court, wins favour by interpreting dreams the court's magicians cannot (Genesis 41)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "The footnotes tie Daniel's diet thematically to the Word of Wisdom, a revelation given to Joseph Smith at Kirtland in 1833 (D&C 89). “Defile” (v. 8) points to the Topical Guide entry Word of Wisdom, “pulse” (v. 12) is explained as foods made of seeds and grains with a link to D&C 89:14, and the fair countenances of v. 13 and the knowledge of v. 17 link to the revelation's promises of health and of “wisdom and great treasures of knowledge.” Daniel's rule concerned the king's food and wine; the link is one of theme, not of the same commandment.",
+          "cite": "Daniel 1:8b, 12a, 13a, 17a; D&C 89:14, 18–19"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "Josephus makes the four kinsmen of Zedekiah and has them refuse all flesh, asking for “pulse and dates” and anything else without meat. The food, he says, left their souls purer and fitter for learning and their bodies fit for hard work. He calls the steward Arioch, the name the captain of the guard bears in 2:14.",
+          "cite": "Antiquities 10.10.1–2 (trans. Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 93b",
+          "date": "c. AD 500 (compiled)",
+          "text": "The rabbis count six virtues in v. 4. Rabbi Hama bar Hanina says “no blemish” meant not even the scar of a bloodletting, and that the “ability to stand” in the palace meant holding back laughter, talk, sleep and the call of nature for fear of the king. Rabbi Eliezer says all four were from Judah; Rabbi Shmuel bar Nahmani says only Daniel was, and the other three came from other tribes.",
+          "cite": "b. Sanhedrin 93b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi asks how v. 1 can say the third year of Jehoiakim when Jeremiah 25:1 puts Nebuchadnezzar's first year in Jehoiakim's fourth. Following the chronicle Seder Olam, he reads it as the third year of Jehoiakim's rebellion (2 Kings 24:1), which was his eleventh year as king and Nebuchadnezzar's eighth. The captivity of v. 1 is then the one in which Jehoiakim died and Jehoiachin took the throne.",
+          "cite": "Rashi on Daniel 1:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bava Batra 15a",
+          "date": "c. AD 500 (compiled)",
+          "text": "In the Talmud's list of who wrote each book, the men of the Great Assembly wrote Ezekiel, the Twelve, Daniel and Esther. Rashi suggests why: prophecy given outside the land of Israel was not written down there, so these books were written after the return. On this reading Daniel's words are his own, but the book took its form in Jerusalem.",
+          "cite": "b. Bava Batra 15a; Rashi there"
+        },
+        {
+          "group": "jewish",
+          "source": "Dead Sea Scrolls",
+          "date": "2nd–1st century BC copies",
+          "text": "Eight manuscripts of Daniel were found at Qumran, and the Florilegium (4Q174) quotes Daniel 12:10 as written “in the book of Daniel the prophet.” Matthew 24:15 calls him “Daniel the prophet” in the same way. Jerome later reports that the Jews of his day counted the book among the Writings, not the Prophets (see below).",
+          "cite": "4Q174 1–3 ii 3–4; Matthew 24:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Greek Daniel",
+          "date": "2nd–1st century BC",
+          "text": "The Greek versions are longer than the Hebrew and Aramaic. They add a prayer and hymn in the furnace (see ch. 3), and two more stories: Susanna, where “a young youth whose name was Daniel” saves a wronged woman, and Bel and the Dragon, where he exposes Bel's priests. Theodotion's version sets Susanna first, as a story of Daniel's youth, before chapter 1.",
+          "cite": "Susanna 45; Bel and the Dragon 1–22"
+        },
+        {
+          "group": "early-christian",
+          "source": "Hippolytus of Rome",
+          "date": "c. AD 204",
+          "text": "The earliest Christian commentary on Daniel says “the Lord gave” (v. 2) is written so that no one credits the capture to the strength of the captors, and “part of the vessels” shows a deportation meant to correct the nation, not ruin it. On v. 8 he praises the youths for not being seduced by delicate meats or the pleasures of wine, keeping their mouths pure so that pure speech could come from them. Their health after ten days, he adds, came from God's grace, not from what they ate.",
+          "cite": "Scholia on Daniel 1:2, 8, 12 (ANF 5)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian",
+          "date": "c. AD 210",
+          "text": "Defending the dry-food fasts of his circle against critics, Tertullian points to Daniel and his brethren, who chose vegetables and water over the royal dishes and came out handsomer and wiser. The wisdom God gave them in v. 17 included knowing how to seek revelation, and he links it to Daniel's three weeks without meat or wine before his last vision (10:2–3).",
+          "cite": "On Fasting 9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 392",
+          "text": "In the preface to his Latin translation, Jerome notes that the churches read Daniel in Theodotion's Greek, not the Septuagint's, and that the book is written in Hebrew letters but largely in the Chaldean language, which cost him years of study. He adds that the Jews place Daniel among the Writings, not the Prophets, and that he kept the Greek additions only behind an obelus, the critic's mark for text not in the Hebrew.",
+          "cite": "Preface to Daniel (NPNF 2.6)"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Nebuchadnezzar demands that his wise men tell him both his dream and its meaning. When they say only the gods could do it, he orders every wise man in Babylon killed, Daniel and his friends included. The four pray, and the secret comes to Daniel in a night vision. He describes a great image: head of gold, breast and arms of silver, belly and thighs of brass, legs of iron, feet of iron and clay. A stone cut out without hands strikes its feet and becomes a mountain that fills the earth. The metals are kingdoms, the first being Nebuchadnezzar's; the stone is a kingdom the God of heaven will set up that will never be destroyed.\n\nNotice where the language changes. The Chaldeans answer the king “in Syriack” (v. 4), and from their first words the text itself is in Aramaic, as it stays to the end of chapter 7.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "By tradition Daniel (see ch. 1). The chapter tells of him in the third person and gives his prayer (vv. 20–23) and his words to the king in his own voice."
+        },
+        {
+          "label": "Date of events",
+          "text": "Nebuchadnezzar's second year (v. 1), about 603 BC. It sits awkwardly beside the three years of training in 1:5, 18; Rashi, following the chronicle Seder Olam, counts the year from the Temple's destruction instead."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew to the word “Syriack” in v. 4, which the Latter-day Saint edition's footnote explains as Aramaic. From “O king, live for ever” the chapter is Aramaic, and the Aramaic runs to 7:28."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Babylon, at Nebuchadnezzar's court. Daniel ends “in the gate of the king” (v. 49), which the footnote explains as remaining at court."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Daniel 7 (four beasts, four kingdoms, and a kingdom given to the saints); Genesis 41 (Pharaoh's dream and Joseph); D&C 65:2 (the stone that fills the earth)."
+        }
+      ],
+      "hermeneutics": "In Mesopotamia a dream was a message to be decoded by experts. The Assyrian Dream Book, copies of which stood in Ashurbanipal's library at Nineveh, lists dream after dream with its meaning: if a man dreams this, then that will happen. Such manuals start from the dream as the dreamer tells it. There were rites to turn aside an evil dream, even one the dreamer could not recall, but no method for recovering what he had seen. The Chaldeans' protest in v. 10 is therefore exact: no king had asked for the dream itself. Nebuchadnezzar's demand removes the one thing their craft needs and leaves only a God who “revealeth secrets” (v. 28).\n\nGreek hearers knew a sequence of metals. Hesiod's *Works and Days* (about 700 BC) tells of five races of men, golden, silver and bronze, then the heroes, then the iron race of his own day, each metal worse than the one before. Daniel's image slides the same way from gold to iron. It adds what Hesiod lacks: clay mixed into the iron, and an end that comes from outside the image, from a stone no hand has cut.\n\nHistorians in the Greek world also counted empires in a row. Herodotus has the Assyrians and then the Medes rule upper Asia before the Persians (1.95, 130). Aemilius Sura, a Roman writer quoted in a note to Velleius Paterculus (1.6.6), lists Assyrians, Medes, Persians and Macedonians, with Rome as the power that followed them. Daniel's four kingdoms followed by a fifth belong to that habit of thought, and readers ever since have argued over which four it names.",
+      "breakdown": [
+        {
+          "range": "2:1-3",
+          "label": "The king's troubling dream; the wise men summoned"
+        },
+        {
+          "range": "2:4-11",
+          "label": "In Aramaic: tell us the dream; none but the gods can"
+        },
+        {
+          "range": "2:12-16",
+          "label": "Decree to kill the wise men; Daniel asks for time"
+        },
+        {
+          "range": "2:17-23",
+          "label": "Prayer, a night vision, and Daniel's blessing of God"
+        },
+        {
+          "range": "2:24-30",
+          "label": "Before the king: a God in heaven reveals secrets"
+        },
+        {
+          "range": "2:31-35",
+          "label": "The dream: a great image struck by a stone"
+        },
+        {
+          "range": "2:36-45",
+          "label": "The interpretation: four kingdoms and God's everlasting kingdom"
+        },
+        {
+          "range": "2:46-49",
+          "label": "The king worships; Daniel and his friends promoted"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: the dream (vv. 31–35) and its interpretation (vv. 36–45) match part for part.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "2:31-33",
+              "text": "The image, from head of gold to feet of iron and clay"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "2:36-43",
+              "text": "Four kingdoms, from Nebuchadnezzar to a divided kingdom"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "2:34-35",
+              "text": "The stone strikes the feet and becomes a mountain"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "2:44-45",
+              "text": "God's kingdom breaks the others and stands for ever"
+            }
+          }
+        ],
+        "notes": [
+          "**Secret and interpretation:** the Aramaic *raz*, “secret,” comes eight times (vv. 18, 19, 27, 28, 29, 30, 47 twice), and *pesher*, “interpretation,” thirteen times from v. 4 on. The king's last word on Daniel's God is “a revealer of secrets” (v. 47).",
+          "**Order of the metals:** the image is described from head to feet (vv. 32–33), but it breaks from the feet up: iron, clay, brass, silver, gold (v. 35). In v. 45 the list changes again, with the clay after the brass.",
+          "**Kingdom:** *malku* comes nine times in vv. 37–44, the last for the kingdom that “shall stand for ever” (v. 44)."
+        ]
+      },
+      "unit": {
+        "current": "kingdoms-dream",
+        "notes": [
+          "The Aramaic block (2:4–7:28) opens here. Many scholars, following A. Lenglet (1972), see its chapters mirror one another around the middle: four kingdoms in chs. 2 and 7, rescue from death in chs. 3 and 6, a proud king judged in chs. 4 and 5. Verse 49 also places Daniel's three friends over the province, the post that exposes them in 3:12.",
+          "**Echoes:** a troubled king, failed magicians, interpretation credited to God and promotion over the land repeat Joseph's story (Genesis 41:8, 16, 40), and the footnotes point there. Daniel 7 retells the four kingdoms as beasts and gives the everlasting kingdom to the saints (7:17–18, 27)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 65",
+          "date": "revealed 30 October 1831",
+          "text": "A short revelation given to Joseph Smith at Hiram, Ohio, applies the stone to the work of the Latter-day Saint church: the keys of the kingdom of God are committed to man on earth, and the gospel will roll forth to the ends of the earth “as the stone which is cut out of the mountain without hands.” It closes with a prayer that the kingdom of God may go forth so that the kingdom of heaven may come. William McLellin, who copied it soon after, tied it to “Thy kingdom come” in the Lord's Prayer (Matthew 6:10). The Latter-day Saint edition's footnote on v. 45 points to it.",
+          "cite": "D&C 65:2, 6; Daniel 2:45a"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading; Doctrine and Covenants 138",
+          "date": "current edition; vision of 1918",
+          "text": "The chapter heading ends: “The stone is the latter-day kingdom of God.” In Joseph F. Smith's 1918 vision of the dead, Daniel stands among the waiting prophets as the one who foresaw the kingdom of God in the latter days, never again to be destroyed nor given to other people, which is the wording of v. 44. The footnote on v. 44 makes the link.",
+          "cite": "Daniel 2 heading; 2:44f; D&C 138:44"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith, discourse at Nauvoo",
+          "date": "12 May 1844",
+          "text": "Six weeks before his death, Joseph Smith told a Nauvoo congregation that in the last days the God of heaven would set up a kingdom, and that he expected to be “one of the Instruments of setting up the Kingdom of Daniel.” The editors of the Joseph Smith Papers tie the passage to vv. 44–45 and D&C 65:2. They also note that a month earlier, in the Council of Fifty, William W. Phelps had called Joseph the man chosen to establish the kingdom of God.",
+          "cite": "Discourse, 12 May 1844, as reported by Thomas Bullock (Joseph Smith Papers)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "In Josephus the king has truly forgotten the dream, though the Latter-day Saint footnote on v. 5 reads the Aramaic as “sure with me,” a king testing men who claim to know. Josephus reads the two arms as two kings who will end Babylon's rule and the brass as a king “from the west.” When he reaches the stone he stops, saying he writes of things past and present, not future, and sends anyone curious to the book of Daniel among the sacred writings.",
+          "cite": "Antiquities 10.10.3–4 (trans. Whiston); Daniel 2:5a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the silver as Media and Persia, lower than Babylon as silver is below gold, the brass as Alexander of Macedon, and the iron as Rome. “In the days of these kings” (v. 44) means while Rome still stands, and the stone is a fifth kingdom, the kingdom of the Messiah, which will shatter the rest.",
+          "cite": "Rashi on Daniel 2:39–45"
+        },
+        {
+          "group": "jewish",
+          "source": "Midrash Tanhuma, cited by Rashi",
+          "date": "c. AD 500–800",
+          "text": "The midrash hears a pun in the wise men's excuse that no other can tell the dream (v. 11). The Aramaic *ve-aharan la itai* can also be read “and Aaron is not here.” No priest with the Urim and Thummim stood in Babylon to answer the king. Nebuchadnezzar's fury follows: that Temple was so powerful, he says, and you advised me to destroy it?",
+          "cite": "Rashi on Daniel 2:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Luke 20:18; Matthew 21:44",
+          "date": "1st century AD",
+          "text": "After quoting the rejected stone of Psalm 118:22, Jesus adds that whoever falls on that stone will be broken, and on whomever it falls “it will grind him to powder.” The Greek verb, *likmēsei*, means to winnow or scatter like chaff. It is the verb Theodotion's Greek Daniel uses in v. 44, and v. 35 has the image become chaff that the wind carries away.",
+          "cite": "Luke 20:17–18; Matthew 21:44; Daniel 2:44 (Theodotion)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr",
+          "date": "c. AD 155–160",
+          "text": "Justin reads “cut out without hands” as a sign that Christ was not the work of man but came by the will of God, a hint of the virgin birth that he sets beside Daniel's vision of one like the Son of man (7:13). He also claims that the followers of Mithras, who said their god was born from a rock, had imitated Daniel's stone cut from the mountain.",
+          "cite": "Dialogue with Trypho 70, 76"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus of Lyons",
+          "date": "c. AD 180",
+          "text": "Irenaeus quotes vv. 33–34 and 41–45 and reads the toes as ten kings among whom the last kingdom will be divided. Christ is the stone cut out without hands, who will destroy temporal kingdoms and bring in an eternal one, which Irenaeus calls the resurrection of the just. He uses the passage against teachers who separated the Father of Jesus from the Creator.",
+          "cite": "Against Heresies 5.26.1–2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Hippolytus of Rome",
+          "date": "c. AD 204",
+          "text": "Hippolytus names the kingdoms: Babylon the gold, the Persians the silver, ruling 245 years, the Greeks from Alexander the brass, for 300 years, and the Romans the iron legs. The toes of clay and iron are “democracies” still to rise. He also explains Arioch's title in v. 14 as chief slaughterer or cook, since the rulers of the world butcher men as a cook does beasts.",
+          "cite": "Scholia on Daniel 2:14, 31 (ANF 5)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian",
+          "date": "c. AD 210",
+          "text": "Tertullian adds a detail the chapter does not give: Daniel asks for three days and fasts with his companions before the secret is revealed. For Tertullian the episode shows that fasting earns the knowledge of mysteries, as it did again when Daniel fasted over Jeremiah's seventy years.",
+          "cite": "On Fasting 7; Daniel 9:2–3"
+        }
+      ]
+    },
+    "3": {
+      "overview": "Nebuchadnezzar sets up a golden image sixty cubits high on the plain of Dura and gathers every official of his provinces to its dedication. At the sound of the music all must fall down and worship it, or be cast into a burning fiery furnace. Some Chaldeans report that the three Jews he set over Babylon will not bow. The king gives them one more chance, and they answer that their God is able to deliver them, “But if not,” they will still not serve his gods. The furnace is heated seven times hotter. The men who throw them in die of the heat, while the three walk loose in the fire with a fourth figure beside them.\n\nNotice the lists. The roll of officials, the band of instruments and the phrase “people, nations, and languages” repeat almost word for word, and the repetition carries the weight of the empire against three men.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "By tradition Daniel (see ch. 1), though Daniel himself does not appear in the story."
+        },
+        {
+          "label": "Date of events",
+          "text": "Undated in the Aramaic. The Greek versions open “In the eighteenth year” of Nebuchadnezzar, about 587 BC, the year Jerusalem fell (compare Jeremiah 52:29)."
+        },
+        {
+          "label": "Language",
+          "text": "Aramaic. The Greek versions add 68 verses between vv. 23 and 24, the Prayer of Azariah and the Song of the Three, which the KJV of 1611 printed among the Apocrypha."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The plain of Dura in the province of Babylon (v. 1). The site is unknown; several places near Babylon carried the name, which means “walled place.”"
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Daniel 6 (Daniel delivered from the lions); Isaiah 43:2 (when thou walkest through the fire); 3 Nephi 28:21 and 4 Nephi 1:32 (disciples cast into furnaces)."
+        }
+      ],
+      "hermeneutics": "Babylonian kings listed their officials in rank order. A clay prism of Nebuchadnezzar, now in Istanbul and dated about 598 BC, records more than fifty court officials, provincial governors and district chiefs, and ends with the kings of Tyre, Gaza, Sidon and Arvad, subject rulers expected at court. The list in v. 2 works the same way, descending from the highest titles to “all the rulers of the provinces.” The first title, “princes,” is a Persian word for satraps, and three of the instruments in v. 5 carry Greek names: the harp is the *kitharis*, the psaltery the *psaltērion*, and the dulcimer the *symphōnia*. Both sides of the debate over Daniel's date (see ch. 1) weigh these loanwords.\n\nBurning was a Mesopotamian punishment, and the furnace has a precedent. A letter of Rim-Sin, king of Larsa in the eighteenth century BC, orders that a man who threw a boy into an oven be thrown into a kiln himself. The word for kiln, *utūnu*, stands behind Daniel's Aramaic *attun*, “furnace,” which the chapter repeats ten times. Such kilns fired the baked bricks of Babylon's walls and temples, so a furnace large enough to take men was a common sight in the city.\n\nThe image itself is sixty cubits by six, about ninety feet by nine. Babylonian reckoning counted in sixties, and the proportions suggest a statue on a tall pillar or a pedestal rather than a human figure.",
+      "breakdown": [
+        {
+          "range": "3:1-7",
+          "label": "The golden image and the summons to worship"
+        },
+        {
+          "range": "3:8-12",
+          "label": "Chaldeans accuse the three Jews"
+        },
+        {
+          "range": "3:13-18",
+          "label": "Before the king: “But if not”"
+        },
+        {
+          "range": "3:19-23",
+          "label": "The furnace heated seven times; the three cast in"
+        },
+        {
+          "range": "3:24-27",
+          "label": "Four men loose in the fire, unharmed"
+        },
+        {
+          "range": "3:28-30",
+          "label": "The king blesses their God and promotes them"
+        },
+        {
+          "range": "4:1-3",
+          "label": "The king's letter opens (Aramaic 3:31–33)",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Sequence: the story moves straight from decree to accusation, trial, furnace and rescue, carried forward by repeated words and lists rather than by a mirrored pattern.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-7",
+            "text": "The image set up; all bow"
+          },
+          {
+            "label": "2",
+            "ref": "3:8-18",
+            "text": "Accusation and refusal"
+          },
+          {
+            "label": "3",
+            "ref": "3:19-23",
+            "text": "Cast into the furnace"
+          },
+          {
+            "label": "4",
+            "ref": "3:24-30",
+            "text": "Delivered; their God blessed"
+          }
+        ],
+        "notes": [
+          "**Set up:** the verb *qum* in its causative form, “set up,” comes nine times, almost always with the image as object (vv. 1, 2, 3 twice, 5, 7, 12, 14, 18). The plain form answers it twice: the officials “stood” before the image (v. 3), and the king “rose up” in haste (v. 24).",
+          "**Image:** *tselem* comes eleven times for the statue. The twelfth time, in v. 19, the same word is the king's face, “the form of his visage” changed with fury.",
+          "**Furnace:** *attun* comes ten times (vv. 6–26) and stops once the three come out. The instruments come four times (vv. 5, 7, 10, 15), the officials three times (vv. 2, 3, 27)."
+        ]
+      },
+      "unit": {
+        "current": "furnace",
+        "notes": [
+          "This chapter pairs with Daniel 6 in the Aramaic block: a law that a Jew will not obey, envious accusers, a sentence of death, a rescue by God's angel (3:28; 6:22) and a king's decree honoring Israel's God. Here the three friends stand alone and Daniel is absent; in ch. 6 Daniel stands alone.",
+          "**Setup and echoes:** the promotion in 2:49 is what puts the three where they can be accused (3:12). Isaiah 43:2 had promised that the fire would not kindle upon Israel, and Hebrews 11:34 counts those who “quenched the violence of fire” among the faithful."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes; 3 Nephi 28; 4 Nephi",
+          "date": "current edition; Book of Mormon, 1830",
+          "text": "The footnotes on vv. 25 and 27 point to the Book of Mormon's three Nephite disciples, who were “cast into a furnace” three times and received no harm. Fourth Nephi tells of disciples cast into furnaces of fire who came forth unharmed. The footnote on v. 27 also links Isaiah 43:2 and Hebrews 11:34.",
+          "cite": "Daniel 3:25a, 27a; 3 Nephi 28:21–22; 4 Nephi 1:32–33"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes; Mosiah 17",
+          "date": "current edition; Book of Mormon, 1830",
+          "text": "The footnote on v. 6 points to the prophet Abinadi, condemned by King Noah, who would not recall his words and “suffered death by fire.” Set beside this chapter, his story is the other side of the three men's “But if not” (v. 18): faithfulness that the fire does not spare. The footnote on v. 18 adds the Hebrew midwives who defied Pharaoh's order (Exodus 1:17).",
+          "cite": "Daniel 3:6b, 18a; Mosiah 17:13–20"
+        },
+        {
+          "group": "jewish",
+          "source": "Prayer of Azariah (Greek additions to Daniel)",
+          "date": "c. 2nd century BC",
+          "text": "In the Greek, Azariah prays in the fire. He confesses that Israel has sinned and been justly scattered, and laments that there is now no prince, prophet, leader, burnt offering or place of sacrifice. He asks that “a contrite heart and an humble spirit” be accepted in their place, the thought of Psalm 51:17.",
+          "cite": "Song of the Three Holy Children 1–22 (KJV Apocrypha); Daniel 3:24–45 (Greek)"
+        },
+        {
+          "group": "jewish",
+          "source": "Song of the Three (Greek additions to Daniel)",
+          "date": "c. 2nd century BC",
+          "text": "A prose bridge tells how the servants fed the furnace with rosin, pitch, tow and small wood until the flame rose forty-nine cubits and burned the Chaldeans nearby. An angel came down, drove the flame out, and made the middle of the furnace like a moist whistling wind. The three then sing a long hymn calling all creation to bless the Lord (see Psalm 148), and near its end they call on themselves by their Hebrew names to give thanks, for God has delivered them “out of the midst of the furnace.”",
+          "cite": "Song of the Three Holy Children 23–27, 66 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The rabbis ask where Daniel was and give three reasons God kept him away: so that no one would say the three were saved by Daniel's merit; because Daniel, whom the king had worshipped (2:46), kept away from a fire where the law's command to burn idols (Deuteronomy 7:25) might be applied to him; and because the king did not want it said that he had burned his own god. They also ask what became of the three, since the book never mentions them again. One rabbi says they died of the evil eye, another that they drowned in the spittle of nations mocking Israel for its idolatry, and the Sages that they went up to the land of Israel, married and had children. From v. 25, where the king names the three men before the angel, the Talmud teaches that the righteous are greater than the ministering angels.",
+          "cite": "b. Sanhedrin 93a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the three men's answer in v. 16 as a distinction: in taxes and tribute you are our king, but in this you are only Nebuchadnezzar. He also reports a midrash that the image would not stand until the gold taken from Jerusalem was poured out at its base, and he takes the fourth figure as the angel Nebuchadnezzar had once seen strike Sennacherib's camp. On v. 27 he notes that the list of officials who saw the three come out is shorter than the list at the dedication, and explains that the missing ranks were the men burned at the furnace mouth.",
+          "cite": "Rashi on Daniel 3:1, 16, 25"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "Josephus retells the chapter briefly, with a trumpet as the signal to bow. He supposes the fire did not touch the three as if it knew they had been thrown in for no fault, and adds that God made their bodies superior to the fire. Their rescue commended them to the king as righteous men beloved of God.",
+          "cite": "Antiquities 10.10.5 (trans. Whiston)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Hippolytus of Rome",
+          "date": "c. AD 204",
+          "text": "Hippolytus pictures Daniel watching from a distance and smiling to encourage his friends. Using the Greek numbering, he reads the fourth figure as the Son of God, whom Nebuchadnezzar recognized before his birth, as the Gentiles would later recognize him in the flesh. The Aramaic says only “a son of the gods,” and the king himself calls the figure God's angel (v. 28).",
+          "cite": "Scholia on Daniel 3:16, 92 (= KJV 3:25) (ANF 5)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 392",
+          "text": "Jerome translated Daniel from the Aramaic and marked the Greek additions as not in the original. In his preface he recalls a Jewish teacher who mocked the Song: as if, he said, three men in a furnace had time to compose poetry and call on all the elements to praise God. Jerome kept the passages, set apart, for readers who knew them from the Greek.",
+          "cite": "Preface to Daniel (NPNF² 6)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Nebuchadnezzar writes a letter to all peoples, nations and languages to tell what the most High God has done to him. He dreamed of a tree that grew to heaven and fed all flesh, until a watcher ordered it cut down, leaving a stump bound with iron and brass and a heart changed to a beast's for seven times. His wise men could not explain it; Daniel did, and urged him to break off his sins by mercy to the poor. A year later, boasting over great Babylon, the king was driven out to eat grass like an ox until he knew that the most High rules. His reason returned, and the letter ends in praise.\n\nNotice who is speaking. The king tells his own story, but from v. 19 to v. 33 the account speaks of him in the third person, and his own voice returns when his understanding does (v. 34).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "By tradition Daniel (see ch. 1). The chapter is framed as a royal letter written by Nebuchadnezzar himself, opening with the greeting “Peace be multiplied unto you” (v. 1)."
+        },
+        {
+          "label": "Date of events",
+          "text": "Undated. The setting is late in Nebuchadnezzar's reign (605–562 BC), when his building in Babylon was finished; the Greek versions place the dream in his eighteenth year."
+        },
+        {
+          "label": "Language",
+          "text": "Aramaic. The Aramaic numbers vv. 1–3 as 3:31–33 and vv. 4–37 as 4:1–34, so Aramaic numbers run three behind the KJV; the Latin Vulgate counts vv. 1–3 as 3:98–100."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Nebuchadnezzar's palace in Babylon (vv. 4, 29–30), and afterward the open country where he lives among the beasts (vv. 32–33)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Daniel 5:18–21 (Daniel retells the king's fall to Belshazzar); Ezekiel 31 (Assyria as a great cedar cut down); the Prayer of Nabonidus from Qumran (4Q242)."
+        }
+      ],
+      "hermeneutics": "Nebuchadnezzar's boast in v. 30 matches the record he left. His surviving inscriptions say little of battles and a great deal of building. The longest, the East India House inscription, lists his work on the temple Esagila and its tower, the double walls of Babylon, the processional way and gates, and the palace he built and then rebuilt larger. Millions of the city's baked bricks were stamped with his name. A king who could say “Is not this great Babylon, that I have built” spoke in the voice of his own monuments.\n\nNo Babylonian record tells of Nebuchadnezzar going mad, but the picture of a man living as a beast was an old one. In the Epic of Gilgamesh the wild man Enkidu, before he is brought into the city, has a body shaggy with hair and hair like a woman's, eats grass with the gazelles and drinks with the animals at the watering place. Mesopotamian readers saw civilized life as the gift of gods and kings, and the wild man as its opposite. The king who boasts of building the greatest city on earth is sent out to live as Enkidu lived, until he learns whose gift his kingdom is (v. 32). A later king's long absence from Babylon, and the Qumran Prayer of Nabonidus, may also lie behind the story (see ch. 5 and the Traditions tab).\n\nThe great tree was a familiar royal image. Ezekiel 31 pictures Assyria as a cedar in whose branches the birds nest and under whose shade the nations dwell, and which God cuts down. Daniel's tree, giving food and shelter to all flesh (v. 12), is the king as provider, and its felling leaves the empire standing without him.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "The king's greeting and praise of the most High"
+        },
+        {
+          "range": "4:4-9",
+          "label": "A frightening dream; the wise men fail; Daniel called"
+        },
+        {
+          "range": "4:10-18",
+          "label": "The dream: a great tree cut down by a watcher's decree"
+        },
+        {
+          "range": "4:19-27",
+          "label": "Daniel's interpretation and counsel to show mercy"
+        },
+        {
+          "range": "4:28-33",
+          "label": "Twelve months later: the boast and the fall"
+        },
+        {
+          "range": "4:34-37",
+          "label": "Reason restored; the king blesses the King of heaven"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: the letter opens and closes with the king's praise of an everlasting kingdom (vv. 3, 34), around the dream told, interpreted and fulfilled.",
+        "frame": {
+          "open": {
+            "ref": "4:3",
+            "text": "His kingdom is an everlasting kingdom, and his dominion is from generation to generation"
+          },
+          "close": {
+            "ref": "4:34",
+            "text": "Whose dominion is an everlasting dominion, and his kingdom is from generation to generation"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:4-18",
+            "text": "The dream told"
+          },
+          {
+            "label": "2",
+            "ref": "4:19-27",
+            "text": "The dream interpreted"
+          },
+          {
+            "label": "3",
+            "ref": "4:28-33",
+            "text": "The dream fulfilled"
+          }
+        ],
+        "notes": [
+          "**The lesson repeated:** “the most High ruleth in the kingdom of men” comes three times, from the watchers (v. 17), from Daniel (v. 25) and from the voice from heaven (v. 32). The title “most High,” *illaya*, comes six times (vv. 2, 17, 24, 25, 32, 34).",
+          "**Seven times:** *iddanin*, “times,” comes four times (vv. 16, 23, 25, 32); the Latter-day Saint footnote on v. 16 reads it “years.”",
+          "**Voice:** the king speaks in the first person in vv. 4–18 and 34–37; vv. 19–33 speak of him in the third."
+        ]
+      },
+      "unit": {
+        "current": "tree-dream",
+        "notes": [
+          "This chapter pairs with Daniel 5 in the Aramaic block: two kings of Babylon, two signs from heaven, and Daniel as the interpreter. Nebuchadnezzar is humbled and restored; Belshazzar, who knew his story and did not learn from it (5:18–22), is slain the same night.",
+          "**Echoes:** the tree recalls the cedar of Ezekiel 31:3–6, and Jesus' mustard seed grows into a tree where the birds lodge in its branches (Matthew 13:32). The king's final praise, that none can stay God's hand (v. 35), answers his own question to the three Jews in 3:15."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes; Moses 1; Helaman 12",
+          "date": "current edition",
+          "text": "On the king's confession that all the inhabitants of the earth are reputed as nothing (v. 35), the footnote points to Moses, who after his vision said “man is nothing,” and to Mormon's lament over the nothingness of the children of men. The heading sums up the chapter's lesson: the Most High rules and sets the humblest of men over earthly kingdoms.",
+          "cite": "Daniel 4 heading; 4:35a; Moses 1:10; Helaman 12:7"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes; Mosiah 4; D&C 42",
+          "date": "current edition",
+          "text": "Daniel's counsel to break off sins “by shewing mercy to the poor” (v. 27) is linked to King Benjamin's sermon, which asks how people dependent on God for all they have ought to impart of their substance to one another. The footnote also points to the law of consecration revealed in 1831, where giving to the poor is giving to the Lord.",
+          "cite": "Daniel 4:27a; Mosiah 4:16–21; D&C 42:30–39"
+        },
+        {
+          "group": "jewish",
+          "source": "Prayer of Nabonidus (Dead Sea Scrolls)",
+          "date": "copy c. 50–1 BC",
+          "text": "A fragmentary Aramaic text from Qumran Cave 4 gives the words of Nabonidus, king of Babylon. Struck with an evil ulcer by decree of the Most High God, he stayed at Teiman (Tayma) for seven years, until a Jewish diviner from among the exiles forgave his sin and told him to write in honor of God's name. He had prayed to gods of silver, gold, bronze, iron, wood, stone and clay. Many scholars think a story first told of Nabonidus was retold in Daniel of the better-known Nebuchadnezzar, while others see two related stories, and the broken fragments allow differing reconstructions.",
+          "cite": "4Q242 (Prayer of Nabonidus)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "Josephus tells the dream and its fulfilment in a few lines and does not mention Daniel's counsel to show mercy. The king lived seven years in the desert, and no one dared seize his kingdom in that time, after which he recovered it. He then stops to say that he has only translated what he found in the Hebrew books, and that anyone who wishes may judge these things otherwise.",
+          "cite": "Antiquities 10.10.6 (trans. Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The rabbis ask why Daniel was later punished, and answer that it was for advising Nebuchadnezzar to give charity (v. 27), which delayed the wicked king's sentence. The decree fell only after twelve months (v. 29) because the king had listened. One view holds that the lions' den was Daniel's punishment. The passage assumes that a gentile king's charity could buy him time, and it worries over whether Daniel should have helped him gain it.",
+          "cite": "b. Bava Batra 4a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi fills in the twelve months. Daniel had seen the exiles of Judah hungry in Babylon and advised the king to feed them. When the year was up, the king heard the poor crying at his gate and said that had he spent his storehouses on them he could not have built his palaces, and stopped. The seven times are seven years, measure for measure for the seven years Solomon spent building the Temple the king destroyed.",
+          "cite": "Rashi on Daniel 4:13, 22, 24, 27 (Aramaic numbering = KJV 4:16, 25, 27, 30)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The rabbis read the king's last claim, that “excellent majesty was added unto me” (v. 36), as more than a restored throne. Rav Yehuda, in the name of Rav Yirmeya bar Abba, says it teaches that Nebuchadnezzar rode on a male lion with a serpent tied to its head. In this way the king who had lived among the beasts became their master, fulfilling God's word to Jeremiah that even the beasts of the field were given to serve him.",
+          "cite": "b. Shabbat 150a; Jeremiah 27:6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian",
+          "date": "c. AD 203",
+          "text": "Tertullian sets the king beside the repentance of public penitents. The Babylonian king, he says, made his confession through seven years of squalor, with his nails grown like an eagle's and his hair unkempt like a lion's, and the man whom others shuddered at, God received back and restored to his realm.",
+          "cite": "On Repentance 12 (ANF 3)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 407",
+          "text": "In his commentary Jerome reports objectors who found the story impossible, since the Chaldean histories say nothing of it and no kingdom would wait seven years for a madman. Some read Nebuchadnezzar as a figure of the devil. Jerome rejects that reading, pointing to Greek myths of men turned into beasts that were far stranger, and he explains the twelve months' delay by the king's mercy to the poor, as with Hezekiah and Nineveh.",
+          "cite": "Commentary on Daniel 4 (paraphrased)"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Abydenus, quoted by Eusebius",
+          "date": "c. 2nd century AD; Eusebius c. AD 315",
+          "text": "Eusebius preserves a report from Abydenus, citing the earlier historian Megasthenes: Nebuchadnezzar went up to his palace, was seized by some god, and foretold that a “Persian mule” would come to enslave Babylon. He prayed that the conqueror might wander in the desert among wild beasts and birds, and then vanished from sight. Eusebius sets the story beside the king's boast in v. 30.",
+          "cite": "Praeparatio Evangelica 9.41 (trans. Gifford, 1903)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "Belshazzar holds a feast for a thousand of his lords and, warm with wine, sends for the gold and silver vessels Nebuchadnezzar took from the temple in Jerusalem. The court drinks from them and praises gods of gold, silver, brass, iron, wood and stone. Fingers of a man's hand appear and write on the palace wall. The wise men cannot read it, so the queen sends for Daniel, a survivor of Nebuchadnezzar's court. Daniel refuses the king's gifts, reminds him how Nebuchadnezzar was humbled, and reads the words: numbered, weighed, divided. That night Belshazzar is slain, and Darius the Median takes the kingdom.\n\nNotice v. 22: “thou knewest all this.” Daniel's charge is that Belshazzar had the lesson of ch. 4 in front of him, a king driven out until he learned that the most High rules, and still lifted himself up with the vessels of God's house in his hands.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Chapters 1–6 tell of Daniel in the third person; chapters 7–12 are his first-person visions. Jewish and Christian tradition, Jesus's words in Matthew 24:15 and Latter-day Saint readers take Daniel as the author; most scholars date the final book to about 167–164 BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "The night Babylon fell to Cyrus's army, in October 539 BC by the Babylonian chronicle. Daniel had been taken to Babylon as a youth some sixty-six years before (1:1, about 605 BC)."
+        },
+        {
+          "label": "Language",
+          "text": "Aramaic, like all of 2:4b–7:28. KJV 5:31 is 6:1 in the Aramaic text, where it opens the next story."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The royal palace at Babylon under Belshazzar, son of the last king, Nabonidus, with the Persian army already in the land."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Josephus, Antiquities 10.11.2–4 retells the feast. Isaiah 21:1–10 and Jeremiah 51:39, 57 foretell Babylon's fall, with its princes made drunk."
+        }
+      ],
+      "hermeneutics": "Belshazzar is the Babylonian Bel-shar-usur, “Bel, protect the king,” eldest son of Nabonidus, the last king of Babylon. For about ten years (c. 553–543 BC) Nabonidus lived at the Arabian oasis of Tayma, and the Babylonian chronicle records year after year that “the prince, his officers, (and) his army” were at home in Akkad. A poem written under Cyrus, the Verse Account of Nabonidus, says the father entrusted the kingship to his son. Belshazzar granted leases of temple land, commanded troops and received offerings, and some late contracts swear by Nabonidus and Belshazzar together, though he never took the title king. That explains the reward he offers. The man who reads the writing will be “the third ruler in the kingdom” (vv. 7, 16, 29), because the first two places were taken.\n\nGerman excavators at Babylon (1899–1917) cleared the largest hall of the Southern Palace, 52 meters long and 17 wide, with a recessed niche for the throne opposite the main door. Its walls had been washed with white gypsum. Robert Koldewey, who dug it, wrote that anyone wishing to place Belshazzar's banquet could put it in this room. Fingers writing “upon the plaster of the wall” beside the lampstand (v. 5) would stand out on such a surface in a lit hall.\n\nThe words on the wall are also names of weights. A *mene* is a mina, *tekel* is the Aramaic form of shekel (the Latter-day Saint edition's footnote glosses it “shekel, or weight”), and *peres* is a half, a half-mina or half-shekel. Read as a row of weights, the inscription says nothing, which may be why the king's experts could not tell what it meant. Daniel reads each word as a verb instead, numbered, weighed and divided, and hears Persia in the last of them (v. 28).",
+      "breakdown": [
+        {
+          "range": "5:1-4",
+          "label": "The feast: temple vessels and praise of idols"
+        },
+        {
+          "range": "5:5-9",
+          "label": "A hand writes on the plaster; the wise men fail"
+        },
+        {
+          "range": "5:10-12",
+          "label": "The queen remembers Daniel"
+        },
+        {
+          "range": "5:13-16",
+          "label": "The king's offer: scarlet, a gold chain, third ruler"
+        },
+        {
+          "range": "5:17-24",
+          "label": "Daniel refuses the gifts and recalls Nebuchadnezzar's fall"
+        },
+        {
+          "range": "5:25-28",
+          "label": "The writing read: numbered, weighed, divided"
+        },
+        {
+          "range": "5:29-31",
+          "label": "Daniel honored; Belshazzar slain; Darius takes the kingdom"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1-4",
+            "text": "Sacrilege at the feast"
+          },
+          {
+            "label": "2",
+            "ref": "5:5-9",
+            "text": "The sign no one can read"
+          },
+          {
+            "label": "3",
+            "ref": "5:10-16",
+            "text": "Daniel summoned and offered rewards"
+          },
+          {
+            "label": "4",
+            "ref": "5:17-28",
+            "text": "Daniel's sermon and the reading"
+          },
+          {
+            "label": "5",
+            "ref": "5:29-31",
+            "text": "Reward, death, a new king"
+          }
+        ],
+        "notes": [
+          "**A chapter about reading:** the Aramaic *peshar*, “interpretation,” comes nine times (vv. 7, 8, 12, 15 twice, 16 twice, 17, 26), and “writing” seven (vv. 7, 8, 15, 16, 17, 24, 25).",
+          "**The offer, three times:** scarlet, a gold chain and the third rule are promised in vv. 7 and 16 and given in v. 29, though Daniel had said “let thy gifts be to thyself” (v. 17).",
+          "**Built from ch. 4:** Daniel's sermon (vv. 18–21) retells Nebuchadnezzar's fall in the words of 4:25 and 4:32–33. The list of gods in v. 4 returns in v. 23 with an added verdict: they “see not, nor hear, nor know.”"
+        ]
+      },
+      "unit": {
+        "current": "writing-wall",
+        "notes": [
+          "The Aramaic chapters 2–7 are often read as a ring: four kingdoms (chs. 2 and 7), rescue from death (chs. 3 and 6), and a proud king judged (chs. 4 and 5). Chapter 5 is the darker twin of ch. 4. Nebuchadnezzar is warned, humbled and restored; Belshazzar is warned and dies the same night. KJV 5:31 belongs to ch. 6 in the Aramaic text and introduces Darius.",
+          "**Looking forward:** the vessels Belshazzar profaned are counted out by Cyrus's treasurer and carried back to Jerusalem (Ezra 1:7–11)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter in four steps: Belshazzar's revelry with the temple vessels, the writing that tells his downfall, Daniel's reproof of the king for pride and idolatry, and Babylon's conquest that night. At v. 28 the footnote gives the Joseph Smith Translation, which reads UPHARSIN for PERES, so the interpretation repeats the word as it was written on the wall in v. 25. The footnote on “numbered” (v. 26) points to Jeremiah 25:12, where Babylon's king is punished when the seventy years are accomplished.",
+          "cite": "Daniel 5 heading; 5:26b, 28a; Jeremiah 25:12"
+        },
+        {
+          "group": "restoration",
+          "source": "Ether 3:6; Abraham 3:12",
+          "date": "published 1830; 1842",
+          "text": "The footnote on the hand that writes (v. 5) points to two Restoration passages. In Ether the brother of Jared sees the finger of the Lord touching the stones, “as the finger of a man,” and falls down in fear; in Abraham the Lord lays his hand on Abraham's eyes and shows him the works of his hands. In all three a hand from heaven is seen and the one who sees it trembles, but for Belshazzar the hand brings judgment, not revelation.",
+          "cite": "Daniel 5:5b; Ether 3:6; Abraham 3:11–12"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "Josephus names the king Baltasar and says the Babylonians called him Naboandelus, so he merges Belshazzar with Nabonidus and has him reign seventeen years, Nabonidus's own figure. The feast happens while Cyrus and Darius besiege the city, and it is the king's grandmother who remembers Daniel. Writing for Greek readers, he glosses the three words as a number, a weight and a fragment.",
+          "cite": "Antiquities 10.11.2–4 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 22a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The rabbis ask why the wise men could not read the writing. One answer is that it was in the new square script that Ezra would later bring. For those who hold the script never changed, the sages offer codes: Rav says the letters were swapped by the cipher that exchanges first and last letters of the alphabet, Shmuel that the words were written in columns to be read downward, and Rabbi Yohanan that each word was written backward.",
+          "cite": "b. Sanhedrin 22a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi makes Belshazzar a son of Nebuchadnezzar who reigned after his brother Evil-merodach. From the medieval Hebrew history Josippon he adds that Belshazzar beat Darius and Cyrus in battle that day and held the feast that evening to celebrate, and that the enemy returned in the middle of the meal. He takes this as the fulfillment of Isaiah 21:5, the table set and the princes called to arms.",
+          "cite": "Rashi on Daniel 5:1; Isaiah 21:5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Daniel",
+          "date": "AD 407",
+          "text": "Jerome warns that Belshazzar was not Nebuchadnezzar's son, as readers commonly assume. Following Berossus and Josephus he counts Evil-merodach, Neriglissar and Labosordach between them, and explains that Scripture calls all ancestors fathers. He also passes on a Jewish story that Belshazzar thought Jeremiah's seventy years had run out with no redemption and brought out the vessels to mock the Jews' hope, a story the Talmud tells as well (see 2 Chronicles 36).",
+          "cite": "Commentary on Daniel 5:1–2 (Archer, paraphrased)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Daniel",
+          "date": "AD 407",
+          "text": "On the queen (v. 10) Jerome lists the views: Josephus says she was the king's grandmother, Origen his mother. The pagan critic Porphyry had mocked the story for making a wife wiser than her husband, and Jerome answers that an older queen would know what the young king did not. He reads the “third ruler” either as third in rank after the king or as one of three chief ministers.",
+          "cite": "Commentary on Daniel 5:7, 10 (Archer, paraphrased)"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Berossus, quoted by Josephus",
+          "date": "c. 290 BC",
+          "text": "The Babylonian priest knows nothing of Belshazzar. In his account Nabonnedus, in his seventeenth year, met Cyrus in battle, lost, and shut himself up in Borsippa, while Cyrus took Babylon; he then surrendered, was treated kindly, and was given Carmania to live in. Read beside Daniel, it fits the father who was away from the capital while the son held it.",
+          "cite": "Against Apion 1.20 (Whiston)"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Herodotus",
+          "date": "c. 430 BC",
+          "text": "The Greek historian says Cyrus marched against Labynetos, son of a king of the same name and of the queen Nitocris, whom he praises for her works at Babylon. Greek tradition thus remembered a last king who was the son of a king and of a famous queen. Some readers have set the queen of v. 10 beside her.",
+          "cite": "Histories 1.185–188 (Macaulay)"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Xenophon",
+          "date": "c. 370 BC",
+          "text": "In Xenophon's romance on Cyrus, the generals Gobryas and Gadatas break into the palace on the night the city is taken, during a festival, and find the king standing with his sword drawn. They kill him and all his retinue, then thank the gods for vengeance on their unrighteous king. The Babylonian chronicle says Nabonidus was captured, but Xenophon's slain king in his palace matches v. 30.",
+          "cite": "Cyropaedia 7.5.26–33 (Dakyns)"
+        }
+      ]
+    },
+    "6": {
+      "overview": "Darius sets 120 princes and three presidents over his kingdom, Daniel first, and plans to put him over the whole realm. His rivals can find no fault in him except “concerning the law of his God,” so they persuade the king to sign a decree: for thirty days no one may ask a petition of any god or man but the king. Daniel goes home and, with his windows open toward Jerusalem, kneels and prays three times a day as before. The king labors till sunset but cannot change his own law, and Daniel is cast to the lions. At dawn Darius finds him unhurt. The accusers are thrown in instead, and Darius commands the empire to fear the God of Daniel.\n\nNotice that the plot works because Daniel is predictable. His enemies count on his prayers “as he did aforetime” (v. 10), and the king who wants to save him is caught by a decree he cannot revoke.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Chapters 1–6 tell of Daniel in the third person; chapters 7–12 are his first-person visions. Jewish and Christian tradition, Jesus's words in Matthew 24:15 and Latter-day Saint readers take Daniel as the author; most scholars date the final book to about 167–164 BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "Soon after Babylon fell in 539 BC, under “Darius the Median,” who took the kingdom aged sixty-two (5:31). Daniel would be past eighty."
+        },
+        {
+          "label": "Language",
+          "text": "Aramaic. The Aramaic text numbers the chapter one verse higher: KJV 5:31 is 6:1, and KJV 6:1–28 is 6:2–29."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Babylon under its new Persian masters. Daniel serves the new court as he served the old and is still there in the reign of Cyrus (v. 28)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Daniel 3, the companion story of rescue from death, which also ends with a king's decree honoring Israel's God (3:29)."
+        }
+      ],
+      "hermeneutics": "No Babylonian or Persian record names a Darius the Mede. The Babylonian chronicle says that Ugbaru, governor of Gutium, entered Babylon with Cyrus's army, that Cyrus arrived about two weeks later, that Gubaru, “his district officer,” appointed officials in the city, and that Ugbaru died within weeks. Readers have proposed several identifications: one of these two governors; Cyrus himself, reading v. 28 as “in the reign of Darius, even the reign of Cyrus”; a Median prince like Xenophon's Cyaxares, son of Astyages; or, in most critical scholarship, a figure shaped from the later Darius I and from prophecies that the Medes would take Babylon (Isaiah 13:17; Jeremiah 51:11). Daniel places him between Belshazzar and Cyrus and calls him the son of Ahasuerus (9:1).\n\nThe offices are Persian. Darius I organized his empire into satrapies; Herodotus counts twenty (3.89). The 120 princes here are closer to district governors, like the 127 provinces of Esther 1:1. A sealed royal law that cannot be changed appears outside Daniel only in Esther (1:19; 8:8), also set at the Persian court, and in both books the rule makes the king a prisoner of his own word.\n\nLions were royal animals. Ashurbanipal's reliefs from Nineveh show captured lions let out of wooden cages, the keeper shielded by a smaller cage, so that the king could kill them in a staged hunt. Darius I's cylinder seal, now in the British Museum, shows the king shooting a lion from his chariot, with his name in three languages. A king's lions were kept close at hand, and v. 17 adds the royal touch of a signet pressed on the stone over the pit.",
+      "breakdown": [
+        {
+          "range": "6:1-3",
+          "label": "Darius orders the realm; Daniel preferred above all"
+        },
+        {
+          "range": "6:4-9",
+          "label": "The rivals' plot: a thirty-day decree"
+        },
+        {
+          "range": "6:10-13",
+          "label": "Daniel prays toward Jerusalem and is accused"
+        },
+        {
+          "range": "6:14-17",
+          "label": "The king cannot save him; the den sealed"
+        },
+        {
+          "range": "6:18-23",
+          "label": "A sleepless night; Daniel unhurt at dawn"
+        },
+        {
+          "range": "6:24",
+          "label": "The accusers thrown to the lions"
+        },
+        {
+          "range": "6:25-28",
+          "label": "Darius's decree: fear the God of Daniel"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, framed by two royal acts.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-3",
+            "text": "The king sets officials over the kingdom"
+          },
+          {
+            "label": "2",
+            "ref": "6:4-9",
+            "text": "A decree signed against prayer"
+          },
+          {
+            "label": "3",
+            "ref": "6:10-17",
+            "text": "Daniel prays and is cast in"
+          },
+          {
+            "label": "4",
+            "ref": "6:18-24",
+            "text": "Rescue and reversal"
+          },
+          {
+            "label": "5",
+            "ref": "6:25-28",
+            "text": "A decree written for the God of Daniel"
+          }
+        ],
+        "notes": [
+          "**Two laws:** the Aramaic *dat*, “law,” comes four times: “the law of his God” (v. 5) against “the law of the Medes and Persians” (vv. 8, 12, 15).",
+          "**Den and deliverance:** “den” comes ten times in vv. 7–24. Two Aramaic verbs for rescue come seven times (vv. 14 twice, 16, 20, 27 three times), rising from the king's failed effort to God's act.",
+          "The decree that bans prayer to anyone but the king (vv. 7–9) is answered by a decree sent to “all people, nations, and languages” to fear Daniel's God (vv. 25–27). “O king, live for ever” is said first by the plotters (v. 6), then by Daniel from the den (v. 21)."
+        ]
+      },
+      "unit": {
+        "current": "lions-den",
+        "notes": [
+          "The last court story closes the first half of the book and pairs with the furnace of ch. 3: faithful Jews defy a royal decree, are condemned, are rescued, and their accusers die in their place. Darius's praise of a kingdom “which shall not be destroyed” (v. 26) repeats 2:44 and prepares 7:14. Chapters 7 and 8 then go back to Belshazzar's reign, so the visions start over in time.",
+          "**Looking back:** praying toward Jerusalem follows Solomon's prayer for exiles who pray “toward their land” (1 Kings 8:48)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as Daniel worshiping the Lord in defiance of the decree, saved by his faith, and Darius ordering all people to revere the God of Daniel. The footnote on “three” times a day (v. 10) points to Alma 34:21, where Amulek tells the poor Zoramites to cry to the Lord in their houses “morning, mid-day, and evening.” Another note explains “altereth not” (v. 8) as cannot be revoked once signed, and the note on the lions' mouths (v. 22) points to Hebrews 11:33.",
+          "cite": "Daniel 6 heading; 6:8a, 10b, 22b; Alma 34:21"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Maccabees",
+          "date": "c. 100 BC",
+          "text": "On his deathbed in 166 BC the priest Mattathias urges his sons to fight for the law by recalling the faithful of old, from Abraham to David and Elijah. His list ends with the book of Daniel: the three friends saved from the flame, and “Daniel for his innocency was delivered from the mouth of lions.” It is among the earliest references to this story outside Daniel, used to steady men facing persecution.",
+          "cite": "1 Maccabees 2:51–60 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Bel and the Dragon",
+          "date": "c. 2nd century BC",
+          "text": "This Greek addition to Daniel tells a second lions' den story, under Cyrus. After Daniel destroys Bel and the dragon, the Babylonians force the king to hand him over, and he spends six days with seven lions that have been kept hungry. An angel brings the prophet Habakkuk from Judea with a meal, and on the seventh day the king finds Daniel sitting among the lions and throws his enemies in.",
+          "cite": "Bel and the Dragon 28–42 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "Josephus makes Darius the son of Astyages, “and had another name among the Greeks,” and says he took Daniel to Media and made him one of three presidents over 360 provinces. He adds that the accusers claimed the lions had simply been full, so the king had the lions fed a great deal of meat and then threw the accusers in, and the lions tore them apart. He ends with an elegant tower Daniel built at Ecbatana, still standing in his day,, where the kings of Media, Persia and Parthia were buried under a Jewish priest's care.",
+          "cite": "Antiquities 10.11.4–7 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Berakhot 31a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The rabbis draw rules of prayer from v. 10. Rabbi Hiyya bar Abba says one should pray in a house with windows, as Daniel did, and a teaching from the Tosefta learns from “three times a day” that prayers are fixed and not as many as one likes. Because Daniel does not say when the three fall, the Talmud supplies the times from David's evening, morning and noon (Psalm 55:17), so that they are not all said at once.",
+          "cite": "b. Berakhot 31a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "On Darius's age (KJV 5:31) Rashi passes on Seder Olam: Darius was born on the day Nebuchadnezzar entered the temple in Jehoiachin's time, so the enemy of Babylon was born the day of its sacrilege. On v. 7 he has the plotters flatter a king new to the throne and from another country, who needs his authority shown. The den, he says, is the pit where the king's lions were kept.",
+          "cite": "Rashi on Daniel 6:1, 8 (Aramaic numbering; KJV 5:31; 6:7)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Hebrews 11; 1 Clement",
+          "date": "1st century AD",
+          "text": "Hebrews lists among the heroes of faith those who “stopped the mouths of lions,” beside those who quenched the violence of fire. Clement of Rome, writing to the Corinthians about AD 96, asks whether Daniel was cast into the lions' den by men who feared God. The righteous, he argues, were persecuted only by the wicked, so the Corinthians' quarrels put them on the wrong side.",
+          "cite": "Hebrews 11:33–34; 1 Clement 45"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Daniel",
+          "date": "AD 407",
+          "text": "Jerome takes the three daily prayers as the Christian hours of prayer, the third, sixth and ninth, and finds each in Acts: the Spirit at Pentecost, Peter on the housetop, Peter and John going up to the temple. He also notes that Daniel prayed in his own house, not in the street, which he reads as a lesson not to court danger. A Jewish reading he reports, that the rivals searched Daniel's conduct with the women of the court, he calls a tale spun from a single word.",
+          "cite": "Commentary on Daniel 6:4, 10–11 (Archer, paraphrased)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Daniel",
+          "date": "AD 407",
+          "text": "On who Darius was, Jerome reports that some identify him with Astyages and others with Astyages' son, known by another name among the barbarians, and that the Septuagint calls him Artaxerxes. He makes Darius the uncle and ally of Cyrus, older and ruling the larger kingdom, which is why Babylon passed first to him. Each mention of the Medes and Persians, he says, shows there was one joint kingdom under Darius and Cyrus.",
+          "cite": "Commentary on Daniel 5:1, 30–31; 6:1, 8 (Archer, paraphrased)"
+        }
+      ]
+    },
+    "7": {
+      "overview": "In Belshazzar's first year Daniel dreams and writes it down. Four beasts come up from a great sea stirred by the four winds: a lion with eagle's wings, a bear, a leopard with four heads, and a fourth beast with iron teeth and ten horns, among which a little horn with a boasting mouth uproots three. Thrones are set, the Ancient of days sits in white, the books are opened, and the beast is slain. Then one like the Son of man comes with the clouds of heaven and is given an everlasting kingdom. An attendant explains: four kings, a horn that wars on the saints, and the kingdom given at last to the saints of the most High.\n\nNotice the comparison. The kingdoms are “like” beasts and rise from the sea; the one who receives the kingdom is “like the Son of man” and comes with the clouds. Who he is became a central question for every later reader.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Daniel's visions begin here, in his own voice: he “wrote the dream” (v. 1). Jewish and Christian tradition, Jesus's words in Matthew 24:15 and Latter-day Saint readers take Daniel as the author; most scholars date the final book to about 167–164 BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "“The first year of Belshazzar” (v. 1), probably counted from the start of his regency, about 553 BC. The vision comes before the feast of ch. 5."
+        },
+        {
+          "label": "Language",
+          "text": "Aramaic, the last chapter of the Aramaic section (2:4b–7:28); Hebrew resumes at 8:1. KJV and Aramaic verse numbers agree."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Daniel 2 gives the four kingdoms as a statue; Daniel 8 takes up the second and third. Revelation 13:1–2 joins the leopard, bear and lion into one beast from the sea."
+        }
+      ],
+      "hermeneutics": "Clay tablets from Ugarit on the Syrian coast (14th–13th century BC) tell of the god El, an aged king with a gray beard whose title is often read “father of years,” presiding over the council of the gods, and of Baal, “rider of the clouds,” who defeats Yam, the Sea, and is hailed as king. Since J. A. Emerton's 1958 study many scholars have heard that pattern in vv. 9–14: monsters from the sea, an aged one enthroned among his court, and a figure coming with the clouds who is given everlasting dominion. Others reply that Daniel's figure comes with the clouds rather than riding them, and that Israel's own Scriptures already picture God as enthroned and ancient of days. On either view the scene is a coronation, and for an ancient hearer the sea the beasts come from was the home of chaos.\n\nComposite beasts were the language of royal art. Winged bulls and lions with human heads guarded the gates of Assyrian palaces, and Babylonian and Assyrian seals and reliefs are full of lions with wings and horned, winged hybrids. A lion with eagle's wings (v. 4) is an emblem of imperial power such as Daniel's hearers saw on their masters' monuments. Its wings are plucked, it is made to stand on its feet “as a man,” and it is given a man's heart, which recalls Nebuchadnezzar's madness and recovery in ch. 4. The vision speaks in the empire's own picture-language and then turns it: the beasts lose their dominion, and the kingdom goes to one who looks like a man.",
+      "breakdown": [
+        {
+          "range": "7:1-3",
+          "label": "Belshazzar's first year: the four winds stir the great sea"
+        },
+        {
+          "range": "7:4-6",
+          "label": "A winged lion, a bear and a four-headed leopard"
+        },
+        {
+          "range": "7:7-8",
+          "label": "The fourth beast, ten horns and a little horn"
+        },
+        {
+          "range": "7:9-10",
+          "label": "Thrones set: the Ancient of days and the opened books"
+        },
+        {
+          "range": "7:11-12",
+          "label": "The beast slain; the others lose their dominion"
+        },
+        {
+          "range": "7:13-14",
+          "label": "One like the Son of man receives an everlasting kingdom"
+        },
+        {
+          "range": "7:15-18",
+          "label": "Daniel troubled: four kings, and the saints take the kingdom"
+        },
+        {
+          "range": "7:19-22",
+          "label": "The fourth beast questioned: the horn wars on the saints"
+        },
+        {
+          "range": "7:23-27",
+          "label": "Ten kings, a time and times, the saints' kingdom"
+        },
+        {
+          "range": "7:28",
+          "label": "Daniel keeps the matter in his heart"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: a vision (vv. 2–14) and its interpretation (vv. 15–27), inside a frame.",
+        "frame": {
+          "open": {
+            "ref": "7:1",
+            "text": "Daniel writes down the dream"
+          },
+          "close": {
+            "ref": "7:28",
+            "text": "Daniel keeps the matter in his heart"
+          }
+        },
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "7:2-6",
+              "text": "The sea and the first three beasts"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "7:17",
+              "text": "Four beasts are four kings"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "7:7-8",
+              "text": "The fourth beast and the little horn"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "7:19-25",
+              "text": "The fourth kingdom and the king who wears out the saints"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "7:9-12",
+              "text": "The court sits; the beast destroyed"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "7:26",
+              "text": "The judgment sits; his dominion taken"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "7:13-14",
+              "text": "The kingdom given to one like the Son of man"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "7:27",
+              "text": "The kingdom given to the people of the saints"
+            }
+          }
+        ],
+        "notes": [
+          "**Kingdom:** the Aramaic *malku* comes twelve times, all in vv. 14–27. The vision gives the kingdom to the Son of man (v. 14); the interpretation gives it to “the saints of the most High” (vv. 18, 22, 27). How the one figure relates to the many saints is the chapter's great question.",
+          "**Counted images:** “beast” comes ten times and “horn” ten; “the Ancient of days” three times (vv. 9, 13, 22); “the saints of the most High” four (vv. 18, 22, 25, 27).",
+          "The interpretation is lopsided. Daniel asks again only about the fourth beast (vv. 19–22) and learns details the vision had not shown: nails of brass, and a horn that makes war with the saints and prevails."
+        ]
+      },
+      "unit": {
+        "current": "four-beasts",
+        "notes": [
+          "The chapter is a hinge. It closes the Aramaic section and the ring that began with ch. 2's four kingdoms (see ch. 2), and it opens the visions, told in Daniel's own voice and dated by kings. Dated to Belshazzar's first year, it steps back in time before chs. 5–6. Chapter 8, two years later, takes up the second and third beasts as a ram and a goat.",
+          "**Looking forward:** before the high priest, Jesus answers with v. 13, that they will see the Son of man “coming in the clouds of heaven” (Mark 14:62). Stephen sees him “standing on the right hand of God” (Acts 7:56)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 116",
+          "date": "May 1838",
+          "text": "In northern Missouri the Lord names Spring Hill Adam-ondi-Ahman, the place where Adam will come to visit his people, “or the Ancient of Days shall sit.” Latter-day Saints therefore read the throne scene of vv. 9–10 and 22 as a gathering on earth, at a real place, before the Lord's coming. The Latter-day Saint edition's footnote on v. 22 points here.",
+          "cite": "D&C 116:1; Daniel 7:22a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 27 and 138",
+          "date": "1830; vision of October 1918",
+          "text": "A revelation on the sacrament names Michael, or Adam, the father and prince of all, as “the ancient of days,” who will drink with Christ at his coming. In Joseph F. Smith's vision of the dead, Father Adam, the Ancient of Days and father of all, stands first among the great and mighty ones. Most Jewish and Christian readers take the Ancient of days as God himself; Latter-day Saints read him as Adam.",
+          "cite": "D&C 27:5–11; 138:38; Daniel 7:9c, 22a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 107",
+          "date": "revealed 1835",
+          "text": "Three years before his death Adam calls his righteous descendants, high priests from Seth to Methuselah, into the valley of Adam-ondi-Ahman and blesses them. The Lord appears, they call Adam Michael, the prince, the archangel, and the Lord tells Adam that he is “a prince over them forever.” Latter-day Saints read this first council, with an aged patriarch presiding over a multitude, as the pattern for the future one Daniel saw.",
+          "cite": "D&C 107:53–56"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith, discourse reported by Willard Richards",
+          "date": "c. July 1839",
+          "text": "Joseph Smith taught that in Daniel 7 the Ancient of days “means the oldest man, our Father Adam, Michael.” Adam will call his children together in council to prepare them for the coming of the Son of Man, and all who have held keys will stand before him. The Son of Man then stands before Adam and receives glory and dominion, and Adam delivers up his stewardship to Christ but keeps his standing as head of the human family.",
+          "cite": "Joseph Smith Papers, Discourse, between c. 26 June and c. 4 Aug. 1839–A, pp. 63–64"
+        },
+        {
+          "group": "restoration",
+          "source": "Moses 6:57; Latter-day Saint edition heading",
+          "date": "revealed 1830; current edition",
+          "text": "In Enoch's preaching, in the language of Adam, God's name is Man of Holiness and his Only Begotten is called the Son of Man, Jesus Christ, a righteous Judge. Read with that verse, the title in v. 13 names Christ as the son of a holy Man, and the heading sums up the chapter in those terms: Daniel sees “the ancient of days (Adam)” to whom the Son of Man, Christ, will come. Ezekiel 2 has the title as God's name for the prophet.",
+          "cite": "Moses 6:57; Daniel 7 heading; 7:13a"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Enoch, Parables",
+          "date": "1st century BC or AD",
+          "text": "The Parables of Enoch build on vv. 9–13. Enoch sees one “who had a head of days,” his head white like wool, and with him a being whose face had the appearance of a man, whom the angel calls the Son of Man who has righteousness and will put down kings from their thrones. His name was named before the sun and stars were made, and at the close Enoch himself is greeted as that son of man. Moses 7:47 also has Enoch see the coming of the Son of Man.",
+          "cite": "1 Enoch 46:1–4; 48:2–3; 71:14 (Charles)"
+        },
+        {
+          "group": "jewish",
+          "source": "The “Son of God” text (4Q246)",
+          "date": "Qumran copy, late 1st century BC",
+          "text": "This small Aramaic fragment speaks of one who will be called son of God and son of the Most High, while peoples trample peoples in a time of distress. Then the people of God arise, their kingdom is an eternal kingdom, and all nations bow to them. Its kingdom language echoes vv. 14 and 27, and its titles recall Luke 1:32, 35; scholars disagree whether the son of God is a savior or a usurping king.",
+          "cite": "4Q246 col. 2 (Fitzmyer; Cook)"
+        },
+        {
+          "group": "jewish",
+          "source": "2 Esdras (4 Ezra)",
+          "date": "c. AD 100",
+          "text": "After Jerusalem's fall to Rome, Ezra sees an eagle rise from the sea, and the angel explains that it is “the kingdom which was seen in the vision of thy brother Daniel,” but was not explained to him. The fourth beast has become Rome. In the next vision a man comes up out of the sea, and God calls him “my Son,” whom the Most High has kept a long time to deliver his creation.",
+          "cite": "2 Esdras 12:11–12; 13:3, 25–26, 32 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 38b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Why “thrones,” plural, if one sat? Rabbi Akiva answers that one throne is for God and one for David, that is, the Messiah, and Rabbi Yose rebukes him for making the Presence common: both are God's, one for judgment and one for righteousness. Rabbi Elazar ben Azariah offers a throne and a footstool. Rashi keeps Rabbi Yose's reading and calls the one like a man the King Messiah.",
+          "cite": "b. Sanhedrin 38b; Rashi on Daniel 7:9, 13"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 98a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Joshua ben Levi sets v. 13, the Son of man coming with the clouds of heaven, against Zechariah 9:9, the king lowly and riding on an ass. The answer: if Israel is worthy, the Messiah comes with the clouds; if not, poor and on a donkey. Justin's dialogue with Trypho turns on the same pair of texts.",
+          "cite": "b. Sanhedrin 98a; Zechariah 9:9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation 1",
+          "date": "late 1st century AD",
+          "text": "John sees “one like unto the Son of man” among the candlesticks, and gives him the features Daniel gave the Ancient of days: hair white like wool, as white as snow, and eyes like fire. The two figures of vv. 9 and 13 are drawn together in one. Revelation's beast from the sea (13:1–2) comes from the same chapter.",
+          "cite": "Revelation 1:13–14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155",
+          "text": "Justin quotes vv. 9–28 in full as Daniel's prophecy of Christ's glorious coming on the clouds. His Jewish partner Trypho agrees that such Scriptures compel them to await one who receives the everlasting kingdom from the Ancient of days, but objects that Jesus was crucified and without glory. Justin answers that the prophets foretold two comings, one in suffering and one in glory.",
+          "cite": "Dialogue with Trypho 31–32"
+        },
+        {
+          "group": "early-christian",
+          "source": "Hippolytus of Rome",
+          "date": "c. AD 204",
+          "text": "In the earliest surviving Christian commentary on Daniel, the lioness is Babylon, the bear Persia, its three ribs the Persians, Medes and Babylonians, and the leopard's four heads Alexander's divided kingdom; the fourth beast is Rome, and the little horn the antichrist. By the Ancient of days, he writes, Daniel means the Lord, God and Ruler of all, “and even of Christ Himself,” who makes the days old.",
+          "cite": "Fragments on Daniel 2 (ANF 5)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Daniel",
+          "date": "AD 407",
+          "text": "Jerome identifies the one like the Son of man with the stone cut without hands that filled the earth in Nebuchadnezzar's dream, the reading D&C 65:2 also draws on for the stone. Against the pagan Porphyry, who took the little horn to be Antiochus Epiphanes, he asks how Judas Maccabaeus could be said to come with the clouds of heaven and receive an everlasting dominion.",
+          "cite": "Commentary on Daniel 7:8, 13–14 (Archer, paraphrased); Daniel 2:34"
+        }
+      ]
+    },
+    "8": {
+      "overview": "Two years after the dream of the four beasts, Daniel sees himself in Shushan by the river Ulai. A ram with two high horns, the higher one coming up last, pushes west, north and south, and none can stand before it. Then a he goat with one great horn flies from the west without touching the ground, shatters the ram and grows very great, until its horn breaks and four horns rise toward the four winds. From one of them a little horn grows against the host of heaven, takes away the daily sacrifice and casts down the sanctuary. A holy one asks how long, and the answer is 2,300 evenings and mornings. Gabriel, named here for the first time in the Bible, explains: the ram is Media and Persia, the goat is Greece, and its great horn the first king.\n\nNotice how much is named. Chapter 7 left its beasts nameless; here an angel names two kingdoms outright.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Daniel tells the vision in the first person (“unto me, even unto me Daniel,” v. 1). Tradition takes him as the author; most scholars date the final book to about 167–164 BC."
+        },
+        {
+          "label": "Date of events",
+          "text": "“The third year of the reign of king Belshazzar” (v. 1), about 551 BC if counted from his regency. The vision looks ahead to Persia's empire (539–331 BC) and to Alexander's conquests (334–323 BC)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. After the Aramaic of 2:4b–7:28, Daniel's Hebrew resumes here and runs to the end of the book."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Shushan (Susa), “in the province of Elam,” by the river Ulai (v. 2). It later became a royal city of the Persian kings, where Nehemiah served (Nehemiah 1:1) and Esther's story is set (Esther 1:2)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Daniel 7:5–6 (the bear and the four-headed leopard); 11:2–4 (Persia's kings and the mighty king whose kingdom divides to the four winds); 1 Maccabees 1:10, 54, on Antiochus Epiphanes, whom most readers find in the little horn (see ch. 11)."
+        }
+      ],
+      "hermeneutics": "Animal emblems for nations were not Daniel's invention. Centuries later the Roman historian Ammianus saw the Persian king Shapur II ride before his army wearing, in place of a diadem, a golden ram's head set with jewels, and Macedonian tradition preserved by the historian Justin told that the founder of the royal house followed a herd of goats to the town he named Aegae, from the Greek word for goat. Whether or not Daniel's first hearers knew such stories, a ram and a goat would have read as royal beasts. The two horns of unequal height fit the empire Cyrus built: Media was the older power, and Persia, the later and higher horn, overtook it.\n\nThe goat's flight without touching the ground matches the speed of Alexander's campaign. He crossed into Asia in 334 BC, beat the Persian satraps at the Granicus, defeated Darius III at Issus in 333 and at Gaugamela in 331, and within four years held the whole Persian Empire to the borders of India. He died at Babylon in 323 BC at thirty-two, the great horn broken “when he was strong” (v. 8). His generals fought over the empire for twenty years, and after the battle of Ipsus in 301 BC it settled into four kingdoms: Macedonia, Thrace and Asia Minor, Syria and the east, and Egypt.\n\nDaniel sees himself at Susa, the ancient capital of Elam, though in Belshazzar's day he lived in Babylon. Like Ezekiel, carried from Babylon to Jerusalem “in the visions of God” (Ezekiel 8:3), he is taken in vision to the city that would become the seat of the next empire.",
+      "breakdown": [
+        {
+          "range": "8:1-2",
+          "label": "Belshazzar's third year: Daniel at Shushan by the Ulai"
+        },
+        {
+          "range": "8:3-4",
+          "label": "A two-horned ram pushes west, north and south"
+        },
+        {
+          "range": "8:5-8",
+          "label": "The he goat shatters the ram; four horns rise"
+        },
+        {
+          "range": "8:9-12",
+          "label": "The little horn against the host and sanctuary"
+        },
+        {
+          "range": "8:13-14",
+          "label": "How long: 2,300 evenings and mornings"
+        },
+        {
+          "range": "8:15-19",
+          "label": "Gabriel sent to make Daniel understand"
+        },
+        {
+          "range": "8:20-22",
+          "label": "Media and Persia, Greece, and four kingdoms"
+        },
+        {
+          "range": "8:23-26",
+          "label": "A king of fierce countenance, broken without hand"
+        },
+        {
+          "range": "8:27",
+          "label": "Daniel faints and returns to the king's business"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: the vision (vv. 3–14) and Gabriel's interpretation (vv. 20–26), inside a frame.",
+        "frame": {
+          "open": {
+            "ref": "8:1-2",
+            "text": "Daniel sees a vision at Shushan"
+          },
+          "close": {
+            "ref": "8:27",
+            "text": "Daniel faints; none understood it"
+          }
+        },
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "8:3-4",
+              "text": "The ram with two horns"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "8:20",
+              "text": "The kings of Media and Persia"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "8:5-8",
+              "text": "The goat's great horn broken; four rise"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "8:21-22",
+              "text": "The king of Grecia; four kingdoms"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "8:9-12",
+              "text": "The little horn against the prince of the host"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "8:23-25",
+              "text": "The fierce king against the Prince of princes"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "8:13-14",
+              "text": "How long the vision: evening and morning"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "8:26",
+              "text": "The vision of evening and morning is true"
+            }
+          }
+        ],
+        "notes": [
+          "**Growing great:** the verb *gadal* comes six times, a ladder of pride: the ram “became great” (v. 4), the goat “waxed very great” (v. 8), the little horn waxes great to the south, to the host and to its prince (vv. 9–11), and the king “shall magnify himself” (v. 25). Then he is broken without hand.",
+          "**Counted words:** “horn” comes nine times and “ram” eight. The word for vision, *chazon*, comes seven times, and *bin*, “understand,” five, with its noun at v. 15. The chapter is about seeing and failing to understand: it ends with “none understood it” (v. 27)."
+        ]
+      },
+      "unit": {
+        "current": "ram-goat",
+        "notes": [
+          "With this chapter Daniel's Hebrew resumes and the visions continue. Chapter 7's bear, raised up on one side, and four-headed leopard come back as a ram with one higher horn and a goat whose horn becomes four. Gabriel, named here, returns at 9:21 as the one “whom I had seen in the vision at the beginning,” and 11:2–4 retells the same history in plain words. The angel calls Daniel “son of man” (v. 17), the ordinary sense of the phrase of 7:13.",
+          "**Looking forward:** Gabriel appears in the New Testament announcing John's birth and Jesus's (Luke 1:19, 26)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading names the beasts as the angel does, a ram for Media and Persia and a goat for Greece, and then speaks of a fierce king “in the last days” who will destroy the holy people and be broken when he stands against the Prince of Princes. The footnote on v. 19 reads the last end of the indignation as the latter part of that period, or the last days. Broken “without hand” is linked to the stone cut out without hands (2:34) and to D&C 65:2. Other footnotes give the Hebrew sense of the “river” in v. 2 as a water-course and of the “dark sentences” in v. 23 as riddles.",
+          "cite": "Daniel 8 heading; 8:2a, 19a, 23a, 25b; D&C 65:2"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith on Gabriel",
+          "date": "1839; letter of 1842",
+          "text": "The footnote on Gabriel in v. 16 sends readers to Luke 1 and to D&C 128:21, where Joseph Smith lists the voice of Gabriel among the angels heard in the restoration of keys. In the 1839 discourse on Daniel 7 he identified Gabriel with Noah, who stands next in authority to Adam. Latter-day Saints therefore read the angel who explains this vision as the patriarch Noah, sent with the message (see Genesis 6). The name Gabriel joins the Hebrew *gever*, a man, to *El*, God, and he first stands before Daniel “as the appearance of a man” (v. 15).",
+          "cite": "Daniel 8:16b; D&C 128:21; Joseph Smith Papers, Discourse, c. July 1839–A, p. 63"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities 10",
+          "date": "c. AD 93",
+          "text": "Josephus retells the vision in the plain of Susa: a ram with horns and a goat carried through the air that strikes it twice. The ram is the kingdoms of the Medes and Persians, the goat one who would reign from the Greeks and fight the Persian twice, and the four horns successors who would be neither his children nor his kin. He holds up the vision's exact fulfillment against those who deny that God governs human affairs. His figure for the forbidden sacrifices, 1,296 days, is not the 2,300 evenings and mornings of v. 14.",
+          "cite": "Antiquities 10.11.7 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Antiquities 11",
+          "date": "c. AD 93",
+          "text": "When Alexander came to Jerusalem, Josephus says, he was shown the book of Daniel, which declared that one of the Greeks would destroy the Persian empire, and “he supposed that himself was the person intended.” Pleased, he granted the Jews their ancestral laws and freedom from tribute in the seventh year. Nehemiah 12 tells the high priest Jaddua's side of the meeting; many historians doubt the visit took place. For Josephus the episode shows the prophecy already read and honored by the conqueror it described.",
+          "cite": "Antiquities 11.8.5 (Whiston)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi makes the higher horn Persia, since Media ruled only a year before Persia took the kingdom, and the first king Alexander, who killed Darius, his kingdom passing to four youths. He carries the little horn forward to Rome and Titus, who destroyed the Temple, the prince of the host. Broken without hand, he says, means the gnat that the Talmud says entered Titus's nose. He reads the 2,300 as a coded number and notes Saadia's interpretation.",
+          "cite": "Rashi on Daniel 8:3, 9, 11, 14, 21–22, 25; b. Gittin 56b"
+        },
+        {
+          "group": "early-christian",
+          "source": "Hippolytus of Rome",
+          "date": "c. AD 204",
+          "text": "Hippolytus says Daniel recounts the first vision again in detail to strengthen believers. The ram pushing west, north and south is Darius, king of the Persians; the goat from the west is Alexander the Macedonian, who on his death divided his kingdom into four principalities. His text gives the days as 1,300, about three and a half years of desecration, ended when Judas Maccabaeus recovered and restored the sanctuary. For him the vision retells ch. 7's leopard in closer view, since its four heads were the same four principalities.",
+          "cite": "Fragments on Daniel 2 (ANF 5)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Daniel",
+          "date": "AD 407",
+          "text": "Jerome names the ram's last king as Darius, son of Arsames, in whose reign the Persian kingdom fell, and the four horns as Alexander's generals Ptolemy, Seleucus, Philip Arrhidaeus and Antigonus. He counts the 2,300 days as six years and three months, and reports that some Latin copies read 2,200 to shorten the time. Most Christian commentators of his day, he adds, read the passage of the Antichrist.",
+          "cite": "Commentary on Daniel 8:5–8, 14, 20–22 (Archer, paraphrased)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, on Susa and the voice at the Ulai",
+          "date": "AD 407",
+          "text": "On v. 2 Jerome gathers the Greek versions: Aquila and Theodotion keep the Hebrew word as a name, Ubal, and Symmachus renders it as the swamp of the Ulai. Citing Josephus, he places at Susa the marble tower Daniel built, where Persian and Median kings lay buried, though Josephus himself put it at Ecbatana. He also reports the Jewish view that the voice which sent Gabriel was Michael's. Gabriel was fitly chosen, he adds, because he is set over battles and this vision concerns wars.",
+          "cite": "Commentary on Daniel 8:2, 16 (Archer, paraphrased); Antiquities 10.11.7"
+        }
+      ]
+    },
+    "9": {
+      "overview": "In the first year of Darius the Mede, Daniel reads in Jeremiah's prophecy that Jerusalem's desolation will last seventy years. He fasts and prays a long confession: God keeps covenant, Israel has sinned, and the curse written in the law of Moses has fallen on them. He asks God to forgive and to look on his desolate sanctuary. While he is praying, Gabriel arrives at the time of the evening offering with the answer: seventy weeks are determined for the people and the holy city, ending with an anointed one cut off, a covenant for one week, and a desolator.\n\nNotice that Daniel asks about seventy years and is answered with seventy sevens, 490 years, divided 7, 62 and 1. Readers have never agreed where the count starts or ends. Jewish chronology ran it to the Roman destruction of AD 70, Christian readers to the ministry and death of Jesus, and most modern scholars to Antiochus IV in 171–164 BC.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Daniel speaks in the first person (v. 2). Jewish, Christian and Latter-day Saint readers take him as the author; most scholars date the book's final form to about 167–164 BC (see ch. 1)."
+        },
+        {
+          "label": "Date of events",
+          "text": "“The first year of Darius” (v. 1), just after Babylon fell to the Medes and Persians in 539 BC (5:30–31), about sixty-six years after the first captives were taken from Judah (1:1)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. The prayer (vv. 4–19) is in the style of the confessions in Ezra 9 and Nehemiah 1 and 9; Gabriel's answer (vv. 24–27) is terse and hard to construe."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jeremiah 25:11–12 and 29:10 (the seventy years; see Jeremiah 25 and 2 Chronicles 36); Leviticus 26:34–42; Matthew 24:15 and Luke 21:20–24 (the desolation); Joseph Smith–Matthew 1:12."
+        }
+      ],
+      "hermeneutics": "Israel already counted time in sevens of years. Every seventh year the land was to rest, and seven such sabbaths of years, forty-nine in all, led to the jubilee, when liberty was proclaimed and every man returned to his possession (Leviticus 25:8–10). Leviticus 26 warns that a disobedient people will be punished “seven times more” and that the emptied land will enjoy the sabbaths it was denied (26:18, 34–35), and 2 Chronicles 36:21 had already read Jeremiah's seventy years that way. Gabriel's seventy weeks are seventy sabbatical cycles, 490 years or ten jubilees, a schedule pointed toward a final release.\n\nLeviticus 26 also says how exile ends: “if they shall confess their iniquity, and the iniquity of their fathers,” God will remember his covenant and the land (26:40–42). Daniel's prayer meets that condition point by point. He confesses for himself, the kings and “our fathers” (vv. 8, 16), names the curse and oath written in the law of Moses (vv. 11, 13), and rests his plea on God's mercy, not on Israel's righteousness (v. 18). He has read the date in Jeremiah and the terms in Moses, and he prays the terms.\n\n“Anointed” was not yet a fixed title. Israel anointed its kings (1 Samuel 24:6) and its high priest, “the priest that is anointed” (Leviticus 4:3), and Isaiah 45:1 calls the Persian Cyrus the LORD's anointed. The Hebrew of vv. 25–26 has no article: “an anointed one, a prince,” and later “an anointed one” cut off. The KJV's “the Messiah” is one way to read it. Rashi took the first figure to be Cyrus, and scholars who end the weeks in the 2nd century BC point to the high priest Onias III, murdered about 171 BC (2 Maccabees 4:33–34).",
+      "breakdown": [
+        {
+          "range": "9:1-2",
+          "label": "Daniel reads Jeremiah's seventy years in the books"
+        },
+        {
+          "range": "9:3-6",
+          "label": "Fasting and confession: we have sinned and not hearkened"
+        },
+        {
+          "range": "9:7-14",
+          "label": "Righteousness to God, shame to us; the curse of Moses"
+        },
+        {
+          "range": "9:15-19",
+          "label": "Plea for the desolate sanctuary, for thine own sake"
+        },
+        {
+          "range": "9:20-23",
+          "label": "Gabriel comes at the evening oblation with understanding"
+        },
+        {
+          "range": "9:24",
+          "label": "Seventy weeks determined, with six goals"
+        },
+        {
+          "range": "9:25",
+          "label": "Seven weeks and sixty-two weeks to an anointed prince"
+        },
+        {
+          "range": "9:26-27",
+          "label": "An anointed one cut off; one week; the desolator"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a prayer (vv. 3–19) and its answer (vv. 20–27), with the weeks counted 7 + 62 + 1.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "9:1-2",
+            "text": "Daniel reads Jeremiah"
+          },
+          {
+            "label": "2",
+            "ref": "9:3-14",
+            "text": "Confession"
+          },
+          {
+            "label": "3",
+            "ref": "9:15-19",
+            "text": "Petition"
+          },
+          {
+            "label": "4",
+            "ref": "9:20-23",
+            "text": "Gabriel arrives"
+          },
+          {
+            "label": "5",
+            "ref": "9:24",
+            "text": "Seventy weeks: the goal"
+          },
+          {
+            "label": "6",
+            "ref": "9:25",
+            "text": "Seven weeks, then sixty-two"
+          },
+          {
+            "label": "7",
+            "ref": "9:26-27",
+            "text": "The last week"
+          }
+        ],
+        "notes": [
+          "**The divine name:** YHWH (KJV “LORD”) appears eight times in Daniel, all here (vv. 2, 4, 8, 10, 13, 14 twice, 20); the prayer also says *Adonai*, “Lord,” ten times.",
+          "**Six goals:** v. 24 has six infinitives, three dealing with sin and three that bring in righteousness, seal vision and prophet, and anoint a most holy.",
+          "**Where v. 25 divides:** the Masoretic accents put the main pause after “seven weeks,” so the Hebrew reads seven weeks to an anointed prince, then sixty-two weeks of rebuilding. The KJV joins them, 69 weeks to “Messiah the Prince,” the basis of most Christian reckonings.",
+          "**Desolation:** the root *shamem* links the “desolate” sanctuary of the prayer (vv. 17–18) to the desolator of vv. 26–27, and returns with the abomination of 11:31 and 12:11."
+        ]
+      },
+      "unit": {
+        "current": "seventy-weeks",
+        "notes": [
+          "The chapter is its own subsection, the one vision in Daniel that begins from a prayer. Gabriel, “whom I had seen in the vision at the beginning” (v. 21), ties it to ch. 8 (8:16), and its anointed one, final week and desolator lead into the last vision (chs. 10–12), which returns to the abomination (11:31; 12:11).",
+          "**Looking back and forward:** the seventy years come from Jeremiah 25:11–12 and 29:10, treated in Jeremiah 25 and 2 Chronicles 36. Jesus speaks of “the abomination of desolation, spoken of by Daniel” for Jerusalem's fall (Matthew 24:15; see ch. 11)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads vv. 24–27 as Gabriel revealing “the time of the coming of the Messiah,” who will make reconciliation for iniquity and be cut off. Footnotes send the “Messiah” of v. 26 to Topical Guide entries on Christ's atonement and crucifixion, the city's destruction to Jesus' lament over Jerusalem (Luke 19:43–44), and the desolation of v. 27 both to Luke 21:20–24 and to D&C 88:85, where a desolation of abomination awaits the wicked. The reading runs on two tracks, Jerusalem's fall and the last days.",
+          "cite": "Daniel 9 heading; 9:26a–b, 27b; Luke 19:43–44; 21:20–24; D&C 88:85"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 109",
+          "date": "March 1836",
+          "text": "Joseph Smith's prayer at the dedication of the Kirtland Temple opens with the address of v. 4, the Lord God “who keepest covenant and showest mercy,” and the Latter-day Saint edition's footnote on v. 4 points there. Like Daniel's, the Kirtland prayer turns to Jerusalem, asking that it may begin to be redeemed from that hour and that the children of Judah may return to their land. Daniel's plea for the city is taken up again at a Latter-day Saint temple dedication.",
+          "cite": "D&C 109:1, 62–64; Daniel 9:4c"
+        },
+        {
+          "group": "jewish",
+          "source": "Seder Olam Rabbah",
+          "date": "2nd century AD",
+          "text": "This early rabbinic chronology, credited to Rabbi Yose ben Halafta, reads the weeks as one sweep of history. The seven weeks are years spent in exile before the return, the sixty-two years spent in the land, and the one week was passed partly in the land and partly outside it. Rabbi Yose sums it up: from the First Temple's destruction to the Second's are 490 years, seventy of ruin and 420 of building. Jeremiah 52 draws on the same chapter of the chronology for Zedekiah's death.",
+          "cite": "Seder Olam Rabbah 28"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi keeps the same 490 years and supplies names. The anointed prince of v. 25 is Cyrus, whom Isaiah 45:1 calls the LORD's anointed; the anointed one cut off in v. 26 is Agrippa, king of Judea when the temple fell; and the people of the coming prince are Titus and his armies. *Mashiach* here, he adds, means only a prince or dignitary.",
+          "cite": "Rashi on Daniel 9:24–27"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "Summing up Daniel's career, Josephus says Daniel foretold Antiochus Epiphanes' desecration of the temple and, “in the very same manner,” wrote of the Roman government and of the country made desolate by Rome. Writing after AD 70, he reads Daniel as the prophet of both disasters, the two horizons later readers would argue over.",
+          "cite": "Antiquities 10.11.7"
+        },
+        {
+          "group": "jewish",
+          "source": "Book of Baruch",
+          "date": "c. 2nd–1st century BC",
+          "text": "Baruch, preserved in the Greek Bible and the Apocrypha, gives the exiles a prayer of confession built from Daniel's words. Its “unto us the confusion of faces” follows v. 7, and its God who brought his people out of Egypt with a mighty hand and made himself a name follows v. 15. It is early evidence of Daniel's prayer being prayed again by others.",
+          "cite": "Baruch 1:15; 2:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Hippolytus of Rome",
+          "date": "c. AD 200",
+          "text": "In his treatise on Christ and Antichrist, Hippolytus sets the one week of v. 27 at the end of the world. Enoch and Elijah will preach for half of it, the 1,260 days of Revelation 11:3, and in the other half Antichrist will make sacrifice and offering cease. His reading leaves a gap of unknown length between the sixty-ninth week and the seventieth.",
+          "cite": "On Christ and Antichrist 43; Revelation 11:3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian",
+          "date": "c. AD 200",
+          "text": "Arguing against a Jewish opponent, Tertullian counts from the first year of Darius (v. 1). Sixty-two and a half weeks bring him to the birth of Christ, and the remaining seven and a half to the Passion and to Vespasian, who subdued the Jews in the first year of his reign. On this count the seventy weeks close with Jerusalem's fall, as Josephus had read them from the Jewish side.",
+          "cite": "An Answer to the Jews 8"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 407",
+          "text": "Jerome's commentary lays the reckonings side by side and declines to choose, saying it is unsafe to judge between the great teachers of the Church. He quotes Africanus, who counted from Artaxerxes' twentieth year (see Nehemiah 2), then Eusebius, Hippolytus, Apollinaris of Laodicea, who fixed a date still in the future, Clement (see Ezra 6), Origen and Tertullian, and last the view of the Jews. He notes where several of their sums do not add up.",
+          "cite": "Commentary on Daniel 9:24–27"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospel of Luke",
+          "date": "1st century AD",
+          "text": "Where Matthew and Mark name Daniel's abomination of desolation, Luke's version of Jesus' prophecy has Jerusalem “compassed with armies” and its desolation near. Weeping over the city, Jesus says its enemies will lay it even with the ground because it knew not the time of its visitation. Christian readers took these sayings as Jesus' own reading of vv. 26–27.",
+          "cite": "Luke 19:41–44; 21:20–24; Matthew 24:15; Mark 13:14"
+        }
+      ]
+    },
+    "10": {
+      "overview": "In the third year of Cyrus, Daniel mourns for three weeks, eating no pleasant bread, meat or wine. On the twenty-fourth day of the first month, by the Tigris, he sees a man clothed in linen, with a face like lightning and eyes like lamps of fire. His companions flee, and Daniel falls on his face in a deep sleep. A hand sets him on his knees, then on his feet. The messenger explains the delay: Daniel's prayer was heard on the first day, but the prince of the kingdom of Persia withstood him twenty-one days until Michael, one of the chief princes, came to help. Touched and strengthened again, Daniel is told the messenger must return to fight the prince of Persia, and that the prince of Greece will come next.\n\nNotice that the twenty-one days of resistance match Daniel's three weeks of fasting. What looked like silence on earth was a contest in heaven.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "A third-person heading (v. 1) introduces Daniel's first-person account (vv. 2–21). On the book's authorship and date, see ch. 1."
+        },
+        {
+          "label": "Date of events",
+          "text": "“The third year of Cyrus king of Persia” (v. 1), about 536 BC, two years after Cyrus let the exiles return (Ezra 1:1–3). The vision comes on the twenty-fourth day of the first month (v. 4)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose, opening the book's last and longest vision (10:1–12:13)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The bank of “the great river, which is Hiddekel” (v. 4), the Tigris of Genesis 2:14, in Babylonia."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 1:7, 13–16 and 9:2 (the radiant figure, the man in linen); Revelation 1:13–15; Acts 9:7 (companions who do not see); D&C 27:11 and 107:54 (Michael as Adam)."
+        }
+      ],
+      "hermeneutics": "Daniel is still in Babylon in Cyrus's third year, though Cyrus had let the exiles go two years before (Ezra 1:1–3). The ones who went up laid the temple's foundation in their second year (Ezra 3:8) and then met opposition: the people of the land hired counsellors “to frustrate their purpose, all the days of Cyrus” (Ezra 4:4–5). The Persian court was the place where Judah's future was being decided, and a hearer who knew that history would see the earthly side of “the prince of the kingdom of Persia” who withstands Gabriel's mission (v. 13).\n\nEvery kingdom of the region claimed a divine patron: Marduk for Babylon, Ashur for Assyria, Chemosh for Moab (Judges 11:24). Their wars were fought in heaven as well as on the field. Daniel keeps the picture of heavenly powers behind the nations and changes their rank. Persia and Greece have “princes,” and so does Israel, but all of them answer to the God who sent the messenger. The battle is real and its outcome is not in doubt.\n\nThe fast is timed. The first month held Passover on the fourteenth and Unleavened Bread to the twenty-first (Exodus 12:18). If the three full weeks ended just before the twenty-fourth (vv. 2–4), they covered the whole festival season, and Daniel kept the feast of deliverance by mourning. The man he then sees is drawn from Ezekiel's visions: the body like beryl (*tarshish*) of Ezekiel's wheels (1:16), lightning (1:13–14), feet like burnished brass (1:7), the linen of the scribe at the temple (9:2), gold of Uphaz (Jeremiah 10:9). A reader who knew Ezekiel would recognize the same heavenly world appearing again, far from Jerusalem.",
+      "breakdown": [
+        {
+          "range": "10:1",
+          "label": "Heading: a true word in Cyrus's third year"
+        },
+        {
+          "range": "10:2-3",
+          "label": "Three full weeks of mourning and fasting"
+        },
+        {
+          "range": "10:4-6",
+          "label": "By the Tigris: a man clothed in linen"
+        },
+        {
+          "range": "10:7-9",
+          "label": "Companions flee; Daniel falls in a deep sleep"
+        },
+        {
+          "range": "10:10-14",
+          "label": "Raised and told: Persia's prince withstood, Michael helped"
+        },
+        {
+          "range": "10:15-17",
+          "label": "Daniel struck dumb; his lips touched"
+        },
+        {
+          "range": "10:18-21",
+          "label": "Strengthened: the fight with Persia, then Greece; Michael your prince"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in stages as Daniel collapses and is raised up to hear.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "10:1-3",
+            "text": "Heading and fast"
+          },
+          {
+            "label": "2",
+            "ref": "10:4-9",
+            "text": "The vision; Daniel falls"
+          },
+          {
+            "label": "3",
+            "ref": "10:10-14",
+            "text": "First touch: knees, feet, explanation"
+          },
+          {
+            "label": "4",
+            "ref": "10:15-17",
+            "text": "Second touch: lips opened"
+          },
+          {
+            "label": "5",
+            "ref": "10:18-21",
+            "text": "Third touch: strength; the war in heaven"
+          }
+        ],
+        "notes": [
+          "**Three touches:** the verb *naga*, “touch,” comes three times (vv. 10, 16, 18), and each raises Daniel a step: from his face to his knees and feet, from dumbness to speech, from weakness to strength.",
+          "**Strength:** *chazaq* comes six times in vv. 18–21, “strengthened me,” “be strong, yea, be strong,” and “none that holdeth with me” (v. 21). The messenger who strengthens Daniel has only Michael to strengthen him.",
+          "**Names:** Michael is named only in Daniel's last vision (10:13, 21; 12:1), and Gabriel only in 8:16 and 9:21. “Greatly beloved” comes three times (9:23; 10:11, 19)."
+        ]
+      },
+      "unit": {
+        "current": "last-vision",
+        "notes": [
+          "Chapters 10–12 are one vision. This chapter is its prologue, 11:2–12:4 the revelation itself, and 12:5–13 the epilogue, back on the river bank with the man in linen. The chapter break falls inside the messenger's speech, which runs on into 11:1. The “latter days” of v. 14 are the subject of everything that follows.",
+          "**Looking forward:** Revelation's risen Christ borrows this figure's eyes as fire, feet like brass and great voice (Revelation 1:13–15), and Michael fights the dragon in Revelation 12:7."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 27 and 107",
+          "date": "revealed 1830; 1835",
+          "text": "In Latter-day Saint teaching Michael is Adam. D&C 27:11 names “Michael, or Adam, the father of all,” and in D&C 107:54 Adam's posterity call him Michael, the prince, the archangel (see ch. 7 for the Ancient of Days). Restoration scripture thus keeps Daniel's title for him, prince (vv. 13, 21; 12:1), and the footnote on Michael in v. 13 points to the Topical Guide entry on Adam. Where Daniel's Michael is the prince of Israel, Restoration scripture makes him the prince of all, father of the human family.",
+          "cite": "D&C 27:11; 107:54; Daniel 10:13a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 88 and 128",
+          "date": "1832–1833; 1842",
+          "text": "Restoration scripture also gives Michael a war. In D&C 88 Michael, the seventh angel and archangel, gathers the hosts of heaven against the devil's armies at the end and “shall fight their battles.” In an 1842 letter Joseph Smith recalls the voice of Michael on the banks of the Susquehanna, detecting the devil when he appeared as an angel of light. Both carry forward the heavenly contest of vv. 13 and 20–21.",
+          "cite": "D&C 88:112–115; 128:20–21"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "A footnote on v. 21 paraphrases the verse: no one supports the messenger against Persia and Greece, “which is Macedonia,” except Michael. Others link the man in linen to Revelation 1:13 and the companions who did not see the vision to Saul's companions (Acts 9:7) and to Alma 36. The note on v. 12 gives “humble thyself” for “chasten thyself.”",
+          "cite": "Daniel 10:5a, 7a, 12c, 21a"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Enoch",
+          "date": "3rd–2nd century BC",
+          "text": "The Book of the Watchers lists the holy angels who watch, among them Michael, “set over the best part of mankind,” that is, over Israel. It gives the same office Daniel names when Michael is called your prince (v. 21) and the prince who stands for the children of thy people (12:1).",
+          "cite": "1 Enoch 20:5 (Charles)"
+        },
+        {
+          "group": "jewish",
+          "source": "Dead Sea Scrolls, War Scroll",
+          "date": "1st century BC",
+          "text": "The Qumran War Scroll describes the final battle of the sons of light against the sons of darkness in Daniel's terms. At its climax God sends help through the might of Michael and raises the dominion of Michael among the angels as he raises the dominion of Israel among all flesh. The heavenly prince and his earthly people win together, as in vv. 13 and 21.",
+          "cite": "1QM 17:6–8"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Berakhot 4b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Elazar bar Avina ranks Michael above Gabriel. Michael is one of the chief princes (v. 13), and the same word “one” in Isaiah 6:6 shows that he was the seraph who reached Isaiah in a single flight; Gabriel, “caused to fly swiftly” (9:21), needed two. A teaching adds Elijah in four flights and the angel of death in eight.",
+          "cite": "b. Berakhot 4b; Isaiah 6:6"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma 77a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud names the prince of Persia Dubiel and turns v. 13 into a court scene. With Gabriel sent out behind the curtain, Dubiel served in his place for twenty-one days and had decrees written taxing the Jews and their sages; corresponding to those days he was granted twenty-one kings. On v. 20 it adds that Gabriel cried out that the kings of Greece should not rule Israel, and no one listened.",
+          "cite": "b. Yoma 77a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi places the struggle in heaven. The prince of Persia stood against the messenger by asking for more time for Persia's rule over Israel, and the messenger stayed to silence Persia's princes. The prince of Greece of v. 20 is the kingdom that comes with Alexander of Macedon, heavier on Israel than Persia's light tribute.",
+          "cite": "Rashi on Daniel 10:13, 20"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation",
+          "date": "late 1st century AD",
+          "text": "John's vision of one like the Son of man reuses this figure: a golden girdle, eyes as a flame of fire, feet like fine brass and a voice as the sound of many waters. Like Daniel, John falls as dead and is touched and told not to fear (Revelation 1:17). Later Michael and his angels fight the dragon, and Jude calls him “Michael the archangel.”",
+          "cite": "Revelation 1:13–17; 12:7; Jude 1:9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen",
+          "date": "c. AD 220–230",
+          "text": "Origen argues from vv. 13 and 20 that there are princes over individual nations, and that Daniel's princes of Persia and Greece are plainly not men but spiritual powers. He links them to the “princes of this world” of 1 Corinthians 2:6, each with a wisdom of its own that it presses on the peoples it rules.",
+          "cite": "On First Principles 3.3.2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 407",
+          "text": "Jerome takes the prince of Persia to be the angel entrusted with Persia, citing Deuteronomy 32:8 in the Greek, where the nations' bounds are set by the number of the angels of God. That angel resisted for twenty-one days by listing the sins of the Jews as reason to keep them captive, until Michael, the angel over Israel, came to help. The chief princes, Jerome says, are archangels.",
+          "cite": "Commentary on Daniel 10:13; Deuteronomy 32:8"
+        }
+      ]
+    },
+    "11": {
+      "overview": "The messenger shows Daniel what is coming. Three more Persian kings will rise and a fourth, richer than all, will stir up Greece. A mighty king will rule at his will, and his kingdom will be split to the four winds. Then the kings of the south and the north fight for generations. A “vile person” takes the northern throne by flatteries, invades the south twice, is turned back by ships from Chittim, and vents his rage on the holy covenant: his forces pollute the sanctuary, stop the daily sacrifice and set up the abomination that makes desolate. The wise teach many and fall. The king exalts himself above every god, and at the time of the end he comes to his end with none to help him.\n\nNotice that no one is named, yet the detail thickens as the survey goes on. Half the chapter, vv. 21–45, is about one king.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The messenger's speech to Daniel, begun in 10:20 and continuing to 12:4. On the book's authorship and date, see ch. 1."
+        },
+        {
+          "label": "Date of events",
+          "text": "Dated with the vision to Cyrus's third year (10:1), about 536 BC. Read historically, the survey runs from the Persian kings through Alexander (d. 323 BC) and his successors to Antiochus IV Epiphanes (175–164 BC)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose in the dense, allusive style of an oracle; the kings are titled by direction, “north” (Seleucid Syria) and “south” (Ptolemaic Egypt)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Daniel 8:9–14, 23–25 (the same king as a little horn); 1 Maccabees 1:10–64; 2 Maccabees 4–6; Matthew 24:15; Mark 13:14; Joseph Smith–Matthew 1:12, 32."
+        }
+      ],
+      "hermeneutics": "Verses 5–20 track the wars between the Ptolemies of Egypt and the Seleucids of Syria closely enough that Jerome, using Greek historians, could name nearly every king. About 252 BC Ptolemy II sent his daughter Berenice to marry Antiochus II, and she and her child were killed within a few years (v. 6). Her brother Ptolemy III invaded Syria in revenge (vv. 7–8), and a decree of Egyptian priests at Canopus in 238 BC praises him for bringing home sacred images the Persians had carried off, the gods of v. 8. Antiochus III took Palestine at Panium in 200 BC (vv. 15–16), married his daughter Cleopatra to Ptolemy V (v. 17), was beaten by the Romans at Magnesia in 190 (v. 18), and died in 187 plundering a temple in Elymais (v. 19). His son sent the treasurer Heliodorus to take Jerusalem's temple funds (v. 20; 2 Maccabees 3:7).\n\nIn 168 BC Antiochus IV was at the edge of Alexandria when a Roman envoy, Popilius Laenas, handed him the Senate's order to leave Egypt. Polybius says Popilius drew a circle around the king with a vine stick and told him to answer before stepping out of it, and that Antiochus withdrew to Syria “deeply hurt and complaining.” Verse 30 has the same scene: “ships of Chittim” come against him, “he shall be grieved, and return,” and turn his anger on the holy covenant.\n\nAntiochus's coins call him *Theos Epiphanes*, “god manifest,” and show Zeus enthroned where his fathers' coins had mostly shown Apollo. Polybius reports that people punned the title into *Epimanes*, “madman.” Verses 36–38 answer the coins: a king who magnifies himself “above every god” and honors “a god whom his fathers knew not.”",
+      "breakdown": [
+        {
+          "range": "11:1-2",
+          "label": "Persia: three kings and a fourth who stirs up Greece"
+        },
+        {
+          "range": "11:3-4",
+          "label": "A mighty king; his kingdom divided to the four winds"
+        },
+        {
+          "range": "11:5-9",
+          "label": "South and north: a failed marriage and a revenge"
+        },
+        {
+          "range": "11:10-19",
+          "label": "The northern king's wars, a daughter given, a fall"
+        },
+        {
+          "range": "11:20",
+          "label": "A raiser of taxes, soon destroyed"
+        },
+        {
+          "range": "11:21-28",
+          "label": "A vile person takes the kingdom by flatteries"
+        },
+        {
+          "range": "11:29-35",
+          "label": "Ships of Chittim; the abomination; the wise fall"
+        },
+        {
+          "range": "11:36-39",
+          "label": "The king magnifies himself above every god"
+        },
+        {
+          "range": "11:40-45",
+          "label": "At the time of the end he comes to his end"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a survey of kings in sequence that narrows from empires to one king.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "11:2-4",
+            "text": "Persia and Alexander"
+          },
+          {
+            "label": "2",
+            "ref": "11:5-20",
+            "text": "Kings of the south and north"
+          },
+          {
+            "label": "3",
+            "ref": "11:21-35",
+            "text": "The vile person and the holy covenant"
+          },
+          {
+            "label": "4",
+            "ref": "11:36-39",
+            "text": "The self-exalting king"
+          },
+          {
+            "label": "5",
+            "ref": "11:40-45",
+            "text": "The time of the end"
+          }
+        ],
+        "notes": [
+          "**Standing up:** *amad*, “stand,” comes twenty times in vv. 1–31, mostly for kings who “stand up” in turn, and again when Michael “stands up” in 12:1.",
+          "**At his will:** three kings “do according to his will” (*kirtsono*): the mighty king (v. 3), the northern conqueror (v. 16) and the last king (v. 36). Each rises highest just before he falls.",
+          "**The end:** *qets* comes six times (vv. 6, 13, 27, 35, 40, 45), and the refrain that the end is “at the time appointed” (vv. 27, 29, 35) keeps the kings' plans inside a limit they do not set."
+        ]
+      },
+      "unit": {
+        "current": "last-vision",
+        "notes": [
+          "The chapter is the core of the last vision (chs. 10–12), the revelation the messenger came to give (10:14, 21). It begins in mid-speech (11:1) and runs without a break into 12:1, “at that time.” The same king appeared as the little horn of ch. 8 (8:9–14, 23–25) and in the last week of 9:26–27.",
+          "**Looking forward:** the abomination returns in 12:11, and Jesus points to “the abomination of desolation, spoken of by Daniel the prophet” as a sign to flee Judea (Matthew 24:15; Mark 13:14)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith–Matthew",
+          "date": "revised 1831; published 1851",
+          "text": "Joseph Smith's revision of Matthew 24 makes the abomination of desolation “spoken of by Daniel the prophet” refer explicitly to the destruction of Jerusalem. Later in the discourse it adds that the abomination of desolation will be fulfilled again before the end. Daniel's sign thus has two fulfillments in Latter-day Saint reading, the first in the Roman siege and the second in the last days.",
+          "cite": "Joseph Smith–Matthew 1:12, 31–32; Matthew 24:15"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 84 and 88",
+          "date": "September 1832; 1832–1833",
+          "text": "Two revelations from 1832 turn Daniel's phrase around as “the desolation of abomination,” a judgment of the last days that elders are to set forth clearly (D&C 84:117) and that awaits the wicked both in this world and the next (D&C 88:85). The Latter-day Saint edition's footnote on Daniel 9:27 points to the second.",
+          "cite": "D&C 84:117; 88:85; Daniel 9:27b"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as the successive kings and their “wars, leagues, and conflicts” that lead up to the Second Coming. The footnotes gloss the realm of Grecia as Macedonia and the sanctuary as the temple, give the Hebrew “molten images” for the princes carried to Egypt (v. 8), and link the abomination of v. 31 to the Topical Guide entry Abomination of Desolation.",
+          "cite": "Daniel 11 heading; 11:2a, 8a, 31b–c"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Maccabees",
+          "date": "c. 100 BC",
+          "text": "The Hasmonean history uses Daniel's phrase for the event itself: on the fifteenth of Chislev in the year 145 of the Greeks (December 167 BC) the king's men “set up the abomination of desolation upon the altar.” Three years later, on the twenty-fifth of the same month, Judas and his brothers offered sacrifice on a new altar and dedicated it for eight days, the origin of Hanukkah. Mattathias, dying, holds up Hananiah, Azariah, Mishael and Daniel to his sons as examples of faithfulness.",
+          "cite": "1 Maccabees 1:54; 2:59–60; 4:52–59"
+        },
+        {
+          "group": "jewish",
+          "source": "2 Maccabees",
+          "date": "late 2nd century BC",
+          "text": "2 Maccabees names the god of the desecration: the king sent an Athenian to compel the Jews to abandon their laws and to call the temple in Jerusalem the temple of Jupiter Olympius, Zeus of Olympus. Many readers identify him with the god whom his fathers knew not of v. 38. The book also tells how the high priest Jason brought Greek fashions and a gymnasium to Jerusalem, the kind of people who forsake the holy covenant in v. 30.",
+          "cite": "2 Maccabees 4:7–15; 6:1–2"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus",
+          "date": "c. AD 93",
+          "text": "After telling of the temple's rededication by Judas, Josephus adds that “this desolation came to pass according to the prophecy of Daniel,” given 408 years before, which declared that the Macedonians would dissolve the temple's worship for a time. For Josephus, as for 1 Maccabees, the abomination of v. 31 was already history.",
+          "cite": "Antiquities 12.7.6"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads vv. 5–20 as the wars of Greek kings, with Antiochus and his decrees in v. 17 and Mattathias of Modin rising against him. At v. 21 he changes empire: the “vile person” is Rome, the despised one of Obadiah 1:2, which takes the kingdom from the Greeks, and the ships of Chittim are Roman troops. His reading carries the chapter forward to Israel's later oppressors.",
+          "cite": "Rashi on Daniel 11:17, 20–21, 30"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospels of Matthew and Mark",
+          "date": "1st century AD",
+          "text": "Jesus tells the disciples that when they see “the abomination of desolation, spoken of by Daniel the prophet,” standing in the holy place or where it ought not, those in Judea should flee to the mountains. The aside to the reader to understand sends the hearer back to Daniel's text. A sign that had been read as past became a warning for the future.",
+          "cite": "Matthew 24:15–16; Mark 13:14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Paul, 2 Thessalonians",
+          "date": "1st century AD",
+          "text": "Paul's “man of sin” who “exalteth himself above all that is called God” and sits in the temple of God, showing himself to be God, borrows the self-exalting king of vv. 36–37. From here Christian readers fused Daniel's king with the Antichrist expected before the Lord's coming.",
+          "cite": "2 Thessalonians 2:3–4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 407",
+          "text": "Jerome follows the Greek historians through v. 20 and says that up to v. 21 there is no dispute between Porphyry and the Christians. From there Porphyry applies everything to Antiochus Epiphanes, while Jerome applies it to the Antichrist, with Antiochus as his type. At vv. 44–45 Jerome argues that Antiochus did not die between the seas on a holy mountain but of grief at Tabae in Persia, so the passage cannot be about him alone.",
+          "cite": "Commentary on Daniel 11:20–21, 36, 44–45"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Porphyry of Tyre",
+          "date": "c. AD 270",
+          "text": "The Neoplatonist philosopher devoted the twelfth book of his work against the Christians to Daniel. He argued that it was written by someone in Judea in the time of Antiochus Epiphanes, who related the past rather than foretelling the future, and that it is accurate up to Antiochus and wrong after him. His work survives mainly through Jerome's replies, and his dating is close to the one most scholars hold today.",
+          "cite": "Jerome, Commentary on Daniel, prologue"
+        }
+      ]
+    },
+    "12": {
+      "overview": "“At that time” Michael, the great prince who stands for Daniel's people, will stand up. A time of trouble will come like none before, and everyone found written in the book will be delivered. Many who sleep in the dust will awake, some to everlasting life and some to shame and everlasting contempt, and the wise will shine like the firmament. Daniel is told to shut up the words and seal the book until the time of the end. Two figures on the river banks ask how long; the man in linen swears it will be a time, times and a half. Daniel does not understand and is given two more numbers, 1,290 and 1,335 days.\n\nNotice how the book ends. The prophet who has seen every vision is told to go his way without the answer, with a promise for himself alone: he will rest and stand in his lot at the end of the days.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The messenger's speech ends at v. 4; Daniel narrates vv. 5–13 in the first person. On the book's authorship and date, see ch. 1."
+        },
+        {
+          "label": "Date of events",
+          "text": "Part of the vision dated to Cyrus's third year (10:1), about 536 BC. The time of trouble follows the end of the last king (11:40–45)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. The Hebrew and Aramaic book ends here; the Greek Bible adds the stories of Susanna and of Bel and the dragon."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Isaiah 26:19 and 66:24; Matthew 13:43; 24:21; John 5:28–29; D&C 76:17 (two resurrections); Revelation 10:5–6; 12:14; 22:10."
+        }
+      ],
+      "hermeneutics": "Judah after the exile kept lists of who belonged. Returning families had to prove their descent from the registers, and priests whose names could not be found were “put from the priesthood” (Ezra 2:62). Isaiah had promised holiness to “every one that is written among the living in Jerusalem” (Isaiah 4:3), and Moses asked to be blotted out of God's book if Israel could not be forgiven (Exodus 32:32). To be “found written in the book” (v. 1) meant being on the roll of the people God would keep.\n\nDocuments meant to last were sealed. Jeremiah's deed of purchase was sealed and laid in an earthen jar “that they may continue many days” (Jeremiah 32:14), and Isaiah sealed his testimony among his disciples (Isaiah 8:16). Sealing did not destroy a text; it kept it intact and unaltered until the day it was needed. Daniel is told to shut up and seal the words “to the time of the end” (vv. 4, 9), as with the vision of 8:26, so the book presents itself as written for readers far in the future.\n\nMonths were reckoned at thirty days. Three and a half years of them is 1,260 days, the figure Revelation uses (11:3; 12:6), and 1,290 adds one month, the length of the extra month the Babylonian and Jewish calendars inserted every few years to keep pace with the sun. The earlier vision gave 2,300 evenings and mornings (8:14), and v. 12 adds 1,335 days. 1 Maccabees dates the temple's defilement to three years and ten days, from the fifteenth to the twenty-fifth of Chislev (see ch. 11). The text does not explain why its numbers differ, and readers have accounted for them in many ways.",
+      "breakdown": [
+        {
+          "range": "12:1",
+          "label": "Michael stands up; a time of trouble; deliverance"
+        },
+        {
+          "range": "12:2-3",
+          "label": "Many who sleep in the dust awake; the wise shine"
+        },
+        {
+          "range": "12:4",
+          "label": "Shut up the words and seal the book"
+        },
+        {
+          "range": "12:5-7",
+          "label": "On the banks: how long? A time, times and a half"
+        },
+        {
+          "range": "12:8-10",
+          "label": "Daniel understands not; the words are sealed"
+        },
+        {
+          "range": "12:11-12",
+          "label": "1,290 days, and blessed is he who reaches 1,335"
+        },
+        {
+          "range": "12:13",
+          "label": "Go thy way: rest, and stand in thy lot"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the end of the revelation (vv. 1–4), then an epilogue of questions on the river bank (vv. 5–13).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "12:1-3",
+            "text": "Deliverance and resurrection"
+          },
+          {
+            "label": "2",
+            "ref": "12:4",
+            "text": "The book sealed"
+          },
+          {
+            "label": "3",
+            "ref": "12:5-7",
+            "text": "First question: how long?"
+          },
+          {
+            "label": "4",
+            "ref": "12:8-12",
+            "text": "Second question: what end? The numbers"
+          },
+          {
+            "label": "5",
+            "ref": "12:13",
+            "text": "Daniel's own end"
+          }
+        ],
+        "notes": [
+          "**Time:** *et*, “time,” comes four times in v. 1 alone, and *qets*, “end,” five times (vv. 4, 6, 9, 13 twice). The book's last words are “at the end of the days.”",
+          "**Sealing:** the paired verbs “shut up” and “seal” come in v. 4 and again in v. 9, framing the river-bank exchange that asks to see inside.",
+          "**Two groups:** v. 2 divides the waking sleepers with “some … and some,” and v. 10 divides the living the same way, the wise who understand and the wicked who do not."
+        ]
+      },
+      "unit": {
+        "current": "last-vision",
+        "notes": [
+          "The chapter closes the last vision (chs. 10–12) and the book. “At that time” ties v. 1 to the end of the last king (11:45), and the epilogue returns to the river (10:4) and the man in linen (10:5), framing the vision. Verse 11 refers back to the abomination of 11:31.",
+          "**Looking back and forward:** v. 2 takes the sleepers in the dust who awake from Isaiah 26:19 and the rare word for “contempt” from Isaiah 66:24 (see Isaiah 66). Revelation reverses the command of v. 4: “Seal not the sayings of the prophecy of this book” (Revelation 22:10)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading says Michael will deliver Israel in the last days and that Daniel “tells of the two resurrections.” Footnotes link the sleepers of v. 2 to John 5:28–29, Mormon 9:13 and D&C 43:18, and the shining wise of v. 3 to Alma 40:25 and to the celestial glory of D&C 76:70. Alternative renderings give Michael as the prince who has charge over Israel (v. 1) and v. 13 as rise unto your destiny.",
+          "cite": "Daniel 12 heading; 12:1b, 2a, 3b–c, 13b"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 76",
+          "date": "February 1832",
+          "text": "Joseph Smith and Sidney Rigdon record that while they were revising John 5:29 they were given new words for it: the good come forth “in the resurrection of the just” and the evil in the resurrection of the unjust. The vision that follows describes the just whose glory is that of the sun, the passage the footnote on v. 3 cites for the wise who shine.",
+          "cite": "D&C 76:15–17, 70; Daniel 12:3c"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 29",
+          "date": "September 1830",
+          "text": "A revelation of September 1830 joins the two figures of vv. 1–2: before the earth passes away, Michael the archangel “shall sound his trump, and then shall all the dead awake.” Where Daniel says many, this verse says all, as Augustine also argued (below).",
+          "cite": "D&C 29:26"
+        },
+        {
+          "group": "restoration",
+          "source": "Ether 4",
+          "date": "c. AD 400; published 1830",
+          "text": "Moroni writes that he was commanded to seal up the brother of Jared's vision and its interpreters, to be unfolded when people exercise faith as the brother of Jared did. The footnote on the sealed words of v. 9 points here and to 2 Nephi 27:10 and Joseph Smith–History 1:65, the sealed book of Isaiah 29 (see Isaiah 29).",
+          "cite": "Ether 4:4–7; Daniel 12:9a"
+        },
+        {
+          "group": "jewish",
+          "source": "2 Maccabees 7",
+          "date": "late 2nd century BC",
+          "text": "In the story of seven brothers tortured under Antiochus IV, the second tells the king that the King of the world will raise up those who died for his laws “unto everlasting life,” the phrase of v. 2. The fourth tells him that for him there will be no resurrection to life. The martyr story reads Daniel's two groups as the faithful dead and their persecutor.",
+          "cite": "2 Maccabees 7:9, 14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bava Batra 8b",
+          "date": "c. AD 500 (compiled)",
+          "text": "The rabbis ask who the wise of v. 3 are. One answer: those who shine like the firmament are judges who give true judgment, and those who turn many to righteousness are the collectors of charity. A teaching adds schoolteachers, and Rav gives the example of Rav Shmuel bar Shilat, who in thirteen years had not looked at his own garden because his mind was on the children.",
+          "cite": "b. Bava Batra 8b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 97b–98a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yonatan curses those who calculate the end, since when their date passes they say the Messiah will not come. In the same discussion Rabbi Eliezer holds that redemption depends on repentance, and Rabbi Yehoshua answers with v. 7, the man in linen swearing to a fixed time, and Rabbi Eliezer is silent. Isaiah 52 cites an earlier stage of the same debate.",
+          "cite": "b. Sanhedrin 97b–98a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi takes “shall Michael stand up” as standing still, silent as God judges whether to destroy a great nation for Israel's sake. On v. 11 he counts 1,290 years from the removal of the daily sacrifice to its restoration under the Messiah, and he explains the further forty-five of v. 12 from a midrash: the Messiah will be revealed, hidden again and then revealed once more.",
+          "cite": "Rashi on Daniel 12:1, 11–12"
+        },
+        {
+          "group": "early-christian",
+          "source": "John and Matthew",
+          "date": "1st century AD",
+          "text": "Jesus' saying that all in the graves will hear his voice and come forth, those who have done good to the resurrection of life and those who have done evil to the resurrection of damnation, follows v. 2 closely. Matthew's “then shall the righteous shine forth as the sun” recalls the wise of v. 3.",
+          "cite": "John 5:28–29; Matthew 13:43"
+        },
+        {
+          "group": "early-christian",
+          "source": "Revelation",
+          "date": "late 1st century AD",
+          "text": "John's angel stands on sea and land, lifts his hand to heaven and swears by him that liveth for ever, as the man in linen does in v. 7. The woman in the wilderness is fed for “a time, and times, and half a time” (12:14). At the end John is told the opposite of Daniel: not to seal his book, because the time is at hand.",
+          "cite": "Revelation 10:5–6; 12:14; 22:10"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 426",
+          "text": "Augustine sets vv. 1–3 beside John 5:28–29: sleeping in the dust answers to being in the graves, and everlasting life and shame to the resurrection of life and of judgment. Daniel's “many” is no difference, he argues, since Scripture can use many for all, as Abraham is father of many nations and blesses all nations. He reads v. 13 as Daniel's own resurrection.",
+          "cite": "City of God 20.23"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "AD 407",
+          "text": "Jerome says the resurrection of vv. 2–3 is where Porphyry's reading breaks down, since no one under Antiochus shone like the stars for ever. He also counts the 1,290 days as the three and a half years of Antichrist's persecution, longer than the three years 1 Maccabees and Josephus give for the temple's desecration, and the extra forty-five days of v. 12 as a delay known only to God before the saints' reign.",
+          "cite": "Commentary on Daniel 12:2–3, 11–12"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Porphyry of Tyre",
+          "date": "c. AD 270",
+          "text": "As Jerome reports him, Porphyry read v. 2 as a figure of speech. The defenders of the law who had lain as if asleep in the dust, hidden in caves and holes in the rocks (1 Maccabees 2), rose to an unhoped-for victory, while those who sided with Antiochus rose to disgrace. He took the extra forty-five days of v. 12 as the time of Judas Maccabaeus's victories and his cleansing of the temple.",
+          "cite": "Jerome, Commentary on Daniel 12:2–3, 12"
+        }
+      ]
+    }
+  }
+}

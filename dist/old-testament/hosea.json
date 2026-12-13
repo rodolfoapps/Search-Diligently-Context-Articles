@@ -1,0 +1,2480 @@
+{
+  "book": "Hosea",
+  "outline": {
+    "sections": [
+      {
+        "id": "marriage",
+        "title": "Hosea's marriage",
+        "range": "1:1-3:5",
+        "subsections": [
+          {
+            "id": "children",
+            "title": "Gomer and the children's names",
+            "range": "1:1-2:1"
+          },
+          {
+            "id": "betrothal",
+            "title": "The unfaithful wife betrothed again",
+            "range": "2:2-3:5"
+          }
+        ]
+      },
+      {
+        "id": "oracles",
+        "title": "Oracles against Israel",
+        "range": "4:1-14:9",
+        "subsections": [
+          {
+            "id": "no-knowledge",
+            "title": "No knowledge of God",
+            "range": "4:1-7:16"
+          },
+          {
+            "id": "sown-wind",
+            "title": "Sowing the wind",
+            "range": "8:1-10:15"
+          },
+          {
+            "id": "father-love",
+            "title": "A father's love and return",
+            "range": "11:1-14:9"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "The LORD tells Hosea to take “a wife of whoredoms and children of whoredoms,” because the land itself has gone whoring from him. Hosea marries Gomer the daughter of Diblaim; the text does not say whether she was unfaithful before the marriage or only after it. She bears three children, and God names each one as a message: Jezreel, for the blood Jehu shed at Jezreel; Lo-ruhamah, “not having obtained mercy”; and Lo-ammi, “not my people.” Judah alone is promised rescue, and not by war. Then the threat turns: Israel will be as countless as the sand, called “the sons of the living God,” and gathered with Judah under one head.\n\nNotice how quickly the names are undone. Verses 10–11 reverse the judgment in its own words, and the Hebrew Bible begins its second chapter there (KJV 1:10–11 = Hebrew 2:1–2), so the promise opens the next chapter instead of closing this one.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (v. 1), the one writing prophet from the northern kingdom. Ch. 1 tells his story in the third person, ch. 3 in his own voice. Jewish tradition counts his book first of the Twelve, copied as one book (Bava Batra 14b)."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry ran from late in Jeroboam II's reign (he died about 753 BC) into Hezekiah's (from about 715 BC), per v. 1. Verse 4 comes before the end of Jehu's dynasty, about 752 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose narrative framing short oracles. The Hebrew Bible numbers KJV 1:10–11 as 2:1–2, so Jewish sources cite v. 10 as 2:1."
+        },
+        {
+          "label": "First audience",
+          "text": "The northern kingdom of Israel, ruled from Samaria by Jehu's descendants; v. 7 turns aside to Judah."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 9–10 (Jehu's purge at Jezreel) and 15:8–12 (the end of his line). Romans 9:26 quotes v. 10."
+        }
+      ],
+      "hermeneutics": "Jezreel was a name every Israelite tied to one bloody week. About 841 BC the army commander Jehu, anointed at Elisha's word, killed King Joram in the field of Jezreel, had Jezebel thrown from a window there, and piled the heads of Ahab's seventy sons at the gate (2 Kings 9–10). Kings records God's approval and a promise that Jehu's sons would rule “unto the fourth generation” (2 Kings 10:30). Hosea's first son is named for that same purge, now as blood to be avenged. The fourth generation came quickly: Jeroboam II's son Zachariah reigned six months before Shallum killed him (2 Kings 15:8–12), and Kings marks it as the word to Jehu fulfilled. “Yet a little while” (v. 4) meant within Hosea's own lifetime.\n\nIsraelites heard names as sentences. Most said something about God, and Hosea's own name means “salvation.” In the same decades Isaiah gave his sons names that preached, “a remnant shall return” and “the spoil speedeth” (Isaiah 7:3; 8:1–4), and called his children “signs” (Isaiah 8:18). Hosea's children work the same way, with a difference: two of the names begin with “not.” Each time a neighbor called Lo-ruhamah or Lo-ammi in the street, the verdict was spoken again.\n\nVerse 5's broken bow and the plain of Jezreel came together under Assyria. Tiglath-pileser III took the throne in 745 BC, and by 732 BC his army had stripped Galilee (2 Kings 15:29) and made Megiddo, at the valley's western edge, the seat of an Assyrian province. Verse 7 promises Judah a rescue “not by bow, nor by sword”; the Latter-day Saint edition's footnote points to Sennacherib's army struck down outside Jerusalem in 701 BC (2 Kings 19:34–35).",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "Heading: four kings of Judah, one king of Israel"
+        },
+        {
+          "range": "1:2-3",
+          "label": "Take a wife of whoredoms: Hosea marries Gomer"
+        },
+        {
+          "range": "1:4-5",
+          "label": "Jezreel: Jehu's house punished, Israel's bow broken"
+        },
+        {
+          "range": "1:6-7",
+          "label": "Lo-ruhamah: no mercy for Israel; Judah saved without war"
+        },
+        {
+          "range": "1:8-9",
+          "label": "Lo-ammi: not my people, and I not your God"
+        },
+        {
+          "range": "1:10-11",
+          "label": "The reversal: sons of the living God, one head"
+        },
+        {
+          "range": "2:1",
+          "label": "Call your brothers Ammi and your sisters Ruhamah",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: three names given in judgment (vv. 4–9), then the same three turned around (1:10–2:1).",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "1:4-5",
+              "text": "Jezreel: blood avenged, the bow broken"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "1:11",
+              "text": "Great shall be the day of Jezreel"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "1:6",
+              "text": "Lo-ruhamah: no more mercy"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "2:1",
+              "text": "Ruhamah: mercy obtained"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "1:9",
+              "text": "Lo-ammi: ye are not my people"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "1:10",
+              "text": "Sons of the living God (Ammi in 2:1)"
+            }
+          }
+        ],
+        "notes": [
+          "Each birth follows one formula: she conceived, she bore, and God said, “Call his name…, for…” (vv. 3–4, 6, 8–9). Only the first son is born “to him” (v. 3, *lo*); for the daughter and the second son the Hebrew says only that she bore.",
+          "**Counted words:** the root for whoredom comes four times in v. 2 alone. “Jezreel” comes four times (vv. 4 twice, 5, 11), turning from a place of blood to a day of gathering.",
+          "Verse 9 ends literally “I will not be *ehyeh* to you,” the same form as God's name “I AM” at the burning bush (Exodus 3:14)."
+        ]
+      },
+      "unit": {
+        "current": "children",
+        "notes": [
+          "The heading (v. 1) and “the beginning of the word of the LORD by Hosea” (v. 2) open the book and its first section, the marriage (chs. 1–3). This unit is the third-person story of the children and runs to 2:1, where the reversed names are handed to the brothers and sisters; the poem against the mother begins at 2:2. Chapter 3 returns to the marriage in Hosea's own voice.",
+          "**Looking back:** v. 10 repeats the promise to Abraham and Jacob of seed “as the sand of the sea” (Genesis 22:17; 32:12), just as the names declare Israel disowned. **Looking forward:** the three names are reversed again at 2:22–23."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading calls Hosea and his family “a sign unto Israel” and places the promise of v. 10 in the day of gathering. The footnote on “sons” in v. 10 points to Topical Guide entries on humankind as spirit children of Heavenly Father, and the note on “gathered” in v. 11 points to 2 Nephi 29:8, where the testimonies of two nations run together. For the uncounted seed of v. 10 the notes add Abraham 3:14 and D&C 132:30, which repeat the promise of sand that cannot be numbered.",
+          "cite": "Hosea 1 heading; 1:10a, c; 1:11a; 2 Nephi 29:8; Abraham 3:14; D&C 132:30"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 109",
+          "date": "Kirtland Temple dedication, March 1836",
+          "text": "The footnotes on vv. 6–7 link Hosea's withdrawn mercy from Israel, and his promise of mercy to Judah, with Joseph Smith's dedicatory prayer for the Kirtland Temple. The prayer speaks of the Lord's “great love for the children of Jacob,” scattered for a long time, and asks mercy on them. It then asks that the children of Judah begin to return to the lands given to Abraham, setting Hosea's “no more” beside a latter-day plea that mercy be restored.",
+          "cite": "D&C 109:60–64; Hosea 1:6b, 7b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bava Batra 14b",
+          "date": "c. AD 500 (compiled)",
+          "text": "A teaching on the order of the Prophets puts Isaiah before the Twelve, and the Gemara asks why Hosea does not come first, since v. 2 shows he was the first of four prophets of his era (with Isaiah, Amos and Micah). Its answer is that Hosea is written in one book with Haggai, Zechariah and Malachi, the last of the prophets, and that a book as small as his would be lost if copied alone. Augustine later explained the Latin label “minor” prophets the same way, by the brevity of their writings.",
+          "cite": "b. Bava Batra 14b; Augustine, City of God 18.29"
+        },
+        {
+          "group": "jewish",
+          "source": "Ben Sira and the Judean desert scrolls",
+          "date": "c. 180 BC; 1st century BC–2nd century AD",
+          "text": "Ben Sira's hymn to Israel's ancestors already names “the twelve prophets” as one group after Ezekiel, praying that their bones flourish because they comforted Jacob. Copies from the Judean desert show the collection on single scrolls. A Hebrew scroll found at Wadi Murabbaʿat in 1955 keeps the books in the order of today's Hebrew Bible, though its Hosea is lost, and a Greek scroll from Naḥal Ḥever revises the Septuagint toward the Hebrew.",
+          "cite": "Sirach 49:10; Mur 88; 8ḤevXIIgr"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Pesachim 87a–b",
+          "date": "c. AD 500 (compiled)",
+          "text": "The rabbis read the marriage literally and give it a cause. When God told Hosea that Israel had sinned, Hosea answered that God should exchange them for another nation; so God had him marry a harlot and then asked whether he could send her and their children away. Hosea could not, and God replied that neither could he cast off Israel, the children of Abraham, Isaac and Jacob, whereupon Hosea prayed for them and the blessing of v. 10 followed. Rabbi Elazar adds that even the harsh name of v. 6 still contains the word mercy.",
+          "cite": "b. Pesachim 87a–b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic translation read in synagogues leaves the marriage out. It renders v. 2 as a command to go and prophesy against the inhabitants of the idolatrous city. On v. 4 it answers a hard question, why Jehu's house is punished for a purge God had praised (2 Kings 10:30): Jehu killed Baal's worshipers at Jezreel, but his house went back to the calves of Bethel, so God now reckons that blood as innocent blood on them.",
+          "cite": "Targum Jonathan on Hosea 1:2, 4"
+        },
+        {
+          "group": "jewish",
+          "source": "Abraham ibn Ezra",
+          "date": "12th century",
+          "text": "Ibn Ezra refuses to think that God would command a prophet to take a harlot and father children of harlotry. In his reading Hosea saw the whole story in prophetic visions in a dream of the night, as he holds that Isaiah's walking naked (Isaiah 20) and Ezekiel's lying on his side (Ezekiel 4) were seen. David Kimhi (Radak, c. 1200) agrees, notes that the Talmud took the story literally, and calls the Targum's figurative rendering correct.",
+          "cite": "Ibn Ezra on Hosea 1:2; Radak on Hosea 1:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Maimonides, Guide for the Perplexed",
+          "date": "c. AD 1190",
+          "text": "Maimonides lists the command to Hosea, the births and the naming of the children among things that “passed in a prophetic vision.” He sets them beside Jeremiah hiding his girdle by the Euphrates, a river Jeremiah never in fact went to. Once such accounts are understood as allegories, he says, it is clear the events had no real existence outside the vision.",
+          "cite": "Guide for the Perplexed 2.46"
+        },
+        {
+          "group": "early-christian",
+          "source": "Paul, Romans 9",
+          "date": "c. AD 57",
+          "text": "Paul joins Hosea 2:23 and 1:10 into one quotation to explain why God has called a people “not of the Jews only, but also of the Gentiles.” Hosea spoke of Israel disowned and restored; Paul applies “not my people” to nations that had never been God's people. The Latter-day Saint edition's footnote on 2:23 links the passage, and 1 Peter 2:10 makes a similar use (see ch. 2).",
+          "cite": "Romans 9:24–26; Hosea 2:23c"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus of Lyons",
+          "date": "c. AD 180",
+          "text": "Irenaeus takes the marriage as a real act through which the prophet prophesied. Hosea's wife of whoredoms foretold that God would take a church out of sinful humanity and sanctify it “by fellowship with His Son,” as the woman was sanctified by her union with the prophet. The children's names, he adds, show that those who were not a people would become a people, as the apostle says.",
+          "cite": "Against Heresies 4.20.12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, Reply to Faustus",
+          "date": "c. AD 400",
+          "text": "The Manichaean teacher Faustus listed Hosea's children by a prostitute among the Old Testament's disgraces, worse because God commanded it. Augustine answers that a harlot leaving her trade to become a chaste wife offends no Christian, citing Jesus's word that harlots go into the kingdom before the self-righteous (Matthew 21:31). The marriage, he says, was good for the woman and a sign of a larger truth.",
+          "cite": "Reply to Faustus 22.5, 80"
+        },
+        {
+          "group": "early-christian",
+          "source": "Thomas Aquinas",
+          "date": "c. AD 1270",
+          "text": "Aquinas uses Hosea as a test case for whether God can change the natural law. His answer is that Hosea committed neither adultery nor fornication, because he took a woman who was his by the command of God, the author of marriage. The commandments themselves do not change; what changes is whether a given act falls under them.",
+          "cite": "Summa Theologiae I–II q. 94 a. 5 obj. 2; q. 100 a. 8 ad 3"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Speaking as a wronged husband, the LORD tells the children to plead with their mother, for she is no longer his wife. She has chased lovers she believes give her bread and water, wool and flax, oil and drink, never knowing that the grain, wine and oil were his gifts, spent on Baal. He will hedge her way with thorns, take back the harvest, silence her feasts and expose her before her lovers. Then the threat becomes courtship. He will lead her into the wilderness, speak to her heart, make the valley of Achor a door of hope and betroth her to himself for ever, and the children's names from ch. 1 are reversed.\n\nNotice the three “therefore”s (vv. 6, 9, 14). The first two bring punishment. The third stands where a reader expects the worst, and it brings wooing.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (1:1). The poem speaks in the LORD's voice, with the marriage of ch. 1 as its picture."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, about 755–715 BC. The Baal worship and the full harvests of vv. 5–13 fit Israel before Samaria fell in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The Hebrew Bible begins the chapter at KJV 1:10, so KJV 2:1–23 = Hebrew 2:3–25 and Jewish sources cite v. 19 as 2:21."
+        },
+        {
+          "label": "First audience",
+          "text": "Israel, addressed first as the children who must confront their mother (v. 2) and then as the bride herself."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jeremiah 2–3 and Ezekiel 16 and 23 develop the same marriage picture. Romans 9:25 and 1 Peter 2:10 take up v. 23."
+        }
+      ],
+      "hermeneutics": "*Baal* was both a god's title and the ordinary word for a husband. The storm god Hadad, worshiped from Ugarit to Tyre, was called Baal, “lord,” and the same word names a woman's husband in Israel's own law (Exodus 21:22; Deuteronomy 24:4). Some Israelites used it of the LORD. One of David's warriors was named Bealiah, “Yah is lord” (1 Chronicles 12:5), and David's son Eliada (2 Samuel 5:16) appears as Beeliada in 1 Chronicles 14:7. Verse 16 shuts that door. Israel is to call God “my husband” and never again “my baal,” and v. 17 takes the Baals' names out of her mouth altogether.\n\nCanaanite religion credited Baal with the rain. In the Ugaritic myths (14th–13th century BC), when Death swallows him the fields dry up, and his return brings fertility back. In the hill country, where a year's grain hung on rain at the right season, farmers had every reason to court him. Verse 5 lists what Israel thought the lovers gave: bread and water, wool and flax, oil and drink, the whole yield of a farm. Verses 8–9 answer that the grain, wine and oil were the LORD's, to be taken back “in the time thereof,” at harvest. Verses 21–22 then picture the rain restored as a chain of answers, from God to the sky, the sky to the earth, the earth to the grain.\n\nBetrothal was a legal bond sealed by a payment from the groom to the bride's family (Genesis 34:12; Exodus 22:16–17; 1 Samuel 18:25), and a betrothed woman was already called a man's wife (Deuteronomy 22:23–24). In vv. 19–20 the LORD betroths Israel in righteousness, judgment, lovingkindness, mercies and faithfulness. Many commentators read the list as the bride-price, paid by God himself, and the result of the payment is that “thou shalt know the LORD.”",
+      "breakdown": [
+        {
+          "range": "2:1",
+          "label": "Call your brothers Ammi and your sisters Ruhamah"
+        },
+        {
+          "range": "2:2-5",
+          "label": "Plead with your mother: she went after her lovers"
+        },
+        {
+          "range": "2:6-8",
+          "label": "Hedged with thorns: she did not know who gave the grain"
+        },
+        {
+          "range": "2:9-13",
+          "label": "Harvest taken back, feasts ended, the days of Baalim punished"
+        },
+        {
+          "range": "2:14-15",
+          "label": "Allured into the wilderness: Achor a door of hope"
+        },
+        {
+          "range": "2:16-17",
+          "label": "Ishi, not Baali: Baal's names removed"
+        },
+        {
+          "range": "2:18-20",
+          "label": "Covenant of peace; betrothed for ever"
+        },
+        {
+          "range": "2:21-23",
+          "label": "Heaven, earth and grain answer; the names reversed"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the poem moves through three “therefore”s and three “in that day”s.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:2-5",
+            "text": "The charge: she is not my wife"
+          },
+          {
+            "label": "2",
+            "ref": "2:6-8",
+            "text": "Therefore: her way hedged"
+          },
+          {
+            "label": "3",
+            "ref": "2:9-13",
+            "text": "Therefore: the gifts taken back"
+          },
+          {
+            "label": "4",
+            "ref": "2:14-15",
+            "text": "Therefore: allured and spoken to"
+          },
+          {
+            "label": "5",
+            "ref": "2:16-23",
+            "text": "In that day: new name, covenant, betrothal, answer"
+          }
+        ],
+        "notes": [
+          "**Counted words:** “therefore” (*laken*) opens vv. 6, 9 and 14, and “in that day” opens vv. 16, 18 and 21. The verb translated “hear” in vv. 21–22 means “answer” and comes five times; it is the same verb as “she shall sing” in v. 15.",
+          "**Threats undone:** the wilderness of v. 3 becomes the place of courtship in v. 14; the grain, wine and oil taken back in v. 9 answer Jezreel in v. 22; the mercy refused in v. 4 is given in v. 23, together with “my people.”",
+          "Jezreel means “God sows,” and v. 23 plays on it: “I will sow her unto me in the earth.”"
+        ]
+      },
+      "unit": {
+        "current": [
+          "children",
+          "betrothal"
+        ],
+        "notes": [
+          "Verse 1 closes the story of the children by handing on their reversed names. The poem of the unfaithful wife begins at v. 2 and runs to v. 23; ch. 3 goes back to prose, with Hosea told to love an adulteress again, so 2:2–3:5 forms the second half of the marriage section.",
+          "**Looking back:** v. 15 recalls “the days of her youth” and the song at the Sea (Exodus 15:1, 20), and Jeremiah 2:2 uses the same memory of a bride following God in the wilderness. **Looking forward:** the covenant of v. 18 is footnoted to the new covenant of Jeremiah 31:31–34."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading summarizes the chapter in two steps: worship of false gods brings judgment, and in the last days Israel will be reconciled to God and become his people. The footnote on “covenant” in v. 18 points to Jeremiah 31:33, Mormon 5:20 and D&C 45:9 and to the Topical Guide on the Millennium, and “betroth” in v. 19 points to the Abrahamic covenant. The note on “know” in v. 20 links John 17:3, where knowing God is life eternal.",
+          "cite": "Hosea 2 heading; 2:18a, c; 2:19a; 2:20a"
+        },
+        {
+          "group": "restoration",
+          "source": "Mormon 5:20; Doctrine and Covenants 45:9",
+          "date": "c. AD 385; revealed March 1831",
+          "text": "The two passages linked to v. 18 carry Hosea's covenant into Latter-day Saint scripture. Mormon foresees that after his people's descendants are scattered by the Gentiles, the Lord will remember “the covenant which he made unto Abraham” and all Israel. In D&C 45 the Lord says he has sent his everlasting covenant into the world as a light and a standard, for the Gentiles to seek, which reads Hosea's renewed marriage as a covenant reopened in the latter days.",
+          "cite": "Mormon 5:20; D&C 45:9; Hosea 2:18a"
+        },
+        {
+          "group": "jewish",
+          "source": "Haftarah for Bamidbar",
+          "date": "synagogue lectionary",
+          "text": "Hebrew Hosea 2:1–22, KJV 1:10–2:20, is read after the Torah portion that opens the book of Numbers. The links are on the surface: the portion counts Israel in a census, and the reading opens with Israel as uncountable as the sand; the portion's name, *Bamidbar*, means “in the wilderness,” and the reading brings the bride into the wilderness (v. 14). It ends with the betrothal and leaves off the last three verses, which repeat the reversal of the names already heard at its opening. The portion usually falls on the Sabbath before Shavuot, the feast of the giving of the Torah, so the betrothal is heard on the eve of Sinai.",
+          "cite": "Haftarah for Parashat Bamidbar (Numbers 1:1–4:20)"
+        },
+        {
+          "group": "jewish",
+          "source": "Siddur, order of tefillin",
+          "date": "later liturgical custom",
+          "text": "Each weekday morning, as a worshiper winds the strap of the arm tefillin around the middle finger, the prayer book directs him to say vv. 19–20 (Hebrew 2:21–22), “I will betroth thee unto me for ever.” The strap circles the finger like a ring, and the words make the daily binding a renewal of the betrothal. Both the Ashkenazi and the Edot HaMizrach rites print the verses at that point. The tefillin themselves hold Torah passages on binding God's words to the hand (Deuteronomy 6:8), so the betrothal words go with the binding.",
+          "cite": "Siddur Ashkenaz, Shacharit, Tefillin; Siddur Edot HaMizrach, Order of Tefillin"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Pesachim 87a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yohanan explains the two names of v. 16 by the two stages of a Jewish marriage. Israel will call God “my husband” like a bride already living in her father-in-law's house, close to her husband, and not “my master” like a betrothed bride still at her father's house. Rashi adds his own contrast: one name speaks of love and youth, the other of mastery and fear.",
+          "cite": "b. Pesachim 87a; Rashi on Hosea 2:16 (Hebrew 2:18)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic paraphrase turns the wooing of v. 14 into Sinai. God will bring Israel under the Torah, work miracles for her as he did in the wilderness, and speak comfort to her heart through his servants the prophets. In v. 16 it drops the marriage words and says simply that Israel will turn to God's worship and no longer serve the idols of the nations.",
+          "cite": "Targum Jonathan on Hosea 2:14, 16 (Hebrew 2:16, 18)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the valley of Achor, the valley of “trouble” where Achan was stoned (Joshua 7:24–26), as the depth of exile. Out of those troubles, he says, Israel will take heart to return, so the place of trouble becomes the door of hope. He takes the vineyards of the same verse with the Targum as leaders given back to the people.",
+          "cite": "Rashi on Hosea 2:15 (Hebrew 2:17)"
+        },
+        {
+          "group": "jewish",
+          "source": "Deuteronomy Rabbah; Rashi",
+          "date": "c. AD 900; 11th century",
+          "text": "The midrash counts four jewels in vv. 19–20. Israel brings two, righteousness and judgment, and God brings two, lovingkindness and mercies, and God says that together they will be made into a crown for Israel's head. Rashi divides the verse the same way: righteousness and judgment are what Israel practices, and lovingkindness and mercy are what God gives in return.",
+          "cite": "Deuteronomy Rabbah 3:7; Rashi on Hosea 2:19 (Hebrew 2:21)"
+        },
+        {
+          "group": "early-christian",
+          "source": "1 Peter 2:9–10",
+          "date": "1st century AD",
+          "text": "Peter writes to Christians scattered through Asia Minor that they are a chosen generation and a royal priesthood. Those who “in time past were not a people” are now the people of God, and those who had not obtained mercy now have it, so both names of v. 23 are used. Like Paul in Romans 9:25 (see ch. 1), he applies Hosea's restored Israel to believers gathered in Christ.",
+          "cite": "1 Peter 2:9–10; Romans 9:25"
+        },
+        {
+          "group": "early-christian",
+          "source": "Second Council of Constantinople",
+          "date": "AD 553",
+          "text": "The council's final sentence, condemning the writings of Theodore of Mopsuestia and others, rests its confidence on two promises about the church. One is Christ's word that the gates of hell will not prevail; the other is v. 20, “I will betroth thee unto me in faithfulness.” The bishops read Hosea's bride as the church, kept faithful by God against heresy, a reading of the marriage that runs back through Irenaeus (see ch. 1).",
+          "cite": "Second Council of Constantinople, Sentence against the Three Chapters"
+        }
+      ]
+    },
+    "3": {
+      "overview": "The LORD sends Hosea again: “Go yet, love a woman beloved of her friend, yet an adulteress,” as the LORD loves Israel while they turn to other gods. Hosea buys her for fifteen pieces of silver and a homer and a half of barley. He tells her to stay with him many days, faithful to no other man, and he will wait the same way for her. So Israel will live many days without king or prince, sacrifice or pillar, ephod or teraphim, and afterward return to seek the LORD their God and David their king in the latter days.\n\nThe woman is not named. Most readers take her to be Gomer, bought back after she left; others think a second woman is meant. Either way, notice the order: love comes first (v. 1), then a long wait (v. 3), and only after that the return (v. 5).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea, now telling his own story (“the LORD unto me,” v. 1), after the third-person account of ch. 1."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, about 755–715 BC. Verse 4's loss of king and sacrifice looks toward Samaria's fall in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose: a sign-act told by the prophet (vv. 1–3) and its meaning (vv. 4–5)."
+        },
+        {
+          "label": "First audience",
+          "text": "The northern kingdom, which had kept its own kings and shrines apart from David's house since Jeroboam I (1 Kings 12:16–29)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Hosea 1:2–3, the first marriage. Jeremiah 30:9 and Ezekiel 34:23–24 also promise “David their king” or “my servant David.”"
+        }
+      ],
+      "hermeneutics": "Hosea paid in silver and grain because Israel had no coins. Silver was weighed out by the shekel, and coins did not come into use in the land until the Persian period, so a price could mix metal and produce. Hosea gives fifteen shekels and a homer and a *lethech* of barley, a homer and a half; the homer was a large dry measure, traditionally a donkey's load. Many commentators reckon the whole at about thirty shekels, the price the law sets on a slave (Exodus 21:32), and the verb of v. 2 is the ordinary word for buying. Whoever held a claim on her, she came home only after a payment.\n\nVerse 4 lists what Israel used to meet and consult its God, in three pairs: king and prince, sacrifice and pillar (KJV “image”), ephod and teraphim. Standing stones stood in Israelite and Judean shrines even though Deuteronomy 16:22 forbids them; in the holy room of the fortress shrine at Arad, excavated by Yohanan Aharoni from 1962, one or two stood behind two incense altars. The ephod was a priest's garment used in seeking oracles, and teraphim were household images (Genesis 31:19; 1 Samuel 19:13), found together in Micah's shrine (Judges 17:5). Hosea removes the legitimate and the forbidden together, so the “many days” mean an Israel stripped of every way it had of asking God anything.\n\nThe “flagons of wine” of v. 1 are raisin cakes, pressed cakes of dried grapes. David handed them to the crowd when the ark came to Jerusalem (2 Samuel 6:19, again “a flagon of wine” in the KJV), and the Song asks for them as refreshment (Song of Solomon 2:5). Here they go with “other gods,” the food of shrine festivals, and the verse sets the LORD's love beside Israel's love of a feast.",
+      "breakdown": [
+        {
+          "range": "3:1",
+          "label": "Love an adulteress, as the LORD loves Israel"
+        },
+        {
+          "range": "3:2",
+          "label": "Bought for fifteen silver pieces and barley"
+        },
+        {
+          "range": "3:3",
+          "label": "Many days of waiting, faithful on both sides"
+        },
+        {
+          "range": "3:4",
+          "label": "Israel without king, sacrifice, pillar, ephod or teraphim"
+        },
+        {
+          "range": "3:5",
+          "label": "Afterward: seeking the LORD and David their king"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: a sign-act (vv. 1–3) and its meaning (vv. 4–5), joined by “abide… many days.”",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "3:1-2",
+              "text": "Hosea loves and buys back the adulteress"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "3:1",
+              "text": "The LORD loves Israel, who turn to other gods"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "3:3",
+              "text": "She abides many days with no other man"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "3:4",
+              "text": "Israel abides many days without king or altar"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "3:3",
+              "text": "So will I also be for thee"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "3:5",
+              "text": "Afterward Israel returns and seeks the LORD"
+            }
+          }
+        ],
+        "notes": [
+          "**Love, four times:** v. 1 uses the root *'ahav* four times, for Hosea's love, the woman “beloved” of another, the LORD's love, and Israel's love of raisin cakes.",
+          "**Six losses, three returns:** v. 4 names three pairs (king and prince, sacrifice and pillar, ephod and teraphim); v. 5 answers with three objects of seeking: the LORD their God, David their king, and his goodness. The Hebrew of v. 5 says they will come “trembling” to the LORD; the KJV has “fear.”"
+        ]
+      },
+      "unit": {
+        "current": "betrothal",
+        "notes": [
+          "The chapter closes the marriage section (chs. 1–3). It returns to prose after the poem of ch. 2 and finishes the story begun in 1:2, now in Hosea's own voice. Chapter 4 opens a new collection with a fresh summons, “Hear the word of the LORD” (4:1).",
+          "**Looking back:** the six losses of v. 4 undo what Jeroboam I set up when Israel broke from David's house (1 Kings 12:16–33). **Looking forward:** the hope of “David their king” returns in Jeremiah 30:9 and Ezekiel 34:23–24."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as a promise that Israel will seek and return to the Lord and “receive of His goodness in the latter days.” The footnote on “David” sends the reader to Ezekiel 34:23–24, the one shepherd David. The note on “latter days” points back to Moses' warning in Deuteronomy 31:29 that evil would befall Israel in the latter days, so the same phrase covers both the fall and the return.",
+          "cite": "Hosea 3 heading; 3:5b, c; Ezekiel 34:23–24; Deuteronomy 31:29"
+        },
+        {
+          "group": "restoration",
+          "source": "2 Nephi 6:11; Doctrine and Covenants 113:10",
+          "date": "c. 559–545 BC, published 1830; March 1838",
+          "text": "The footnote on “seek” in v. 5 joins two Restoration passages to Hosea's return. Jacob, quoting an angel, says the Jews will be scattered, smitten and hated, yet gathered again to their lands “when they shall come to the knowledge of their Redeemer.” Joseph Smith's answer in D&C 113 reads Isaiah's call to Zion as the scattered remnants exhorted to return to the Lord, with the promise of revelation if they do. Both share Hosea's sequence of a long scattering, then a seeking that God answers.",
+          "cite": "2 Nephi 6:11; D&C 113:10; Hosea 3:5a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic paraphrase makes “David their king” the Messiah. Israel will return, seek the worship of the LORD their God, and obey the Messiah son of David their king, and the goodness of v. 5 becomes the good that will come to them at the end of days. On v. 2 it turns the price into history: God redeemed Israel on the fifteenth of Nisan, made silver shekels an atonement for their souls, and asked only an omer of barley as an offering.",
+          "cite": "Targum Jonathan on Hosea 3:2, 5 (Rashi on 3:2 quotes the 3:2 rendering)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi notes that fifteen is the date of the Exodus in Nisan and that a homer and a half of barley is forty-five measures, a reading he credits to the Pesikta. On v. 5 he cites Rabbi Shimon bar Yohai: under Rehoboam the northern tribes rejected three things, the kingdom of heaven, the house of David and the Temple. Israel will see no good sign, the teaching goes on, until they seek all three, and v. 5 names them in order.",
+          "cite": "Rashi on Hosea 3:2, 5; Midrash Samuel 13:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Megillah 17b–18a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud explains the order of the blessings in the Amidah, the standing prayer said three times a day. Once Jerusalem is rebuilt, David comes, as v. 5 says: “Afterward shall the children of Israel return, and seek… David their king.” So the blessing for the kingdom of David's line follows the blessing for building Jerusalem, and the blessing for hearing prayer comes after both.",
+          "cite": "b. Megillah 17b–18a"
+        },
+        {
+          "group": "jewish",
+          "source": "Abraham ibn Ezra",
+          "date": "12th century",
+          "text": "Ibn Ezra divides v. 4 between true and false worship: sacrifice and ephod belong to God, pillar and teraphim to Baal and the idols. He reports the Karaite Yefet ben Ali, who held that a pillar was not forbidden in itself, and he answers objections that the Hasmonean kings broke the “many days” without a king, since they were not of the tribe of Judah. As in ch. 1, he takes the command to love the woman as given in prophetic vision.",
+          "cite": "Ibn Ezra on Hosea 3:1, 4"
+        },
+        {
+          "group": "jewish",
+          "source": "David Kimhi (Radak)",
+          "date": "c. AD 1200",
+          "text": "Radak, writing in Provence, reads v. 4 as a description of his own time. These are the days of the exile we are in today, he says: no king or prince of Israel, Israel under the rule of the nations, no sacrifice to God and no pillar to idols, no ephod to tell the future and no teraphim either. The verse thus held for medieval Jews in the same way Augustine saw it hold for the Jews of his day.",
+          "cite": "Radak on Hosea 3:4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine, who admits that Hosea is hard work to understand, quotes vv. 4–5 as the plainest of prophecies. He sees v. 4 fulfilled in the Jews of his own day, living without king, sacrifice or priesthood, and asks “Who does not see that the Jews are now thus?” In v. 5 David the king is Christ, of David's seed according to the flesh (Romans 1:3), and the return is the Jews' future turning to him.",
+          "cite": "City of God 18.28"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory of Nazianzus",
+          "date": "c. AD 362",
+          "text": "Explaining why he had fled ordination, Gregory argues that leadership in the church cannot simply be refused by everyone. Without rulers and priests, he asks, where would God be worshiped, if there were neither king, nor governor, nor priesthood, nor sacrifice, words taken from v. 4. The losses Hosea threatened as punishment become for Gregory a picture of a church left without its ministers, and so an argument that someone must accept the office he himself had run from.",
+          "cite": "Oration 2.4"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The LORD brings a charge against the people of the land: no truth, no mercy, no knowledge of God, only swearing, lying, killing, stealing and adultery, until the land itself mourns and even the fish are taken away. The blame falls hardest on the priest. He has rejected knowledge and forgotten the law, so God will reject him and forget his children; the priests feed on the people's sin, and it will be “like people, like priest.” The people ask counsel of wood, sacrifice on hilltops under shady trees, and their daughters and brides go astray, yet God will not punish the women while the men go off with harlots at the shrines. Judah is warned away from Gilgal and Beth-aven, and Ephraim, joined to idols, is left alone.\n\nNotice v. 4: “let no man strive, nor reprove another.” The quarrel is God's to bring, and it is aimed at the priest.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea (1:1). Chapters 4–14 are collected oracles with no further story about the prophet's family."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. Many scholars place chs. 4–14 in the unrest after Jeroboam II, from about 750 BC to Samaria's fall in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The “controversy” of v. 1 is a legal dispute, the word used for a case brought at law."
+        },
+        {
+          "label": "First audience",
+          "text": "Israel's people and especially its priests (vv. 4–10); Judah is warned in v. 15."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jeremiah 7:9 (a similar list of commandments broken); Isaiah 24:2 (“as with the people, so with the priest”); Amos 4:4 and 5:5 (Gilgal and Bethel)."
+        }
+      ],
+      "hermeneutics": "Israel's priests lived partly on the sin offerings. The law gave the meat of most sin offerings to the officiating priest, to be eaten in the holy place (Leviticus 6:26). Verse 8 says the priests “eat up the sin of my people” and set their heart on the people's iniquity: the more the people sinned, the more the priests ate. A priesthood fed by offerings had little reason to teach a law that would shrink its own supply, which is the charge of v. 6, “thou hast forgotten the law of thy God.”\n\n“Their staff declareth unto them” (v. 12) describes divination with pieces of wood. Israel's neighbors read the future from rods and arrows. Herodotus reports that Scythian diviners laid out bundles of willow wands and spoke their oracles as they set the rods down one by one (Histories 4.67), and Ezekiel pictures Nebuchadnezzar shaking arrows at a crossroads (Ezekiel 21:21). Israel had its own sanctioned ways of asking God, the priest's ephod and the lot. Hosea's people now put their questions to a stick, the same wood they carved into idols.\n\nGilgal and Bethel were the great sanctuaries of the north. Jeroboam I set a golden calf at Bethel (1 Kings 12:28–29), and in Hosea's own day Amos was ordered away from it because it was “the king's chapel” (Amos 7:13). Hosea renames it Beth-aven, “house of wickedness” for “house of God,” borrowing the name of a village nearby (Joshua 18:12). Worshipers at such shrines swore by the god of the place, and Amos mocks the oath “Thy god, O Dan, liveth” (Amos 8:14). Verse 15 forbids even the right oath, “The LORD liveth,” when it is sworn at Bethel.",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "The LORD's controversy: no truth, mercy or knowledge"
+        },
+        {
+          "range": "4:4-6",
+          "label": "Against the priest: knowledge rejected, children forgotten"
+        },
+        {
+          "range": "4:7-10",
+          "label": "Priests feeding on sin: like people, like priest"
+        },
+        {
+          "range": "4:11-14",
+          "label": "Wood, staffs and hilltop shrines; daughters left unpunished"
+        },
+        {
+          "range": "4:15-16",
+          "label": "Judah warned from Gilgal and Beth-aven"
+        },
+        {
+          "range": "4:17-19",
+          "label": "Ephraim joined to idols: let him alone"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a charge against the whole land (vv. 1–3) narrows to the priests (vv. 4–10) and then the shrines (vv. 11–19).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-3",
+            "text": "The land: no knowledge of God"
+          },
+          {
+            "label": "2",
+            "ref": "4:4-10",
+            "text": "The priest: knowledge rejected"
+          },
+          {
+            "label": "3",
+            "ref": "4:11-14",
+            "text": "The shrines: a spirit of whoredoms"
+          },
+          {
+            "label": "4",
+            "ref": "4:15-19",
+            "text": "Judah warned, Ephraim abandoned"
+          }
+        ],
+        "notes": [
+          "**The commandments:** v. 2 lists five crimes, and three of its verbs are the Decalogue's own words for murder, stealing and adultery (Exodus 20:13–15).",
+          "**Measure for measure:** v. 6 answers each sin with its match: “thou hast rejected knowledge, I will also reject thee”; “thou hast forgotten the law… I will also forget thy children.” “Knowledge” (*da'at*) comes in v. 1 and twice in v. 6.",
+          "**Counted words:** the root for whoredom comes ten times in vv. 10–18 (KJV “whoredom,” “whoring,” “whores,” “harlot”)."
+        ]
+      },
+      "unit": {
+        "current": "no-knowledge",
+        "notes": [
+          "“Hear the word of the LORD” (v. 1) opens the second half of the book, the oracles of chs. 4–14, after the marriage section ends at 3:5. The first collection, “No knowledge of God,” runs to 7:16; ch. 5 opens with a parallel summons, “Hear ye this, O priests,” and continues the case.",
+          "**Looking back:** the knowledge missing in v. 1 is what the betrothal promised: “thou shalt know the LORD” (2:20). **Looking forward:** the theme returns in 6:6, where God desires “the knowledge of God more than burnt offerings.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "Aramaic, final form c. 4th–5th century AD; 11th century",
+          "text": "The Targum makes v. 12 plainly about idols: the people ask of an image of wood, and the diviners of their staff tell them what to do. Rashi follows it, taking the “stocks” as a wooden idol, and adds that the people listen to whatever the prophets of Baal declare in the idols' name. Both readings set the wood of v. 12 beside the sacred trees of v. 13, so that the same timber shades the altar and answers the worshiper.",
+          "cite": "Targum Jonathan on Hosea 4:12; Rashi on Hosea 4:12"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "On v. 15 the Targum drops Hosea's insult and names the place outright: the people are not to go up to Bethel. It also changes the oath, so that the warning is against swearing falsely by the living LORD. The translators read Hosea's objection as perjury at a shrine, and they kept the sanctuary's real name before their listeners.",
+          "cite": "Targum Jonathan on Hosea 4:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma 38b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Two rabbis turn v. 6 into warnings for students of Torah. Rabbi Elazar says that one who lets his learning slip from memory brings exile on his children, because God says “I will also forget thy children.” Rabbi Abbahu says such a person is lowered from his standing, citing the first half of the verse: rejected knowledge means rejection from service.",
+          "cite": "b. Yoma 38b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Why should children be forgotten for their parents' neglect of the law? Rashi answers from a midrash: at Sinai Israel offered its children as sureties that the Torah would be kept. When the parents forget the law, the pledge is called in. He cites the Tanhuma and Midrash Tehillim for the story.",
+          "cite": "Rashi on Hosea 4:6; Tanhuma, Vayigash 2; Midrash Tehillim 8:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "Aramaic, final form c. 4th–5th century AD; 11th century",
+          "text": "Both explain the “backsliding heifer” of v. 16 as an animal spoiled by plenty. The Targum compares Israel to a fattened ox that kicks, rebelling because of too much good, and Rashi says Israel strayed through an abundance of food and drink. God will now feed it like a lamb in a wide, bare place, a thin pasture after the stall.",
+          "cite": "Targum Jonathan on Hosea 4:16; Rashi on Hosea 4:16"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah 38:6",
+          "date": "c. AD 400–500",
+          "text": "Explaining why the builders of Babel were scattered and not destroyed, the midrash praises peace. Rabbi Judah the Prince says that even when Israel worships idols, if there is peace among them God says, as it were, that he cannot touch them, quoting “Ephraim is joined to idols: let him alone” (v. 17). Once they are divided, the punishment of 10:2 follows, where their heart is divided and they are found faulty. The lesson the midrash draws is that peace is great and quarreling is hateful.",
+          "cite": "Genesis Rabbah 38:6; Hosea 10:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sotah 49a",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Ile'a bar Yeverekhya warns that when two Torah scholars in one city quarrel over the law instead of treating each other kindly, one will die and the other go into exile. His proof joins the law of the unintentional slayer, who kills “unawares,” in Hebrew “without knowledge” (Deuteronomy 4:42), to v. 6, “my people are destroyed for lack of knowledge.” Knowledge in both verses, he says, means Torah, so scholars who fight lack it.",
+          "cite": "b. Sotah 49a; Deuteronomy 4:42"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyprian of Carthage",
+          "date": "c. AD 252",
+          "text": "During a plague and drought, Demetrian, a pagan official, blamed the Christians for the empire's troubles. Cyprian answers with vv. 1–3 in full: the land mourns and its creatures languish because there is no truth, mercy or knowledge of God in it. God is angry, he says, because he is neither known nor feared, and the disasters are his scourges on a world that will not turn.",
+          "cite": "To Demetrian 9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "In his lecture to candidates for baptism on the Incarnation, Cyril lists v. 2's cursing, stealing, adultery and murder among proofs that the prophets could not heal Israel. They lamented that they could not overcome the disease, he says, so the wound of human nature needed the Lord himself to come down. Hosea's charge becomes a step in the argument for why God became man.",
+          "cite": "Catechetical Lecture 12.6–7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory of Nazianzus",
+          "date": "AD 381",
+          "text": "In his farewell to the council at Constantinople, Gregory imagines God answering those who had held the city's churches against the creed of Nicaea. Their grand buildings mean nothing to God beside pure teaching, and he ends God's speech with v. 6, the rejection of those who rejected him. The priest of Hosea's charge becomes the heretical clergy of Gregory's own city, who had kept the buildings and lost the faith. Gregory was resigning the see as he spoke.",
+          "cite": "Oration 42.8"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great, Pastoral Rule",
+          "date": "c. AD 590",
+          "text": "Gregory warns bishops against sinking into the worldly business they are meant to correct in others. That, he says, is what the Lord threatened in v. 9, “like people, like priest”: the priest becomes as the people when a man with a spiritual office acts like those still caught in earthly pursuits. He follows it with Lamentations 4:1, the gold grown dim and the stones of the sanctuary poured out in the streets.",
+          "cite": "Pastoral Rule 2.7"
+        }
+      ]
+    },
+    "5": {
+      "overview": "The LORD summons the priests, the house of Israel and the king's house: they have been a snare at Mizpah and a net spread on Tabor. He knows Ephraim, whose deeds will not let it return, for a spirit of whoredoms is in them. They will bring their flocks and herds to seek him and not find him. An alarm sounds at Gibeah, Ramah and Beth-aven; Ephraim will be desolate, and Judah's princes, like men who move boundary stones, will feel his wrath. When Ephraim saw his sickness and Judah his wound, Ephraim went to Assyria and sent to king Jareb, who could not heal them. God will be a moth and rottenness to them, then a lion that tears and goes away, until they seek his face.\n\nNotice that Judah is no longer spared. In 1:7 Judah was promised mercy; here Judah falls with Israel (v. 5) and is named beside Ephraim at every blow (vv. 10, 12–14).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea (1:1). The chapter continues the oracles that begin in 4:1."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. Many scholars set vv. 8–15 in the Syro-Ephraimite war and Tiglath-pileser III's western campaigns of 734–732 BC (2 Kings 15:29; 16:5–9)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry: a summons to judgment (vv. 1–7), then an alarm call and oracle (vv. 8–15). The “cornet” of v. 8 is the *shofar*, the ram's horn."
+        },
+        {
+          "label": "First audience",
+          "text": "Israel's priests, people and royal house (v. 1), with Judah named from v. 5 on."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 15:19–20 (Menahem's tribute), 16:5–9 (Ahaz buys Assyrian help) and 17:3–4 (Hoshea's tribute). Isaiah 7 tells the same war from Jerusalem."
+        }
+      ],
+      "hermeneutics": "About 734 BC Pekah of Israel and Rezin of Damascus marched on Jerusalem to force Ahaz of Judah into their league against Assyria (2 Kings 16:5; Isaiah 7:1–9). Ahaz sent silver and gold to Tiglath-pileser, who crushed Damascus and stripped Israel's north and east (2 Kings 15:29; 16:7–9). In 1919 Albrecht Alt argued that vv. 8–15 follow this war closely, and many have accepted his reading. Gibeah, Ramah and Beth-aven lie one after another on the road north from Jerusalem into Benjamin, roughly three, five and eleven miles out, the route a Judean army would take to win back the border land. The alarm of v. 8 then sounds town by town as Judah's counterattack moves north, and the princes who “remove the bound” (v. 10) are Judah's leaders taking Israelite fields while Israel is down. Deuteronomy curses anyone who moves a neighbor's landmark (Deuteronomy 19:14; 27:17), so the charge makes Judah's war a crime against a brother.\n\nAssyrian kings called themselves *šarru rabû*, “great king,” at the head of their titles, and the Rabshakeh uses the same title in Hebrew outside Jerusalem (2 Kings 18:19). The KJV's “king Jareb” (v. 13; again 10:6) takes the Hebrew *melek yarev* as a name, but no Assyrian king was called Jareb. Many scholars divide the same letters differently as *malki rav*, “the great king,” the Assyrian's own title. Read that way, the verse names a policy every listener knew: Menahem had paid the Assyrian king a thousand talents of silver to keep his throne (2 Kings 15:19), and Ahaz had sent the Temple's silver for help against Israel (16:8). The medicine Hosea mocks is tribute, and it cannot close the wound.",
+      "breakdown": [
+        {
+          "range": "5:1-2",
+          "label": "Priests and king summoned: a snare at Mizpah, a net on Tabor"
+        },
+        {
+          "range": "5:3-4",
+          "label": "I know Ephraim: a spirit of whoredoms within"
+        },
+        {
+          "range": "5:5-7",
+          "label": "Seeking with flocks and herds, and not finding him"
+        },
+        {
+          "range": "5:8-9",
+          "label": "Alarm at Gibeah, Ramah and Beth-aven"
+        },
+        {
+          "range": "5:10-12",
+          "label": "Judah's princes move the boundary; moth and rottenness"
+        },
+        {
+          "range": "5:13",
+          "label": "The sick go to Assyria and king Jareb"
+        },
+        {
+          "range": "5:14-15",
+          "label": "The lion tears and withdraws until they seek his face"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a summons (vv. 1–7) and an alarm (vv. 8–15), framed by seeking God and not finding (v. 6) and seeking his face (v. 15).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1-7",
+            "text": "Summons: leaders who snare, a people who cannot return"
+          },
+          {
+            "label": "2",
+            "ref": "5:8-12",
+            "text": "Alarm: war on the border, wrath on both kingdoms"
+          },
+          {
+            "label": "3",
+            "ref": "5:13-15",
+            "text": "Sickness: the wrong physician, then the lion"
+          }
+        ],
+        "notes": [
+          "**Seeking and returning:** the verb “seek” comes in v. 6, where they seek and do not find, and in v. 15, where God waits until they seek his face. “Return” also comes twice: they will not frame their doings to turn to God (v. 4), so God will “return to my place” (v. 15).",
+          "**Counted names:** Ephraim comes nine times and Judah five. From v. 10 the two are paired in every image: moth and rottenness (v. 12), sickness and wound (v. 13), lion and young lion (v. 14).",
+          "**Knowing:** “I know Ephraim” (v. 3) answers “they have not known the LORD” (v. 4)."
+        ]
+      },
+      "unit": {
+        "current": "no-knowledge",
+        "notes": [
+          "A second summons, “Hear ye this, O priests” (v. 1), echoes 4:1 and carries the case against Israel's leaders into new charges. The chapter ends mid-thought: God withdraws until the people seek him, and 6:1–3 gives their answer, “Come, and let us return unto the LORD.” The unit “No knowledge of God” runs on to 7:16.",
+          "**Looking back:** in 1:7 Judah was set apart for mercy; here it shares Ephraim's sickness. **Looking forward:** going to Assyria for help returns in 7:11 and 8:9, and “king Jareb” again in 10:6."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 101:7–8",
+          "date": "revealed December 1833",
+          "text": "The footnotes on vv. 6 and 15 link Hosea's withdrawn God to a revelation given after Latter-day Saints were driven from Jackson County, Missouri. There the Lord says the Saints were slow to hearken to him, so he is slow to answer their prayers in the day of their trouble. In their peace they esteemed his counsel lightly, he adds, but “in the day of their trouble, of necessity they feel after me,” close to Hosea's seeking in affliction. Both passages describe a God who lets distress do what invitation could not.",
+          "cite": "D&C 101:7–8; Hosea 5:6a, 15b"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah 80:1",
+          "date": "c. AD 400–500",
+          "text": "Yosei of Maon preached v. 1 in his town's synagogue as a trial in three parts. God will ask the priests why they did not study Torah when they received twenty-four priestly gifts; they will answer that no one gave them anything. Israel will answer that the patriarch's household took it all, and to the house of the king God says that judgment is now turned against it. The patriarch Judah II was angry when he heard, and Resh Lakish had to placate him.",
+          "cite": "Genesis Rabbah 80:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Exodus Rabbah 15:23",
+          "date": "c. 10th–12th century (compiled)",
+          "text": "The midrash reads the end of v. 1, “judgment is toward you,” as “justice is yours.” God says he gave justice to Israel alone, as he gave them righteousness, mercy, the sabbatical and jubilee years and the commandments, and as he warns only Israel against idols. A verse that summons the priests to trial becomes a sign of election: the people who received the law are the people judged by it.",
+          "cite": "Exodus Rabbah 15:23"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the snare and net of v. 1 as a policy of Israel's kings. Sentries posted on the hills of Mizpah and Tabor stopped Israelites from making the pilgrimage to the Temple in Jerusalem. On v. 13 he identifies Ephraim's trip to Assyria with Hoshea son of Elah, Assyria's vassal who rebelled, and the appeal to king Jareb with Ahaz's bribe to Tiglath-pileser against Rezin and Pekah (2 Kings 16:8).",
+          "cite": "Rashi on Hosea 5:1, 13"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "Aramaic, final form c. 4th–5th century AD; 11th century",
+          "text": "Verse 7's “strange children” and its puzzling “now shall a month devour them” drew both readers. The Targum says they raised children from the daughters of the nations, so God will bring nations against them month after month to plunder the fruit of their land. Rashi also takes the strange children as the fruit of intermarriage, and the devouring month as Av, the month of Israel's great disasters.",
+          "cite": "Targum Jonathan on Hosea 5:7; Rashi on Hosea 5:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Jerome's Vulgate",
+          "date": "Aramaic, final form c. 4th–5th century AD; c. AD 400",
+          "text": "Neither ancient translation treats Jareb as a name. The Targum has Ephraim send to a king who would come to take vengeance for them, and Jerome's Latin, made from the Hebrew, has *regem ultorem*, “an avenging king,” both reading the word from the verb “to contend.” Radak, by contrast, suggests Jareb was the name of a city in Assyria or a second name for the country.",
+          "cite": "Targum Jonathan on Hosea 5:13; Vulgate Osee 5:13; Radak on Hosea 5:13"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah 52b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rav Huna sets two verses side by side. In 4:12 a spirit of whoredoms has caused them to err, as if it came from outside; in v. 4 the spirit of whoredoms is “in the midst of them.” The Gemara's answer is that the evil inclination first leads a person astray from without and in the end lives within, so the two chapters trace one progression from temptation to habit.",
+          "cite": "b. Sukkah 52b; Hosea 4:12"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Targum softens the image of v. 15 into the language of God's presence. God will take up his Shekhinah and return to his holy dwelling in heaven until they acknowledge that they have sinned and seek him, and when distress comes on them they will seek his fear. The lion who goes back to his den becomes the Presence withdrawn from the land.",
+          "cite": "Targum Jonathan on Hosea 5:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Jerusalem Talmud, Berakhot 4:5",
+          "date": "c. AD 400 (compiled)",
+          "text": "On how to stand in prayer, the Jerusalem Talmud sets v. 15, where God goes back to his place, against 1 Kings 9:3, where his eyes and heart remain on the Temple “perpetually.” It reconciles them in the worshiper's body: the face is lifted upward, toward the God who has withdrawn, and the eyes and heart are turned down toward the place where he still watches. Hosea's withdrawal becomes part of the posture of prayer.",
+          "cite": "y. Berakhot 4:5; 1 Kings 9:3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory of Nazianzus",
+          "date": "c. AD 362",
+          "text": "Defending his flight from ordination, Gregory says that Hosea alarms him most. The prophet tells priests and rulers that judgment belongs to them because they have been “a snare to the watchtower” and a net spread on Tabor. Gregory reads the verse in the Greek, where Mizpah, “lookout,” is translated as a watchtower, and applies it to bishops who trap the souls they are meant to guard.",
+          "cite": "Oration 2.57"
+        }
+      ]
+    },
+    "6": {
+      "overview": "A voice calls Israel to come back to the LORD: he has torn and will heal, after two days he will revive us, on the third day raise us up, and he will come as surely as dawn and the spring rain. God answers with a question, “O Ephraim, what shall I do unto thee?” Their goodness is a morning cloud and early dew. He has cut them down by the prophets, for he desires mercy and not sacrifice, the knowledge of God more than burnt offerings. Then come charges: the covenant broken “like men,” Gilead stained with blood, priests murdering on the road, whoredom in Ephraim, and a harvest set for Judah.\n\nNotice that the song of return is answered, not accepted. The people expect God to be as dependable as the seasons (v. 3), and God replies that the trouble is their own loyalty, which never lasts past the morning (v. 4).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (1:1). The chapter has no heading of its own; the song of vv. 1–3 is spoken by the people, or by the prophet in their name."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry ran from Jeroboam II of Israel into Hezekiah's reign in Judah (1:1), roughly 755–715 BC. Many scholars connect 5:8–6:6 with the war of Israel and Damascus against Judah in 734–732 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The Septuagint renders v. 6 “I will have mercy rather than sacrifice,” close to the form Jesus quotes."
+        },
+        {
+          "label": "First audience",
+          "text": "The northern kingdom (Ephraim, Israel) and Judah, addressed side by side in vv. 4, 10–11."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jesus quotes v. 6 in Matthew 9:13 and 12:7. 1 Samuel 15:22, Psalm 51:16–17 and Micah 6:6–8 set sacrifice below obedience and mercy in the same way."
+        }
+      ],
+      "hermeneutics": "Israel's farming year has two rainy seasons and a long dry summer between them. The early rain of autumn softens the ground for the plow, and the latter rain of spring fills out the grain (Deuteronomy 11:14). From about May to October almost no rain falls, and the fields depend on the dew that settles at night and burns off soon after sunrise. The song of v. 3 counts on God coming as surely as the rains. God answers with the dry-season picture (v. 4): their loyalty is a cloud at dawn and a film of dew, real at first light and gone by mid-morning.\n\nThe charges of vv. 7–9 can be read as stops along a road. Adam was a town at the Jordan near the mouth of the Jabbok, where the river stood in a heap for Joshua (Joshua 3:16), usually placed at Tell ed-Damiyeh. From that ford one route climbed east into Gilead and another west toward Shechem. The Hebrew reads “like Adam” in v. 7, but the next word is “there,” and many scholars take it as the town. Where the KJV has priests murdering “by consent” (v. 9), the Hebrew has them murdering on the road “toward Shechem.” Shechem was a city of refuge (Joshua 20:7) and the place of Joshua's covenant assembly (Joshua 24:1). Priests who preyed on travelers there turned both memories upside down.\n\nGilead had a recent crime to answer for. Pekah seized the throne by killing King Pekahiah in the palace at Samaria with fifty men of Gilead (2 Kings 15:25). A Gilead “polluted with blood” (v. 8) would sound to Hosea's hearers like the home of the men who had just murdered a king.",
+      "breakdown": [
+        {
+          "range": "5:15",
+          "label": "God withdraws until they seek his face",
+          "overflow": true
+        },
+        {
+          "range": "6:1-2",
+          "label": "Let us return: torn and healed, raised the third day"
+        },
+        {
+          "range": "6:3",
+          "label": "Know the LORD: sure as the dawn and the rains"
+        },
+        {
+          "range": "6:4-5",
+          "label": "God's reply: loyalty like dew; hewn by the prophets"
+        },
+        {
+          "range": "6:6",
+          "label": "Mercy, not sacrifice; knowledge, not burnt offerings"
+        },
+        {
+          "range": "6:7-9",
+          "label": "Covenant broken: Adam, Gilead, the road to Shechem"
+        },
+        {
+          "range": "6:10-11",
+          "label": "Whoredom in Ephraim; a harvest set for Judah"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a song of return (vv. 1–3) meets God's reply (vv. 4–6), and a list of charges follows (vv. 7–11).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-3",
+            "text": "The people's song: return and be healed"
+          },
+          {
+            "label": "2",
+            "ref": "6:4-6",
+            "text": "God's reply: what shall I do unto thee?"
+          },
+          {
+            "label": "3",
+            "ref": "6:7-10",
+            "text": "Charges: covenant, blood, whoredom"
+          },
+          {
+            "label": "4",
+            "ref": "6:11",
+            "text": "Judah's harvest"
+          }
+        ],
+        "notes": [
+          "**Loyal love:** the Hebrew *chesed* comes twice, first as Israel's “goodness” that vanishes like dew (v. 4), then as the “mercy” God desires (v. 6). The people's song never uses the word.",
+          "**Knowing:** the song promises “we shall know” and “follow on to know” (v. 3), and God asks for “the knowledge of God” (v. 6), the thing the land lacked in 4:1 and 4:6.",
+          "**Morning:** the people expect God “as the morning” (v. 3); God says their love is “as a morning cloud” (v. 4)."
+        ]
+      },
+      "unit": {
+        "current": "no-knowledge",
+        "notes": [
+          "The song answers the end of ch. 5. There God, like a lion, tears and goes away “till they … seek my face” (5:14–15); the people reply with the same verbs, he hath torn, let us return (v. 1). Many editors read 5:8–6:6 as one speech. The subsection opened with no knowledge of God in the land (4:1) and runs to the end of ch. 7.",
+          "**Looking back and forward:** Samuel told Saul that to obey is better than sacrifice (1 Samuel 15:22). Jesus twice tells his critics to learn what v. 6 means (Matthew 9:13; 12:7)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "The footnote on “revive us” (v. 2) gives the alternatives restore us to life and resurrect us, and “in his sight” is glossed “presence.” On v. 6, “mercy” is explained from the Hebrew as charity or lovingkindness and linked to Matthew 9:13 and 12:7. Two more notes give the Hebrew readings already met above: “men” may be read “Adam” (v. 7), and “in the way” is the road to Shechem (v. 9).",
+          "cite": "Hosea 6:2a–b, 6a–b, 7a, 9a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 103",
+          "date": "revealed February 1834",
+          "text": "The footnote on “heal” (v. 1) points to this revelation, given after the Saints were driven from Jackson County, Missouri. The Lord says his people were chastened for a little season because they did not hearken, and that they will begin to prevail from that very hour if they now obey. The pattern matches the song: the one who struck will bind up.",
+          "cite": "Hosea 6:1a; D&C 103:4–8"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint",
+          "date": "c. 2nd century BC",
+          "text": "The Greek translators render the end of v. 2 as we shall arise on the third day, using a verb that Greek-speaking Jews and Christians would later use for rising from the dead. Their v. 6, “I will have mercy rather than sacrifice,” uses *eleos*, mercy, for the Hebrew *chesed*, and Matthew's Greek keeps that word.",
+          "cite": "LXX Hosea 6:2, 6; Matthew 9:13"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "c. 1st–4th century AD",
+          "text": "The Aramaic paraphrase turns v. 2 into a promise of the end: God will revive us in the days of consolation that are coming, and on the day of the resurrection of the dead he will raise us up. On v. 6 it speaks of people, not abstractions: those who do acts of kindness please God more than the altar, and those who do the law of the LORD more than burnt offerings.",
+          "cite": "Targum Jonathan on Hosea 6:2, 6"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin and Rosh Hashanah",
+          "date": "c. AD 500 (compiled)",
+          "text": "The rabbis use v. 2 to measure the end of the world. Rav Ketina taught that the world lasts six thousand years and then lies desolate for one, since a day of the Lord is a thousand years. Abaye answered that it lies desolate for two thousand, because Hosea says “after two days.”",
+          "cite": "b. Sanhedrin 97a; b. Rosh Hashanah 31a"
+        },
+        {
+          "group": "jewish",
+          "source": "Avot de-Rabbi Natan",
+          "date": "c. 3rd–9th century AD",
+          "text": "Rabban Yohanan ben Zakkai and Rabbi Joshua leave Jerusalem and see the Temple in ruins. Rabbi Joshua mourns the place where Israel's sins were atoned. Yohanan answers that they still have an atonement as effective, acts of lovingkindness, and quotes v. 6. The verse became one of the grounds on which Judaism carried on without a temple.",
+          "cite": "Avot de-Rabbi Natan A 4"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah; Rashi",
+          "date": "c. AD 400–500; 11th century",
+          "text": "Rabbi Abahu reads v. 7 as “like Adam, the first man.” God put Adam in the garden, commanded him, and banished him when he disobeyed; so he brought Israel into a good land, commanded them, and drove them out, quoting the threat of 9:15 to drive them out of his house. Rashi takes the same line and adds that “there” means the good land where God had settled them.",
+          "cite": "Genesis Rabbah 19:9; Rashi on Hosea 6:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads the two days as two ages of punishment that had already passed over Israel, the destruction of the first and second temples. The third day is the building of the third temple, when God will raise Israel up. The verse becomes a history of exile and return.",
+          "cite": "Rashi on Hosea 6:2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew 9 and 12",
+          "date": "1st century AD",
+          "text": "When Pharisees object that Jesus eats with publicans and sinners, he tells them, “go ye and learn what that meaneth,” and quotes v. 6. He quotes it again when they condemn his disciples for plucking grain on the Sabbath. Both times the verse defends people the religious leaders had judged, the same use Hosea makes of it against priests.",
+          "cite": "Matthew 9:10–13; 12:1–7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Tertullian joins 5:15 to 6:1–2 and reads them as the women who came to the tomb before daybreak. Torn by the loss of their Lord, he says, they must have turned over these words between grief and hope: after two days he will revive us, on the third day raise us up. Paul's rising “the third day according to the scriptures” (1 Corinthians 15:4) has no named text, and Hosea is one that Christian writers put forward.",
+          "cite": "Against Marcion 4.43; 1 Corinthians 15:4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyprian, Testimonies",
+          "date": "c. AD 248",
+          "text": "In his handbook of proof texts, under the heading that Christ should rise again on the third day, Cyprian puts Hosea first. He sets it beside the third day at Sinai (Exodus 19:11) and Jesus's sign of Jonah, three days and nights in the heart of the earth.",
+          "cite": "Testimonies 2.25"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine finds the resurrection of Christ on the third day in v. 2, reading with the Latin that on the third day we shall rise again. He hears the believer's share in it through Colossians 3:1: “If ye then be risen with Christ.” Elsewhere he takes v. 6 to mean that God prefers one sacrifice to another, since the offerings of the law were signs and mercy is the true sacrifice.",
+          "cite": "City of God 18.28; 10.5"
+        }
+      ]
+    },
+    "7": {
+      "overview": "Whenever God moves to heal Israel, more wickedness comes to light: theft, lies, and courtiers who please the king with their crimes. The plotters are like a baker's oven, banked overnight and blazing at morning; they devour their judges, and “all their kings are fallen.” Ephraim mixes himself among the nations and is a cake never turned, gray-haired without knowing it. Like a silly dove he calls to Egypt and flies to Assyria, and God will spread his net and bring him down. They howl on their beds for grain and wine but do not cry to God, and they turn, but not to the Most High.\n\nNotice how the chapter ends where ch. 6 began. The people had sung “let us return” and promised God would “heal” them (6:1). Here God would have healed (v. 1), and Israel does return (v. 16), but like a deceitful bow the turning misses its mark.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (1:1)."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, roughly 755–715 BC (1:1). The palace plots and the courting of both Egypt and Assyria fit the last two decades of the northern kingdom, about 745–725 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry, built on similes: oven, cake, dove, net and bow."
+        },
+        {
+          "label": "First audience",
+          "text": "The court and people of Samaria (v. 1), ruled by kings who came and went by conspiracy."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 15:8–31 and 17:1–4 tell of the murdered kings and the appeals to Assyria and Egypt. Psalm 78:57 has the same “deceitful bow” as v. 16."
+        }
+      ],
+      "hermeneutics": "Of the six kings who ruled Israel after Jeroboam II, four were murdered by the man who took the throne: Zechariah by Shallum, Shallum by Menahem, Pekahiah by Pekah, and Pekah by Hoshea (2 Kings 15:10, 14, 25, 30). Hosea's “all their kings are fallen” (v. 7) is a summary of current events. The oven of vv. 4–7 is a picture of a coup. The fire is laid and left to smolder through the night while the conspirators wait, and in the morning it bursts into flame. Verse 5 sets the scene at a royal feast, “the day of our king,” when the princes are sick with wine.\n\nBread in Israel was baked in two ways the verse assumes. A household oven was a clay cylinder heated from inside, with flat loaves slapped onto its hot wall; the Hebrew word for it, *tannur*, comes three times (vv. 4, 6, 7). A simpler round cake, the *ugah* of v. 8, was laid on hot stones or in the embers and covered with ashes, like the “cake baken on the coals” brought to Elijah (1 Kings 19:6). It had to be turned. Left alone it burned black on one side and stayed raw dough on the other.\n\nThe dove's two calls follow the record. Menahem paid Assyria's king a thousand talents to keep his throne (2 Kings 15:19–20), and Hoshea, Assyria's vassal, later sent to “So king of Egypt” for help (17:3–4). Egypt was in no state to give it. The victory stela of the Kushite king Piye, from about 728 BC, lists the rival rulers who held the Delta and the Nile valley in pieces, among them Tefnakht of Sais and an Osorkon at Tanis, the two most often proposed for “So.” Ephraim was flying toward a divided Egypt while the net was spread from Nineveh.",
+      "breakdown": [
+        {
+          "range": "7:1-2",
+          "label": "When God would heal, Samaria's wickedness is exposed"
+        },
+        {
+          "range": "7:3-7",
+          "label": "Plotters like a heated oven: all their kings are fallen"
+        },
+        {
+          "range": "7:8-10",
+          "label": "Ephraim mixed among the nations: a cake not turned"
+        },
+        {
+          "range": "7:11-12",
+          "label": "A silly dove: calling to Egypt, going to Assyria"
+        },
+        {
+          "range": "7:13-15",
+          "label": "Woe: redeemed, yet they lie and howl on their beds"
+        },
+        {
+          "range": "7:16",
+          "label": "They return, but not to the Most High"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a run of similes (oven, cake, dove, bow) moves from palace plots to foreign alliances to false repentance.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "7:1-7",
+            "text": "Inside: the oven of conspiracy"
+          },
+          {
+            "label": "2",
+            "ref": "7:8-12",
+            "text": "Outside: cake, gray hairs, dove and net"
+          },
+          {
+            "label": "3",
+            "ref": "7:13-16",
+            "text": "Toward God: woe, howling, a deceitful bow"
+          }
+        ],
+        "notes": [
+          "**Healing undone:** the verb “heal” links 5:13 (Assyria “could not heal you”), 6:1 (“he will heal us”) and 7:1, where God's attempt to heal only uncovers the sickness.",
+          "**Return:** *shuv* comes twice. They “do not return to the LORD” (v. 10), and when they do return it is “not to the most High” (v. 16).",
+          "**Egypt:** the chapter opens on the palace and ends “in the land of Egypt” (v. 16), where the princes' boasting will be laughed at."
+        ]
+      },
+      "unit": {
+        "current": "no-knowledge",
+        "notes": [
+          "The chapter closes the subsection that began with no knowledge of God in the land (4:1–7:16). Ephraim “knoweth not” his own weakness (v. 9), and the false return of v. 16 answers the hopeful “let us return” of 6:1. A new summons, “Set the trumpet to thy mouth” (8:1), opens the next section.",
+          "**Looking forward:** the dove that flutters to Egypt and Assyria comes back, trembling, in 11:11, where God promises to bring them home “as a dove out of the land of Assyria.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading sums up the chapter as Israel reproved for its many sins, with Ephraim “mixed among the people.” The footnote on “cake” (v. 8) points to the twelve cakes of the shewbread in Leviticus 24:5, and the note on “destruction” (v. 13) to Nephi's words that the people at Jerusalem were nearly ripe for destruction, save a few led into captivity. The notes also read v. 13 as God would have redeemed them and “trained” for “bound” in v. 15.",
+          "cite": "Hosea 7 heading; 7:8b, 13a–b, 15a; Leviticus 24:5; 1 Nephi 17:43"
+        },
+        {
+          "group": "restoration",
+          "source": "Mormon 2:13",
+          "date": "c. AD 327; published 1830",
+          "text": "The footnote on “cried” (v. 14) points to Mormon's account of his people's mourning as they lost their lands. He rejoiced at first, hoping they would repent, but their sorrowing was “not unto repentance”; it was the sorrowing of the damned. Hosea's people howl on their beds without crying to God from the heart, and the Book of Mormon names the same grief without turning.",
+          "cite": "Hosea 7:14a; Mormon 2:11–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "c. 1st–4th century AD; 11th century",
+          "text": "The Targum makes v. 8 a picture of ruin: the house of Ephraim is like a cake that is eaten before it is turned. Rashi quotes it, explains the *ugah* as a cake baked on coals, and reads “mixed himself” as Ephraim mingled among the nations in exile.",
+          "cite": "Targum Jonathan on Hosea 7:8; Rashi on Hosea 7:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi admits he cannot fit the Targum's rendering of v. 4 to the Hebrew and offers his own. The baker who stops stoking the oven from kneading until the dough rises is the plotter who thinks out his evil, then rests and sleeps until morning, when he can carry it out. He cites Micah 2:1, “when the morning is light, they practise it.”",
+          "cite": "Rashi on Hosea 7:4; Micah 2:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "c. 1st–4th century AD; 11th century",
+          "text": "Both read “the day of our king” (v. 5) as a coronation. The Targum has the princes begin to drink with the new king on the day he was appointed over them, and he draws his hand toward a band of drunkards. Rashi has the king withdraw his hand from good and upright men to join the scorners.",
+          "cite": "Targum Jonathan on Hosea 7:5; Rashi on Hosea 7:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rav Hisda, quoting Rabbi Yirmeya bar Abba, lists four groups that will not receive the Divine Presence: scoffers, liars, flatterers and slanderers. The scoffers come from v. 5, read as God drawing his hand away from them. A line about a drunken court becomes a rule about who can stand before God.",
+          "cite": "b. Sanhedrin 103a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Avodah Zarah",
+          "date": "c. AD 500 (compiled)",
+          "text": "Two rabbis read vv. 13 and 15 as God's complaint against Israel's view of suffering. Rabbi Abba has God say he meant to redeem them by taking their money in this world so they would merit the world to come, and they called that a lie. Rava has him say he chastened them to strengthen their arms for the world to come, and they counted it as evil against them.",
+          "cite": "b. Avodah Zarah 4a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "On the silly dove (v. 11) Rashi explains “without heart” as having no sense to tell what is good for them from what is bad. They call for help to Egypt, the very people who had always done them harm, and go to the king of Assyria to aid them.",
+          "cite": "Rashi on Hosea 7:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen, Homilies on Leviticus",
+          "date": "c. AD 240",
+          "text": "Looking for the oven in which the grain offering of Leviticus 2:4 is baked, Origen finds it in Hosea: adulterers are an oven, and their hearts glow like one (vv. 4, 6). The human heart is the oven. Lit by vice it burns the bread up, but lit by Christ, who came to send fire on the earth, it bakes the words of scripture into an offering God accepts.",
+          "cite": "Homilies on Leviticus 5.5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great, Morals on Job",
+          "date": "c. AD 578–595",
+          "text": "Gregory reads the Latin “a cake under the ashes not turned” (v. 8) as a mind covered with earthly thoughts. Such a cake lies with its clean side down and carries the ashes on top; turned over, it shakes them off and brings the clean face up. He sets it beside Paul's change on the Damascus road, which he says only the grace of the Spirit can bring about.",
+          "cite": "Moralia 11.16 (on Job 12:15)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "On v. 11 Jerome sets Ephraim's dove beside Jesus's command to be harmless as doves and wise as serpents (Matthew 10:16). Simplicity without reason is foolishness, he says, and Ephraim was a dove without sense, flying first to Egypt and then to the Assyrians. He reports that the other Greek translators rendered the Hebrew word as deceived or seduced.",
+          "cite": "Commentary on Hosea 7:11 (In Osee 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentaries on Hosea",
+          "date": "1557",
+          "text": "Calvin reads the unturned cake as a people with nothing fixed: burned on one side, raw dough on the other. Israel kept circumcision and called itself holy while mixing its worship with the nations' superstitions, so it was, in a French proverb he quotes, “neither flesh nor fish.”",
+          "cite": "Commentaries on the Twelve Minor Prophets, Hosea 7:8 (Calvin Translation Society, 1846)"
+        }
+      ]
+    },
+    "8": {
+      "overview": "The prophet is told to put the trumpet to his mouth: an enemy swoops like an eagle on the house of the LORD because Israel has broken the covenant. Israel cries “My God, we know thee,” yet has cast off the good. They made kings without God and idols of their silver and gold, and the calf of Samaria will be broken in pieces. They have sown the wind and will reap the whirlwind. Israel is swallowed up among the nations, has gone up to Assyria and hired lovers, and multiplied altars that became altars for sinning. God wrote them his law and they counted it strange; they will go back to Egypt, and fire will take the palaces and fortified cities.\n\nNotice the two kinds of knowing in vv. 2 and 4. Israel claims, “we know thee,” and God answers that he never acknowledged their kings: “I knew it not.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (1:1)."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, roughly 755–715 BC (1:1). The kings made “not by me” and the payments to Assyria fit the years after Jeroboam II, about 745–725 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry with a farmer's proverb at its center (v. 7)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Samaria and its calf (vv. 5–6), the northern sanctuaries with their many altars (v. 11), and a court buying Assyria's favor (vv. 9–10)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Kings 12:28–30 tells how the calves were set up; 2 Kings 15:19–20 records Menahem's payment to Assyria. Mosiah 7:30–31 echoes v. 7."
+        }
+      ],
+      "hermeneutics": "Among the Samaria ostraca, the 8th-century BC receipts for wine and oil found in the royal quarter of Samaria in 1910, Ostracon 41 names a man *ʿglyw*, usually read Egelyau. Its first part is the word for calf, *egel*, and its ending is the northern spelling of the divine name, so the name can be taken as “calf of Yahweh” or as a calf-title for him; scholars debate the reading. If it means what it seems to, some families in Samaria named their sons by an idea Hosea mocks: “the workman made it; therefore it is not God” (v. 6). The calf of Samaria was not simply a foreign god. Many in the capital could think of it as standing for the LORD himself.\n\n“The burden of the king of princes” (v. 10) borrows Assyria's own style. Assyrian kings had called themselves “king of kings” since Tukulti-Ninurta I in the 13th century BC, and the claim was that kings served them as governors. Isaiah gives the king of Assyria the boast, “Are not my princes altogether kings?” (Isaiah 10:8). The burden is tribute, carried year by year. Israel had paid to be the overlord's ally, “Ephraim hath hired lovers” (v. 9), and the payments became the load under which it would sag.\n\nThe bird of v. 1 is the *nesher*, the KJV's eagle, a word that also covered the griffon vulture. Vultures circle high and drop on a carcass from great heights, and Job says of the bird, “where the slain are, there is she” (Job 39:30). Deuteronomy's covenant curses had threatened a nation “as swift as the eagle flieth” (Deuteronomy 28:49). Hosea's hearers would picture something gathering over a body.",
+      "breakdown": [
+        {
+          "range": "8:1-3",
+          "label": "The trumpet: the enemy swoops; “My God, we know thee”"
+        },
+        {
+          "range": "8:4-6",
+          "label": "Kings not by me; the calf of Samaria broken"
+        },
+        {
+          "range": "8:7-8",
+          "label": "Sown the wind, reap the whirlwind; Israel swallowed up"
+        },
+        {
+          "range": "8:9-10",
+          "label": "Gone up to Assyria: hired lovers and a king's burden"
+        },
+        {
+          "range": "8:11-13",
+          "label": "Altars to sin, the law counted strange, back to Egypt"
+        },
+        {
+          "range": "8:14",
+          "label": "Israel forgets his Maker; fire on the cities"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; a trumpet alarm (v. 1) opens a list of charges about kings, the calf, foreign alliances and altars, closed by fire (v. 14).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "8:1-3",
+            "text": "Alarm and a false claim to know God"
+          },
+          {
+            "label": "2",
+            "ref": "8:4-10",
+            "text": "Kings, calf and foreign lovers"
+          },
+          {
+            "label": "3",
+            "ref": "8:11-14",
+            "text": "Altars, law and temples"
+          }
+        ],
+        "notes": [
+          "**The proverb:** v. 7 sounds like a saying. Wind sown becomes whirlwind reaped, and the stalk “hath no bud” (*tsemach*) and “shall yield no meal” (*qemach*), a rhyme the English loses.",
+          "**Swallowed:** strangers will “swallow” the grain (v. 7), and in the next breath “Israel is swallowed up” (v. 8). The same verb turns the crop into the people.",
+          "**Knowing and altars:** Israel says “we know thee” (v. 2) and God says “I knew it not” (v. 4); in v. 11 “altars” comes twice, altars made to sin becoming altars for sin."
+        ]
+      },
+      "unit": {
+        "current": "sown-wind",
+        "notes": [
+          "A new summons, “Set the trumpet to thy mouth,” begins the subsection 8:1–10:15, as the horn at Gibeah began the speech of 5:8. Its sowing and reaping images run from the wind of v. 7 to the call to sow in righteousness and the charge of plowing wickedness (10:12–13).",
+          "**Looking back:** the calf goes back to Jeroboam's calves at Bethel and Dan (1 Kings 12:28–30) and to Aaron's at Sinai (Exodus 32:4). **Looking forward:** Paul's “whatsoever a man soweth” (Galatians 6:7) states the same law of harvest."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as both Israel and Judah forsaking the Lord, and notes that he wrote the great things of his law to Ephraim. The footnote on “calf” links Jeroboam's calves (1 Kings 12:28) to Stephen's speech (Acts 7:41), and the note on “reap” points to Mosiah 7:30 and D&C 6:33, “whatsoever ye sow, that shall ye also reap.” On v. 8 the notes send the reader to the scattered branches of Israel's olive tree (1 Nephi 10:12; Jacob 5:13–14).",
+          "cite": "Hosea 8 heading; 8:5a, 7a, 8a; D&C 6:33"
+        },
+        {
+          "group": "restoration",
+          "source": "Mosiah 7:29–31",
+          "date": "c. 121 BC; published 1830",
+          "text": "King Limhi, his people paying half their grain to the Lamanites, tells them their bondage has come because they did not hearken. He quotes the Lord in words close to v. 7: if my people sow filthiness, they shall reap the chaff thereof in the whirlwind, and the effect is poison. A second line has them reap the east wind, which brings immediate destruction.",
+          "cite": "Mosiah 7:22–31; Hosea 8:7a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 112",
+          "date": "revealed July 1837",
+          "text": "The footnote on v. 2 points here and to Matthew 7:21. The Lord says his vengeance will come as a whirlwind and begin at his own house, first among those who “professed to know my name and have not known me.” It is the claim of v. 2 turned on Latter-day Saints.",
+          "cite": "Hosea 8:2a; D&C 112:24–26; Matthew 7:21"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "c. 1st–4th century AD; 11th century",
+          "text": "The Targum says the calf of Samaria will become splinters of boards, as though it were wood under its gold, and Rashi explains the Hebrew word that way. Rashi adds that the calf came “from Israel” because it was made of the silver and gold each person gave, just like the first calf at Sinai.",
+          "cite": "Targum Jonathan on Hosea 8:6; Rashi on Hosea 8:6"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "c. 1st–4th century AD; 11th century",
+          "text": "The Targum turns the proverb of v. 7 into a plain comparison: the house of Israel is like one who sows wind and reaps whirlwind, and whatever goods they gain the nations will plunder. Rashi reads it the same way. Their deeds will not prosper, and even if they prosper in property, it will fall in the end to strangers.",
+          "cite": "Targum Jonathan on Hosea 8:7; Rashi on Hosea 8:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Gittin",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Hebrew of v. 12 can mean the greater part of my law, and the rabbis use it in a debate about written and oral Torah. Rabbi Elazar says most of the Torah was given in writing and the smaller part by word of mouth, citing this verse. Rabbi Yohanan says the opposite, from Exodus 34:27, “after the tenor of these words.”",
+          "cite": "b. Gittin 60b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bava Batra",
+          "date": "c. AD 500 (compiled)",
+          "text": "Ulla says part of v. 10 is in Aramaic. Read that way, the verb for “hired” sounds like the Aramaic for study: if all Israel studies, God will gather them now, and if only a few do, they will be spared the burden of the king and princes. The rabbis used the verse to argue that scholars should be free of royal taxes.",
+          "cite": "b. Bava Batra 8a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Acts 7",
+          "date": "1st century AD",
+          "text": "Stephen tells his judges that Israel made a calf in the wilderness and rejoiced “in the works of their own hands,” then quotes Amos on the exile that followed. It is Hosea's argument in v. 6, the workman made it and it is not God, applied to the first calf.",
+          "cite": "Acts 7:41–43; Hosea 8:5a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyprian, Epistle 67",
+          "date": "AD 254",
+          "text": "Writing to churches in Spain about two bishops who had lapsed, Cyprian insists that bishops be chosen with the whole people present so that no unworthy man reaches the altar. Ordinations made by human presumption displease God, he says, and quotes v. 4, “They have set up kings, but not by me.” The same letter cites Hosea 9:4 on the defiled bread of mourning.",
+          "cite": "Epistle 67.4 (ANF numbering)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great, Pastoral Rule",
+          "date": "c. AD 590",
+          "text": "Gregory opens his handbook for bishops by warning against those who seize pastoral office out of pride. Against them, he says, God complains by the prophet, “They have reigned, and not by Me,” and the text means God tolerates such rulers without approving them. He joins it to Christ's words to those who did miracles in his name, I know you not (Luke 13:27), which matches the footnote's pointer to Matthew 7:21.",
+          "cite": "Pastoral Rule 1.1"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "Where the Greek has “thy calf, Samaria, was a deceiver,” Jerome says the Hebrew word in v. 6 is *shevavim* and that his Hebrew teachers explained it as spiders' webs floating in the air, which vanish as soon as they are seen. The golden calves, prized for their value, would come to nothing like that.",
+          "cite": "Commentary on Hosea 8:5–6 (In Osee 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Theodoret of Cyrus, Commentary on the Twelve Prophets",
+          "date": "c. AD 435",
+          "text": "Theodoret reads the empty grain of v. 7 as the nature of idolatry. Its sheaves look full from outside but have no grain inside, as an image can take the form of a man, a woman or a lion yet has no strength in it.",
+          "cite": "Commentary on Hosea 8:7"
+        }
+      ]
+    },
+    "9": {
+      "overview": "Israel is told not to rejoice like other peoples at harvest, for it has loved a harlot's hire on every threshing floor. Floor and winepress will fail. Ephraim will go back to Egypt and eat unclean food in Assyria, with no wine offerings and no feast days, and Memphis will bury them. The days of punishment have come, and the people call the prophet a fool and the man of the spirit mad. God found Israel like grapes in the wilderness, but at Baal-peor they gave themselves to shame. Ephraim's glory will fly away like a bird: no birth, no pregnancy, no conception. The prophet asks for a miscarrying womb and dry breasts, and the chapter ends with Ephraim driven out and wandering among the nations.\n\nNotice the play on the name. Ephraim means fruitful (Genesis 41:52), and in v. 16 Ephraim's root is dried up and “they shall bear no fruit.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (1:1). Verse 7 quotes what the people were saying about him."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, roughly 755–715 BC (1:1). The threat of flight to Egypt and exile to Assyria (vv. 3, 6) points to the kingdom's last years, before Samaria fell in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry; two speeches (vv. 1–9, 10–17), the second opening with a memory of the wilderness."
+        },
+        {
+          "label": "First audience",
+          "text": "Israelites celebrating the harvest at the northern sanctuaries (vv. 1–5), likely at the autumn feast."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Numbers 25:1–3 (Baal-peor); Judges 19–21 (Gibeah); Deuteronomy 28:68 (sent back to Egypt)."
+        }
+      ],
+      "hermeneutics": "Verses 1–5 are spoken into a harvest feast. The year's great festival came in autumn, when the threshing floors were full and the grapes trodden, and the law commanded joy: “thou shalt rejoice in thy feast” (Deuteronomy 16:14). In the north the feast had its own date. Jeroboam fixed it for the fifteenth day of the eighth month at Bethel, a month after Judah's (1 Kings 12:32–33). Hosea's opening, “Rejoice not, O Israel,” countermands the festival's own command, and his question in v. 5, what will you do on the day of the feast of the LORD, imagines the date arriving in exile with nothing to offer.\n\nMemphis, the Hebrew *Moph*, was Egypt's old capital near the head of the Delta. Along the desert edge west of the city ran one of the largest burial grounds of the ancient world, the pyramid and tomb fields of Saqqara and Giza. Israelites who fled south from Assyria would find a home in Egypt only in its cemeteries; v. 6 rhymes “Egypt shall gather them” with “Memphis shall bury them.” In Assyria the other half would eat unclean food (v. 3), since away from the land and its sanctuary nothing could be offered and made holy (Amos 7:17; Ezekiel 4:13).\n\nThe insult of v. 7, “the prophet is a fool, the spiritual man is mad,” uses the same word for mad that Jehu's officers used of Elisha's messenger, “this mad fellow” (2 Kings 9:11). A letter quoted in Jeremiah 29:26 asks the temple overseer to put in the stocks “every man that is mad, and maketh himself a prophet.” Letters from Mari, a thousand years older, already call one kind of prophet *muḫḫûm*, the frenzied one. Hosea's hearers could dismiss him with a word their culture kept ready for prophets.",
+      "breakdown": [
+        {
+          "range": "9:1-2",
+          "label": "Rejoice not: a harlot's hire on every threshing floor"
+        },
+        {
+          "range": "9:3-6",
+          "label": "Back to Egypt, unclean in Assyria; Memphis buries them"
+        },
+        {
+          "range": "9:7-9",
+          "label": "Days of visitation: the prophet called mad; as at Gibeah"
+        },
+        {
+          "range": "9:10",
+          "label": "Grapes in the wilderness, then Baal-peor"
+        },
+        {
+          "range": "9:11-14",
+          "label": "Ephraim's glory flies away; the prophet's bitter prayer"
+        },
+        {
+          "range": "9:15-17",
+          "label": "Wickedness in Gilgal: driven out, root dried, wanderers"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Two speeches of similar shape: each moves from Israel's present or past to a sentence of loss and a closing word on God's house or the nations.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "9:1-2",
+              "text": "Harvest joy refused"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "9:10",
+              "text": "First fruits in the wilderness spoiled at Peor"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "9:3-6",
+              "text": "Exile: no offerings, buried in Memphis"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "9:11-14",
+              "text": "Childlessness: no birth, womb or breasts"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "9:7-9",
+              "text": "Hatred in the house of his God; Gibeah"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "9:15-17",
+              "text": "Driven out of mine house; Gilgal"
+            }
+          }
+        ],
+        "notes": [
+          "**Fruitful Ephraim:** the name comes six times, and the second panel undoes it: the glory flies away “from the birth, and from the womb, and from the conception” (v. 11), in reverse order of how life begins, and the tree bears no fruit (v. 16).",
+          "**House:** “the house of the LORD” (v. 4), “the house of his God” (v. 8) and “mine house” (v. 15) mark where each panel ends up.",
+          "**Precious things:** the same Hebrew word names the “pleasant places” of silver lost in v. 6 and the “beloved fruit” of the womb in v. 16."
+        ]
+      },
+      "unit": {
+        "current": "sown-wind",
+        "notes": [
+          "The chapter sits in the middle of 8:1–10:15. Verse 10 begins a series of memories of Israel's beginnings that continues in 10:1 (the vine), 10:11 (the heifer) and 11:1 (the child called out of Egypt).",
+          "**Looking back:** Baal-peor is the apostasy of Numbers 25:1–3, and Gibeah the outrage of Judges 19, which 10:9 recalls again. **Looking forward:** the barren womb and dry breasts are echoed when Jesus, going to the cross, says the days are coming when they will call the barren blessed (Luke 23:29)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as Israel taken captive for its sins, with Ephraim made a wanderer among the nations, and the footnote on “wanderers” (v. 17) points to the Topical Guide on the scattering of Israel. Other notes give harlot's hire and threshing floor for “reward” and “cornfloor” (v. 1), and gloss “visitation” as punishment with a link to D&C 56:1. On “woe also to them when I depart” (v. 12) the notes send the reader to Saul, from whom the Spirit departed (1 Samuel 16:14; 28:15), and to the glory leaving the temple in Ezekiel 10:18. The note on the days of Gibeah (v. 9) sends the reader back to Judges 19 and forward to 10:9, and the corruption of v. 9 is linked to the golden calf (Exodus 32:7).",
+          "cite": "Hosea 9 heading; 9:1b–c, 7a, 9a–b, 12a, 17a; D&C 56:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Gittin",
+          "date": "c. AD 500 (compiled)",
+          "text": "When the rabbis of the land of Israel asked Mar Ukva where the ban on music after the Temple's destruction comes from, he ruled lines on parchment and wrote them v. 1. Hosea's word to a harvest crowd became the ground for a custom of mourning.",
+          "cite": "b. Gittin 7a"
+        },
+        {
+          "group": "jewish",
+          "source": "Maimonides, Mishneh Torah",
+          "date": "c. AD 1180",
+          "text": "Maimonides rules that holiday joy means meat and wine and gifts for the household, and that whoever eats must also feed the stranger, the orphan and the widow. One who locks his courtyard gate and feasts only with his family has the joy of his stomach, not of the commandment. Of such people, he says, v. 4 speaks: their sacrifices are as the bread of mourners.",
+          "cite": "Mishneh Torah, Laws of Rest on a Festival 6:18"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi explains v. 10 as love. Grapes are precious in the desert, and a ripe first fig is a delight, and that is how Israel's fathers looked to God. “Separated themselves” is the verb of the Nazirite, meaning they set themselves apart to the idol of Peor, and “that shame” is the idol itself.",
+          "cite": "Rashi on Hosea 9:10"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi; Targum Jonathan",
+          "date": "11th century; c. 1st–4th century AD",
+          "text": "Rashi, following the Pesikta, hears in v. 14 a prophet who prays out of pity. Since God has said he will bereave even the children they raise (v. 12), the prophet asks that they die as infants, because mourning for a child is lighter than for a grown son. The Targum opens the verse differently: give them, LORD, the reward of their deeds.",
+          "cite": "Rashi on Hosea 9:14; Targum Jonathan on Hosea 9:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Why is all their wickedness “in Gilgal” (v. 15)? Rashi answers that the tabernacle first stood at Gilgal after the crossing of the Jordan, so the prophets of Baal could tell the people it was a chosen place, and it became a site of the kings of Israel. The holiest memory made the best cover for idolatry.",
+          "cite": "Rashi on Hosea 9:15; Joshua 4:19"
+        },
+        {
+          "group": "early-christian",
+          "source": "Luke 23",
+          "date": "1st century AD",
+          "text": "On the way to the cross Jesus tells the women of Jerusalem to weep for themselves, for days are coming when people will call blessed “the wombs that never bare, and the paps which never gave suck.” The next words quote Hosea 10:8. Jesus turns Hosea's prayer for dry breasts (v. 14) into a lament that childlessness will seem a mercy.",
+          "cite": "Luke 23:28–30"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyprian, Epistle 67",
+          "date": "AD 254",
+          "text": "Cyprian warns the Spanish churches that a people who receive the sacrament from a lapsed and unworthy bishop share his sin. His proof is v. 4: their sacrifices shall be as the bread of mourning, and all who eat of it shall be polluted. He takes it with Korah's rebellion in Numbers 16 as a rule for the church's altar.",
+          "cite": "Epistle 67.3 (ANF numbering)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "Jerome explains why the Greek of v. 7 says Israel “shall be afflicted” where the Hebrew says Israel “shall know.” The translators, he says, read a resh for the daleth of the Hebrew word, and the two letters look alike. A slip of one stroke changed knowledge into affliction.",
+          "cite": "Commentary on Hosea 9:7 (In Osee 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "Jerome reads the hard prayer of v. 14 as a rule about gifts. When people abuse what God gave as a blessing, it is better for it to be taken from them, as the psalmist prays that lying lips be struck dumb. Ephraim gloried in fertility and numbers, so the prophet asks for the gift that was misused to be withdrawn.",
+          "cite": "Commentary on Hosea 9:14 (In Osee 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Life of Pachomius (Bohairic)",
+          "date": "4th century AD",
+          "text": "Pachomius, praying over monks who had corrupted others, saw an angel with a drawn sword who told him to drive them out from among the brothers. In the morning he dressed them in worldly clothes and sent them away. His biographer says the prophet's words of v. 15 were then fulfilled, I will drive them out of my house and love them no more.",
+          "cite": "Life of Pachomius (Bohairic) 108"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "For “all their wickedness is in Gilgal” (v. 15), Jerome first reaches for 1 Samuel. Saul was made king at Gilgal, and there the people asked for a human king and withdrew from God's rule. He adds that Gilgal may also have been a place of idols, and then reads the name as revealing, the day when heretics' wickedness is laid bare.",
+          "cite": "Commentary on Hosea 9:15 (In Osee 2); 1 Samuel 11:15"
+        }
+      ]
+    },
+    "10": {
+      "overview": "Israel is a spreading vine whose prosperity has gone into altars and pillars, and God will break them down. The people will say they have no king, and their oaths and covenants are empty. Samaria trembles for the calf of Beth-aven, which will be carried to Assyria as tribute, while Samaria's king drifts off like foam on water. Thorns will grow over the altars, and the people will beg the mountains to cover them and the hills to fall on them. Israel has sinned since Gibeah.\n\nEphraim, a heifer that liked easy threshing, will be put to the yoke. Then comes a call: sow righteousness, reap mercy, break up the fallow ground, for it is time to seek the LORD. Instead they plowed wickedness and trusted their warriors, and war will come as on the day Shalman ravaged Beth-arbel.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (1:1)."
+        },
+        {
+          "label": "Date written",
+          "text": "Probably the 720s BC. The calf is still at Bethel, the king is near his end (vv. 7, 15), and tribute to Assyria is expected (v. 6), which fits Hoshea's reign before Samaria fell in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry, built on farm images: vine, weeds, heifer, plowing and harvest. The Greek of v. 12 reads “light of knowledge” for “fallow ground.”"
+        },
+        {
+          "label": "First audience",
+          "text": "The northern kingdom, its priests and its king, with Judah mentioned once (v. 11)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Kings 12:28–33 (the calves at Bethel and Dan); 2 Kings 17:1–6 (Hoshea, Shalmaneser, the fall of Samaria); Judges 19–21 (Gibeah)."
+        }
+      ],
+      "hermeneutics": "The calf of v. 5 would end up as tribute (v. 6). Assyrian kings counted their enemies' gods as spoil and set them up at home as proof of victory. Sargon II's inscription on Samaria's fall lists among the plunder “the gods in whom they trusted.” Hosea pictures the priests mourning the glory that went into exile with it, and the word for priests is *kemarim*, used only for priests of idols (2 Kings 23:5; Zephaniah 1:4).\n\nWho was Shalman, and where was Beth-arbel (v. 14)? The name may be short for Shalmaneser V, who besieged Samaria (2 Kings 17:3). Another candidate is Salamanu, a king of Moab who paid tribute to Tiglath-pileser III. Beth-arbel is often placed at Irbid in Gilead, on the road from Moab and Damascus. The raid is lost, but Hosea's hearers remembered it as the worst they knew, when mothers and children were killed together.\n\nThe farm images in vv. 11–13 come from real work. Threshing was easy for an animal: it walked in circles over the grain and was allowed to eat as it went (Deuteronomy 25:4). Plowing meant a yoke on the neck and furrows in hard ground. Ephraim liked the first, and God will put it to the second. Fallow ground was land left unplowed until its crust had to be broken before sowing (Jeremiah 4:3). Verse 12 makes the work moral: sow *tsedaqah*, righteousness, and reap by the measure of *chesed*, steadfast love. The rain that will fall is righteousness itself, the word Hosea used for the spring rain in 6:3.",
+      "breakdown": [
+        {
+          "range": "10:1-2",
+          "label": "A spreading vine: more fruit, more altars"
+        },
+        {
+          "range": "10:3-4",
+          "label": "No king, empty oaths: judgment like poison weeds"
+        },
+        {
+          "range": "10:5-8",
+          "label": "The calf to Assyria; cover us, fall on us"
+        },
+        {
+          "range": "10:9-10",
+          "label": "Since the days of Gibeah: nations gathered against them"
+        },
+        {
+          "range": "10:11-12",
+          "label": "The heifer yoked: sow righteousness, reap mercy"
+        },
+        {
+          "range": "10:13-15",
+          "label": "Plowed wickedness: Beth-arbel's day, the king cut off"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern governs the chapter; it moves through short oracles joined by farming images and by the fate of king and calf.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "10:1-4",
+            "text": "Vine and altars; no king, false oaths"
+          },
+          {
+            "label": "2",
+            "ref": "10:5-8",
+            "text": "The calf exiled; the high places overgrown"
+          },
+          {
+            "label": "3",
+            "ref": "10:9-10",
+            "text": "The sin of Gibeah"
+          },
+          {
+            "label": "4",
+            "ref": "10:11-13",
+            "text": "Heifer, plowing, sowing and reaping"
+          },
+          {
+            "label": "5",
+            "ref": "10:14-15",
+            "text": "War at dawn; Bethel's doing"
+          }
+        ],
+        "notes": [
+          "**Calf and heifer:** the same Hebrew word names the calves of Beth-aven (v. 5) and the trained heifer of v. 11. Israel worshiped a young cow and is itself a young cow that will not work.",
+          "**King:** the word comes five times, from “we have no king” (v. 3) to “king Jareb” (v. 6) and the king of Israel cut off at dawn (v. 15).",
+          "**Reaping:** “reap in mercy” (v. 12) and “ye have reaped iniquity” (v. 13) use the same verb a verse apart."
+        ]
+      },
+      "unit": {
+        "current": "sown-wind",
+        "notes": [
+          "The chapter closes 8:1–10:15. Its farm language finishes what 8:7 started, sowing wind and reaping whirlwind, and v. 12 gives the alternative crop.",
+          "**Looking back:** the calf of Samaria (8:5–6) here goes into exile, and Gibeah (9:9) appears again. **Looking forward:** the memories of Israel's youth continue in 11:1, and v. 8 is quoted by Jesus on the way to the cross (Luke 23:30) and by John in Revelation 6:16."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads, “Israel has plowed wickedness and reaped iniquity,” and adds that Hosea calls Israel to seek the Lord. On the divided heart (v. 2) the footnotes point to Elijah's question about halting between two opinions (1 Kings 18:21), the double-minded man of James 1:8, and the Savior's warning that no one can serve two masters (3 Nephi 13:24). The vine that bears fruit for itself (v. 1) is linked to Jacob 5:32 and to the man who lays up treasure for himself (Luke 12:21).",
+          "cite": "Hosea 10 heading; 10:1b–c, 2a, 12c"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Mormon (Alma; 2 Nephi)",
+          "date": "c. 82 BC; c. 559–545 BC (internal dating)",
+          "text": "The footnote on v. 8 sends readers to Luke and Revelation and also to two Book of Mormon passages. Alma tells the people of Ammonihah that at the judgment the wicked will wish they could command the rocks and the mountains to fall on them and hide them from God's presence. Nephi foresees that mountains will cover those who kill the prophets.",
+          "cite": "Hosea 10:8b; Alma 12:14; 2 Nephi 26:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Septuagint",
+          "date": "c. 3rd–2nd century BC",
+          "text": "The Greek reads v. 12 differently. Where the Hebrew says break up your fallow ground, the translators read a word for light: light for yourselves the light of knowledge. It also has “reap for the fruit of life” and closes with God bringing the fruits of righteousness. Christian writers knew the verse in this form, and Paul's phrase in 2 Corinthians 9:10 may echo it.",
+          "cite": "LXX Hosea 10:12; 2 Corinthians 9:10"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sukkah",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Elazar reads v. 12 as a rule about charity. Sowing is uncertain, since a farmer may or may not eat what he sows, but reaping is sure. So charity is repaid only by the measure of kindness in it, and acts of loving-kindness, which can be done with one's own person and for the rich and the dead as well as the poor, are greater than charity.",
+          "cite": "b. Sukkah 49b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi takes Beth-aven to be Bethel, renamed house of iniquity for its idol (compare Joshua 7:2). On v. 6 he follows Seder Olam, which says that in the twelfth year of Ahaz the Assyrian king Pul came up and took the golden calf of Bethel. Ephraim's shame is Jeroboam's, ashamed of the counsel that set up the calves. The days of Gibeah in v. 9 he dates to the outrage of Judges 19, which he places in the time of Othniel, so that Israel's sin is as old as the judges.",
+          "cite": "Rashi on Hosea 10:5–6, 9; Seder Olam 22"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi",
+          "date": "c. 1st–4th century AD; 11th century",
+          "text": "No one in the rabbinic tradition knew where Beth-arbel was. The Targum takes the name as a phrase and renders the verse as the plundering of people living at peace by an ambush. Rashi reports that Menahem ben Saruq read it the same way, while Dunash took it as a place name.",
+          "cite": "Targum Jonathan on Hosea 10:14; Rashi on Hosea 10:14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Luke 23; Revelation 6",
+          "date": "1st century AD",
+          "text": "Jesus, carrying the cross, tells the daughters of Jerusalem that in coming days people will say to the mountains, “Fall on us; and to the hills, Cover us.” Luke reverses Hosea's order. In Revelation 6:16 the kings and great men of the earth hide among the rocks and ask them to fall and hide them from the wrath of the Lamb. Both apply Hosea's picture of a nation's collapse to a judgment still to come.",
+          "cite": "Luke 23:28–31; Revelation 6:15–17"
+        },
+        {
+          "group": "early-christian",
+          "source": "Apostolic Constitutions",
+          "date": "c. AD 380",
+          "text": "The Greek form of v. 12 became a charge to teachers. The Apostolic Constitutions tell a bishop to study the Word so he can feed his people with doctrine, and quote the prophet: enlighten yourselves with the light of knowledge while there is still time. John Cassian quotes the same words to monks seeking spiritual knowledge.",
+          "cite": "Apostolic Constitutions 2.5; Cassian, Conferences 14.9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "Jerome notes that the Hebrew of v. 5 calls the calves cows, so that Israel worshiped goddesses as well as gods. He then asks why the people mourned while the priests rejoiced. His answer comes from Jewish teachers: the priests had stolen the golden calves and put gilded bronze ones in their place, so they had nothing to lose.",
+          "cite": "Commentary on Hosea 10:5 (In Osee 3)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "At v. 11 Jerome stops to explain that the Hebrew egla means both calf and heifer, which is why the Greek and Latin differ. He admits that the rest of the chapter is wrapped in great obscurity. He and the reader, he says, can hope to reach what is probable rather than the full truth.",
+          "cite": "Commentary on Hosea 10:11 (In Osee 3)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Hosea",
+          "date": "AD 406",
+          "text": "Jerome finds Shalman in Judges. Following the Greek, which reads the house of Jerubbaal in v. 14, he takes Salman to be Zalmunna, the Midianite prince killed by Gideon (Judges 8:21). The verse then compares Israel's fall to a defeat its own judges once inflicted on its enemies.",
+          "cite": "Commentary on Hosea 10:14 (In Osee 3); Judges 8:21"
+        }
+      ]
+    },
+    "11": {
+      "overview": "God remembers Israel as a small child he loved: called out of Egypt, taught to walk, held by the arms, eased of the yoke and fed. The more he called, the further the child went after the Baals. Sentence follows. There will be no going back to Egypt; Assyria will rule, and the sword will stay in the cities. Then God stops his own sentence. He cannot hand Ephraim over like Admah and Zeboim, the cities destroyed with Sodom, because he is “God, and not man.” He will roar like a lion, and his children will come home trembling from Egypt and Assyria.\n\nWatch who changes at v. 8. The case has been argued and the verdict given, and the one who turns is the judge. “Mine heart is turned within me” uses the Hebrew verb of Sodom's overthrow (Genesis 19:25), so the overturning happens inside God instead of to the city.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri, a prophet of the northern kingdom (1:1). The whole chapter is God speaking in the first person."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, about 755–725 BC (1:1). The chapter is undated; Assyria as Ephraim's king (v. 5) suggests the last years before Samaria fell in 722 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. KJV 11:12 is 12:1 in the Hebrew Bible, so the Hebrew chapter ends at v. 11 with “saith the LORD.”"
+        },
+        {
+          "label": "First audience",
+          "text": "Israel, the northern kingdom, called Ephraim after its leading tribe, in the years of Assyrian pressure."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Matthew 2:15 quotes v. 1. Exodus 4:22–23 first calls Israel God's son. The Joseph Smith Translation rewords the end of v. 8 (see Traditions)."
+        }
+      ],
+      "hermeneutics": "Israel's law gave a father a last resort. A son who was “stubborn and rebellious,” who would not obey even after his parents had disciplined him, could be brought to the elders at the city gate and stoned (Deuteronomy 21:18–21). Verses 1–7 build exactly that case: a son raised, taught and fed, who would not listen and went after other gods. Verse 8 is the point where the father would walk to the gate, and he will not go. Every condition of the law is met except the father's will.\n\nAdmah and Zeboim are not the cities a reader expects. Genesis names them as royal cities of the plain beside Sodom and Gomorrah (Genesis 14:2), and Deuteronomy lists all four as overthrown in the LORD's anger, a warning of what a covenant-breaking land would become (Deuteronomy 29:23). Hosea uses the pair from Deuteronomy's curse. What God refuses in v. 8 is the covenant's own penalty.\n\nVerse 4 comes from the farmyard. A working ox wore a wooden yoke across its neck, tied on with cords, and a careful farmer would ease it back from the jaw at feeding time and bend down to set fodder before the animal. Israel's law protected the threshing ox from being muzzled while it worked (Deuteronomy 25:4). Hosea had already pictured Ephraim as a trained heifer that loved to tread the grain until God put a yoke on her neck (10:11). Here the same farmer is seen at the end of the day, loosening the yoke and feeding his animal by hand.",
+      "breakdown": [
+        {
+          "range": "11:1-2",
+          "label": "Called out of Egypt; the more called, the more they left"
+        },
+        {
+          "range": "11:3-4",
+          "label": "Taught to walk, drawn with bands of love, fed"
+        },
+        {
+          "range": "11:5-7",
+          "label": "No return to Egypt: Assyria as king, the sword"
+        },
+        {
+          "range": "11:8-9",
+          "label": "How shall I give thee up? God, and not man"
+        },
+        {
+          "range": "11:10-11",
+          "label": "The lion roars; children come home from Egypt and Assyria"
+        },
+        {
+          "range": "11:12",
+          "label": "Ephraim's lies, Judah's faithfulness (Hebrew 12:1)"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: Egypt at the start and end of vv. 1–11, with God's change of heart between.",
+        "frame": {
+          "open": {
+            "ref": "11:1",
+            "text": "Called my son out of Egypt"
+          },
+          "close": {
+            "ref": "11:10-11",
+            "text": "The children come trembling out of Egypt"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "11:2-4",
+            "text": "Love spurned"
+          },
+          {
+            "label": "2",
+            "ref": "11:5-7",
+            "text": "Sentence: Assyria and the sword"
+          },
+          {
+            "label": "3",
+            "ref": "11:8-9",
+            "text": "The judge's heart turns"
+          }
+        ],
+        "notes": [
+          "**Return:** the verb *shuv* comes three times. Israel “shall not return” to Egypt because they “refused to return” (v. 5), and God “will not return to destroy” (v. 9). Verse 7 adds a noun from the same root, “backsliding.”",
+          "**Egypt** is named three times (vv. 1, 5, 11): the call out, the road back closed, the homecoming.",
+          "Verse 12 stands outside the frame; in Hebrew it opens the next chapter."
+        ]
+      },
+      "unit": {
+        "current": "father-love",
+        "notes": [
+          "The chapter opens the book's last movement (11:1–14:9), where the accusations of chs. 4–10 give way to memory and appeal. Its poem closes at v. 11 with “saith the LORD.” The Hebrew starts ch. 12 at v. 12, which turns back to Ephraim's lies and leads into Jacob's story.",
+          "**Looking back:** Exodus 4:22 first calls Israel God's firstborn son. **Looking forward:** Jeremiah speaks of Ephraim the same way a century later, “Is Ephraim my dear son?”, with God's inward parts troubled for him (Jeremiah 31:20)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads v. 1 two ways at once: Israel as a child called out of Egypt “in similitude of our Lord,” who also came out of Egypt as a child. The footnotes send the reader to Exodus 4:22 for the first son and to the Topical Guide's prophecies about Jesus Christ. On God's unrecognized healing in v. 3 they point to the Book of Mormon's telling of the brass serpent, where Israel could be healed by looking and many would not look.",
+          "cite": "Hosea 11 heading; 11:1b–c, 3a; 1 Nephi 17:41; Alma 33:20"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Hosea 11:8",
+          "date": "c. 1830–1833",
+          "text": "Joseph Smith's revision changes the end of v. 8. In place of a heart turned within God and repentings kindled together, it reads that his heart is turned toward Ephraim and “my mercies are extended to gather thee.” The change drops the language of God repenting and points the verse ahead to the gathering of vv. 10–11. The Latter-day Saint edition prints it in the footnote.",
+          "cite": "JST Hosea 11:8 (Hosea 11:8b footnote)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic paraphrase read in synagogues renders v. 1 with a plural: from Egypt God called them sons. Like the Greek translation, it hears the verse as about the whole people where the Hebrew has one son, which matters for Matthew's use of it below. In v. 8 it keeps the moved heart, saying that God's mercies were rolled together.",
+          "cite": "Targum Jonathan on Hosea 11:1, 8"
+        },
+        {
+          "group": "jewish",
+          "source": "Mekhilta de-Rabbi Ishmael",
+          "date": "c. 3rd century AD",
+          "text": "This early commentary on Exodus explains why the pillar of cloud moved behind Israel at the sea (Exodus 14:19) with a parable built on v. 3. A father walking with his son puts him behind when robbers come from the front, in front when a wolf comes from behind, and on his arms when both come at once. When the sun burns the boy he spreads his cloak over him, and he feeds him and gives him drink, as God gave cloud, manna and water. Hosea's arms become the Exodus itself.",
+          "cite": "Mekhilta, Beshallah (Vayehi) 5 on Exodus 14:19; Psalm 105:39"
+        },
+        {
+          "group": "jewish",
+          "source": "Exodus Rabbah",
+          "date": "compiled c. 10th–12th century",
+          "text": "When Israel made the golden calf and God proposed to destroy them, the midrash has Moses answer with v. 1: “Israel was a lad.” A sharecropper pleads with a king for a young vineyard whose first wine turned sour, because young vines do that. Give them time, Moses says, and they will do good deeds. Hosea's child becomes an argument for patience, the argument God makes to himself in vv. 8–9.",
+          "cite": "Exodus Rabbah 43:9 (on Exodus 32:11)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads “taking them by their arms” (v. 3) as Moses, who complained that he was told to carry the people as a nursing father carries a baby (Numbers 11:12). He will not let “they knew not” stand as an excuse: they knew, he says, but trampled it and acted as if they did not. He also reports a midrash that ties the verse to Jacob blessing Joseph's sons, Ephraim among them.",
+          "cite": "Rashi on Hosea 11:3; Numbers 11:12"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "On v. 9 Rashi has God refuse to go back on the good word of Leviticus 26:44, that he would not cast Israel away. For “I will not enter into the city” he gives two readings: God will never rest his presence on any city but Jerusalem, or the word means enmity, so God will not come as an enemy. The Latter-day Saint edition's alternate rendering, “come in anger,” is close to the second. The Talmud reads the same words of a heavenly Jerusalem God will not enter before the earthly one (see Psalm 122).",
+          "cite": "Rashi on Hosea 11:9; Hosea 11:9a; b. Taanit 5a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospel of Matthew",
+          "date": "1st century AD",
+          "text": "Matthew quotes v. 1 when Joseph takes the child into Egypt, before the return: “Out of Egypt have I called my son.” His wording follows the Hebrew singular, not the Greek translation's “his children.” For Matthew, the son who was Israel and the Son who is Jesus walk the same road, out of Egypt and back to the land (see Exodus 4).",
+          "cite": "Matthew 2:13–15"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 57",
+          "date": "c. AD 395",
+          "text": "Defending his own way of translating, Jerome lists places where the evangelists' quotations differ from the Septuagint, and Matthew 2:15 is one. The Hebrew, he writes, reads “called my son out of Egypt,” the Greek “his sons.” He does not discard the Greek translators but excuses them for missing a passage that pointed mainly to the mystery of Christ. The same letter is cited in Jeremiah 19 and 32 for Matthew's “Jeremy the prophet.”",
+          "cite": "Letter 57.7 (to Pammachius)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom",
+          "date": "c. AD 390",
+          "text": "Preaching on Matthew in Antioch, Chrysostom expects the Jewish reply that v. 1 was spoken of Israel. He answers with what he calls a law of prophecy: much that is said of some is fulfilled in others, as Jacob's curse on Simeon and Levi fell on their descendants (Genesis 49:7). He also sees hope for the nations in the route, since Babylon sent the wise men and Egypt received the child himself.",
+          "cite": "Homilies on Matthew 8.3, 5"
+        }
+      ]
+    },
+    "12": {
+      "overview": "Ephraim feeds on wind, making a covenant with Assyria while oil is carried to Egypt, and the LORD brings a case against Jacob. The prophet answers with the ancestor's own story: Jacob took his brother by the heel in the womb, strove with God, wept before the angel, and met God at Bethel. Israel is told to turn, keep mercy and judgment, and wait on God. Instead Ephraim is a merchant with false balances who claims his wealth proves his innocence. God recalls Egypt, the feast of tents, the prophets, Jacob's flight to Syria, and the prophet who led Israel out.\n\nNotice the verb that joins vv. 12 and 13. Jacob served for a wife and “kept” sheep for her; Israel was brought out by a prophet and “was preserved,” literally kept, by a prophet. The same Hebrew verb, *shamar*, sets God's care through the prophets beside the patriarch's years of labor for Rachel.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri, a prophet of the northern kingdom (1:1)."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, about 755–725 BC (1:1). A covenant with Assyria and oil sent to Egypt (v. 1) fit the shifting loyalties of Israel's last kings (2 Kings 15–17)."
+        },
+        {
+          "label": "Date of events",
+          "text": "Jacob's story, recalled in vv. 3–4 and 12, belongs to the patriarchal age, traditionally placed in the early second millennium BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. KJV 12:1–14 is 12:2–15 in the Hebrew Bible, whose ch. 12 begins with KJV 11:12."
+        },
+        {
+          "label": "First audience",
+          "text": "Ephraim, the northern kingdom, whose shrines at Bethel and Gilgal (vv. 4, 11) kept the memory of Jacob."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Genesis 25:26 (the heel); 32:24–30 (the wrestling at Peniel); 28:10–22 and 35:9–15 (Bethel); 29:15–30 (Jacob's service for Rachel)."
+        }
+      ],
+      "hermeneutics": "Bethel was the northern kingdom's royal sanctuary. Jeroboam set one of his golden calves there (1 Kings 12:28–29), and its priest told Amos to stop prophesying at “the king's chapel” (Amos 7:13). Hosea elsewhere renames it Beth-aven, “house of wickedness” (4:15; 10:5). In v. 4 he goes back to the shrine's founding story, Jacob meeting God there, and draws a lesson the royal cult did not: the God of Bethel asks for mercy, judgment and patient waiting (v. 6), and no calf appears in the story.\n\n“A Syrian ready to perish was my father,” every Israelite farmer said when he brought his firstfruits (Deuteronomy 26:5), remembering Jacob's years in Aram. In Hosea's generation Aram-Damascus was Israel's ally against Assyria. Rezin of Damascus and Pekah of Israel marched together on Jerusalem (2 Kings 16:5), and Assyria took Damascus and killed Rezin, in 732 BC (16:9). Hearers who had watched their ally fall would hear v. 12 pointedly: the ancestor who fled into Syria came through it because God kept him, not because of any treaty.\n\nAt the feast of tabernacles Israelites lived in booths for seven days, to remember that God made them dwell in booths when he brought them out of Egypt (Leviticus 23:42–43). Verse 9 turns the yearly festival into a sentence that is also a promise. The God “from the land of Egypt” will put the rich merchants of vv. 7–8 back into tents, as in the wilderness, where Israel once depended on him alone.",
+      "breakdown": [
+        {
+          "range": "12:1",
+          "label": "Ephraim feeds on wind: Assyria and Egypt"
+        },
+        {
+          "range": "12:2-6",
+          "label": "The case against Jacob; his story; turn to thy God"
+        },
+        {
+          "range": "12:7-8",
+          "label": "The merchant with balances of deceit"
+        },
+        {
+          "range": "12:9-11",
+          "label": "God from Egypt: tents, prophets, Gilead and Gilgal"
+        },
+        {
+          "range": "12:12-13",
+          "label": "Jacob kept sheep; by a prophet Israel was kept"
+        },
+        {
+          "range": "12:14",
+          "label": "Ephraim's bitter provocation returned on him"
+        }
+      ],
+      "structure": {
+        "type": "alternating",
+        "summary": "Alternating: Ephraim now (A) and Jacob then (B), each Jacob panel ending in God's care.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "12:1-2",
+            "text": "Ephraim's wind, lies and treaties; a case against Jacob"
+          },
+          {
+            "label": "B",
+            "ref": "12:3-6",
+            "text": "Jacob strove and wept; God spoke at Bethel; so turn"
+          },
+          {
+            "label": "A′",
+            "ref": "12:7-11",
+            "text": "Ephraim the merchant; altars like heaps"
+          },
+          {
+            "label": "B′",
+            "ref": "12:12-13",
+            "text": "Jacob served; a prophet brought Israel out"
+          },
+          {
+            "label": "A″",
+            "ref": "12:14",
+            "text": "Ephraim provokes; his blood on him"
+          }
+        ],
+        "notes": [
+          "The Jacob panels end with God acting: at Bethel he “spake with us” (v. 4), and by a prophet Israel was preserved (v. 13). The Ephraim panels end in vanity and bloodguilt (vv. 11, 14).",
+          "**Sound play:** in v. 3 “took by the heel” is *aqav*, the root of Jacob's name. Verse 11 sets Gilead and Gilgal beside *gallim*, the “heaps” their altars will become.",
+          "**Prophet** comes four times, twice each in vv. 10 and 13, answering Ephraim's boast that no iniquity will be found in him (v. 8)."
+        ]
+      },
+      "unit": {
+        "current": "father-love",
+        "notes": [
+          "In the Hebrew Bible the chapter begins with KJV 11:12, so Ephraim's lies open it and his provocation closes it (v. 14). Between them stands the book's only extended retelling of the patriarchs. The next oracle starts afresh with “When Ephraim spake” (13:1).",
+          "**Looking back:** Genesis 25–35 supplies every detail, told here out of order: heel, Peniel, Bethel, Syria. **Looking across:** Jeremiah 9:4 warns that “every brother will utterly supplant,” which in Hebrew is a pun on Jacob's name."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading sums up the chapter as the Lord guiding his people by prophets, visions and similitudes while they grow rich and will not wait on him. The footnotes tie each Jacob detail to Genesis (25:26; 32:28; 28:13; 29:20) and give “him” as an alternate reading for “us” in v. 4. The prophet of v. 13 is linked to Nephi's speech to his brothers, where he asks whether Israel would have left bondage if the Lord had not commanded Moses to lead them.",
+          "cite": "Hosea 12 heading; 12:3a, 4b–d, 12b, 13a; 1 Nephi 17:24–26"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Hullin 92a",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud admits that Hosea's pronouns leave the actors unclear. From v. 4 alone, it says, one cannot tell who prevailed over whom, or who wept to whom. Genesis settles both: Jacob is told he has prevailed (Genesis 32:28), and the one who begged to be let go at daybreak must be the one who wept, so the angel wept to Jacob. Rashi adopts this reading in his commentary on Hosea.",
+          "cite": "b. Hullin 92a; Genesis 32:26–28; Rashi on Hosea 12:5 (KJV 12:4)"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah",
+          "date": "c. AD 400–500",
+          "text": "The midrash notices the odd pronoun at the end of v. 4: at Bethel God would speak “with us,” not “with you.” It puts the line in the angel's mouth during the wrestling. Pleading to be released, he promises Jacob that God will reveal himself at Bethel and change his name, and that he, the angel, will be standing there (Genesis 35:9–10). The Latter-day Saint edition's alternate reading, “him,” smooths the same difficulty another way.",
+          "cite": "Genesis Rabbah 78:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Genesis Rabbah",
+          "date": "c. AD 400–500",
+          "text": "Commenting on Jacob's second seven years for Rachel (Genesis 29:30), Rabbi Yohanan quotes v. 12 and has Hosea tell Israel that their redemption is modeled on their father Jacob. Jacob labored before he received his wife and labored after he received her. So Israel was enslaved before its redeemer was born and will still be enslaved after his birth, until the redemption comes.",
+          "cite": "Genesis Rabbah 70:20 (on Genesis 29:30)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic paraphrase opens v. 3 with “the prophet said to them” and drops the grasping heel. In its place it asks whether it was not said of Jacob before he was born that he would be greater than his brother. A line that could shame the ancestor becomes a prophecy about him. Rashi reads the heel the same way, as a sign that Jacob would be lord over Esau (Genesis 27:29).",
+          "cite": "Targum Jonathan on Hosea 12:4 (KJV 12:3); Rashi on Hosea 12:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi hears v. 12 as the prophet picking up the thread he dropped after the angel: and this too I did for him; when he had to flee to Aram, you know how I kept him. Jacob guarded flocks for a wife, and God guarded Jacob. The reminder in v. 13 that a prophet brought Israel out he reads as a rebuke to people who mocked the prophets of their own day.",
+          "cite": "Rashi on Hosea 12:13–14 (KJV 12:12–13)"
+        },
+        {
+          "group": "jewish",
+          "source": "Pesikta Rabbati",
+          "date": "compiled c. 6th–9th century",
+          "text": "A homily on Elijah's altar of twelve stones (1 Kings 18:31) reads the two prophets of v. 13 as two different men. Moses is the prophet by whom the LORD brought Israel out of Egypt, and Elijah the prophet by whom Israel was preserved. Both, the midrash says, came from the tribe of Levi, the first and the last, and both redeemed Israel. Latter-day Saint readers may notice the pairing, since D&C 110 has Moses and Elijah appear together in the Kirtland Temple.",
+          "cite": "Pesikta Rabbati 4:1; D&C 110:11–13"
+        },
+        {
+          "group": "jewish",
+          "source": "Synagogue lectionary",
+          "date": "Abudarham c. 1340; current Ashkenazi custom",
+          "text": "Because of Jacob's flight in v. 12, Hosea is read with Vayetze (Genesis 28:10–32:3), the Torah portion in which Jacob flees to Laban and serves for Rachel. Ashkenazi synagogues begin at v. 12 and read to the end of the book (Hebrew 12:13–14:10). The Sephardi custom recorded by David Abudarham in Seville starts earlier, at 11:7, and ends at 13:5.",
+          "cite": "Abudarham, Order of Parashiot and Haftarot 8; Sefaria calendar (Vayetzei)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus of Lyons",
+          "date": "c. AD 180",
+          "text": "Irenaeus quotes v. 10, “I have multiplied visions, and used similitudes,” to explain how the invisible Father was made known in Israel's history. The prophets saw likenesses and glories adapted to their times while the Father himself stayed unseen, and the Spirit worked, the Son ministered and the Father approved. He pairs the verse with Paul's diversities of gifts from the same Spirit (1 Corinthians 12:4–7): many visions, one God at work in them.",
+          "cite": "Against Heresies 4.20.6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus of Lyons",
+          "date": "c. AD 180",
+          "text": "In the same chapter Irenaeus argues that even Moses, Elijah and Ezekiel, who had many heavenly visions, saw only “similitudes of the splendour of the Lord” and prophecies of things to come. The wording echoes v. 10. For him the prophets' visions were true but partial, and the Father, invisible to every creature, is made known through the Son.",
+          "cite": "Against Heresies 4.20.11"
+        }
+      ]
+    },
+    "13": {
+      "overview": "Ephraim once spoke and others trembled, but Baal worship brought death. Now the people cast silver idols and kiss calves, so they will vanish like morning cloud, early dew, chaff and chimney smoke. The LORD who knew them in the wilderness will meet them as a lion, a leopard, and a bear robbed of her cubs. The king they asked for cannot save them. Ephraim is a child who will not come out at the birth. God speaks of ransom from the grave, then of an east wind that dries the spring, and the chapter ends with Samaria falling by the sword.\n\nVerse 14 can be read in opposite directions. The Hebrew word the KJV renders “I will be” probably means “where,” and the Greek translation, and Paul after it, hear a taunt over defeated death. The closing words, “repentance shall be hid from mine eyes,” pull the other way, toward a sentence God will not revoke.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri, a prophet of the northern kingdom (1:1)."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, about 755–725 BC (1:1). The useless king (vv. 10–11) and the threatened fall of Samaria (v. 16) point to the last years before the city fell in 722 BC (2 Kings 17:5–6)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. KJV 13:16 is 14:1 in the Hebrew Bible, so in Hebrew the chapter ends with the east wind (v. 15)."
+        },
+        {
+          "label": "First audience",
+          "text": "Ephraim, the northern kingdom, in its last decade under Assyrian pressure."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Corinthians 15:55 adapts v. 14. In Mosiah 16:7–8, whose footnote cites v. 14, Abinadi teaches that the grave has no victory and death no sting. 1 Samuel 8 tells of the first demand for a king (v. 10)."
+        }
+      ],
+      "hermeneutics": "In the Baal myth from Ugarit, copied on the Syrian coast in the 13th century BC, the storm god Baal goes down into the throat of Mot, Death. While Baal lies dead the furrows of the fields are parched; when he returns, the rains return. Hosea's hearers served Baal for that power over life and rain. The chapter turns the story around. Ephraim “offended in Baal” and so “died” (v. 1). The one who challenges Death and Sheol by name is the LORD (v. 14), and the east wind that dries the spring and the fountain is “the wind of the LORD” (v. 15).\n\nThe lion, leopard and bear of vv. 7–8 were not literary animals. A lion killed the man of God from Judah on the road from Bethel (1 Kings 13:24), David fought off a lion and a bear from his father's flock (1 Samuel 17:34–36), and Hushai's proverb of a bear “robbed of her whelps” (2 Samuel 17:8) is the beast of v. 8. After Samaria fell, Kings reports that lions killed some of the foreigners Assyria settled there, because they did not know the manner of the God of the land (2 Kings 17:25–26).\n\nVerse 16 names what the fall of a city meant. Ripping open pregnant women appears in the Bible as a known act of war: Elisha weeps foreseeing Hazael do it to Israel (2 Kings 8:12), Amos condemns Ammon for it in Gilead (Amos 1:13), and Israel's own king Menahem did it at Tiphsah (2 Kings 15:16). Hosea threatens Samaria with what Israel's kings had done to others. Samaria fell after a three-year siege (2 Kings 17:5–6).",
+      "breakdown": [
+        {
+          "range": "13:1-3",
+          "label": "Baal and the calves: gone like dew and smoke"
+        },
+        {
+          "range": "13:4-8",
+          "label": "The God of the wilderness: lion, leopard, bear"
+        },
+        {
+          "range": "13:9-11",
+          "label": "Where is thy king? Given in anger, taken in wrath"
+        },
+        {
+          "range": "13:12-13",
+          "label": "Sin stored up; the son who will not be born"
+        },
+        {
+          "range": "13:14",
+          "label": "Ransom from the grave; O death, thy plagues"
+        },
+        {
+          "range": "13:15-16",
+          "label": "The east wind; Samaria falls (v. 16 = Hebrew 14:1)"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence from sin to sentence, interrupted by God's statements about himself.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "13:1-3",
+            "text": "Idols, and a people that vanishes"
+          },
+          {
+            "label": "2",
+            "ref": "13:4-8",
+            "text": "I am the LORD thy God: the savior becomes predator"
+          },
+          {
+            "label": "3",
+            "ref": "13:9-11",
+            "text": "I will be thy king: the kings fail"
+          },
+          {
+            "label": "4",
+            "ref": "13:12-14",
+            "text": "Birth and death"
+          },
+          {
+            "label": "5",
+            "ref": "13:15-16",
+            "text": "Drought and the sword"
+          }
+        ],
+        "notes": [
+          "**Repeated self-introduction:** “I am the LORD thy God from the land of Egypt” (v. 4) is word for word the Hebrew of 12:9. Both times it turns the memory of the wilderness into a threat.",
+          "**Where:** the rare word *ehi* comes three times (vv. 10, 14 twice). The KJV renders it “I will be,” but v. 10 asks after the king, and the Greek reads v. 14 as “where.”",
+          "**Ephraim's name** is played on in v. 15: “though he be fruitful” is *yafri*, from the root behind the name (Genesis 41:52)."
+        ]
+      },
+      "unit": {
+        "current": "father-love",
+        "notes": [
+          "A new oracle begins with “When Ephraim spake” and runs to Samaria's fall. In the Hebrew Bible that last verse opens ch. 14, so the call to return comes directly after the sentence of death. The lion of v. 7 is the image of 11:10 turned around: there the lion roars to call the children home.",
+          "**Looking across:** Paul joins v. 14 to Isaiah 25:8, “He will swallow up death in victory,” to end his chapter on the resurrection (see Isaiah 25)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter in three steps: Ephraim's sins, “There is no Savior beside the Lord,” and the Lord who ransoms from the grave. On v. 4 the footnotes join Isaiah 43:11 to Acts 4:12, 2 Nephi 25:20 and D&C 76:1, where the Savior beside whom there is no other is Jesus Christ. On v. 14 they point to the Topical Guide entries on Christ's resurrection and death, and give compassion as the Hebrew sense of “repentance.”",
+          "cite": "Hosea 13 heading; 13:4b–c, 14b–d, 14f"
+        },
+        {
+          "group": "restoration",
+          "source": "Abinadi (Mosiah 16)",
+          "date": "Book of Mormon, c. 148 BC",
+          "text": "Preaching before King Noah, Abinadi argues that if Christ had not risen and broken the bands of death, there could have been no resurrection. Because there is one, “the grave hath no victory,” and the sting of death is swallowed up in Christ. The Latter-day Saint edition's footnote on Mosiah 16:7 cites this verse, and its footnote on 1 Corinthians 15:55 points back to Mosiah 16. Abinadi uses the same pair, death and the grave, that Paul takes from Hosea.",
+          "cite": "Mosiah 16:7–8 (footnotes 7a, 8b); 1 Corinthians 15:55a"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan and Rashi",
+          "date": "Targum c. 4th–5th century AD; Rashi 11th century",
+          "text": "The Targum reads v. 14 as a past mercy now withdrawn. From killing I redeemed them and from destruction I saved them, it says; now my word will be among them to kill, and because they transgressed my law I will remove my presence from them. Rashi agrees: I am the one who used to ransom them from Sheol, but now I will speak words of death against you. Both take the end of the verse as God's refusal to relent.",
+          "cite": "Targum Jonathan on Hosea 13:14; Rashi on Hosea 13:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Pesachim 87b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Elazar uses the opening of v. 14 to explain the exile. God sent Israel to Babylonia, he says, because it lies low, a land as deep as Sheol, so that the promise to ransom them “from the power of the grave” would apply there. Where the Targum and Rashi hear a threat, this saying hears rescue from exile. 2 Kings 17 cites another saying of Rabbi Elazar on the same page.",
+          "cite": "b. Pesachim 87b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 63b",
+          "date": "c. AD 500 (compiled)",
+          "text": "Two rabbis expound v. 2. Rabbi Yitzhak reads the word for “understanding” as “image”: each person kept a likeness of his god in his bosom and took it out to embrace and kiss it. Another explains the men who sacrifice and kiss the calves as a priests' racket: they starved the calves, set images of rich men by the troughs, and when the hungry calves ran to a rich man, told him the god wanted him as a sacrifice. Rashi, citing the same page, puts it more simply: whoever sacrificed a son was counted worthy to kiss the calf, a reading he finds closer to the words than the Targum's.",
+          "cite": "b. Sanhedrin 63b; Rashi on Hosea 13:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Following a Talmudic tradition, Rashi hears in v. 1 the story of Jeroboam, the first king of the north. When he spoke out boldly against Solomon, though with trembling, he earned the throne of Israel; once he turned to idols, his house was cut off, and later Ahab's too. The Targum reads the verse differently: when one of Ephraim's house spoke, trembling seized the nations.",
+          "cite": "Rashi on Hosea 13:1; Targum Jonathan on Hosea 13:1"
+        },
+        {
+          "group": "early-christian",
+          "source": "Paul, 1 Corinthians 15",
+          "date": "c. AD 55",
+          "text": "Paul ends his argument for the resurrection with v. 14 in the form the Greek translation gave it: “O death, where is thy sting? O grave, where is thy victory?” The Septuagint had read *ehi* as where and the Hebrew word for destruction as sting, and Paul changes its penalty to victory, tying the line to Isaiah 25:8, which he has just quoted. He then names the sting: it is sin, and the law gives sin its strength.",
+          "cite": "1 Corinthians 15:54–57"
+        },
+        {
+          "group": "early-christian",
+          "source": "Lactantius",
+          "date": "c. AD 305–310",
+          "text": "The Latin teacher Lactantius lists vv. 13–14 among the prophecies of Christ's resurrection. His text reads “This my Son is wise, therefore He will not remain” in the anguish, following the Greek, which has “thy wise son” where the Hebrew says “an unwise son.” The child who will not stay in the place of birth becomes the Son who will not stay in death, and the ransom from the grave becomes the Father raising him.",
+          "cite": "Divine Institutes 4.19"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem",
+          "date": "c. AD 350",
+          "text": "Teaching candidates for baptism, Cyril sets Jonah beside Jesus. Jonah was thrown into the whale; Christ went down of his own accord to where “the invisible whale of death is,” so that death would cast up those it had swallowed. His proof text is the first half of v. 14, the ransom from the power of the grave.",
+          "cite": "Catechetical Lectures 14.17"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Vulgate",
+          "date": "c. AD 393",
+          "text": "Jerome translated v. 14 from the Hebrew as a first-person promise, in the Douay version “O death, I will be thy death.” In the next line he tells hell that God will be its bite, a pun on *mors*, death, and *morsus*, bite. The wording became an antiphon at Lauds on Holy Saturday, *O mors, ero mors tua*, sung while Christ lay in the tomb. The KJV's plagues follow the same first-person reading as Jerome, against the Greek where.",
+          "cite": "Vulgate, Osee 13:14; Holy Saturday Lauds antiphon"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 405",
+          "text": "Augustine cites v. 11, “I gave thee a king in mine anger,” in a chapter arguing that even the power to do harm comes from God. When the wicked receive power, he says, God is not unjust: the patience of the good is tested and the evil of the wicked punished, as with Job and Paul.",
+          "cite": "On the Nature of Good 32"
+        }
+      ]
+    },
+    "14": {
+      "overview": "The prophet calls Israel to return and gives them the words to say: take away all iniquity, receive us graciously, and we will offer the calves of our lips. Assyria will not save them, they will not ride on horses, and they will no longer call their handiwork gods. God answers that he will heal their backsliding and love them freely. He will be like dew to Israel, who will blossom like the lily, root like Lebanon and spread like the olive. Ephraim has done with idols, and God calls himself a green fir tree from whom Israel's fruit comes. A closing line asks who is wise enough to understand.\n\nNotice that the prayer is written for the people. They are told to “take with you words” (v. 2), and the words follow at once, so the return begins with a speech God has already supplied, and his reply (vv. 4–8) answers it point by point.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Hosea son of Beeri (1:1). Verse 9, a wisdom saying addressed to the reader, may be Hosea's own close or a later editor's note."
+        },
+        {
+          "label": "Date written",
+          "text": "Hosea's ministry, about 755–725 BC (1:1). The chapter is undated; its vow to give up Assyria (v. 3) assumes the years of Assyrian domination."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. KJV 14:1–9 is 14:2–10 in the Hebrew Bible, which counts KJV 13:16 as its 14:1."
+        },
+        {
+          "label": "First audience",
+          "text": "Israel, the northern kingdom, addressed as Ephraim (v. 8)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Hebrews 13:15 echoes v. 2 as “the fruit of our lips.” The Latter-day Saint edition links v. 2 to D&C 59:8, a broken heart and contrite spirit as the offering."
+        }
+      ],
+      "hermeneutics": "The vow of v. 3 gives up the three things Israel's last kings had leaned on. Asshur: when Ephraim saw its sickness it went to the Assyrian king for a cure he could not give (5:13), and Asshur is the first word of the vow. Horses: chariot horses came by way of Egypt, and the law warned kings not to send the people back to Egypt for them (Deuteronomy 17:16; compare Isaiah 31:1). The work of their hands: the calves. Renouncing all three meant giving up foreign policy, the army and the state cult in a single breath.\n\nCanaanite worship gathered at trees. Deuteronomy orders the destruction of shrines “under every green tree” (12:2), and Hosea had condemned sacrifices “under oaks and poplars and elms” (4:13). In v. 8 God takes the forbidden image for himself, “I am like a green fir tree,” with the same Hebrew adjective, *ra'anan*, luxuriant. Commentators note that nowhere else does the Hebrew Bible compare God to a tree. Whatever Israel had looked for at the sacred tree, shade, fruit and fertility, it is told to find in him.\n\nThe hill country of Israel gets almost no rain from late spring to autumn, and summer crops live on heavy night dew. Earlier Hosea had used that dew as a picture of Israel's goodness, gone by morning (6:4). Here the dew is God himself, steady through the dry season, and Lebanon, the wooded, well-watered range on the northern horizon, lends Israel its roots, its fragrance and its wine (vv. 5–7).",
+      "breakdown": [
+        {
+          "range": "14:1",
+          "label": "O Israel, return; thou hast fallen"
+        },
+        {
+          "range": "14:2-3",
+          "label": "Words to take: forgive us; no Asshur, horses or idols"
+        },
+        {
+          "range": "14:4",
+          "label": "I will heal their backsliding and love them freely"
+        },
+        {
+          "range": "14:5-7",
+          "label": "Dew, lily, olive, Lebanon: Israel revived"
+        },
+        {
+          "range": "14:8",
+          "label": "Ephraim done with idols; God the green fir tree"
+        },
+        {
+          "range": "14:9",
+          "label": "Who is wise? The ways of the LORD are right"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "Inclusio: Israel has “fallen” (v. 1) and transgressors “fall” (v. 9), the same Hebrew verb, with the return between.",
+        "frame": {
+          "open": {
+            "ref": "14:1",
+            "text": "Return: thou hast fallen by thine iniquity"
+          },
+          "close": {
+            "ref": "14:9",
+            "text": "The just walk in the ways; transgressors fall"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "14:2-3",
+            "text": "Israel's words: forgive, receive; no other saviour"
+          },
+          {
+            "label": "2",
+            "ref": "14:4-7",
+            "text": "God's answer: healing, love, dew"
+          },
+          {
+            "label": "3",
+            "ref": "14:8",
+            "text": "Ephraim and the green fir tree"
+          }
+        ],
+        "notes": [
+          "**Return:** the verb *shuv* comes four times in vv. 1–7: Israel is told to return (vv. 1, 2), God's anger is turned away (v. 4), and those under his shadow shall return (v. 7). Verse 4 also heals their *meshuvah*, “backsliding,” a noun from the same root.",
+          "**Lebanon** is named three times in vv. 5–7: roots, smell, wine.",
+          "The frame's verb, *kashal*, stumble or fall, makes the final line a choice: the same road on which the just walk is where transgressors trip."
+        ]
+      },
+      "unit": {
+        "current": "father-love",
+        "notes": [
+          "The chapter closes the book. In the Hebrew Bible it opens with Samaria's fall (KJV 13:16), so the call to return answers the sentence of death. Verse 9 then steps back from the poems and speaks to the reader, as Psalm 107 ends, “Whoso is wise” (107:43).",
+          "**Looking back:** the last section began with the child God loved and healed (11:1, 3) and a people bent on backsliding (11:7). Verse 4 answers with the same three words: heal, backsliding, love."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as prophecy of the future: “In the last days, Ephraim will repent and return unto the Lord.” Latter-day Saints read Ephraim as having a role in the latter-day gathering (see Jeremiah 31), so the promise is placed ahead of Hosea's day as well as in it. The footnotes on the calves of our lips point to Psalm 51:17 and D&C 59:8, where the sacrifice God asks is a broken heart and a contrite spirit.",
+          "cite": "Hosea 14 heading; 14:2a–b; D&C 59:8; Psalm 51:17"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 128",
+          "date": "September 1842",
+          "text": "The footnote on “I will be as the dew” (v. 5) points to D&C 128:19, from a letter Joseph Smith wrote on baptism for the dead. Among the glad tidings of the restored gospel, he says, the knowledge of God will descend on Zion as the dews of Carmel. Deuteronomy 32:2, also in the footnote, compares Moses' teaching to dew; in both, God's dew is his word.",
+          "cite": "Hosea 14:5a; D&C 128:19; Deuteronomy 32:2"
+        },
+        {
+          "group": "jewish",
+          "source": "Synagogue lectionary: Shabbat Shuvah",
+          "date": "Abudarham c. 1340; current custom",
+          "text": "The Sabbath between Rosh Hashanah and Yom Kippur takes its name from the first word of this chapter in Hebrew, *Shuvah*, “Return.” Verses 1–9 (Hebrew 14:2–10) are its prophetic reading. David Abudarham in Seville records the reading ending with Micah 7:18–20, “Who is a God like unto thee,” and many congregations today also add Joel 2:15–27. When the portion fell after Yom Kippur, he asks what use repentance is once the day of judgment has passed, and answers from the Talmud that crying out to God is good both before the verdict and after it.",
+          "cite": "Abudarham, Order of Parashiot and Haftarot 55 (citing b. Rosh Hashanah 16a); Sefaria calendar (Shabbat Shuvah)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma 86a–b",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud collects sayings that begin “Great is repentance,” and three rest on this chapter. Rabbi Levi reads “return unto the LORD” with the Hebrew *ad*, as far as: repentance reaches the throne of glory. Reish Lakish notes that v. 1 calls an iniquity a stumble, so for the penitent deliberate sins count as errors. Rabbi Meir reads the singular in v. 4, anger turned away from him: for one person who repents, the whole world is forgiven.",
+          "cite": "b. Yoma 86a:16; 86b:3, 7"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Yoma 86b; Targum; Rashi",
+          "date": "c. AD 500; Targum c. 4th–5th century; Rashi 11th century",
+          "text": "The same passage sets human and divine forgiveness side by side. A person wronged must be appeased, but God is appeased with words, “take with you words,” and counts the penitent's lips as bulls offered, freewill bulls at that, since v. 4 says he will love them freely. The Targum renders v. 2 so that the words of our lips are accepted like bulls on the altar, and Rashi explains it from the Talmud: the bulls we owed you, we pay with the words of our lips.",
+          "cite": "b. Yoma 86b:6; Targum Jonathan on Hosea 14:3; Rashi on Hosea 14:3 (KJV 14:2)"
+        },
+        {
+          "group": "jewish",
+          "source": "Pesikta de-Rav Kahana",
+          "date": "c. 5th–6th century",
+          "text": "This collection of festival sermons has a whole section named for the chapter's first word, preached for the season of repentance. Rabbi Yudah bar Simon reads “return… unto the LORD thy God” to include even one who has denied God himself. Rabbi Yose gives God's offer from the Song of Songs: open for me an opening the size of a needle's eye, and I will open a wide one for you. Rabbi Abbahu asks who will pay for the bulls Israel once offered, and answers with v. 2: our lips, in prayer.",
+          "cite": "Pesikta de-Rav Kahana 24:12, 19"
+        },
+        {
+          "group": "early-christian",
+          "source": "Epistle to the Hebrews",
+          "date": "1st century AD",
+          "text": "Hebrews urges its readers to offer God through Christ the sacrifice of praise continually, “the fruit of our lips giving thanks.” The phrase comes from the Greek translation of v. 2, which read the Hebrew *parim*, bulls, as *peri*, fruit. Where Hosea has words take the place of bulls, Hebrews has praise take the place of temple offerings, for a community that says it has an altar of its own (13:10).",
+          "cite": "Hebrews 13:10, 15"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria",
+          "date": "c. AD 200",
+          "text": "Clement quotes v. 9, “Who then is the wise? And he shall understand these things,” as proof that only the true Gnostic, his name for the mature Christian, can understand and explain what the Spirit has said obscurely. He sets it beside a psalm line about the right hand that guides marvellously, which he reads as the Lord leading the knower. For him the book's last line is about reading: scripture hides its meaning on purpose, and the trained and faithful find it.",
+          "cite": "Stromata 6.15"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen",
+          "date": "c. AD 248",
+          "text": "Answering the pagan critic Celsus, who mocked Christian allegory, Origen argues that the law and prophets plainly contain hidden meanings. Who could read of Pharaoh as the dragon in the river (Ezekiel 29:3) without asking what it means? He ends the argument with v. 9, “Who is wise, and he shall understand these things?” Like Clement before him, he takes Hosea's closing line as a charter for looking beneath the surface.",
+          "cite": "Against Celsus 4.50"
+        }
+      ]
+    }
+  }
+}

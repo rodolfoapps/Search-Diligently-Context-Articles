@@ -1,0 +1,550 @@
+{
+  "book": "Habakkuk",
+  "outline": {
+    "sections": [
+      {
+        "id": "dialogue",
+        "title": "Complaint and answer",
+        "range": "1:1-2:20",
+        "subsections": [
+          {
+            "id": "complaint",
+            "title": "How long, O LORD",
+            "range": "1:1-1:17"
+          },
+          {
+            "id": "watchtower",
+            "title": "The vision and the woes",
+            "range": "2:1-2:20"
+          }
+        ]
+      },
+      {
+        "id": "prayer",
+        "title": "Habakkuk's prayer",
+        "range": "3:1-3:19",
+        "subsections": [
+          {
+            "id": "psalm",
+            "title": "The LORD comes from Teman",
+            "range": "3:1-3:19"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Habakkuk begins with a complaint, not an oracle. How long must he cry “violence” while God does not save? The law is slack, justice never goes forth, and the wicked surround the righteous. God answers with a work no one would believe: he is raising up the Chaldeans, a bitter and hasty nation whose horses outrun leopards and whose armies scoop up captives like sand. They mock kings, heap up earth against every fortress, and credit their power to their god. Habakkuk objects again. God's eyes are too pure to look on evil, so why does he stay silent while the wicked swallow those more righteous than they? The Chaldeans haul in nations like fish and sacrifice to their own net.\n\nNotice the shape. Prophets usually speak for God to the people; here a prophet speaks to God for himself, and God answers him. The book is built as a conversation.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Habakkuk, called “the prophet” (1:1). Nothing else about him is recorded in the Bible."
+        },
+        {
+          "label": "Date written",
+          "text": "About 605 BC, when Babylon's Chaldean kings were rising (v. 6), in Jehoiakim's reign (609–598 BC)."
+        },
+        {
+          "label": "Date of events",
+          "text": "The violence of vv. 2–4 belongs to Judah's present; the Chaldean invasion was still to come."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. Verse numbers in ch. 1 match between Hebrew and English."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah, and the prophet's own circle in Jerusalem."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Jeremiah 5:15–17 and Deuteronomy 28:49–50 (a swift, fierce nation brought from far)."
+        }
+      ],
+      "hermeneutics": "The Chaldeans were an Aramaic-speaking people of southern Mesopotamia, and in Habakkuk's lifetime their rise was startling. Nabopolassar, a Chaldean, seized Babylon's throne in 626 BC. Fourteen years later he and his Median allies destroyed Nineveh, and in 605 BC his son Nebuchadnezzar crushed the Egyptians at Carchemish and became master of the whole region. In one generation a rebel from the southern marshes had replaced the empire that had ruled the Near East for two centuries. To someone in Judah that was a work “which ye will not believe, though it be told you” (v. 5).\n\nThe violence Habakkuk complains of is closer to home. If the book belongs to Jehoiakim's reign, Jeremiah describes the same years. He accuses the king of building his house “by unrighteousness,” of using his neighbour's labour without wages, and of having eyes only for covetousness, innocent blood and violence (Jeremiah 22:13–17). Jehoiakim had the prophet Uriah brought back from Egypt and killed with the sword (Jeremiah 26:20–23). In that setting “the wicked doth compass about the righteous” (v. 4) is a description of Jerusalem's court. God's answer is that the remedy will be worse than the disease: Judah's injustice will be punished by a nation more violent still (v. 9). That answer is what drives Habakkuk's second complaint.",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "The burden that Habakkuk the prophet saw"
+        },
+        {
+          "range": "1:2-4",
+          "label": "How long shall I cry? The law is slacked"
+        },
+        {
+          "range": "1:5-11",
+          "label": "God's answer: I raise up the Chaldeans"
+        },
+        {
+          "range": "1:12-13",
+          "label": "Thou art of purer eyes than to behold evil"
+        },
+        {
+          "range": "1:14-17",
+          "label": "Men as fishes: the Chaldean sacrifices to his net"
+        }
+      ],
+      "structure": {
+        "type": "alternating",
+        "summary": "Complaint and answer alternate: Habakkuk protests, God replies, Habakkuk protests again, and the reply waits for ch. 2.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:2-4",
+            "text": "Complaint: violence in Judah and no help"
+          },
+          {
+            "label": "B",
+            "ref": "1:5-11",
+            "text": "Answer: the Chaldeans are coming"
+          },
+          {
+            "label": "A'",
+            "ref": "1:12-17",
+            "text": "Complaint: how can the pure God use them?"
+          },
+          {
+            "label": "B'",
+            "ref": "2:1-5",
+            "text": "Answer (ch. 2): write the vision; the just shall live"
+          }
+        ],
+        "notes": [
+          "**Violence:** Habakkuk cries *hamas* (violence) in vv. 2 and 3, and God's answer says the Chaldeans come “all for violence” (v. 9), the same word. The cure takes the shape of the complaint. *Mishpat* (judgment) runs through the chapter four times: it fails in Judah (v. 4, twice), the Chaldeans make their own (v. 7), and God has ordained them for it (v. 12).",
+          "**Believe:** “ye will not believe” (v. 5) uses the verb *aman*, whose noun *emunah* is the faith or faithfulness by which the just shall live in 2:4.",
+          "**Work:** the “work” (*po'al*) God works in v. 5 comes back in the prayer of 3:2, “revive thy work,” framing the book."
+        ]
+      },
+      "unit": {
+        "current": "complaint",
+        "notes": [
+          "Chapter 1 is the book's first subsection, Habakkuk's complaint (1:1–17). It holds two complaints with God's first answer between them, and it ends on a question left open: shall the Chaldeans keep emptying their net and slaying nations (v. 17)? The second subsection opens with the prophet at his watchpost waiting for the reply (2:1).",
+          "**Looking back:** Nahum's book ended with Nineveh's fall, the Chaldeans' first great victory. **Looking forward:** “the just shall live by his faith” (2:4) answers both complaints."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter as Habakkuk's distress that the wicked can be used in this way, once he learns that the Lord will raise up the Chaldeans against Israel. The footnotes add that the law “is slacked” means in Hebrew that it grows cold, and that the Chaldeans' judgment proceeding “of themselves” can mean that it is of their own making. Acts 13:40–41 is linked to v. 5.",
+          "cite": "Habakkuk 1 heading; 1:4a, 5a, 7a"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 121",
+          "date": "1839",
+          "text": "The footnote to v. 2 links Habakkuk's “how long” to the prayer Joseph Smith wrote from Liberty Jail in Missouri. He asks how long God's hand will be stayed and his “pure eye” behold the wrongs of his people from heaven, which echoes v. 13 as well. Latter-day Saints read the two prayers together: neither prophet doubts that God sees, and both ask why he waits.",
+          "cite": "D&C 121:1–3; Habakkuk 1:2a"
+        },
+        {
+          "group": "jewish",
+          "source": "Dead Sea Scrolls (Habakkuk Pesher)",
+          "date": "1st century BC",
+          "text": "The Qumran Habakkuk commentary is the best-preserved example of a pesher. It quotes a phrase of Habakkuk, then gives “its interpretation” for the community's own day, on the assumption that the prophet wrote about the last generation, even when he did not know it himself. The Chaldeans of v. 6 become the Kittim, “quick and valiant in war,” and the traitors of v. 5 are those who joined the Man of Lies and rejected the Teacher of Righteousness (see ch. 2).",
+          "cite": "1QpHab cols. 1–2"
+        },
+        {
+          "group": "jewish",
+          "source": "Dead Sea Scrolls (Habakkuk Pesher)",
+          "date": "1st century BC",
+          "text": "On v. 16, where the Chaldean sacrifices to his net, the commentary says the Kittim sacrifice to their standards and worship their weapons. Most scholars take the Kittim to be the Romans. Josephus records that when the Temple fell in AD 70 the Roman soldiers set their standards in its court and offered sacrifice to them (Wars 6.6.1; see Psalm 74).",
+          "cite": "1QpHab col. 6"
+        },
+        {
+          "group": "jewish",
+          "source": "Lives of the Prophets; Bel and the Dragon",
+          "date": "c. 1st century AD; c. 2nd century BC",
+          "text": "The Lives makes Habakkuk a man of Simeon who fled to Ostrakine in Egypt when Nebuchadnezzar came and later went home to Judah, where he worked among the reapers and died two years before the exiles returned under Cyrus. The Greek story of Bel and the Dragon instead calls him a Levite, the son of Jesus (Joshua), and has an angel carry him to Babylon with Daniel's meal (see Daniel 6).",
+          "cite": "Lives of the Prophets 12; Bel and the Dragon 1, 33–39 (Old Greek)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi hears the whole complaint as foresight of Nebuchadnezzar. Judah's Torah grows slack because Israel sees the wicked prosper and will bow to his idol in the plain of Dura (Daniel 3:1). The Chaldeans are a people who should never have existed (Isaiah 23:13), one of the things whose creation God regrets; the Talmud's list has four such things. The man more righteous than the wicked (v. 13) is Zedekiah, whose eyes Nebuchadnezzar put out.",
+          "cite": "Rashi on Habakkuk 1:2, 4, 5, 13; b. Sukkah 52b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "“We shall not die” (v. 12) is one of the scribal emendations of Scripture, Rashi says. The sense is that God is everlasting and does not die, and the text was changed to avoid speaking so of God. He gives Malachi 1:13 as another case and points to the list of these euphemisms in the Sifre, the rabbinic commentary on Numbers, at Numbers 10:35. Read as the text now stands, the confession that God is everlasting becomes the people's trust that they will not perish either.",
+          "cite": "Rashi on Habakkuk 1:12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Acts of the Apostles",
+          "date": "1st century AD",
+          "text": "Paul ends his sermon in the synagogue at Pisidian Antioch with v. 5, in the Greek form “Behold, ye despisers, and wonder, and perish.” The incredible work is now God's raising of Jesus, and the warning falls on hearers who might refuse to believe it. The Greek Bible's “despisers” probably reflects a different reading of the Hebrew word for “among the nations.”",
+          "cite": "Acts 13:40–41"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome",
+          "date": "c. AD 392",
+          "text": "Commenting on vv. 13–14, where people are like fish with no ruler, Jerome refuses to say that God's providence counts every gnat, flea and fly born each hour. Such a claim, he says, is absurd and unworthy of God's majesty. Providence watches over rational human beings, which is why Habakkuk can complain when people are treated like fish.",
+          "cite": "Commentary on Habakkuk 1:13–14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Theodore of Mopsuestia",
+          "date": "c. AD 400",
+          "text": "Theodore defends the prophet's opening cry. Habakkuk is not accusing God of injustice, he says, but voicing indignation at wrongdoers and longing to see them punished. The complaint is the cry of a righteous man, made in the hearing of his people. On this reading God's answer in vv. 5–11 is not a rebuke but the reply the prophet asked for: the wrongdoers will be punished.",
+          "cite": "Commentary on Habakkuk 1:2"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Habakkuk climbs to his watchpost to wait for God's reply. The LORD tells him to write the vision plainly on tablets; though it seems slow, it will surely come. The proud man's soul is not upright, “but the just shall live by his faith” (v. 4). Then the nations the plunderer swallowed take up a taunt against him in five woes: against the one who piles up what is not his, who builds his house high by evil gain, who builds a town with blood, who makes his neighbour drunk to shame him, and who prays to wood and stone. Between them stand two promises: the earth will be filled with the knowledge of the LORD's glory, and the LORD is in his holy temple.\n\nNotice how small v. 4 is. Its second half is three Hebrew words, yet it became one of the most quoted verses of the Old Testament.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Habakkuk (1:1); see ch. 1."
+        },
+        {
+          "label": "Date written",
+          "text": "About 605 BC, as Babylon's power grew (see ch. 1)."
+        },
+        {
+          "label": "Date of events",
+          "text": "The vision looks past the Chaldeans' conquests to their fall, which came when Persia took Babylon in 539 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. Verse numbers in ch. 2 match between Hebrew and English."
+        },
+        {
+          "label": "First audience",
+          "text": "The prophet first, then Judah; he is told to write the answer for readers."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Isaiah 11:9 (v. 14); Jeremiah 51:58 (v. 13); Zephaniah 1:7 and Zechariah 2:13 (v. 20)."
+        }
+      ],
+      "hermeneutics": "Writing a message on a tablet so that people could read it was a familiar act of royal publication. About 1750 BC Hammurabi of Babylon ended his laws by inviting any oppressed man with a case to come before his image and “read the inscription,” so that the stela would make his rights plain. Habakkuk receives an answer to his complaint about injustice, and he is told to do the same: to write it on tablets and “make it plain” (v. 2), so that anyone can read it. The difference is that Hammurabi's stela announced a king's justice already given; Habakkuk's tablets announce God's justice that is still on its way.\n\nThe five woes borrow the sound of a funeral. Hebrew *hoy* (“woe”) was the cry of mourners, as when the old prophet buried the man of God at Bethel and lamented, “Alas, my brother!” (1 Kings 13:30). Here the nations sing it over a plunderer who is still alive, a mock lament they “take up” as a taunting proverb (v. 6). The woes also echo Jeremiah. His “Woe unto him that buildeth his house by unrighteousness” (Jeremiah 22:13) was aimed at Jehoiakim, and the next verses deny that king a funeral cry of *hoy*. When Habakkuk's woes condemn the man who builds his house by evil gain or his town with blood (vv. 9, 12), the Chaldean is the target, but Judah's own court cannot have missed the resemblance.",
+      "breakdown": [
+        {
+          "range": "2:1",
+          "label": "I will stand upon my watch"
+        },
+        {
+          "range": "2:2-3",
+          "label": "Write the vision; it will surely come"
+        },
+        {
+          "range": "2:4-5",
+          "label": "The proud soul; the just shall live by his faith"
+        },
+        {
+          "range": "2:6-8",
+          "label": "First woe: the plunderer plundered"
+        },
+        {
+          "range": "2:9-11",
+          "label": "Second woe: the stone cries out of the wall"
+        },
+        {
+          "range": "2:12-14",
+          "label": "Third woe: a town built with blood; the earth filled"
+        },
+        {
+          "range": "2:15-17",
+          "label": "Fourth woe: the cup of shame"
+        },
+        {
+          "range": "2:18-20",
+          "label": "Fifth woe: dumb idols; the LORD in his temple"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "God's answer (vv. 1–5) is followed by five woes in sequence, each ending in a reason or a promise; the last ends in silence before God.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-5",
+            "text": "Answer: write the vision; the just shall live"
+          },
+          {
+            "label": "2",
+            "ref": "2:6-8",
+            "text": "Woe 1: plunder repaid"
+          },
+          {
+            "label": "3",
+            "ref": "2:9-11",
+            "text": "Woe 2: unjust house"
+          },
+          {
+            "label": "4",
+            "ref": "2:12-14",
+            "text": "Woe 3: city of blood; knowledge of God's glory"
+          },
+          {
+            "label": "5",
+            "ref": "2:15-17",
+            "text": "Woe 4: drink and shame"
+          },
+          {
+            "label": "6",
+            "ref": "2:18-20",
+            "text": "Woe 5: idols; the LORD in his temple"
+          }
+        ],
+        "notes": [
+          "**Refrain:** the line about men's blood and the violence of the land, the city and all who dwell in it closes the first woe (v. 8) and the fourth (v. 17) in identical Hebrew. *Hamas* (violence) comes three times in ch. 2 (v. 8; v. 17 twice), so the word of Habakkuk's first complaint (1:2) returns as the charge against the Chaldean.",
+          "**Five woes:** *hoy* opens vv. 6, 9, 12, 15 and 19. Only the fifth comes after its reason: v. 18 asks what an idol profits.",
+          "**Glory:** v. 14 takes Isaiah 11:9 and adds one word, “the knowledge of the *glory* of the LORD,” and v. 16 sets the Chaldean's “glory” turned to shame against it."
+        ]
+      },
+      "unit": {
+        "current": "watchtower",
+        "notes": [
+          "Chapter 2 is the book's second subsection, the watchtower (2:1–20). It answers the second complaint of 1:12–17: the Chaldean's net will not be emptied forever. The vision of vv. 2–4 is the answer; the woes spell it out. The final verse, “let all the earth keep silence before him” (v. 20), leads into the prayer of ch. 3 and is read with it in the synagogue at Shavuot (see ch. 3).",
+          "**Looking back:** “ye will not believe” (1:5) and “the just shall live by his faith” (2:4) use the same root. **Looking forward:** the prophet who waited at the watchpost (2:1) learns to wait quietly for the day of trouble (3:16)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading summarizes the chapter as the Lord counseling patience, promising that the just will live by faith, filling the earth with knowledge of God, and showing that idols have no power. A footnote gives the Hebrew sense of “faith” in v. 4 as faithfulness or steadfastness. The vision that “will surely come” (v. 3) is linked to D&C 39:21, where the day is at hand and surely shall come.",
+          "cite": "Habakkuk 2 heading; 2:3a, 4a"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Mormon",
+          "date": "6th century BC (Nephi's record)",
+          "text": "Nephi quotes Isaiah's form of v. 14 twice, once in his long quotation of Isaiah 11 and again in his own prophecy of the last days, where the earth shall be full of the knowledge of the Lord as the waters cover the sea. Latter-day Saints read Habakkuk's promise with Nephi's, as a picture of the Millennium after the proud are brought down.",
+          "cite": "2 Nephi 21:9; 30:15; Habakkuk 2:14a"
+        },
+        {
+          "group": "jewish",
+          "source": "Dead Sea Scrolls (Habakkuk Pesher)",
+          "date": "1st century BC",
+          "text": "On vv. 1–3 the commentary says that God told Habakkuk to write what would happen to the final generation but did not tell him when the end would come. The one who “may run that readeth it” is the Teacher of Righteousness, to whom God made known all the mysteries of the words of his servants the prophets. The delay of v. 3 means the final age will be prolonged beyond anything the prophets foretold.",
+          "cite": "1QpHab col. 7"
+        },
+        {
+          "group": "jewish",
+          "source": "Dead Sea Scrolls (Habakkuk Pesher)",
+          "date": "1st century BC",
+          "text": "The commentary applies v. 4b to those in the house of Judah who keep the Law, whom God will deliver from judgment because of their suffering and their faithfulness to the Teacher of Righteousness. On v. 15 it tells how the Wicked Priest pursued the Teacher to his place of exile and appeared before the community on the Day of Atonement to make them stumble. These are the scroll's clearest glimpses of the sect's founder.",
+          "cite": "1QpHab cols. 8, 11"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud (Makkot)",
+          "date": "c. 6th century",
+          "text": "In Rabbi Simlai's chain of prophets who reduced the Torah's 613 commandments to fewer principles, Amos's “Seek me, and live” is first offered as the single one. Rav Nahman bar Yitzhak objects that it could mean seeking God through the whole Torah, so the chain ends instead with Habakkuk, who set them all on one: the righteous shall live by his faith (see Amos 5, Micah 6, Psalm 15).",
+          "cite": "b. Makkot 24a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud (Taanit) and Rashi",
+          "date": "c. 6th century; 11th century",
+          "text": "When Honi the Circle-Drawer prayed for rain, he drew a circle and stood inside it, the Talmud says, as Habakkuk had done when he said he would stand upon his watch (v. 1). Rashi on Habakkuk explains that the prophet dug a round pit and stood in it, refusing to move until God answered him.",
+          "cite": "b. Taanit 23a; Rashi on Habakkuk 2:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud (Sanhedrin)",
+          "date": "c. 6th century",
+          "text": "Rabbi Natan says v. 3 pierces to the depths, because it rules out every calculation of the end. The same discussion goes on to curse those who calculate the end (see Daniel 12). What remains is the verse's own command, “though it tarry, wait for it,” read as a duty to keep expecting redemption without setting a date for it.",
+          "cite": "b. Sanhedrin 97b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads v. 4 historically. The just man who lives by his faith is Jeconiah (Jehoiachin), the exiled king who stayed faithful in Babylon and lived to be released by Evil-merodach (2 Kings 25:27–30). The proud soul is Nebuchadnezzar's line, which did not last.",
+          "cite": "Rashi on Habakkuk 2:4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Paul",
+          "date": "c. AD 50s",
+          "text": "Paul quotes v. 4 twice. In Romans it stands as the theme of the letter: in the gospel the righteousness of God is revealed from faith to faith. In Galatians he sets it against Leviticus 18:5, “the man that doeth them shall live in them,” to argue that no one is justified by the law. In both places he leaves out the pronoun.",
+          "cite": "Romans 1:17; Galatians 3:11–12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Epistle to the Hebrews",
+          "date": "1st century AD",
+          "text": "Hebrews quotes vv. 3–4 from the Greek, where the vision that will surely come becomes a person: “he that shall come will come, and will not tarry.” The writer reverses the two halves of v. 4, so the just who live by faith come first and the one who shrinks back second, as a warning to Christians tempted to give up. Hebrews 11 follows as a list of those who lived by faith.",
+          "cite": "Hebrews 10:37–39"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 420",
+          "text": "Augustine reads vv. 2–3 from a Latin Bible that told the prophet to write on a tablet of boxwood. He takes the vision that will surely come as the advent of Christ, which the prophet saw from afar and which was not to be delayed past its appointed time.",
+          "cite": "City of God 18.31"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther",
+          "date": "1545",
+          "text": "In the preface to his collected Latin writings, Luther describes how he struggled with “the righteousness of God” in Romans 1:17 until he grasped that it means the righteousness by which God justifies through faith, as the verse goes on, the just shall live by faith. He says he felt born again and that the phrase became for him a gate to paradise. The memory is late and its dating is debated, but through it Habakkuk 2:4 became the motto of the Reformation.",
+          "cite": "Preface to the Complete Edition of Luther's Latin Writings (1545)"
+        }
+      ]
+    },
+    "3": {
+      "overview": "The book ends as a psalm, with a heading, three Selahs and a note for the choirmaster. Habakkuk has heard God's report and is afraid, and he asks God to revive his work and, in wrath, to remember mercy. Then he sees God come from Teman and Mount Paran in blazing light, with pestilence going before him. The mountains shake and the tents of Cushan and Midian tremble. God rides against rivers and sea with horses and chariots of salvation, the sun and moon stand still, and he crushes the head of the wicked to save his anointed. The prophet trembles to his bones. Yet though the fig, vine, olive, field and flock all fail, he will rejoice in the God of his salvation.\n\nNotice that nothing has changed outside. The Chaldeans are still coming (v. 16); what has changed is the prophet who complained in ch. 1.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Habakkuk, by the heading “A prayer of Habakkuk the prophet” (3:1)."
+        },
+        {
+          "label": "Date written",
+          "text": "About 605 BC with the rest of the book, though some scholars think the psalm is older poetry Habakkuk adopted."
+        },
+        {
+          "label": "Date of events",
+          "text": "The psalm recalls the Exodus, Sinai and the conquest, and looks ahead to the day of trouble (v. 16)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry in archaic style, with psalm rubrics (vv. 1, 3, 9, 13, 19)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Teman and Mount Paran, in the southern desert between Edom and Sinai (v. 3)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Deuteronomy 33:2; Judges 5:4–5; Psalm 18:7–15; 77:16–19 (God's coming in storm)."
+        }
+      ],
+      "hermeneutics": "Teman was a region of Edom, and Paran the wilderness south of Judah where Israel camped after Sinai. Several old poems bring the LORD out of that southern desert: “The LORD came from Sinai, and rose up from Seir” (Deuteronomy 33:2), and he “marchedst out of the field of Edom” when the earth trembled (Judges 5:4). An inscription naming “YHWH of Teman” has also turned up in Sinai (see Deuteronomy 33). Habakkuk draws on that memory. The God who once came up from the south to rescue his people is asked to do it again “in the midst of the years” (v. 2).\n\nThe battle scenes use the picture of a storm god in his war chariot, familiar across the ancient Near East. In the Babylonian creation epic Enuma Elish, Marduk takes his bow and quiver, sets lightning before him, and “mounted the chariot, the storm unequalled for terror,” drawn by four horses, to fight Tiamat, the sea (Tablet IV). Habakkuk asks whether the LORD was angry with the rivers and the sea when he rode his horses and “chariots of salvation” (v. 8), with his bow bared and his arrows flashing (vv. 9, 11). The answer of the poem is no: the sea he walks through (v. 15) is the Red Sea, and the enemy is whatever oppresses his people. The language is shared, but in Habakkuk it serves the memory of the Exodus, and it is told in Babylon's own idiom against Babylon.",
+      "breakdown": [
+        {
+          "range": "3:1",
+          "label": "A prayer of Habakkuk upon Shigionoth"
+        },
+        {
+          "range": "3:2",
+          "label": "I have heard: in wrath remember mercy"
+        },
+        {
+          "range": "3:3-7",
+          "label": "God comes from Teman; Cushan and Midian tremble"
+        },
+        {
+          "range": "3:8-15",
+          "label": "Horses, chariots, arrows: rivers, sea, sun and moon"
+        },
+        {
+          "range": "3:16",
+          "label": "I trembled, to rest in the day of trouble"
+        },
+        {
+          "range": "3:17-19",
+          "label": "Although the fig tree fail, yet I will rejoice"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "“I have heard” (v. 2) and “When I heard” (v. 16) frame the vision of God's coming; a confession of joy follows as a coda.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "3:2",
+            "text": "I heard, and was afraid"
+          },
+          {
+            "label": "B",
+            "ref": "3:3-15",
+            "text": "The vision: God comes in power to save"
+          },
+          {
+            "label": "A'",
+            "ref": "3:16",
+            "text": "I heard, and trembled"
+          },
+          {
+            "label": "Coda",
+            "ref": "3:17-19",
+            "text": "Yet I will rejoice in the LORD"
+          }
+        ],
+        "notes": [
+          "**Psalm form:** “A prayer of” opens Psalms 17, 86, 90 and 102 as well. *Shigionoth* is otherwise found only as *shiggaion* in Psalm 7:1, *Selah* occurs three times (vv. 3, 9, 13) and nowhere else outside the Psalms, and the closing “To the chief singer on my stringed instruments” matches the heading of Psalm 4.",
+          "**Tremble:** *rogez* (wrath) in v. 2 and *ragaz* (tremble) in v. 7 and twice in v. 16 share a root. Midian trembles at God's coming, and so does the prophet.",
+          "**Salvation:** the words *yeshu'ah* and *yesha* (salvation) come four times (vv. 8, 13 twice, 18), the last in “the God of my salvation.”"
+        ]
+      },
+      "unit": {
+        "current": "psalm",
+        "notes": [
+          "Chapter 3 is the book's third subsection, the psalm (3:1–19). The book began with “How long shall I cry” (1:2); it ends with “Yet I will rejoice” (v. 18). The work God promised in 1:5 the prophet now asks him to revive (v. 2), and the watchman who waited in 2:1 now waits quietly for the day of trouble (v. 16).",
+          "**Looking back:** “the just shall live by his faith” (2:4) is acted out in vv. 17–19. **Looking forward:** Zephaniah, the next book, opens with the same call to silence before the Lord's day (Zephaniah 1:7; compare 2:20)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading says that in his prayer Habakkuk trembles at the majesty of God. The footnotes explain *shigionoth* as a type of poetry and say that Teman and Paran allude to historic deliverances, linking Deuteronomy 33:2. The horns of v. 4 may be rays of light at God's side. The scattered hills of v. 6 are linked to D&C 133:31, where the everlasting hills tremble at the Lord's coming, and v. 11 to Joshua 10:12 and Helaman 12:15 (see Joshua 10).",
+          "cite": "Habakkuk 3 heading; 3:1a, 3a, 4a, 6a, 11a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud (Megillah) and Rashi",
+          "date": "c. 6th century; 11th century",
+          "text": "The Talmud assigns a reading from Habakkuk as the haftarah for Shavuot, the feast of weeks. Outside the land of Israel, where the festival has two days, the second day takes the Habakkuk reading (in practice 2:20–3:19). Rashi explains the choice: “God came from Teman” speaks of the giving of the Torah at Sinai, which Shavuot celebrates. The first day's reading is Ezekiel's chariot vision (see Ezekiel 1), so both days pair the Torah reading of Sinai with a prophet's vision of God's glory.",
+          "cite": "b. Megillah 31a and Rashi there"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "c. 4th–5th century AD",
+          "text": "The Aramaic translation turns the psalm into a review of history. The prayer of v. 1 concerns the respite God grants the wicked if they return to the Torah, so the prayer for mercy in v. 2 becomes a prayer for time to repent. God's coming from the south is the giving of the Torah to his people, the shaken earth of v. 6 recalls the Flood, Cushan is Cushan the wicked whom Israel overcame, Midian falls to Gideon son of Joash, the trembling mountains are Sinai, and the sun and moon stand still for Joshua at Gibeon.",
+          "cite": "Targum Jonathan on Habakkuk 3:1–11"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads Teman and Paran with the midrash that God offered the Torah to the descendants of Esau and Ishmael before Israel, and they refused (see Deuteronomy 33). The horns or rays of v. 4 are like light shining through a narrow opening, as Moses' face shone (Exodus 34:29). He also begins by reading v. 1 as Habakkuk's plea for mercy for having questioned God's justice in ch. 1. The pestilence of v. 5 recalls the midrash that the angel of death was sent away while Israel stood at Sinai.",
+          "cite": "Rashi on Habakkuk 3:1, 3–4"
+        },
+        {
+          "group": "jewish",
+          "source": "Dead Sea Scrolls (Habakkuk Pesher)",
+          "date": "1st century BC",
+          "text": "The Qumran commentary stops after 2:20. The rest of its last column is left blank, so the scribe apparently meant to end there. Some scholars think the psalm was not yet part of the book the commentator knew; others think it simply did not suit his purpose of reading prophecy as history of the last days, since a hymn about the past offered him little to decode.",
+          "cite": "1QpHab col. 13"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine",
+          "date": "c. AD 420",
+          "text": "Augustine read v. 2 as the Greek Bible has it, “in the midst of two living creatures thou shalt be known,” and offers several meanings: the two testaments, the two thieves crucified with Christ, or Moses and Elijah at the Transfiguration. The south of v. 3 is the warmth of charity, the horns in God's hands are the trophy of the cross, and some copies of v. 18, he notes, have the prophet rejoice in God his Jesus, a reading that works because in Hebrew the word for salvation and the name Jesus come from the same root. He treats the whole psalm as a prophecy of Christ.",
+          "cite": "City of God 18.32"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospel of Pseudo-Matthew",
+          "date": "c. 7th century",
+          "text": "This infancy gospel places an ox and an ass at the manger, adoring the child, and says that then was fulfilled what was spoken by Habakkuk the prophet: between two animals you are made manifest. Just before, it cites Isaiah's ox that knows its owner and ass its master's crib, so two prophets are made to witness the same scene. The Greek reading of v. 2, joined to Isaiah 1:3, is one source of the ox and ass in Christian nativity art (see Isaiah 1).",
+          "cite": "Pseudo-Matthew 14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Byzantine Odes",
+          "date": "from c. 5th century",
+          "text": "Greek churches sang vv. 2–19 as the fourth of the nine biblical canticles, or odes, used at morning prayer. Codex Alexandrinus, a fifth-century Greek Bible, already appends the odes to its Psalms, the prayer of Habakkuk among them. The hymns of the Byzantine canon were later composed to echo each ode in turn, so the fourth ode of a canon often picks up Habakkuk's themes: hearing God's report, his coming from the south, and the glory that covered the heavens.",
+          "cite": "Odes 4 (Codex Alexandrinus); Byzantine Orthros"
+        }
+      ]
+    }
+  }
+}

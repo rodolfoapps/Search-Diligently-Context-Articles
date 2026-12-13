@@ -1,0 +1,727 @@
+{
+  "book": "Malachi",
+  "outline": {
+    "sections": [
+      {
+        "id": "disputes",
+        "title": "Disputes with priests and people",
+        "range": "1:1-3:18",
+        "subsections": [
+          {
+            "id": "love-priests",
+            "title": "I have loved you; the priests",
+            "range": "1:1-2:9"
+          },
+          {
+            "id": "covenant-messenger",
+            "title": "Broken covenant and the messenger",
+            "range": "2:10-3:6"
+          },
+          {
+            "id": "tithes",
+            "title": "Robbing God; the book of remembrance",
+            "range": "3:7-3:18"
+          }
+        ]
+      },
+      {
+        "id": "elijah",
+        "title": "The day and Elijah",
+        "range": "4:1-4:6",
+        "subsections": [
+          {
+            "id": "elijah",
+            "title": "Elijah the prophet",
+            "range": "4:1-4:6"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "The LORD opens with a claim, “I have loved you,” and the people answer, “Wherein hast thou loved us?” He points to Esau, Jacob's brother, whose land lies waste and whose rebuilding he will throw down. Then he turns on the priests. They lay blind, lame and sick animals on the altar and call the LORD's table contemptible, gifts they would never dare offer the governor. Better to shut the temple doors, he says, for his name will be great among the Gentiles, and in every place a pure offering will be made to it.\n\nWatch how the argument runs. Each charge draws an objection in the people's own words, “Wherein…?”, and the LORD answers with evidence. The whole book argues this way, and its first two disputes are here.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Malachi (1:1), Hebrew for “my messenger,” the same word as in 3:1, so it may be a title rather than a name. The Targum calls him Ezra the scribe, and the Talmud records the same view (Megillah 15a)."
+        },
+        {
+          "label": "Date written",
+          "text": "Undated. The temple stands and a Persian “governor” rules Judah (v. 8); most place the book about 460–430 BC, in the generation of Ezra and Nehemiah."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew prose with poetic lines, set out as disputes: the LORD makes a claim, the hearers object, and he answers."
+        },
+        {
+          "label": "First audience",
+          "text": "Priests and people of Judah, a small Persian province around the rebuilt temple, some three generations after the first return from Babylon (Ezra 1–2)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Genesis 25:23 and 27:39–40 (Jacob and Esau); Romans 9:13 quotes vv. 2–3. Leviticus 22:17–25 lists the blemishes named in vv. 8 and 13."
+        }
+      ],
+      "hermeneutics": "“Offer it now unto thy governor” (v. 8) speaks to people who paid him. Under Persia, Judah was the province of Yehud, ruled by a governor, the *pechah*, the title Haggai gives Zerubbabel (Haggai 1:1) and Nehemiah bore himself (Nehemiah 5:14). Jar handles from Ramat Rahel, just south of Jerusalem, are stamped “Yehud, Yeho'ezer, the governor,” marking produce collected for the province, and Nehemiah says earlier governors took bread, wine and forty shekels of silver from the people (5:15). Every farmer knew what a tax collector would do with a lame animal. The argument works because the governor's standard is higher than the one the priests keep for God.\n\nTemple staff elsewhere were warned against the same trick. The Hittite *Instructions for Temple Officials* (14th–13th century BC) tell those who receive an ox or a sheep brought for the god that if they take the fat animal for themselves and put a thin one in its place, or drive it into their own stable, it is a capital sin. Herdsmen must not exchange the god's animals on the road, and must bring the young to the gods before eating any themselves. Malachi's “deceiver” in v. 14 does what the Hittite text forbids: he has a male in his flock, vows it, and sacrifices a damaged animal instead. Leviticus 22 had already barred such animals; Malachi treats the substitution as fraud against a king (“I am a great King”).",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "Heading: the burden of the word by Malachi"
+        },
+        {
+          "range": "1:2-5",
+          "label": "I have loved you: Jacob loved, Esau's land laid waste"
+        },
+        {
+          "range": "1:6-8",
+          "label": "Priests who despise the name: blind, lame and sick offerings"
+        },
+        {
+          "range": "1:9-10",
+          "label": "Better to shut the temple doors"
+        },
+        {
+          "range": "1:11",
+          "label": "My name great among the Gentiles; a pure offering"
+        },
+        {
+          "range": "1:12-14",
+          "label": "The table called contemptible; cursed be the deceiver"
+        },
+        {
+          "range": "2:1-9",
+          "label": "The commandment to the priests; the covenant with Levi",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; two disputes follow one another, each opened by the LORD's claim and the hearers' “Wherein…?”",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:2-5",
+            "text": "Dispute 1: “I have loved you,” proved by Esau"
+          },
+          {
+            "label": "2",
+            "ref": "1:6-14",
+            "text": "Dispute 2: the priests despise the name (runs on to 2:9)"
+          }
+        ],
+        "notes": [
+          "**Yet ye say:** the objection formula *wa-amartem* comes nine times in the book (1:2, 6, 7, 13; 2:14, 17; 3:7, 8, 13), four of them here. The people's own words become the outline of the argument.",
+          "**The name:** “my name” or “thy name” comes six times in vv. 6–14, and “the LORD of hosts” eight times in the chapter, a third of the book's 24.",
+          "**Great and dreadful:** the name is “great” among the Gentiles twice in v. 11, and in v. 14 God is “a great King” whose name is “dreadful.” The book uses the two words together once more, for “the great and dreadful day” (4:5)."
+        ]
+      },
+      "unit": {
+        "current": "love-priests",
+        "notes": [
+          "The heading (v. 1) opens with the same three Hebrew words as Zechariah 9:1 and 12:1, “the burden of the word of the LORD.” The first subsection runs to 2:9: the dispute over love (vv. 2–5) clears the ground for the long charge against the priests, which ends only when the covenant with Levi is named (2:4–9).",
+          "**Looking back:** vv. 2–3 take up the oracle to Rebekah (Genesis 25:23) and Obadiah's sentence on Esau. **Looking forward:** the rising of the sun in v. 11 returns in 4:2, where the Sun of righteousness arises; the Hebrew uses the same root."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading sums up the chapter: the Jews despise the Lord by offering polluted bread and blemished animals, and the Lord's name will be great among the Gentiles. The footnotes send v. 2 to Romans 9:13 and the blind animals of v. 8 to Leviticus 22:22, and gloss the “dragons” of v. 3 as jackals. At the great name of v. 11 they add Isaiah 59:19, Philippians 2:9 and D&C 18:23, where Jesus Christ is the only name given whereby man can be saved.",
+          "cite": "Malachi 1 heading; 1:2b, 3c, 8a, 11b; D&C 18:23"
+        },
+        {
+          "group": "restoration",
+          "source": "3 Nephi 9",
+          "date": "AD 34; published 1830",
+          "text": "At “accept” in v. 10 the footnote points to the voice heard in darkness after the Savior's death. That voice says the Lord will accept no more sacrifices and burnt offerings and asks instead for a broken heart and a contrite spirit. Malachi has God refusing the priests' gifts while promising a pure offering among the nations; 3 Nephi ends animal sacrifice and names the new offering.",
+          "cite": "Malachi 1:10a; 3 Nephi 9:19–20; Amos 5:21–22"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The synagogue's Aramaic paraphrase renders v. 1 as the word of the LORD by the hand of Malachi, who is called Ezra the scribe. It reads the name as a person, not a title, and gives him a famous identity. The Talmud's version of the same view rests on the book's charge about foreign wives (see Ezra 10).",
+          "cite": "Targum Jonathan on Malachi 1:1; b. Megillah 15a"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi explains “I hated Esau” in terms of inheritance. God pushed Esau off to another land for Jacob's sake, the way a father with two sons sets aside the fine portion for the one he counts as firstborn. Esau's mountains, he adds, do not compare with the mountains of Israel, and the jackals of v. 3 make their den in them.",
+          "cite": "Rashi on Malachi 1:3"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Menachot",
+          "date": "c. AD 500 (compiled)",
+          "text": "The Talmud takes up v. 11 twice. Rav, who held that the peoples west of Tyre and east of Carthage know neither Israel nor its God, explains that the nations, while worshipping idols, still call him the God of gods. Rabbi Shmuel bar Nahmani, in Rabbi Yonatan's name, asks how offerings could be made “in every place” and answers that these are Torah scholars studying wherever they live, whom God credits as though they burned incense to his name.",
+          "cite": "b. Menachot 110a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Romans 9",
+          "date": "1st century AD",
+          "text": "Paul sets vv. 2–3 beside the oracle of Genesis 25:23 to argue that God chose Jacob before either twin had done good or evil, “not of works, but of him that calleth.” Malachi speaks of two nations, Israel and Edom, and Paul applies the line to God's choice of a people. He then asks the question his reading raises, whether God is unjust, and answers no.",
+          "cite": "Romans 9:10–14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen, On First Principles",
+          "date": "c. AD 220–230",
+          "text": "Origen treats Paul's question about injustice as an invitation to look for causes. He proposes that Jacob was loved “according to the deserts of his previous life,” merits gained before birth, and applies the same reasoning to every rational creature, whose differences he traces to choices made before this world. His ideas on the soul's prior existence were later condemned, but Latter-day Saint readers will notice the overlap with Abraham 3:22–23, where Abraham is chosen before he was born.",
+          "cite": "On First Principles 2.9.7; Abraham 3:22–23"
+        },
+        {
+          "group": "early-christian",
+          "source": "Didache",
+          "date": "c. AD 100",
+          "text": "The early church manual tells believers to gather on the Lord's day, break bread and give thanks after confessing their sins, so that their sacrifice may be pure. No one at odds with a neighbor may join until the two are reconciled, lest the sacrifice be profaned. The rule rests on vv. 11 and 14 quoted as one saying: in every place and time offer me a pure sacrifice, for I am a great King.",
+          "cite": "Didache 14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155–160",
+          "text": "Justin tells his Jewish partner Trypho that vv. 10–12 foretell the Eucharist, the bread and cup that Gentile Christians offer in every place. He also reports the Jewish answer: God rejected the sacrifices of Jerusalem's priests but calls the prayers of Jews scattered among the nations sacrifices. Justin replies that Jews do not live in every nation from east to west, while prayer in the name of the crucified rises from all of them. The Talmud's scholars studying in every place (above) is a close cousin of the answer Justin heard.",
+          "cite": "Dialogue with Trypho 41, 117"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine calls vv. 10–11 Malachi's plainest prophecy of the church. Christians already offer a sacrifice in every place from sunrise to sunset, he says, through Christ's priesthood after the order of Melchizedek, while the Jews cannot deny that their own sacrifice has ceased. Why then, he asks, do they still look for another Christ?",
+          "cite": "City of God 18.35"
+        }
+      ]
+    },
+    "2": {
+      "overview": "The charge against the priests becomes a sentence. If they will not give glory to the LORD's name, he will curse their blessings and spread the dung of their feasts on their faces. He recalls his covenant with Levi, a covenant of life and peace, made when the priest's mouth held the law of truth and turned many from iniquity; these priests have corrupted it. Then the charge widens to Judah. Men have married the daughter of a strange god and put away the wife of their youth, and they weep at an altar that no longer receives their offerings. The chapter closes on a new complaint: “Where is the God of judgment?”\n\nNotice the verb that binds vv. 10–16. “Deal treacherously” (*bagad*) comes five times, against a brother, against God's holiness and against a wife, and the section ends with the command not to do it.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Malachi (1:1), a name or title meaning “my messenger.” In v. 7 the priest too is called “the messenger of the LORD of hosts.”"
+        },
+        {
+          "label": "Date written",
+          "text": "Undated, mid-5th century BC. Nehemiah, governor from 445 BC and again about 432 BC, met the same foreign marriages and the same defiled “covenant of the priesthood” (Nehemiah 13:23–29)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. Verses 15–16 are among the hardest lines in the prophets, and ancient copies and translations read v. 16 in opposite ways (see Traditions)."
+        },
+        {
+          "label": "First audience",
+          "text": "The priests (vv. 1–9) and the men of Judah (vv. 10–17) in the restored community around the second temple."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezra 9–10 and Nehemiah 13:23–31 (foreign marriages); Numbers 25:12–13 (the covenant of peace with Phinehas); Deuteronomy 24:1–4 (divorce)."
+        }
+      ],
+      "hermeneutics": "The threat in v. 3 draws on the rules for what was left over from a sacrifice. In the law the dung (*peresh*) of a sin-offering bull, with its skin and flesh, was carried outside the camp and burned there (Exodus 29:14; Leviticus 4:11–12; 16:27). Priests handled that refuse every feast day and knew where it went. Malachi has the LORD smear it on the priests' own faces, and “one shall take you away with it”: the men who should stand nearest the altar are hauled off with the offal, to the place where the unusable parts of offerings were thrown out.\n\nPapyri from the Jewish garrison at Elephantine in Egypt show marriage in Malachi's century as a matter of written contracts, witnesses and penalties. Mibtahiah, daughter of a Jewish family there, settled a dispute with Peu, an Egyptian builder, over goods and a marriage document about 440 BC, and the oath she swore was by the Egyptian goddess Sati. Her contract with a later husband, Eshor, let either spouse stand up in the congregation and declare the marriage ended, with a payment owed by the one who did; the Aramaic verb for that declaration is “hate” (see Deuteronomy 24). Malachi's hearers knew the forms. He makes the LORD himself the witness to the marriage (v. 14), calls the wife “the wife of thy covenant,” and in v. 16 sets the contract's word “hate” beside “send away,” the verb of divorce in Deuteronomy 24:1. A Jewish woman swearing by a goddess also shows how near “the daughter of a strange god” (v. 11) could come to a Jewish household.",
+      "breakdown": [
+        {
+          "range": "2:1-3",
+          "label": "The commandment to the priests: blessings cursed, dung on faces"
+        },
+        {
+          "range": "2:4-7",
+          "label": "The covenant with Levi: life, peace, the law of truth"
+        },
+        {
+          "range": "2:8-9",
+          "label": "Ye have corrupted the covenant; made contemptible before the people"
+        },
+        {
+          "range": "2:10-12",
+          "label": "One father, one God; Judah married the daughter of a strange god"
+        },
+        {
+          "range": "2:13-16",
+          "label": "Tears on the altar; the wife of thy youth; putting away"
+        },
+        {
+          "range": "2:17",
+          "label": "Ye have wearied the LORD: where is the God of judgment?"
+        },
+        {
+          "range": "3:1-6",
+          "label": "The answer: my messenger, the refiner, “I change not”",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter finishes one dispute (vv. 1–9), holds a second (vv. 10–16) and opens a third (v. 17).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-9",
+            "text": "The priests: Levi's covenant corrupted (from 1:6)"
+          },
+          {
+            "label": "2",
+            "ref": "2:10-16",
+            "text": "Judah: treachery against brother, God and wife"
+          },
+          {
+            "label": "3",
+            "ref": "2:17",
+            "text": "Where is the God of judgment? (answered in 3:1–5)"
+          }
+        ],
+        "notes": [
+          "**Covenant:** *berit* comes five times (vv. 4, 5, 8, 10, 14): the covenant with Levi, the covenant of the fathers, and “the wife of thy covenant.” One word covers priesthood, nation and marriage, and the same breach runs through all three.",
+          "**Treachery:** *bagad* comes five times in vv. 10–16 (vv. 10, 11, 14, 15, 16), and “take heed to your spirit” is said twice (vv. 15, 16) as a refrain.",
+          "**Hate:** the verb *sane* comes only twice in the book, “I hated Esau” (1:3) and “he hateth putting away” (2:16)."
+        ]
+      },
+      "unit": {
+        "current": [
+          "love-priests",
+          "covenant-messenger"
+        ],
+        "notes": [
+          "The chapter break falls inside a dispute: vv. 1–9 finish the charge against the priests begun at 1:6, and v. 10 opens a new one with its own question, “Have we not all one father?” Verse 17 starts the next dispute, which the messenger of 3:1–5 answers.",
+          "**Looking back:** the covenant of peace recalls Phinehas (Numbers 25:12–13), and v. 11 names the problem Ezra faced (Ezra 9:1–2). **Looking forward:** Jesus answers a question on divorce by going back to creation, to the one who made them male and female (Matthew 19:4–8)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the chapter in two parts: the priests are reproved for not keeping their covenants and not teaching the people, and the Jews are condemned for dealing treacherously with one another and with their wives. At the covenant of v. 4 the footnote points to the Topical Guide on the oath and covenant of the priesthood, and at v. 8 to Nehemiah 13:29. At the priest's lips that keep knowledge (v. 7) it adds D&C 131:6, “It is impossible for a man to be saved in ignorance.”",
+          "cite": "Malachi 2 heading; 2:4a, 5a, 7a, 8d, 16a; D&C 131:6"
+        },
+        {
+          "group": "restoration",
+          "source": "Jacob 2",
+          "date": "6th century BC; published 1830",
+          "text": "At the “godly seed” of v. 15 the footnote points to Jacob's sermon at the temple in the land of Nephi. Jacob tells the men they shall have one wife and no concubines, because the Lord delights in the chastity of women, and that the cries of their wives and the sobbing of their children have come up to God against them. If the Lord will raise up seed to himself, Jacob adds, he will command his people; otherwise they are to keep this law. Malachi's wives weep at the altar, Jacob's before God, and both prophets tie faithfulness in marriage to the seed God seeks.",
+          "cite": "Malachi 2:15c; Jacob 2:27–35"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Gittin",
+          "date": "c. AD 500 (compiled)",
+          "text": "The tractate on divorce ends with this chapter, after the Mishnah's debate over grounds for divorce, where the house of Shammai demands sexual misconduct and the house of Hillel allows a lesser cause. Rabbi Yehuda then reads v. 16 as a command, if you hate her, send her away, while Rabbi Yohanan reads it as a judgment, the one who sends his wife away is hated; the Talmud reconciles them by applying Yohanan to a first marriage and Yehuda to a second. Rabbi Elazar adds from vv. 13–14 that the altar itself sheds tears over anyone who divorces the wife of his youth.",
+          "cite": "m. Gittin 9:10; b. Gittin 90a–b"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; the Qumran Twelve Prophets scroll",
+          "date": "Aramaic, c. 4th–5th century AD; scroll c. 150–125 BC",
+          "text": "The Aramaic paraphrase renders v. 16 as permission: if you hate her, divorce her, says the LORD, and do not cover sin with your garment. The oldest surviving copy of the verse, the Twelve Prophets scroll 4QXIIa from Qumran, also reads it as a conditional, if one hates, send away, and the Greek Septuagint has a similar sense. Rabbi Yehuda's reading in the Talmud (above) follows that line; the medieval Hebrew text behind the KJV makes the LORD the one who hates.",
+          "cite": "Targum Jonathan on Malachi 2:16; 4Q76 (4QXIIa)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "On the riddle of v. 15, “did not he make one?”, Rashi answers that God made Adam and Eve as a single pair first, and that all the spirits and souls came from the first man. Why then, he asks, does one member of the couple look for accusations against the other, who is his mate and the seed of God? He credits the reading to Targum Jonathan.",
+          "cite": "Rashi on Malachi 2:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin",
+          "date": "c. AD 500 (compiled)",
+          "text": "In a discussion of judges and compromise, the Talmud contrasts Moses, who let judgment pierce the mountain, with Aaron, who loved peace, pursued peace and made peace between people. The proof is v. 6: the law of truth was in his mouth, he walked with God in peace and turned many from iniquity. The Mishnah's saying of Hillel, to be among the disciples of Aaron, rests on the same picture of Levi's ideal priest.",
+          "cite": "b. Sanhedrin 6b; m. Avot 1:12"
+        },
+        {
+          "group": "jewish",
+          "source": "Radak (David Kimhi)",
+          "date": "c. 1160–1235",
+          "text": "Kimhi reads “the holiness of the LORD which he loved” (v. 11) as marriage itself: the joining of a man to his wife is holy to the LORD, as Genesis 2:24 says he shall cleave to his wife. The men of Judah profaned it by taking foreign wives over the daughters of Israel they had already married, and did so even in Jerusalem, the city of the temple. A daughter of a strange god, he notes, is the opposite of the “one God” who created them all (v. 10).",
+          "cite": "Radak on Malachi 2:11"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine reads vv. 5–7 of Christ, the priest with whom God's covenant of life and peace was made and in whose mouth was the law of truth. His Latin Bible calls the priest “the Angel of the Lord Almighty,” and Augustine explains the title: Christ is called a servant for the form of a servant he took, and an angel, meaning messenger, for the good news he brought. The covenant here, he says, must be the new one, whose promises are eternal.",
+          "cite": "City of God 18.35"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Marcion set Jesus against the God of the Old Testament, citing Moses' permission to divorce. Tertullian answers that Christ follows the Creator's tracks: the law already bound a man to a wife he had wronged (Deuteronomy 22:28–29), and the prophet confirms it with v. 15, you shall not forsake the wife of your youth. Jesus' own ruling in Matthew 19 thus stands, for Tertullian, on Malachi's ground.",
+          "cite": "Against Marcion 4.34; Matthew 5:32; 19:3–9"
+        }
+      ]
+    },
+    "3": {
+      "overview": "The LORD answers the complaint that ended chapter 2. He will send his messenger to prepare the way, and the Lord they seek will come suddenly to his temple, like a refiner's fire, to purify the sons of Levi and to judge sorcerers, adulterers and those who cheat workers, widows, orphans and strangers. Then he calls Judah back and names the theft: they have robbed him in tithes and offerings. Bring the whole tithe into the storehouse, he says, and prove me. When some say it is vain to serve God, those who fear him speak together, and a book of remembrance is written for them.\n\nWatch the word “return.” “Return unto me, and I will return unto you” (v. 7) draws the people's “Wherein shall we return?”, and the chapter ends with the answer: “Then shall ye return, and discern.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Malachi (1:1), “my messenger.” Verse 1 plays on the name: “I will send my messenger.”"
+        },
+        {
+          "label": "Date written",
+          "text": "Undated, mid-5th century BC. The withheld tithes match Nehemiah's second term, about 432 BC, when the Levites had left the temple for their fields (Nehemiah 13:10–13)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. The Hebrew chapter runs on to v. 24; its vv. 19–24 are the KJV's chapter 4."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah and its priests. In 3 Nephi 24 the risen Jesus gives the chapter to the Nephites, who did not have it, about AD 34."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "3 Nephi 24 (the whole chapter, quoted by Jesus); Joseph Smith—History 1:36 (Moroni quotes part of it). Matthew 11:10, Mark 1:2 and Luke 7:27 quote v. 1."
+        }
+      ],
+      "hermeneutics": "“A book of remembrance” (v. 16) is court language that Persian subjects knew. Persian kings kept a written register of service done to the crown. In Esther a plot reported by Mordecai is “written in the book of the chronicles before the king” (Esther 2:23); on a sleepless night the king has the book read, finds the deed unrewarded and honors him (6:1–3). The Hebrew of Esther 6:1 is *sefer ha-zikhronot*, the phrase of v. 16 in the plural, and Ezra 4:15 uses its Aramaic match for the archive searched in the king's name. Malachi's hearers complain that serving God brings no profit (v. 14). The answer comes in royal terms: God keeps a record like the king's, and in v. 17 the faithful become his *segullah*, the word for a king's private treasure (Ecclesiastes 2:8), which the KJV renders “jewels.”\n\n“Bring ye all the tithes into the storehouse” had a concrete address. In Nehemiah's covenant the people bound themselves to bring tithes to the Levites and the tithe of the tithe to the chambers of the temple's treasure house (Nehemiah 10:37–39). When Nehemiah returned about 432 BC he found the great chamber where the tithes of grain, wine and oil had been stored given over to Tobiah the Ammonite, and the Levites and singers gone to their fields because their portions had not been paid (13:4–10). He cleared the room, had Judah bring the tithe again and appointed treasurers to distribute it (13:12–13). Malachi's “meat in mine house” (v. 10) is food for the people who served the temple and lived on its stores.",
+      "breakdown": [
+        {
+          "range": "3:1",
+          "label": "My messenger; the Lord comes suddenly to his temple"
+        },
+        {
+          "range": "3:2-4",
+          "label": "The refiner's fire: the sons of Levi purified"
+        },
+        {
+          "range": "3:5-6",
+          "label": "A swift witness against oppressors; “I change not”"
+        },
+        {
+          "range": "3:7-9",
+          "label": "Return unto me: ye have robbed me in tithes and offerings"
+        },
+        {
+          "range": "3:10-12",
+          "label": "Bring all the tithes: the windows of heaven opened"
+        },
+        {
+          "range": "3:13-15",
+          "label": "Stout words: it is vain to serve God"
+        },
+        {
+          "range": "3:16-18",
+          "label": "The book of remembrance; my jewels; righteous and wicked discerned"
+        },
+        {
+          "range": "4:1-6",
+          "label": "The burning day, the Sun of righteousness, and Elijah",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: three objections in the people's own words, each answered by the LORD. The third answer runs on into chapter 4. Not a chiasm.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "2:17",
+              "text": "“Where is the God of judgment?”"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "3:1-6",
+              "text": "The Lord comes to his temple, near to judgment"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "3:7-8",
+              "text": "“Wherein shall we return?” “Wherein have we robbed thee?”"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "3:8-12",
+              "text": "In tithes and offerings: bring them, and prove me"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "3:13-15",
+              "text": "“It is vain to serve God”"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "3:16-18",
+              "text": "A book of remembrance; the difference will be seen"
+            }
+          }
+        ],
+        "notes": [
+          "**Return:** *shuv* comes three times in v. 7 (“return unto me, and I will return … wherein shall we return?”) and once more in v. 18. The book's last verse uses it again, for Elijah turning hearts (4:6).",
+          "**Messenger:** *mal'akh* comes twice in v. 1, my messenger and the messenger of the covenant, after the book's heading (1:1) and the priest called the LORD's messenger (2:7).",
+          "**Fear:** “they that feared the LORD” is said twice in v. 16, answering the charge of v. 5 against those who “fear not me.”"
+        ]
+      },
+      "unit": {
+        "current": [
+          "covenant-messenger",
+          "tithes"
+        ],
+        "notes": [
+          "Verses 1–6 answer the question of 2:17 and close the subsection that began at 2:10. Verse 7 opens a call to return, and vv. 13–18 a last dispute whose answer runs into chapter 4, where the Hebrew chapter does not break.",
+          "**Looking back:** “prepare the way” uses the verb of Isaiah 40:3, and “I will send my messenger” echoes the angel sent before Israel in Exodus 23:20. **Looking forward:** all four Gospels apply v. 1 or Isaiah 40:3 to John the Baptist (Matthew 11:10; Mark 1:2–3; Luke 7:27; John 1:23)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "3 Nephi 24",
+          "date": "AD 34; published 1830",
+          "text": "Jesus has the Nephites write the words the Father gave to Malachi, then expounds them; Malachi spoke after Lehi left Jerusalem, so these were scriptures they did not have (3 Nephi 26:2). The text opens “Thus said the Father unto Malachi” and then follows the KJV closely, with small differences: v. 5 lacks from his right, v. 7 has say for said, v. 10 my house for mine house, and v. 11 fields for field. Verse 13 drops so much, v. 14 reads what doth it profit and ordinances, and v. 16 drops it after heard. None of the changes alters the sense, and the chapter division matches the KJV's.",
+          "cite": "3 Nephi 23:6; 24:1–18; 26:1–2"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes on the messenger",
+          "date": "current edition",
+          "text": "The heading reads the messenger as preparing the way for the Second Coming, and the footnote on v. 1 gathers several readings. Nephi sees the prophet who prepares the way baptize the Lamb (1 Nephi 11:27); a revelation to Sidney Rigdon says he was sent “even as John, to prepare the way”; and in D&C 45:9 the everlasting covenant itself is sent into the world as a messenger before the Lord's face. The note also points to Joseph Smith—History 1:36, where Moroni quotes part of this chapter.",
+          "cite": "Malachi 3 heading; 3:1b; 1 Nephi 11:27; D&C 35:4; 45:9; Joseph Smith—History 1:36"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 13 and 84",
+          "date": "May 1829; September 1832",
+          "text": "When John the Baptist confers the Priesthood of Aaron on Joseph Smith and Oliver Cowdery, he says it will not be taken from the earth until the sons of Levi “offer again an offering unto the Lord,” the words of v. 3. The footnote at “sons” in v. 3 points to D&C 84:31–34, where the sons of Moses and of Aaron offer an acceptable offering in the Lord's house, and those faithful in both priesthoods become those sons. Latter-day Saints thus read v. 3 as a promise to a restored priesthood; D&C 128:24 asks for a book of records of the dead as that offering.",
+          "cite": "D&C 13:1; 84:31–34; 128:24; Malachi 3:3c"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 64 and 119",
+          "date": "September 1831; July 1838",
+          "text": "The footnote on the tithes of v. 10 points to D&C 64:23: today is a day for the tithing of the Lord's people, for “he that is tithed shall not be burned at his coming.” The line joins v. 10 to the burning day of 4:1, as Malachi's own sequence does. In 1838 a revelation set the law as first all surplus property and then one-tenth of interest annually, and Latter-day Saints read Malachi 3:8–12 as the promise attached to that law. Alma 13:15, also in the footnote, makes Abraham's tithe to Melchizedek the precedent.",
+          "cite": "Malachi 3:10a; D&C 64:23–24; 119:1–4; Alma 13:15"
+        },
+        {
+          "group": "restoration",
+          "source": "Moses 6",
+          "date": "revealed 1830",
+          "text": "The footnote on “remembrance” leads to the Topical Guide entry on the book of remembrance. In Moses 6 Adam's descendants keep such a book, written in the language of Adam by the spirit of inspiration, and from it their children learn to read and write. Enoch says it was written according to a pattern given by the finger of God. Malachi's book is kept by God for those who fear him; in Moses it is kept by them.",
+          "cite": "Malachi 3:16b; Moses 6:5–6, 46"
+        },
+        {
+          "group": "jewish",
+          "source": "Haftarah for Shabbat HaGadol",
+          "date": "synagogue custom",
+          "text": "Verses 4–24 of the Hebrew chapter, KJV 3:4–4:6, are read from the Prophets on the Sabbath before Passover, known as the Great Sabbath. The reading opens with the promise that the offering of Judah will again be pleasant to the LORD, as in the days of old, on the eve of the festival of the Passover offering. One explanation of the Sabbath's name points to the “great and dreadful day” near the reading's end.",
+          "cite": "Malachi 3:4–4:6 (Hebrew 3:4–24)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit",
+          "date": "c. AD 500 (compiled)",
+          "text": "Rabbi Yohanan tells the young son of Resh Lakish to tithe and see whether he grows rich. When the boy objects that God may not be tested, Yohanan cites his teacher: testing God is forbidden in every case except tithes, because v. 10 says “prove me now herewith.” Rami bar Hama explains the last words of v. 10, a blessing without end, as so much that the lips wear out from saying “enough.”",
+          "cite": "b. Taanit 9a"
+        },
+        {
+          "group": "jewish",
+          "source": "Ruth Rabbah",
+          "date": "c. 6th century AD",
+          "text": "The midrash says that in the past, when someone kept a commandment, a prophet wrote it down. Now, with no prophets, who writes it? Elijah writes it, and the Messiah, and God seals it, as v. 16 says: a book of remembrance was written before him. Elijah, whom chapter 4 promises, is already the recorder of good deeds.",
+          "cite": "Ruth Rabbah 5:6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew 11; Mark 1; Luke 7",
+          "date": "1st century AD",
+          "text": "Jesus says of John the Baptist, “this is he, of whom it is written,” and quotes v. 1 with a change of persons: I send my messenger before thy face, to prepare thy way before thee. In Malachi God speaks of himself; in the Gospels the Father speaks to the one who comes. Matthew adds Jesus' words that John is the Elias who was to come, joining v. 1 to 4:5, and Mark sets v. 1 beside Isaiah 40:3 under the heading of the prophets.",
+          "cite": "Matthew 11:10, 14; Luke 7:27; Mark 1:2–3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine finds both of Christ's comings in vv. 1–2. The Lord who comes suddenly to his temple is the first coming, the temple being his flesh, as when Jesus said “destroy this temple” (John 2:19), and the question who may abide the day of his coming belongs to the second. The Jews sought and desired him, he adds, as v. 1 says, but many did not recognize him when he came.",
+          "cite": "City of God 18.35; John 2:19"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The day is coming that will burn like an oven. The proud and the wicked will be stubble, left with neither root nor branch, but for those who fear the LORD's name the Sun of righteousness will rise with healing in his wings, and they will go out like calves let loose from the stall. Two last charges follow. Remember the law of Moses given at Horeb, and look for Elijah the prophet, whom the LORD will send before the great and dreadful day to turn the hearts of fathers and children to each other, lest he come and smite the earth with a curse.\n\nThe book ends with Moses and Elijah, the two prophets who met God at Horeb. In Hebrew Bibles these six verses finish chapter 3 (3:19–24), and they close not only Malachi but the whole collection of the Prophets.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Malachi (1:1). Many scholars treat vv. 4–6 as a closing addition to the Prophets as a whole; Jewish and Christian tradition and 3 Nephi 25 read them as Malachi's words."
+        },
+        {
+          "label": "When revealed (Restoration)",
+          "text": "Moroni quoted vv. 1, 5 and 6 to Joseph Smith, with different wording, on the night of 21 September 1823 (Joseph Smith—History 1:36–39; D&C 2)."
+        },
+        {
+          "label": "Date written",
+          "text": "Mid-5th century BC, with the rest of the book; those who see vv. 4–6 as an addition date them to the same period or a little later."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew. KJV 4:1–6 = Hebrew 3:19–24; the Hebrew book has no fourth chapter."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah in the 5th century BC. The risen Jesus gave the chapter to the Nephites about AD 34 (3 Nephi 25)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "3 Nephi 25; D&C 2 (Moroni's wording); D&C 110:13–16 (Elijah comes); Matthew 17:10–13; Luke 1:17."
+        }
+      ],
+      "hermeneutics": "In the Persian empire a winged sun stood wherever royal power was put on display. On the cliff at Behistun, carved about 520 BC, a figure inside a winged disk, usually taken as the god Ahuramazda, hovers above Darius and his roped captives and lifts a hand toward the king. Darius set the same emblem at Persepolis and Susa. The image was older, known in Egypt and Assyria and on Judah's own royal seals (see Psalm 36), and across the region the sun was also the judge who sees every deed. Malachi's hearers lived under that sign. He gives the wings to “the Sun of righteousness” (v. 2), rising on those who fear God's name, and what the wings carry is healing for them, while the same day burns up the proud (v. 1).\n\nVerse 4 speaks in Deuteronomy's words. Deuteronomy calls the mountain Horeb (Deuteronomy 4:10) and Moses' teaching “statutes and judgments” (4:5), the pair that closes v. 4. Malachi's generation had heard that law read aloud. Ezra read the book of the law of Moses from morning until midday before the men, the women and all who could understand (Nehemiah 8:1–3), and in the covenant that followed the people swore an oath to walk in “God's law, which was given by Moses” (10:29), tithes included (10:37–39). For these hearers “remember” pointed to a public, written law they had sworn to keep, the same law whose neglect the book's disputes have just laid out.",
+      "breakdown": [
+        {
+          "range": "3:13-18",
+          "label": "The dispute this answers: it is vain to serve God",
+          "overflow": true
+        },
+        {
+          "range": "4:1",
+          "label": "The day burns as an oven: neither root nor branch"
+        },
+        {
+          "range": "4:2-3",
+          "label": "The Sun of righteousness rises; the wicked trodden as ashes"
+        },
+        {
+          "range": "4:4",
+          "label": "Remember the law of Moses given in Horeb"
+        },
+        {
+          "range": "4:5-6",
+          "label": "Elijah before the great and dreadful day: hearts turned"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the answer to 3:13–18 (vv. 1–3) is followed by two closing charges, one for Moses (v. 4) and one for Elijah (vv. 5–6).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-3",
+            "text": "The day: stubble for the proud, sunrise for those who fear"
+          },
+          {
+            "label": "2",
+            "ref": "4:4",
+            "text": "Remember Moses"
+          },
+          {
+            "label": "3",
+            "ref": "4:5-6",
+            "text": "Behold, I will send Elijah"
+          }
+        ],
+        "notes": [
+          "**The day:** *yom* comes five times from 3:17 to 4:5, twice in v. 1 alone (“the day cometh … the day that cometh”). Verse 5 names it in full, the great and dreadful day, the pair of words first used of God's name in 1:14.",
+          "**I will send:** “Behold, I will send you Elijah” (v. 5) repeats the opening of 3:1, “Behold, I will send my messenger,” so the two promises frame the book's last section. “Remember” (v. 4) answers the book of remembrance (3:16).",
+          "**Last words:** Elijah will “turn” (*shuv*) hearts, the verb of the call in 3:7, and the book's final word is *cherem*, “curse,” the word for a city devoted to destruction (Joshua 6:17)."
+        ]
+      },
+      "unit": {
+        "current": "elijah",
+        "notes": [
+          "The KJV begins a chapter at v. 1, but the Hebrew runs on from 3:18: “the day cometh” answers the doubters of 3:13–15. Verses 4–6 close the book and the Prophets as a collection, and the Prophets also open with “Moses my servant” (Joshua 1:2), just after Deuteronomy says no prophet arose like Moses (34:10).",
+          "**Looking forward:** Moses and Elijah stand with Jesus on the mount (Matthew 17:3), and Luke opens his Gospel with this promise applied to John (Luke 1:17)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "3 Nephi 25",
+          "date": "AD 34; published 1830",
+          "text": "Jesus carries Malachi into a new chapter, and the text again follows the KJV almost word for word. Verse 2 reads Son of Righteousness where the KJV has Sun, and calves in the stall for calves of the stall; the other verses match apart from capitals and punctuation. Nephi had already used the line of the Messiah, who would rise from the dead “with healing in his wings” (2 Nephi 25:13), and after the quotation Jesus expounds all things down to the great and last day (3 Nephi 26:1–4).",
+          "cite": "3 Nephi 25:1–6; 26:1–4; 2 Nephi 25:13"
+        },
+        {
+          "group": "restoration",
+          "source": "Moroni to Joseph Smith; D&C 2",
+          "date": "21–22 September 1823; published 1842",
+          "text": "On the night of his first visit Moroni quoted this chapter with a little variation from the Bible. In v. 1 the wicked “shall burn as stubble; for they that come shall burn them.” Verse 5 becomes a promise to reveal the Priesthood by the hand of Elijah, and v. 6 says Elijah will plant in the hearts of the children the promises made to the fathers, and that otherwise the whole earth would be utterly wasted at his coming. Moroni's two verses were later printed as D&C 2.",
+          "cite": "Joseph Smith—History 1:36–39; D&C 2:1–3"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 110",
+          "date": "3 April 1836",
+          "text": "A week after the Kirtland Temple was dedicated, Joseph Smith and Oliver Cowdery recorded a vision in which Elijah, “taken to heaven without tasting death,” stood before them, said the time spoken of by Malachi had fully come, and committed the keys of this dispensation. Latter-day Saint writers have noted that the day fell in the week of Passover, when Jewish families set a cup for Elijah at the Seder and open the door for him. It was also Easter Sunday.",
+          "cite": "D&C 110:13–16; Malachi 4:6f"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 128",
+          "date": "September 1842",
+          "text": "Writing to the Saints on baptism for the dead, Joseph Smith quotes vv. 5–6 and says he might have rendered a plainer translation, but the KJV is plain enough for his purpose. The earth will be smitten with a curse, he writes, unless there is “a welding link” of some kind between the fathers and the children, and that link is baptism for the dead. Neither the living nor the dead, he adds, can be made perfect without the other.",
+          "cite": "D&C 128:17–18"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 27, 98 and 138",
+          "date": "1830; 1833; 1918",
+          "text": "Other revelations restate the promise. In D&C 27 Elijah is the one to whom the Lord committed the keys of turning hearts, and D&C 98 tells the Saints to seek to turn the hearts of children and fathers, and of the Jews unto the prophets. In Joseph F. Smith's vision of the dead, Malachi himself is among the righteous waiting there, and Elijah's work foreshadows temple work and the sealing of children to parents.",
+          "cite": "D&C 27:9; 98:16–17; 138:46–48; Malachi 4:6b"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Eduyot",
+          "date": "c. AD 200",
+          "text": "Rabbi Joshua reports a tradition handed down from Moses at Sinai: Elijah will not come to declare families pure or impure, but to remove those brought near by force and bring near those pushed away by force. Rabbi Judah says he will only bring near, and Rabbi Shimon that he will settle disputes. The Sages say he comes neither to remove nor to bring near but to make peace in the world, and they cite vv. 5–6.",
+          "cite": "m. Eduyot 8:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan",
+          "date": "Aramaic; final form c. 4th–5th century AD",
+          "text": "The Aramaic paraphrase has Moses commanded at Horeb to teach Israel statutes and judgments. It softens the last line: the threat is not that God will come and strike the earth, but that he will be revealed and find the whole land in its guilt, and then destroy it utterly.",
+          "cite": "Targum Jonathan on Malachi 3:22–24 (KJV 4:4–6)"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads v. 6 as two steps: Elijah turns the hearts of the fathers back to God, and through the children, who will speak gently to their fathers and urge them to take up God's ways. He reports this reading in the name of Rabbi Menahem and adds that the Sages in Eduyot say Elijah comes to make peace in the world.",
+          "cite": "Rashi on Malachi 3:24 (KJV 4:6)"
+        },
+        {
+          "group": "jewish",
+          "source": "Synagogue reading custom",
+          "date": "later custom",
+          "text": "When the haftarah of the Great Sabbath before Passover reaches the end of the book, the reader does not stop on the curse of v. 6. Verse 5 is read again, so the reading closes on the promise that Elijah will come.",
+          "cite": "Haftarah for Shabbat HaGadol, Malachi 3:4–24 with 3:23 repeated"
+        },
+        {
+          "group": "early-christian",
+          "source": "Matthew 17; Mark 9; John 1",
+          "date": "1st century AD",
+          "text": "Coming down from the mount where Moses and Elias appeared, the disciples ask why the scribes say Elias must come first. Jesus answers that Elias truly shall first come and restore all things, but that Elias is come already and was not known, and the disciples understand he means John the Baptist. John himself, asked whether he is Elias, says, “I am not.”",
+          "cite": "Matthew 17:3, 10–13; Mark 9:11–13; Matthew 11:14; John 1:21"
+        },
+        {
+          "group": "early-christian",
+          "source": "Luke 1",
+          "date": "1st century AD",
+          "text": "The angel tells Zacharias that his son will go before the Lord in the spirit and power of Elias, “to turn the hearts of the fathers to the children.” Luke keeps the first half of v. 6 and replaces the second with the disobedient turned to the wisdom of the just, so the turning becomes repentance that prepares a people for the Lord.",
+          "cite": "Luke 1:16–17"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155–160",
+          "text": "Trypho argues that Jesus cannot be the Christ, since Elijah has not yet come to anoint him. Justin answers that Scripture foretells two comings of Christ, one in suffering and one in glory, and that Elijah will precede the great and terrible day, the second; the spirit that was in Elijah went before the first coming in John. Justin's text credits v. 5 to the book of Zechariah, a slip that shows how the Twelve were read as one book.",
+          "cite": "Dialogue with Trypho 49"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "It was a familiar belief among Christians, Augustine says, that before the judgment the Jews would believe in Christ through Elijah, who is still alive and will explain the law to them. His Latin Bible, following the Greek, has “Elias the Tishbite” and turns the heart of a man to his neighbor. Augustine reads the turning as children coming to understand the law as their fathers the prophets did, a sense close to D&C 98:17.",
+          "cite": "City of God 20.29; D&C 98:17"
+        }
+      ]
+    }
+  }
+}

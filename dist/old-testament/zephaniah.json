@@ -1,0 +1,556 @@
+{
+  "book": "Zephaniah",
+  "outline": {
+    "sections": [
+      {
+        "id": "day",
+        "title": "The day of the LORD",
+        "range": "1:1-3:8",
+        "subsections": [
+          {
+            "id": "dies-irae",
+            "title": "The great day",
+            "range": "1:1-1:18"
+          },
+          {
+            "id": "nations",
+            "title": "Seek the LORD; the nations",
+            "range": "2:1-3:8"
+          }
+        ]
+      },
+      {
+        "id": "remnant",
+        "title": "The remnant rejoices",
+        "range": "3:9-3:20",
+        "subsections": [
+          {
+            "id": "pure-language",
+            "title": "A pure language",
+            "range": "3:9-3:20"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Zephaniah, great-great-grandson of a man named Hizkiah, speaks in the days of Josiah. The LORD will consume everything from off the land: man and beast, birds and fish. Judah and Jerusalem come first, with the remnant of Baal and the Chemarims, the people who worship the host of heaven on their housetops, and those who swear both by the LORD and by Malcham. The day of the LORD is a sacrifice with bidden guests. Princes in strange apparel, merchants in the Maktesh, and men who say in their hearts that the LORD will do neither good nor evil are searched out with candles.\n\nNotice how one word piles up in vv. 14–18. “Day” comes ten times in five verses, six times in v. 15 alone: a day of wrath, trouble and distress, wasteness and desolation, darkness and gloominess, clouds and thick darkness, trumpet and alarm. The Latin of that line became the opening of the Dies irae.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "“Zephaniah the son of Cushi,” traced back four generations to Hizkiah (1:1). No other prophet's line is given so far back. Hizkiah is the same Hebrew name as King Hezekiah's, but the verse does not call him king."
+        },
+        {
+          "label": "Date written",
+          "text": "“In the days of Josiah” (about 640–609 BC). The worship of Baal and the host of heaven still flourishes (vv. 4–5), so most date the book before the reform of 622 BC (2 Kings 23:4–12)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The Vulgate renders the opening of v. 15 “Dies irae, dies illa,” the words of the later Latin hymn."
+        },
+        {
+          "label": "First audience",
+          "text": "Judah and Jerusalem under a young king. His father Amon had been killed by his servants, and his grandfather Manasseh had built altars to the host of heaven in the temple courts (2 Kings 21:5, 23–24)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 22–23 and 2 Chronicles 34 tell of Josiah's reform. Amos 5:18–20 and Joel 2:1–2 describe the day of the LORD as darkness. Jeremiah 19:13 names the same rooftop worship."
+        }
+      ],
+      "hermeneutics": "Flat roofs in Judah were used for private talk, drying flax and prayer (1 Samuel 9:25; Joshua 2:6; Acts 10:9). Elsewhere in the ancient Near East they were also a place to meet the gods of the sky. In the Standard Babylonian Gilgamesh epic (Tablet III), Gilgamesh's mother Ninsun climbs to the roof before her son's journey and offers incense to Shamash, the sun. In the Ugaritic epic of Kirta, the king climbs a tower to the top of the wall, lifts his hands to heaven and sacrifices to El and Baal. A roof put the worshipper under the open sky, in sight of the sun, moon and stars, “the host of heaven” of v. 5. Josiah later broke down the altars “on the top of the upper chamber of Ahaz” (2 Kings 23:12).\n\nTwo basalt funerary steles found in 1891 at Nerab, near Aleppo, belonged to men named Sinzeribni and Si'gabbar. Each is called in Aramaic kmr, priest, of Sahr, the moon god of Nerab. The steles are usually dated to the 7th century BC, Zephaniah's own century. The word is the one behind “the Chemarims” of v. 4, which the Bible uses only for priests of other gods (2 Kings 23:5; Hosea 10:5). Verse 4 sets them beside “the priests,” the ordinary Hebrew word. To a Judean ear the title sounded foreign: the moon priests of a Syrian town and the priests of the host of heaven in Jerusalem bore the same name.\n\nVerse 5 sets two oaths side by side, by the LORD and by Malcham, “their king.” Treaties of the period were sworn before long lists of gods at once, and an oath by one god did not rule out another. Zephaniah treats the double oath as a divided loyalty.",
+      "breakdown": [
+        {
+          "range": "1:1",
+          "label": "Superscription: Zephaniah's pedigree back to Hizkiah"
+        },
+        {
+          "range": "1:2-3",
+          "label": "Everything consumed: man, beast, birds and fish"
+        },
+        {
+          "range": "1:4-6",
+          "label": "Judah's worship: Baal, Chemarims, host of heaven, Malcham"
+        },
+        {
+          "range": "1:7-9",
+          "label": "Hold thy peace: the LORD's sacrifice and bidden guests"
+        },
+        {
+          "range": "1:10-11",
+          "label": "A cry from the fish gate: the Maktesh howls"
+        },
+        {
+          "range": "1:12-13",
+          "label": "Candles in Jerusalem: men settled on their lees"
+        },
+        {
+          "range": "1:14-16",
+          "label": "The great day near: wrath, darkness and trumpet"
+        },
+        {
+          "range": "1:17-18",
+          "label": "Neither silver nor gold delivers in that day"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern. The sweep narrows from the whole earth (vv. 2–3) to Judah's altars and streets (vv. 4–13), then widens again to “all them that dwell in the land” (vv. 14–18).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1",
+            "text": "Superscription"
+          },
+          {
+            "label": "2",
+            "ref": "1:2-6",
+            "text": "The sweeping: from all creation to Judah's altars"
+          },
+          {
+            "label": "3",
+            "ref": "1:7-13",
+            "text": "The sacrifice: guests, merchants and the complacent"
+          },
+          {
+            "label": "4",
+            "ref": "1:14-18",
+            "text": "The day: wrath, darkness and the fire of jealousy"
+          }
+        ],
+        "notes": [
+          "The list in v. 3 runs man, beast, fowls of the heaven, fishes of the sea: the creation of Genesis 1 read backwards, from the sixth day to the fifth. “Man” (adam) is then cut off “from off the land” (adamah), the ground he was taken from.",
+          "“Day” (yom) comes ten times in vv. 14–18. In v. 15 each “day of” is followed by a pair of nouns that sound alike in Hebrew, and v. 16 adds the shofar, the trumpet."
+        ]
+      },
+      "unit": {
+        "current": "dies-irae",
+        "notes": [
+          "The subsection is the whole chapter. At 2:1 announcement turns to appeal, “Gather yourselves together,” though the day of the LORD's anger carries on into 2:2–3.",
+          "**Looking back:** Amos had warned that the day would be “darkness, and not light” (Amos 5:18), and Joel called it “a day of clouds and of thick darkness” (Joel 2:2). **Looking forward:** “the great and dreadful day of the LORD” comes in the last lines of the Old Testament (Malachi 4:5)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading reads the destruction of Judah as a symbol of the Second Coming and calls the day of the Lord a day of sacrifice, wrath and trouble. The footnote on v. 14 links the great day of the LORD to Malachi 4:5 and to D&C 110:16. There, in the Kirtland Temple in 1836, Elijah tells Joseph Smith and Oliver Cowdery that the great and dreadful day “is near, even at the doors.”",
+          "cite": "Zephaniah 1 heading; 1:14a; D&C 110:16"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 101",
+          "date": "December 1833",
+          "text": "The footnote on v. 2 points to a revelation given after the Saints were driven from Jackson County, Missouri. At the Lord's coming every corruptible thing, of man, of the beasts of the field, of the fowls of the heavens and of the fishes of the sea, is to be consumed. The four ranks of v. 3 return in the same order.",
+          "cite": "Zephaniah 1:2a; D&C 101:24"
+        },
+        {
+          "group": "restoration",
+          "source": "Moroni in the Book of Mormon",
+          "date": "c. AD 400",
+          "text": "The footnote on “strange apparel” (v. 8) sends the reader to Moroni's warning to churches of the last days, which love their fine apparel and the adorning of their churches more than the poor and the needy. Latter-day Saints read the princes in foreign dress beside that later picture of prosperity turned to pride.",
+          "cite": "Zephaniah 1:8a; Mormon 8:36–37"
+        },
+        {
+          "group": "jewish",
+          "source": "Abraham ibn Ezra",
+          "date": "12th century",
+          "text": "Ibn Ezra explains the long pedigree: Scripture keeps naming ancestors until it reaches the honored one, King Hezekiah. He suggests that Amariah was a brother of Manasseh, which would make Zephaniah a distant cousin of Josiah, and notes that more than a century separates Hezekiah from Josiah's reign.",
+          "cite": "Ibn Ezra on Zephaniah 1:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Radak (David Kimhi)",
+          "date": "c. 1200",
+          "text": "Radak allows that Hizkiah may be the king but calls it unproven; the ancestors were great men, so they are named. He counts three prophets in Josiah's reign, Jeremiah, Zephaniah and Huldah, and reports the sages' division of their work: Jeremiah in the markets, Zephaniah in the synagogues, Huldah among the women. Zephaniah spoke, he adds, before the king and the people repented.",
+          "cite": "Radak on Zephaniah 1:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi; Targum Jonathan; Radak",
+          "date": "1st–13th centuries",
+          "text": "Rashi takes Malcham as “their king,” the idol they served. Radak, following the Targum, reads v. 5 as people who swear now by the LORD and now by the idol, so making God a partner with a false god. On vv. 10–11 the Targum renders the second quarter as the fowl gate and the Maktesh as the Kidron valley, and Rashi records another reading that maps the names onto later towns: Acre, Lod, Sepphoris and Tiberias.",
+          "cite": "Rashi and Radak on Zephaniah 1:5, 10–11"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "The rule that leaven is searched out by lamplight on the night before Passover is learned through a chain of verses that runs through v. 12, where God searches Jerusalem with candles, and ends in Proverbs 20:27, the spirit of man as the candle of the LORD. Rashi reads the candles of v. 12 as strict judgment that leaves nothing unexamined.",
+          "cite": "b. Pesachim 7b; Rashi on Zephaniah 1:12"
+        },
+        {
+          "group": "jewish",
+          "source": "Lives of the Prophets",
+          "date": "1st century AD",
+          "text": "This early collection of short biographies makes Zephaniah a man of the tribe of Simeon, from the field of Sabaratha. He prophesied about the city, the end of the nations and the shaming of the ungodly, and he was buried in his own field. The collection does not link him to Hezekiah's house, as Ibn Ezra later did.",
+          "cite": "Lives of the Prophets 13"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Letter 53",
+          "date": "AD 394",
+          "text": "Writing to Paulinus about the books of Scripture, Jerome glosses Zephaniah's name as “the bodyguard and knower of the secrets of the Lord.” He sums up the book from this chapter: the prophet hears a cry from the fish gate and calls the dwellers in the mortar, Jerome's rendering of Maktesh, to howl.",
+          "cite": "Jerome, Letter 53.8"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine sets Zephaniah beside Jeremiah, since both prophesied under Josiah, though Zephaniah does not say how long he went on. He dates Jeremiah to the reign of Ancus Martius at Rome, so that the prophets of Judah's last years stand against the early kings of Rome.",
+          "cite": "City of God 18.33"
+        },
+        {
+          "group": "early-christian",
+          "source": "Dies irae",
+          "date": "13th century",
+          "text": "The sequence long sung in the Latin Requiem Mass opens with the Vulgate words of v. 15, “Dies irae, dies illa,” and its first stanza calls David and the Sibyl as witnesses to the world's burning. It is most often ascribed to the Franciscan Thomas of Celano, and its oldest copies are 13th-century Franciscan manuscripts. A 10th-century judgment poem had already set Zephaniah's run of days, trumpet and clamor included, to rhythm.",
+          "cite": "Catholic Encyclopedia, “Dies Iræ”; Zephaniah 1:15–16"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "1559",
+          "text": "Calvin admits he does not know why Amon is named, unless to shame Josiah with his father. He rejects the rabbinic rule that a named father was a prophet: here the Jews, “according to their manner, deal in trifles.” For Calvin the pedigree matters little beside the message.",
+          "cite": "Calvin, Commentary on Zephaniah 1:1"
+        }
+      ]
+    },
+    "2": {
+      "overview": "The chapter opens with an appeal. Before the decree comes and the day passes like chaff, the meek of the earth are to seek the LORD, seek righteousness and seek meekness; it may be they will be hid in the day of his anger. Then the judgment circles Judah's neighbors. The Philistine cities will be emptied and their coast left to shepherds and to the remnant of Judah. Moab and Ammon, who reproached the LORD's people, will become like Sodom and Gomorrah. The Ethiopians will fall by the sword, and Nineveh, the city that said “I am, and there is none beside me,” will be a place for beasts to lie down.\n\nNotice the “it may be” of v. 3. Even the meek, who have wrought the LORD's judgment, are given no guarantee, only a hope of being hidden. The rabbis wept over that word, and Calvin read it as a promise to the desperate.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Zephaniah the son of Cushi, prophet in the days of Josiah (1:1)."
+        },
+        {
+          "label": "Date written",
+          "text": "Josiah's reign (about 640–609 BC). Assyria and Nineveh still stand in v. 13, so the oracle comes before Nineveh fell to the Medes and Babylonians in 612 BC."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry, with puns on the place names in v. 4: Gaza sounds like “forsaken,” Ekron like “rooted up.”"
+        },
+        {
+          "label": "Setting (events)",
+          "text": "The nations ring Judah: the Philistine coast to the west, Moab and Ammon across the Jordan to the east, Cush far to the south, and Assyria to the north."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Oracles against the same peoples: Amos 1:6–2:3; Isaiah 15–16; Jeremiah 47–49; Ezekiel 25. Nahum 1–3 on Nineveh. Isaiah 47:8 gives Babylon the same boast as v. 15."
+        }
+      ],
+      "hermeneutics": "Assyrian kings roofed their palaces with cedar from Lebanon and the Amanus range. Sennacherib describes the “Palace without a Rival” he built at Nineveh, of ivory and fine woods: “beams of cedar, the product of Mount Amanus,” he stretched across its ceilings. Zephaniah's picture of the ruined city ends with that timber laid bare: “he shall uncover the cedar work” (v. 14). Birds lodge in the upper lintels and sing in the windows of a house whose roof has gone. Nineveh fell in 612 BC.\n\nAssyrian royal inscriptions boast in the first person. On the stele Esarhaddon set up at Sam'al (Senjirli) in northern Syria, found in 1888, the king piles up the claims: “I am powerful, I am all powerful, I am a hero,” and so on to “without an equal among all kings.” The city of v. 15 speaks in the same voice: “I am, and there is none beside me.” Isaiah gives Babylon the same line (Isaiah 47:8). Zephaniah answers the boast with hissing passers-by.\n\nThe Ethiopians of v. 12 are Cushites, from the Nile valley south of Egypt. A Cushite dynasty ruled Egypt for much of the 8th and 7th centuries BC, and its king Tirhakah marched against Sennacherib in Hezekiah's day (2 Kings 19:9). Assyria drove the Cushites out of Egypt in the 660s (compare Nahum 3:8–10). For Zephaniah's hearers Cush stood for the far south, as Assyria stood for the north. With the Philistines to the west and Moab and Ammon to the east, the four oracles name the edges of Judah's world.",
+      "breakdown": [
+        {
+          "range": "2:1-3",
+          "label": "Gather yourselves: seek the LORD before the day"
+        },
+        {
+          "range": "2:4-7",
+          "label": "West: Philistia's cities and a coast for Judah"
+        },
+        {
+          "range": "2:8-11",
+          "label": "East: Moab and Ammon as Sodom and Gomorrah"
+        },
+        {
+          "range": "2:12",
+          "label": "South: the Ethiopians slain by the sword"
+        },
+        {
+          "range": "2:13-15",
+          "label": "North: Nineveh a desolation for beasts"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "After the appeal (vv. 1–3), the oracles move round the compass: west, east, south, north, with Judah in the middle.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-3",
+            "text": "Appeal to the meek"
+          },
+          {
+            "label": "2",
+            "ref": "2:4-7",
+            "text": "West: the Philistines"
+          },
+          {
+            "label": "3",
+            "ref": "2:8-11",
+            "text": "East: Moab and Ammon"
+          },
+          {
+            "label": "4",
+            "ref": "2:12",
+            "text": "South: the Ethiopians"
+          },
+          {
+            "label": "5",
+            "ref": "2:13-15",
+            "text": "North: Assyria and Nineveh"
+          }
+        ],
+        "notes": [
+          "“Seek” comes three times in v. 3, answering 1:6, where some “have not sought the LORD.” The same Hebrew verb links the two chapters.",
+          "Verse 4 plays on two names. Gaza (Azzah) shall be forsaken (azuvah), and Ekron shall be rooted up (te'aqer). The doom is heard in the city's own name."
+        ]
+      },
+      "unit": {
+        "current": "nations",
+        "notes": [
+          "The subsection runs from 2:1 to 3:8: the appeal to Judah, the nations round about, then Jerusalem herself (3:1–7), and finally the LORD's gathering of the nations (3:8).",
+          "**Looking back:** Amos made a similar circuit of the neighbors before turning on Judah and Israel (Amos 1:3–2:16). **Looking forward:** 3:1 turns the woe on Jerusalem, “the oppressing city.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading sums up the chapter as two commands, seek righteousness and seek meekness, followed by judgment on the Philistines, Moabites, Ammonites, Ethiopians and Assyrians. The footnote on the meek of v. 3 points to Psalm 76:9, to the Savior's words to the Nephites, “Blessed are the meek, for they shall inherit the earth,” and to D&C 88:17, where the poor and the meek of the earth inherit it.",
+          "cite": "Zephaniah 2 heading; 2:3a; 3 Nephi 12:5; D&C 88:17"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "On v. 11 one footnote links “The LORD will be terrible unto them” to D&C 45:74, a revelation of March 1831 in which the Lord at his appearing is terrible to the wicked, so that they stand afar off and tremble. A second pairs the nations' worship, each from his own place, with Malachi 1:11, where incense is offered to the LORD's name in every place from the rising of the sun.",
+          "cite": "Zephaniah 2:11a–b; D&C 45:74; Malachi 1:11"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "current edition",
+          "text": "The footnote on v. 7, where the LORD will visit the remnant of Judah and “turn away their captivity,” points back to Deuteronomy 30:3 and ahead to 3:20, where the same promise closes the book. In that chapter the footnotes index the gathering under the topic Israel, Gathering of, and Latter-day Saints read the promise of a coast for the remnant with the latter-day gathering.",
+          "cite": "Zephaniah 2:7a; Deuteronomy 30:3; Zephaniah 3:19b, 20"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "When Rabbi Ami reached v. 3 he wept: all this seeking of righteousness and meekness is asked of a person, and still only “it may be ye shall be hid”? He wept the same way over the hope that only may be in Lamentations 3:29, and Rabbi Asi wept over the uncertain grace of Amos 5:15. The Talmud gathers the three verses as places where even the righteous are left with a perhaps.",
+          "cite": "b. Chagigah 4b"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Reish Lakish hears in the doubled verb of v. 1 a word for adorning or setting right: adorn yourself first, then adorn others. The Talmud uses the saying to show that one who may not be judged may not judge others. It also tells of Rabbi Yannai, who cut down his own tree overhanging the public road before ordering a neighbor to cut his.",
+          "cite": "b. Sanhedrin 18a; b. Bava Batra 60b"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads v. 1 as a call to gather one's deeds and bring them into line with the will of one's Maker; the nation “not desired” is one that has no desire to return to the Torah. If Judah does so, he explains at v. 4, God will punish its hostile neighbors, and the prophet names them in order around the land.",
+          "cite": "Rashi on Zephaniah 2:1, 4"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi; Targum Jonathan",
+          "date": "1st–11th centuries",
+          "text": "The Targum renders the Cherethites of v. 5 as a people deserving destruction, hearing the verb “cut off” in their name. Rashi grants the wordplay but takes Cherethi as a Philistine district, citing the raid on “the south of the Cherethites” near Ziklag (1 Samuel 30:14). For Ashdod driven out at noon he gives two readings: plundered in the heat of the day, or a pasture from which sheep are hard to drive at midday.",
+          "cite": "Rashi on Zephaniah 2:4–5"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi pictures the reproach of v. 8: as Judah's exiles were led past Ammon and Moab toward Babylon, the onlookers mocked them as going home to their father's house beyond the river (Joshua 24:2). The sentence of v. 9 pays them back in kind. Moab will be like Sodom, for its father Lot came from Sodom.",
+          "cite": "Rashi on Zephaniah 2:8–9"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi; Targum Jonathan",
+          "date": "1st–11th centuries",
+          "text": "On v. 11 Rashi says the nations will bow to the LORD once they see that their own gods have wasted away. On v. 14 the Targum renders the uncovered cedar as a demolished roof, and Rashi explains that even stone houses were ceiled with boards of cedar.",
+          "cite": "Rashi on Zephaniah 2:11, 14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius, Proof of the Gospel",
+          "date": "c. AD 314–318",
+          "text": "Eusebius lists v. 11 among the prophecies of the calling of the Gentiles. His heading reads it as a showing forth of the appearing of Christ, “of the Destruction of Idolatry,” and of the nations' piety toward God. The gods of the earth are famished when their worshippers leave them for Christ. In the same section he sets Zephaniah 3:8 beside it, so that the gathering of the nations follows the overthrow of their gods.",
+          "cite": "Demonstratio Evangelica 2.2.16"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "1559",
+          "text": "Calvin answers the doubt that troubled Rabbi Ami. In v. 3 “the Prophet speaks not doubtingly,” he says, as though the faithful were unsure of God's favor. The “it may be” speaks to a time when no human hope remains, and promises that those who seek God will find him kind even then.",
+          "cite": "Calvin, Commentary on Zephaniah 2:3"
+        }
+      ]
+    },
+    "3": {
+      "overview": "The woe now falls on Jerusalem herself. Her princes are roaring lions, her judges evening wolves, her prophets light and treacherous, her priests polluters of the sanctuary. The just LORD in her midst brings his judgment to light every morning, but she will not receive correction. Then the LORD gathers the nations for the fire of his jealousy, and the promise turns. He will turn to the peoples a pure language, so that all call on his name. An afflicted and poor people will be left in Jerusalem, Zion is told to sing, and the lame and the outcast will be brought home.\n\nNotice who rejoices in v. 17. Zion is told to sing and be glad (v. 14); three verses later the LORD himself rejoices over her with joy and joys over her with singing. The book that opened with the day of wrath ends with God singing.",
+      "historicalContext": [
+        {
+          "label": "Date written",
+          "text": "Josiah's reign (about 640–609 BC, 1:1). The accusations of vv. 1–7 fit Jerusalem before the reform, when prophets, priests and princes all fell under the same charge."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. “A pure language” (v. 9) is literally “a purified lip,” using the word for “lip” that Genesis 11:1 uses for the one language of the earth before Babel."
+        },
+        {
+          "label": "First audience",
+          "text": "Jerusalem's princes, judges, prophets and priests (vv. 3–4), and the afflicted and poor people who trust in the name of the LORD (v. 12)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ezekiel 22:25–28 indicts prophets, priests and princes as lions and wolves. Micah 4:6–7 gathers “her that halteth” in the same words as v. 19. Isaiah 18:1, 7 brings a present from beyond the rivers of Ethiopia. Joel 3:2 gathers all nations."
+        }
+      ],
+      "hermeneutics": "A Sumerian epic, Enmerkar and the Lord of Aratta, contains a passage scholars call the spell of Nudimmud. It speaks of a time when all the lands, the whole of the inhabited world, address the god Enlil together in one tongue. Then Enki, lord of wisdom, changes the speech in their mouths, and the one language is divided. Scholars still debate whether the spell looks back to a lost age of one speech or forward to one restored. Either way, Mesopotamian tradition knew a world in which one language belonged to the worship of one god. Genesis 11 tells how the one speech of the earth was confused at Babel. Verse 9 promises to turn to the peoples a pure language, “that they may all call upon the name of the LORD.” The unity is given back, and this time it is given for worship.\n\nThe Greeks also placed the Ethiopians at the edge of the world. The Odyssey opens with Poseidon away among “the Ethiopians, who are at the world's end,” split into two halves, some where the sun sets and some where it rises (Odyssey 1.22–24, Butler's translation, 1900). For Israel, Cush lay south of Egypt, beyond the cataracts of the Nile. “The rivers of Ethiopia” (v. 10; compare Isaiah 18:1) marked the farthest south anyone could name. An offering carried from beyond them comes from the end of the earth. The same Cushites who fall by the sword in 2:12 return in v. 10 as suppliants bringing gifts.",
+      "breakdown": [
+        {
+          "range": "3:1-4",
+          "label": "Woe to the oppressing city: princes, judges, prophets, priests"
+        },
+        {
+          "range": "3:5-7",
+          "label": "The just LORD in her midst: a city that will not learn"
+        },
+        {
+          "range": "3:8",
+          "label": "Wait ye upon me: the nations gathered for judgment"
+        },
+        {
+          "range": "3:9-10",
+          "label": "A pure language: the peoples call upon the LORD"
+        },
+        {
+          "range": "3:11-13",
+          "label": "An afflicted and poor remnant left in the midst"
+        },
+        {
+          "range": "3:14-17",
+          "label": "Sing, O daughter of Zion: the LORD rejoices over thee"
+        },
+        {
+          "range": "3:18-20",
+          "label": "The lame saved, the outcast gathered, captivity turned back"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "The chapter turns at v. 9 from judgment to promise, and the closing song (vv. 14–20) answers the woe of v. 1.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-8",
+            "text": "Jerusalem's leaders judged; the nations gathered"
+          },
+          {
+            "label": "2",
+            "ref": "3:9-13",
+            "text": "A pure language for the peoples; a humble remnant"
+          },
+          {
+            "label": "3",
+            "ref": "3:14-20",
+            "text": "The song of Zion: the LORD in the midst"
+          }
+        ],
+        "notes": [
+          "The word for “midst” (qerev) comes six times (vv. 3, 5, 11, 12, 15, 17). Wicked princes are within her and the just LORD is in her midst; the proud are taken out of her midst, the humble are left in it, and the King of Israel stays there.",
+          "Verse 14 tells Zion to sing, shout, be glad and rejoice. Verse 17 uses the same roots for God, who rejoices over her with joy and joys over her with singing."
+        ]
+      },
+      "unit": {
+        "current": [
+          "nations",
+          "pure-language"
+        ],
+        "notes": [
+          "Verses 1–8 close the subsection on the nations: Jerusalem is judged with them, and v. 8 gathers the kingdoms for “the fire of my jealousy,” the phrase of 1:18. The last subsection begins at v. 9 and ends the book with the gathering of the scattered (vv. 19–20).",
+          "**Looking back:** at Babel the LORD confounded the one language of the earth (Genesis 11:7, 9). **Looking forward:** Zechariah sees the LORD king over all the earth, “one LORD, and his name one” (Zechariah 14:9)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition heading and footnotes",
+          "date": "current edition",
+          "text": "The heading places the chapter at the Second Coming: the nations assemble to battle, men will have a pure language, and the Lord will reign in their midst. The footnotes on v. 9 index the pure language under the topics Communication and Language, and “one consent” under Common Consent and Unity. The King of Israel in the midst (v. 15) is indexed under the Millennial reign of Jesus Christ.",
+          "cite": "Zephaniah 3 heading; 3:9a–b, 15a"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Moses; Book of Ether",
+          "date": "1830; 1829",
+          "text": "Latter-day Saints read v. 9 with the Book of Moses, where Adam's children kept a book of remembrance “in the language of Adam” and were taught to read and write in a language that was pure and undefiled. In the Book of Ether the Lord does not confound the language of Jared and his brother at the tower. The promised pure language is then a restoration of a speech that some had never lost.",
+          "cite": "Moses 6:5–6; Ether 1:35"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith, “Sample of Pure Language”",
+          "date": "March 1832",
+          "text": "A short question-and-answer text in Joseph Smith's papers gives words said to belong to the pure language. The name of God in it is Awmen, and the Son is Son Awmen. A revelation of the same month calls the Savior “the Son Ahman” (D&C 78:20), and the editors of the Joseph Smith Papers connect the text with the undefiled language of Moses 6 and the Jaredites' speech at Babel.",
+          "cite": "Joseph Smith Papers, Sample of Pure Language, c. 4–20 March 1832; D&C 78:20"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud",
+          "date": "c. AD 500",
+          "text": "Rabbi Eliezer held that in the future all gentiles would become converts of convenience. Rav Yosef found the source in v. 9, where all the peoples call on the LORD's name. Abaye objected that they might give up only idolatry. Rav Yosef answered from the end of the verse, “to serve him with one consent”: they will take on all the commandments.",
+          "cite": "b. Avodah Zarah 24a"
+        },
+        {
+          "group": "jewish",
+          "source": "Abraham ibn Ezra; Radak",
+          "date": "12th–13th centuries",
+          "text": "Ibn Ezra explains the pure language as the holy tongue, the only one in which the Name is called. Radak, reporting him, reads the verse as the time after the war of Gog: the speech of the surviving peoples will be made clear, so that they no longer mention other gods, and one shoulder means one heart and mind. He joins the verse to Zechariah 14:9.",
+          "cite": "Radak on Zephaniah 3:9"
+        },
+        {
+          "group": "jewish",
+          "source": "Maimonides, Mishneh Torah",
+          "date": "c. 1180",
+          "text": "In the laws of kings Maimonides says the Messiah will set the whole world right to serve God together, and he quotes v. 9 as the proof. In uncensored copies he adds that even Christianity and Islam prepared the way for this, by spreading talk of the Torah and the commandments to distant lands.",
+          "cite": "Mishneh Torah, Kings and Wars 11:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum Jonathan; Rashi; Radak",
+          "date": "1st–13th centuries",
+          "text": "The Hebrew of v. 17 says the LORD will be silent in his love, which the KJV renders “he will rest in his love.” The Targum reads the silence as covering Israel's sins in love. Rashi follows it: he will conceal your transgressions with his love. Radak explains that God will say nothing of past sins.",
+          "cite": "Rashi and Radak on Zephaniah 3:17"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi",
+          "date": "11th century",
+          "text": "Rashi reads v. 18 against the grain of the English. The verb “gather” means to gather in, that is, to destroy, and those removed from the appointed seasons are people who did not keep the Sabbaths and the festivals. On v. 5 he says the LORD caused his Shekhinah to rest among them, yet the unjust judges felt no shame before the Righteous One dwelling in their midst.",
+          "cite": "Rashi on Zephaniah 3:5, 18"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 425",
+          "text": "Augustine reads v. 8 in the Old Latin: “in the day of my resurrection,” a prophecy of Christ rising. In v. 9 the peoples serve him under one yoke, and the gifts from beyond the rivers of Ethiopia show the calling of the nations. The remnant of vv. 12–13 he identifies with the Israelites who believed in Christ (Romans 9:27).",
+          "cite": "City of God 18.33"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius, Proof of the Gospel",
+          "date": "c. AD 314–318",
+          "text": "Eusebius takes v. 8 as the day of Christ's resurrection, with the gathering of nations and the Ethiopians bringing sacrifices. In vv. 9–12 the meek and lowly people left in the city are, for him, none other than those of the circumcision who believed in Christ, saved with those called from the other nations.",
+          "cite": "Demonstratio Evangelica 2.2.17; 2.3.52"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin",
+          "date": "1559",
+          "text": "For Calvin the pure lip of v. 9 is God's gift and not human skill: people do not pray rightly until God draws them, and prayer flows from faith. “The beginning of prayer is from that hidden cleansing of the Spirit,” he writes. As God purifies hearts by faith, he purifies lips too, so that his name is rightly invoked. The word all refers to nations, some from every people, and not to every individual.",
+          "cite": "Calvin, Commentary on Zephaniah 3:9"
+        }
+      ]
+    }
+  }
+}
