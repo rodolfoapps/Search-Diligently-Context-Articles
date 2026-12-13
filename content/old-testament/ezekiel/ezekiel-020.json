@@ -1,0 +1,229 @@
+{
+  "book": "Ezekiel",
+  "chapter": 20,
+  "status": "draft",
+  "overview": "Seven years into the exile, elders come to Ezekiel to inquire of the LORD, and God refuses to be consulted. Instead the prophet recites Israel's history as a record of rebellion. In Egypt the people clung to their idols. In the wilderness the first generation and then their children despised God's statutes and polluted his sabbaths. Each time he held back his fury “for my name's sake” (vv. 9, 14, 22). In the land they sacrificed on every high hill, and now the exiles say, “We will be as the heathen” (v. 32). God answers that he will rule over them all the same. He will bring them into a wilderness, judge them face to face, purge the rebels and accept the rest on his holy mountain.\n\nNotice v. 25, where God says he gave them “statutes that were not good,” one of the hardest lines in the prophets.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Ezekiel son of Buzi, a priest among the exiles “by the river of Chebar” (1:1–3). The book speaks in his own first-person voice; scholars debate how much was arranged by later editors."
+    },
+    {
+      "label": "Date written",
+      "text": "Ezekiel's ministry, 593–571 BC (1:2; 29:17), dated by the years of King Jehoiachin's exile. This oracle is dated to the tenth day of the fifth month of the seventh year (v. 1), about August 591 BC."
+    },
+    {
+      "label": "Date of events",
+      "text": "The survey runs from the Exodus through the wilderness and the settlement to Ezekiel's own day. Babylon's commander entered Jerusalem on the same day of the same month five years later (Jeremiah 52:12)."
+    },
+    {
+      "label": "Language",
+      "text": "Hebrew prose with repeated refrains. KJV 20:45–49 is 21:1–5 in the Hebrew Bible, where ch. 20 ends at v. 44; this page follows the KJV numbers."
+    },
+    {
+      "label": "First audience",
+      "text": "Elders of the exiles who came to inquire (v. 1), as elders had before (8:1; 14:1), and the community they spoke for."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Psalms 78 and 106 and Nehemiah 9:6–37 also retell Israel's history as rebellion. Ezekiel 16 and 23 tell it as the story of unfaithful women. Joshua 24:14 also recalls gods served in Egypt."
+    }
+  ],
+  "hermeneutics": "Seven times God says “I lifted up mine hand” (vv. 5 twice, 6, 15, 23, 28, 42). A raised hand was the posture of an oath. Abram tells the king of Sodom, “I have lift up mine hand unto the LORD” (Genesis 14:22), and God says of himself, “I lift up my hand to heaven” (Deuteronomy 32:40). Where the KJV of Exodus 6:8 reads “the land … which I did swear,” the Hebrew has the same idiom. Ezekiel's survey moves from one sworn decision to the next: to bring Israel out of Egypt (v. 6), to keep a rebel generation out of the land (v. 15), to scatter their children (v. 23) and at last to bring Israel home (v. 42). God's oath formula “As I live” also comes three times (vv. 3, 31, 33).\n\nThe new exodus ends with a shepherd's count. “I will cause you to pass under the rod” (v. 37) pictures sheep passing one by one under the herdsman's staff, as in the tithe of the flock (Leviticus 27:32) and Jeremiah's flocks that “pass again under the hands of him that telleth them” (Jeremiah 33:13). Counting a flock had legal weight. The Laws of Hammurabi (18th century BC) make a hired herdsman answerable if the flock he keeps grows smaller (§264) and fine him ten times the loss if he makes false returns of its increase (§265). In v. 38 the owner does the counting himself and separates out the rebels before the flock enters the land.",
+  "breakdown": [
+    {
+      "range": "20:1-4",
+      "label": "Elders come to inquire: God refuses to be consulted"
+    },
+    {
+      "range": "20:5-9",
+      "label": "In Egypt: idols kept, wrath held back for his name"
+    },
+    {
+      "range": "20:10-17",
+      "label": "The first wilderness generation: statutes, sabbaths and rebellion"
+    },
+    {
+      "range": "20:18-26",
+      "label": "Their children rebel: scattering sworn, statutes not good"
+    },
+    {
+      "range": "20:27-29",
+      "label": "In the land: offerings on every high hill"
+    },
+    {
+      "range": "20:30-32",
+      "label": "The present generation: no answer for idolaters"
+    },
+    {
+      "range": "20:33-38",
+      "label": "A new exodus: judgment face to face in the wilderness"
+    },
+    {
+      "range": "20:39-44",
+      "label": "Israel accepted on the holy mountain"
+    },
+    {
+      "range": "20:45-49",
+      "label": "Fire in the forest of the south: “Doth he not speak parables?”"
+    }
+  ],
+  "structure": {
+    "type": "alternating",
+    "summary": "Alternating rounds of gift and rebellion, framed by God's refusal to be inquired of (vv. 3, 31); the new exodus of vv. 32–44 follows.",
+    "frame": {
+      "open": {
+        "ref": "20:3",
+        "text": "Are ye come to inquire of me? … I will not be inquired of by you"
+      },
+      "close": {
+        "ref": "20:31",
+        "text": "Shall I be inquired of by you … I will not be inquired of by you"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "20:5-7",
+        "text": "In Egypt: “I am the LORD your God”; cast away your idols"
+      },
+      {
+        "label": "B",
+        "ref": "20:8-9",
+        "text": "They rebelled; I wrought for my name's sake"
+      },
+      {
+        "label": "A′",
+        "ref": "20:10-12",
+        "text": "In the wilderness: statutes, judgments and sabbaths given"
+      },
+      {
+        "label": "B′",
+        "ref": "20:13-17",
+        "text": "They rebelled; mine eye spared them"
+      },
+      {
+        "label": "A″",
+        "ref": "20:18-20",
+        "text": "To the children: walk in my statutes, hallow my sabbaths"
+      },
+      {
+        "label": "B″",
+        "ref": "20:21-26",
+        "text": "They rebelled; scattering sworn, statutes not good"
+      }
+    ],
+    "notes": [
+      "**Three rounds:** “they rebelled against me” (*marah*, vv. 8, 13, 21), God resolves on fury, and he holds back for his name's sake (vv. 9, 14, 22). The name returns in v. 44.",
+      "**Statutes:** God's own statutes are *chuqqot*, a feminine plural used six times (vv. 11, 13, 16, 19, 21, 24). Those of v. 25 are *chuqqim*, the masculine plural used otherwise only for the statutes of the fathers (v. 18).",
+      "**Life:** God's judgments are those by which “a man … shall even live” (vv. 11, 13, 21; Leviticus 18:5). Verse 25 reverses it: “whereby they should not live.”"
+    ]
+  },
+  "unit": {
+    "current": "history-sword",
+    "notes": [
+      "A new date opens the last section before the siege, which runs to ch. 24, where Babylon sets itself against Jerusalem (24:1–2). The fire in the south (vv. 45–49) leads into the sword of ch. 21, and “Doth he not speak parables?” (v. 49) looks back on chs. 15–19.",
+      "**Looking back:** elders sat before Ezekiel in 8:1 and 14:1, and in 14:3 God already asked whether he should be inquired of by them. Chapters 16 and 23 tell this history as an unfaithful wife's story. **Looking forward:** 36:22 repeats “for mine holy name's sake,” and 36:37 reverses v. 3: “I will yet for this be inquired of.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition heading and footnotes",
+      "date": "current edition",
+      "text": "The chapter heading traces Israel's rebellion from Egypt to Ezekiel's day and then reads vv. 33–44 forward: in the last days the Lord “will gather Israel and restore His gospel covenant.” The gathering of v. 41 is tied to the Topical Guide entry Israel, Gathering of. The promise that Israel shall know the LORD when brought home (v. 42) is linked to 3 Nephi 16:4 and 20:13, where the scattered remnant is gathered and brought to a knowledge of its Redeemer. Footnotes at vv. 5 and 42 gloss the raised hand as “covenanted.”",
+      "cite": "Ezekiel 20 heading; footnotes 5b, 41a, 42a–b"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes to v. 37",
+      "date": "current edition",
+      "text": "A note explains passing under the rod as being “numbered as the flock” and points to the tithe of the herd in Leviticus 27:32. The note on the covenant in the same verse adds 3 Nephi 29:1 and Mormon 5:14. Both passages tie the covenant to restore the house of Israel to the lands of their inheritance to the coming forth of records among the Gentiles and the Jews.",
+      "cite": "Ezekiel 20 footnotes 37a–c"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes to vv. 11–26",
+      "date": "current edition",
+      "text": "At the life promised to those who keep the statutes (v. 11) a note sends the reader to Lehi's plea to observe the statutes and judgments of the Lord (2 Nephi 1:16). At Israel's despising of the judgments (v. 13) it adds Nephi's account of the people hardening their hearts against Moses (1 Nephi 17:30–31) and Jacob 4:14, where God gave a stiffnecked people things they could not understand “because they desired it.” The fathers of v. 18 are paired with passages on the tradition of the fathers (Helaman 15:4; D&C 93:39), and v. 26 is glossed as burnt sacrifices to Moloch. The edition has no note at v. 25.",
+      "cite": "Ezekiel 20 footnotes 11b, 13b, 18a, 26a"
+    },
+    {
+      "group": "jewish",
+      "source": "Targum Jonathan",
+      "date": "Aramaic; final form c. 4th–5th century AD",
+      "text": "The Aramaic translation softens v. 25 by changing who made the laws. God delivered the people into the hand of their enemies, and following their foolish inclination they went and made “decrees that were not good.” The bad statutes become Israel's own inventions.",
+      "cite": "Targum Jonathan on Ezekiel 20:25"
+    },
+    {
+      "group": "jewish",
+      "source": "Rashi",
+      "date": "11th century",
+      "text": "Rashi has the elders argue that a slave sold or a wife divorced owes nothing to his master; God's reply is v. 32, that what comes into their mind shall not be. He takes v. 25 with the Targum, and v. 26 as the firstborn God claimed for himself being passed instead to Molech. The name Bamah in v. 29 he reads as a sneer: *bammah*, “of what importance is it?” Citing the Tanchuma, he sets 36:37, where God will again be inquired of, against the refusal of v. 3 as proof that God recants on evil.",
+      "cite": "Rashi on Ezekiel 20:1–32"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Megillah 32a",
+      "date": "c. AD 500",
+      "text": "Rabbi Shefatya, in the name of Rabbi Yohanan, applies v. 25 to anyone who reads the Torah without its chant or studies the Mishnah without melody. Abaye objects that a pleasant tune hardly makes laws good. Rav Mesharshiyya instead applies the verse to two Torah scholars living in one city who are not pleasant to one another in matters of law.",
+      "cite": "b. Megillah 32a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Rosh Hashanah 32b",
+      "date": "c. AD 500",
+      "text": "The New Year service recites ten verses of God's kingship, and the Talmud asks why v. 33, “with fury poured out, will I rule over you,” is not among them. The answer is that it was spoken in anger. Rav Nahman adds that Israel would gladly accept that anger if God would redeem them with it.",
+      "cite": "b. Rosh Hashanah 32b"
+    },
+    {
+      "group": "jewish",
+      "source": "Haftarah of Kedoshim",
+      "date": "synagogue custom",
+      "text": "With Leviticus 19–20, which commands Israel to be holy as God is holy, Sephardic congregations read Ezekiel 20:2–20. The prophet's sabbaths and statutes, given so that Israel might know “the LORD that sanctify them” (v. 12), answer the Torah reading. Ashkenazic custom reads Ezekiel 22 on that Sabbath instead.",
+      "cite": "Sephardic haftarah for Kedoshim"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, Dialogue with Trypho",
+      "date": "c. AD 155–160",
+      "text": "Justin argues to his Jewish partner that the Sabbath and other precepts were imposed “for a sign” because of Israel's unrighteousness and that of their fathers. He quotes Ezekiel 20:19–26 at length to show that God bore with the people for his name's sake among the nations. For Justin the passage explains why Christians need not keep the ceremonial law.",
+      "cite": "Justin, Dialogue 21"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Against Celsus",
+      "date": "c. AD 248",
+      "text": "Origen answers a pagan critic who set the law against Christ's teaching. The law has a twofold sense, he says, literal and spiritual. Taken literally, its statutes are those Ezekiel calls not good; taken spiritually, they are the good statutes by which a man shall live. He compares Paul's saying that “the letter killeth, but the spirit giveth life” (2 Corinthians 3:6).",
+      "cite": "Origen, Contra Celsum 7.20"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Lectures on Ezekiel",
+      "date": "1563–64",
+      "text": "Calvin rejects readings that make the law of Moses the statutes not good and those that take them as tribute paid to foreigners. God, he argues, was punishing a stubborn people by letting them fall under another yoke, the heap of superstitions they invented for themselves. He compares Paul's account of people given up to a reprobate mind (Romans 1:24–28).",
+      "cite": "Calvin, Commentary on Ezekiel, vol. 2, Lecture 63 (on 20:25)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Greenberg, Ezekiel 1–20 (Anchor Bible 22, 1983); Block, The Book of Ezekiel 1–24 (NICOT, 1997)",
+      "Latter-day Saint edition of the KJV, Ezekiel 20 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Code of Hammurabi §§264–265, trans. L. W. King (1915), Avalon Project",
+      "Targum Jonathan on Ezekiel 20 (Sefaria Community Translation); Rashi on Ezekiel 20 (Judaica Press); b. Megillah 32a and b. Rosh Hashanah 32b (William Davidson ed.), all via sefaria.org; haftarah customs via hebcal.com",
+      "Justin, Dialogue with Trypho 21; Origen, Contra Celsum 7.20 (ANF, newadvent.org)",
+      "Calvin, Commentaries on the Book of the Prophet Ezekiel, vol. 2, trans. Thomas Myers (1850; ccel.org)",
+      "Hebrew text: Westminster Leningrad Codex (Open Scriptures Hebrew Bible)"
+    ],
+    "checks": [
+      "VERSE OFFSET: KJV 20:45–49 = Hebrew 21:1–5; the Hebrew chapter ends at 20:44. KJV and Hebrew numbers agree for 20:1–44. The breakdown keeps vv. 45–49 here as the KJV and the book outline do; ezekiel-021 lists them as an overflow row.",
+      "VERIFIED (KJV/LDS text, showv.py): Ezekiel 20:1–49; 8:1; 14:1–3; 24:1; 36:22, 37; Genesis 14:22; Exodus 6:8; 13:12; Leviticus 18:5; 19:2; 27:32; Deuteronomy 32:40; Joshua 24:14; Psalm 78:40–41; 106:23; Nehemiah 9:16–17; Jeremiah 33:13; 52:12; 2 Kings 25:8; Romans 1:24, 28; 2 Corinthians 3:6; 2 Nephi 1:16; 1 Nephi 17:30–31; Jacob 4:14; Helaman 15:4; D&C 93:39; 3 Nephi 16:4; 20:13; 29:1; Mormon 5:14.",
+      "VERIFIED (WLC, heb.py --book Ezek): nasa' (5375) with yad, ‘lift the hand,’ at 20:5 twice, 6, 15, 23, 28, 42 (5375 also at v. 31 for ‘offer gifts,’ not counted); chai ani (2416) at vv. 3, 31, 33; marah (4784) at vv. 8, 13, 21; shem ‘name’ in ‘for my name's sake’ vv. 9, 14, 22, 44; shabbat (7676) six times (vv. 12, 13, 16, 20, 21, 24); chuqqot (2708) six times (vv. 11, 13, 16, 19, 21, 24) and chuqqim (2706) only vv. 18, 25; ‘live in them’ (2425) vv. 11, 13, 21; v. 29 bamah (1116) and mah ‘what’; v. 37 shevet ‘rod’ (7626). Exodus 6:8 nasati et yadi; Deuteronomy 32:40 essa ... yadi.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading as quoted; footnotes 5b ‘OR covenanted’; 11b 2 Ne 1:16, 5:10 (on ‘live’); 13b 1 Ne 17:30, Jacob 4:14 (on ‘despised’); 18a Hel 15:4, D&C 93:39 (on ‘fathers’); 26a ‘IE as burnt sacrifices to Moloch’; 37a ‘IE to be numbered as the flock’; 37b Lev 27:32; 37c 3 Ne 29:1, Morm 5:14; 41a TG Israel, Gathering of; 42a 3 Ne 16:4, 20:13 (on ‘know’); 42b ‘IE covenanted.’ No footnote at v. 25. No JST change.",
+      "VERIFIED (Avalon, King trans.): §264 herdsman who ‘diminish the number of the cattle or sheep, or make the increase by birth less’ makes good the loss; §265 herdsman who ‘make false returns of the natural increase’ pays ten times the loss.",
+      "VERIFIED (online texts, Dec 2026): Targum 20:25 (‘delivered them into the hand of their enemies … after their foolish inclination … decrees that were not good’); Rashi 20 (Tanchuma: slave sold, wife divorced, answered by v. 32; 36:37 shows God recants on evil; v. 25 with Jonathan; v. 26 firstborn passed to Molech; Bamah pejorative ‘of what importance’); Megillah 32a (R. Shefatya/R. Yohanan, reading without melody; Abaye's objection; R. Mesharshiyya, two scholars in one city who are not pleasant to one another in halakha); Rosh Hashanah 32b (Ezek 20:33 excluded from Kingship verses as said in anger; Rav Nahman); hebcal Kedoshim (Ashkenazim Ezek 22:1–19, Sephardim Ezek 20:2–20); Justin Dial. 21 (sabbath and precepts ‘for a sign’ on account of unrighteousness; quotes Ezek 20:19–26); Origen Cels. 7.20 (twofold sense, literal = not good, spiritual = good; 2 Cor 3:6); Calvin Lecture 63 on 20:25 (another yoke; rejects Mosaic-law and tribute readings; Rom 1:24–26).",
+      "REVIEWER NOTE: the chuqqot/chuqqim difference is a count, and Greenberg and others draw on it; whether v. 25 means laws God gave (e.g. the firstborn law of Exodus 13:12 misread as child sacrifice, which v. 26 echoes: ha'avir kol peter racham) or laws Israel adopted is the crux, and the page presents readings without choosing. The Hammurabi clauses illustrate the herdsman's count; Ezekiel does not depend on them. Calvin grouped early-christian per house convention. Justin's date is the usual estimate.",
+      "CLASH CHECK (grep content/old-testament, Dec 2026): Irenaeus AH 4.15.1 on 20:24–25 is in exodus-032 with D&C 84 and Mosiah 13, and 4.16.1 on 20:12 in exodus-031; not repeated here. b. Sanhedrin 105a's ten men (slave sold, wife divorced) is in isaiah-050; here only as Rashi's summary. psalms-047 uses Rosh Hashanah 32b for the kingship verses in general; the Ezek 20:33 exclusion is new. leviticus-027 uses the Mishnah on tithing under the rod; Hammurabi §§264–265 are used nowhere else (genesis-031 uses §266). judges-017 uses the Bull Site, so it is not used here. Raised-hand prayer (šu-ila) is in leviticus-009 and exodus-017; this page uses the oath gesture only."
+    ]
+  }
+}
