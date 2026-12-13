@@ -297,20 +297,24 @@
           "slug": "lamentations",
           "unit": "chapter",
           "chapters": 5,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/lamentations.json",
+          "chaptersWithContent": 5,
+          "complete": true,
+          "status": {
+            "draft": 5
+          }
         },
         {
           "name": "Ezekiel",
           "slug": "ezekiel",
           "unit": "chapter",
           "chapters": 48,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "old-testament/ezekiel.json",
+          "chaptersWithContent": 48,
+          "complete": true,
+          "status": {
+            "draft": 48
+          }
         },
         {
           "name": "Daniel",

@@ -1,0 +1,861 @@
+{
+  "book": "Lamentations",
+  "outline": {
+    "sections": [
+      {
+        "id": "city-mourns",
+        "title": "The city that sits solitary",
+        "range": "1:1-2:22",
+        "subsections": [
+          {
+            "id": "widow-city",
+            "title": "The widowed city",
+            "range": "1:1-1:22"
+          },
+          {
+            "id": "day-of-anger",
+            "title": "The day of the LORD's anger",
+            "range": "2:1-2:22"
+          }
+        ]
+      },
+      {
+        "id": "hope-and-plea",
+        "title": "Hope, ruin and plea",
+        "range": "3:1-5:22",
+        "subsections": [
+          {
+            "id": "man-of-affliction",
+            "title": "The man who has seen affliction",
+            "range": "3:1-3:66"
+          },
+          {
+            "id": "gold-dimmed",
+            "title": "The gold become dim",
+            "range": "4:1-4:22"
+          },
+          {
+            "id": "remember",
+            "title": "Remember, O LORD",
+            "range": "5:1-5:22"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Jerusalem sits alone like a widow, weeping at night with no one to comfort her. Her friends have turned into enemies, Judah has gone into exile, the roads to Zion mourn because no pilgrims come to the feasts, and foreigners have walked into the sanctuary. Partway through, the city herself takes over the poem. She asks everyone who passes whether any sorrow is like hers, says the LORD struck her in the day of his fierce anger, admits that he is righteous and she rebelled, and asks him to do to her enemies what he has done to her.\n\nWatch for the person who never arrives. Five times the poem says that Zion has no comforter or that her comforter is far away (vv. 2, 9, 16, 17, 21). None comes, and the chapter ends with her sighs still many and her heart faint.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "The poems are anonymous. Jewish and Christian tradition credits Jeremiah (compare 2 Chronicles 35:25), and the Latter-day Saint edition's chapter heading names him; most scholars assign them to one or more poets in Judah soon after 586 BC."
+        },
+        {
+          "label": "Date written",
+          "text": "Soon after Jerusalem fell to Babylon in 586 BC (2 Kings 25:8–10). One rabbinic view dated the book earlier, to Jehoiakim's reign (see Traditions)."
+        },
+        {
+          "label": "Date of events",
+          "text": "The siege, famine and burning of Jerusalem, about 588–586 BC, and the deportation that followed (2 Kings 25:1–11)."
+        },
+        {
+          "label": "Language",
+          "text": "Hebrew poetry. The Hebrew title is *Eikhah*, “How,” the book's first word; the Greek and English title, Lamentations, translates its other Hebrew name, *Qinot*."
+        },
+        {
+          "label": "First audience",
+          "text": "Survivors in the ruined land of Judah and the exiles carried to Babylon (vv. 3, 5, 18)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 25; Jeremiah 39 and 52; Psalms 74, 79, 137."
+        }
+      ],
+      "hermeneutics": "Sumerian scribes mourned fallen cities in long laments, and in them the city's divine lady does the weeping. In the *Lament for Eridug*, written about 2000 BC, the goddess Damgalnuna leaves her city like a flying bird, then claws at her breast and tears out her hair, crying over her city, while her husband Enki stands outside it as if it were a foreign town. Israel had no goddess to mourn Jerusalem. In chapter 1 the city herself is the weeping woman. She breaks in at vv. 9 and 11 and takes over from v. 12, and the LORD is not a mourner standing outside the walls but the one who “afflicted me in the day of his fierce anger.”\n\nThe last word of v. 1 is *mas*, forced labor. Israel had once put Canaanites to such work (Joshua 16:10), and Solomon drafted the peoples left in the land into it (1 Kings 9:21). The princess among the provinces now owes labor to others. “Widow” carried a legal weight as well. The law names the widow with the fatherless and the stranger, people with no one to defend them, and makes God their defender (Exodus 22:22–24; Deuteronomy 10:18).\n\nVerse 10 says the nations entered the sanctuary, those “whom thou didst command that they should not enter.” The command is Deuteronomy 23:3, which bars Ammonites and Moabites from the congregation of the LORD. Those very peoples had raided Judah beside Babylon's troops (2 Kings 24:2), and Ezekiel accuses Ammon of crying “Aha” when the sanctuary was profaned (Ezekiel 25:3). The first hearers would know which foreigners stood in the courts.",
+      "breakdown": [
+        {
+          "range": "1:1-3",
+          "label": "The widowed city: no comforter, Judah in exile"
+        },
+        {
+          "range": "1:4-7",
+          "label": "Zion's roads mourn; enemies prosper and mock"
+        },
+        {
+          "range": "1:8-11",
+          "label": "Jerusalem's sin and shame; strangers in the sanctuary"
+        },
+        {
+          "range": "1:12-16",
+          "label": "Zion speaks: is any sorrow like my sorrow?"
+        },
+        {
+          "range": "1:17",
+          "label": "The narrator: Zion spreads her hands, none to comfort"
+        },
+        {
+          "range": "1:18-22",
+          "label": "The LORD is righteous; Zion asks justice on her enemies"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "An alphabetic acrostic in two halves: a narrator describes Zion (vv. 1–11), then Zion speaks for herself (vv. 12–22).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1-11",
+            "text": "The narrator describes the city; Zion breaks in (vv. 9, 11)"
+          },
+          {
+            "label": "2",
+            "ref": "1:12-16",
+            "text": "Zion: “Is it nothing to you?”"
+          },
+          {
+            "label": "3",
+            "ref": "1:17",
+            "text": "The narrator once more"
+          },
+          {
+            "label": "4",
+            "ref": "1:18-22",
+            "text": "Zion: confession and plea"
+          }
+        ],
+        "notes": [
+          "**Alphabet:** each of the 22 verses begins with the next letter of the Hebrew alphabet, *aleph* (v. 1) to *tav* (v. 22). Here *ayin* (v. 16) comes before *pe* (v. 17) in the usual order; chapters 2–4 reverse the pair (see ch. 2). Most verses are three-line stanzas; v. 7, the longest at 23 Hebrew words, is usually read as having a fourth line.",
+          "**No comforter:** the word *menachem*, comforter, comes five times (vv. 2, 9, 16, 17, 21), in the narrator's voice and in Zion's.",
+          "**See, O LORD:** three of Zion's appeals begin *re'eh YHWH*, “see, O LORD” (vv. 9, 11, 20). Between them she asks the passers-by and then all peoples to behold her sorrow (vv. 12, 18)."
+        ]
+      },
+      "unit": {
+        "current": "widow-city",
+        "notes": [
+          "Lamentations is five poems, one to a chapter, each complete in itself; in the first four the alphabet marks where each begins and ends. Chapters 1 and 2 form the book's first part. Both open with *Eikhah* and both picture the city as a woman, Daughter Zion.",
+          "**Looking back:** Deuteronomy warned that among the nations Israel would find no rest (Deuteronomy 28:65), and v. 3 says Judah “findeth no rest.” **Looking forward:** Isaiah 40 opens with the word this chapter lacks, “Comfort ye, comfort ye my people,” spoken to Jerusalem (Isaiah 40:1–2)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes; 2 Nephi 25; D&C 5",
+          "date": "Book of Mormon 1830; D&C 5, March 1829",
+          "text": "The footnote on Judah's captivity (v. 3) points to Nephi, writing in the Americas within a few decades of the fall. He says that, as he had prophesied, the people of Jerusalem were destroyed, all but those carried away captive into Babylon. A footnote on v. 8 points to D&C 5:20, where the Lord says his word will be verified as it was when he told the people of the destruction of Jerusalem.",
+          "cite": "Lamentations 1:3a, 8a; 2 Nephi 25:9–10; D&C 5:20"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 101",
+          "date": "December 1833",
+          "text": "The footnotes on vv. 2 and 5 point to a revelation given after Latter-day Saints were driven from Jackson County, Missouri. Like v. 5, it says the Lord allowed their affliction “in consequence of their transgressions,” and because they were slow to hearken, he is slow to answer them in their day of trouble. It then goes where chapter 1 does not: he will not utterly cast them off, and in the day of wrath he will remember mercy.",
+          "cite": "Lamentations 1:2c, 5b; D&C 101:1–9"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Lamentations",
+          "date": "Aramaic, c. 5th–7th century AD",
+          "text": "The Aramaic translation opens by naming the speaker the Hebrew leaves unnamed: Jeremiah, prophet and high priest. It hears *eikhah* as the cry God raised over Adam and Eve when he drove them from Eden, since the same consonants spell God's question to Adam in Genesis 3:9. “Sit solitary” it explains by the leper, who must dwell alone outside the camp (Leviticus 13:46). For the Septuagint's added first line, which also names Jeremiah, see Jeremiah 9.",
+          "cite": "Targum Lamentations 1:1; Genesis 3:9; Leviticus 13:46"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "The midrash records a dispute over when the book was written. Rabbi Judah said it was composed in Jehoiakim's days, as a warning before the fall, which fits the Talmud's story that the scroll Jehoiakim burned (Jeremiah 36) was Lamentations. Rabbi Nehemiah answered that no one weeps for the dead before they die, and that “How doth the city sit solitary” describes a city already empty.",
+          "cite": "Eikhah Rabbah 1:1; b. Moed Katan 26a"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 104a",
+          "date": "c. AD 500",
+          "text": "Rav taught that “as a widow” means like one but not truly one: Jerusalem is a wife whose husband has gone overseas intending to come back. Rabbi Yohanan asked why the laments run through the alphabet, and answered that Israel had broken the Torah, which was given in those letters. The Latter-day Saint edition's footnote on “widow” points the same way as Rav, to Isaiah 54:5, “thy Maker is thine husband.”",
+          "cite": "b. Sanhedrin 104a; Lamentations 1:1a; Isaiah 54:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 104b; Targum",
+          "date": "c. AD 500",
+          "text": "The Hebrew of v. 2 doubles its verb, “weeping she weeps,” and Rabbi Yohanan heard two weepings, for the first temple and for the second. “In the night” he tied to the night the spies came back and the people wept (Numbers 14:1), which he dates to the Ninth of Av: they wept then for nothing, so God gave them cause to weep that night for generations. The Targum of v. 2 tells the same story.",
+          "cite": "b. Sanhedrin 104b; Targum Lamentations 1:2; Numbers 14:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 104b",
+          "date": "c. AD 500",
+          "text": "From v. 12, “Is it nothing to you, all ye that pass by?”, Rabbi Yohanan drew a rule: a sufferer may make his trouble known so that others will pity him. Rav heard in the Hebrew for “pass by” the word for transgressors, as if Jerusalem were being treated like Sodom, the city of lawbreakers. Both cities, he notes, received fire from above (Genesis 19:24; v. 13).",
+          "cite": "b. Sanhedrin 104b; Genesis 19:24"
+        },
+        {
+          "group": "jewish",
+          "source": "Talmud and Tractate Soferim on the Ninth of Av",
+          "date": "Talmud c. AD 500; Soferim c. 8th century",
+          "text": "On the Ninth of Av, the fast for the temple's destruction, Torah study is forbidden because it gladdens the heart, but Lamentations, Job and Jeremiah's prophecies of doom may still be read. The minor tractate Soferim describes the public reading. Some read Lamentations in the evening and some the next morning; the reader stands with ashes on his head and torn clothes and reads with weeping, and someone translates so that the women and children understand.",
+          "cite": "b. Taanit 30a; Soferim 18:4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Preface to Samuel and Kings",
+          "date": "c. AD 391",
+          "text": "Jerome explains that the Hebrews counted twenty-two books to match their twenty-two letters, so most counted Jeremiah “with Kinoth, i.e., his Lamentations” as one book, while some placed Lamentations among the Writings. He also lists Lamentations among the poems laid out on the alphabet. Christian Bibles keep the first arrangement, with Lamentations after Jeremiah; Hebrew Bibles keep the second.",
+          "cite": "Preface to Samuel and Kings (NPNF 2.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tenebrae in the Western liturgy",
+          "date": "by the 8th century",
+          "text": "The night offices of the last three days of Holy Week, called Tenebrae, took their first lessons from Lamentations, an arrangement Herbert Thurston traced back to the eighth century. Maundy Thursday begins with this chapter, vv. 1–14, sung with the Hebrew letter names that head each verse in the Latin, as the Greek copies had done before. Each lesson ends with a call to Jerusalem to return to the Lord its God, after Hosea 14:1.",
+          "cite": "Catholic Encyclopedia, “Tenebrae” (1912); Brenton, Septuagint, Lamentations 1; Hosea 14:1"
+        }
+      ]
+    },
+    "2": {
+      "overview": "The second poem looks at the same ruin from another side. Chapter 1 dwelt on Zion's grief; this poem dwells on what the Lord did. He covered Daughter Zion with a cloud in his anger, swallowed up the dwellings of Jacob, cast off his own altar, and stretched a line over the walls to pull them down. Then the narrator breaks down at the sight of children fainting in the streets, blames the prophets who never exposed the people's sin, and urges the city to cry out to the Lord all night. Zion answers with the hardest question in the book: shall women eat their children, and priests be slain in the sanctuary?\n\nWatch the phrase “the day of his anger.” It opens the poem (v. 1) and closes it (vv. 21–22), and in between the Lord acts “like an enemy” (vv. 4–5).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Anonymous, like the whole book; tradition names Jeremiah (see Lamentations 1)."
+        },
+        {
+          "label": "Date of events",
+          "text": "The end of the siege in the summer of 586 BC: famine in the city (vv. 11–12, 19–20), the breaching of the walls, and the burning of the temple and palaces (2 Kings 25:3–10)."
+        },
+        {
+          "label": "First audience",
+          "text": "Survivors who had seen the city fall after hearing prophets promise peace and no famine (v. 14; compare Jeremiah 14:13–14; 23:16–17)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem's temple, palaces, walls and gates. Verses 6–7 list the places where Israel met God, now gone: his tabernacle, the places of assembly, the altar and the sanctuary."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 25:1–10; Jeremiah 52:4–14; Psalm 74:3–8, where the enemy roars in God's meeting places and burns the sanctuary."
+        }
+      ],
+      "hermeneutics": "The Sumerian *Lament for Nippur*, written about 1950 BC for the city of the chief god Enlil, mourns a disaster that the city's own god sent. Enlil, it says, despoiled his city like an evil wind, ripped out the foundations of its temples and killed wives and their children inside it. Its refrain answers that no one touches his arm and no one intercedes. Verses 1–8 make the same move with the LORD. He swallows his own palaces, casts off his own altar and abhors his own sanctuary, and the weapons of war are turned on Zion (vv. 3–4).\n\nThe same lament then coaches the ruined city. A voice tells it to weep bitter tears before Enlil and gives it the words to say: ask him how long, ask him to look on it with favour, ask him to come back to his darkened shrines. Verses 18–19 coach Zion in the same way. She is to let tears run day and night, rise in the night watches and lift her hands for her starving children. In v. 20 she prays, but she asks only that the LORD look and consider what he has done.\n\nThe order of the letters in vv. 16–17 is older than the poem. Alphabets scratched as writing exercises, at Izbet Sartah in the hill country (about the 12th century BC) and on a boulder at Tel Zayit in the Judean lowlands (about the 10th), seem to set *pe* before *ayin* as well. Both orders were known in Israel, so the poets of Lamentations could use either.",
+      "breakdown": [
+        {
+          "range": "2:1-5",
+          "label": "The Lord as an enemy swallows Jacob and Judah"
+        },
+        {
+          "range": "2:6-10",
+          "label": "Altar, sanctuary, walls, law and vision gone"
+        },
+        {
+          "range": "2:11-12",
+          "label": "The narrator weeps over children fainting in the streets"
+        },
+        {
+          "range": "2:13-17",
+          "label": "No healer: false prophets, mocking passers-by, gloating enemies"
+        },
+        {
+          "range": "2:18-19",
+          "label": "Cry out in the night for your children"
+        },
+        {
+          "range": "2:20-22",
+          "label": "Zion: see, O LORD, to whom thou hast done this"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "An alphabetic acrostic of 22 stanzas in three movements: what the Lord has done (vv. 1–10), the narrator's grief and appeal to Zion (vv. 11–19), and Zion's reply (vv. 20–22).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-10",
+            "text": "The narrator: what the Lord has done"
+          },
+          {
+            "label": "2",
+            "ref": "2:11-19",
+            "text": "The narrator's own tears; his call to Zion"
+          },
+          {
+            "label": "3",
+            "ref": "2:20-22",
+            "text": "Zion: “Behold, O LORD, and consider”"
+          }
+        ],
+        "notes": [
+          "**Pe before ayin:** the *pe* stanza (v. 16, *patsu*, “opened”) comes before the *ayin* stanza (v. 17, *asah*, “hath done”), the reverse of chapter 1. Chapters 3 and 4 keep the order of chapter 2.",
+          "**Swallowed:** the verb *bala'* comes five times. Four times the Lord swallows (vv. 2, 5 twice, 8); in v. 16 the enemies boast, “We have swallowed her up.”",
+          "**Feast day:** *mo'ed*, the appointed feast, gathers at the end. The LORD made the feasts forgotten (v. 6), the enemy shouted in his house as on a feast day (v. 7), and in v. 22 he summoned terrors on every side as one calls the people to a feast."
+        ]
+      },
+      "unit": {
+        "current": "day-of-anger",
+        "notes": [
+          "Chapter 2 closes the book's first part (1:1–2:22). It opens with *Eikhah* like chapter 1 and again pictures Daughter Zion. Chapter 1 said no one comforted her; here the narrator wants to comfort her and cannot find words, for her breach is as great as the sea (v. 13).",
+          "**Looking back:** Psalm 48:2 called Mount Zion “the joy of the whole earth,” the boast the passers-by throw back at the city in v. 15. **Looking forward:** passers-by wag their heads again at the cross (Matthew 27:39), and chapter 3 turns from the city to one man who has seen affliction."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote; Mormon 6",
+          "date": "Book of Mormon 1830; set c. AD 385",
+          "text": "The footnote on the narrator's tears (v. 11) points to Mormon's lament over his people after their last battle at Cumorah, written when he was old and knew it to be their last struggle. Like the narrator, he speaks as a survivor looking over the slain and asks how they could have fallen, “how could ye have departed from the ways of the Lord.” His lament goes on where this poem stops, leaving the dead with the Father, who deals with them in justice and mercy.",
+          "cite": "Lamentations 2:11a; Mormon 6:16–22"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote; Helaman 13",
+          "date": "Book of Mormon 1830; set c. 6 BC",
+          "text": "The footnote on the prophets' vain visions (v. 14) points to Samuel the Lamanite. He tells the Nephites they cast out prophets who testify of their sins, yet would welcome any man who said that all is well and call him a prophet. Verse 14 makes the same charge against Jerusalem's prophets: they never exposed the people's iniquity. When Samuel's own warning was rejected, the crowd stoned him on the city wall and he fled to his own people.",
+          "cite": "Lamentations 2:14a; Helaman 13:24–29; 16:2–8"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 104b; Lamentations Rabbah",
+          "date": "Talmud c. AD 500; midrash c. 5th century",
+          "text": "The rabbis asked why *pe* comes before *ayin* here. The Talmud answers with the spies of Numbers 13–14, who said with their mouths (*peh*) what they had not seen with their eyes (*ayin*). Lamentations Rabbah applies the same wordplay to the enemies of v. 16, who opened their mouths and claimed a victory before it happened. The Talmud adds that the same order appears in more than one of the poems.",
+          "cite": "b. Sanhedrin 104b; Eikhah Rabbah 2:16"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "Rabbi Aivu noticed the small prefix *ke-*, “like,” in “the Lord was as an enemy” (v. 5): God was like an enemy, not an enemy. He compared Numbers 11:1, where the Hebrew says the people were like complainers. Israel had not gone to the limit in sinning, he said, and justice did not go to the limit with them.",
+          "cite": "Eikhah Rabbah 2:5; Numbers 11:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "A teaching in Rabbi Joshua ben Levi's name has God ask the ministering angels what a human king does when he mourns. They answer that he hangs sackcloth at his door, puts out the lamps, walks barefoot, tears his purple robe and sits in silence, and for each God cites a verse saying he will do the same. The torn robe comes from v. 17, where Rabbi Yaakov of Kefar Hanan heard “he hath fulfilled his word” as tearing the hem of his royal garment.",
+          "cite": "Eikhah Rabbah 1:1; Isaiah 50:3; Lamentations 2:17"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum; Lamentations Rabbah",
+          "date": "c. 5th–7th century AD",
+          "text": "The Targum explains “his footstool” in v. 1 as the temple, as the midrash also does from Psalm 99:5. Rabbi Hanina bar Yitzhak heard *hadom*, footstool, as *ha-dam*, the blood: God did not remember the blood of Abraham's circumcision. A parable follows of subjects who once dipped their feet in the blood of the king's enemies, which the midrash applies to the Passover blood on the doorposts.",
+          "cite": "Targum Lamentations 2:1; Eikhah Rabbah 2:1; Exodus 12:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "Rabbi Haggai, in Rabbi Yitzhak's name, compared v. 7 to a province that set tables for its king and went on provoking him. The king said that they provoked him only because of the table they set for him, and here it was, thrown in their faces. So God cast off the altar whose offerings Israel had relied on while angering him.",
+          "cite": "Eikhah Rabbah 2:7"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Lamentations",
+          "date": "Aramaic, c. 5th–7th century AD",
+          "text": "Where the Hebrew of v. 22 says the LORD called terrors on every side “as in a solemn day,” the Targum turns the line into hope. God will proclaim freedom to Israel by the hand of King Messiah, as he did by Moses and Aaron when he brought Israel out of Egypt, and the scattered children will be gathered from every place. The harshest ending in the poem becomes, in the Aramaic, an echo of the Exodus.",
+          "cite": "Targum Lamentations 2:22"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great, Pastoral Rule",
+          "date": "c. AD 590",
+          "text": "Gregory, writing for bishops, applies v. 14 to pastors who keep silent. Scripture sometimes calls teachers prophets, he says, and teachers who will not rebuke sin see false things for the people. A shepherd who fears to say what is right has “turned his back in keeping silence.” For Gregory, the failure of Jerusalem's prophets is a warning to every pastor who would rather please than correct.",
+          "cite": "Pastoral Rule 2.4 (NPNF 2.12)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tenebrae in the Western liturgy",
+          "date": "by the 8th century",
+          "text": "On Good Friday the first lessons of Tenebrae took vv. 8–15, beginning with the line stretched over Zion's wall, and went on into chapter 3. As on Maundy Thursday, the Hebrew letter names were sung before each verse. Sung on the day of the crucifixion, the lessons set the ruined city beside the passion that the rest of the office recalled.",
+          "cite": "Catholic Encyclopedia, “Tenebrae” (1912)"
+        }
+      ]
+    },
+    "3": {
+      "overview": "One man now speaks: “I am the man that hath seen affliction,” he begins, struck by the rod of God's wrath. For eighteen verses God attacks him. He walls the man in, shuts out his prayer, lies in wait like a bear, shoots arrows into him and fills him with wormwood, until the man says his hope has perished. Then he calls something to mind. The LORD's mercies are new every morning, it is good to wait quietly, and he does not afflict willingly. The man calls on others to search their ways, and the voice becomes “we,” confessing sin and complaining that God has not pardoned. It ends in a pit, where the LORD drew near and said “Fear not,” and with a plea that he repay the enemies.\n\nWatch for the turn at v. 21, “This I recall to my mind, therefore have I hope.” What he recalls is the core of the book's hope (vv. 22–33).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Anonymous. The speaker calls himself only “the man.” Tradition heard Jeremiah, whose sufferings and cistern (Jeremiah 20:7–10; 38:6) seemed to match, and the Latter-day Saint edition's heading has Jeremiah speaking for Judah."
+        },
+        {
+          "label": "Date of events",
+          "text": "The aftermath of Jerusalem's fall in 586 BC, told through one sufferer's experience; the poem itself names no place or date."
+        },
+        {
+          "label": "First audience",
+          "text": "Survivors of the disaster, invited to take the man's path as their own: “Let us search and try our ways” (v. 40)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "No account of the same events. The closest voices are Job's complaint that God has fenced up his way (Job 19:7–12) and Jeremiah's own laments (Jeremiah 15:15–18; 20:7–18)."
+        }
+      ],
+      "hermeneutics": "On a victory stele of about 2250 BC, now in the Louvre, the Akkadian king Naram-Sin climbs a mountain at the head of his army and steps on the body of a fallen enemy. Kings liked to be shown this way, with the conquered under their feet, and Israel knew the gesture. Joshua had his captains set their feet on the necks of five captured kings (Joshua 10:24). Verses 34–36 deny that the Lord takes pleasure in such things. To crush all the prisoners of the earth under one's feet, to turn aside a man's right before the Most High, or to subvert him in his cause are things “the Lord approveth not.” The man has been describing God as a hunter and an archer, and here he insists that God is not a conqueror who enjoys trampling.\n\nVerse 16 says God “hath also broken my teeth with gravel stones.” Ancient bread carried grit, flakes worn off the grinding stones and windblown sand, and Egyptian skulls from every period show teeth worn flat by it. The picture was familiar enough for a proverb: bread gained by deceit is sweet, but afterward the mouth is “filled with gravel” (Proverbs 20:17). Bread, the one thing a starving city wanted most (2:12), has become stones in the man's mouth. The next line adds that God has “covered me with ashes,” the sign of a mourner, who sat in ashes and put dust on his head (2:10; Job 2:8).",
+      "breakdown": [
+        {
+          "range": "3:1-18",
+          "label": "The man under God's hand: darkness, walls, bear, arrows"
+        },
+        {
+          "range": "3:19-24",
+          "label": "He remembers, and hopes: mercies new every morning"
+        },
+        {
+          "range": "3:25-39",
+          "label": "Good to wait; the Lord does not afflict willingly"
+        },
+        {
+          "range": "3:40-47",
+          "label": "Let us search our ways: we have sinned, unpardoned"
+        },
+        {
+          "range": "3:48-51",
+          "label": "Eyes running until the LORD looks down"
+        },
+        {
+          "range": "3:52-58",
+          "label": "From the pit: thou drewest near and saidst, Fear not"
+        },
+        {
+          "range": "3:59-66",
+          "label": "Judge my cause and repay my enemies"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "A triple acrostic of 22 three-verse stanzas, 66 verses in all, moving from complaint (vv. 1–18) through hope and teaching (vv. 19–39) and the people's confession (vv. 40–47) back to one man's prayer (vv. 48–66).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-18",
+            "text": "“He” has attacked me"
+          },
+          {
+            "label": "2",
+            "ref": "3:19-39",
+            "text": "I remember and hope; what is good"
+          },
+          {
+            "label": "3",
+            "ref": "3:40-47",
+            "text": "“We”: confession and complaint"
+          },
+          {
+            "label": "4",
+            "ref": "3:48-66",
+            "text": "“I”: tears, the pit, a plea for justice"
+          }
+        ],
+        "notes": [
+          "**Triple acrostic:** three verses begin with *aleph* (vv. 1–3), three with *beth* (vv. 4–6), and so on to *tav* (vv. 64–66), with *pe* again before *ayin* (vv. 46–51). The 66 short verses hold 381 Hebrew words, as chapter 2's 22 stanzas do, so each verse here is one line of an earlier stanza.",
+          "**Unnamed:** for seventeen verses the attacker is only “he.” The name YHWH first appears in v. 18, where the man says his hope has perished from the LORD, and then comes eleven more times.",
+          "**Good:** the three *tet* verses each begin with *tov*, “good” (vv. 25–27)."
+        ]
+      },
+      "unit": {
+        "current": "man-of-affliction",
+        "notes": [
+          "Chapter 3 opens the book's second part (3:1–5:22) and stands at its center, the third of five poems. It drops *Eikhah* and Daughter Zion for one man's voice, which widens into “we” at vv. 40–47 and grieves for “the daughter of my people” (v. 48).",
+          "**Looking back:** Job also says God has fenced up his way and set darkness in his paths (Job 19:8; compare vv. 2, 7, 9). **Looking forward:** chapter 4 goes back to the city and to *Eikhah*, “How is the gold become dim!”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote; 2 Nephi 6; D&C 133",
+          "date": "Book of Mormon 1830; D&C 133, November 1831",
+          "text": "The footnote on those who wait for the LORD (v. 25) points to two promises to those who wait. Jacob, quoting Isaiah, ends a prophecy of scattered Israel's return with the Lord's word that “they shall not be ashamed that wait for me.” D&C 133:45 echoes Isaiah 64:4: no eye has seen the great things God has prepared for the one who waits for him.",
+          "cite": "Lamentations 3:25a; 2 Nephi 6:7; D&C 133:45"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote; D&C 133",
+          "date": "November 1831",
+          "text": "Verse 33 says the Lord does not afflict willingly, and the footnote points to the same revelation's words, taken from Isaiah 63:9, that “in all their afflictions he was afflicted.” The footnote sets the two side by side, so that the God who does not afflict willingly is also the God who shares the affliction.",
+          "cite": "Lamentations 3:33a; D&C 133:52–53; Isaiah 63:9"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "The midrash names the beasts of v. 10. The bear lying in wait is Nebuchadnezzar and the lion in secret places is his captain Nebuzaradan; or else, for the second temple, the bear is Vespasian and the lion is Trajan. On “set me as a mark for the arrow” (v. 12), one teacher said Israel is like a beam that everyone shoots at, yet it remains standing.",
+          "cite": "Eikhah Rabbah 3:4 (on Lamentations 3:10–12)"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "On “they are new every morning: great is thy faithfulness” (v. 23), Rabbi Alexandri said that because God renews people each morning, they can trust his faithfulness to raise the dead. Rabbi Shimon bar Abba heard the mornings as new empires, each rising and passing while Israel remains, so they can trust God's faithfulness to redeem. On v. 22, Resh Lakish said God shows mercy to the righteous after he seems to have given up on them in this world.",
+          "cite": "Eikhah Rabbah 3:8 (on Lamentations 3:22–23)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Lamentations",
+          "date": "Aramaic, c. 5th–7th century AD",
+          "text": "The Targum explains why the man of v. 28 sits alone in silence. He bears corrections sent to punish the lesser sins he committed in this world, until God has mercy, lifts them, and receives him perfected in the world to come. Suffering becomes discipline that readies a person for the next life.",
+          "cite": "Targum Lamentations 3:28"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "Rabbi Berekhya, in Rabbi Levi's name, explained “he doth not afflict willingly” (v. 33) by two moments in Israel's history. At Sinai the people promised with their mouths but not their hearts (Psalm 78:36); in Babylon, forced to bow to Nebuchadnezzar's image, they bowed outwardly while their hearts stayed loyal. God let the mouth of Sinai atone for the mouth in Babylon, and the heart in Babylon atone for the heart at Sinai.",
+          "cite": "Eikhah Rabbah 3:11 (on Lamentations 3:31–33); Psalm 78:36"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "At a public fast, Rabbi Beiva bar Zavdai asked how a man can lift his heart out of his body, as v. 41 seems to say. He answered that one must first turn the heart to the hands, to make sure they hold nothing taken from another, and only then to God in the heavens. A man holding an unclean creature, he said, is not made clean though he bathe in all the waters of creation, but once he drops it, an ordinary immersion suffices.",
+          "cite": "Eikhah Rabbah 3:14 (on Lamentations 3:40–41)"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "The midrash gives the pit of vv. 52–55 three occupants: “this is Joseph, this is Jeremiah, this is Daniel,” all three imprisoned without cause, as v. 52 says. The waters over the man's head (v. 54) it reads as the nations, roaring like the sea in Isaiah 17:12. The editor's note suggests that the next verses, where God draws near and says not to fear, become a prayer that he will hear later generations as he heard those three.",
+          "cite": "Eikhah Rabbah 3:18–19; Isaiah 17:12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great, Pastoral Rule",
+          "date": "c. AD 590",
+          "text": "Gregory quotes v. 48 from the Latin, “My eye has shed divisions of waters,” in counsel for those who mourn their past sins. They should weep for each offense on its own rather than all at once. The waters are divided, he explains, when we give separate tears to separate sins, since the mind is touched more sharply now by one sin and now by another.",
+          "cite": "Pastoral Rule 3.29 (NPNF 2.12)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tenebrae in the Western liturgy",
+          "date": "by the 8th century",
+          "text": "The night offices of Holy Week gave this chapter a large place. On Good Friday the lessons moved from chapter 2 into vv. 1–9, the man under the rod, and on Holy Saturday they began with vv. 22–30, the mercies new every morning and the cheek given to the smiter. Christians singing them on those days heard the man of affliction as a figure of Christ in his passion and his rest in the tomb.",
+          "cite": "Catholic Encyclopedia, “Tenebrae” (1912)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The fourth poem returns to *Eikhah*, “How,” and to the city, now measured by what it lost. The gold has grown dim and the stones of the sanctuary lie in the streets. Mothers who should be kinder than wild beasts let their babies thirst, children raised in luxury lie on dunghills, and young nobles once whiter than milk have skin like a dry stick. The siege was worse than Sodom's sudden end. The poet blames prophets and priests who shed innocent blood, remembers watching for help from a nation that could not save, and tells how the king, “the breath of our nostrils,” was caught as he fled. The last two verses turn to Edom, who will drink the cup next, and to Zion, whose punishment is complete.\n\nWatch for comparisons. Nearly every verse sets then beside now: gold and clay pots, milk and coal, scarlet and dung.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Anonymous; on the tradition that names Jeremiah, see Lamentations 1."
+        },
+        {
+          "label": "Date of events",
+          "text": "The last weeks of the siege, when “there was no bread,” and the flight and capture of King Zedekiah in the summer of 586 BC (vv. 9–10, 19–20; 2 Kings 25:3–7)."
+        },
+        {
+          "label": "First audience",
+          "text": "Survivors who had waited in vain for Egypt's army to lift the siege (v. 17; Jeremiah 37:5–7)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem's streets in famine, the king's escape toward the plains of Jericho (2 Kings 25:4–5), and Edom to the southeast, which joined in Jerusalem's fall (Obadiah 10–11; Psalm 137:7)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 25:1–7; Jeremiah 37:5–10; 39:1–7; 52:4–11."
+        }
+      ],
+      "hermeneutics": "Jerusalem had a reputation to lose. When Sennacherib of Assyria invaded Judah in 701 BC, his annals list 46 walled towns taken and boast that Hezekiah was shut up in Jerusalem “like a caged bird,” but they never claim the city itself. It was the one city that had not fallen (2 Kings 19:32–36), and by Jeremiah's day people trusted that it never would (Jeremiah 7:4). Verse 12 measures the shock against that history: no king on earth would have believed an enemy could enter Jerusalem's gates.\n\nVerse 5 sets two kinds of wealth against each other. Those “brought up in scarlet” wore cloth dyed with *tola'at shani*, a red made from scale insects that live on oak trees and could be gathered only in a short season each year. With blue and purple it was a luxury dye, used for the tabernacle curtains and the priests' garments (Exodus 26:1; 28:5), and a scrap of wool dyed with it has been found in a Judean Desert cave from about 1800 BC. The children who wore it now hug the dunghills.\n\nVerse 15 borrows the cry of the leper. The law required a person with a skin disease to cover his lip and cry “Unclean, unclean,” so that others would keep away (Leviticus 13:45). Here the cry is turned on the priests and prophets, stained with innocent blood and wandering like the blind (vv. 13–14). People shout at them “Depart ye; it is unclean,” and among the nations no one will let them stay.",
+      "breakdown": [
+        {
+          "range": "4:1-2",
+          "label": "Gold dimmed; the sons of Zion like clay pots"
+        },
+        {
+          "range": "4:3-10",
+          "label": "Famine: thirsting babies, starving nobles, desperate mothers"
+        },
+        {
+          "range": "4:11-16",
+          "label": "The LORD's fury; prophets and priests declared unclean"
+        },
+        {
+          "range": "4:17-20",
+          "label": "Vain help, pursuit, and the anointed king taken"
+        },
+        {
+          "range": "4:21-22",
+          "label": "Edom's cup is coming; Zion's punishment is complete"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "An alphabetic acrostic of 22 shorter stanzas, moving from the starving city (vv. 1–10) to its guilty leaders (vv. 11–16), the people's own memory of the end (vv. 17–20) and a closing word to Edom and Zion (vv. 21–22).",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-10",
+            "text": "How the precious have fallen"
+          },
+          {
+            "label": "2",
+            "ref": "4:11-16",
+            "text": "Why: the LORD's fury and the leaders' sins"
+          },
+          {
+            "label": "3",
+            "ref": "4:17-20",
+            "text": "“We”: waiting, pursuit, the king taken"
+          },
+          {
+            "label": "4",
+            "ref": "4:21-22",
+            "text": "Edom and Zion"
+          }
+        ],
+        "notes": [
+          "**Shorter stanzas:** the 22 stanzas hold 258 Hebrew words, about two-thirds of chapter 2's 381, and *pe* again comes before *ayin* (vv. 16–17).",
+          "**Voices:** the poet grieves for “the daughter of my people” (vv. 3, 6, 10) until v. 17, where “we” begins and holds through v. 20.",
+          "**Exile reversed:** v. 22 uses one verb twice. The LORD will no more carry Zion into exile (*galah*), but he will uncover (*galah*) Edom's sins."
+        ]
+      },
+      "unit": {
+        "current": "gold-dimmed",
+        "notes": [
+          "Chapter 4 is the last of the four alphabetic poems and the second in the book's second part (3:1–5:22). It returns from chapter 3's single sufferer to the city and to the opening *Eikhah* of chapters 1 and 2, with shorter stanzas.",
+          "**Looking back:** Jeremiah had handed the cup of wrath to the kings of Uz and to Edom (Jeremiah 25:15–21); v. 21 says it will now pass to Edom. **Looking forward:** chapter 5 drops the alphabet and turns the whole community's voice into a prayer."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote; Alma 14, 60",
+          "date": "Book of Mormon 1830",
+          "text": "The footnote on “the blood of the just” (v. 13) points to Alma. At Ammonihah, as believers are burned, Alma tells Amulek that the Lord receives them in glory and allows the deed so that his judgments may be just. Moroni later writes that the Lord suffers the righteous to be slain so that justice may come on the wicked, and that the slain are not lost but enter his rest.",
+          "cite": "Lamentations 4:13b; Alma 14:10–11; 60:13"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote; D&C 43",
+          "date": "February 1831",
+          "text": "The footnote on the cup that passes to Edom (v. 21) points to Jeremiah 25 and to D&C 43. There the Lord says he has called the nations by every means, by servants, angels, thunder, famine and pestilence, and now the cup of his indignation is full. The footnote also lists Mosiah 3:26, where those who refuse mercy drink from the cup of God's wrath.",
+          "cite": "Lamentations 4:21c; D&C 43:24–26; Mosiah 3:26"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "Rabbi Shmuel read the verb of v. 1 as “concealed”: the gold is not ruined but covered over. A later commentator, David Luria, explains that Israel stays pure at its core though exile hides it under grime. The midrash then hears “the stones of the sanctuary poured out in every street” as Torah scholars forced to leave their study and go out to earn a living.",
+          "cite": "Eikhah Rabbah 4:1"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin 104b",
+          "date": "c. AD 500",
+          "text": "If Jerusalem's sin was greater than Sodom's (v. 6), the Talmud asks, why was it not overturned in a moment like Sodom? Rabbi Yohanan answered that Jerusalem bore an extra measure of suffering. Sodom never knew hunger, but in Jerusalem compassionate women cooked their own children (v. 10), and that suffering counted against the sin.",
+          "cite": "b. Sanhedrin 104b; Ezekiel 16:49"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum of Lamentations",
+          "date": "Aramaic, c. 5th–7th century AD",
+          "text": "The Targum names the anointed of v. 20 as King Josiah, dear as the breath of life and anointed with the LORD's oil. It says he was caught in Egypt's snare, a reference to his death at Megiddo fighting Pharaoh Necho, and reads “under his shadow” as the shadow of his merit, under which Israel hoped to live among the nations.",
+          "cite": "Targum Lamentations 4:20; 2 Kings 23:29"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "Rabbi Judah the Prince and Rabbi Yishmael son of Rabbi Yosei once sat studying Lamentations on the Sabbath before the Ninth of Av and stopped with one alphabet left to finish the next day. Going home, Rabbi Judah stumbled and hurt his finger and blamed his own sins. Rabbi Yishmael answered with v. 20, hearing the Hebrew for “in their pits” as “for their corruption.” If the LORD's anointed was taken for the people's corruption, a generation's leader may suffer for the people's sins.",
+          "cite": "Eikhah Rabbah 4:23 (on Lamentations 4:20)"
+        },
+        {
+          "group": "jewish",
+          "source": "Targum; Lamentations Rabbah",
+          "date": "c. 5th–7th century AD",
+          "text": "Later readers heard “daughter of Edom” as the empire of their own day. The Targum addresses Constantinople and then Rome, filled with Edomites, and says Zion will be freed by King Messiah and Elijah the high priest. The midrash identifies Edom here with Caesarea, the Roman capital of Palestine, and the land of Uz with Persia.",
+          "cite": "Targum Lamentations 4:21–22; Eikhah Rabbah 4:24"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "On “the punishment of thine iniquity is accomplished” (v. 22), the rabbis said the scroll of Lamentations did more than all forty years of Jeremiah's preaching. His warnings brought no repentance, but on the day the temple fell Israel received full payment for its sins, so the account was closed. The same passage says Pharaoh's and Ahasuerus's decrees likewise did more than Moses and the prophets, because they led to redemption.",
+          "cite": "Eikhah Rabbah 4:25 (on Lamentations 4:22)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, First Apology",
+          "date": "c. AD 155",
+          "text": "Justin finds the shape of the cross everywhere, in a ship's mast, a plough and the human body with outstretched arms. Even the human face shows it in the nose, through which we breathe, and here he cites v. 20 in its Greek form. He renders it “The breath before our face is the Lord Christ.”",
+          "cite": "First Apology 55 (ANF 1)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Demonstration of the Apostolic Preaching",
+          "date": "c. AD 180",
+          "text": "Irenaeus reads the Greek of v. 20, “the Spirit of our face, the Lord Christ,” as a prophecy that Christ, being the Spirit of God, would become a suffering man taken in snares. The shadow under which we live, he adds, is his body: a body shelters as a shadow does. Where the Targum heard Josiah, these early readers heard Christ.",
+          "cite": "Demonstration 71 (tr. Robinson, 1920); Against Heresies 3.10.3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tenebrae in the Western liturgy",
+          "date": "by the 8th century",
+          "text": "On Holy Saturday, after a first lesson from chapter 3, the first nocturn of Tenebrae sang vv. 1–6, from the dimmed gold to the sin greater than Sodom's. The day of Christ's rest in the tomb was thus marked by the poem of a city stripped of its glory, and the third lesson went on to the prayer of chapter 5. As on the other two days, the Hebrew letter names were sung before each verse of the acrostic.",
+          "cite": "Catholic Encyclopedia, “Tenebrae” (1912)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "The last poem is a prayer spoken by the whole community. It begins “Remember, O LORD,” and lists what life has become since the fall: their land and houses held by foreigners, water and firewood that must be bought, labor without rest, hands held out to Egypt and Assyria for bread, the fathers' sins borne by their children, servants ruling over them. Women are raped, princes hanged, young men forced to grind at the mill. The crown has fallen from their head, and foxes walk on Mount Zion.\n\nWatch for the turn at v. 19, from what the people suffer to the God whose throne “remainest for ever.” They ask why he forgets them so long and pray, “Turn thou us unto thee, O LORD.” The book then ends without an answer, on the fear that he has utterly rejected them.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Anonymous; on the tradition that names Jeremiah, see Lamentations 1. The Latter-day Saint edition's heading calls the chapter Jeremiah's prayer."
+        },
+        {
+          "label": "Date of events",
+          "text": "Life in Judah under Babylonian rule after 586 BC: land taken (v. 2), forced labor (vv. 5, 13), hunger (vv. 9–10) and danger from raiders in the wilderness (v. 9)."
+        },
+        {
+          "label": "First audience",
+          "text": "The survivors left in the land and the exiles, praying together as “we.”"
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "2 Kings 25:11–26 and Jeremiah 40–41 on Judah after the fall; Psalms 79 and 80 are community prayers of the same kind."
+        }
+      ],
+      "hermeneutics": "The *Lament for Nippur* (see chapter 2) does not end in mourning. Its opening lines ask over and over when the ruined shrines will be restored, and in its closing sections the answer comes: Enlil relents, and he orders the king, Ishme-Dagan of Isin, to rebuild the temple E-kur and make its ziggurat shine like the day. The god's return and the king's building work close the poem. Lamentations 5 has neither. The crown has fallen (v. 16), the anointed king was taken (4:20), Mount Zion lies desolate, and the people can only ask the LORD to turn them and renew their days. The book stops at v. 22 before any answer is given.\n\nVerse 13 says the young men were taken “to grind.” In the ancient Near East grain was ground by hand on a saddle quern, a flat lower stone and a smaller upper stone pushed back and forth by someone kneeling over it, and it was the longest daily task in making bread. It fell to women and slaves: the law mentions “the maidservant that is behind the mill” (Exodus 11:5), Isaiah tells captive Babylon to take the millstones and grind meal (Isaiah 47:2), and the Philistines set the blinded Samson to grinding in their prison (Judges 16:21). To put Judah's young men at the quern was to treat them as captives and slaves.",
+      "breakdown": [
+        {
+          "range": "5:1",
+          "label": "Remember, O LORD, and behold our reproach"
+        },
+        {
+          "range": "5:2-10",
+          "label": "Land lost, water bought, bread at the risk of life"
+        },
+        {
+          "range": "5:11-14",
+          "label": "Women, princes, elders and young men"
+        },
+        {
+          "range": "5:15-18",
+          "label": "Joy ceased, crown fallen, foxes on Zion"
+        },
+        {
+          "range": "5:19-22",
+          "label": "Thou remainest for ever: turn us and renew our days"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "A prayer framed by direct address to the LORD (vv. 1, 19–22) around a long list of the community's sufferings (vv. 2–18).",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "5:1",
+            "text": "“Remember, O LORD… consider, and behold”"
+          },
+          {
+            "label": "B",
+            "ref": "5:2-18",
+            "text": "What has come upon us"
+          },
+          {
+            "label": "A'",
+            "ref": "5:19-22",
+            "text": "“Thou, O LORD, remainest for ever… turn thou us”"
+          }
+        ],
+        "notes": [
+          "**Twenty-two without the alphabet:** the poem has 22 verses, the number of the Hebrew letters, but no acrostic. Its lines are short, 145 Hebrew words in all, under half of chapter 2's 381. Jerome still counted Jeremiah's prayer with the alphabetic poems.",
+          "**We:** in the KJV, 16 of the 22 verses contain we, us or our; the exceptions are the list of victims (vv. 11–14) and the turn to God (vv. 18–19).",
+          "**Doubled verbs:** v. 21 doubles *shuv*, “Turn thou us… and we shall be turned,” and v. 22 doubles *ma'as*, “utterly rejected.”"
+        ]
+      },
+      "unit": {
+        "current": "remember",
+        "notes": [
+          "Chapter 5 closes the book's second part (3:1–5:22) and the book. Chapters 1 and 2 asked the LORD to see (1:9, 11; 2:20); this prayer asks him to remember as well (v. 1). The doubled “utterly rejected” of v. 22 repeats Jeremiah's own question, “Hast thou utterly rejected Judah?” (Jeremiah 14:19).",
+          "**Looking back:** Psalm 80 prays three times, “Turn us again, O God” (Psalm 80:3, 7, 19). **Looking forward:** Jeremiah 31 puts the same plea in Ephraim's mouth, “turn thou me, and I shall be turned,” and the LORD answers that he will surely have mercy (Jeremiah 31:18–20)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote; Mosiah 7; D&C 98",
+          "date": "Book of Mormon 1830; D&C 98, August 1833",
+          "text": "The footnote on “Turn thou us” (v. 21) points to King Limhi, who tells his people in bondage that if they turn to the Lord with full purpose of heart he will deliver them. It also points to D&C 98:47, which promises that if the children, or the children's children, turn to the Lord with all their hearts and make restitution for their fathers' trespasses, his indignation will be turned away. The book's last prayer is answered there with a condition.",
+          "cite": "Lamentations 5:21a; Mosiah 7:33; D&C 98:47"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnote",
+          "date": "current edition",
+          "text": "On “Our fathers have sinned… and we have borne their iniquities” (v. 7), the footnote lists Jeremiah 31:29 and Ezekiel 18:2, where the proverb of the sour grapes is quoted and then rejected, and Abinadi's quotation of the commandment about the fathers' iniquities. For how Latter-day Saints read that rejection, with the second Article of Faith, see Ezekiel 18.",
+          "cite": "Lamentations 5:7b; Jeremiah 31:29; Ezekiel 18:2; Mosiah 13:13"
+        },
+        {
+          "group": "jewish",
+          "source": "Rashi; Targum of Lamentations",
+          "date": "Rashi c. 1100; Targum c. 5th–7th century AD",
+          "text": "Because the book ends with words of rebuke, Rashi explains, v. 21 is repeated after v. 22 when it is read, so that the reading closes on consolation. He notes the same custom at the ends of Isaiah, the Twelve Prophets and Ecclesiastes. The Targum already writes v. 21's plea a second time at the close of its translation.",
+          "cite": "Rashi on Lamentations 5:22; Targum Lamentations 5:22"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "Resh Lakish read the doubled verb of v. 22 as a choice between two things. If God has despised Israel, there is no hope; but if he is very angry, there is hope, because anyone who is angry will in the end be appeased. The book's last word, he concludes, is anger, not rejection.",
+          "cite": "Eikhah Rabbah 5:22"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "In the midrash Israel and God argue over who must act first. God cites Malachi 3:7, where he tells Israel to return to him first; Israel answers with Psalm 85:4, “Turn us, O God,” and so v. 21 asks God to turn them first. “As of old” is read as the days of Adam, who repented after leaving Eden, and of Moses (Isaiah 63:11).",
+          "cite": "Eikhah Rabbah 5:21; Malachi 3:7; Psalm 85:4"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "Rabbi Yehoshua bar Avin counted four complaints in Jeremiah's words: spurning, rejecting, forsaking and forgetting. Moses had already answered the first two, he said, when God promised not to cast Israel away or abhor them in their enemies' land (Leviticus 26:44). Isaiah answered the last two: a mother may forget her child, yet God will not forget Zion (Isaiah 49:15).",
+          "cite": "Eikhah Rabbah 5:20; Jeremiah 14:19; Leviticus 26:44; Isaiah 49:15"
+        },
+        {
+          "group": "jewish",
+          "source": "Jewish prayer book",
+          "date": "liturgical custom, medieval to present",
+          "text": "Verse 21 became one of the best-known lines in Jewish prayer. In the synagogue service it is sung as the Torah scroll is returned to the ark, beginning with its first Hebrew word, *Hashivenu*, “turn us.” The plea that ends a book of ruin thus closes the public reading of the Torah, as the congregation asks for its days to be renewed as of old.",
+          "cite": "Siddur Ashkenaz, returning the Torah to the ark"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "The midrash explains v. 13 with a story: there were no mills in Babylon, so when Nebuchadnezzar took Jerusalem he loaded the young captives with millstones and made them carry them down to Babylon. It finds a hint in Isaiah 43:14, where the Hebrew word the KJV renders “nobles” (literally bars) sounds like the word for millstones.",
+          "cite": "Eikhah Rabbah 5:13; Isaiah 43:14"
+        },
+        {
+          "group": "jewish",
+          "source": "Lamentations Rabbah",
+          "date": "c. 5th century AD",
+          "text": "On v. 19, “thy throne from generation to generation,” the midrash asks whether there is sitting without a throne, or a king without a queen. The commentators explain that God's reign is not complete until his throne, the temple, is rebuilt and his queen, Israel, is restored to him. The verse that praises God's endless reign is read as a plea for Zion's return.",
+          "cite": "Eikhah Rabbah 5:19"
+        },
+        {
+          "group": "jewish",
+          "source": "Tractate Soferim",
+          "date": "c. 8th century AD",
+          "text": "Soferim describes how some congregations marked the Ninth of Av. They set the Torah scroll on the ground in a black wrapping and said v. 16, “The crown is fallen from our head,” and the reading went on as for a man whose dead lies before him. Some sat on the ground and rolled in ashes and did not greet one another all night.",
+          "cite": "Soferim 18:7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Preface to Samuel and Kings",
+          "date": "c. AD 391",
+          "text": "Jerome lists among the Bible's alphabetic poems “The Lamentations of Jeremiah, and his Prayer,” alongside the acrostic Psalms and the end of Proverbs. The prayer has no acrostic, but its 22 verses keep the number of the letters, and Jerome counted it with the rest.",
+          "cite": "Preface to Samuel and Kings (NPNF 2.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Latin Bible and Tenebrae",
+          "date": "Vulgate tradition; Tenebrae by the 8th century",
+          "text": "Latin Bibles gave the chapter its own title, the prayer of Jeremiah the prophet, which the Douay translation renders “The prayer of Jeremias the prophet.” On Holy Saturday the third lesson of Tenebrae sang vv. 1–11 under that title. It was the last reading from Lamentations in the Holy Week offices.",
+          "cite": "Douay-Rheims, Lamentations 5 heading; Catholic Encyclopedia, “Tenebrae” (1912)"
+        }
+      ]
+    }
+  }
+}
