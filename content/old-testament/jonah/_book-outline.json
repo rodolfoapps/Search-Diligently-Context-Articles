@@ -1,0 +1,39 @@
+{
+  "book": "Jonah",
+  "sections": [
+    {
+      "id": "flight",
+      "title": "Flight and return",
+      "range": "1:1-2:10",
+      "subsections": [
+        {
+          "id": "sea",
+          "title": "The storm and the fish",
+          "range": "1:1-1:17"
+        },
+        {
+          "id": "prayer",
+          "title": "Jonah's prayer",
+          "range": "2:1-2:10"
+        }
+      ]
+    },
+    {
+      "id": "nineveh",
+      "title": "Nineveh and the gourd",
+      "range": "3:1-4:11",
+      "subsections": [
+        {
+          "id": "repentance",
+          "title": "Nineveh repents",
+          "range": "3:1-3:10"
+        },
+        {
+          "id": "gourd",
+          "title": "Jonah's anger and the gourd",
+          "range": "4:1-4:11"
+        }
+      ]
+    }
+  ]
+}

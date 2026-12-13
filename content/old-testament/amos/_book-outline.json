@@ -1,0 +1,39 @@
+{
+  "book": "Amos",
+  "sections": [
+    {
+      "id": "nations-israel",
+      "title": "Oracles on the nations and Israel",
+      "range": "1:1-6:14",
+      "subsections": [
+        {
+          "id": "nations",
+          "title": "Three transgressions, and four",
+          "range": "1:1-2:16"
+        },
+        {
+          "id": "hear-word",
+          "title": "Hear this word",
+          "range": "3:1-6:14"
+        }
+      ]
+    },
+    {
+      "id": "five-visions",
+      "title": "Five visions and restoration",
+      "range": "7:1-9:15",
+      "subsections": [
+        {
+          "id": "visions-amaziah",
+          "title": "Visions and Amaziah",
+          "range": "7:1-8:14"
+        },
+        {
+          "id": "altar-restoration",
+          "title": "The altar struck and David's tent raised",
+          "range": "9:1-9:15"
+        }
+      ]
+    }
+  ]
+}

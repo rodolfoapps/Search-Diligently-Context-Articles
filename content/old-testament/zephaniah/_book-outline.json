@@ -1,0 +1,34 @@
+{
+  "book": "Zephaniah",
+  "sections": [
+    {
+      "id": "day",
+      "title": "The day of the LORD",
+      "range": "1:1-3:8",
+      "subsections": [
+        {
+          "id": "dies-irae",
+          "title": "The great day",
+          "range": "1:1-1:18"
+        },
+        {
+          "id": "nations",
+          "title": "Seek the LORD; the nations",
+          "range": "2:1-3:8"
+        }
+      ]
+    },
+    {
+      "id": "remnant",
+      "title": "The remnant rejoices",
+      "range": "3:9-3:20",
+      "subsections": [
+        {
+          "id": "pure-language",
+          "title": "A pure language",
+          "range": "3:9-3:20"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "book": "Hosea",
+  "sections": [
+    {
+      "id": "marriage",
+      "title": "Hosea's marriage",
+      "range": "1:1-3:5",
+      "subsections": [
+        {
+          "id": "children",
+          "title": "Gomer and the children's names",
+          "range": "1:1-2:1"
+        },
+        {
+          "id": "betrothal",
+          "title": "The unfaithful wife betrothed again",
+          "range": "2:2-3:5"
+        }
+      ]
+    },
+    {
+      "id": "oracles",
+      "title": "Oracles against Israel",
+      "range": "4:1-14:9",
+      "subsections": [
+        {
+          "id": "no-knowledge",
+          "title": "No knowledge of God",
+          "range": "4:1-7:16"
+        },
+        {
+          "id": "sown-wind",
+          "title": "Sowing the wind",
+          "range": "8:1-10:15"
+        },
+        {
+          "id": "father-love",
+          "title": "A father's love and return",
+          "range": "11:1-14:9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "book": "Micah",
+  "sections": [
+    {
+      "id": "judgment",
+      "title": "Judgment on Samaria and Jerusalem",
+      "range": "1:1-3:12",
+      "subsections": [
+        {
+          "id": "samaria-judah",
+          "title": "Samaria and the towns of Judah",
+          "range": "1:1-2:13"
+        },
+        {
+          "id": "rulers",
+          "title": "Rulers, prophets and priests",
+          "range": "3:1-3:12"
+        }
+      ]
+    },
+    {
+      "id": "hope",
+      "title": "Zion's future and the ruler from Bethlehem",
+      "range": "4:1-5:15",
+      "subsections": [
+        {
+          "id": "mountain",
+          "title": "The mountain of the LORD's house",
+          "range": "4:1-4:13"
+        },
+        {
+          "id": "bethlehem",
+          "title": "The ruler from Bethlehem",
+          "range": "5:1-5:15"
+        }
+      ]
+    },
+    {
+      "id": "controversy",
+      "title": "The LORD's controversy and mercy",
+      "range": "6:1-7:20",
+      "subsections": [
+        {
+          "id": "what-require",
+          "title": "What doth the LORD require",
+          "range": "6:1-6:16"
+        },
+        {
+          "id": "mercy",
+          "title": "Who is a God like thee",
+          "range": "7:1-7:20"
+        }
+      ]
+    }
+  ]
+}

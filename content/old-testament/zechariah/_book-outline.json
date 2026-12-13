@@ -1,0 +1,56 @@
+{
+  "book": "Zechariah",
+  "sections": [
+    {
+      "id": "night-visions",
+      "title": "Night visions",
+      "range": "1:1-6:15",
+      "subsections": [
+        {
+          "id": "horsemen-horns",
+          "title": "Horsemen, horns and the measuring line",
+          "range": "1:1-2:13"
+        },
+        {
+          "id": "joshua-lampstand",
+          "title": "Joshua and the lampstand",
+          "range": "3:1-4:14"
+        },
+        {
+          "id": "scroll-crowning",
+          "title": "Flying scroll, ephah, chariots and crowning",
+          "range": "5:1-6:15"
+        }
+      ]
+    },
+    {
+      "id": "fasts",
+      "title": "Questions about fasting",
+      "range": "7:1-8:23",
+      "subsections": [
+        {
+          "id": "fasts",
+          "title": "Fasts turned to feasts",
+          "range": "7:1-8:23"
+        }
+      ]
+    },
+    {
+      "id": "burdens",
+      "title": "Two burdens",
+      "range": "9:1-14:21",
+      "subsections": [
+        {
+          "id": "king-shepherds",
+          "title": "The king on an ass and the shepherds",
+          "range": "9:1-11:17"
+        },
+        {
+          "id": "pierced-day",
+          "title": "The pierced one and the day of the LORD",
+          "range": "12:1-14:21"
+        }
+      ]
+    }
+  ]
+}

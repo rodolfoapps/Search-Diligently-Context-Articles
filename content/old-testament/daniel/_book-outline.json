@@ -1,0 +1,69 @@
+{
+  "book": "Daniel",
+  "sections": [
+    {
+      "id": "court-stories",
+      "title": "Daniel at the Babylonian and Persian courts",
+      "range": "1:1-6:28",
+      "subsections": [
+        {
+          "id": "faithful-youths",
+          "title": "Faithful youths at court",
+          "range": "1:1-1:21"
+        },
+        {
+          "id": "kingdoms-dream",
+          "title": "The dream of the four kingdoms",
+          "range": "2:1-2:49"
+        },
+        {
+          "id": "furnace",
+          "title": "The fiery furnace",
+          "range": "3:1-3:30"
+        },
+        {
+          "id": "tree-dream",
+          "title": "The king made like a beast",
+          "range": "4:1-4:37"
+        },
+        {
+          "id": "writing-wall",
+          "title": "The writing on the wall",
+          "range": "5:1-5:31"
+        },
+        {
+          "id": "lions-den",
+          "title": "The den of lions",
+          "range": "6:1-6:28"
+        }
+      ]
+    },
+    {
+      "id": "visions",
+      "title": "Daniel's visions",
+      "range": "7:1-12:13",
+      "subsections": [
+        {
+          "id": "four-beasts",
+          "title": "Four beasts and the Son of man",
+          "range": "7:1-7:28"
+        },
+        {
+          "id": "ram-goat",
+          "title": "The ram and the he-goat",
+          "range": "8:1-8:27"
+        },
+        {
+          "id": "seventy-weeks",
+          "title": "Prayer and the seventy weeks",
+          "range": "9:1-9:27"
+        },
+        {
+          "id": "last-vision",
+          "title": "The last vision: kings of north and south",
+          "range": "10:1-12:13"
+        }
+      ]
+    }
+  ]
+}
