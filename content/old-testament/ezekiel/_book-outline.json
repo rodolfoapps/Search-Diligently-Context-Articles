@@ -1,0 +1,113 @@
+{
+  "book": "Ezekiel",
+  "sections": [
+    {
+      "id": "judah-judged",
+      "title": "Judgment on Jerusalem",
+      "range": "1:1-24:27",
+      "subsections": [
+        {
+          "id": "call",
+          "title": "The throne-chariot and the call",
+          "range": "1:1-3:27"
+        },
+        {
+          "id": "siege-signs",
+          "title": "Sign-acts of the siege",
+          "range": "4:1-7:27"
+        },
+        {
+          "id": "temple-vision",
+          "title": "The glory leaves the temple",
+          "range": "8:1-11:25"
+        },
+        {
+          "id": "exile-signs",
+          "title": "Signs of exile and false prophets",
+          "range": "12:1-14:23"
+        },
+        {
+          "id": "parables",
+          "title": "Vine, foundling, eagles and lion cubs",
+          "range": "15:1-19:14"
+        },
+        {
+          "id": "history-sword",
+          "title": "Israel's history, the sword and the end of the siege",
+          "range": "20:1-24:27"
+        }
+      ]
+    },
+    {
+      "id": "nations",
+      "title": "Oracles against the nations",
+      "range": "25:1-32:32",
+      "subsections": [
+        {
+          "id": "neighbors",
+          "title": "Ammon, Moab, Edom and Philistia",
+          "range": "25:1-25:17"
+        },
+        {
+          "id": "tyre",
+          "title": "Tyre and Sidon",
+          "range": "26:1-28:26"
+        },
+        {
+          "id": "egypt",
+          "title": "Egypt",
+          "range": "29:1-32:32"
+        }
+      ]
+    },
+    {
+      "id": "restoration",
+      "title": "Restoration",
+      "range": "33:1-39:29",
+      "subsections": [
+        {
+          "id": "watchman",
+          "title": "The watchman and the city's fall",
+          "range": "33:1-33:33"
+        },
+        {
+          "id": "shepherd-land",
+          "title": "Shepherds, mountains and a new heart",
+          "range": "34:1-36:38"
+        },
+        {
+          "id": "dry-bones",
+          "title": "Dry bones and the two sticks",
+          "range": "37:1-37:28"
+        },
+        {
+          "id": "gog",
+          "title": "Gog of Magog",
+          "range": "38:1-39:29"
+        }
+      ]
+    },
+    {
+      "id": "new-temple",
+      "title": "The new temple and land",
+      "range": "40:1-48:35",
+      "subsections": [
+        {
+          "id": "temple-plan",
+          "title": "The temple measured and the glory returns",
+          "range": "40:1-43:27"
+        },
+        {
+          "id": "ordinances",
+          "title": "Priests, prince and offerings",
+          "range": "44:1-46:24"
+        },
+        {
+          "id": "river-land",
+          "title": "The river and the tribal land",
+          "range": "47:1-48:35"
+        }
+      ]
+    }
+  ]
+}
