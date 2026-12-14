@@ -1,0 +1,224 @@
+{
+  "book": "Luke",
+  "chapter": 4,
+  "status": "draft",
+  "overview": "Full of the Spirit, Jesus is led into the wilderness and tested by the devil for forty days. Luke ends the three tests at the pinnacle of the temple in Jerusalem, and the devil leaves him “for a season.” In the synagogue at Nazareth Jesus reads “The Spirit of the Lord is upon me” and declares it fulfilled that day. Admiration turns to fury when he recalls Elijah and Elisha helping foreigners, and the town tries to throw him off a cliff. At Capernaum he silences a demon, rebukes a fever and heals the sick at sunset, then moves on to preach elsewhere.\n\nFollow the Spirit. Jesus goes into the wilderness “full of the Holy Ghost” and led by it (v. 1), returns to Galilee “in the power of the Spirit” (v. 14), and opens his first sermon with Isaiah's line about the Spirit resting on the anointed one (v. 18).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, Paul's companion (Against Heresies 3.1.1; Colossians 4:14), as Latter-day Saint readers also do; many scholars agree, while others treat the author as unnamed."
+    },
+    {
+      "label": "Date of events",
+      "text": "Early in the ministry, about AD 28–30. Luke puts the Nazareth visit at the head of the Galilean work; Mark and Matthew tell a visit there later (Mark 6:1–6; Matthew 13:53–58)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text lacks several KJV phrases: “but by every word of God” (v. 4), “Get thee behind me, Satan” (v. 8), “to heal the brokenhearted” (v. 18) and “Christ” in the demons' cry (v. 41). It reads “Judaea” for “Galilee” in v. 44."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The wilderness; a high place; the temple in Jerusalem; the Nazareth synagogue and the brow of the hill below the town; Capernaum's synagogue and Simon's house by the lake."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 4:1–11 (see Matthew 4); Mark 1:12–13. Nazareth: Mark 6:1–6; Matthew 13:53–58; John 4:44. Capernaum: Mark 1:21–39 (see Mark 1); Matthew 8:14–17. Restoration: JST Luke 4:2, 5, 9, 42."
+    }
+  ],
+  "hermeneutics": "A synagogue was first a place for reading the Law. An inscription found on the Ophel in Jerusalem in 1913, usually dated before AD 70, records that Theodotos, a priest and synagogue ruler like his father and grandfather, built a synagogue for the reading of the Law and the teaching of the commandments, with rooms and water for visitors from abroad. Philo describes Jews sitting in order on the seventh day while a priest or elder reads the holy laws and explains them until nearly evening (Hypothetica, in Eusebius, Preparation for the Gospel 8.7). The Mishnah, compiled about AD 200, has the synagogue attendant hand the Torah scroll to the head of the synagogue in the temple service (Yoma 7:1; Sotah 7:7). Luke shows the same steps at Nazareth: Jesus stands up to read, is handed the scroll of Isaiah, finds the place, rolls the scroll up, gives it back to the attendant and sits down to teach (vv. 16–20).\n\nThe Mishnah also lets a reader skip from place to place in the Prophets, though not in the Torah, as long as the translator is not left waiting (Megillah 4:4). Jesus' reading does something like that. Luke gives Isaiah 61:1–2 in its Greek form with a line from Isaiah 58:6 joined in, “to set at liberty them that are bruised,” and he stops before “the day of vengeance of our God” (see Isaiah 61). The anger at Nazareth does not come from the reading itself. It comes from the claim that follows, “This day is this scripture fulfilled in your ears” (v. 21), and from Jesus' reminder that Elijah and Elisha were sent to a widow of Sidon and a Syrian general when Israel had widows and lepers of its own (vv. 25–27).",
+  "breakdown": [
+    {
+      "range": "4:1-4",
+      "label": "Led by the Spirit: bread and the word"
+    },
+    {
+      "range": "4:5-8",
+      "label": "All the kingdoms of the world: worship God only"
+    },
+    {
+      "range": "4:9-13",
+      "label": "The pinnacle of the temple: the devil departs for a season"
+    },
+    {
+      "range": "4:14-15",
+      "label": "Back to Galilee in the power of the Spirit"
+    },
+    {
+      "range": "4:16-22",
+      "label": "Nazareth synagogue: Isaiah read and fulfilled today"
+    },
+    {
+      "range": "4:23-30",
+      "label": "Physician, heal thyself: Elijah, Elisha and the cliff"
+    },
+    {
+      "range": "4:31-37",
+      "label": "Capernaum synagogue: an unclean spirit silenced"
+    },
+    {
+      "range": "4:38-39",
+      "label": "Simon's mother-in-law: the fever rebuked"
+    },
+    {
+      "range": "4:40-41",
+      "label": "At sunset: hands laid on each one"
+    },
+    {
+      "range": "4:42-44",
+      "label": "A desert place: sent to preach in other cities"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "The chapter moves in sequence from the wilderness to Galilee, and a frame of synagogue preaching (vv. 15, 44) holds the Galilean scenes together.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "4:1-13",
+        "text": "Testing in the wilderness and at Jerusalem"
+      },
+      {
+        "label": "2",
+        "ref": "4:14-30",
+        "text": "Galilee and Nazareth"
+      },
+      {
+        "label": "3",
+        "ref": "4:31-44",
+        "text": "Capernaum and beyond"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Synagogue frame",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "4:14-15",
+            "text": "He taught in their synagogues"
+          },
+          "close": {
+            "ref": "4:44",
+            "text": "He preached in the synagogues"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "4:16-30",
+            "text": "Nazareth rejects him"
+          },
+          {
+            "label": "B",
+            "ref": "4:31-41",
+            "text": "Capernaum receives him"
+          },
+          {
+            "label": "C",
+            "ref": "4:42-43",
+            "text": "He must go to other cities"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Rebuked:** the same verb, *epitimaō*, comes three times: Jesus rebukes the unclean spirit (v. 35), the fever (v. 39) and the demons (v. 41). Of the Gospels, only Luke has him rebuke a fever.",
+      "**Whose son?:** the devil says “If thou be the Son of God” (vv. 3, 9), Nazareth asks “Is not this Joseph's son?” (v. 22), and the demons cry “Thou art … the Son of God” (v. 41).",
+      "**Sent with good news:** Jesus reads that he is sent to preach good tidings (v. 18) and ends the chapter saying he must preach the kingdom to other cities, “for therefore am I sent” (v. 43)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "john-genealogy-testing",
+      "nazareth-capernaum"
+    ],
+    "notes": [
+      "The preparation section ends at v. 13, when the devil departs “for a season.” Verse 14 opens the Galilean ministry, which runs to 9:50, and its first scenes go from Nazareth to Capernaum and on to Levi's table (4:14–5:39).",
+      "**Looking forward:** the devil's “season” ends when Satan enters into Judas (22:3). The pattern at Nazareth, home rejecting and outsiders receiving, returns in Paul's turning to the Gentiles (Acts 13:46; 28:28)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 4:2, 5, 9, 42",
+      "date": "1830s",
+      "text": "As in Matthew 4, Joseph Smith's revision has the devil come “after forty days,” not during them, and has the Spirit, not the devil, take Jesus up to the high mountain and to the pinnacle (see Matthew 4). In v. 42 it adds that the desert place was solitary, as in Mark 1:35. The changes appear only as footnotes in the Latter-day Saint edition.",
+      "cite": "Luke 4:2, footnote a; 4:5, footnote a; 4:9, footnote a; 4:42, footnote b"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Mosiah 15; Doctrine and Covenants 62",
+      "date": "Book of Mormon published 1830; D&C 62 given August 13, 1831",
+      "text": "The Latter-day Saint edition's footnote on v. 2 links the temptation to Abinadi, who says the Son suffers temptation and yields not to it (Mosiah 15:5). It also points to a revelation given at Chariton, Missouri, which calls Christ the advocate “who knoweth the weakness of man” and how to succor the tempted. Read together, they treat the forty days as the start of the experience that makes Jesus able to help.",
+      "cite": "Luke 4:2, footnote b; Mosiah 15:5; D&C 62:1"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 42; 84",
+      "date": "1831; 1832",
+      "text": "Luke alone says that Jesus laid his hands on every one of the sick (v. 40), and the Latter-day Saint edition's footnote ties the verse to laying on of hands and administering to the sick. A revelation of February 1831 directs that the elders, two or more, pray for the sick and lay their hands upon them in Christ's name. A later revelation, cited in the footnote on v. 39, promises those sent out to preach: “In my name they shall heal the sick.”",
+      "cite": "Luke 4:39, footnote a; 4:40, footnotes b–c; D&C 42:43–44; 84:68"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. 5th century AD",
+      "text": "The proverb Jesus quotes (v. 23) has a cousin in rabbinic tradition. In Genesis Rabbah, the wives of Lamech refuse him and send him to Adam, and when Adam tells them to do their duty they answer “Doctor, heal your own lameness,” since Adam had long kept apart from Eve. The jibe is aimed at someone who advises others to do what he will not do himself. The midrash is later than Luke, so it witnesses to the proverb's life in Jewish speech, not to a source Luke used.",
+      "cite": "Genesis Rabbah 23:4"
+    },
+    {
+      "group": "jewish",
+      "source": "Israel Abrahams, Studies in Pharisaism and the Gospels",
+      "date": "1917",
+      "text": "The Cambridge scholar used Luke 4 as early evidence for synagogue practice. He thought the passage from Isaiah was probably the whole of that week's prophetic reading, handed to Jesus already fixed, and that Jesus sat down to expound as rabbis did. He preferred the reading “opened” the book in v. 17, where the SBL text prints “unrolled.” He also noted that Acts 13:15 shows the same order, with an address following the reading of the Law and the Prophets.",
+      "cite": "Abrahams, Studies in Pharisaism and the Gospels, First Series (1917), ch. 1, pp. 6–9"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Montefiore thought Luke moved the Nazareth visit to the start to picture the Jews' rejection of Jesus and the Gentiles' acceptance, with the widow and Naaman standing for Gentile Christians. He judged the town's murderous fury “clearly unhistorical.” He also noted Wellhausen's guess that “widow” in v. 26 came from a misread Aramaic word for “Aramaean,” a difference of one letter. He cited Harnack's view that the proverb in v. 23 betrays Luke the physician.",
+      "cite": "Montefiore, The Synoptic Gospels (1909), vol. 2, pp. 872–874"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Marcion's gospel began with Jesus coming down to Capernaum (see Luke 1). Against him Tertullian argues that the Holy One of God whom the demon names (v. 34) is the Creator's Christ, foretold by the prophets. At Nazareth, he says, Jesus was seized and led to the brink of the precipice, so his body could be touched and handled and was no phantom. He backs the point with a line from Lucretius that only a body can touch or be touched.",
+      "cite": "Against Marcion 4.7–8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Harmony of the Gospels",
+      "date": "c. AD 400",
+      "text": "Augustine saw that the Nazareth crowd refers to deeds done in Capernaum (v. 23) which Luke has not yet told. He concluded that Luke placed the Nazareth visit before its historical time, so that it agrees with Matthew and Mark, who tell it later. He found no contradiction, since the order of telling need not follow the order of events. His Latin text of v. 19 ran on to “and the day of retribution,” a phrase the Greek of Luke leaves out.",
+      "cite": "Harmony of the Gospels 2.42.89–91"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Alexandria, Commentary on Luke",
+      "date": "c. AD 430",
+      "text": "Cyril calls “Physician, heal thyself” a common saying among the Jews that began as a jest against sick doctors. The widow of Sarepta and Naaman, he says, signify the church of the Gentiles, received while Israel stayed impenitent. Like Montefiore centuries later, he read the two foreigners as figures of the Gentile church, though he took the scene as history. He traced the town's anger to Jesus' claim that Isaiah's words about the Spirit's anointing were fulfilled in himself.",
+      "cite": "Commentary on Luke, Sermon 12"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book Luke",
+      "Latter-day Saint edition, Luke 4 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Philo, Hypothetica, in Eusebius, Preparation for the Gospel 8.7, trans. Gifford (1903, tertullian.org); Mishnah Yoma 7:1, Sotah 7:7, Megillah 4:4 (Sefaria); Genesis Rabbah 23:4 (Sefaria)",
+      "Wikipedia, ‘Theodotos inscription’ (find, text, dating)",
+      "Abrahams, Studies in Pharisaism and the Gospels, First Series (1917), archive.org studiesinphari00abrauoft; Montefiore, The Synoptic Gospels (1909), vol. 2, archive.org cu31924092360480",
+      "Tertullian, Against Marcion 4.7–8 (ANF 3); Augustine, Harmony of the Gospels 2.42 (NPNF 1.6); both newadvent.org; Cyril of Alexandria, Commentary on Luke, trans. Payne Smith (1859), tertullian.org"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): 4:4 ends Οὐκ ἐπ’ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος (no ‘but by every word of God’); 4:8 lacks Ὕπαγε ὀπίσω μου, Σατανᾶ; 4:18 lacks ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν; 4:41 Σὺ εἶ ὁ υἱὸς τοῦ θεοῦ (no Χριστός); 4:44 Ἰουδαίας; 4:13 ἄχρι καιροῦ; ἐπιτιμάω at 4:35, 39, 41 (3x); υἱός τοῦ θεοῦ 4:3, 9, 41; υἱός Ἰωσήφ 4:22; εὐαγγελίσασθαι 4:18, 4:43; ἀπέσταλκεν 4:18, ἀπεστάλην 4:43; 4:17 ἀναπτύξας; 4:20 πτύξας, ὑπηρέτῃ; 4:40 ἑνὶ ἑκάστῳ αὐτῶν τὰς χεῖρας ἐπιτιθείς; πνεῦμα (Holy/Lord's) 4:1 (2x), 4:14, 4:18.",
+      "VERIFIED (showv.py): Luke 4:1–44; 9:50; 22:3; Matthew 4:1–11; 8:14–17; 13:53–58; Mark 1:12–13, 21–39, 35 (‘solitary place’); 6:1–6; John 4:44; Isaiah 58:6; 61:1–2; Acts 13:46; 28:28; Mosiah 15:5; D&C 62:1; 42:43–44; 84:68.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Jesus fasts forty days and is tempted by the devil… He casts out a devil in Capernaum, heals Peter’s mother-in-law…’; footnotes 2a JST Luke 4:2 ‘And after forty days, the devil came unto him, to tempt him’; 2b Mosiah 15:5; D&C 62:1; Moses 7:24; 5a JST 4:5 ‘And the Spirit taketh him up into a high mountain’; 9a JST 4:9 ‘And the Spirit brought him to Jerusalem’; 40b TG Hands, Laying on of; 40c TG Administrations to the Sick; 42b JST Luke 4:42 ‘solitary’. No JST appendix entry for Luke 4. D&C 62 heading: Chariton, Missouri, August 13, 1831; D&C 42 heading: Kirtland, February 9 and 23, 1831.",
+      "VERIFIED (online texts, Dec 2026): Philo in Eusebius PE 8.7 (sit in order; ‘some priest who is present, or one of the old men, reads to them the holy laws, and explains each separately till nearly eventide’); m. Yoma 7:1 and m. Sotah 7:7 (synagogue attendant takes Torah scroll, gives it to head of the synagogue, then deputy, then High Priest); m. Megillah 4:4 (Prophets read three verses at a time to the translator; may skip in the Prophets but not in the Torah, so long as the translator is not kept waiting); Genesis Rabbah 23:4 (Lemekh's wives; Adam; ‘Doctor, heal your own lameness’, separation from Eve 130 years); Abrahams 1917 ch. 1 pp. 6–9 (Isa 61:1–2 ‘was possibly the whole of the haftara’; found ready; Jesus sat to expound; prefers ἀνοίξας over ἀναπτύξας); Montefiore vol. 2 pp. 872–874 (transposition symbolizes rejection by Jews, acceptance by Gentiles; widow and Naaman types of heathen Christians; Wellhausen ‘Aramaean’ for ‘widow’, one letter; ‘clearly unhistorical’); Tertullian AM 4.7 (Holy One of God = the Creator's Christ) and 4.8 (seized and led to the brink of a precipice; body touched and handled; Lucretius line ‘Tangere enim et tangi, nisi corpus, nulla potest res’); Augustine Harm. 2.42.89–91 (Capernaum deeds mentioned before narrated; Luke anticipates Nazareth); Cyril, Commentary on Luke, Sermon 12 (‘This was a common saying among the Jews, and had its origin in a witticism’; widow and Naaman ‘signifying the church of the heathen’; Israel impenitent).",
+      "VERIFIED (secondary): Theodotos inscription found 1913 by Raymond Weill on the Ophel; Theodotos son of Vettenos, priest and archisynagogos, son and grandson of archisynagogoi; built synagogue for reading of the Law and teaching of commandments, with guest rooms and water installations for those from abroad; usually dated before AD 70 (Wikipedia, ‘Theodotos inscription’); paraphrased, not quoted. That Genesis Rabbah's proverb is in Aramaic also rests on Wikipedia and is not stated in the entry. The LXX wording of Isaiah 58:6 and 61:1–2 behind Luke 4:18–19 relies on isaiah-061's check.",
+      "REVIEWER NOTE: Montefiore's judgments are reported as his, not endorsed. ‘Only Luke has him rebuke a fever’ checked against Matthew 8:15 (touched) and Mark 1:31 (took her by the hand).",
+      "CLASH CHECK (grep content/, Dec 2026): isaiah-061 holds the Isaiah 61 reading (Greek text, 58:6 insertion, stopping before vengeance, Talmage on standing to read and sitting to explain, Targum, 4Q521, Rashi, D&C 138); here one paragraph and a cross-link, without Talmage. leviticus-025 holds the jubilee and 11QMelchizedek, 1-kings-017 the widow of Zarephath and ‘three years and six months’, 2-kings-005 Naaman; not repeated. matthew-004 holds the temptations (JST Matthew 4, Augustine Harm. 2.16.33, Josephus Ant. 15.11.5 on the pinnacle, Mosiah 3:7, D&C 20:22); here cross-linked. matthew-008 holds Capernaum, the exorcist Eleazar and Hanina ben Dosa; not used. luke-001 uses Tertullian AM 4.7 for Marcion's opening; here a one-clause cross-link and AM 4.7–8 for other points. leviticus-013 uses AM 4.9; avoided. Montefiore in luke-001, luke-021 and luke-003 at other pages. Philo Hypothetica, Theodotos, Megillah 4:4, Yoma 7:1, Genesis Rabbah 23:4, Abrahams ch. 1 and Harm. 2.42 appear in no other file. Re-grepped content/new-testament/luke/ and mark/ before finishing."
+    ]
+  }
+}
