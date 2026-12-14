@@ -1,0 +1,199 @@
+{
+  "book": "Matthew",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "John the Baptist appears in the wilderness of Judea crying, “Repent ye: for the kingdom of heaven is at hand,” the voice Isaiah foretold. Dressed in camel's hair and living on locusts and wild honey, he baptizes people from Jerusalem, Judea and the Jordan valley as they confess their sins. When Pharisees and Sadducees come, he calls them a generation of vipers, warns that descent from Abraham will not save them, and promises one mightier who will baptize with the Holy Ghost and with fire. Then Jesus comes from Galilee. John protests, Jesus insists, and as he comes up out of the water the heavens open, the Spirit descends like a dove, and a voice says, “This is my beloved Son.”\n\nJesus speaks for the first time in Matthew in v. 15, and his first words are about righteousness: “thus it becometh us to fulfil all righteousness.”",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The apostle Matthew by early tradition (see Matthew 1); most modern scholars treat the author as anonymous."
+    },
+    {
+      "label": "Date written",
+      "text": "First of the Gospels in the traditional view; about AD 80–90 in the majority scholarly view."
+    },
+    {
+      "label": "Date of events",
+      "text": "About AD 27–29. Luke dates John's call to the fifteenth year of Tiberius (Luke 3:1) and has Jesus about thirty when he begins (3:23)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The wilderness of Judea and the lower Jordan. John's Gospel places John at Bethabara beyond Jordan (John 1:28), as Lehi does (1 Nephi 10:9)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Mark 1:1–11; Luke 3:1–22; John 1:19–34. JST Matthew 3:27–46; JST Luke 3:4–11. 1 Nephi 10:7–10; 11:27; 2 Nephi 31:4–13."
+    }
+  ],
+  "hermeneutics": "Washing in water was ordinary Jewish religious practice. Stepped immersion pools have been found in Jerusalem's houses and at Qumran, and people used them again and again to remove ritual impurity. The Qumran Community Rule adds a condition: a man who refuses God's ways cannot be made clean by any washing, and his flesh is cleansed only when his spirit submits to God's laws (1QS 3:4–9). John's baptism shares that link between water and repentance, but it is given once, by John, to crowds “confessing their sins” (v. 6). His hearers would have noticed what was new: the washing was done to them, as a single act of turning.\n\nJohn was not the only man of the wilderness. Josephus spent three years as a teenager with Bannus, who lived in the desert, wore clothing from trees, ate what grew wild and bathed in cold water day and night (Life 2). The Damascus Document, a sectarian rule known from Qumran and Cairo, regulates eating locusts: they are to be put into fire or water while still alive (CD 12:14–15), and Leviticus 11:22 allows them. John's food and dress (v. 4) belong to that world of desert piety, and his garment of hair recalls Elijah's (2 Kings 1:8).\n\nPharisees and Sadducees were rivals. Josephus describes great disputes between them: the Pharisees kept the traditions of the fathers and had the people with them, while the Sadducees held to the written law, denied that souls survive death and were followed by a few of the highest rank (Antiquities 13.10.6; 18.1.4). John addresses them together as one “generation of vipers” (v. 7). Matthew pairs them five times (3:7; 16:1, 6, 11, 12), the other Gospels never.",
+  "breakdown": [
+    {
+      "range": "3:1-3",
+      "label": "John preaches in the wilderness: the voice of Isaiah 40"
+    },
+    {
+      "range": "3:4-6",
+      "label": "Camel's hair, locusts and honey; crowds baptized in Jordan"
+    },
+    {
+      "range": "3:7-10",
+      "label": "Vipers warned: Abraham's children, the axe at the root"
+    },
+    {
+      "range": "3:11-12",
+      "label": "One mightier: Holy Ghost and fire, the fan in his hand"
+    },
+    {
+      "range": "3:13-15",
+      "label": "Jesus comes; John forbids him; “to fulfil all righteousness”"
+    },
+    {
+      "range": "3:16-17",
+      "label": "Heavens opened, the dove, the voice (SBLGNT lacks “unto him”)"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence through two arrivals, John's (vv. 1–12) and Jesus' (vv. 13–17), each opened by the same verb.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "3:1-6",
+        "text": "John comes: preaching and baptism in the Jordan"
+      },
+      {
+        "label": "2",
+        "ref": "3:7-12",
+        "text": "John's warning and the one who comes after him"
+      },
+      {
+        "label": "3",
+        "ref": "3:13-15",
+        "text": "Jesus comes: “fulfil all righteousness”"
+      },
+      {
+        "label": "4",
+        "ref": "3:16-17",
+        "text": "The heavens open: the Spirit and the voice"
+      }
+    ],
+    "notes": [
+      "**Came:** the Greek *paraginomai*, “arrive,” opens both scenes, “came John” (v. 1) and “cometh Jesus” (v. 13). Matthew uses it only once more, for the magi (2:1).",
+      "**Fire:** three times in three verses: the fire for fruitless trees (v. 10), the baptism with fire (v. 11), the unquenchable fire for chaff (v. 12).",
+      "**Heaven:** John announces the kingdom of heaven (v. 2), Matthew's phrase 32 times against 4 for “kingdom of God,” and Jesus will preach the same words in Greek in 4:17. The scene ends with the heavens opened (v. 16) and a voice from heaven (v. 17)."
+    ]
+  },
+  "unit": {
+    "current": "john-baptism",
+    "notes": [
+      "“In those days” (v. 1) leaps from the child settled in Nazareth to the adult Jesus at the Jordan. Here, as in Mark 1, the story of the ministry begins with John. The section ends at v. 17, and the Spirit who descends on Jesus leads him into the wilderness in 4:1.",
+      "**Looking forward:** the voice speaks again on the mount of transfiguration with “hear ye him” added (17:5), and John's imprisonment and death come in 11:2 and 14:1–12. **Looking back:** “beloved Son” recalls Isaac, “thine only son … whom thou lovest” (Genesis 22:2), and the Father's pleasure echoes the servant “in whom my soul delighteth” (Isaiah 42:1)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Matthew 3:34–40",
+      "date": "1831–1833",
+      "text": "Joseph Smith's revision gives John a longer speech to the Pharisees and Sadducees. Those who reject the preaching of him whom God has sent reject Christ, and “for your sins ye have no cloak”; their boast is that they alone can bring seed to Abraham. John adds that he baptizes before the mightier one comes, whose place he is not able to fill, and that the chaff will burn in the fulness of his own time.",
+      "cite": "JST Matthew 3:34–40; Matthew 3:8a, 11a footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Matthew 3:43–46",
+      "date": "1831–1833",
+      "text": "In the revision Jesus asks John to baptize him, John goes down into the water and baptizes him, and it is John who sees the heavens opened and the Spirit lighting upon Jesus. The voice ends “Hear ye him,” as at the transfiguration (17:5), in the Father's words to the Nephites (3 Nephi 11:7) and in Joseph Smith's account of his first vision (Joseph Smith—History 1:17).",
+      "cite": "JST Matthew 3:43–46; Matthew 3:17b footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 31",
+      "date": "about 559–545 BC (edition's dating); published 1830",
+      "text": "Nephi asks what v. 15 means: if the Lamb of God, being holy, needed baptism “to fulfil all righteousness,” how much more do the unholy. He answers that Jesus humbled himself before the Father and showed he would keep his commandments, that the Holy Ghost then descended in the form of a dove, and that the act marked the narrow gate for others, with the words “Follow thou me.”",
+      "cite": "2 Nephi 31:5–10"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith—History",
+      "date": "15 May 1829; published 1842",
+      "text": "Joseph Smith records that while he and Oliver Cowdery were translating, a messenger who said he was John the Baptist conferred on them the Priesthood of Aaron, holding the keys of “baptism by immersion for the remission of sins.” He then told them to baptize each other, and they did. Latter-day Saints read the Baptist of this chapter as the one who restored the authority to baptize.",
+      "cite": "Joseph Smith—History 1:68–72; Matthew 3:1a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, sermon on the sign of the dove",
+      "date": "29 January 1843",
+      "text": "Preaching in Nauvoo, Joseph Smith said John was privileged to see the Holy Ghost descend “in the sign of the Dove” as a witness of his administration. The Holy Ghost, he taught, is a personage in the form of a personage and is not changed into a dove, but the sign of the dove was given to John to show the truth of the deed. He added that the sign was instituted before the creation and that the devil cannot come in it.",
+      "cite": "History Draft, 1 January–3 March 1843 (Joseph Smith Papers)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "Josephus calls John a good man who told the Jews to practice righteousness toward one another and piety toward God and so come to baptism. The washing was acceptable, he says, not for putting away sins but for purifying the body once the soul was already cleansed by righteousness. Where Matthew's crowds come “confessing their sins” (v. 6), Josephus presents the rite as a sign of a change already made, and he says nothing of a mightier one to come; John's arrest and death belong to Matthew 14.",
+      "cite": "Antiquities 18.5.2"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Hagigah",
+      "date": "compiled c. AD 500",
+      "text": "Ben Zoma, a 2nd-century sage, explained the Spirit of God hovering over the waters (Genesis 1:2) as like a dove hovering over its young without touching them. The rabbis linked dove and Spirit over water long after Matthew, but the pairing in v. 16 has an echo here: the Spirit descends over the water of the Jordan as it moved over the first waters.",
+      "cite": "b. Hagigah 15a"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "compiled c. AD 500",
+      "text": "The rabbis argued over how long the merit of the patriarchs protected their descendants. Shmuel said it had ceased, and Rav dated the end to the days of Hosea, while Rabbi Yohanan held that God still shows mercy for the fathers' sake. John's warning, “We have Abraham to our father” (v. 9), takes up the same question from the other side.",
+      "cite": "b. Shabbat 55a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ignatius of Antioch, To the Smyrnaeans",
+      "date": "c. AD 110",
+      "text": "In a short creed against those who said Christ only seemed to have a body, Ignatius lists the facts he holds as real: Jesus was of David's line, born of a virgin, and “baptized by John, in order that all righteousness might be fulfilled” by him. It is the earliest quotation of v. 15 outside the Gospels, made to prove that the baptism really happened.",
+      "cite": "Smyrnaeans 1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, Dialogue with Trypho",
+      "date": "c. AD 155–160",
+      "text": "Justin says that when Jesus stepped into the Jordan “a fire was kindled in the Jordan,” and the Spirit lighted on him like a dove as he came out. He insists Jesus did not need baptism or the Spirit, but submitted for the sake of the human race, fallen under death since Adam. The fire may come from John's promise of a baptism with fire (v. 11).",
+      "cite": "Dialogue with Trypho 88"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of the Nazarenes, in Jerome",
+      "date": "quoted c. AD 415",
+      "text": "Jerome quotes a Gospel in Hebrew letters used by the Nazarenes, which some took for Matthew's own. In it Jesus' mother and brothers say John baptizes for the remission of sins and propose they all go, and Jesus asks, “What sin have I committed?” It answers the problem behind John's protest in v. 14 more bluntly than Matthew does.",
+      "cite": "Against the Pelagians 3.2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of the Ebionites, in Epiphanius",
+      "date": "quoted c. AD 375",
+      "text": "This Gospel, used by a Jewish-Christian group that ate no meat, makes John's food wild honey tasting of manna, like a cake in oil, turning the Greek for locust into the word for cake. At the baptism a great light shines round the place, and when John sees it the voice speaks a second time to him, after which he asks Jesus to baptize him. Like the Joseph Smith Translation, it makes John a witness of what was seen.",
+      "cite": "Epiphanius, Panarion 30.13 (trans. M. R. James, 1924)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Matthew 3 (KJV/LDS edition, churchofjesuschrist.org study page HTML, Dec 2026); JST appendix, JST Matthew 3:34–46 (churchofjesuschrist.org)",
+      "SBL Greek New Testament (MorphGNT SBLGNT) via scripts/tools/grk.py",
+      "Josephus, Antiquities 13.10.6, 18.1.4, 18.5.2; Life 2 (Whiston, Project Gutenberg 2848, 2846)",
+      "1QS 3:4–9 (Vermes and other translations, paraphrased); CD 12:14–15 (MS A p. 12, ccat.sas.upenn.edu)",
+      "b. Hagigah 15a; b. Shabbat 55a (Sefaria)",
+      "Ignatius, Smyrnaeans 1; Justin, Dialogue 88; Jerome, Against the Pelagians 3.2 (ANF/NPNF, newadvent.org); Gospel of the Ebionites, Panarion 30.13, M. R. James, Apocryphal New Testament (1924), earlychristianwritings.com",
+      "Joseph Smith Papers: History Draft [1 January–3 March 1843], p. 12, for the 29 January 1843 discourse"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py): paraginomai 3x in Matthew (2:1; 3:1; 3:13); pyr 3:10, 11, 12; ouranos 3:2, 16, 17; basileia tōn ouranōn 32x, basileia tou theou 4x (12:28; 19:24; 21:31, 43); 3:2 and 4:17 have the identical words Metanoeite, ēngiken gar hē basileia tōn ouranōn; dikaiosynē 7x (3:15; 5:6, 10, 20; 6:1, 33; 21:32); Saddoukaios 7x, with Pharisees at 3:7; 16:1, 6, 11, 12; 3:16 SBLGNT lacks KJV ‘unto him’ (autō). Jesus has no speech in Matthew before 3:15.",
+      "VERIFIED (other Gospels): ‘Pharisees and Sadducees’ paired only in Matthew (Mark 12:18, Luke 20:27 and Acts name Sadducees separately; John never names them) (grk.py: Saddoukaios only Mark 12:18, Luke 20:27, none in John).",
+      "VERIFIED (KJV/LDS text, showv.py): Matthew 3:1–17; 4:1, 17; 11:2; 14:1–12; 17:5; Mark 1:1–11; Luke 3:1, 23; John 1:28; Genesis 1:2; 22:2; Isaiah 40:3; 42:1; Leviticus 11:22; 2 Kings 1:8; 1 Nephi 10:7–10; 11:27; 2 Nephi 31:4–13; 3 Nephi 11:7; Joseph Smith—History 1:17, 68–72.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘John the Baptist preaches in Judæa—Jesus is baptized, and the Father acclaims Him as His Beloved Son.’ Footnotes 1a JS—H 1:72; 3a JST Luke 3:4–11; 3c 1 Ne. 10:8; 8a JST Matt. 3:34–36; 11a JST Matt. 3:38–40; 11b 2 Ne. 31:5; 15a JST Matt. 3:43–46; 16d TG Holy Ghost, Dove, Sign of; 17b Matt. 17:5, 3 Ne. 11:7, JS—H 1:17. JST appendix text: 3:34 (‘for your sins ye have no cloak’), 3:36 (‘we only have power to bring seed unto our father Abraham’), 3:38 (‘or whose place I am not able to fill’), 3:39 (‘in the fullness of his own time’), 3:43–46 (‘Suffer me to be baptized of thee’; John went down into the water; ‘John saw’; ‘Hear ye him’). 2 Nephi 31 ‘About 559–545 B.C.’",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 18.5.2 (good man; righteousness and piety; washing ‘not in order to the putting away … of some sins … but for the purification of the body’; Herod's army defeat as punishment, not used here); Ant. 13.10.6 (great disputes; Sadducees persuade only the rich, Pharisees have the multitude); 18.1.4 (souls die with the bodies; received by a few of greatest dignity); Life 2 (Banus: clothing from trees, food that grew of its own accord, bathed in cold water by night and day; three years); CD MS A p. 12 (locusts into fire or water while still living); b. Hagigah 15a (Ben Zoma: like a dove hovering over its young without touching them); b. Shabbat 55a (Shmuel: merit of the patriarchs ceased; Rav: from Hosea; R. Yohanan: will have mercy); Ignatius Smyrn. 1 (‘baptized by John, in order that all righteousness might be fulfilled by Him’); Justin Dial. 88 (‘a fire was kindled in the Jordan’; did not need baptism); Jerome, Against the Pelagians 3.2 (Hebrew-letter Gospel of the Nazarenes; ‘what sin have I committed’); Panarion 30.13 (James 1924: wild honey ‘whereof the taste is the taste of manna, as a cake dipped in oil’; great light; voice to John; John asks to be baptized); JS Papers History Draft p. 12 (sign of the dove; personage; given to John; before the creation; devil cannot come in it).",
+      "VERIFIED (secondary): miqva'ot at Jerusalem and Qumran (standard archaeology, stated generally); 1QS 3:4–9 wording from several translations, paraphrased; Ben Zoma 2nd century. Ignatius Smyrn. 1 described as the earliest quotation of 3:15 outside the Gospels (standard; Ignatius is the earliest extant writer to cite it).",
+      "CLASH CHECK (grep content/, Dec 2026): isaiah-040 uses 1QS 8:12–16 (wilderness), Lehi's 1 Nephi 10:7–10 (Bethabara) and the four Gospels on Isaiah 40:3; here 1QS 3:4–9 on washing and Bethabara as one clause. malachi-003 uses D&C 13 (‘sons of Levi’) and 1 Nephi 11:27 as a footnote list; here JS—H 1:68–72 for the Baptist's own appearance. leviticus-008 uses JS—H 1:68–72 for the order of ordination; here for John restoring baptism, a different point. 2-kings-005 uses 2 Nephi 31:7 for obedience behind Naaman's washing; here 31:5–10 read on Matthew 3:15 itself (overlap flagged). 1-chronicles-024 uses D&C 84:27–28, so it is not used here. 2-kings-001 uses Matthew 3:4 for Elijah's girdle; here one clause in Hermeneutics. psalms-002 uses Justin Dial. 88 for the Ps 2:7 voice; here the fire in the Jordan. ecclesiastes-007 and isaiah-048 use b. Hagigah 15a for Aher stories; here Ben Zoma's dove. ezekiel-009 and jeremiah-021 use b. Shabbat 55a for other passages; here the merit of the patriarchs. matthew-014 uses Ant. 18.5.2 for Machaerus and the defeat of Antipas, so this entry keeps to Josephus's account of the baptism. matthew-007 uses 2 Nephi 31:17–18 (the gate); here 31:5–10. matthew-009 uses Panarion 30.13 for the Ebionite call story; here its baptism and diet passages. matthew-004 uses Justin Dial. 103 (per coordinator), not Dial. 88. Ignatius Smyrn. 1, Jerome Adv. Pelag. 3.2, Panarion 30.13, the 1843 dove sermon, Bannus and CD 12 are unused elsewhere."
+    ]
+  }
+}
