@@ -1,0 +1,76 @@
+{
+  "book": "Mark",
+  "sections": [
+    {
+      "id": "galilee",
+      "title": "Ministry in Galilee",
+      "range": "1:1-8:26",
+      "subsections": [
+        {
+          "id": "beginning",
+          "title": "The beginning: John, baptism and testing",
+          "range": "1:1-1:13"
+        },
+        {
+          "id": "authority",
+          "title": "Authority in word and deed",
+          "range": "1:14-3:35"
+        },
+        {
+          "id": "parables-mighty-works",
+          "title": "Parables and mighty works",
+          "range": "4:1-5:43"
+        },
+        {
+          "id": "bread-blindness",
+          "title": "Bread, hard hearts and opened eyes",
+          "range": "6:1-8:26"
+        }
+      ]
+    },
+    {
+      "id": "the-way",
+      "title": "On the way",
+      "range": "8:27-10:52",
+      "subsections": [
+        {
+          "id": "confession-glory",
+          "title": "Confession, transfiguration and discipleship",
+          "range": "8:27-9:50"
+        },
+        {
+          "id": "toward-jerusalem",
+          "title": "Teaching on the road to Jerusalem",
+          "range": "10:1-10:52"
+        }
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "title": "Jerusalem: passion and empty tomb",
+      "range": "11:1-16:20",
+      "subsections": [
+        {
+          "id": "temple-teaching",
+          "title": "Entry, temple and teaching",
+          "range": "11:1-12:44"
+        },
+        {
+          "id": "olivet",
+          "title": "The discourse on the Mount of Olives",
+          "range": "13:1-13:37"
+        },
+        {
+          "id": "passion",
+          "title": "Anointing, supper, trial and cross",
+          "range": "14:1-15:47"
+        },
+        {
+          "id": "empty-tomb",
+          "title": "The empty tomb and the longer ending",
+          "range": "16:1-16:20"
+        }
+      ]
+    }
+  ]
+}

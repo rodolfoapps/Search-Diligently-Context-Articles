@@ -1,0 +1,122 @@
+{
+  "book": "Luke",
+  "sections": [
+    {
+      "id": "infancy",
+      "title": "Prologue and infancy",
+      "range": "1:1-2:52",
+      "subsections": [
+        {
+          "id": "annunciations",
+          "title": "Prologue, two annunciations and two songs",
+          "range": "1:1-1:80"
+        },
+        {
+          "id": "birth-childhood",
+          "title": "Birth, temple and boyhood",
+          "range": "2:1-2:52"
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "title": "Preparation",
+      "range": "3:1-4:13",
+      "subsections": [
+        {
+          "id": "john-genealogy-testing",
+          "title": "John, baptism, genealogy and testing",
+          "range": "3:1-4:13"
+        }
+      ]
+    },
+    {
+      "id": "galilee",
+      "title": "Ministry in Galilee",
+      "range": "4:14-9:50",
+      "subsections": [
+        {
+          "id": "nazareth-capernaum",
+          "title": "Nazareth, Capernaum and the first disciples",
+          "range": "4:14-5:39"
+        },
+        {
+          "id": "sermon-plain",
+          "title": "The sermon on the plain",
+          "range": "6:1-6:49"
+        },
+        {
+          "id": "works-faith",
+          "title": "Works of power and responses of faith",
+          "range": "7:1-8:56"
+        },
+        {
+          "id": "twelve-glory",
+          "title": "The Twelve, Peter's confession and the transfiguration",
+          "range": "9:1-9:50"
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "title": "The journey to Jerusalem",
+      "range": "9:51-19:27",
+      "subsections": [
+        {
+          "id": "journey-begins",
+          "title": "The journey begins: the seventy, the Samaritan, prayer",
+          "range": "9:51-11:54"
+        },
+        {
+          "id": "readiness",
+          "title": "Warnings and readiness",
+          "range": "12:1-13:35"
+        },
+        {
+          "id": "lost-found",
+          "title": "Banquets and the lost found",
+          "range": "14:1-15:32"
+        },
+        {
+          "id": "wealth-kingdom",
+          "title": "Wealth, faith and the coming kingdom",
+          "range": "16:1-18:34"
+        },
+        {
+          "id": "jericho",
+          "title": "Jericho: the blind man, Zacchaeus and the pounds",
+          "range": "18:35-19:27"
+        }
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "title": "Teaching in Jerusalem",
+      "range": "19:28-21:38",
+      "subsections": [
+        {
+          "id": "entry-temple",
+          "title": "Entry, temple and the last discourse",
+          "range": "19:28-21:38"
+        }
+      ]
+    },
+    {
+      "id": "passion",
+      "title": "Passion, resurrection and ascension",
+      "range": "22:1-24:53",
+      "subsections": [
+        {
+          "id": "supper-cross",
+          "title": "Supper, trial, cross and burial",
+          "range": "22:1-23:56"
+        },
+        {
+          "id": "resurrection-ascension",
+          "title": "Resurrection, Emmaus and ascension",
+          "range": "24:1-24:53"
+        }
+      ]
+    }
+  ]
+}
