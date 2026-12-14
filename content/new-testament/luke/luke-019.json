@@ -1,0 +1,225 @@
+{
+  "book": "Luke",
+  "chapter": 19,
+  "status": "draft",
+  "overview": "In Jericho a rich chief tax collector named Zacchaeus climbs a sycomore to see Jesus, and Jesus calls him down and stays at his house. The crowd murmurs; Zacchaeus gives half his goods to the poor and promises fourfold restitution, and Jesus declares salvation come to the house. Near Jerusalem Jesus tells of a nobleman who goes away to receive a kingdom, entrusts a pound to each of ten servants, and on his return rewards the traders and punishes the citizens who refused him. He rides a colt down the Mount of Olives as his disciples praise “the King,” weeps over the city, and clears the temple.\n\nThe parable is told “because they thought that the kingdom of God should immediately appear” (v. 11). Its king is hated by his citizens and must go away before he reigns. Then the disciples hail the King, and the city fails to know “the time of thy visitation” (v. 44).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, Paul's companion (Against Heresies 3.1.1; Colossians 4:14), and Latter-day Saint readers accept him; many scholars agree, while others see an unnamed author of Luke and Acts."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally before Acts closes with Paul in Rome, about AD 62; most scholars date the Gospel about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "The end of the journey and the first days in Jerusalem before the final Passover, about AD 30 or 33."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Zacchaeus is an *architelōnēs*, “chief tax collector,” a word found nowhere else in Greek scripture. The SBL Greek text lacks “and them that bought” in v. 45."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jericho in the Jordan valley; the road up to Bethphage and Bethany on the Mount of Olives; the descent toward the city (v. 37); the temple courts."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Vv. 1–10 and 41–44 are Luke's alone. Vv. 11–27: compare Matthew 25:14–30. Vv. 28–40: Mark 11:1–10; Matthew 21:1–9; John 12:12–19. Vv. 45–48: Mark 11:15–18; Matthew 21:12–13. Restoration: JST Luke 19:25."
+    }
+  ],
+  "hermeneutics": "Luke's listeners had seen a man go to a far country to receive a kingdom. When Herod died in 4 BC, his son Archelaus sailed to Rome to have Augustus confirm the kingdom left him in Herod's will (Josephus, Antiquities 17.9.3). The Jews sent an embassy of fifty after him, joined by more than eight thousand Jews living in Rome, to ask that no king rule them (17.11.1–2). Augustus gave Archelaus half the realm as ethnarch and promised the royal title later if he governed well (17.11.4). Back in Judea he rebuilt the royal palace at Jericho and planted palm groves beside it (17.13.1). A parable told on the road out of Jericho about citizens who say “We will not have this man to reign over us” (v. 14) would have needed no explanation. The pound (*mna*) was a modest sum, about a hundred denarii, which is why the master calls it “a very little” (v. 17).\n\nJews who collected taxes could be rich and well placed. When trouble broke out in Caesarea in AD 66, Josephus says, “the great men of the Jews, with John the publican” went together to the governor Florus and offered him eight talents (Jewish War 2.14.4). Jericho, with its balsam and palms, sat on the road from Perea into Judea, a natural place for a chief collector. Zacchaeus' fourfold restoration is the penalty the law sets for a stolen sheep (see Exodus 22). His sycomore is the fig-mulberry of the lowlands (1 Kings 10:27), short-trunked and spreading, easy for a small man to climb.",
+  "breakdown": [
+    {
+      "range": "19:1-6",
+      "label": "Zacchaeus climbs a sycomore; Jesus asks to stay"
+    },
+    {
+      "range": "19:7-10",
+      "label": "Murmuring, restitution, salvation come to this house"
+    },
+    {
+      "range": "19:11-14",
+      "label": "A nobleman goes to receive a kingdom"
+    },
+    {
+      "range": "19:15-27",
+      "label": "The reckoning: ten pounds, five, and the napkin"
+    },
+    {
+      "range": "19:28-36",
+      "label": "The colt brought from the village"
+    },
+    {
+      "range": "19:37-40",
+      "label": "Praise on the descent: the stones would cry out"
+    },
+    {
+      "range": "19:41-44",
+      "label": "Jesus weeps over Jerusalem"
+    },
+    {
+      "range": "19:45-48",
+      "label": "The temple cleared; teaching daily"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence. The parable is framed by the citizens' refusal of their king.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "19:1-10",
+        "text": "Zacchaeus receives Jesus"
+      },
+      {
+        "label": "2",
+        "ref": "19:11-27",
+        "text": "The parable of the pounds"
+      },
+      {
+        "label": "3",
+        "ref": "19:28-40",
+        "text": "The King comes down the Mount of Olives"
+      },
+      {
+        "label": "4",
+        "ref": "19:41-48",
+        "text": "Weeping over the city; the temple"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The pounds",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "19:14",
+            "text": "“We will not have this man to reign over us”"
+          },
+          "close": {
+            "ref": "19:27",
+            "text": "“Those mine enemies, which would not that I should reign over them”"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "19:15-19",
+            "text": "Two servants rewarded with cities"
+          },
+          {
+            "label": "2",
+            "ref": "19:20-23",
+            "text": "The pound kept in a napkin"
+          },
+          {
+            "label": "3",
+            "ref": "19:24-26",
+            "text": "Taken from one, given to the one with ten"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Reign:** *basileuō* comes only at the frame (vv. 14, 27), and “kingdom” three times in the parable's setting (vv. 11, 12, 15). At the descent the disciples bless “the King” (v. 38), where Mark has “the kingdom of our father David” (Mark 11:10).",
+      "**This day:** “to day” brings Jesus into Zacchaeus' house and salvation to it (vv. 5, 9), and Jesus mourns that the city did not know “this thy day” (v. 42). The house that welcomes him and the city that does not stand at either end of the chapter.",
+      "**Peace:** the disciples sing “peace in heaven” (v. 38), echoing the angels of 2:14, and moments later Jesus grieves that the city did not know the things that belong to its peace (v. 42)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "jericho",
+      "entry-temple"
+    ],
+    "notes": [
+      "Vv. 1–27 finish the Jericho stop and the long journey that began when Jesus “steadfastly set his face to go to Jerusalem” (9:51); v. 28, “ascending up to Jerusalem,” closes it. The entry opens the Jerusalem section, framed by his daily teaching in the temple (19:47–48; 21:37–38).",
+      "**Links:** v. 10 echoes Ezekiel 34:16 and the lost sheep of 15:4–6. The lament looks ahead to Jerusalem compassed with armies (21:20–24; for the Roman siege wall of AD 70, see Luke 21) and to the women of Jerusalem told to weep for themselves (23:28–31)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 19:25; Doctrine and Covenants 72",
+      "date": "1830s; December 1831",
+      "text": "The Latter-day Saint edition's footnote gives the Joseph Smith Translation of v. 26: unto every one “who occupieth” shall be given, and from him who occupieth not, even what he has received shall be taken away. The verb is the nobleman's own command, “Occupy till I come” (v. 13), so the rule is about trading with what was given. The footnote on the reckoning (v. 15) points to an 1831 revelation at Kirtland: the Lord requires every steward to render an account of his stewardship in time and in eternity.",
+      "cite": "Luke 19:15a, 26a footnotes; JST Luke 19:25; D&C 72:3–4"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 94 and 109",
+      "date": "August 1833; March 1836",
+      "text": "The footnote on “den of thieves” (v. 46) points beyond Jeremiah 7:11 to two Kirtland texts. In 1833 the Saints were told to allow no unclean thing into the house they were to build for the work of the Presidency, or the Lord's glory would not be there. At the dedication of the Kirtland Temple in 1836, Joseph Smith prayed that no unclean thing would be permitted to come into the house to pollute it.",
+      "cite": "Luke 19:46b footnote; D&C 94:8–9; 109:20"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Bava Kamma",
+      "date": "compiled c. AD 500",
+      "text": "A teaching cited in the Talmud says that for shepherds who graze on other men's fields, for tax collectors who take more than is due, and for customs men, repentance is difficult. They have robbed the public and cannot find every victim to repay; they must return what they took to those they know. Zacchaeus' promise covers only “any man” he has wronged by false accusation (v. 8), the part of restitution a collector could actually carry out.",
+      "cite": "b. Bava Kamma 94b"
+    },
+    {
+      "group": "jewish",
+      "source": "C. G. Montefiore, The Synoptic Gospels",
+      "date": "2nd edition, 1927",
+      "text": "Montefiore found the contrast striking between the cry for vengeance in 18:7 and 19:27 and the “sincere grief” over the city in vv. 41–44. He took the lament as written after Jerusalem's fall, as many critics did, but quoted at length the opposite view of Vincent Taylor: anyone who knew the politics of the day could foresee the city's peril, and only the precise terms of vv. 43–44 need reflect later knowledge.",
+      "cite": "Montefiore, The Synoptic Gospels (1927), vol. 2, 568–569"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Tertullian thought Zacchaeus was probably a Gentile who had picked up something of the Jewish Scriptures, and says he kept Isaiah 58 without knowing it: he welcomed the Lord into his house, gave half his goods for works of mercy, and loosed the bands of wickedness by restoring fourfold. From v. 10 he argues against Marcion that “that which was lost” is the whole person, so the body is saved with the soul.",
+      "cite": "Against Marcion 4.37; Isaiah 58:6–7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria, Stromata",
+      "date": "c. AD 200",
+      "text": "Clement cites Zacchaeus as proof that Christ judges a man rich by his choice, not his gifts. He introduces him as “Zaccheus, or, according to some, Matthew,” the chief of the publicans, the earliest hint of a tradition that identified him with an apostle. In his version Jesus says the Son of man, coming today, has found that which was lost.",
+      "cite": "Stromata 4.6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Apostolic Constitutions",
+      "date": "c. AD 380",
+      "text": "This church order, written in the apostles' names, lists the first bishops they ordained. “Of Cæsarea of Palestine, the first was Zacchæus, who was once a publican,” followed by Cornelius of Acts 10. Luke ends the story at the house in Jericho, and later Christians gave the tax collector a career in the church.",
+      "cite": "Apostolic Constitutions 7.46"
+    },
+    {
+      "group": "early-christian",
+      "source": "Eusebius, Church History",
+      "date": "c. AD 312–324",
+      "text": "After summarizing Josephus on the siege of AD 70, Eusebius quotes vv. 42–44 as the words Jesus spoke when he wept over Jerusalem, and asks who could compare them with the historian's account and not admit that the prophecy was divine. He also reads the fall as punishment for the crowd's choice of Barabbas over Jesus. That reading of Jerusalem's ruin became a long-lived theme of Christian polemic against Jews, and later Christian teaching has repudiated collective blame.",
+      "cite": "Church History 3.7.1–8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Harmony of the Gospels",
+      "date": "c. AD 400",
+      "text": "Augustine notes that Luke “tarries a space by Jericho,” telling of Zacchaeus and the parable, which the others omit, and then rejoins them for the colt. He sees no conflict in Luke and Mark naming only the colt while Matthew has an ass with it.",
+      "cite": "Harmony of the Gospels 2.66.127"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Luke 19 heading and footnotes; D&C 72, 94, 109 headings (churchofjesuschrist.org, Dec 2026)",
+      "Josephus, Antiquities and Jewish War, trans. Whiston (Project Gutenberg 2848, 2850)",
+      "b. Bava Kamma 94b (William Davidson ed., Sefaria)",
+      "C. G. Montefiore, The Synoptic Gospels, 2nd ed., vol. 2 (1927), PDF at biblicalstudies.org.uk",
+      "Tertullian, Against Marcion 4 (ANF 3); Clement of Alexandria, Stromata 4 (ANF 2); Apostolic Constitutions 7 (ANF 7); Eusebius, Church History 3 (NPNF 2.1); Augustine, Harmony of the Gospels 2 (NPNF 1.6); all newadvent.org",
+      "Wikipedia, ‘Zacchaeus’ (Clement's ambiguous identification; Apostolic Constitutions)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): ἀρχιτελώνης 19:2, συκομορέα 19:4, χάραξ 19:43 (each only here in the NT, checked book by book); βασιλεύω 19:14, 27 only; βασιλεία 19:11, 12, 15; βασιλεύς 19:38; σήμερον 19:5, 9; εἰρήνη 19:38, 42; ἡμέρα 19:42; κρύπτω 19:42 (and 18:34); μνᾶ 9x in 6 verses; SBLGNT 19:45 τοὺς πωλοῦντας only (no ‘and them that bought’). ‘Found nowhere else in Greek scripture’ for ἀρχιτελώνης rests on the NT check plus its absence from the LXX as usually reported (SECONDARY for the LXX).",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 19:1–48; 2:14; 9:51; 15:4–6; 21:20–24, 37–38; 23:28–31; Mark 11:1–18; Matthew 21:1–13; 25:14–30; John 12:12–19; Ezekiel 34:16; Jeremiah 7:11; 1 Kings 10:27; Isaiah 58:6–7; Exodus 22:1; Acts 10; D&C 72:3–4; 94:8–9; 109:20.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): footnotes 19:15a D&C 72:3 (3–4); 19:26a ‘JST Luke 19:25 … who occupieth, shall be given; and from him who occupieth not, even that he hath received shall be taken away from him’; 19:46b Jer 7:11; D&C 94:8 (8–9); 109:20 (19–20); 19:8 fourfold 2 Sam 12:6; 19:10b Ezek 34:16; 19:43 ‘GR fortification, rampart’; 19:44b Matt 24:2; JS—M 1:3. No JST appendix entry for Luke 19. D&C 72 Kirtland, December 4, 1831; D&C 94 Kirtland, August 2, 1833 (house for the work of the Presidency); D&C 109 dedication prayer, March 27, 1836. Footnote letters inferred from order on the page.",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 17.9.3 (Archelaus goes to the sea for Rome), 17.11.1 (embassage of fifty; above eight thousand Jews at Rome; petition for liberty of living by their own laws), 17.11.4 (ethnarch of the one half; royal dignity hereafter if he governed virtuously), 17.13.1 (magnificently rebuilt the royal palace at Jericho; palm trees he had there planted); War 2.14.4 (‘the great men of the Jews, with John the publican’; eight talents to Florus); b. Bava Kamma 94b (shepherds, tax collectors, customs collectors; repentance difficult; return to those they recognize); Montefiore 1927 vol. 2 pp. 564–569 (Archelaus parallel noted; vengeance cry of 18:7 and 19:27 vs ‘the sincere grief over the city's fall’; post eventum; Taylor quoted); Tertullian Adv. Marc. 4.37 (‘Zacchæus was probably a Gentile’; Isaiah 58:6–7; salvation of body and soul); Clement Strom. 4.6 (‘Zaccheus, or, according to some, Matthew, the chief of the publicans’; reckons one rich by his choice); Apostolic Constitutions 7.46 (‘Of Cæsarea of Palestine, the first was Zacchæus, who was once a publican; after whom was Cornelius’); Eusebius HE 3.7.1–8 (quotes Luke 19:42–44, 21:23–24, 20; divine foreknowledge; release of the robber and murderer); Augustine Harmony 2.66.127 (‘Luke, on the other hand, tarries a space by Jericho’).",
+      "SECONDARY: a mina as about 100 denarii (100 drachmas) is the standard equivalence; Jericho's balsam and its position on the Perea–Judea road are general knowledge (see 2-kings-002 for Josephus War 4.8.3 on the balsam). Ficus sycomorus description is general botanical knowledge. Clement's Greek may read Matthias (Wikipedia notes the ambiguity); the ANF translation's ‘Matthew’ is quoted. Apostolic Constitutions date c. AD 380 is the usual estimate. The final clause of the Eusebius entry on later Christian repudiation of collective blame is general (for Nostra Aetate, see Matthew 27).",
+      "CLASH CHECK (grep content/, Dec 2026): exodus-022 uses Luke 19:8 for the fourfold penalty of Exod 22:1, so here only a cross-link; luke-021 (another writer, draft) uses Titus's wall (Josephus War 5.12.2) for 19:43, so it is only a cross-link here, and the lament's background is left to that file; matthew-025 uses the napkin and m. Bava Metzia 3:10 / b. Bava Metzia 42a for 19:20, not repeated; matthew-002 and -026 use Ant. 17.9.3 for the Passover massacre, matthew-018 uses 17.11.4 for revenues, here the Rome journey, embassy and Jericho palace; ezekiel-034 uses D&C 72:3 for Ezekiel's shepherds, here the footnote on the reckoning; isaiah-056 uses D&C 88:119 and 109:8 for ‘house of prayer’, here 94:8–9 and 109:20 from the footnote; matthew-021 uses Augustine Harmony 2.67–68 and 2.70, here 2.66; d-and-c-045 uses Eusebius HE 3.5.3 (Pella), here 3.7. War 2.14.4, b. Bava Kamma 94b, Strom. 4.6, Apost. Const. 7.46 and Adv. Marc. 4.37 appear in no other file. Eusebius HE 3.7 also quotes Luke 21:20–24; the luke-021 draft does not use it, but the coordinator may want to confirm."
+    ]
+  }
+}
