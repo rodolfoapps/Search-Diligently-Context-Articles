@@ -1,0 +1,171 @@
+{
+  "book": "Matthew",
+  "sections": [
+    {
+      "id": "infancy",
+      "title": "Birth and infancy",
+      "range": "1:1-2:23",
+      "subsections": [
+        {
+          "id": "genealogy-birth",
+          "title": "Genealogy and birth",
+          "range": "1:1-1:25"
+        },
+        {
+          "id": "magi-egypt",
+          "title": "The magi, Egypt and Nazareth",
+          "range": "2:1-2:23"
+        }
+      ]
+    },
+    {
+      "id": "beginnings",
+      "title": "Preparation and the Galilean beginning",
+      "range": "3:1-4:25",
+      "subsections": [
+        {
+          "id": "john-baptism",
+          "title": "John the Baptist and Jesus's baptism",
+          "range": "3:1-3:17"
+        },
+        {
+          "id": "temptation-galilee",
+          "title": "The temptation and the call in Galilee",
+          "range": "4:1-4:25"
+        }
+      ]
+    },
+    {
+      "id": "sermon-mount",
+      "title": "The Sermon on the Mount",
+      "range": "5:1-7:29",
+      "subsections": [
+        {
+          "id": "beatitudes-law",
+          "title": "Beatitudes and the fulfilled law",
+          "range": "5:1-5:48"
+        },
+        {
+          "id": "hidden-piety",
+          "title": "Alms, prayer, fasting and trust",
+          "range": "6:1-6:34"
+        },
+        {
+          "id": "two-ways",
+          "title": "Judging, asking and the two ways",
+          "range": "7:1-7:29"
+        }
+      ]
+    },
+    {
+      "id": "works-mission",
+      "title": "Mighty works and the mission of the Twelve",
+      "range": "8:1-10:42",
+      "subsections": [
+        {
+          "id": "miracles",
+          "title": "Ten mighty works and the call of Matthew",
+          "range": "8:1-9:38"
+        },
+        {
+          "id": "mission-discourse",
+          "title": "The mission discourse",
+          "range": "10:1-10:42"
+        }
+      ]
+    },
+    {
+      "id": "response-parables",
+      "title": "Response, opposition and parables",
+      "range": "11:1-13:58",
+      "subsections": [
+        {
+          "id": "questions-opposition",
+          "title": "John's question and rising opposition",
+          "range": "11:1-12:50"
+        },
+        {
+          "id": "kingdom-parables",
+          "title": "Parables of the kingdom",
+          "range": "13:1-13:58"
+        }
+      ]
+    },
+    {
+      "id": "toward-jerusalem",
+      "title": "Toward the cross",
+      "range": "14:1-20:34",
+      "subsections": [
+        {
+          "id": "feedings-sea",
+          "title": "Feedings, the sea and tradition",
+          "range": "14:1-15:39"
+        },
+        {
+          "id": "confession-glory",
+          "title": "Peter's confession and the transfiguration",
+          "range": "16:1-17:27"
+        },
+        {
+          "id": "community-discourse",
+          "title": "The community discourse",
+          "range": "18:1-18:35"
+        },
+        {
+          "id": "road-jerusalem",
+          "title": "On the road to Jerusalem",
+          "range": "19:1-20:34"
+        }
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "title": "Jerusalem: temple and judgment",
+      "range": "21:1-25:46",
+      "subsections": [
+        {
+          "id": "entry-controversies",
+          "title": "Entry, temple and controversies",
+          "range": "21:1-22:46"
+        },
+        {
+          "id": "woes",
+          "title": "Woes on scribes and Pharisees",
+          "range": "23:1-23:39"
+        },
+        {
+          "id": "olivet-signs",
+          "title": "The Olivet discourse: signs of the end",
+          "range": "24:1-24:51"
+        },
+        {
+          "id": "olivet-parables",
+          "title": "Parables of readiness and the judgment",
+          "range": "25:1-25:46"
+        }
+      ]
+    },
+    {
+      "id": "passion",
+      "title": "Passion and resurrection",
+      "range": "26:1-28:20",
+      "subsections": [
+        {
+          "id": "passover-arrest",
+          "title": "Anointing, Passover, Gethsemane and arrest",
+          "range": "26:1-26:75"
+        },
+        {
+          "id": "trial-cross",
+          "title": "Trial before Pilate, crucifixion and burial",
+          "range": "27:1-27:66"
+        },
+        {
+          "id": "resurrection",
+          "title": "Resurrection and commission",
+          "range": "28:1-28:20"
+        }
+      ]
+    }
+  ]
+}
