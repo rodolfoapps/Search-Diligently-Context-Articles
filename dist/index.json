@@ -483,10 +483,12 @@
           "slug": "matthew",
           "unit": "chapter",
           "chapters": 28,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/matthew.json",
+          "chaptersWithContent": 28,
+          "complete": true,
+          "status": {
+            "draft": 28
+          }
         },
         {
           "name": "Mark",
