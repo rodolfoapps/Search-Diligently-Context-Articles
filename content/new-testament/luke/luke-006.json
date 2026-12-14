@@ -1,0 +1,276 @@
+{
+  "book": "Luke",
+  "chapter": 6,
+  "status": "draft",
+  "overview": "On one Sabbath the disciples rub ears of grain in their hands; on another Jesus heals a man's withered right hand while scribes and Pharisees watch for a charge against him. He spends a night in prayer on a mountain, and at daybreak chooses twelve and names them apostles. Coming down to a level place crowded with people from Judea, Jerusalem and the coast of Tyre and Sidon, he lifts his eyes on his disciples and speaks: four blessings and four woes, love for enemies, mercy like the Father's, no judging, good and bad trees, and two men who build houses.\n\nListen for the word “now.” The hungry and the weeping are blessed now, the full and the laughing are warned now (vv. 21, 25), and every line is spoken to “ye,” the people in front of him. The sermon closes on doing: whoever hears and does not do builds without a foundation (v. 49).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, the companion of Paul, who also wrote Acts (Against Heresies 3.1.1), and Latter-day Saint readers accept him as author. Many modern scholars leave the writer unnamed (see Luke 1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Most scholars date Luke about AD 80–90; some place it in the early 60s, before the death of Paul."
+    },
+    {
+      "label": "Date of events",
+      "text": "The Galilean ministry, about AD 28–30. Luke puts his sermon just after the choosing of the Twelve; Matthew gives his longer sermon first and names the Twelve later (Matthew 10)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The KJV's “second sabbath after the first” (v. 1) follows a rare word found in many later manuscripts; the SBL Greek text reads only “on a sabbath.” In v. 48 it reads “because it had been well built.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Grainfields and a synagogue in Galilee, then a mountain, then “the plain” (v. 17), literally a level place, where crowds gather from Judea, Jerusalem and the coast of Tyre and Sidon."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 12:1–14; Mark 2:23–3:6 (the Sabbaths); Matthew 10:2–4; Mark 3:13–19; Acts 1:13 (the Twelve); Matthew 5–7 (the sermon; see Matthew 5). 3 Nephi 12–14 follows Matthew's form. Restoration: the Joseph Smith Translation at vv. 29–30."
+    }
+  ],
+  "hermeneutics": "Blessings set against woes had a Jewish pattern before Jesus. The Epistle of Enoch, a section of 1 Enoch usually dated to the 2nd century BC, heaps woes on the rich and on those who tread down the lowly: “Woe to you, ye rich, for ye have trusted in your riches” (1 Enoch 94:8). It curses those who build their houses with sin, for from all their foundations they shall be overthrown (94:6–7), and it tells the suffering righteous to fear not (96:3). Luke's sermon strikes the same three notes: woe to the rich (v. 24), comfort for those who weep, and a house that falls for want of a foundation (v. 49).\n\nLending was a test of mercy. Ben Sira, writing in Jerusalem about 180 BC, urges loans to a neighbor in need and then admits the trouble: borrowers stall, repay half, and turn into enemies, so that many refused to lend, “fearing to be defrauded” (Sirach 29:4–7). Jesus asks his hearers to lend “hoping for nothing again” (v. 35). Ben Sira also promises that whoever is a father to the fatherless shall be as the son of the Most High (4:10); Luke's Jesus calls those who love and lend this way “the children of the Highest.”\n\nRoman moralists argued over the same giving. Seneca, writing On Benefits under Nero, says that whoever gives only to get a return was never giving, and he too points to the sun that rises on the wicked and the good (1.1; 4.26). Yet he holds that the wise man will not choose to give to the habitually ungrateful. The Greek word behind “thank” in vv. 32–34 is *charis*, the favor a benefactor gave and the gratitude he expected back. Jesus asks three times what *charis* such giving earns, and answers that God is kind to the unthankful (v. 35).",
+  "breakdown": [
+    {
+      "range": "6:1-5",
+      "label": "Grain plucked on the Sabbath: the Son of man is Lord"
+    },
+    {
+      "range": "6:6-11",
+      "label": "A withered right hand restored in the synagogue"
+    },
+    {
+      "range": "6:12-16",
+      "label": "A night of prayer: twelve named apostles"
+    },
+    {
+      "range": "6:17-19",
+      "label": "On a level place: crowds seek to touch him"
+    },
+    {
+      "range": "6:20-26",
+      "label": "Four blessings and four woes"
+    },
+    {
+      "range": "6:27-36",
+      "label": "Love your enemies: merciful as your Father"
+    },
+    {
+      "range": "6:37-42",
+      "label": "Judge not, give, and the beam in thine eye"
+    },
+    {
+      "range": "6:43-45",
+      "label": "Good trees, good fruit: the treasure of the heart"
+    },
+    {
+      "range": "6:46-49",
+      "label": "Lord, Lord: two builders and the flood"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "A sequence: two Sabbath disputes, the choosing of the Twelve, then the sermon. Inside the sermon, four blessings stand opposite four woes.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "6:1-11",
+        "text": "Two Sabbaths: grain and a withered hand"
+      },
+      {
+        "label": "2",
+        "ref": "6:12-19",
+        "text": "Prayer, the Twelve, and the crowds"
+      },
+      {
+        "label": "3",
+        "ref": "6:20-26",
+        "text": "Blessings and woes"
+      },
+      {
+        "label": "4",
+        "ref": "6:27-45",
+        "text": "Love, mercy, judging, fruit"
+      },
+      {
+        "label": "5",
+        "ref": "6:46-49",
+        "text": "Hearing and doing: two builders"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Blessings and woes (vv. 20–26)",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "6:20",
+              "text": "Blessed be ye poor: yours is the kingdom"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "6:24",
+              "text": "Woe unto you that are rich: your consolation"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "6:21",
+              "text": "Ye that hunger now: ye shall be filled"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "6:25",
+              "text": "Ye that are full: ye shall hunger"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "6:21",
+              "text": "Ye that weep now: ye shall laugh"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "6:25",
+              "text": "Ye that laugh now: ye shall mourn and weep"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "6:22-23",
+              "text": "Men hate you: so their fathers did to the prophets"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "6:26",
+              "text": "All speak well of you: so to the false prophets"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Four and four:** *makarios*, “blessed,” comes four times (vv. 20, 21 twice, 22) and *ouai*, “woe,” four times (vv. 24, 25 twice, 26). “Now” (*nyn*) stands in two blessings and two woes (vv. 21, 25).",
+      "**Thank:** *charis* comes three times in vv. 32–34, “what thank have ye?”, and v. 35 answers with God's kindness to the unthankful.",
+      "**Do:** *poieō*, “do,” comes 15 times, from the Pharisees' “why do ye” (v. 2) to “do not the things which I say” (v. 46) and the doer and non-doer of vv. 47–49."
+    ]
+  },
+  "unit": {
+    "current": "sermon-plain",
+    "notes": [
+      "The subsection is the whole chapter. Luke has followed Mark's order since 5:12; after the crowds of v. 19 he leaves Mark for the sermon and the stories of chapter 7, and rejoins him at the sower (8:4). The next verse closes the sermon: “when he had ended all his sayings” (7:1).",
+      "**Looking back and forward:** the blessings answer Mary's song, in which God fills the hungry and sends the rich away empty (1:53), and the Nazareth text of good tidings to the poor (4:18). The woe on the rich returns in Abraham's words to the rich man (16:25)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "c. 1831–1833",
+      "text": "The Latter-day Saint edition's footnote to v. 29 points to a revision in its appendix. Turning the other cheek becomes a comparison: “it is better to offer the other, than to revile again.” The next verse adds that it is better to let an enemy take these things than to contend with him, and promises that the Father who sees in secret will bring the wicked one into judgment.",
+      "cite": "JST Luke 6:29–30 (Appendix); Luke 6:29, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 98",
+      "date": "6 August 1833",
+      "text": "Footnote b to v. 29 points to a revelation given at Kirtland after a mob attacked the Saints in Missouri that July. It turns the other cheek into steps: if the Saints are smitten once and “bear it patiently and revile not,” they will be rewarded, and the reward grows a hundredfold and then fourfold again with each smiting borne. An enemy who keeps coming is in their hands, yet if they spare him they are rewarded for their righteousness.",
+      "cite": "D&C 98:23–31; Luke 6:29, footnote b"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 56",
+      "date": "15 June 1831",
+      "text": "A revelation at Kirtland applies both halves of Luke's sermon to the Church's own members. It pronounces woe on rich men who will not give their substance to the poor, and then woe on poor men whose hearts are not broken and whose hands are not stayed from other men's goods. Its blessing goes to the poor “who are pure in heart,” so that woe and blessing both turn on the heart.",
+      "cite": "D&C 56:16–18"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma",
+      "date": "c. AD 500",
+      "text": "A teaching of the sages praises those who are insulted and do not insult back, who hear themselves shamed and make no reply. Scripture says of them that they shall be “as the sun when he goeth forth in his might” (Judges 5:31). The same page defines revenge as refusing to lend an ax to a man who once refused you his sickle, and Rava says that whoever lets his grievances pass has his own sins passed over, close to Luke's pairing of forgiving and being forgiven (v. 37).",
+      "cite": "b. Yoma 23a"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Montefiore, a Liberal Jewish scholar, finds in Luke's blessings the outlook of the Psalms, where the poor are the righteous and the rich the wicked. He judges the woes “somewhat mechanical and late” and hears a dissonance between their contempt (vv. 24–26) and the idealism of love for enemies that follows at once (v. 27). He notes too that the woes and the saying on lending without return (vv. 34–35) have no parallel in Matthew.",
+      "cite": "The Synoptic Gospels, vol. 2, pp. 886–889"
+    },
+    {
+      "group": "early-christian",
+      "source": "Codex Bezae",
+      "date": "5th century",
+      "text": "This Greek and Latin manuscript adds a saying after v. 4 that no other Greek manuscript of Luke has. Seeing a man working on the Sabbath, Jesus tells him he is blessed if he knows what he is doing, but cursed and a transgressor of the law if he does not. The saying is absent from the KJV and the SBL text, and scholars differ over whether it preserves an early tradition.",
+      "cite": "Codex Bezae (D), Luke 6:4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of the Nazarenes, in Jerome",
+      "date": "c. AD 398",
+      "text": "Jerome reports that the gospel used by the Nazarenes made the man with the withered hand a mason, who asked Jesus to restore his health so that he need not “beg meanly for my food.” Only Luke says it was his right hand (v. 6). The Nazarene story draws out what its loss meant: a craftsman reduced to begging.",
+      "cite": "Jerome, Commentary on Matthew 12:13 (trans. M. R. James, 1924)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Arguing that Jesus belongs to the Creator of the Old Testament, Tertullian asks why he chose twelve. He answers with figures from the law: the twelve springs of Elim, the twelve gems on Aaron's priestly vestment, and the twelve stones Joshua took from the Jordan. Renaming Simon as Peter, he adds, follows the Creator who renamed Abram, Sarai and Oshea.",
+      "cite": "Against Marcion 4.13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Harmony of the Gospels",
+      "date": "c. AD 400",
+      "text": "Augustine asks whether Luke's sermon on a level place and Matthew's on the mountain are one. He allows two answers: two sermons, one given sitting on the mountain and one standing on the plain, or one sermon spoken from a level spot on the mountainside. He also weighs smaller differences, such as Luke's house struck by a stream alone, where Matthew has rain, floods and winds.",
+      "cite": "Harmony of the Gospels 2.19.43–47"
+    },
+    {
+      "group": "early-christian",
+      "source": "1 Clement and Polycarp",
+      "date": "c. AD 96; c. AD 110–140",
+      "text": "Two of the earliest Christian letters after the New Testament give these sayings in a form close to Luke's. Clement of Rome writes “Be merciful, that you may obtain mercy,” then runs through forgiving, judging, kindness and the measure. Polycarp's letter to the Philippians gives a similar chain and adds the blessing on the poor, ending with the kingdom of God as Luke 6:20 does. Neither names a written Gospel, and scholars debate whether they drew on Luke or on sayings passed on by word of mouth.",
+      "cite": "1 Clement 13:2; Polycarp, Philippians 2:3"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Luke 6 (KJV/LDS edition, churchofjesuschrist.org study page HTML, Dec 2026): heading, footnotes 12a–b, 13a, 20b, 24b, 29a–b, 37a, 38b, 40a, 41a, 46b; JST Luke 6:29–30 (Appendix page)",
+      "SBL Greek New Testament (MorphGNT SBLGNT) via scripts/tools/grk.py; KJV via scripts/tools/showv.py",
+      "1 Enoch 94:6–8; 96:1–5, trans. R. H. Charles (Wikisource, The Book of Enoch); Wikipedia 'Book of Enoch' for the Epistle's date and 4Q212",
+      "Sirach 4:10; 29:4–7 (KJV Apocrypha, ebible.org)",
+      "Seneca, On Benefits 1.1; 4.25–26 (trans. Aubrey Stewart, Project Gutenberg 3794)",
+      "b. Yoma 23a (Sefaria, William Davidson edition)",
+      "C. G. Montefiore, The Synoptic Gospels (1909), vol. 2, pp. 886–889 (archive.org cu31924092360480)",
+      "Codex Bezae addition at Luke 6:4/5 (Wikipedia 'Codex Bezae', citing Perowne 1893; secondary)",
+      "Jerome, Commentary on Matthew 12:13, Gospel of the Nazarenes fragment (M. R. James, The Apocryphal New Testament, 1924, earlychristianwritings.com)",
+      "Tertullian, Against Marcion 4.13 (ANF 3, newadvent 03124)",
+      "Augustine, Harmony of the Gospels 2.19.43–47 (NPNF 1/6, newadvent 1602219)",
+      "1 Clement 13:2 (newadvent 1010); Polycarp, Philippians 2:3 (newadvent 0136); Irenaeus, Against Heresies 3.1.1 (newadvent 0103301)",
+      "D&C 56:16–18 and 98:23–31 with section headings (showv.py; churchofjesuschrist.org)"
+    ],
+    "checks": [
+      "VERIFIED (grk.py --book Luke): makarios 4 in Luke 6 (6:20, 21×2, 22); ouai 4 (6:24, 25×2, 26); nyn 4 (6:21×2, 25×2); charis 3 (6:32, 33, 34); poieō 15 occurrences in 13 verses (6:2, 3, 10, 11, 23, 26, 27, 31×2, 33, 43×2, 46, 47, 49); sabbaton 6; agapaō 6; echthros 2 (6:27, 35).",
+      "VERIFIED (SBLGNT): 6:1 has en sabbatō without deuteroprōtō; 6:48 reads dia to kalōs oikodomēsthai autēn (KJV 'for it was founded upon a rock').",
+      "VERIFIED (showv / KJV): 6:6 'right hand' (Luke only; Mark 3:1 and Matt 12:10 have 'a hand'); 6:17 'stood in the plain'; 6:35 'lend, hoping for nothing again… children of the Highest… kind unto the unthankful'; 6:46 'do not the things which I say'; 7:1 'when he had ended all his sayings'; 1:53; 4:18; 16:25.",
+      "VERIFIED (churchofjesuschrist.org): footnote 29a to JST Luke 6:29–30, text checked on the JST appendix page ('it is better to offer the other, than to revile again'; 'shall bring that wicked one into judgment'); footnote 29b to Alma 43:46 and D&C 98:23.",
+      "VERIFIED (showv; section headings): D&C 98 Kirtland 6 August 1833, after the Missouri persecution; 98:23 'bear it patiently and revile not', 98:25 hundred-fold, 98:26 doubled four-fold, 98:30 spare him and be rewarded. D&C 56 Kirtland 15 June 1831; 56:16–18 wording checked ('who are pure in heart').",
+      "VERIFIED (Wikisource, Charles): 1 Enoch 94:6–7 (build their houses with sin; from all their foundations overthrown); 94:8 'Woe to you, ye rich, for ye have trusted in your riches'; 96:3 'fear not, ye that have suffered'. VERIFIED (secondary): the Epistle of Enoch (chs. 92–105) usually dated 2nd century BC (Wikipedia).",
+      "VERIFIED (ebible KJV Apocrypha): Sirach 29:4–7 (borrowers stall, repay half, make an enemy; 'fearing to be defrauded'); 4:10 'as the son of the most High'. Ben Sira's date about 180 BC is the standard dating.",
+      "VERIFIED (Gutenberg 3794): Seneca On Benefits 1.1 (bestowing in order to receive); 4.26 (the sun rises upon the wicked as well as the good) and the qualification about the habitually ungrateful. Written under Nero (standard dating, c. AD 56–64).",
+      "VERIFIED (Sefaria): b. Yoma 23a baraita (insulted and not insulting; Judges 5:31 'as the sun'); the sickle and ax illustration of revenge; Rava on forgoing one's reckonings.",
+      "VERIFIED (archive.org): Montefiore vol. 2 pp. 886–889 — Psalmist's viewpoint, woes 'somewhat mechanical and late', 'certain dissonance' between vv. 24–26 and 27ff., and vv. 24–26, 34–35 not in Matthew.",
+      "VERIFIED (secondary): Codex Bezae's Sabbath-worker saying after Luke 6:4 (Wikipedia citing Perowne 1893); not quoted directly because translations vary.",
+      "VERIFIED (James 1924): Nazarene gospel in Jerome on Matt 12:13: the man was a mason; 'that I may not beg meanly for my food'.",
+      "VERIFIED (newadvent): Tertullian AM 4.13 (twelve springs of Elim, Aaron's twelve gems, Joshua's twelve stones; renaming Simon like Abram, Sarai, Oshea). Augustine Harmony 2.19.43–47 (two sermons or a level place on the mountain; Luke's house struck by the stream only). 1 Clement 13:2 and Polycarp Phil. 2:3 wording checked. Irenaeus AH 3.1.1 checked.",
+      "CLASH CHECK (content/): matthew-005–007 hold the Sermon on the Mount and 3 Nephi 12–14 (pointed to, not repeated); matthew-012 holds the Sabbath disputes (m. Shabbat 7:2, CD 11, b. Yoma 85, Justin Dial. 69, Augustine, Chrysostom) — none reused; deuteronomy-023 and 1-samuel-021 hold the grain-plucking and shewbread background; leviticus-022 uses Targum Ps.-Jonathan on Luke 6:36 (not used); isaiah-039 uses Tertullian AM 4.15 on the woes, so AM 4.13 is used here; jeremiah-009 uses 1 Clement 13:1 (13:2 here); proverbs-019 uses Sirach 29:1, 8–11 (29:4–7 and 4:10 here); luke-012 uses 1 Enoch 97:8–10 (94 and 96 here); 2-samuel-016 cites D&C 98:23 only as a footnote. Seneca, b. Yoma 23a, Bezae at 6:4, Jerome's mason, Augustine Harmony 2.19, AM 4.13 and D&C 56:16–18 appear nowhere else in content/.",
+      "REVIEWER NOTE: Matthew 5–7 is the home of the sermon; this file keeps to what is distinct in Luke (woes, 'now', charis, lending, the level place, the Twelve before the sermon). The outline's sermon-plain subsection (6:1–49) also holds the Sabbath disputes and the choosing of the Twelve."
+    ]
+  }
+}
