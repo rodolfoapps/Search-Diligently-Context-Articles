@@ -495,20 +495,24 @@
           "slug": "mark",
           "unit": "chapter",
           "chapters": 16,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/mark.json",
+          "chaptersWithContent": 16,
+          "complete": true,
+          "status": {
+            "draft": 16
+          }
         },
         {
           "name": "Luke",
           "slug": "luke",
           "unit": "chapter",
           "chapters": 24,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/luke.json",
+          "chaptersWithContent": 24,
+          "complete": true,
+          "status": {
+            "draft": 24
+          }
         },
         {
           "name": "John",
