@@ -1,0 +1,204 @@
+{
+  "book": "Matthew",
+  "chapter": 2,
+  "status": "draft",
+  "overview": "Wise men from the east arrive in Jerusalem asking where the newborn King of the Jews is, for they have seen his star. Herod is troubled, learns from the chief priests and scribes that the Christ is to be born in Bethlehem, and sends the visitors on, asking them to report back. The star leads them to the house, where they worship the child and give gold, frankincense and myrrh, and a dream sends them home another way. Warned in a dream, Joseph takes the child and his mother to Egypt, and Herod kills the boys of Bethlehem. After Herod dies, Joseph brings the family back and settles in Nazareth.\n\nEach move is tied to scripture by place: Bethlehem, Egypt, Ramah, Nazareth. The last has no verse to point to. Matthew credits it to “the prophets” in general, the only quotation he introduces that way.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The apostle Matthew by early tradition (see Matthew 1); most modern scholars treat the author as anonymous."
+    },
+    {
+      "label": "Date written",
+      "text": "First of the Gospels in the traditional view; about AD 80–90 in the majority scholarly view."
+    },
+    {
+      "label": "Date of events",
+      "text": "Before Herod's death, which Josephus places after an eclipse of the moon and before a Passover (Antiquities 17.6.4; 17.9.3), usually dated 4 BC. The order of v. 16 may put the birth a year or two earlier."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem; Bethlehem, a few miles south; Egypt; Nazareth in Galilee, where Herod's son Antipas ruled."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Luke 2:1–39 (birth at Bethlehem and return to Nazareth, with no magi or Egypt). JST Matthew 3:1–26. Helaman 14:5 and 3 Nephi 1:21 (a new star)."
+    }
+  ],
+  "hermeneutics": "To Greek readers the *magoi* were Persian priests and readers of dreams. Herodotus lists the Magi as a tribe of the Medes and tells how they warned King Astyages that his daughter's child would rule in his place, so the king ordered the newborn Cyrus killed (Histories 1.101, 107–108). In AD 66 the Armenian king Tiridates, whom Pliny calls a magus, came to Rome with magi in his train, knelt to Nero and said he had come to worship him as he worshipped Mithras; he went home by a different route (Pliny, Natural History 30.16–17; Dio 63.5, 7). Matthew's readers knew both pictures: sages who read the signs of kings, and a king who tries to kill a child.\n\nV. 16 fits Herod's last years. Josephus says he had his son Antipater executed five days before his own death, and in his final illness ordered the leading men of the nation shut in the hippodrome to be killed when he died (Antiquities 17.6.5; 17.8.1). His son Archelaus opened his reign with a massacre of about three thousand at Passover and was later banished by Augustus to Vienne in Gaul (17.9.3; 17.13.2). Joseph's fear of him (v. 22) matches that record. Nazareth was too small for the Old Testament, Josephus or the Mishnah to name; the first Jewish mention is a priestly list from Caesarea of the 3rd–5th century AD.\n\nA comet could be read in Rome as a sign that the ruler would change. Tacitus says that when a comet appeared under Nero, the crowd read it that way and began to discuss a successor (Annals 14.22). The magi read their star the same way. Modern proposals include Kepler's Jupiter–Saturn conjunction of 7 BC and a new object Chinese astronomers saw in 5 BC; Matthew's star goes before the travelers and stands over one house (v. 9).",
+  "breakdown": [
+    {
+      "range": "2:1-2",
+      "label": "Wise men ask for the newborn King of the Jews"
+    },
+    {
+      "range": "2:3-8",
+      "label": "Herod consults the scribes: Bethlehem, from Micah"
+    },
+    {
+      "range": "2:9-12",
+      "label": "The star, the house, the gifts; home another way"
+    },
+    {
+      "range": "2:13-15",
+      "label": "Flight into Egypt: “Out of Egypt have I called my son”"
+    },
+    {
+      "range": "2:16-18",
+      "label": "Boys of Bethlehem killed; Rachel weeping (SBLGNT lacks “lamentation”)"
+    },
+    {
+      "range": "2:19-21",
+      "label": "Herod dead: the family returns to Israel"
+    },
+    {
+      "range": "2:22-23",
+      "label": "Archelaus feared; Nazareth: “He shall be called a Nazarene”"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern of mirroring; the chapter moves in sequence through four scenes, each closing on scripture tied to a place. Dreams move the story between them.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "2:1-12",
+        "text": "Bethlehem: “thou Bethlehem … not the least” (Micah 5:2)"
+      },
+      {
+        "label": "2",
+        "ref": "2:13-15",
+        "text": "Egypt: “Out of Egypt have I called my son” (Hosea 11:1)"
+      },
+      {
+        "label": "3",
+        "ref": "2:16-18",
+        "text": "Ramah: Rachel weeping for her children (Jeremiah 31:15)"
+      },
+      {
+        "label": "4",
+        "ref": "2:19-23",
+        "text": "Nazareth: “He shall be called a Nazarene” (the prophets)"
+      }
+    ],
+    "notes": [
+      "**Dreams:** Matthew uses *onar*, “dream,” six times (1:20; 2:12, 13, 19, 22; 27:19); Mark, Luke, John and Acts never use it. Four of the six fall here, and each sets the magi or the family on a new road.",
+      "**The young child and his mother:** the pair comes five times (vv. 11, 13, 14, 20, 21). Joseph acts on every command, but the chapter never calls him the child's father.",
+      "**Moses:** “they are dead which sought the young child's life” (v. 20) repeats the Lord's words to Moses in Midian, “all the men are dead which sought thy life” (Exodus 4:19), and a king killing Israel's boys recalls Pharaoh (Exodus 1:22)."
+    ]
+  },
+  "unit": {
+    "current": "magi-egypt",
+    "notes": [
+      "Chapter 2 closes the infancy account (1:1–2:23). Chapter 1 answered who the child is; this chapter answers where he comes from, ending in Nazareth so that 3:13 can bring Jesus “from Galilee.” The scene then jumps to John the Baptist and an adult Jesus.",
+      "**Looking forward:** the title “King of the Jews” (v. 2) does not return until the trial and the cross (27:11, 29, 37), and Herod's son Antipas, who rules Galilee unnamed here, beheads John the Baptist in 14:1–12. Jesus leaves Nazareth for Capernaum in 4:13."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Helaman 14; 3 Nephi 1",
+      "date": "about 6 BC and AD 1 (edition's dating); published 1830",
+      "text": "Samuel the Lamanite, preaching from the wall of Zarahemla, gives signs of Christ's birth: a night without darkness and “a new star … such an one as ye never have beheld.” Five years later, as unbelievers set a day to kill those who expect the sign, the Book of Mormon reports that the star appeared. The Latter-day Saint edition's footnote on “his star” (v. 2) points to both passages, so the star is seen by people far from Judea in both accounts.",
+      "cite": "Helaman 14:2–5; 3 Nephi 1:9, 15–21; Matthew 2:2c footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Matthew 3:2, 19",
+      "date": "1831–1833",
+      "text": "In Joseph Smith's revision the magi ask for the child born “the Messiah of the Jews,” and in v. 19 the angel appears to Joseph in a vision. The revision's longer rewording of vv. 4–6, where Herod fears but does not believe the prophets, is discussed with Micah 5.",
+      "cite": "Matthew 2:2a, 19a footnotes; JST Matthew 3:4–6"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Matthew 3:24–26",
+      "date": "1831–1833",
+      "text": "After v. 23 the revision adds three verses on the years in Nazareth. Jesus grew up with his brethren, waxed strong and waited on the Lord for his ministry; he served under his father and “needed not that any man should teach him.” After many years the hour of his ministry drew near. The addition bridges the silence between this chapter and John's preaching in chapter 3.",
+      "cite": "JST Matthew 3:24–26; Matthew 2:23c footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Jerusalem Talmud, Berakhot",
+      "date": "c. AD 400",
+      "text": "A Jew plowing near Arbel hears from a passing Arab that the temple has been destroyed and that King Messiah has just been born: his name is Menahem son of Hezekiah, and he lives in the royal city of Bethlehem in Judea. When the man comes later to visit, the mother says winds carried the child away from her arms. Like Matthew, the story ties the Messiah's birth to Bethlehem and has the child taken out of reach, though it places the birth on the day of the temple's fall.",
+      "cite": "y. Berakhot 2:4 (5a)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "compiled c. AD 500",
+      "text": "Uncensored texts tell that when King Yannai was killing the sages, Yehoshua ben Perahyah fled to Alexandria in Egypt with Jesus his student, who was later rejected by his teacher. Yannai reigned a century before Jesus, and scholars debate whether the story refers to him at all; some read it as a garbled echo of the flight into Egypt. Other passages link the same figure to magic brought out of Egypt (b. Shabbat 104b), the charge Celsus also makes (below).",
+      "cite": "b. Sanhedrin 107b; b. Shabbat 104b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ignatius of Antioch, To the Ephesians",
+      "date": "c. AD 110",
+      "text": "Ignatius describes a star that shone above all the other stars, with light beyond words, while the sun and moon and the rest formed a chorus around it. Its appearance, he says, broke the power of the old order: “every kind of magic was destroyed.” The magi of v. 1 come to a child whose star ends their own art, a theme Tertullian takes further (below).",
+      "cite": "Ephesians 19"
+    },
+    {
+      "group": "early-christian",
+      "source": "Protevangelium of James",
+      "date": "c. AD 150",
+      "text": "This early story retells the visit with the star so bright that the other stars could not be seen. When Herod's men search for the children, Mary wraps the baby and hides him in an ox-stall, and Elizabeth flees to the hills with the infant John, where a mountain opens to hide them. The story extends v. 16's danger to John's family, which Matthew does not mention.",
+      "cite": "Protevangelium 21–22"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus gives the classic reading of the three gifts in v. 11. Myrrh was for the one who would die and be buried for the human race, gold for a king whose kingdom has no end, and frankincense for God, made known in Judea. Most later Christian preaching on the gifts follows this pattern.",
+      "cite": "Against Heresies 3.9.2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On Idolatry",
+      "date": "c. AD 200",
+      "text": "Asked whether the magi's visit excuses Christians who practice astrology, Tertullian says no. Astrology was allowed only until the gospel, and the magi's gifts marked the close of worldly sacrifice and glory. Their going home “by another way” (v. 12) meant they should no longer walk in their old path.",
+      "cite": "On Idolatry 9"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Matthew",
+      "date": "c. AD 390",
+      "text": "Chrysostom argues that the star was no ordinary star but an invisible power in that form. It moved from north to south, the direction from Persia to Palestine, where stars run east to west; it shone at midday, outshining the sun; and it appeared, hid itself and appeared again, then stood still over the child's place. He reads every detail of vv. 2 and 9 against astronomy.",
+      "cite": "Homilies on Matthew 6.3"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Macrobius, Saturnalia",
+      "date": "early 5th century AD",
+      "text": "In a collection of the emperor Augustus' jokes, the Latin writer Macrobius reports that when Augustus heard that among the boys under two whom Herod had ordered killed in Syria his own son had also died, he said it was better to be Herod's pig than his son. The joke works because Herod, keeping Jewish law, would not kill a pig. No other non-Christian writer mentions the killing of the infants, and scholars debate whether Macrobius drew on Christian tradition and merged it with Herod's executions of his sons.",
+      "cite": "Saturnalia 2.4.11"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Celsus, in Origen's Against Celsus",
+      "date": "c. AD 175; Origen c. AD 248",
+      "text": "Celsus mocks vv. 13–15: why carry the infant to Egypt to escape murder, when a god should not fear death, and could the great God not keep his son safe at home? Elsewhere he says Jesus later worked for hire in Egypt and learned the magical powers the Egyptians prized. Origen answers that one who had truly taken a human body should not expose himself to death before its time, and that being guided by an angel in a dream is not absurd.",
+      "cite": "Against Celsus 1.38, 66"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Matthew 2 (KJV/LDS edition, churchofjesuschrist.org study page HTML, Dec 2026); JST appendix, JST Matthew 3 (churchofjesuschrist.org)",
+      "SBL Greek New Testament (MorphGNT SBLGNT) via scripts/tools/grk.py",
+      "Herodotus 1.101, 107–108 (Macaulay, Project Gutenberg 2707); Pliny, NH 30.16–17 (Latin, LacusCurtius); Cassius Dio 63.5, 7 (Cary, LacusCurtius); Tacitus, Annals 14.22 (LacusCurtius); Macrobius, Saturnalia 2.4.11 (Latin, LacusCurtius)",
+      "Josephus, Antiquities 17.6.4–5, 17.8.1, 17.9.3, 17.13.2 (Whiston, Project Gutenberg 2848)",
+      "y. Berakhot 2:4 (Guggenheimer, Sefaria); b. Sanhedrin 107b; b. Shabbat 104b (Sefaria)",
+      "Ignatius, Ephesians 19; Protevangelium 21–22; Irenaeus, AH 3.9.2; Tertullian, On Idolatry 9; Chrysostom, Hom. Matt. 6; Origen, Contra Celsum 1 (ANF/NPNF, newadvent.org)",
+      "Caesarea priestly-courses inscription: Avi-Yonah, IEJ 12 (1962); Inscriptions of Israel/Palestine CAES0684",
+      "Kepler and the 7 BC conjunction; 5 BC Far Eastern record: secondary summaries (Hughes et al.; astro.rug.nl, Star of Bethlehem)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py): onar 6x in Matthew (1:20; 2:12, 13, 19, 22; 27:19), 0 in Mark, Luke, John, Acts; astēr 4x in ch. 2 (vv. 2, 7, 9, 10); 2:23 ‘dia tōn prophētōn’ (plural) with hoti and no other formula quotation in Matthew credits ‘the prophets’ in general; 2:18 lacks KJV ‘lamentation, and’ (SBLGNT: klauthmos kai odyrmos polys); basileus tōn Ioudaiōn 2:2; 27:11, 29, 37.",
+      "VERIFIED (KJV/LDS text, showv.py): Matthew 2:1–23 (‘young child’ with ‘mother’ vv. 11, 13, 14, 20, 21); 3:13; 4:13; 14:1–12; 27:11, 29, 37; Exodus 1:22; 4:19; Micah 5:2; Hosea 11:1; Jeremiah 31:15; Luke 2:1–39; Helaman 14:2–5; 3 Nephi 1:9, 15–21.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘The wise men are directed by a star to Jesus—Joseph takes the child to Egypt—Herod slays the children in Bethlehem—Jesus is taken to Nazareth to dwell.’ Footnotes 2a ‘JST Matt. 3:2 … Where is the child that is born, the Messiah of the Jews? …’; 2c Hel. 14:5 (1–2, 5); 3 Ne. 1:21; 4a JST Matt. 3:4–6 (Appendix); 19a ‘JST Matt. 3:19 … vision …’; 23a 1 Ne. 11:13; 23c JST Matt. 3:24–26 (Appendix). JST 3:24–26 text checked in the JST appendix. Helaman 14 ‘About 6 B.C.’; 3 Nephi 1 ‘About A.D. 1–4.’",
+      "VERIFIED (online texts, Dec 2026): Herodotus 1.101 (Magians among the Median tribes), 1.107–108 (Magian interpreters of dreams; Astyages seeks to destroy the child); Pliny NH 30.16–17 (‘Magus ad eum Tiridates venerat … Magos secum adduxerat’); Dio 63.5.2 (‘I have come to thee, my god, to worship thee as I do Mithras’), 63.7.1 (did not return by the route he came); Tacitus Ann. 14.22 (comet ‘boding change to monarchies’; talk of Rubellius Plautus); Josephus Ant. 17.6.4 (eclipse), 17.6.5 (principal men shut in the hippodrome), 17.8.1 (died the fifth day after Antipater was slain), 17.9.3 (three thousand slain at Passover), 17.13.2 (banished to Vienna in Gaul, tenth year); Macrobius Sat. 2.4.11 (‘inter pueros quos in Syria Herodes … intra bimatum iussit interfici filium quoque eius occisum … Melius est Herodis porcum esse quam filium’); y. Berakhot 2:4 (Arbel; an Arab; Menahem son of Hizqiah; king's palace in Bethlehem in Judea; storms took him); b. Sanhedrin 107b (Yannai; Yehoshua ben Perahya and Jesus his student to Alexandria); b. Shabbat 104b (ben Stada took magic out of Egypt); Ignatius Eph. 19 (star above all stars; ‘every kind of magic was destroyed’); Protevangelium 21 (star obscuring the other stars), 22 (ox-stall; Elizabeth and John hidden in the mountain); Irenaeus AH 3.9.2 (myrrh, gold, frankincense); Tertullian Idol. 9 (astrology allowed until the gospel; ‘by another way … not walk in their ancient path’); Chrysostom Hom. Matt. 6.3 (north to south; midday; appearing and hiding); Origen C. Cels. 1.38 (served for hire in Egypt, miraculous powers), 1.66 (why conveyed into Egypt; a God afraid of death; Origen: not to expose Himself unseasonably to the danger of death; dreams). b. Sanhedrin 107b continues with the student ostracized by his teacher.",
+      "VERIFIED (secondary): Caesarea inscription found 1962 (Avi-Yonah), line restored as the 18th course Hapizzez at Nazareth, dated 3rd–5th century AD (IIP); Nazareth's absence from the OT is checked, its absence from Josephus and the Mishnah is the standard scholarly statement. Kepler proposed the 7 BC Jupiter–Saturn conjunction in Pisces; a 5 BC object from Far Eastern records is a modern proposal (Humphreys 1991). Tiridates was king of Armenia (Dio 63.5 ‘King of Armenia I now declare thee’). Debate over Macrobius' dependence on Christian tradition, and the absence of the massacre from Josephus and other non-Christian writers, stated generally.",
+      "REVIEWER NOTE: the reading of b. Sanhedrin 107b as an echo of the flight to Egypt is one scholarly view, stated as such; the passage is late and its referent disputed.",
+      "CLASH CHECK (grep content/, Dec 2026): micah-005 uses JST Matthew 3:4–6, Targum and Rashi on Micah 5:2, Justin 1 Apol. 34 and Origen C. Cels. 1.51 (cave); here JST 3:4–6 is one cross-referencing clause. hosea-011 uses Matthew 2:15, Jerome Letter 57 and Chrysostom Hom. 8; here Hosea only as a Structure row. jeremiah-031 uses Matthew 2:16–18, Justin Dial. 78 and Lamentations Rabbah; here Jeremiah only as a Structure row. numbers-024 uses the star of Num 24:17 with Justin Dial. 106 and Origen C. Cels. 1.59–60; not used here. isaiah-011 uses Jerome Letter 57.7 on netser and the Nazarene; here the Nazarene question is stated in Overview only. exodus-004 uses Matthew 2:15 with Exodus 4:22; Exodus 4:19 (‘they are dead’) is unused elsewhere. 2-chronicles-024 uses Protevangelium 23–24 (Zacharias); here chs. 21–22. Herodotus 1.101–108, Tiridates, Tacitus 14.22, Macrobius, y. Berakhot 2:4, Ignatius Eph. 19, Irenaeus 3.9.2, Tertullian Idol. 9, Chrysostom Hom. 6.3, C. Cels. 1.38, 66, Helaman 14:5 and JST 3:24–26 unused elsewhere. b. Sanhedrin 107b is used in 2-kings-005 to -008 and 2-samuel-005 for other passages (Gehazi; David's reign); the Yehoshua ben Perahya story is not used there. matthew-001 (same writer) uses b. Shabbat 104b for the birth; here only its Egypt clause."
+    ]
+  }
+}

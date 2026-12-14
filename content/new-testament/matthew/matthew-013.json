@@ -1,0 +1,255 @@
+{
+  "book": "Matthew",
+  "chapter": 13,
+  "status": "draft",
+  "overview": "Jesus sits in a boat and teaches the crowd on the shore in parables: a sower whose seed falls on four kinds of ground, wheat sown over with tares, a mustard seed, and leaven hidden in meal. To the disciples he explains why he speaks this way, quoting Isaiah 6, and interprets the sower. In the house he explains the tares and adds the treasure in a field, the pearl of great price, the dragnet, and the scribe who brings out of his treasure things new and old. Then, in his own country, the neighbours ask where the carpenter's son got such wisdom and name his mother and brothers.\n\nThe stony ground and the hometown share a verb. The hearer with no root “is offended” when trouble comes (v. 21), and in Nazareth “they were offended in him” (v. 57), the same Greek word. The chapter of parables about hearing ends with a town that hears and does not receive.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "By tradition the apostle Matthew (see ch. 1), as Latter-day Saint readers also hold; most modern scholars think of an anonymous Jewish-Christian author who used Mark."
+    },
+    {
+      "label": "Date written",
+      "text": "By early tradition the first Gospel (Irenaeus); most scholars date it about AD 80–90, some before AD 70."
+    },
+    {
+      "label": "Date of events",
+      "text": "The Galilean ministry, about AD 28–30; “the same day” (v. 1) as the controversies of ch. 12."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The critical Greek text lacks “of the world” in v. 35 and “Jesus saith unto them” and “Lord” in v. 51, and names the third brother Joseph where the KJV has Joses (v. 55)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The shore of the Sea of Galilee and a house nearby (vv. 1, 36), then the synagogue of “his own country,” Nazareth (v. 54; 2:23)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Mark 4:1–34; 6:1–6; Luke 8:4–15; 13:18–21; 4:16–30. The tares, treasure, pearl, net and householder are found only in Matthew. D&C 86:1–7 (the tares); JST Matthew 13:10–11, 21, 29, 39–44, 49–51."
+    }
+  ],
+  "hermeneutics": "The Hebrew *mashal* covered proverb, riddle and story alike. Ezekiel is told to “put forth a riddle, and speak a parable” (Ezekiel 17:2), and v. 35 quotes Psalm 78:2, where parable stands beside “dark sayings.” The rabbis of the following centuries left hundreds of such stories, and most come with an application spelled out after them, the *nimshal*, often opening with “so too.” Those collections are later than Matthew, but the shape is the same as vv. 18–23, 37–43 and 49–50, where a story is told and then applied point by point. Only Matthew among the Gospels gives two parables full explanations.\n\nThe Roman writer Varro, in his farming handbook of 37 BC, says the same seed yields tenfold in one district and fifteenfold in another, and that a hundred to one is reported around Sybaris in Italy, near Gadara in Syria, and in Byzacium in Africa. Isaac's hundredfold harvest was a mark of God's blessing (Genesis 26:12). A hearer who farmed would take thirtyfold as a good year and a hundredfold as the best land anyone had heard of, and the good ground of v. 8 bears both.\n\nSowing weeds in an enemy's field was a known wrong. A Roman legal text, Ulpian citing the jurist Celsus, discusses the case of someone who sows darnel or wild oats in another man's crop to spoil it, and allows the owner or tenant to sue (Digest 9.2.27.14). The tares (*zizania*) of vv. 24–30 are usually taken to be darnel, a grass that looks like wheat until it heads. The servants' wish to pull them, and the master's caution, fit a field where the two could not yet be told apart.",
+  "breakdown": [
+    {
+      "range": "13:1-9",
+      "label": "By the sea: the parable of the sower"
+    },
+    {
+      "range": "13:10-17",
+      "label": "Why parables: seeing and hearing, Isaiah 6"
+    },
+    {
+      "range": "13:18-23",
+      "label": "The sower explained: four kinds of hearers"
+    },
+    {
+      "range": "13:24-30",
+      "label": "The wheat and the tares"
+    },
+    {
+      "range": "13:31-35",
+      "label": "Mustard seed and leaven; parables fulfil Psalm 78"
+    },
+    {
+      "range": "13:36-43",
+      "label": "In the house: the tares explained"
+    },
+    {
+      "range": "13:44-46",
+      "label": "Treasure hid in a field; the pearl of great price"
+    },
+    {
+      "range": "13:47-50",
+      "label": "The net cast into the sea"
+    },
+    {
+      "range": "13:51-52",
+      "label": "The householder's treasure, new and old"
+    },
+    {
+      "range": "13:53-58",
+      "label": "Without honour in his own country"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two panels, one for the crowd by the sea and one for the disciples in the house, with matching parables. Wenham (1979) counts eight parables and argues for a chiastic arrangement; the pairs shown here are the clearest matches.",
+    "frame": {
+      "open": {
+        "ref": "13:1-2",
+        "text": "He sits in a ship; the multitude on the shore"
+      },
+      "close": {
+        "ref": "13:51-53",
+        "text": "“Have ye understood?” The householder; he departs"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "13:3-23",
+          "text": "The sower, with its explanation"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "13:36-43",
+          "text": "The tares explained"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "13:24-30",
+          "text": "Tares: separation at the harvest"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "13:47-50",
+          "text": "The net: separation at the end"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "13:31-33",
+          "text": "Twin parables: mustard seed (a man), leaven (a woman)"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "13:44-46",
+          "text": "Twin parables: treasure and pearl"
+        }
+      }
+    ],
+    "notes": [
+      "**The hinge:** vv. 34–35 close the public half with a fulfilment of Psalm 78:2, and v. 36 moves into the house.",
+      "**Understand:** the verb *syniēmi* comes six times (vv. 13, 14, 15, 19, 23, 51), two-thirds of its nine uses in Matthew. The crowd hears without understanding; the good ground understands; the disciples answer “Yea.”",
+      "**Matching endings:** the tares and the net end with the same line, a furnace of fire and wailing and gnashing of teeth (vv. 42, 50). “Treasure” links the field (v. 44) to the householder (v. 52).",
+      "**Kingdom:** “kingdom” comes twelve times and “parable” twelve times; “is like” opens six sayings from v. 31 on."
+    ]
+  },
+  "unit": {
+    "current": "kingdom-parables",
+    "notes": [
+      "The parables are Matthew's third discourse, closed by the formula “when Jesus had finished these parables” (v. 53; compare 7:28; 11:1). Verses 53–58 begin the next stretch of narrative, but they belong with the discourse: the hometown is the stony ground the parables describe.",
+      "**Looking back and forward:** the hidden and revealed things of 11:25 return in vv. 11 and 35. The separation of the good from the bad at the end returns in the sheep and the goats (25:31–46), and Isaiah 6:9–10 is quoted again for unbelief in John 12:40 and Acts 28:26–27."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 86 and 101",
+      "date": "6 December 1832; December 1833",
+      "text": "A revelation received while Joseph Smith was revising the Bible explains the tares. The field was the world and the apostles were the sowers; after they fell asleep, Babylon sowed tares that choked the wheat and drove the church into the wilderness. In the last days the angels wait to reap, but the Lord says to let both grow until the harvest is fully ripe, then gather the wheat first. D&C 101 says the Saints will be gathered “according to the parable of the wheat and the tares.”",
+      "cite": "D&C 86:1–7; 101:65–66"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "translated 1831–33; printed 1867",
+      "text": "The Joseph Smith Translation makes the same change in v. 30: the wheat is gathered into the barn first, and the tares are bound to be burned. In the explanation it glosses the end of the world as the destruction of the wicked and the reapers as messengers sent of heaven, gathering before the Son of man comes. In the net it adds that “the world is the children of the wicked,” and the bad are cast out into the world to be burned.",
+      "cite": "JST Matthew 13:29, 39–44, 49–51 (KJV 13:30, 39–42, 49–50)"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, letter to the elders",
+      "date": "December 1835",
+      "text": "Writing in the Messenger and Advocate, Joseph Smith read vv. 31–33 as the latter-day church. The mustard seed is the Book of Mormon, hidden in the earth and coming forth, “accounted the least of all seeds,” then branching until God sends angels to lodge in its branches. The leaven hid in three measures of meal is the church, which took its rise from a little leaven put into three witnesses.",
+      "cite": "Letter to the Elders of the Church, 30 November–1 December 1835 (Joseph Smith Papers), pp. 227–229"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, letter to the elders (continued)",
+      "date": "December 1835",
+      "text": "In the same letter the treasure and the pearl (vv. 44–46) are Saints who sell all they have to gather and buy land for Zion, and the net is the seed of Joseph spreading the gospel net. The householder's things new and old (v. 52) are the Book of Mormon, the covenants given to the Saints and the translation of the Bible. He read the whole chapter as one prophecy of the gathering, as D&C 86 and the Joseph Smith Translation do.",
+      "cite": "Letter to the Elders of the Church, 30 November–1 December 1835, pp. 228–229"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Avot",
+      "date": "c. AD 200",
+      "text": "The Mishnah sorts hearers much as the sower does. Some disciples are quick to learn and quick to forget, some slow to learn and slow to forget, and the wise are quick and slow. Those who sit before the sages are a sponge that soaks up everything, a funnel that lets it out the other end, a strainer that keeps the dregs, or a sieve that keeps the fine flour. Like vv. 19–23, the lists judge hearers by what is left after hearing.",
+      "cite": "m. Avot 5:12, 15 (Sefaria numbering)"
+    },
+    {
+      "group": "jewish",
+      "source": "Song of Songs Rabbah",
+      "date": "compiled c. 6th century AD",
+      "text": "The midrash credits Rabbi Shimon bar Yohai, a second-century sage, with a parable of a man who inherited land used as a dump and sold it cheap. The buyer dug, found a treasure, built a palace and walked the market with servants, and the seller cried woe over what he had lost. Then comes the application, “so too” Egypt when it let Israel go. The Gospel of Thomas tells nearly the same treasure story.",
+      "cite": "Song of Songs Rabbah 4:12"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "compiled c. AD 500; 3rd-century sage",
+      "text": "In rabbinic speech leaven usually stood for something bad. Rabbi Alexandri prayed that God knew Israel wished to do his will, but the yeast in the dough, the evil inclination, and subjection to foreign kingdoms held them back. Verse 33 turns the image the other way, making leaven a picture of the kingdom spreading until the whole is leavened.",
+      "cite": "b. Berakhot 17a"
+    },
+    {
+      "group": "jewish",
+      "source": "Israel Abrahams, Studies in Pharisaism and the Gospels",
+      "date": "1917",
+      "text": "The Cambridge Jewish scholar argued that Jesus did not invent teaching by parables. The rabbinic parables, though written down later, are so close in form that both they and the Gospels probably drew on a common stock of Jewish stories. Close comparison, he wrote, “nearly always reveals dissimilarity amid the similarity,” and he allowed that the Gospel parables bear the marks of an original personality.",
+      "cite": "Studies in Pharisaism and the Gospels, First Series, ch. 12"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "Josephus names one of the brothers of v. 55. In AD 62, between two Roman governors, the high priest Ananus brought before the Sanhedrin “the brother of Jesus, who was called Christ, whose name was James,” with some others, and had them stoned. Citizens who cared for the law objected.",
+      "cite": "Antiquities 20.9.1 (Whiston)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Commentary on Matthew",
+      "date": "c. AD 246–248",
+      "text": "The continuous text of Origen's commentary begins at v. 36. He takes the field of v. 44 as Scripture and the treasure as the meaning hidden under the plain words, Christ himself. On v. 55 he reports that some, relying on the Gospel of Peter or the Book of James, held the brothers to be Joseph's sons by an earlier wife, to keep Mary a virgin, and he finds that reasonable.",
+      "cite": "Commentary on Matthew 10.5, 10.17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Against Helvidius",
+      "date": "c. AD 383",
+      "text": "Helvidius took the brothers and sisters of vv. 55–56 as children born to Mary after Jesus, and cited Tertullian. Jerome replied that they were brethren in kinship, not by nature, that is, cousins. With Origen's sons of Joseph, the three main early answers to who these brothers were were all in place.",
+      "cite": "Against Helvidius 19"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Matthew",
+      "date": "c. AD 390",
+      "text": "Chrysostom reads the tares as heretics sown beside the truth. The master forbids uprooting them, he says, to prevent wars, blood and slaughter, for “it is not right to put a heretic to death.” They may still be checked and silenced, but their punishment waits for the harvest.",
+      "cite": "Homily 46 on Matthew"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Thomas",
+      "date": "2nd century AD; Coptic copy 4th century",
+      "text": "Thomas has the sower, the mustard seed, the weeds, the pearl, the leaven and the treasure, but none of Matthew's explanations. Its treasure is found by a buyer who never knew the field held it, as in the rabbinic story above. Its wise fisherman keeps one large fish and throws the small ones back, where Matthew's net keeps all the good (v. 48).",
+      "cite": "Gospel of Thomas 8, 9, 20, 57, 76, 96, 109"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Restoration scripture via scripts/tools/showv.py; Greek via scripts/tools/grk.py --book Matt (SBLGNT, MorphGNT)",
+      "Latter-day Saint edition, Matthew 13 heading, footnotes and JST appendix; D&C 86, 101 headings (churchofjesuschrist.org study pages, Dec 2026)",
+      "Joseph Smith Papers: Letter to the Elders of the Church, 30 November–1 December 1835 (Messenger and Advocate 2:225–230), pp. [227]–[229]",
+      "Varro, On Agriculture 1.44.1–2 (Loeb, LacusCurtius, penelope.uchicago.edu); Digest 9.2.27.14 (Latin and Scott translation, droitromain.univ-grenoble-alpes.fr)",
+      "Wenham, ‘The Structure of Matthew XIII,’ NTS 25 (1979): 516–523 (abstract and footnotes only)",
+      "m. Avot 5:12, 15 (Kulp, Sefaria); Song of Songs Rabbah 4:12 (Sefaria Midrash Rabbah 2022); b. Berakhot 17a (William Davidson, Sefaria)",
+      "Israel Abrahams, Studies in Pharisaism and the Gospels, First Series (1917), chs. 6 and 12 (archive.org djvu text)",
+      "Josephus, Antiquities 20.9.1 (Whiston, penelope.uchicago.edu)",
+      "Origen, Commentary on Matthew 10; Jerome, Against Helvidius; Chrysostom, Homily 46 on Matthew (ANF/NPNF, newadvent.org); Gospel of Thomas, Lambdin translation (earlychristianwritings.com), paraphrased"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py): skandalizō 13:21, 57 (and 11:6); syniēmi 6x in ch. 13 (vv. 13, 14, 15, 19, 23, 51) of 9 in Matthew; basileia 12x in 12 verses; parabolē 12x in 11 verses; homoios 6x (vv. 31, 33, 44, 45, 47, 52); thēsauros vv. 44, 52; kaminos and brygmos vv. 42, 50; oikia vv. 1, 36, 57; zizanion 8x; v. 35 ends at καταβολῆς (no ‘of the world’); v. 51 Συνήκατε … λέγουσιν αὐτῷ· Ναί (no ‘Jesus saith unto them’, no ‘Lord’); v. 55 Ἰωσήφ; v. 14 anaplēroutai, its only use in Matthew.",
+      "VERIFIED (KJV/LDS text, showv.py): Matthew 13:1–58; 2:23; 7:28; 11:1, 25; 25:31–46; Mark 4:1–34; 6:3; Luke 4:24; 8:4–21; 13:18–21; John 4:44; Ezekiel 17:2, 23; Psalms 78:2; Genesis 18:6; 26:12; Daniel 4:12; D&C 86:1–7; 101:65–66; 38:12.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading (‘Jesus explains why He teaches with parables …’); footnotes 12a JST Matt. 13:10–11 (‘whosoever receiveth … whosoever continueth not to receive’); 23b JST 13:21 (‘understandeth and endureth’); 24a D&C 86:1; 30b JST 13:29 ‘… first the wheat into my barn; and the tares are bound in bundles to be burned’; 36a D&C 86:1, 101:65; 39a JST 13:39–44 (Appendix: ‘or the destruction of the wicked’; ‘or the messengers sent of heaven’; before the Son of man shall come); 49b JST 13:49–51 ‘And the world is the children of the wicked’; 50a JST 13:51 ‘cast them out into the world to be burned’. D&C 86 heading: Kirtland, 6 December 1832, while reviewing the Bible translation manuscript; D&C 101: 16–17 December 1833.",
+      "VERIFIED (online texts, Dec 2026): JSP letter pp. [227]–[229] (mustard seed: ‘Let us take the book of Mormon, which a man took and hid in his field’, ‘accounted the least of all seeds’, angels to lodge in the branches; leaven ‘put into three witnesses’; treasure and pearl: selling all, gathering, purchasing for an inheritance, places for Zion; net: ‘the seed of Joseph, spreading forth the gospel net’; new and old: Book of Mormon, covenants, translation of the Bible); Varro 1.44.1–2 (tenfold, fifteenfold; hundred to one at Sybaris, near Gadara in Syria, Byzacium); Digest 9.2.27.14 (si lolium aut avenam in segetem alienam inieceris; quod vi aut clam; actio in factum); m. Avot 5:12, 5:15; Song of Songs Rabbah 4:12 (R. Shimon b. Yohai; inheritance at a garbage dump; found a treasure; ‘So too, when Israel was in Egypt’); b. Berakhot 17a (R. Alexandri: yeast in the dough, subjugation to the kingdoms); Abrahams 1917 ch. 12 (‘not the originator’; common stock; ‘Close comparison … nearly always reveals dissimilarity amid the similarity’; ‘original and exalted personality’ quoting Fiebig) and ch. 6 (leaven); Ant. 20.9.1 (‘the brother of Jesus, who was called Christ, whose name was James’; stoned; the most equitable uneasy); Origen Comm. Matt. 10.1, 10.5 (field = Scripture; treasure hidden = Christ), 10.17 (Gospel of Peter or Book of James; former wife; ‘in harmony with reason’); newadvent index shows Books I–II as fragments, X–XIV extant; Jerome, Against Helvidius 19 (brethren in kinship, not by nature) and NPNF intro (cousins; Helvidius cited Tertullian and Victorinus; c. 383); Chrysostom Hom. 46 (societies of heretics; ‘it is not right to put a heretic to death’; checking heretics, stopping their mouths); Thomas 8, 9, 20, 57, 76, 96, 109 (Lambdin).",
+      "VERIFIED (secondary): Wenham 1979 argues for eight parables and refers to the section’s chiastic parallelism (abstract and footnotes seen; full article not accessible), so the diagram uses only textual pairings and names the chiasm as his proposal. Zizania = darnel (Lolium temulentum) is the standard identification. Varro’s Res Rusticae dated 37 BC is standard. Origen’s commentary date c. 246–248 is standard.",
+      "REVIEWER NOTE: the rabbinic mashal/nimshal description is general and dated as later than Matthew; the ‘so too’ example is Song of Songs Rabbah 4:12. The Latter-day Saint reading of the brothers (as sons of Joseph and Mary) is not given a separate entry, since no Restoration scripture speaks to vv. 55–56.",
+      "CLASH CHECK (grep content/, Dec 2026; no other Matthew chapter files yet present): isaiah-006 uses Matt 13:14–15 with John 12 and Acts 28 in Traditions; here only a Unit link. psalms-078 uses Matt 13:34–35 for Asaph as ‘the prophet’; here one clause. joshua-015 and psalms-065 use the tares and net for Augustine’s readings of Joshua and Psalm 65; Augustine is not used here. ezekiel-017 and daniel-004 have birds in branches; not repeated. joshua-010 uses Varro for another point; here Varro 1.44 on yields is new. ezra-007 uses Against Helvidius for Ezra and the Pentateuch; here the brothers. Abrahams’ ch. 12 on Matt 7:24–27 and m. Avot 3:17 (the rooted tree) left for matthew-007. No file uses D&C 86 for this parable’s main treatment (jeremiah-051, nehemiah-001, amos-008, isaiah-049 cite it thematically), the 1835 letter, Digest 9.2.27.14, Avot 5:12/15, Song of Songs Rabbah 4:12, the Berakhot 17a prayer, Origen Comm. Matt., Chrysostom Hom. 46 or the Gospel of Thomas."
+    ]
+  }
+}
