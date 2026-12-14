@@ -18,7 +18,7 @@
     },
     {
       "label": "Language",
-      "text": "Greek. Zacchaeus is an *architelōnēs*, “chief tax collector,” a word found nowhere else in Greek scripture. The SBL Greek text lacks “and them that bought” in v. 45."
+      "text": "Greek. Zacchaeus is an *architelōnēs*, “chief tax collector,” a word found nowhere else in the New Testament. The SBL Greek text lacks “and them that bought” in v. 45."
     },
     {
       "label": "Setting (events)",
@@ -157,7 +157,7 @@
       "group": "jewish",
       "source": "Babylonian Talmud, Bava Kamma",
       "date": "compiled c. AD 500",
-      "text": "A teaching cited in the Talmud says that for shepherds who graze on other men's fields, for tax collectors who take more than is due, and for customs men, repentance is difficult. They have robbed the public and cannot find every victim to repay; they must return what they took to those they know. Zacchaeus' promise covers only “any man” he has wronged by false accusation (v. 8), the part of restitution a collector could actually carry out.",
+      "text": "A teaching cited in the Talmud says that for shepherds who graze on other men's fields, for tax collectors who take more than is due, and for customs men, repentance is difficult. They have robbed the public and cannot find every victim to repay; they must return what they took to those they know. The Gemara adds that such repayment may be refused, and that they offer it to fulfil their duty to Heaven. Zacchaeus' promise of v. 8 takes up exactly that problem: he will restore fourfold to anyone he has wronged, and give half his goods to the poor besides.",
       "cite": "b. Bava Kamma 94b"
     },
     {
@@ -178,14 +178,14 @@
       "group": "early-christian",
       "source": "Clement of Alexandria, Stromata",
       "date": "c. AD 200",
-      "text": "Clement cites Zacchaeus as proof that Christ judges a man rich by his choice, not his gifts. He introduces him as “Zaccheus, or, according to some, Matthew,” the chief of the publicans, the earliest hint of a tradition that identified him with an apostle. In his version Jesus says the Son of man, coming today, has found that which was lost.",
+      "text": "Clement cites Zacchaeus as proof that Christ judges a man rich by his choice, not his gifts. He introduces him as “Zaccheus, or, according to some, Matthew,” the chief of the publicans, the earliest hint of a tradition that identified him with an apostle. In his version Jesus says the Son of man, coming today, has found that which was lost, and Clement sets beside it the widow whose two mites were more than all the rich men gave (21:1–4).",
       "cite": "Stromata 4.6"
     },
     {
       "group": "early-christian",
       "source": "Apostolic Constitutions",
       "date": "c. AD 380",
-      "text": "This church order, written in the apostles' names, lists the first bishops they ordained. “Of Cæsarea of Palestine, the first was Zacchæus, who was once a publican,” followed by Cornelius of Acts 10. Luke ends the story at the house in Jericho, and later Christians gave the tax collector a career in the church.",
+      "text": "This church order, written in the apostles' names, lists the first bishops they ordained. “Of Cæsarea of Palestine, the first was Zacchæus,” once a publican, followed by Cornelius of Acts 10. The same list makes James the Lord's brother first bishop of Jerusalem and has Peter ordain Euodius at Antioch. Luke ends the story at the house in Jericho, and later Christians gave the tax collector a career in the church.",
       "cite": "Apostolic Constitutions 7.46"
     },
     {
@@ -199,7 +199,7 @@
       "group": "early-christian",
       "source": "Augustine, Harmony of the Gospels",
       "date": "c. AD 400",
-      "text": "Augustine notes that Luke “tarries a space by Jericho,” telling of Zacchaeus and the parable, which the others omit, and then rejoins them for the colt. He sees no conflict in Luke and Mark naming only the colt while Matthew has an ass with it.",
+      "text": "Augustine notes that Luke “tarries a space by Jericho,” telling of Zacchaeus and the parable, which the others omit, and then rejoins them for the colt. He sees no conflict in Luke and Mark naming only the colt while Matthew has an ass with it. He applies the rule he used for the fifties and hundreds at the feeding of the multitude: one writer may mention what another leaves out without contradicting him.",
       "cite": "Harmony of the Gospels 2.66.127"
     }
   ],
@@ -214,10 +214,10 @@
       "Wikipedia, ‘Zacchaeus’ (Clement's ambiguous identification; Apostolic Constitutions)"
     ],
     "checks": [
-      "VERIFIED (SBLGNT, grk.py --book Luke): ἀρχιτελώνης 19:2, συκομορέα 19:4, χάραξ 19:43 (each only here in the NT, checked book by book); βασιλεύω 19:14, 27 only; βασιλεία 19:11, 12, 15; βασιλεύς 19:38; σήμερον 19:5, 9; εἰρήνη 19:38, 42; ἡμέρα 19:42; κρύπτω 19:42 (and 18:34); μνᾶ 9x in 6 verses; SBLGNT 19:45 τοὺς πωλοῦντας only (no ‘and them that bought’). ‘Found nowhere else in Greek scripture’ for ἀρχιτελώνης rests on the NT check plus its absence from the LXX as usually reported (SECONDARY for the LXX).",
+      "VERIFIED (SBLGNT, grk.py --book Luke): ἀρχιτελώνης 19:2, συκομορέα 19:4, χάραξ 19:43 (each only here in the NT, checked book by book); βασιλεύω 19:14, 27 only; βασιλεία 19:11, 12, 15; βασιλεύς 19:38; σήμερον 19:5, 9; εἰρήνη 19:38, 42; ἡμέρα 19:42; κρύπτω 19:42 (and 18:34); μνᾶ 9x in 6 verses; SBLGNT 19:45 τοὺς πωλοῦντας only (no ‘and them that bought’).",
       "VERIFIED (KJV/LDS text, showv.py): Luke 19:1–48; 2:14; 9:51; 15:4–6; 21:20–24, 37–38; 23:28–31; Mark 11:1–18; Matthew 21:1–13; 25:14–30; John 12:12–19; Ezekiel 34:16; Jeremiah 7:11; 1 Kings 10:27; Isaiah 58:6–7; Exodus 22:1; Acts 10; D&C 72:3–4; 94:8–9; 109:20.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): footnotes 19:15a D&C 72:3 (3–4); 19:26a ‘JST Luke 19:25 … who occupieth, shall be given; and from him who occupieth not, even that he hath received shall be taken away from him’; 19:46b Jer 7:11; D&C 94:8 (8–9); 109:20 (19–20); 19:8 fourfold 2 Sam 12:6; 19:10b Ezek 34:16; 19:43 ‘GR fortification, rampart’; 19:44b Matt 24:2; JS—M 1:3. No JST appendix entry for Luke 19. D&C 72 Kirtland, December 4, 1831; D&C 94 Kirtland, August 2, 1833 (house for the work of the Presidency); D&C 109 dedication prayer, March 27, 1836. Footnote letters inferred from order on the page.",
-      "VERIFIED (online texts, Dec 2026): Josephus Ant. 17.9.3 (Archelaus goes to the sea for Rome), 17.11.1 (embassage of fifty; above eight thousand Jews at Rome; petition for liberty of living by their own laws), 17.11.4 (ethnarch of the one half; royal dignity hereafter if he governed virtuously), 17.13.1 (magnificently rebuilt the royal palace at Jericho; palm trees he had there planted); War 2.14.4 (‘the great men of the Jews, with John the publican’; eight talents to Florus); b. Bava Kamma 94b (shepherds, tax collectors, customs collectors; repentance difficult; return to those they recognize); Montefiore 1927 vol. 2 pp. 564–569 (Archelaus parallel noted; vengeance cry of 18:7 and 19:27 vs ‘the sincere grief over the city's fall’; post eventum; Taylor quoted); Tertullian Adv. Marc. 4.37 (‘Zacchæus was probably a Gentile’; Isaiah 58:6–7; salvation of body and soul); Clement Strom. 4.6 (‘Zaccheus, or, according to some, Matthew, the chief of the publicans’; reckons one rich by his choice); Apostolic Constitutions 7.46 (‘Of Cæsarea of Palestine, the first was Zacchæus, who was once a publican; after whom was Cornelius’); Eusebius HE 3.7.1–8 (quotes Luke 19:42–44, 21:23–24, 20; divine foreknowledge; release of the robber and murderer); Augustine Harmony 2.66.127 (‘Luke, on the other hand, tarries a space by Jericho’).",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 17.9.3 (Archelaus goes to the sea for Rome), 17.11.1 (embassage of fifty; above eight thousand Jews at Rome; petition for liberty of living by their own laws), 17.11.4 (ethnarch of the one half; royal dignity hereafter if he governed virtuously), 17.13.1 (magnificently rebuilt the royal palace at Jericho; palm trees he had there planted); War 2.14.4 (‘the great men of the Jews, with John the publican’; eight talents to Florus); b. Bava Kamma 94b (shepherds, tax collectors, customs collectors; repentance difficult; return to those they recognize; ‘one does not accept it from them’; ‘to fulfill their obligation to Heaven’); Montefiore 1927 vol. 2 pp. 564–569 (Archelaus parallel noted; vengeance cry of 18:7 and 19:27 vs ‘the sincere grief over the city's fall’; post eventum; Taylor quoted); Tertullian Adv. Marc. 4.37 (‘Zacchæus was probably a Gentile’; Isaiah 58:6–7; salvation of body and soul); Clement Strom. 4.6 (‘Zaccheus, or, according to some, Matthew, the chief of the publicans’; reckons one rich by his choice); Apostolic Constitutions 7.46 (‘Of Cæsarea of Palestine, the first was Zacchæus, who was once a publican; after whom was Cornelius’; James, Simeon; Euodius ordained by Peter); Eusebius HE 3.7.1–8 (quotes Luke 19:42–44, 21:23–24, 20; divine foreknowledge; release of the robber and murderer); Augustine Harmony 2.66.127 (‘Luke, on the other hand, tarries a space by Jericho’; the rule from the fifties and hundreds); Clement Strom. 4.6 also the widow's two mites.",
       "SECONDARY: a mina as about 100 denarii (100 drachmas) is the standard equivalence; Jericho's balsam and its position on the Perea–Judea road are general knowledge (see 2-kings-002 for Josephus War 4.8.3 on the balsam). Ficus sycomorus description is general botanical knowledge. Clement's Greek may read Matthias (Wikipedia notes the ambiguity); the ANF translation's ‘Matthew’ is quoted. Apostolic Constitutions date c. AD 380 is the usual estimate. The final clause of the Eusebius entry on later Christian repudiation of collective blame is general (for Nostra Aetate, see Matthew 27).",
       "CLASH CHECK (grep content/, Dec 2026): exodus-022 uses Luke 19:8 for the fourfold penalty of Exod 22:1, so here only a cross-link; luke-021 (another writer, draft) uses Titus's wall (Josephus War 5.12.2) for 19:43, so it is only a cross-link here, and the lament's background is left to that file; matthew-025 uses the napkin and m. Bava Metzia 3:10 / b. Bava Metzia 42a for 19:20, not repeated; matthew-002 and -026 use Ant. 17.9.3 for the Passover massacre, matthew-018 uses 17.11.4 for revenues, here the Rome journey, embassy and Jericho palace; ezekiel-034 uses D&C 72:3 for Ezekiel's shepherds, here the footnote on the reckoning; isaiah-056 uses D&C 88:119 and 109:8 for ‘house of prayer’, here 94:8–9 and 109:20 from the footnote; matthew-021 uses Augustine Harmony 2.67–68 and 2.70, here 2.66; d-and-c-045 uses Eusebius HE 3.5.3 (Pella), here 3.7. War 2.14.4, b. Bava Kamma 94b, Strom. 4.6, Apost. Const. 7.46 and Adv. Marc. 4.37 appear in no other file. Eusebius HE 3.7 also quotes Luke 21:20–24; the luke-021 draft does not use it, but the coordinator may want to confirm."
     ]
