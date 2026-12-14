@@ -1,0 +1,287 @@
+{
+  "book": "Matthew",
+  "chapter": 25,
+  "status": "draft",
+  "overview": "Jesus finishes his answer on the Mount of Olives with three pictures of the end. Ten virgins wait with lamps for a bridegroom who comes late, at midnight; the five who brought oil go in to the wedding, and the door is shut on the rest. A man going on a journey entrusts talents to three servants; two double what they were given, and the third buries his and is cast out. Then the Son of man sits on his throne, divides all nations as a shepherd divides sheep from goats, and judges them by whether they fed, clothed, welcomed and visited the needy.\n\nBoth groups at the judgment are surprised. The blessed ask “Lord, when saw we thee an hungred?” and the cursed ask the same question. Neither side knew whom they were serving, and the King's answer is that he was there all along in “the least of these my brethren” (v. 40).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The title and early tradition (Papias in Eusebius, Church History 3.39.16; Irenaeus, Against Heresies 3.1.1) name the apostle Matthew, the tax collector of 9:9, and Latter-day Saints accept him as author. Most scholars think of an anonymous Jewish-Christian writer who used Mark."
+    },
+    {
+      "label": "Date written",
+      "text": "Irenaeus puts Matthew first of the Gospels, written while Peter and Paul preached in Rome; most scholars date it about AD 80–90, some before 70."
+    },
+    {
+      "label": "Date of events",
+      "text": "The last week in Jerusalem, two days before Passover by 26:2; about AD 30 or 33."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The Mount of Olives, facing the temple, where the disciples came to Jesus privately (24:3)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Luke 12:35–38 (lights burning, the lord's return from a wedding); Luke 19:11–27 (the pounds); Mark 13:34–37 (a man on a far journey). The sheep and goats are in Matthew only. D&C 45:56–57; 63:54; 33:17 take up the virgins."
+    }
+  ],
+  "hermeneutics": "A wedding began when the groom went to bring his bride home, and the party went out to meet him on the road. 1 Maccabees describes one such procession east of the Jordan in the 160s BC: the bride was brought “with a great train,” and the bridegroom came out with his friends and brothers to meet them with drums and music (1 Maccabees 9:37–39). The virgins are waiting for that moment. Their *lampades* can mean torches as well as lamps, and either needs fresh oil to last the night, which is why the wise carry oil in vessels and why a delay to midnight exposes the rest. Verse 13 ends at “the hour” in the SBL Greek text; the KJV adds “wherein the Son of man cometh.”\n\nA talent was a weight of silver, reckoned at some 6,000 denarii, when a laborer's day was worth one (20:2). Burying it was not reckless. The Mishnah (c. AD 200) makes a guardian who ties deposited coins in a cloth liable for their loss, and in the Talmud Shmuel rules that money is safe only in the ground (Mishnah Bava Metzia 3:10; Bava Metzia 42a). By that standard Matthew's third servant did the safe thing, while Luke's, who kept his pound “laid up in a napkin” (Luke 19:20), did the careless one. The master's complaint is not about safety. He wanted his money traded.\n\nThe judgment scene uses a picture known from the Parables of Enoch (1 Enoch 37–71, 1st century BC or AD). There the Lord of Spirits seats his Elect One, the Son of Man, on “the throne of his glory,” and the kings and mighty who oppressed God's elect are handed to the angels for punishment (1 Enoch 62:2–11). Matthew has the same throne (also 19:28) and the same separation, but a different test. The nations are judged by how they treated the hungry, the stranger and the prisoner.",
+  "breakdown": [
+    {
+      "range": "25:1-5",
+      "label": "Ten virgins go out; the bridegroom tarries; all sleep"
+    },
+    {
+      "range": "25:6-9",
+      "label": "The midnight cry: the foolish ask for oil"
+    },
+    {
+      "range": "25:10-13",
+      "label": "The door is shut: “I know you not”; watch"
+    },
+    {
+      "range": "25:14-18",
+      "label": "Talents entrusted: five, two, and one buried"
+    },
+    {
+      "range": "25:19-23",
+      "label": "The reckoning: two servants doubled their talents and are praised"
+    },
+    {
+      "range": "25:24-30",
+      "label": "The one-talent servant: fear, rebuke, outer darkness"
+    },
+    {
+      "range": "25:31-33",
+      "label": "The Son of man enthroned divides sheep from goats"
+    },
+    {
+      "range": "25:34-40",
+      "label": "The right hand: “ye have done it unto me”"
+    },
+    {
+      "range": "25:41-45",
+      "label": "The left hand: “ye did it not to me”"
+    },
+    {
+      "range": "25:46",
+      "label": "Everlasting punishment and life eternal"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Three judgment scenes in sequence. The last is built in two matched panels inside a frame.",
+    "frame": {
+      "open": {
+        "ref": "25:31-33",
+        "text": "The Son of man on his throne divides the nations"
+      },
+      "close": {
+        "ref": "25:46",
+        "text": "Everlasting punishment; life eternal"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "25:34",
+          "text": "Come, ye blessed: inherit the kingdom"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "25:41",
+          "text": "Depart, ye cursed: into everlasting fire"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "25:35-36",
+          "text": "Six needs met"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "25:42-43",
+          "text": "Six needs unmet"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "25:37-39",
+          "text": "Lord, when saw we thee?"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "25:44",
+          "text": "Lord, when saw we thee?"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "25:40",
+          "text": "The least of these my brethren: unto me"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "25:45",
+          "text": "The least of these: not to me"
+        }
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Three scenes, each dividing two groups",
+        "type": "sequence",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "25:1-13",
+            "text": "Wise and foolish virgins"
+          },
+          {
+            "label": "2",
+            "ref": "25:14-30",
+            "text": "Good and wicked servants"
+          },
+          {
+            "label": "3",
+            "ref": "25:31-46",
+            "text": "Sheep and goats"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Wise and faithful:** the “faithful and wise servant” of 24:45 supplies both parables. *Phronimos* (wise) comes four times for the virgins (vv. 2, 4, 8, 9) and *pistos* (faithful) four times for the servants (vv. 21, 23, twice each). The lord who “delayeth” in 24:48 is the bridegroom who “tarried” (v. 5), the same verb.",
+      "**The list of needs** is given in full four times (vv. 35–36, 37–39, 42–43, 44), the last squeezed into one question. The two verdicts differ by a phrase: the blessed served “the least of these my brethren,” and “my brethren” is missing from v. 45."
+    ]
+  },
+  "unit": {
+    "current": "olivet-parables",
+    "notes": [
+      "The Olivet discourse begins with the disciples' question at 24:3 and ends with this chapter. The formula at 26:1, “when Jesus had finished all these sayings,” closes the last of Matthew's five discourses, and only here does it add “all.”",
+      "**Looking back:** the Sermon on the Mount also ends with a wise and a foolish man (7:24–27), and with people who cry “Lord, Lord” and hear “I never knew you” (7:21–23). **Looking forward:** two verses after the throne of glory, the Son of man is “betrayed to be crucified” (26:2)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 45 and 63",
+      "date": "March 7 and August 30, 1831",
+      "text": "A revelation in Kirtland says this parable will be fulfilled when the Lord comes in glory, and it defines the wise: those who have received the truth, taken the Holy Spirit for their guide, and not been deceived. They will abide the day. A later revelation adds that foolish virgins will be found among the wise until that hour, when the righteous and the wicked are wholly separated.",
+      "cite": "D&C 45:56–57; 63:54"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1830s",
+      "text": "The Joseph Smith Translation opens the chapter “at that day, before the Son of man comes,” tying the parable to the Second Coming, and the Latter-day Saint edition's footnote to v. 12 gives its reading “Ye know me not” for “I know you not.” In that form the bridegroom does not disown the five; they never knew him. D&C 33:17 turns the parable into a charge to elders to keep their lamps trimmed and burning, with oil, ready for the Bridegroom.",
+      "cite": "JST Matthew 25:1, 11; Matthew 25:12, footnote; D&C 33:17"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 60 and 82",
+      "date": "August 8, 1831; April 26, 1832",
+      "text": "In Missouri, elders who will not open their mouths for fear of man are said to hide the talent given them, and they are warned that what they have will be taken away. The returning missionaries are told not to bury their talent. A year later the word applies to property: under the united order each man is to improve upon his talent and gain other talents for the Lord's storehouse.",
+      "cite": "D&C 60:2–3, 13; 82:18"
+    },
+    {
+      "group": "restoration",
+      "source": "King Benjamin; Doctrine and Covenants 42",
+      "date": "about 124 BC; February 1831",
+      "text": "King Benjamin tells his people that when they serve their fellow beings they are only serving their God, the idea of v. 40 spoken before it, as Latter-day Saints read the Book of Mormon. The law of consecration in D&C 42 makes it law: property given to the poor is given “unto me,” and v. 38 repeats this verse almost word for word. The Latter-day Saint edition's footnote to v. 40 points to both.",
+      "cite": "Mosiah 2:17; D&C 42:30–31, 38"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 19",
+      "date": "likely summer 1829",
+      "text": "The footnote to v. 46 points to a revelation that explains words like “everlasting punishment.” It is not written that the torment has no end, the Lord says; Endless is his name, so “Eternal punishment is God's punishment.” The verse's “everlasting” names whose punishment it is rather than how long it lasts.",
+      "cite": "D&C 19:6–12; Matthew 25:46, footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Testament of Joseph",
+      "date": "2nd century BC, with later Christian additions",
+      "text": "Joseph's deathbed speech has a list very close to vv. 35–36, spoken of God's care rather than human kindness. He was kept in hunger and the Lord fed him, alone and God comforted him, “I was sick, and the Most High visited me,” in prison and the Saviour showed him favor. The word Saviour is one sign of Christian editing in this text, and scholars debate which way the borrowing ran.",
+      "cite": "Testament of Joseph 1:5–7"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "The Jewish scholar called the judgment scene one of the noblest passages in the Gospel and noted that its test for heaven and hell is purely moral, with no creed in it. He thought it the evangelist's own composition, built on the saying “whoso receives you, receives me” (10:40). He could not accept that the same hand also wrote the everlasting fire of v. 41, a difficulty D&C 19 answers in its own way.",
+      "cite": "Montefiore, The Synoptic Gospels, vol. 2, 752–753"
+    },
+    {
+      "group": "early-christian",
+      "source": "Didache",
+      "date": "c. AD 100",
+      "text": "The early church manual closes by joining this chapter to the one before. “Let not your lamps be quenched,” it says, nor your loins unloosed, but be ready, for you know not the hour. Its last chapter then warns of false prophets and the world-deceiver, as Matthew 24 does.",
+      "cite": "Didache 16:1–4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of the Nazarenes, in Eusebius",
+      "date": "early 2nd century; quoted c. AD 330",
+      "text": "Eusebius knew a gospel in Hebrew letters that told the talents differently. One servant wasted his master's goods on harlots and flute-girls, one multiplied the money, and one hid it; the first was imprisoned, the second accepted, and the hider only rebuked. Eusebius wondered whether Matthew's outer darkness was really meant for the wastrel, a hint that early readers found the burier's sentence hard.",
+      "cite": "Eusebius, Theophany (Greek fragment on Matthew 25:14–15)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Matthew",
+      "date": "c. AD 390",
+      "text": "For Chrysostom the oil is almsgiving and “them that sell” are the poor, who must be sought now, not after death. Virginity without mercy, he says, is a lamp gone out. The talents are each person's ability, whether money, teaching or protection, and no one may excuse himself for having only one.",
+      "cite": "Homily 78.1–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Sermon 93",
+      "date": "c. AD 410",
+      "text": "Augustine reads the oil as charity carried inside, the testimony of a good conscience, and the sellers as flatterers who sell praise. The sleep of all ten is death and the midnight cry the last trumpet. Set beside Chrysostom's alms and the Holy Spirit of D&C 45:57, the parable has three readings of its oil.",
+      "cite": "Sermon 93 (NPNF Sermon 43 on the New Testament) 3–10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Sulpicius Severus, Life of St. Martin",
+      "date": "c. AD 397",
+      "text": "At the gate of Amiens in a hard winter the soldier Martin cut his cloak in two with his sword and gave half to a naked beggar. That night he saw Christ wearing the half and heard him tell the angels that Martin had clothed him with this robe. Sulpicius says the Lord was showing himself “mindful of his own words,” those of v. 40.",
+      "cite": "Life of St. Martin 3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Rule of St. Benedict",
+      "date": "c. AD 530",
+      "text": "Benedict's rule for monks makes v. 35 the law of the guest house. Every guest is to be received as Christ, who will say “I was a stranger and ye took me in,” and the poor and pilgrims with the most care, because Christ is received more especially in them. The abbot and community wash every guest's feet.",
+      "cite": "Rule of St. Benedict 53"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Matthew 25 heading and footnotes (churchofjesuschrist.org)",
+      "1 Maccabees 9 (KJV Apocrypha, ebible.org)",
+      "Mishnah Bava Metzia 3:10; Bava Metzia 42a (Sefaria, William Davidson edition; paraphrased)",
+      "1 Enoch 62, trans. R. H. Charles (pseudepigrapha.com)",
+      "Testament of Joseph, ANF vol. 8 (newadvent.org/fathers/0801.htm)",
+      "C. G. Montefiore, The Synoptic Gospels, vol. 2 (1909), archive.org cu31924092360480",
+      "Didache, trans. Roberts–Donaldson (newadvent.org/fathers/0714.htm)",
+      "Gospel of the Nazarenes fragment from Eusebius, Theophany (earlychristianwritings.com/text/gospelnazoreans.html)",
+      "Chrysostom, Homilies on Matthew 78 (NPNF 1.10); Augustine, Sermon 43 on the NT = Sermon 93 (NPNF 1.6); Sulpicius Severus, Life of St. Martin (NPNF 2.11), newadvent.org",
+      "Rule of St. Benedict 53 (ccel.org/ccel/benedict/rule/rule.lv.html; paraphrased)",
+      "Eusebius, Church History 3.39.16; Irenaeus, Against Heresies 3.1.1 (newadvent.org)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Matt): phronimos 25:2, 4, 8, 9 (and 24:45; elsewhere only 7:24, 10:16); pistos 25:21 x2, 25:23 x2 (and 24:45); chronizo only 24:48 and 25:5 in chs. 24–26; elachistos 25:40, 45; 25:40 has ton adelphon mou, 25:45 lacks it; 25:13 ends at ten horan (no ‘wherein the Son of man cometh’); lampas 25:1; talanton 13x in 25:15–28; 25:31 epi thronou doxes autou = 19:28; 26:1 adds pantas to the discourse-ending formula (cf. 7:28; 11:1; 13:53; 19:1).",
+      "VERIFIED (KJV/LDS text, showv.py): Matthew 25:1–46; 7:21–27; 10:40; 18:5; 19:28; 20:2; 24:3, 42–51; 26:1–2; Mark 13:34–37; Luke 12:35–38; 19:11–27 (19:20 napkin); Ezekiel 34:17; D&C 19:6–12; 33:17; 42:30–31, 37–38; 45:56–57; 60:2–3, 13; 63:54; 82:3, 18; 88:92; Mosiah 2:17.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Jesus gives the parables of the ten virgins, the talents, and the sheep and the goats.’ Footnotes: JST Matt. 25:1 ‘And then, at that day, before the Son of man comes, the kingdom of …’ (truncated on the page); JST Matt. 25:11 ‘… Verily I say unto you, Ye know me not’ (attached at KJV v. 12, the verse with ‘I know you not’); 1b D&C 45:56 (56–59), 63:54; 7a Luke 12:35, D&C 33:17; 12a Matt 7:23; v. 40 Mosiah 2:17, D&C 42:38; v. 46 D&C 19:11 (6–12). Section headings: D&C 19 ‘likely in the summer of 1829’; D&C 42 February 9 and 23, 1831; D&C 45 March 7, 1831; D&C 60 August 8, 1831; D&C 63 August 30, 1831; D&C 82 April 26, 1832. Mosiah 2 dated about 124 BC (book heading convention, not rechecked online).",
+      "VERIFIED (online texts, Dec 2026): 1 Maccabees 9:37–39 (KJV: ‘with a great train’; ‘the bridegroom came forth, and his friends and brethren, to meet them with drums’); Mishnah Bava Metzia 3:10 (coins bound in a cloth: liable) and b. Bava Metzia 42a (Shmuel: safeguarding for money only in the ground; R. Yitzhak's thirds); 1 Enoch 62:2–3, 5, 9–11 (Charles: ‘the throne of his glory’; kings and mighty; delivered to the angels for punishment; oppressed His children and His elect); Testament of Joseph 1:5–7 (ANF: ‘I was sick, and the Most High visited me’; ‘the Saviour showed favour unto me’); Montefiore vol. 2, 752–753 (noblest passages; ‘purely moral. Creed does not enter in’; built on Matt 10:40; horror at the everlasting fire); Didache 16:1 (‘Let not your lamps be quenched’); Chrysostom Hom. 78 (sellers = the poor; virginity not having mercy; talents = ability in protection, money, teaching); Augustine Serm. 43 NT §3–10 (oil = charity, good conscience; sleep = death; cry = last trump; sellers = flatterers); Sulpicius, Life of Martin 3 (Amiens; cloak; ‘truly mindful of his own words’); Rule of Benedict 53 (guests received as Christ; poor and travelers; washing of feet); Papias in Eusebius HE 3.39.16; Irenaeus AH 3.1.1.",
+      "SECONDARY: the Gospel of the Nazarenes fragment (Eusebius, Theophany) was read in an English translation on earlychristianwritings.com, not in a pre-1929 edition; it is paraphrased, with the fragment's own order of outcomes (one accepted, one rebuked, one imprisoned) restated. The fragment's date (early 2nd century) is the usual scholarly estimate. The talent's value (about 6,000 denarii) and lampades as ‘torches’ are standard reference-work facts, not checked against a primary text. Montefiore's reasons for authorship are summarized, not quoted.",
+      "CLASH CHECK (grep content/, Dec 2026): b. Shabbat 153a (king's feast, wise and foolish servants) is ecclesiastes-009's point for 25:1–13, so not used here; Midrash Tehillim 118:17 (gates for those who fed the hungry) is psalms-118's, not used; b. Sotah 14a (God clothes the naked, visits the sick) is deuteronomy-034's, not used; Testament of Joseph is used in genesis-039 (chs. 2–9) and genesis-045 (ch. 17), here only for ch. 1's list; 1 Enoch Parables in daniel-007 cite 46, 48, 71, here only ch. 62's throne-of-glory judgment; D&C 45 file does not treat the virgins. Didache 16 may also suit matthew-024: here it is used only for the lamps (16:1). No other Matthew chapter files existed at time of writing."
+    ]
+  }
+}
