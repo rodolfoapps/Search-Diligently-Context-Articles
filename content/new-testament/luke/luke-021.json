@@ -1,0 +1,227 @@
+{
+  "book": "Luke",
+  "chapter": 21,
+  "status": "draft",
+  "overview": "In the temple Jesus watches the rich cast gifts into the treasury and says a poor widow's two mites are more than all of theirs. When some admire the temple's goodly stones and gifts, he says not one stone will be left on another. Asked when, he warns of false christs and wars, foretells persecution first, then Jerusalem surrounded by armies, its people slain or led captive. Signs in the sun, moon and stars will follow, and the Son of man will come in a cloud. He ends with the fig tree and a call to watch and pray.\n\nWatch where Luke puts the fall of Jerusalem. Where Mark speaks of the abomination of desolation (Mark 13:14), Luke names armies around the city (v. 20), and he adds a span of time after its fall: Jerusalem is trodden down “until the times of the Gentiles be fulfilled” (v. 24). Only then come the signs in the heavens.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, Paul's companion (Against Heresies 3.1.1; Colossians 4:14), as Latter-day Saint readers also do; many scholars see an unnamed admirer of Paul. Acts is the second volume of the same work (Acts 1:1)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's New Testament revision (begun 1831) adds the disciples' question about his coming and ties the signs to “the times of the Gentiles” (JST Luke 21:24–26, 32). D&C 45 (March 1831) reuses Luke's wording."
+    },
+    {
+      "label": "Date written",
+      "text": "Tradition places Luke after Matthew and Mark. Most scholars date it about AD 80–90, often citing vv. 20–24; others put it before about AD 62, where Acts ends."
+    },
+    {
+      "label": "Date of events",
+      "text": "The last days of teaching before the Passover of 22:1, about AD 30 or 33. The siege the chapter foretells came in AD 66–70."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The temple courts, by the treasury, where Jesus teaches by day; at night he lodges on the Mount of Olives (vv. 37–38). Mark sets the discourse on that mount, opposite the temple (Mark 13:1–3)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Mark 12:41–44 (the widow; see Mark 12); Mark 13; Matthew 24 (see Matthew 24); Luke 17:20–37. Restoration: JST Luke 21:24–26, 32, 36; Joseph Smith—Matthew; D&C 45:16–59."
+    }
+  ],
+  "hermeneutics": "The KJV's “gifts” in v. 5 are *anathēmata*, offerings dedicated and displayed on the building. Josephus says golden vines hung above the sanctuary's gate, with clusters of grapes as tall as a man (Jewish War 5.5.4), and the Mishnah (c. AD 200) remembers that anyone who gave a leaf, a grape or a cluster brought it and hung it on the golden vine (Middot 3:8). Luke passes straight from the widow's two coins to talk of such gifts, with no exit from the temple between them (compare Mark 13:1). The admired building was partly made of offerings, and Jesus has just praised one no one would hang on a wall.\n\nJerusalem was ringed by Roman armies twice in four years. In AD 66 the legate Cestius Gallus camped against the city, attacked the temple's north side, and then, Josephus says, withdrew “without any reason in the world”; afterward many leading Jews “swam away from the city, as from a ship” about to sink (Jewish War 2.19.4–7; 2.20.1). In AD 70 Titus closed the city inside a wall of thirty-nine furlongs, built in three days (5.12.2), the encirclement Jesus foretells in 19:43. Verse 21's command to leave when armies surround the city assumes a moment when leaving was still possible.\n\nWhen the city fell, Josephus writes, the prisoners over seventeen were sent in chains to the Egyptian mines, many more were sent to the provinces to die in their theatres by the sword and wild beasts, and those under seventeen were sold as slaves (Jewish War 6.9.2). Verse 24 compresses the same outcome into one line: falling by the edge of the sword, and led away captive into all nations.",
+  "breakdown": [
+    {
+      "range": "21:1-4",
+      "label": "The widow's two mites: more than they all"
+    },
+    {
+      "range": "21:5-7",
+      "label": "Goodly stones and gifts; when shall these things be?"
+    },
+    {
+      "range": "21:8-11",
+      "label": "False christs, wars, earthquakes and signs from heaven"
+    },
+    {
+      "range": "21:12-19",
+      "label": "Before all these: persecution, testimony and patience"
+    },
+    {
+      "range": "21:20-24",
+      "label": "Jerusalem compassed with armies and trodden down of the Gentiles"
+    },
+    {
+      "range": "21:25-28",
+      "label": "Signs in the heavens; the Son of man in a cloud"
+    },
+    {
+      "range": "21:29-33",
+      "label": "The fig tree and all the trees"
+    },
+    {
+      "range": "21:34-36",
+      "label": "Take heed: watch and pray always"
+    },
+    {
+      "range": "21:37-38",
+      "label": "Teaching daily in the temple"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, but the temple frames it and the discourse runs in a clear order of times.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "21:1-7",
+        "text": "Gifts in the temple and the question"
+      },
+      {
+        "label": "2",
+        "ref": "21:8-19",
+        "text": "Deceivers and wars; before them, persecution"
+      },
+      {
+        "label": "3",
+        "ref": "21:20-24",
+        "text": "Jerusalem's fall and the times of the Gentiles"
+      },
+      {
+        "label": "4",
+        "ref": "21:25-33",
+        "text": "Signs, the coming and the fig tree"
+      },
+      {
+        "label": "5",
+        "ref": "21:34-38",
+        "text": "Watch and pray; daily in the temple"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The temple frames the discourse",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "21:1-5",
+            "text": "Gifts cast into the treasury; the temple adorned with gifts"
+          },
+          "close": {
+            "ref": "21:37-38",
+            "text": "By day he teaches in the temple, and the people come early"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "21:6-24",
+            "text": "The temple and city thrown down"
+          },
+          {
+            "label": "B",
+            "ref": "21:25-36",
+            "text": "The coming of the Son of man"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Draweth nigh:** the verb *engizō* comes three times. The deceivers say “the time draweth near” (v. 8); then the desolation draws nigh (v. 20), and last the disciples' redemption (v. 28). The adjective “nigh” follows twice in the fig-tree parable (vv. 30–31).",
+      "**Before all these:** Mark places the persecutions after the wars and earthquakes (Mark 13:8–9). Luke's v. 12 sets them first, so the warnings run in order: persecution, Jerusalem's fall, the Gentile times, the signs, the coming.",
+      "**Nations:** *ethnos* comes six times (vv. 10 twice, 24 three times, 25). The KJV has “nation” in vv. 10 and 25 and “Gentiles” twice in v. 24, so the nations that rise against each other are those that tread Jerusalem down."
+    ]
+  },
+  "unit": {
+    "current": "entry-temple",
+    "notes": [
+      "The section that began with the entry at 19:28 ends here. Luke said at 19:47 that Jesus “taught daily in the temple,” and vv. 37–38 repeat it as a closing summary before 22:1 turns to the Passover. Luke keeps the discourse inside the temple, where Mark moves it to the Mount of Olives (Mark 13:1–3).",
+      "**Looking back and forward:** vv. 20–24 take up Jesus's lament over the city, its enemies compassing it round and leaving no stone on another (19:43–44). The promise of “a mouth and wisdom” (v. 15) comes true for Stephen, whose opponents “were not able to resist the wisdom” (Acts 6:10)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1831–1833",
+      "text": "After v. 24 the Joseph Smith Translation adds a narrator's line: these things he spoke concerning the destruction of Jerusalem, and then the disciples asked him to tell them of his coming. His answer places the signs “in the generation in which the times of the Gentiles” are fulfilled, and v. 32 is glossed the same way. In v. 36 those who watch and pray must also keep the commandments, and the Son of man comes clothed in the glory of his Father.",
+      "cite": "JST Luke 21:24–26 (Appendix); Luke 21:32a, 36c, 36e footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 45 and 88",
+      "date": "March 1831; December 1832",
+      "text": "Two phrases found only in Luke's version of the discourse reappear in modern revelation. D&C 45 says scattered Judah will remain “until the times of the Gentiles be fulfilled” and that “in that generation” they will be fulfilled, the same link the Joseph Smith Translation makes in v. 32. Men's hearts failing them (v. 26) returns in D&C 45:26 and 88:91, and the Latter-day Saint edition's footnotes on vv. 24 and 26 point to both.",
+      "cite": "D&C 45:25–26, 30; 88:91; Luke 21:24e, 26a footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 40; Doctrine and Covenants 29",
+      "date": "about 74 BC; September 1830",
+      "text": "Verse 18 is hard beside v. 16: some will be put to death, yet “not an hair of your head” will perish. The Latter-day Saint edition's footnote sends it to two promises of resurrection. Alma teaches that even a hair of the head will not be lost when soul and body are restored, and D&C 29 says not one hair shall be lost, for it is the workmanship of God's hand. Read with them, the verse promises restoration beyond death.",
+      "cite": "Luke 21:18a footnote; Alma 40:23; D&C 29:25"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Jewish War",
+      "date": "c. AD 75",
+      "text": "Josephus, who watched the siege from the Roman lines, also read the fall as Scripture fulfilled. He cites an ancient oracle that the city would be taken and the sanctuary burnt “when a sedition should invade the Jews,” and their own hands should pollute the temple. The Zealots, he says, did not quite disbelieve it, yet made themselves the instruments of its accomplishment. His reading runs close to v. 22, where the days of vengeance come so that all that is written may be fulfilled.",
+      "cite": "Jewish War 4.6.3 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Baruch",
+      "date": "c. AD 100",
+      "text": "This Jewish apocalypse, written after the Romans burned the temple, tells the earlier Babylonian fall as a veiled account of the new one. Before the enemy enters, an angel hides the temple's holy things in the earth until the last times, for “Jerusalem also will be delivered for a time,” until it is said to be restored for ever. Like v. 24, it gives the city's ruin a set term and an end.",
+      "cite": "2 Baruch 6:7–9 (Charles)"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "The Jewish scholar reads Luke's changes to Mark as written after Jerusalem had fallen without the end following. In Luke, he notes, saying “the time draweth near” has become the mark of a deceiver, and the times of the Gentiles are an apocalyptic phrase for the appointed span of Rome's rule. He adds that Luke does not exaggerate the calamities that befell the Jews, and that v. 32 sits awkwardly in a Gospel that expects a long interval.",
+      "cite": "Montefiore, The Synoptic Gospels, vol. 2, 1044–1046"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Marcion's gospel was a shortened Luke, and it kept this chapter, so Tertullian argues from it that the Christ of the signs is the Creator's Christ. He separates the two times as Luke does: first the destruction, “when Jerusalem should begin to be compassed with armies,” then the signs of the end of all things. The fig tree and all the trees, he says, mean that the world's great conflicts come before the kingdom, as leaves come before summer.",
+      "cite": "Against Marcion 4.39"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Alexandria, Commentary on Luke",
+      "date": "c. AD 430",
+      "text": "In his sermons on Luke, Cyril says the disciples thought the temple's fall and the end of the world were one event. Jesus, he argues, answers first about the end, then sets the capture of Jerusalem in the middle, “for He mixes the accounts together.” The persecutions came first, he adds, when Paul was sent to Caesar at Rome, and the redemption of v. 28 is the resurrection of the body. The Joseph Smith Translation sorts the same verses by adding the disciples' second question after v. 24.",
+      "cite": "Commentary on Luke, Sermon 139 (Payne Smith, 1859)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Alexandria, Commentary on Luke",
+      "date": "c. AD 430",
+      "text": "Cyril's next sermon, headed as fit to be read on “the Thursday of the Mystery,” begins with vv. 37–38. Jesus taught by day things that surpass the legal service, he says, and lodged at night on the Mount of Olives to avoid the uproar of the city. In that too he was a pattern for those who would live a quiet life, away from the crowd.",
+      "cite": "Commentary on Luke, Sermon 140 (Payne Smith, 1859)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Luke 21 heading and footnotes; JST Luke 21:24–26 appendix (churchofjesuschrist.org)",
+      "Josephus, Jewish War 2.19–20; 4.6.3; 5.5.4; 5.12.2; 6.9.2, trans. Whiston (Project Gutenberg 2850)",
+      "Mishnah Middot 3:8 (Sefaria, Mishnah Yomit trans. Joshua Kulp; paraphrased)",
+      "2 Baruch 6, trans. R. H. Charles (pseudepigrapha.com)",
+      "C. G. Montefiore, The Synoptic Gospels, vol. 2 (1909), archive.org cu31924092360480",
+      "Tertullian, Against Marcion 4.39 (newadvent.org/fathers/03124.htm); Cyril of Alexandria, Commentary on Luke, Sermon 139, trans. R. Payne Smith (tertullian.org/fathers/cyril_on_luke_13_sermons_135_145.htm); Irenaeus, Against Heresies 3.1.1 (newadvent 0103301)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): 21:5 anathēmasin (lemma listed as anathema; only occurrence in Luke); engizō 3x in ch. 21 (vv. 8, 20, 28); engys 2x (vv. 30, 31); ethnos 6x in 3 verses (10 x2, 24 x3, 25); 21:20 kykloumenēn hypo stratopedōn; 21:24 kairoi ethnōn; 21:19 ktēsasthe (variant marked).",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 21:1–38; 19:43–44, 47; 20:1; 17:20–21; Mark 12:41–44; 13:1–3, 8–11, 14; Matthew 10:30; 24:15–16; Acts 1:1; 4:3; 6:10; Colossians 4:14; Alma 40:23; D&C 29:25; 45:25–26, 30, 37; 88:91; Isaiah 24:17.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Luke 21 heading; footnotes 18a Matt. 10:30, Alma 40:23, D&C 29:25; 20a Luke 19:43; 24e D&C 45:25; 25a JST Luke 21:24–26 (Appendix); 26a D&C 45:26; 88:91; 32a JST ‘this generation, the generation when the times of the Gentiles be fulfilled’; 36c ‘and keep my commandments’; 36e ‘when he shall come clothed in the glory of his Father’; 15a includes Acts 6:10. JST appendix 21:24–26 text read in full (‘Master, tell us concerning thy coming?’; ‘In the generation in which the times of the Gentiles shall be fulfilled’; ‘like the sea and the waves roaring’).",
+      "VERIFIED (online texts, Dec 2026): Josephus War 5.5.4 (golden vines, clusters as tall as a man's height), 2.19.4–7 (Cestius attacks north quarter of temple; ‘retired from the city, without any reason in the world’), 2.20.1 (‘swam away from the city, as from a ship when it was going to sink’), 5.12.2 (wall ‘forty furlongs, one only abated’, thirteen forts, ‘completed in three days’), 6.9.2 (above seventeen to the Egyptian mines; many to the provinces for theatres, sword and wild beasts; under seventeen sold), 4.6.3 (ancient oracle; city taken and sanctuary burnt when sedition invades; Zealots ‘made themselves the instruments of their accomplishment’); m. Middot 3:8 (golden vine at the sanctuary door; whoever offered a leaf, grape or bunch hung it there); 2 Baruch 6:7–9 (angel hides holy things; ‘For the time comes when Jerusalem also will be delivered for a time’); Montefiore 2:1044 (Luke puts the discourse in the temple, publicly; in Luke ‘the End is near’ is a mark of deception), 1045 (‘The times of the nations — a regular apocalyptic sort of phrase. It refers to the appointed time for the rule of Rome’; ‘Luke does not exaggerate the awful calamities’), 1046 (v. 32 ‘does not seem to suit Luke’); Tertullian AM 4.39 (‘when Jerusalem should begin to be compassed with armies’; signs of the end of all things; fig tree and all the trees, great conflicts precede the kingdom); Cyril, Sermon 140 (heading ‘fit to be read on the Thursday of the Mystery’; 21:37–22:6; by day taught things that surpass the legal service; lodged on the Mount of Olives ‘avoiding the uproars there were in the city, that He might in this also be a pattern to us’), Sermon 139 (Paul sent to Rome to Caesar; redemption = the dead rise, body puts on incorruption) (disciples imagined the words referred to the consummation; answers the end first; ‘in the middle the Saviour places what refers to the capture of Jerusalem: for He mixes the accounts together’); Irenaeus AH 3.1.1 (‘Luke also, the companion of Paul’).",
+      "SECONDARY: D&C 88 date (December 1832–January 1833) and the JST New Testament dates (1831–1833) from the Latter-day Saint edition section heading and Joseph Smith Papers summaries; Bekker/section numbers standard. Scholarly dating of Luke (majority AD 80–90; minority before 62) is the standard summary in introductions, not a single source. Cestius Gallus's name ‘Gallus’ is from standard histories (Josephus calls him Cestius).",
+      "CLASH CHECK (grep content/, Dec 2026): doctrine-and-covenants-045 uses Eusebius HE 3.5.3 (Pella), Tacitus Hist. 5.13, Josephus War 6.4.5–7, 6.5.3, 7.1.1, Justin 1 Apol. 52 and Irenaeus 5.32–35, so none used here; its D&C 45 point is the ‘light’ of v. 28 and Enoch, while this entry is on Luke-only phrases. matthew-024 uses Eusebius HE 3.7 (captive numbers), Ant. 15.11.3 (stones), War 2.10.1, 6.5.2, 6.5.4, Didache 16, Chrysostom, Cyril of Jerusalem, 2 Esdras, Montefiore 2:740–741 (Matthew pages), so the Olivet material is cross-linked and here rests on War 2.19–20, 5.5.4, 5.12.2, 6.9.2, 4.6.3 and Montefiore's Luke pages. daniel-009 has a Traditions entry on Luke 21:20 replacing Daniel's abomination; here it is the Overview's point for Luke's own chapter, with Daniel left to that file. zechariah-006 uses m. Middot 3:8 for the crowns; here the golden vine in the same mishnah. jeremiah-039 uses 2 Baruch 6–8 for the angels and the hidden vessels; here only 6:9's set term for the city. Exodus-012 and ezekiel-036 use War 6.9.3 (Cestius's Passover count), not used. The widow (vv. 1–4) is mark-012's main treatment; here one Hermeneutics clause and no Mishnah Shekalim or Leviticus Rabbah."
+    ]
+  }
+}

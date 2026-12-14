@@ -1,0 +1,225 @@
+{
+  "book": "Luke",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Luke opens with a dedication: many have written accounts, and he has traced everything carefully so that Theophilus may know the certainty of what he was taught. The scene then moves to the temple, where the aged priest Zacharias is burning incense when the angel Gabriel promises him a son, John, who will go before the Lord in the spirit of Elias. Zacharias doubts and is struck dumb. Six months later Gabriel tells Mary at Nazareth that she will bear the Son of the Highest, and she consents. Mary visits Elisabeth and sings her song of praise; John is born and named, and Zacharias, his tongue loosed, prophesies.\n\nRead the two annunciations side by side. Each hearer is troubled, each is told “Fear not,” and each asks a question. The old priest in the sanctuary asks for proof and goes silent; the young woman in a Galilean town asks how, and answers, “be it unto me according to thy word.”",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Tradition names Luke, Paul's companion and “beloved physician” (Colossians 4:14; Irenaeus, Against Heresies 3.1.1), as Latter-day Saint readers do. He was not an eyewitness (vv. 2–3). Many scholars accept his authorship; others see an anonymous author of Luke and Acts."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally before Acts closes with Paul in Rome, about AD 62; most scholars date the Gospel about AD 80–90, after Mark, which it uses."
+    },
+    {
+      "label": "Date of events",
+      "text": "“In the days of Herod” (v. 5), who died in 4 BC (see Matthew 2). John is conceived about six months before Jesus (vv. 26, 36)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Vv. 1–4 are one polished sentence of 42 words; from v. 5 the Greek takes on the sound of the Septuagint. The SBL Greek text lacks “blessed art thou among women” in v. 28, keeping it in v. 42."
+    },
+    {
+      "label": "First audience",
+      "text": "Theophilus, called “most excellent” (*kratistos*), the title Acts gives the governors Felix and Festus (Acts 23:26; 24:3; 26:25). Acts 1:1 addresses him again."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 1:18–25 tells the annunciation to Joseph; only Luke tells of John's birth. Restoration: D&C 27:7 (Zacharias); 1 Nephi 11:13–20 and Alma 7:10 (Mary); JST Luke 1:1, 8."
+    }
+  ],
+  "hermeneutics": "Luke begins the way Greek historians did. Josephus dedicates Against Apion to “most excellent Epaphroditus,” and opens the second book, “In the former book, most honored Epaphroditus,” as Acts 1:1 recalls “the former treatise” to Theophilus (Against Apion 1.1; 2.1). Thucydides says his account of events rests partly on what he saw and partly on what others saw for him, every report tested for accuracy (1.22). Luke's “eyewitnesses,” his tracing of things “from the very first” and his writing “in order” make the same claim. Theophilus is told to read what follows as a researched account.\n\nIncense burned morning and evening on the golden altar inside the sanctuary (Exodus 30:7–8), and the right to offer it went by lot. The Mishnah, compiled about AD 200 from memory of temple practice, says only priests who had never offered incense could draw for it (m. Tamid 5:2). The priest spread the incense, bowed and came out, and the priests then stood on the steps and blessed the people waiting in the courts (Tamid 6:3; 7:2). Of the high priest on the Day of Atonement it says he kept his prayer short so as not to alarm Israel (m. Yoma 5:1). The crowd that “marvelled that he tarried so long” (v. 21) is waiting for a blessing Zacharias cannot speak. For the course of Abia, see 1 Chronicles 24.\n\nLuke leaves John “in the deserts” until his showing to Israel (v. 80). Josephus says the Essenes, who mostly shunned marriage, took in other people's children while they were young and teachable and raised them in their own ways (War 2.8.2), and the community at Qumran lived in that Judean wilderness. Some scholars have asked whether the son of aged parents grew up among such people. Luke does not say; for John's preaching beside Qumran's practice, see Matthew 3.",
+  "breakdown": [
+    {
+      "range": "1:1-4",
+      "label": "Prologue: an orderly account for Theophilus"
+    },
+    {
+      "range": "1:5-7",
+      "label": "Zacharias and Elisabeth: righteous, old and childless"
+    },
+    {
+      "range": "1:8-23",
+      "label": "Gabriel at the altar of incense; Zacharias struck dumb"
+    },
+    {
+      "range": "1:24-25",
+      "label": "Elisabeth conceives and hides herself five months"
+    },
+    {
+      "range": "1:26-38",
+      "label": "Gabriel sent to Mary at Nazareth"
+    },
+    {
+      "range": "1:39-45",
+      "label": "Mary visits Elisabeth: the babe leaps in the womb"
+    },
+    {
+      "range": "1:46-56",
+      "label": "Mary's song: My soul doth magnify the Lord"
+    },
+    {
+      "range": "1:57-66",
+      "label": "John born and named; Zacharias speaks again"
+    },
+    {
+      "range": "1:67-79",
+      "label": "Zacharias's prophecy: the Lord hath visited his people"
+    },
+    {
+      "range": "1:80",
+      "label": "The child grows in the deserts"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two annunciations told as parallel panels (A–F / A′–F′), followed by the meeting of the two mothers and two songs. Not a chiasm.",
+    "rows": [
+      {
+        "left": { "label": "A", "ref": "1:5-7", "text": "Zacharias and Elisabeth: righteous, old, childless" },
+        "right": { "label": "A′", "ref": "1:26-27", "text": "Mary: a virgin betrothed to Joseph of David's house" }
+      },
+      {
+        "left": { "label": "B", "ref": "1:11-12", "text": "The angel appears; Zacharias is troubled" },
+        "right": { "label": "B′", "ref": "1:28-29", "text": "Gabriel greets Mary; she is troubled" }
+      },
+      {
+        "left": { "label": "C", "ref": "1:13-17", "text": "Fear not: a son named John, great before the Lord" },
+        "right": { "label": "C′", "ref": "1:30-33", "text": "Fear not: a son named Jesus, Son of the Highest" }
+      },
+      {
+        "left": { "label": "D", "ref": "1:18", "text": "Whereby shall I know this?" },
+        "right": { "label": "D′", "ref": "1:34", "text": "How shall this be?" }
+      },
+      {
+        "left": { "label": "E", "ref": "1:19-20", "text": "The sign: dumb until it is fulfilled" },
+        "right": { "label": "E′", "ref": "1:35-37", "text": "The sign: Elisabeth in her sixth month" }
+      },
+      {
+        "left": { "label": "F", "ref": "1:21-23", "text": "Zacharias comes out speechless and goes home" },
+        "right": { "label": "F′", "ref": "1:38", "text": "Be it unto me; the angel departs" }
+      }
+    ],
+    "notes": [
+      "**Silence and speech:** Zacharias goes dumb at v. 20 and speaks again only at v. 64, when he has written the name the angel gave. His first words after the silence become the prophecy of vv. 68–79.",
+      "**Filled:** *pimplemi* carries the promise of v. 15, that John will be filled with the Holy Ghost, to Elisabeth (v. 41) and Zacharias (v. 67); the same verb marks days fulfilled (vv. 23, 57).",
+      "**Mercy and the Highest:** *eleos*, “mercy,” comes five times (vv. 50, 54, 58, 72, 78), twice in each song. *Hypsistos*, “the Highest,” names God three times: Jesus is Son of the Highest (v. 32), and John the prophet of the Highest (v. 76)."
+    ]
+  },
+  "unit": {
+    "current": "annunciations",
+    "notes": [
+      "Luke 1–2 is the infancy account. The chapter runs from the prologue to John growing up in the deserts (v. 80); chapter 2 turns to Jesus under a new date, Augustus's decree. John is not heard of again until a fuller date brings him out of the wilderness (3:1–2). The prologue also covers Acts, which recalls “the former treatise” (Acts 1:1).",
+      "**Looking back:** an old, barren couple recalls Abraham and Sarah, and v. 37 echoes Genesis 18:14. Mary's song follows Hannah's (1 Samuel 2:1–10), and v. 17 rewords Malachi 4:5–6 (see Malachi 4). **Looking forward:** the throne of David promised in v. 32 is announced again “in the city of David” (2:11)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 1",
+      "date": "c. 1831–1832",
+      "text": "Joseph Smith's revision retitles the book *The Testimony of St. Luke* and gives Luke a new opening: “As I am a messenger of Jesus Christ,” and knowing that many have written, he too will write. In v. 8 Zacharias serves in the order of his priesthood, where the KJV has his course. The Latter-day Saint edition's footnote on the “many” of v. 1 points to 1 Nephi 13:24–26, where plain and precious parts are taken from the gospel after the apostles.",
+      "cite": "Luke 1 title footnote; 1:1a, 1:1b and 1:8b footnotes; JST Luke 1:8; 1 Nephi 13:24–26"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 27; Bible Dictionary, “Elias”",
+      "date": "revealed 1830; Bible Dictionary 1979",
+      "text": "A revelation of 1830 says Elias visited Zacharias and promised him a son named John, to be filled with the spirit of Elias. Luke names the visitor Gabriel (v. 19), and the Latter-day Saint edition's footnote on that name points to D&C 27:7 and 128:21. The Latter-day Saint Bible Dictionary treats Elias here as a title for one with a restoring mission, applied to “Noah or Gabriel,” since Joseph Smith identified Gabriel with Noah (see Daniel 8). For John as Elias, see Matthew 11.",
+      "cite": "D&C 27:7; 128:21; Luke 1:19b footnote; Bible Dictionary, “Elias,” “Gabriel”"
+    },
+    {
+      "group": "restoration",
+      "source": "1 Nephi 11; Alma 7",
+      "date": "c. 600 and c. 83 BC; published 1830",
+      "text": "Nephi's vision places a virgin in the city of Nazareth, the town where Gabriel finds Mary (v. 26), and the angel calls her the mother of the Son of God “after the manner of the flesh.” Alma's prophecy uses the angel's verb of v. 35: Mary will be overshadowed and conceive by the power of the Holy Ghost. The Latter-day Saint edition's footnotes on “virgin” (v. 27) and “know not” (v. 34) point to these passages; for Nephi's vision beside Isaiah's sign, see Isaiah 7.",
+      "cite": "1 Nephi 11:13–20; Alma 7:10; Luke 1:27a, 34a footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma",
+      "date": "compiled c. AD 500",
+      "text": "The rule that only new priests drew the incense lot gets an explanation here. A teaching holds that no priest ever offered incense twice, and Rabbi Hanina gives the reason: it brings wealth, since Moses' blessing of Levi joins incense to “Bless, Lord, his substance” (Deuteronomy 33:10–11). If the rule held in Zacharias's day, the lot of v. 9 was the one time in his life he stood at that altar.",
+      "cite": "m. Yoma 2:4; b. Yoma 26a"
+    },
+    {
+      "group": "jewish",
+      "source": "C. G. Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Claude Montefiore, a leading Liberal Jewish scholar, wrote a full commentary on the first three Gospels. On v. 46 he held, with the Cambridge scholar Francis Burkitt, that the word “Mary” is a later insertion and the song was first Elisabeth's. Its “low estate,” he argued, is the humiliation of childlessness, as in Hannah's prayer (1 Samuel 1:11), and the whole hymn is modeled on Hannah's song. A few ancient witnesses do read Elisabeth in v. 46; nearly all read Mary.",
+      "cite": "Montefiore, The Synoptic Gospels (1909), vol. 2, pp. 852–853"
+    },
+    {
+      "group": "early-christian",
+      "source": "Muratorian fragment",
+      "date": "late 2nd century (date disputed)",
+      "text": "This early list of New Testament books says the third Gospel was written by Luke the physician, whom Paul had taken with him, in his own name after the ascension. It adds that Luke had not seen the Lord in the flesh, and so, as far as he could learn the facts, he began his story with the birth of John. Like the preface of vv. 1–4, it explains where Luke starts by what his inquiry could reach.",
+      "cite": "Muratorian fragment, lines 2–8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Answering teachers who kept only parts of Luke, Irenaeus lists what would be lost without this Gospel. The list begins with this chapter: the birth of John, “the history of Zacharias, the coming of the angel to Mary,” and Elisabeth's cry. It goes on to the shepherds, Simeon, Anna and the boy of twelve, all known through Luke alone.",
+      "cite": "Against Heresies 3.14.3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Marcion of Pontus, who rejected the God of the Old Testament, kept a shortened Luke as his only gospel. Tertullian reports that it opened with Christ coming down to Capernaum “in the fifteenth year of the reign of Tiberius,” joining Luke 3:1 to 4:31, so it had no Zacharias, no Gabriel and no birth. He grants that Luke was not an apostle but “an apostolic man,” a follower of Paul.",
+      "cite": "Against Marcion 4.2, 4.7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Protevangelium of James",
+      "date": "c. AD 150",
+      "text": "This early story of Mary fills in the months of vv. 24–40. While Zacharias is dumb, the priests choose seven virgins of David's line to spin a new veil for the temple, and the scarlet and true purple fall by lot to Mary. She hears the greeting of v. 28 while drawing water, sees the angel as she spins, and after finishing the work goes to Elizabeth.",
+      "cite": "Protevangelium 10–12"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On the Flesh of Christ",
+      "date": "c. AD 206",
+      "text": "Against teachers who said Christ passed through Mary without taking flesh from her, Tertullian argues from Elisabeth's greeting. If the child were not truly Mary's, he asks, what is this “fruit of thy womb” (v. 42) that had no root in the womb? He adds that the leaping John was already conscious of his Lord.",
+      "cite": "On the Flesh of Christ 21"
+    },
+    {
+      "group": "early-christian",
+      "source": "The daily office; Book of Common Prayer",
+      "date": "before AD 502; 1662",
+      "text": "Both songs became daily prayers. The Catholic Encyclopedia (1910) traces the Magnificat's liturgical use to the Rule of Caesarius of Arles, written before 502, which set it at morning Lauds, as Greek churches still do; the Roman office sings it at Vespers and the Benedictus at Lauds. The 1662 Book of Common Prayer kept both in English, the Benedictus at Morning Prayer and the Magnificat at Evening Prayer, or Evensong.",
+      "cite": "Catholic Encyclopedia, “Magnificat”; BCP 1662, Morning and Evening Prayer"
+    },
+    {
+      "group": "early-christian",
+      "source": "The Hail Mary",
+      "date": "set prayer from c. 1050",
+      "text": "The Hail Mary joins Gabriel's greeting (v. 28) to Elisabeth's (v. 42), linked by the words both share in the KJV, “blessed art thou among women.” The Catholic Encyclopedia (1910) finds little trace of it as a set prayer before about 1050, when the joined clauses appear in the Little Office of the Virgin; the closing petition came later.",
+      "cite": "Catholic Encyclopedia, “Hail Mary”"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Luke 1 heading and footnotes; JST appendix, Luke 1:8; Bible Dictionary ‘Elias’ and ‘Gabriel’ (churchofjesuschrist.org, Dec 2026)",
+      "Josephus, Against Apion 1.1, 2.1 (Whiston, Project Gutenberg 2849); Jewish War 2.8.2 (Gutenberg 2850); Thucydides 1.22 (Crawley, Gutenberg 7142)",
+      "m. Tamid 5:2, 6:3, 7:2; m. Yoma 2:4, 5:1; b. Yoma 26a (William Davidson translation, Sefaria API)",
+      "C. G. Montefiore, The Synoptic Gospels (1909), vol. 2, archive.org cu31924092360480",
+      "Irenaeus, Against Heresies 3.1.1, 3.14.1, 3.14.3 (ANF 1); Tertullian, Against Marcion 4.2, 4.7 (ANF 3); On the Flesh of Christ 21 (ANF 3); Protevangelium of James 10–12 (ANF 8); all newadvent.org",
+      "Muratorian fragment (Metzger translation, earlychristianwritings.com; paraphrased)",
+      "Catholic Encyclopedia (1910), ‘Magnificat’ and ‘Hail Mary’ (newadvent.org/cathen); Book of Common Prayer 1662, Morning and Evening Prayer (transcription at andrews.edu)",
+      "Wikipedia, ‘Magnificat’ (ancient witnesses reading Elizabeth at 1:46)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): 1:1–4 one sentence, 11+12+11+8 = 42 words; κράτιστος Luke 1:3 and Acts 23:26; 24:3; 26:25 only; Θεόφιλος Luke 1:3, Acts 1:1; ἔλεος 5x (1:50, 54, 58, 72, 78); ὕψιστος 1:32, 35, 76 (and 2:14 ‘in the highest’, not a name for God); πίμπλημι 1:15, 23, 41, 57, 67 (ch. 1); φοβέομαι ‘fear not’ 1:13, 30; Γαβριήλ 1:19, 26; ναός 1:9, 21, 22; 1:28 lacks εὐλογημένη σὺ ἐν γυναιξίν (present in 1:42); 1:46 reads Μαριάμ; 1:78 SBL reads future ἐπισκέψεται (KJV ‘hath visited’), not used in prose.",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 1:1–80; 2:11; 3:1–2; 4:31; Acts 1:1; 23:26; 24:3; 26:25; Colossians 4:14; Philemon 1:24; Exodus 30:7–8; Genesis 18:14; 1 Samuel 1:11; 2:1–10; Malachi 4:5–6; Deuteronomy 33:10–11; D&C 27:6–8; 84:27–28; 128:21; 1 Nephi 11:13–21; 13:24–26; Alma 7:10; Mosiah 3:8.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): title footnote ‘JST entitles this book “The Testimony of St. Luke.”’; 1:1 footnote ‘JST Luke 1:1 As I am a messenger of Jesus Christ, and knowing that many have …’; 1:1 ‘many’ → 1 Ne. 13:26 (24–26); 1:8 ‘JST Luke 1:8 … priesthood,’ and appendix ‘in the order of his priesthood’; 1:15 → D&C 89:7, D&C 84:27; 1:17 Elias → D&C 27:7 (6–8); 1:19 Gabriel → Dan. 8:16; D&C 27:7; 128:21; 1:27 virgin → 1 Ne. 11:13; 1:34 → 1 Ne. 11:18 (15–20); Alma 7:10 (7–12); 1:46 magnify → 1 Sam. 2:1 (1–10). Footnote letters inferred from page order. Bible Dictionary ‘Elias’: title applied ‘for specific missions’, e.g. ‘Noah or Gabriel’ (Luke 1:11–20; D&C 27:6–7); ‘Gabriel’: latter-day revelation identifies him as Noah (HC 3:386).",
+      "VERIFIED (online texts, Dec 2026): Against Apion 1.1 ‘most excellent Epaphroditus’, 2.1 ‘In the former book, most honored Epaphroditus’; Thucydides 1.22 (Crawley: ‘partly on what I saw myself, partly on what others saw for me’, reports ‘tried by the most severe and detailed tests’); War 2.8.2 (Essenes ‘neglect wedlock, but choose out other persons children, while they are pliable’); m. Tamid 5:2 (only priests new to the incense draw that lot), 6:3 (spreads incense, prostrates, emerges), 7:2 (priests on the steps bless the people); m. Yoma 5:1 (high priest ‘would not extend his prayer … so as not to alarm’ Israel); m. Yoma 2:4 = b. Yoma 26a mishna; b. Yoma 26a (no one performed the incense twice; R. Hanina: it brings wealth; Deut 33:10–11); Montefiore vol. 2 pp. 852–853 (‘the word “Mary” is a later insertion’; Magnificat said by Elisabeth; low estate = humiliation of childlessness, cf. 1 Sam 1:11; based on Hannah's psalm; Burkitt, ‘Who spoke the Magnificat?’); Irenaeus 3.1.1 (‘Luke also, the companion of Paul, recorded in a book the Gospel preached by him’), 3.14.1 (‘inseparable from Paul’), 3.14.3 (‘the generation of John, the history of Zacharias, the coming of the angel to Mary, the exclamation of Elisabeth’, then shepherds, Anna and Simeon, twelve years); Tertullian Marc. 4.2 (‘Luke, however, was not an apostle, but only an apostolic man’; Marcion ‘singled out Luke for his mutilating process’), 4.7 (‘In the fifteenth year of the reign of Tiberius … he came down to the Galilean city of Capernaum’); De Carne 21 (Elisabeth's babe ‘already conscious of his Lord’; ‘What is this fruit of the womb, which … had not its root in the womb’); Protevangelium 10–12 (seven virgins of David's tribe; veil; true purple and scarlet by lot to Mary; Zacharias dumb; pitcher, voice, angel while spinning; goes to Elizabeth); Muratorian fragment (Metzger: Luke the physician, Paul had taken him with him, in his own name; had not seen the Lord in the flesh; ‘begins to tell the story from the birth of John’); Catholic Encyclopedia ‘Magnificat’ (Rule of Caesarius before 502 assigns it to Lauds, ‘as it is in the Greek Churches of to-day’; Magnificat Vespers, Benedictus Lauds, Nunc Dimittis Compline); ‘Hail Mary’ (v. 28 + v. 42; ‘little or no trace … before about 1050’; Little Office/Cursus; petition added); BCP 1662 (Benedictus St. Luke i. 68 after the second lesson at Morning Prayer; Magnificat after the first lesson at Evening Prayer).",
+      "VERIFIED (secondary): ancient witnesses reading Elizabeth at 1:46 (Wikipedia ‘Magnificat’: ‘Some ancient authorities have Elizabeth’); dating of the Muratorian fragment and of the Protevangelium (standard reference ranges); Josephus's Against Apion dedication compared with Luke-Acts prefaces is a common scholarly observation, here stated from the primary texts.",
+      "CLASH CHECK (grep content/, Dec 2026): 1-chronicles-024 treats the twenty-four courses and Abijah, uses D&C 27:7 / 84:27–28 as a thematic link and Bede's ‘eighth lot’ reading, so the course of Abia is only a pointer here and Bede is not used. matthew-011 uses D&C 27:7 and 84:27–28 for John as Elias and ‘until John’; here D&C 27:7 is used only for the naming of the visitor (Gabriel/Elias), with a pointer to Matthew 11. daniel-008 and genesis-006 use Joseph Smith's ‘Gabriel is Noah’ (1839 discourse); here only the Bible Dictionary's Elias entry, with a pointer. isaiah-007 uses 1 Nephi 11:13–21 and Alma 7:10 for the virgin birth in general; here for Nazareth and ‘overshadowed’ (v. 35), with a pointer. daniel-007 links 4Q246 to Luke 1:32, 35, so 4Q246 is not used here. malachi-004 and 2-kings-002 treat v. 17's use of Malachi 4:6 and Sirach 48:10; here one clause. matthew-001 and -002 use the Protevangelium (chs. 9, 13–14, 21–22) for Joseph and the flight; here chs. 10–12 on the annunciation. matthew-001 uses Josephus Life 1 for pedigrees; not used. ezekiel-001 uses Irenaeus 3.11.8 (Luke as the calf); not used. psalms-111 and -113 use Hannah and the Magnificat's reversals; here Hannah only as the model Montefiore names. No other file uses Against Apion 1.1/2.1, Thucydides 1.22, War 2.8.2, m. Tamid 5:2/6:3/7:2, m. Yoma 5:1, b. Yoma 26a, Montefiore on Luke, the Muratorian fragment, Irenaeus 3.14.3, Marc. 4.2/4.7, De Carne 21, or the Catholic Encyclopedia on the Magnificat and Hail Mary.",
+      "REVIEWER NOTE: ‘Elias visited Zacharias’ (D&C 27:7) is presented beside Luke's ‘Gabriel’ without harmonizing; the Bible Dictionary is named as the source of the Noah/Gabriel/Elias identification. JST date given as the general span of the New Testament revision (1831–1832)."
+    ]
+  }
+}

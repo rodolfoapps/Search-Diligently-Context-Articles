@@ -1,0 +1,243 @@
+{
+  "book": "Luke",
+  "chapter": 23,
+  "status": "draft",
+  "overview": "The council accuses Jesus before Pilate of perverting the nation, forbidding tribute to Cæsar and claiming to be a king. Pilate finds no fault and sends the Galilean to Herod Antipas, who hopes for a miracle, gets silence, and mocks him. Pilate again declares him innocent, but the crowd prevails and Barabbas goes free. Simon of Cyrene carries the cross, and Jesus warns the weeping women of Jerusalem. On the cross he prays for those who crucify him, promises a penitent criminal paradise, and dies commending his spirit to the Father. Joseph of Arimathæa buries him.\n\nLuke keeps a running verdict of innocence. Pilate finds no fault three times (vv. 4, 14, 22) and says Herod found none (v. 15); the criminal says Jesus “hath done nothing amiss” (v. 41); and the centurion, who in Mark calls him the Son of God, here says “Certainly this was a righteous man” (v. 47).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, Paul's companion and “the beloved physician” (Against Heresies 3.1.1; Colossians 4:14), and Latter-day Saint readers accept him as author; many scholars see an unnamed admirer of Paul."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's New Testament revision (begun 1831) explains the green and dry tree and names the soldiers as the ones Jesus asks the Father to forgive (JST Luke 23:31–32, 35)."
+    },
+    {
+      "label": "Date written",
+      "text": "Tradition places Luke after Matthew and Mark. Most scholars date it about AD 80–90; others put it before about AD 62, where Acts ends."
+    },
+    {
+      "label": "Date of events",
+      "text": "A Friday at Passover, about AD 30 or 33, from the morning council (22:66) to the eve of the Sabbath (v. 54). Pilate governed Judea about AD 26–36; Herod Antipas ruled Galilee and Peræa from 4 BC to AD 39."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL Greek text lacks v. 17 and the three languages of the title (v. 38; compare John 19:20), and marks “Father, forgive them” (v. 34) as a passage some early manuscripts lack."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Pilate's judgment seat and Herod's lodging in Jerusalem at the feast (v. 7); the place called *Kranion*, “Skull” (v. 33), which the KJV calls Calvary after the Latin; a new tomb hewn in stone."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 27 (see there for Pilate, Caiaphas and crucifixion practice); Mark 15; John 18:28–19:42; Acts 4:27 (Herod and Pilate). Restoration: JST Luke 23:31–32, 35; the signs of his death in Helaman 14 and 3 Nephi 8."
+    }
+  ],
+  "hermeneutics": "Herod Antipas, a son of Herod the Great, ruled Galilee as tetrarch and had beheaded John (9:9; see Matthew 14). Luke has already reported his wish to see Jesus (9:9) and his threat to kill him (13:31). He and Pilate had reasons for friction. Philo tells how Pilate hung gilded shields in Herod's old palace in Jerusalem, how the people put forward “the four sons of the king” to protest, and how Tiberius ordered the shields taken to Caesarea (Embassy to Gaius 299–305). Luke 13:1 adds Galileans whose blood Pilate mingled with their sacrifices. Sending a Galilean to his own ruler was a courtesy, and v. 12 says it ended an enmity. In AD 39 Gaius exiled Antipas to Lyons in Gaul (Josephus, Antiquities 18.7.2).\n\nThe words to the women (vv. 28–31) read differently after AD 70. During the siege, Josephus writes, Titus's soldiers caught about five hundred Jews a day slipping out of the city for food and crucified them before the walls, until there was no room for the crosses (Jewish War 5.11.1). He also tells of Mary, daughter of Eleazar, a wealthy refugee from Peræa, who killed and roasted her nursing son (6.3.4). Luke's first readers knew what “Blessed are the barren” meant, and what was done to the dry wood after the green.\n\n*Paradeisos*, a Persian word for a walled park, is the Greek Bible's word for Eden (Genesis 2:8). By Jesus's day it also named the place of the righteous dead: the Similitudes of Enoch speak of “the garden where the elect and righteous dwell” (1 Enoch 60:8), and Paul was caught up into paradise (2 Corinthians 12:4). The criminal asks to be remembered when Jesus comes into his kingdom, at some future time. Jesus answers with “to day.”",
+  "breakdown": [
+    {
+      "range": "23:1-5",
+      "label": "Before Pilate: three charges; “I find no fault”"
+    },
+    {
+      "range": "23:6-12",
+      "label": "Before Herod: silence, mockery, a gorgeous robe"
+    },
+    {
+      "range": "23:13-25",
+      "label": "Pilate's verdict repeated; Barabbas released, Jesus delivered"
+    },
+    {
+      "range": "23:26-32",
+      "label": "Simon bears the cross; the daughters of Jerusalem"
+    },
+    {
+      "range": "23:33-38",
+      "label": "Crucified: “Father, forgive them”; rulers and soldiers mock"
+    },
+    {
+      "range": "23:39-43",
+      "label": "Two criminals: “To day shalt thou be with me”"
+    },
+    {
+      "range": "23:44-49",
+      "label": "Darkness, the torn veil, the last word; the centurion"
+    },
+    {
+      "range": "23:50-56",
+      "label": "Joseph's tomb; the women rest on the Sabbath"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, with the crucifixion framed by two prayers.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "23:1-25",
+        "text": "Pilate, Herod, Pilate"
+      },
+      {
+        "label": "2",
+        "ref": "23:26-32",
+        "text": "The way to the place"
+      },
+      {
+        "label": "3",
+        "ref": "23:33-49",
+        "text": "The cross"
+      },
+      {
+        "label": "4",
+        "ref": "23:50-56",
+        "text": "The burial and the Sabbath"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Two prayers frame the crucifixion",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "23:34",
+            "text": "“Father, forgive them”"
+          },
+          "close": {
+            "ref": "23:46",
+            "text": "“Father, into thy hands I commend my spirit”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "23:35-38",
+            "text": "Rulers and soldiers: “save thyself”"
+          },
+          {
+            "label": "B",
+            "ref": "23:39-43",
+            "text": "One criminal rails, the other asks to be remembered"
+          },
+          {
+            "label": "C",
+            "ref": "23:44-45",
+            "text": "Darkness and the veil rent"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**No fault:** Pilate's word *aitios*, “fault” or “cause,” comes three times (vv. 4, 14, 22) and nowhere else in the Gospels, and v. 22 says “the third time.”",
+      "**Save:** rulers, soldiers and a criminal each tell him to save himself, *sōzō* four times in vv. 35–39. The other criminal asks only to be remembered.",
+      "**Last word:** in place of Mark's cry from Psalm 22 (Mark 15:34), Luke's Jesus dies with Psalm 31:5, prefaced by “Father” (see Psalm 31)."
+    ]
+  },
+  "unit": {
+    "current": "supper-cross",
+    "notes": [
+      "The passion subsection runs from 22:1 to 23:56 and ends in a Sabbath rest. The women prepare spices and wait “according to the commandment” (v. 56), and 24:1 takes up the same women at dawn on the first day.",
+      "**Looking back:** Herod's wish to see Jesus (9:9) is granted, and his threat (13:31–33) meets the prophet who said he must perish in Jerusalem. **Looking forward:** the church in Acts prays against “Herod, and Pontius Pilate” together (Acts 4:27), and Stephen dies with both of Jesus's prayers on his lips (Acts 7:59–60)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1830s",
+      "text": "After the green and dry tree of v. 31 the Joseph Smith Translation adds an explanation: Jesus spoke it “signifying the scattering of Israel,” and the desolation of the heathen, or in other words the Gentiles. The saying then reaches past the fall of Jerusalem (see Hermeneutics) to the nations as well.",
+      "cite": "JST Luke 23:31–32; Luke 23:31 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1830s",
+      "text": "At the end of the prayer of v. 34 the Joseph Smith Translation adds a parenthesis: “Meaning the soldiers who crucified him.” The next clause, the dividing of his garments, is the soldiers' act, so the addition follows the verse's own sequence. The Latter-day Saint edition's footnote to the prayer points to Jesus's command to pray for those who misuse you (6:28) and to Stephen's dying prayer (Acts 7:60).",
+      "cite": "JST Luke 23:35; Luke 23:34 footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, discourse of 11 June 1843",
+      "date": "1843",
+      "text": "Preaching in Nauvoo, Joseph Smith said that “paradise” did not answer to the word Jesus used. As Wilford Woodruff recorded it, the thief was to be with Jesus in the world of spirits, where Jesus would teach him: “he did not say Paradise or heaven.” The Latter-day Saint edition's footnote to v. 43 also cites John 20:17, where the risen Jesus has not yet ascended, and Alma 40:21 on a state of the soul between death and resurrection.",
+      "cite": "Discourse, 11 June 1843–A, as reported by Wilford Woodruff, p. 44 (Joseph Smith Papers); Luke 23:43 footnote; Alma 40:21"
+    },
+    {
+      "group": "restoration",
+      "source": "Abinadi, Mosiah 14–15",
+      "date": "about 148 BC; published 1830",
+      "text": "The footnote to Jesus's silence before Herod (v. 9) points to Abinadi, who quotes Isaiah 53:7 to King Noah and then applies it: the Messiah will be led, and as a sheep before the shearer is dumb, “so he opened not his mouth.” Abinadi was himself on trial before a king when he said it. Isaiah 53 treats his reading of the whole chapter.",
+      "cite": "Mosiah 14:7; 15:6; Luke 23:9 footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Avodah Zarah",
+      "date": "compiled c. AD 500–600; set in the 2nd century",
+      "text": "Under Roman persecution Rabbi Hanina ben Teradion was burned wrapped in a Torah scroll, with wet wool on his heart to slow his death. The executioner asked whether he would enter the world to come if he removed the wool and hastened the end; the rabbi swore that he would, and the executioner leapt into the fire after him. A heavenly voice declared both destined for the world to come, and Rabbi Judah the Prince wept that one man may gain it in a single moment. Like v. 43, it is a last-hour promise made at an execution.",
+      "cite": "b. Avodah Zarah 18a"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "The Jewish scholar noted that v. 34 is missing from the best manuscripts, and asked whom Jesus forgives: the soldiers, as the verse's place suggests, or the Jewish authorities, as Stephen's parallel prayer might imply. Whether or not Jesus spoke them, he wrote, “Their magnificence remains,” for the words crown the best teaching of the Old Testament. Christians had often disobeyed them, he added, but Jesus is no more to blame for that than Jews are for a single Jewish crime.",
+      "cite": "Montefiore, The Synoptic Gospels, vol. 2, 1079–1080"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hegesippus, in Eusebius's Church History",
+      "date": "c. AD 170; Eusebius c. AD 325",
+      "text": "Hegesippus tells how James the Just, the Lord's brother, was thrown down from the temple and then stoned. Surviving the fall, James knelt and prayed in the words of v. 34, “forgive them, for they know not what they do.” The story is an early witness to the prayer, whatever its place in the manuscripts of Luke.",
+      "cite": "Eusebius, Church History 2.23.16"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus writes against teachers who said the heavenly Christ did not truly suffer and who scorned the martyrs. From the prayer of v. 34 he draws Christ's long-suffering, patience, compassion and goodness, since he both suffered and excused those who mistreated him. The Word who commanded love of enemies (Matthew 5:44), he says, did this very thing on the cross.",
+      "cite": "Against Heresies 3.18.5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Peter",
+      "date": "2nd century",
+      "text": "In this apocryphal gospel one of the criminals turns on the crowd: they suffer for their own evils, he says, but what wrong has this man, “the Saviour of men,” done to them? The angry executioners order that his legs not be broken, so that he dies in torment. The scene keeps Luke's defender of Jesus but gives him no promise.",
+      "cite": "Gospel of Peter 4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Nicodemus (Acts of Pilate)",
+      "date": "4th–5th century",
+      "text": "This apocryphal account names the criminals Dysmas and Gestas and gives Dysmas, the penitent, the promise of v. 43. Its sequel, the Descent into Hades, brings him to paradise carrying his cross, where the flaming sword of Genesis 3:24 sees the sign of the cross and opens to him, and he is told to wait for Adam and the just. The Arabic Infancy Gospel calls the pair Titus and Dumachus and has the child Jesus foretell that Titus will go before him into Paradise.",
+      "cite": "Gospel of Nicodemus, Part I, 9–10; Part II, 10 (26); Arabic Gospel of the Infancy 23"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, On the Soul and Its Origin",
+      "date": "c. AD 419",
+      "text": "The penitent thief raised a question for the church: how could an unbaptized man enter paradise? Augustine notes that Cyprian counted him among the martyrs baptized in their own blood, and that some thought the water from the Saviour's side had baptized him. He adds that no one can prove the thief had not been baptized before his condemnation.",
+      "cite": "On the Soul and Its Origin 1.11"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Luke 23 heading and footnotes (churchofjesuschrist.org)",
+      "Philo, Embassy to Gaius 299–305, trans. Yonge (earlyjewishwritings.com)",
+      "Josephus, Antiquities 18.7.2 and Jewish War 5.11.1; 6.3.4, trans. Whiston (Project Gutenberg 2848, 2850)",
+      "1 Enoch 60:8 (pseudepigrapha.com, Charles)",
+      "Joseph Smith Papers, Discourse, 11 June 1843–A, as reported by Wilford Woodruff; RSC, Words of Joseph Smith, 11 June 1843",
+      "b. Avodah Zarah 18a (Sefaria, William Davidson edition)",
+      "C. G. Montefiore, The Synoptic Gospels, vol. 2 (1909), archive.org cu31924092360480",
+      "Eusebius, Church History 2.23 (newadvent 250102); Irenaeus, Against Heresies 3.18 (0103318); Gospel of Peter (1001); Gospel of Nicodemus (08071a, 08072a); Arabic Gospel of the Infancy (0806); Augustine, On the Soul and Its Origin 1.11 (bkv.unifr.ch, NPNF text)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): aitios (lemma αἴτιος) only 23:4, 14, 22 in Luke and 0 in Matthew, Mark, John (Acts 19:40 has αἴτιον, a different lemma entry); tō triton 23:22; sōzō 4x in 23:35 (2), 37, 39; dikaios 23:47, 50; Pater 23:34, 46 only in ch. 23; paradeisos only 23:43 in Luke; Kranion 23:33; v. 17 absent; v. 34a enclosed in variant marks ⸂ ⸃; v. 38 lacks the three languages; esthēta lampran 23:11.",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 23:1–56; 6:28; 9:9; 13:1, 31–33; 22:37, 66; 24:1; Mark 15:34, 39; John 19:20; 20:17; Acts 4:27; 7:59–60; Psalm 31:5; Isaiah 53:7, 12; Mosiah 14:7; 15:6; Alma 40:21.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Luke 23 footnotes include JST Luke 23:31–32 ‘… dry tree? This he spake, signifying the scattering of Israel, and the desolation of the heathen, or in other words, the Gentiles’; JST Luke 23:35 ‘… they do (Meaning the soldiers who crucified him,) …’; Luke 6:28 and Acts 7:60 (on the prayer); Mosiah 14:7; 15:6 (on the silence); John 20:17 and Alma 40:21 (11–14, 21) with TG Paradise (on v. 43); Hosea 10:8 (v. 30); Ps 31:5 (v. 46). Footnote-to-verse matching read from page order.",
+      "VERIFIED (online texts, Dec 2026): Philo, Embassy 299–305 (gilded shields in Herod's palace; ‘the four sons of the king’ put forward; Tiberius orders them to Caesarea, temple of Augustus); Josephus Ant. 18.7.2 (Gaius gives Antipas perpetual banishment to Lyons), War 5.11.1 (five hundred a day crucified; ‘room was wanting for the crosses’), 6.3.4 (Mary daughter of Eleazar of Bethezob, from Perea, roasts her son); 1 Enoch 60:8 (‘the garden where the elect and righteous dwell’); Woodruff report p. 44 (‘The thief on the Cross was to be with Jesus Christ in the world of spirits he did not say Paradise or heaven’; ‘this day I will be with thee in the world of spirits & will teach thee’); b. Avodah Zarah 18a (Torah scroll, wet wool, executioner, Divine Voice, ‘acquires his share … in one moment’); Montefiore vol. 2, 1079–1080 (v. 34 wanting in best MSS; soldiers or Jewish authorities; ‘Their magnificence remains’; culmination of the Old Testament; Jews not responsible for a single Jewish crime); Eusebius HE 2.23.16 (knelt; ‘forgive them, for they know not what they do’); Irenaeus AH 3.18.5 (long-suffering, patience, compassion, goodness; exculpated those who maltreated him; Matthew 5:44); Gospel of Peter 4 (‘the Saviour of men’; legs not broken, die in torment); Gospel of Nicodemus I.9 (Dysmas and Gestas), I.10 (Dysmas, promise), II.10 [26] (came to paradise carrying my cross; flaming sword opened; wait for Adam); Arabic Infancy 23 (Titus and Dumachus; Titus into Paradise); Augustine, On the Soul 1.11 (Cyprian, martyrs baptized in their own blood; water from the side; none knows he had not been baptized).",
+      "SECONDARY: LXX Genesis 2:8 paradeisos and the Persian origin of the word (stated as standard lexical fact; nehemiah-002 also notes the loanword); ‘Calvary’ from the Vulgate's Calvariae; Antipas's dates (4 BC–AD 39) and Pilate's (about AD 26–36) are the usual reckonings; date of Abinadi from the Latter-day Saint edition's dating of Mosiah 11–17; dates of the Gospel of Peter and the Gospel of Nicodemus are standard scholarly estimates.",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-027 owns Pilate (Caesarea stone, Philo Embassy 301–302 on his character), Caiaphas, Yehohanan, Tacitus, the Testimonium core, b. Sanhedrin 43a and Gospel of Peter 1–2; here Philo 299–305 is used only for the shields and Herod's sons, and Gospel of Peter only ch. 4 (the criminal). hosea-010 treats Hosea 10:8 in Luke 23:30 and hosea-009 the barren womb (one clause here, through Josephus instead). psalms-031 owns Psalm 31:5 in v. 46 and psalms-022 Justin on Herod as the roaring lion (Dial. 103, not used). psalms-109 uses Augustine and jeremiah-011 Jerome on ‘Father, forgive them’; neither used here. isaiah-057 uses Alma 40:11–14 for paradise, so here only the footnote's Alma 40:21 in a clause; matthew-027 uses D&C 138 for the spirit world (not used). joshua-007 uses m. Sanhedrin 6:2 on the condemned man's confession, so it was not used for the thief. isaiah-053 treats Abinadi's whole reading of Isaiah 53; here only the footnote link to Herod's silence. luke-021 (L8) uses Josephus War 2.19–20, 4.6.3, 5.12.2, 6.9.2 and Montefiore vol. 2, 1044–1046; here War 5.11.1 and 6.3.4 and Montefiore 1079–1080, none used there. Hegesippus in jeremiah-035, numbers-006, isaiah-003 is used for other details of James's death, not his prayer. psalms-024 uses the Descent into Hades for the gates of brass; here ch. 10 (26), the thief. No other file uses Avodah Zarah 18a, Irenaeus 3.18.5, Augustine On the Soul 1.11 or the Arabic Infancy Gospel."
+    ]
+  }
+}

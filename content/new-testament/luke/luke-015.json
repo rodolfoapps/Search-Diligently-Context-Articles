@@ -1,0 +1,248 @@
+{
+  "book": "Luke",
+  "chapter": 15,
+  "status": "draft",
+  "overview": "Publicans and sinners crowd in to hear Jesus, and the Pharisees and scribes grumble that he receives sinners and eats with them. He answers with three stories of something lost. A shepherd leaves ninety-nine sheep to find one, a woman sweeps her house for one silver coin, and each calls in friends to rejoice. Then a younger son takes his inheritance, wastes it in a far country and comes home hungry, and his father runs to meet him and throws a feast.\n\nThe last story has a second son, and he arrives the way the chapter began. The sinners “drew near… for to hear” (v. 1); the elder son “drew nigh” to the house and “heard” the music (v. 25), the same two Greek verbs. He stands outside, angry, while his father pleads, and the story ends before he decides whether to go in. The grumblers of v. 2 are left in his place.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, Paul's companion and “beloved physician” (Colossians 4:14; Irenaeus, Against Heresies 3.1.1), as tradition and Latter-day Saint readers hold; many scholars see an anonymous author of Luke and Acts."
+    },
+    {
+      "label": "Date written",
+      "text": "Tradition places Luke after Matthew and Mark; most scholars date it about AD 80–90, some before about AD 62, where Acts ends."
+    },
+    {
+      "label": "Date of events",
+      "text": "On the long journey to Jerusalem that began at 9:51, some months before the Passover of about AD 30 or 33."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The Latter-day Saint edition's footnotes gloss the coin as a drachma, a day's wage, and the husks of v. 16 as carob pods."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "No place is named. The scene follows a meal at a Pharisee's house (14:1) and is told to a mixed audience of tax collectors, sinners, Pharisees and scribes (vv. 1–2)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "The lost sheep: Matthew 18:12–14, told to disciples about “these little ones” (see Matthew 18). The coin and the two sons are only in Luke. Restoration: JST Luke 15:4."
+    }
+  ],
+  "hermeneutics": "A son could ask for his share early, but a father was warned not to give it. Ben Sira, writing in Jerusalem about 180 BC, tells fathers to give no son power over them while they live, “lest it repent thee,” and to “distribute thine inheritance” at death (Sirach 33:19–23). The Mishnah (c. AD 200) describes a gift to sons made while the father keeps the produce for life; neither can then sell the land outright (Bava Batra 8:7). Under Deuteronomy 21:17 the elder son's double portion left a younger brother a third. Read this way, v. 12 is a rare and pointed request, and the younger son turns his share into cash and leaves. The elder son's share stays on the farm, which is why the father can say “all that I have is thine” (v. 31).\n\nThe far country keeps pigs, animals Leviticus 11:7 calls unclean; the Mishnah forbids Jews to raise them anywhere (Bava Kamma 7:7). The pods the pigs eat are carob, fodder for animals and food for the desperate. A midrash on Isaiah 1:19–20 reads “devoured by the sword” as “you will eat carobs,” and Rabbi Aha adds that when Israel is reduced to carobs, it repents (Leviticus Rabbah 35:6, compiled about the 5th century). The son who “came to himself” among the swine follows that old path.\n\nThe complaint in v. 2 has a rule behind it. Some Pharisees bound themselves as *haverim*, associates, to eat ordinary meals in purity. The Mishnah says such a man may not be the guest of a common Jew or host him in that man's own garment (Demai 2:3). “Receiveth” (*prosdechetai*) is a host's word; on tax collectors themselves, see Matthew 9.",
+  "breakdown": [
+    {
+      "range": "15:1-2",
+      "label": "Sinners draw near; Pharisees and scribes murmur"
+    },
+    {
+      "range": "15:3-7",
+      "label": "The lost sheep: joy in heaven over one sinner"
+    },
+    {
+      "range": "15:8-10",
+      "label": "The lost coin: joy before the angels"
+    },
+    {
+      "range": "15:11-16",
+      "label": "The younger son takes his share and wastes it"
+    },
+    {
+      "range": "15:17-19",
+      "label": "He comes to himself and rehearses a confession"
+    },
+    {
+      "range": "15:20-24",
+      "label": "The father runs, interrupts and orders a feast"
+    },
+    {
+      "range": "15:25-32",
+      "label": "The elder son refuses to go in; the father pleads"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: the sheep and the coin match step for step. The two sons repeat the pattern and then add a second son. Not a chiasm.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "15:4",
+          "text": "A man loses one sheep of a hundred"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "15:8",
+          "text": "A woman loses one coin of ten"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "15:4-5",
+          "text": "He goes after it until he finds it"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "15:8-9",
+          "text": "She lights a candle, sweeps and seeks until she finds it"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "15:6",
+          "text": "Friends and neighbours: “Rejoice with me”"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "15:9",
+          "text": "Friends and neighbours: “Rejoice with me”"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "15:7",
+          "text": "Joy in heaven over one sinner that repenteth"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "15:10",
+          "text": "Joy before the angels over one sinner that repenteth"
+        }
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The audience frames the chapter",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "15:1-2",
+            "text": "Sinners draw near to hear; Pharisees murmur"
+          },
+          "close": {
+            "ref": "15:25-32",
+            "text": "The elder son draws near, hears, and will not go in"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "15:3-7",
+            "text": "The sheep"
+          },
+          {
+            "label": "2",
+            "ref": "15:8-10",
+            "text": "The coin"
+          },
+          {
+            "label": "3",
+            "ref": "15:11-24",
+            "text": "The younger son"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Lost and found:** in the Greek, “lose” or “perish” (*apollymi*) and “find” (*heuriskō*) each come eight times. The father's refrain, “was dead, and is alive again; he was lost, and is found,” closes both halves of the last story (vv. 24, 32), the second time with “thy brother” in place of “my son.”",
+      "**The broken speech:** the son rehearses three parts: I have sinned, I am not worthy, make me a hired servant (vv. 18–19). He gets out only the first two (v. 21) before the father turns to the servants.",
+      "**Make merry:** *euphrainō* comes four times (vv. 23, 24, 29, 32). The elder son uses it for the feast he never had."
+    ]
+  },
+  "unit": {
+    "current": "lost-found",
+    "notes": [
+      "Chapters 14–15 belong together: a sabbath meal with Pharisees (14:1), sayings about guests and banquets, then a meal with sinners that the Pharisees resent (15:2). Chapter 15 is a single scene, one complaint and one answer in three parables, and 16:1 turns to a new audience, “also unto his disciples.”",
+      "**Looking back and forward:** the same murmur was heard at Levi's feast (5:30) and in the taunt “a friend of publicans and sinners” (7:34), and it comes again at Zacchaeus's house (19:7), where Jesus answers that he came “to seek and to save that which was lost” (19:10). The Latter-day Saint edition's footnote on v. 4 points to God the shepherd of Ezekiel 34:11–16."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation; Latter-day Saint edition",
+      "date": "1831–1833; edition 1979",
+      "text": "The Joseph Smith Translation changes one phrase: the shepherd leaves the ninety and nine “and go into the wilderness” after the lost one. The edition's footnotes link the shepherd to Ezekiel 34:16, “I will seek that which was lost,” and the father's “all that I have is thine” (v. 31) to D&C 84:38, where all that the Father has is promised to those who receive him.",
+      "cite": "Luke 15:4a, 4b, 31b footnotes; Ezekiel 34:16; D&C 84:38"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 18",
+      "date": "June 1829",
+      "text": "A revelation to Oliver Cowdery and David Whitmer, given before the Church of Christ was organized, takes up vv. 7 and 10 as a charge to missionaries. The worth of souls is great in the sight of God, “how great is his joy in the soul that repenteth,” and the preacher who brings even one soul will share that joy. The edition's footnote on v. 10 sends readers to the Topical Guide entry “Worth of Souls.”",
+      "cite": "D&C 18:10–16; Luke 15:10b footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, Nauvoo discourse",
+      "date": "29 January 1843",
+      "text": "Joseph Smith read the parable of the prodigal son to open a sermon and found its key in v. 2, the complaint that Jesus receives sinners: “this is the key word,” Willard Richards recorded. He rejected the common reading of his day that made the two sons the Jews and the Gentiles. The parables answered the murmuring of the Pharisees, he said, and they speak to individuals, not nations.",
+      "cite": "Discourse, 29 January 1843, as Reported by Willard Richards–A, pp. [158]–[159] (Joseph Smith Papers)"
+    },
+    {
+      "group": "jewish",
+      "source": "Pesikta Rabbati",
+      "date": "compiled c. 6th–9th century AD",
+      "text": "Expounding “O Israel, return unto the LORD thy God” (Hosea 14:1), the midrash tells of a king's son who was a hundred days' journey from his father. Friends urged him to go back, and he said he could not. His father sent word: go as far as you are able, and I will come to you the rest of the way. The parable ends with Malachi 3:7, “Return unto me, and I will return unto you,” close to the father who runs while the son is “yet a great way off” (v. 20).",
+      "cite": "Pesikta Rabbati 44 (Hebrew text, Sefaria); Hosea 14:1; Malachi 3:7"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "The Jewish scholar finds the chapter's doctrine of repentance fully at home in Ezekiel and the rabbis, and says Jews reading the prodigal son find no novelty in a God who yearns to forgive. What he calls new is v. 1. “The sinners drew near to hear him,” and a teacher who goes searching for the sinner, like the shepherd, is a figure he does not find in the Talmud. He warns that greater joy over the penitent than over the steady brother can be pushed too far.",
+      "cite": "Montefiore, The Synoptic Gospels, vol. 2, 593, 984–985"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Thomas",
+      "date": "2nd century AD (Coptic copy, 4th century)",
+      "text": "This collection of sayings, found in Egypt in 1945, gives the lost sheep as a parable of the kingdom. The stray is the largest of the flock, and when the shepherd has found it after his toil he tells it that he loves it more than the ninety-nine. Commentators note that Thomas has made the sheep worth the search, where in Luke it is sought simply because it is lost, and that Thomas has no joy in heaven and no repentance.",
+      "cite": "Gospel of Thomas 107"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus reports that the Valentinian teachers read the lost sheep as their heavenly mother Achamoth, who strayed outside the divine fullness, and the woman sweeping for her coin as Wisdom recovering what she had lost. In his own reading the sheep is humanity, God's own handiwork. The Word came down to the depths to seek “the sheep which had perished” and went up again to offer the man who had been found to his Father.",
+      "cite": "Against Heresies 1.8.4; 3.19.3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On Modesty",
+      "date": "c. AD 210–220",
+      "text": "Arguing that adultery after baptism could not be forgiven by the church, Tertullian answered opponents who cited this chapter. The lost sheep and the coin, he says, are heathens sought by God, not fallen Christians, and the prodigal is a heathen coming to faith for the first time. He rejects the reading that makes the elder son the Jews and the younger the Christians, the same national reading Joseph Smith would set aside in 1843.",
+      "cite": "On Modesty 7–9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Alexandria, Commentary on Luke",
+      "date": "c. AD 430",
+      "text": "Preaching in Alexandria, Cyril reviews two readings he rejects: the elder son as the holy angels, or as Israel after the flesh with the Gentiles as the younger. Angels never grudged the sacrifice of Christ, he objects, and the prophets never praised Israel for keeping every commandment. Instead he asks what occasion drew the parable out, and finds it in the Pharisees' murmuring of v. 2, so the elder son is the one who resents the welcome given to sinners.",
+      "cite": "Commentary on Luke, Sermon 107 (Payne Smith, 1859), pp. 501–504"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Luke 15 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Sirach 33:19–23, KJV Apocrypha (Project Gutenberg #124); Mishnah Bava Batra 8:7 (Koren-Steinsaltz summary, Sefaria); Mishnah Bava Kamma 7:7 (William Davidson, Sefaria); Mishnah Demai 2:3 (Kulp, Sefaria); Leviticus Rabbah 35:6 and 13:4 (Sefaria Midrash Rabbah, 2022)",
+      "Pesikta Rabbati 44, Hebrew text (Sefaria, OYW edition)",
+      "Joseph Smith Papers, Discourse, 29 January 1843, as Reported by Willard Richards–A, pp. [153], [158]–[159] and historical introduction",
+      "C. G. Montefiore, The Synoptic Gospels (1909), vol. 2, archive.org cu31924092360480",
+      "Gospel of Thomas 107 (Blatz and Layton translations, earlychristianwritings.com, with Funk/Hoover and Bruce comments)",
+      "Irenaeus, Against Heresies 1.8.4, 3.19.3 (ANF 1, newadvent.org); Tertullian, On Modesty 7–9 (ANF 4, newadvent.org); Cyril of Alexandria, Commentary on Luke, Sermon 107, trans. R. Payne Smith 1859 (tertullian.org)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): ἀπόλλυμι 8x in ch. 15 (vv. 4 twice, 6, 8, 9, 17, 24, 32); εὑρίσκω 8x (vv. 4, 5, 6, 8, 9 twice, 24, 32); εὐφραίνω 4x (vv. 23, 24, 29, 32); ἐγγίζω 15:1 and 15:25 only; ἀκούω 15:1 and 15:25 only; προσδέχεται 15:2; κεράτιον 15:16; δραχμή 15:8–9; 15:21 in SBLGNT ends at ‘called thy son’ (no hired-servant clause), as in the KJV; διασκορπίζω 15:13 (and 16:1, used in luke-016).",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 15:1–32; 5:30; 7:34; 9:51; 14:1; 19:7, 10; Matthew 18:12–14; Ezekiel 34:16; Leviticus 11:7; Deuteronomy 21:17; Hosea 14:1; Malachi 3:7; Mark 2:16; Colossians 4:14; D&C 18:10–16; 84:38.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Jesus gives the parables of the lost sheep, the piece of silver, and the prodigal son’; footnotes 4a ‘JST Luke 15:4 … and go into the wilderness after that which is lost …’; 4b Ezek. 34:16 (11–12, 16); 8a ‘GR drachma (a silver coin equal to the Roman denarius—a workman's daily wage)’; 10b TG Worth of Souls; 16b ‘GR pods (of the carob tree)’; 31b D&C 84:38; 1a Mark 2:16.",
+      "VERIFIED (online texts, Dec 2026): Sirach 33:19–23 KJV (‘Give not thy son… power over thee while thou livest… lest it repent thee’; ‘distribute thine inheritance’); m. Bava Batra 8:7 (gift to sons with father keeping produce; neither may sell outright); m. Bava Kamma 7:7 (‘one may not raise pigs anywhere’); m. Demai 2:3 (haver may not be guest of an am ha-aretz nor host him in his own garment); Leviticus Rabbah 35:6 (Isa 1:19–20 read as ‘you will eat carobs’; R. Aha: when Israel needs carobs they repent; same in 13:4); Pesikta Rabbati 44 Hebrew (שובה ישראל; king's son a hundred days away; ‘go as far as you can… I will come to you the rest of the way’; Mal 3:7); JSP Richards–A p. [158] (‘recevess [receives] sinners & eatheth with them… this is the key word… Saducees & Pharisee… for nations… in an individaul capacity’), p. [159] (joy in heaven; piece of silver; ‘certain man had two sons’), introduction (JS read the parable at the start; nineteenth-century Jews/Gentiles reading); Montefiore vol. 2 p. 593 (‘there is no novelty in it’) and pp. 984–985 (‘in full accordance with Ezekiel and the Rabbis’; ‘The sinners drew near to hear him’ a new note, not in the Talmud; good shepherd ‘a new figure’; greater joy may lead to erroneous conclusions); Thomas 107 (largest sheep; ‘I love you more than the ninety-nine’; commentators: sought because lost in the canonical versions); Irenaeus AH 1.8.4 (Achamoth = wandering sheep; woman sweeping = Sophia) and 3.19.3 (seeking the sheep which had perished; offering the man found); Tertullian De Pudicitia 7–9 (sheep and drachma = heathen; rejects elder = Jewish, younger = Christian; ‘the Psychics’); Cyril Sermon 107 (rejects angels reading and Israel/Gentiles reading; ‘let us examine the occasion which led to it’).",
+      "VERIFIED (secondary): Gospel of Thomas discovery at Nag Hammadi 1945 and dating (2nd-century composition, 4th-century Coptic manuscript) are standard reference facts; Pesikta Rabbati date range per standard reference works.",
+      "REVIEWER NOTE: Pesikta Rabbati 44 has no English version on Sefaria; the parable was read in the Hebrew and is paraphrased. Some editions number it 44:9. Leviticus Rabbah date given as about the 5th century.",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-018 treats Matthew's lost sheep only in its overview and uses no Thomas, Irenaeus or Tertullian entries on it; matthew-009 has the tax-collector and table-fellowship background (m. Nedarim, m. Tohorot), so the Demai paragraph here is kept to the host/guest rule behind ‘receiveth’ and cross-links. Joseph Smith's 29 January 1843 discourse appears in matthew-003 and matthew-011 for John the Baptist; here only the prodigal-son remarks. Montefiore is used in luke-001 (pp. 852–853), luke-021 (1044–1046), matthew-024, -026 for other pages. jeremiah-018 cites Sirach 33 for the potter (33:13), not the inheritance verses. Sirach 33:19–23, m. Bava Batra 8:7, m. Bava Kamma 7:7, m. Demai 2:3, Leviticus Rabbah 35:6, Pesikta Rabbati 44, Thomas 107, AH 1.8.4 and 3.19.3, De Pudicitia and Cyril Sermon 107 appear in no other file. psalms-124 and proverbs-028 mention the prodigal in passing only."
+    ]
+  }
+}
