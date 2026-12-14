@@ -170,7 +170,24 @@
     }
   ],
   "review": {
-    "sources": [],
-    "checks": []
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Mark 8 footnotes; JST Mark 8:37–38, 42–43 appendix; JST 8:39–40 footnote (churchofjesuschrist.org)",
+      "W. Wrede, Das Messiasgeheimnis in den Evangelien (1901), archive.org dasmessiasgeheim00wred",
+      "C. G. Montefiore, The Synoptic Gospels, vol. 1 (1909), archive.org cu31924092360472",
+      "Tacitus, Histories 4.81 (Loeb, penelope.uchicago.edu; paraphrased); Suetonius, Vespasian 7, trans. Rolfe (Loeb, penelope.uchicago.edu)",
+      "Philo, On the Special Laws 1.293; 2.184–185, trans. Yonge (earlyjewishwritings.com)",
+      "Thomas Aquinas, Catena Aurea on Mark, trans. Newman (1842), ccel.org catena2.iii.viii"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Mark): artos 8x in 7 verses (vv. 4, 5, 6, 14 twice, 16, 17, 19); syniēmi vv. 17, 21; pōroō 8:17 (and 6:52); epitimaō 8:30, 32, 33 (9x in Mark); parrēsia 8:32; 8:15 ‘leaven of Herod’; 8:26 ends Mēde eis tēn kōmēn eiselthēs; hodos 7x in 8:27–10:52 (8:27; 9:33, 34; 10:17, 32, 46, 52); diastellomai 5:43, 7:36, 8:15, 9:9.",
+      "VERIFIED (KJV/LDS text, showv.py): Mark 8:1–38; 1:25, 34, 44, 45; 3:12; 5:43; 6:45; 7:36; 9:9, 31; 10:33–34, 52; Matthew 15:39; 16:4, 6; Exodus 12:15; 1 Nephi 8:28; D&C 46:9; 103:27–28.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Mark 8 footnotes 11a (D&C 46:9; 63:7, 7–11), 35a (JST Mark 8:37–38, Appendix), 35c (Heb. 11:35; D&C 103:28, 27–28), 37a (JST 8:39–40 ‘deny yourselves of these, and be not ashamed of me’), 38a (1 Ne. 8:28, 24–28), 38c (JST 8:42–43, Appendix: ‘clothed with his glory in the cloud’). D&C 46 heading (Kirtland, 8 March 1831); D&C 103 heading (Kirtland, 24 February 1834, after Parley P. Pratt and Lyman Wight arrived from Missouri).",
+      "VERIFIED (online texts, Dec 2026): Wrede 1901, title and date (archive.org), pp. 67–68 (during his earthly life Jesus' messiahship is a secret and meant to be; the unveiling comes with the resurrection; ‘die Pointe der ganzen Auffassung des Markus’; explains all the prohibitions); Montefiore vol. 1 pp. 73–74 (modern explanations ‘too modern’; refusing a sign understandable; Wrede's view ‘more likely’, not pushed so far); Tacitus Hist. 4.81 (blind man, Serapis, spittle on cheeks and eyes, physicians consulted, eyewitnesses still tell it); Suetonius Vesp. 7.2–3 (lacked prestige and divinity; blind and lame man; spit on the eyes, heel on the leg; scarcely believed; succeeded before a crowd); Philo Spec. Leg. 1.293 (leaven forbidden for its rising; not puffed up by insolence) and 2.184–185.",
+      "VERIFIED (Catena Aurea on Mark 8, ccel): Bede on healing by degrees (greatness of human blindness, step by step; men like trees = one unable to tell good from evil); Victor (Pseudo-Chrys., Vict. Ant.) on the question asked of no other healed person and the weak faith of the man and those who brought him; Theophylact (healing in proportion to faith; Bethsaida unbelieving); Pseudo-Jerome (Bethsaida ‘house of the valley’, vale of tears; neither what he has been, is, nor will be; out of the neighbourhood of the wicked); Theophylact (Herodians said Herod was the Christ); Bede (leaven of Herod = adultery, murder, rash swearing, pretence of religion, hatred of Christ and his forerunner).",
+      "SECONDARY: later scholarly reception of Wrede (few accept all of it; other explanations from political misunderstanding and the cross); date of Vespasian's stay at Alexandria (AD 69–70); Dalmanutha unidentified; dating of the Pseudo-Jerome commentary (early medieval).",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-016 holds Caesarea Philippi (Ant. 15.10.3; 18.2.1), bind and loose, Plutarch on cross-bearing, JST Matt. 16:25–29, b. Berakhot 17a (leaven), b. Bava Metzia 59b, Origen, Cyprian, Chrysostom and Augustine; matthew-015 holds the four thousand; luke-009 holds Bethsaida-Julias (Ant. 18.2.1); judges-006 uses D&C 63:7–12. None reused (D&C 63 cited only as part of the footnote). mark-001 leaves the messianic secret to this chapter; mark-014 uses Eusebius, Demonstration 3.5 (not used here). Wrede, Tacitus Hist. 4.81, Suetonius Vesp. 7, Philo Spec. Leg. 1.293, D&C 103:27, D&C 46:9 and 1 Nephi 8:28 for this point appear in no other file (matthew-018 uses Suetonius on Augustus; mark-015 on Caligula and Domitian)."
+    ]
   }
 }

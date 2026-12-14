@@ -189,7 +189,29 @@
     }
   ],
   "review": {
-    "sources": [],
-    "checks": []
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Mark 5 footnotes and chapter heading (churchofjesuschrist.org)",
+      "Eusebius, Church History 3.39.15 (newadvent.org/fathers/250103.htm); Irenaeus, Against Heresies 3.1.1 (newadvent.org/fathers/0103301.htm)",
+      "Mishnah Kiddushin 4:14; Zavim 5:1; Bava Kamma 7:7; Babylonian Talmud Shabbat 110a–b (Sefaria, William Davidson edition; paraphrased)",
+      "Joseph Smith Papers, Discourse, 5 January 1841, as Reported by William Clayton, p. 8 (josephsmithpapers.org)",
+      "Irenaeus, Against Heresies 1.8.2; 2.20.1; 2.23.1–2 (newadvent.org/fathers/0103108, 0103220, 0103223)",
+      "Jerome, Letter 57.7 (newadvent.org/fathers/3001057.htm)",
+      "Thomas Aquinas, Catena Aurea on Mark, trans. Newman (1842), ccel.org catena2.iii.v",
+      "Gospel of Nicodemus (Acts of Pilate) 7, Greek A and B and Latin (newadvent.org/fathers/08071a, 08071b, 08071c)",
+      "Macarius Magnes, Apocriticus 3.4, 3.11, trans. T. W. Crafer (1919), tertullian.org",
+      "J. R. Edwards, “Markan Sandwiches,” Novum Testamentum 31 (1989) 193–216"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Mark): 5:1 Gerasēnōn; 5:41 Talitha koum … to korasion, soi legō, egeire; parakaleō 5x (vv. 10, 12, 17, 18, 23); pistis 5:34 and pisteue 5:36; dōdeka 2x (vv. 25, 42); haptomai 4x (vv. 27, 28, 30, 31); sōzō 3x (vv. 23, 28, 34); thygatēr vv. 34, 35 and thygatrion v. 23; phobeomai 3x (vv. 15, 33, 36); euthys 5x in 4 verses (vv. 2, 29, 30, 42 twice).",
+      "VERIFIED (KJV/LDS text, showv.py): Mark 5:1–43; 3:14; 4:35, 41; 9:2; 14:33; Luke 8:43; Matthew 9:20; Leviticus 15:25–27; Numbers 19:11; 1 Nephi 11:31; Mormon 9:24; D&C 42:48; 46:19–20; Helaman 15:9.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Mark 5 footnotes 15a (1 Ne. 11:31; Morm. 9:24), 23a (TG Administrations to the Sick; Hands, Laying on of), 34a (Hel. 15:9; D&C 46:19); no JST footnotes in Mark 5; chapter heading. D&C 42 and 46 headings (Kirtland, February and March 1831).",
+      "VERIFIED (online texts, Dec 2026): Papias in Eusebius 3.39.15; Irenaeus 3.1.1 (Mark wrote after the departure of Peter and Paul); Irenaeus 1.8.2 (the twelve-year-old daughter as a type of Achamoth), 2.20.1 (twelve years, the twelfth Aeon, the hem), 2.23.1–2 (Luke 13:11 eighteen years, John 5:5 thirty-eight years); Jerome Letter 57.7 (Mark added ‘I say unto you’); Acts of Pilate 7 (a woman with a twelve-year issue testifies; Veronica in Greek B and the Latin; a woman's testimony refused); Macarius 3.4 (enormous number of swine; a lake, not a deep sea) and 3.11 (answer); Joseph Smith/Clayton 5 Jan 1841 p. 8 (the devil has no body; prefers a swine's body to none); m. Kiddushin 4:14 (‘the best of doctors is to Gehenna’); b. Shabbat 110a–b (R. Yohanan's remedies, each with ‘qum mi-zovikh’); m. Zavim 5:1; m. Bava Kamma 7:7.",
+      "VERIFIED (Catena Aurea on Mark 5, ccel): Bede on the healed man not admitted to the boat; Bede on the twelve years (Gentile church and synagogue); Jerome Letter 57 on talitha cumi.",
+      "VERIFIED (Edwards 1989, PDF): nine sandwiches, five generally recognized (3:20–35; 5:21–43; 6:7–30; 11:12–21; 14:1–11); Jairus must have the faith the woman had (pistis v. 34, pisteuein v. 36).",
+      "SECONDARY: Gerasa/Jerash more than thirty miles from the lake; Legio X Fretensis in Syria and Jerusalem, and the boar on its brick and tile stamps (Barag 1967; Israel MFA, Livius); legion of about five thousand infantry; the view that some scholars hear an anti-Roman jab in ‘Legion’; scholarly caution about reading impurity into 5:25–43; Macarius's date and the objector's identity (Porphyry or Hierocles).",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-008 holds Josephus Ant. 8.2.5, Origen on Gerasa/Gadara/Gergesa, Augustine Harmony 2.20/2.24, Lucian, Chrysostom; matthew-009 holds Eusebius HE 7.18 (the statue), Augustine Harmony 2.28, Philostratus, Celsus, m. Ketubot 4:4 and the hired pipers; matthew-015 holds Augustine Sermon 77. None reused. luke-015 uses m. Bava Kamma 7:7 on pigs, so here only a clause with a cross-link. luke-012 uses m. Kiddushin 4:14 for a different saying (R. Shimon ben Elazar); mark-001 and other files use Jerome Letter 57 for other sections (57.9 etc.), here 57.7; luke-023 uses the Acts of Pilate for the thieves (chs. 9–10), here ch. 7. Brief assigns the sandwiches to this chapter."
+    ]
   }
 }

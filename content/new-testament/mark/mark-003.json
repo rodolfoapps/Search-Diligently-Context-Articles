@@ -1,0 +1,210 @@
+{
+  "book": "Mark",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "On a Sabbath in the synagogue Jesus asks whether it is lawful to do good or to do evil, looks round on his critics with anger, and heals a man's withered hand. The Pharisees go out to plot with the Herodians. Crowds from Judea, Idumea, beyond Jordan, Tyre and Sidon press on him by the lake, and the unclean spirits cry out that he is the Son of God. On a mountain he ordains twelve to be with him and to be sent out. His own people come to lay hold on him, saying he is beside himself, and scribes from Jerusalem say he casts out devils by Beelzebub.\n\nTwo groups misjudge him. His family thinks him mad and the scribes think him possessed, and Mark sets the one story inside the other (vv. 20–35). At the end Jesus looks round on those sitting about him and calls whoever does the will of God his brother, sister and mother.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Mark, by early tradition the interpreter of Peter (see Mark 1), as Latter-day Saint readers also hold."
+    },
+    {
+      "label": "Date written",
+      "text": "Most scholars date the Gospel about AD 65–75; Irenaeus places it after the deaths of Peter and Paul (Against Heresies 3.1.1)."
+    },
+    {
+      "label": "Date of events",
+      "text": "The Galilean ministry, about AD 28–30. The plot of v. 6 comes early in Mark, and Matthew and Luke keep it at the same healing (Matthew 12:14; Luke 6:11)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Mark translates Boanerges as “sons of thunder” (v. 17); Kananaios (v. 18) is treated in Matthew 10. In v. 21 “his friends” is literally “those from him.” The SBL text of v. 29 reads “guilty of an eternal sin” for the KJV's “eternal damnation.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "A Galilean synagogue; the lakeshore, with a small boat kept ready against the crush (v. 9); a mountain; a house so crowded they cannot eat bread (v. 20)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 12:9–50; 10:1–4; Luke 6:6–19; 11:14–23; 8:19–21; 12:10. The withered hand, Beelzebub and the unpardonable sin are treated in Matthew 12, the Twelve in Matthew 10. Only Mark tells of the family setting out to take him (v. 21)."
+    }
+  ],
+  "hermeneutics": "The Herodians are named in the Gospels only here and in the question about tribute (12:13; Matthew 22:16), and no other ancient writer describes them as a group. Most take them for supporters of the Herodian house, the court party of Antipas, ruler of Galilee. Josephus shows that Galilee had such a party a generation earlier, when Galileans who revolted against Herod's commanders took “those of Herod's party” and drowned them in the lake (Antiquities 14.15.10). Idumea (v. 8), named nowhere else in the New Testament, was the land south of Judea whose people John Hyrcanus made accept circumcision, so that they became “no other than Jews” (Antiquities 13.9.1). Herod's family came from there.\n\nJewish writings spoke of evil spirits being bound. In Tobit the demon Asmodeus flees from the smoke into the utmost parts of Egypt, and the angel binds him (Tobit 8:3). In 1 Enoch God orders Raphael to bind Azazel hand and foot and cast him into darkness (1 Enoch 10:4; see Leviticus 16). Jesus' strong man who must first be bound before his house is spoiled (v. 27) belongs to this picture. In his answer the exorcisms are the binding, already under way.\n\nProphets and holy men were often thought mad. Josephus tells of a Jesus son of Ananus who cried woe against Jerusalem for years before the war. The rulers supposed it a kind of divine fury, and the governor Albinus had him whipped to the bone, then judged him a madman and let him go (Jewish War 6.5.3). The two readings of one man's strange behaviour, madness or a spirit, match the two charges against Jesus in vv. 21–22: his own say “He is beside himself,” and the scribes say “He hath Beelzebub.”",
+  "breakdown": [
+    {
+      "range": "3:1-6",
+      "label": "Sabbath healing: a withered hand restored, a plot begun"
+    },
+    {
+      "range": "3:7-12",
+      "label": "Crowds by the sea; unclean spirits charged to be silent"
+    },
+    {
+      "range": "3:13-19",
+      "label": "On a mountain: twelve ordained and named"
+    },
+    {
+      "range": "3:20-21",
+      "label": "His own come: “He is beside himself”"
+    },
+    {
+      "range": "3:22-30",
+      "label": "Beelzebub: the strong man bound, blasphemy never forgiven"
+    },
+    {
+      "range": "3:31-35",
+      "label": "Mother and brethren: whoever does the will of God"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence. Its last scene is one of Mark's sandwiches, the scribes' charge set inside the family's (see Mark 5).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "3:1-6",
+        "text": "Healing and plot"
+      },
+      {
+        "label": "2",
+        "ref": "3:7-12",
+        "text": "The crowds by the sea"
+      },
+      {
+        "label": "3",
+        "ref": "3:13-19",
+        "text": "The Twelve"
+      },
+      {
+        "label": "4",
+        "ref": "3:20-35",
+        "text": "Family and scribes"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The family frames the scribes",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "3:20-21",
+            "text": "His own go out to lay hold on him"
+          },
+          "close": {
+            "ref": "3:31-35",
+            "text": "His mother and brethren stand without"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:22",
+            "text": "Scribes from Jerusalem: “He hath Beelzebub”"
+          },
+          {
+            "label": "2",
+            "ref": "3:23-30",
+            "text": "Kingdom, house, strong man; the sin never forgiven"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Anger:** “with anger” (v. 5) is the only place the KJV New Testament uses the phrase. Luke keeps Jesus' looking round about (Luke 6:10) but drops the anger.",
+      "**Within and without:** those sitting “about him” (v. 34) are inside; his mother and brethren stand “without” (*exō*, vv. 31–32), the word used of outsiders in 4:11.",
+      "**Eternal damnation:** the KJV Bible has the phrase only at v. 29. Doctrine and Covenants 19:7 takes it up."
+    ]
+  },
+  "unit": {
+    "current": "authority",
+    "notes": [
+      "The section that opened in the Capernaum synagogue (1:21) closes here with two verdicts on Jesus' authority: the plot of the Pharisees and Herodians (v. 6) and the scribes' charge (v. 22). Chapter 4 turns to parables, the first of them the sower, whose seed meets hard ground and good.",
+      "**Links:** Jesus ordains twelve on a mountain, and Moses set up twelve pillars for the twelve tribes at Sinai (Exodus 24:4). The call of Simon, Andrew, James and John is in 1:16–20 (see Matthew 4)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Mark 3:21–25",
+      "date": "1831–1833",
+      "text": "The footnote on v. 28 points to a longer passage in the Joseph Smith Translation. It adds that certain men accused Jesus of receiving sinners while making himself the Son of God, and it promises forgiveness to all who repent, “for I came to preach repentance unto the sons of men.” Blasphemy against the Holy Ghost is never forgiven, and the guilty are in danger of being cut down out of the world.",
+      "cite": "Mark 3:28, footnote a; JST Mark 3:21–25 (Appendix)"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 19",
+      "date": "revealed likely summer 1829",
+      "text": "In a revelation to Martin Harris the Lord explains phrases like the “eternal damnation” of v. 29. They are written so that they may work on human hearts, but the Lord is Endless, and endless or eternal punishment is God's punishment. It names whose punishment it is and does not set its length.",
+      "cite": "D&C 19:6–12 and heading"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Montefiore took the hardness of v. 5 as an unsusceptibility of mind, and thought each side in the dispute was unjust to the other. On v. 21 he insisted the Greek means “his relatives,” as the Sinaitic Syriac has “his brothers,” and he noted how Mark sets the family's verdict, that he was mad, beside the scribes', that he was possessed.",
+      "cite": "The Synoptic Gospels, vol. 1, pp. 108, 115"
+    },
+    {
+      "group": "early-christian",
+      "source": "Testament of Solomon",
+      "date": "1st–3rd century AD",
+      "text": "In this magical text, Jewish in its lore and Christian in its final form, Solomon summons the demons with a ring from heaven. Beelzeboul comes as the prince of demons and claims kingship over them, and a lion-shaped demon says the one called Emmanuel has bound them. It shows how readers of v. 22 could picture a demon prince with a kingdom, and his binding by one stronger (v. 27).",
+      "cite": "Testament of Solomon 13–14, 52 (trans. Conybeare, 1898)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "c. AD 420",
+      "text": "Arguing that good emotions are no fault, Augustine cites Jesus' anger and grief over hardened hearts (v. 5). The Lord, who took a true human body and soul, felt these when he judged they should be felt. His emotion, Augustine says, was not feigned.",
+      "cite": "City of God 14.9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Theophylact and Bede, on the Herodians",
+      "date": "c. AD 1100; c. AD 720",
+      "text": "Theophylact reports that the Herodians were followers of a new heresy that held Herod to be the Christ. Jacob had foretold that Christ would come when the princes of Judah failed (Genesis 49:10), and Herod, an alien, ruled alone. Bede takes them instead for servants of Herod the tetrarch, who hated Jesus because their master hated John, whom Jesus preached after.",
+      "cite": "Catena Aurea on Mark 3:6 (Oxford trans., 1842)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Theophylact and Bede, on the family",
+      "date": "c. AD 1100; c. AD 720",
+      "text": "Theophylact thought his relatives, perhaps his countrymen or brothers, wanted to shut him up as one who had a devil, “a silly insanity in them.” Bede distinguished those who fail to understand from slowness of mind, like the family, from scribes who blaspheme on purpose. He explained Beelzebub as the god of Ekron and the name as “man of flies.”",
+      "cite": "Catena Aurea on Mark 3:20–22 (Oxford trans., 1842)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Victor of Antioch and Pseudo-Jerome, in the Catena Aurea",
+      "date": "5th century?; 7th century?",
+      "text": "On v. 13 the comments under Victor of Antioch's name teach that those who ordain should first spend the night in prayer, as Jesus went up the mountain before choosing the Twelve. They read Boanerges as fitting men who would sound abroad the mighty decrees of the Godhead. Pseudo-Jerome says the brothers were so named because they had heard the Father's thunder on the mountain.",
+      "cite": "Catena Aurea on Mark 3:13–19 (Oxford trans., 1842)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Thomas",
+      "date": "2nd century?",
+      "text": "Three sayings of this collection run parallel to the chapter. No one can enter a strong man's house and take it by force without first tying his hands (saying 35). Blasphemy against the Father or the Son is forgiven, against the Holy Spirit never, on earth or in heaven (saying 44). Those who do the Father's will are Jesus' brothers and mother, and they will enter his Father's kingdom (saying 99).",
+      "cite": "Gospel of Thomas 35, 44, 99"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Mark 3 heading and footnotes; JST appendix, Mark 3:21–25; D&C 19 heading (churchofjesuschrist.org, Dec 2026)",
+      "Josephus, Antiquities 13.9.1; 14.15.10 and Jewish War 6.5.3, trans. Whiston (Project Gutenberg); Tobit 8:3 (KJV Apocrypha, Project Gutenberg 124); 1 Enoch 10:4, trans. Charles",
+      "Testament of Solomon, trans. Conybeare, Jewish Quarterly Review 11 (1898)",
+      "Montefiore, The Synoptic Gospels, vol. 1 (1909), archive.org; Augustine, City of God 14.9 (NPNF 1.2, newadvent.org)",
+      "Aquinas, Catena Aurea on Mark 3 (Oxford trans., 1842; CCEL); Gospel of Thomas (earlychristianwritings.com, Layton and Blatz translations, paraphrased)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Mark): 3:3 Ἔγειρε εἰς τὸ μέσον; 3:21 οἱ παρ’ αὐτοῦ; 3:29 ἔνοχός ἐστιν αἰωνίου ἁμαρτήματος (variant mark); ἔξω 3:31, 3:32, 4:11 (10x in Mark); ἐπιτιμάω 3:12.",
+      "VERIFIED (KJV/LDS text, showv.py and kjvgrep): Mark 3:1–35; 4:11; Luke 6:10; Matthew 12:14; Genesis 49:10; Exodus 24:4; D&C 19:6–12. ‘eternal damnation’ in the KJV Bible only Mark 3:29 (D&C 19:7; 29:44); ‘Idumaea’ in the NT only Mark 3:8; ‘Herodians’ Matthew 22:16, Mark 3:6, 12:13; ‘with anger’ in the NT only Mark 3:5.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): 17a Luke 9:54; 21a GR ‘out of his senses’; 28a JST Mark 3:21–25 (Appendix: certain men accusing him, ‘Why do ye receive sinners, seeing thou makest thyself the Son of God’; ‘for I came to preach repentance unto the sons of men’; ‘in danger of being cut down out of the world’). D&C 19 heading: Manchester, New York, likely summer 1829.",
+      "VERIFIED (online texts): Ant. 14.15.10 (‘took those of Herod's party, and drowned them in the lake’); Ant. 13.9.1 (‘no other than Jews’); Tobit 8:3; 1 Enoch 10:4; War 6.5.3 (divine fury; whipped to the bone; Albinus took him for a madman and dismissed him); Testament of Solomon (Conybeare) §13–14 Beelzeboul king and prince of demons, §52 Emmanuel ‘has bound us’; Augustine City of God 14.9 (Mark 3:5 cited; true human emotion).",
+      "VERIFIED (Montefiore vol. 1, p. 108 on 3:5, p. 115 on 3:21; Catena Aurea on Mark 3: Theophylact and Bede on Herodians, Theophylact and Bede on 3:21–22, Victor of Antioch on 3:13 and 3:17, Pseudo-Jerome on Boanerges; Gospel of Thomas 35, 44, 99).",
+      "VERIFIED (secondary): date ranges for the Testament of Solomon and the Gospel of Thomas; Pseudo-Jerome's 7th-century date.",
+      "CLASH CHECK (grep content/, Dec 2026): withered hand, Beelzebub, Justin Dial. 69, Irenaeus AH 3.8.2, Augustine Sermon 71, King Follett sermon, Alma 39:6, D&C 76 and Tertullian on the mother and brothers all in matthew-012, so not repeated; the Twelve, Kananaios and D&C 18 and 84 in matthew-010; Ant. 14.15.10 in matthew-018 and Ant. 13.9.1 in psalms-108 for other points; War 6.5.3 in doctrine-and-covenants-045 for the portents only; 1 Enoch 10:4 named in leviticus-016 for Azazel, here only for binding. Testament of Solomon, Tobit 8:3, Gospel of Thomas 35, 44, 99 and the Catena on Mark 3 not used elsewhere.",
+      "REVIEWER NOTE: per the brief, Mark's sandwiches get one clause here (main treatment in Mark 5); the Testament of Solomon is placed with early-christian because its final form is Christian (§52 alludes to the Gadarene swine)."
+    ]
+  }
+}

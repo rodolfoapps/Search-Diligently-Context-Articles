@@ -203,7 +203,26 @@
     }
   ],
   "review": {
-    "sources": [],
-    "checks": []
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Mark 6 footnotes, with JST Mark 6:21, 32–33, 36 (churchofjesuschrist.org)",
+      "Irenaeus, Against Heresies 3.1.1 (newadvent.org/fathers/0103301.htm)",
+      "Josephus, Antiquities 17.6.5; 17.10.9; 18.2.1; 18.5.2, trans. Whiston (Project Gutenberg 2848)",
+      "Mishnah Avodah Zarah 1:3 (Sefaria, William Davidson edition; paraphrased)",
+      "Justin, Dialogue with Trypho 88 (newadvent.org/fathers/01286.htm); Origen, Against Celsus 6.34, 36 (04166.htm); Eusebius, Church History 3.20 (250103.htm); Augustine, Harmony of the Gospels 2.30.71–75 (1602230.htm)",
+      "Oxyrhynchus Papyrus 1, logion 6, ed. Grenfell and Hunt (1897), Oxyrhynchus Online (Oxford)",
+      "Macarius Magnes, Apocriticus 3.6, 3.13, trans. T. W. Crafer (1919), tertullian.org",
+      "J. R. Edwards, “Markan Sandwiches,” Novum Testamentum 31 (1989) 193–216"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Mark): 6:3 ho tektōn, ho huios tēs Marias; tektōn only here in Mark; 6:14 elegon (‘they said’); 6:20 ēporei; 6:21 chiliarchois; apostellō 3x in ch. 6 (vv. 7, 17, 27); apostolos only 6:30 in Mark (absent at 3:14 in SBL); artos 7x in 6 verses (vv. 8, 37, 38, 41 twice, 44, 52); artos 21x in Mark, 18 in 6:1–8:21; pōroō only 6:52 and 8:17; chlōros 6:39; aleiphō of the sick 6:13 (elsewhere in the NT only James 5:14).",
+      "VERIFIED (KJV/LDS text, showv.py): Mark 6:1–56; 8:17, 22; Matthew 13:55; 14:33; Luke 4:23; 10:34; John 6:4; James 5:14; Numbers 27:17; Exodus 33:22; 1 Kings 19:11; Job 9:8, 11; Mormon 9:18–21; Ether 12:12; D&C 42:6; 52:10.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Mark 6 footnotes 5a (Morm. 9:18, 18–21), 7b (Luke 10:1; D&C 42:6), 20b (JST Mark 6:21 ‘… and a holy man, and one who feared God and observed to worship him; and when he heard him he did many things for him …’), 31a/32a (JST 6:32–33 ‘solitary’), 35a (JST 6:36 ‘… the time for departure is come’). D&C 42 heading (February 1831); D&C 52 (June 1831).",
+      "VERIFIED (online texts, Dec 2026): Ant. 17.10.9 (Varus's force took and burned Sepphoris, enslaved its people); 18.2.1 (Antipas walled Sepphoris, ‘the metropolis of the country’); 18.5.2 (John sent to Machaerus and killed there); 17.6.5 (Herod bathed in a vessel full of oil); m. Avodah Zarah 1:3 (‘the birthday of the king’ among gentile festivals); Justin Dial. 88 (ploughs and yokes); Origen C. Cels. 6.34, 36 (Celsus: a carpenter; Origen: in none of the Gospels current in the churches is Jesus himself called a carpenter); Eusebius 3.20 (Jude's grandsons before Domitian, calloused hands, heavenly kingdom, released, led churches until Trajan); Augustine Harmony 2.30.71–75 (staff in two senses); Macarius 3.6 (small lake by Tiberias crossed in two hours, no storm; Mark calls a pond a sea) and 3.13 (fishing boats; any gathering of waters called seas; Genesis); P.Oxy. 1 logion 6 (prophet not acceptable; physician does not cure those who know him).",
+      "VERIFIED (Edwards 1989, PDF): 6:7–30 among the five generally recognized sandwiches; its closing panel is the single verse 6:30.",
+      "SECONDARY: Sepphoris a few miles north of Nazareth; tektōn as builder in wood or stone; Machaerus excavations (royal courtyard, apse identified by Győző Vörös as the throne niche; doubts from other archaeologists); date of P.Oxy. 1 (early 3rd century); Origen's copies of Mark possibly reading ‘son of the carpenter’ (stated as an alternative only); Latter-day Saint missionaries serving in pairs (general knowledge).",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-014 holds Ant. 18.5.2 for Machaerus and John's death, the tetrarch title, the fourth watch, kophinos, the ‘two meals’ note, Josephus on Salome, Origen on birthday feasts, Chrysostom and Augustine Harmony 2.45–46; matthew-013 holds Josephus on James, Jerome Against Helvidius, Origen Comm. Matt. 10.17 and the Thomas logia 8, 9, 20, 57, 76, 96, 109; matthew-010 holds the Twelve's commission (Essenes, Cynics, D&C 84/24/60/75/18, Didache). Here 18.5.2 only as a cross-link; none of the others reused. matthew-002 uses Ant. 17.6.5 for the hippodrome, here the oil bath; matthew-003 uses Justin Dial. 88 for the Jordan scene, here ploughs and yokes; luke-023 and luke-024 use Hegesippus on James and Symeon (HE 2.23, 3.11), here HE 3.20; numbers-027 has Numbers 27:17 (cross-linked). Thomas 31, Avodah Zarah 1:3, Against Celsus 6.34, Harmony 2.30 and the Apocriticus appear in no other file."
+    ]
   }
 }

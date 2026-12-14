@@ -162,7 +162,26 @@
     }
   ],
   "review": {
-    "sources": [],
-    "checks": []
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Mark 7 footnotes and chapter heading; JST Mark 7:10–12 appendix; JST 7:15, 22–23, 26 footnotes (churchofjesuschrist.org)",
+      "Irenaeus, Against Heresies 3.1.1 (newadvent.org/fathers/0103301.htm)",
+      "Pliny the Elder, Natural History 28.7 (Latin, penelope.uchicago.edu; paraphrased)",
+      "Mishnah Berakhot 8:2; Nedarim 1:2 (Sefaria, William Davidson edition; paraphrased)",
+      "C. G. Montefiore, The Synoptic Gospels, vol. 1 (1909), archive.org cu31924092360472",
+      "Pseudo-Clementine Homilies 2.19–20; 4.1 (newadvent.org/fathers/080802.htm, 080804.htm)",
+      "Ambrose, On the Mysteries 1.3–4 (newadvent.org/fathers/3405.htm)",
+      "Thomas Aquinas, Catena Aurea on Mark, trans. Newman (1842), ccel.org catena2.iii.vii"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Mark): paradosis 5x (vv. 3, 5, 8, 9, 13); eisporeuomai 3x (vv. 15, 18, 19); ekporeuomai 5x (vv. 15, 19, 20, 21, 23); 7:3 pygmē; 7:4 vessel list (kai klinōn bracketed as a variant); 7:16 absent; 7:19 dash before katharizōn panta ta brōmata; 7:24 Tyre only; 7:31 dia Sidōnos; 7:32 mogilalon; 7:34 Ephphatha; vocative Kyrie in Mark only 7:28 (κύριος 16x in 14 verses, otherwise not as address; KJV 9:24 ‘Lord’ lacks it in SBL).",
+      "VERIFIED (KJV/LDS text, showv.py): Mark 7:1–37; 8:18, 23; Matthew 15:28–31; Leviticus 11:32–33; 15:12; D&C 41:6.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Mark 7 footnotes 10a (JST Mark 7:10–12, Appendix: prophets rejected, ‘their blood shall be upon you’, ordinances of God not kept), 15a (JST 7:15 ‘which is food’), 24a (JST 7:22–23 ‘… for he had compassion upon all men’), 27a (JST 7:26 ‘children of the kingdom first’), 27b (D&C 41:6); D&C 41 heading (Kirtland, 4 February 1831).",
+      "VERIFIED (online texts, Dec 2026): m. Berakhot 8:2 (Shammai: wash, then mix the cup; Hillel: mix, then wash); m. Nedarim 1:2 (konam, konah, konas for korban); Pliny NH 28.7 (fasting spittle on the eyes each morning, against serpents, into an ear an animal has entered); Montefiore vol. 1 pp. 172–174 (rabbis must have seen the flaw in 7:15; principle of ‘epoch-making’ significance, after J. Weiss; modern Jew may keep dietary laws as discipline); Pseudo-Clementine Homilies 2.19–20 (Justa; not lawful to heal Gentiles ‘like to dogs’; became like the sons of the kingdom) and 4.1 (Bernice at Tyre); Ambrose On the Mysteries 1.3–4 (mystery of the opening; seemly toward a man, not a woman).",
+      "VERIFIED (Catena Aurea on Mark 7, ccel): Bede on the daughter as a precedent for catechising and baptizing infants; Bede on looking up and sighing (an example of sighing when we invoke divine mercy); Victor (Pseudo-Chrys., Vict. Ant.) on silence lest envy move the Jews to kill him before the time; Victor on fingers in the ears (body united to Deity; human nature hurt since Adam); Theophylact on the spittle (all members of his body divine).",
+      "SECONDARY: chalkstone vessels at Jewish sites and the Reina workshop excavated in 2017 (Israel Antiquities Authority; director Yonatan Adler); rabbinic rule that stone vessels do not contract impurity; distance Tyre–Sidon (about twenty miles); readings of the route in 7:31.",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-015 holds Yadayim 1:1–2, John 2:6, Against Apion 1.22 and 1.13, Acts 12:20, Theissen, 3 Nephi 15, JS–History 1:19, Mosiah 4, m. Eduyot 5:6, b. Shabbat 14b, b. Eruvin 21b, m. Nedarim 9:1, the ‘purging all meats’ entry, Origen Comm. Matt. 11.9, Chrysostom 52 and Augustine Sermon 77; none reused (7:19 only as a Language clause with a cross-link). leviticus-011 uses JST Mark 7:15 (cross-linked); isaiah-035 holds mogilalos and LXX Isa 35:6 (cross-linked); luke-011 left m. Berakhot 8:2 to this chapter. Other files use Ambrose On the Mysteries for other sections (2-kings-005 uses 3.16–18); the Pseudo-Clementines appear in job-019 and ezekiel-030 for other passages."
+    ]
   }
 }
