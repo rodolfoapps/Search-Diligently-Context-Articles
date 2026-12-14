@@ -1,0 +1,258 @@
+{
+  "book": "Matthew",
+  "chapter": 26,
+  "status": "draft",
+  "overview": "Two days before Passover the chief priests meet at Caiaphas's palace to take Jesus by stealth. At Bethany a woman pours costly ointment on his head, and Judas sells him to the priests for thirty pieces of silver. At the Passover meal Jesus names his betrayer and gives the bread and cup as his body and blood. In Gethsemane he prays three times while Peter, James and John sleep. Judas comes with an armed crowd and a kiss, and the disciples flee. Before the council Jesus is condemned for blasphemy, and in the courtyard Peter denies him three times before the cock crows.\n\nTwo men ask Jesus a question that exposes them, and he gives both the same answer. Judas asks “Master, is it I?” and the high priest demands whether he is the Christ, and each hears “Thou hast said” (vv. 25, 64), in Greek *sy eipas*. At the trial Mark has “I am” (14:62).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The apostle Matthew (9:9), by the title and early tradition, as Latter-day Saints also hold; most scholars see an anonymous author who used Mark, whose chapter 14 this chapter follows closely."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally the first Gospel (Irenaeus); most scholars date it about AD 80–90, some before 70."
+    },
+    {
+      "label": "Date of events",
+      "text": "Two days before Passover (v. 2) through the Passover night (vv. 17–20). John places the crucifixion on the day of preparation instead (John 19:14). About AD 30 or 33."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Mark keeps Jesus's Aramaic *Abba* in Gethsemane (14:36), where Matthew has “O my Father” (v. 39)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Bethany; a house in Jerusalem; the Mount of Olives; the palace of Caiaphas, high priest from about AD 18 to 36 (Josephus, Antiquities 18.2.2; 18.4.3)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Mark 14; Luke 22:1–71; John 12:1–8; 13:21–30; 18:1–27; 1 Corinthians 11:23–25. JST Matthew 26:22–25; 3 Nephi 18:1–11 (the sacrament among the Nephites)."
+    }
+  ],
+  "hermeneutics": "Passover filled Jerusalem with pilgrims, and rulers feared the crowds. Josephus tells how Archelaus's cavalry killed about three thousand at the feast in 4 BC, and how under the governor Cumanus, about AD 50, troops stood on the temple porticoes at Passover as earlier governors had done, until a soldier's obscene gesture set off a stampede (Antiquities 17.9.3; 20.5.3). That is the fear behind “Not on the feast day, lest there be an uproar” (v. 5). Judas's offer solves the priests' problem by letting them take Jesus at night, away from the people (vv. 47, 55).\n\nPliny the Elder writes that perfumes keep best in alabaster, that the finest sold for more than four hundred denarii a pound, and that perfume is the most useless of luxuries, gone as soon as it is used (Natural History 13.19–20). The disciples' “To what purpose is this waste?” is that ordinary judgment; Mark and John price the ointment at three hundred pence (Mark 14:5; John 12:5). Jesus moves the act from luxury to burial (v. 12). Anointing the dead mattered enough that the Mishnah allows it even on the Sabbath (Shabbat 23:5).\n\nThe Mishnah (c. AD 200) requires capital cases to be heard by day, allows a guilty verdict only on the day after the hearing, forbids such trials on the eve of a Sabbath or festival, and voids witnesses who contradict each other (Sanhedrin 4:1; 5:2). Whether those rules governed the high priest's council before AD 70 is debated. Beside them, a night hearing at Caiaphas's house where many false witnesses fail before two agree (vv. 59–61) looks hurried, and Matthew adds a morning council (27:1). In v. 28 the SBL Greek text reads “my blood of the covenant,” without the KJV's “new.”",
+  "breakdown": [
+    {
+      "range": "26:1-5",
+      "label": "Passover in two days; the council plots at Caiaphas's palace"
+    },
+    {
+      "range": "26:6-13",
+      "label": "Bethany: a woman anoints Jesus for his burial"
+    },
+    {
+      "range": "26:14-16",
+      "label": "Judas sells him for thirty pieces of silver"
+    },
+    {
+      "range": "26:17-25",
+      "label": "The Passover prepared; “Lord, is it I?”"
+    },
+    {
+      "range": "26:26-30",
+      "label": "Bread and cup: body and blood; the hymn"
+    },
+    {
+      "range": "26:31-35",
+      "label": "The shepherd smitten, the sheep scattered; Peter's boast"
+    },
+    {
+      "range": "26:36-46",
+      "label": "Gethsemane: three prayers while the disciples sleep"
+    },
+    {
+      "range": "26:47-56",
+      "label": "The kiss and the arrest; the disciples flee"
+    },
+    {
+      "range": "26:57-68",
+      "label": "Before Caiaphas: false witnesses; condemned for blasphemy; mocked"
+    },
+    {
+      "range": "26:69-75",
+      "label": "Peter's three denials; the cock crows"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, but twice one scene is set inside another.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "26:1-16",
+        "text": "Plot, anointing, betrayal"
+      },
+      {
+        "label": "2",
+        "ref": "26:17-35",
+        "text": "The Passover meal and its predictions"
+      },
+      {
+        "label": "3",
+        "ref": "26:36-46",
+        "text": "Gethsemane"
+      },
+      {
+        "label": "4",
+        "ref": "26:47-56",
+        "text": "The arrest"
+      },
+      {
+        "label": "5",
+        "ref": "26:57-75",
+        "text": "The trial and Peter's denial"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Peter frames the trial",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "26:58",
+            "text": "Peter follows into the high priest's palace “to see the end”"
+          },
+          "close": {
+            "ref": "26:69-75",
+            "text": "Peter denies him three times; the cock crows"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "26:59-61",
+            "text": "False witnesses"
+          },
+          {
+            "label": "B",
+            "ref": "26:62-64",
+            "text": "Adjured by the living God: “Thou hast said”"
+          },
+          {
+            "label": "C",
+            "ref": "26:65-68",
+            "text": "Condemned, spat on, told to prophesy"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Framed scenes:** the anointing (vv. 6–13) sits between the priests' plot and Judas's offer, and the trial sits inside Peter's story. While the guards mock Jesus with “Prophesy,” his prophecy about Peter (v. 34) comes true outside.",
+      "**Delivered:** *paradidōmi*, “betray” or “deliver,” comes 10 times (vv. 2, 15, 16, 21, 23, 24, 25, 45, 46, 48), the verb of the master who “delivered” his goods in 25:14.",
+      "**Watch with me:** “watch” (*grēgoreō*), the command of 24:42 and 25:13, comes three times in the garden (vv. 38, 40, 41). The second prayer (v. 42) ends with the words of the Lord's Prayer in the same Greek, “thy will be done” (6:10)."
+    ]
+  },
+  "unit": {
+    "current": "passover-arrest",
+    "notes": [
+      "The passion narrative begins at 26:1 with the formula that closes Matthew's fifth discourse, and v. 2 sets the clock at two days to Passover. The chapter ends at night in the high priest's courtyard; 27:1 picks up “when the morning was come.”",
+      "**Looking back:** Mark has John preach baptism “for the remission of sins” (Mark 1:4); Matthew's John does not (3:1–6), and the phrase appears in Matthew only here, over the cup (v. 28). **Looking forward:** “I will go before you into Galilee” (v. 32) is kept in 28:7, 16."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1830s",
+      "text": "The Joseph Smith Translation makes the bread and cup acts of remembrance: “this is in remembrance of my body which I give a ransom for you,” and the cup is in remembrance of blood shed for as many as believe on his name. It adds a commandment to do what they have seen him do and bear record of him to the end. Matthew's own text lacks the word remembrance, which Luke and Paul have (Luke 22:19; 1 Corinthians 11:24).",
+      "cite": "JST Matthew 26:22, 24–25 (Appendix)"
+    },
+    {
+      "group": "restoration",
+      "source": "3 Nephi 18",
+      "date": "AD 34; published 1830",
+      "text": "The risen Jesus breaks bread and blesses it for his Nephite disciples and the multitude, “in remembrance of my body, which I have shown unto you,” and then gives the wine. Each time he promises that those who always remember him will have his Spirit with them. He also forbids the disciples to let anyone knowingly partake unworthily, and the prayers of Moroni 4–5 and D&C 20, used by Latter-day Saints today, build on these words.",
+      "cite": "3 Nephi 18:1–11, 28–29; Moroni 4:3; 5:2; D&C 20:77, 79"
+    },
+    {
+      "group": "restoration",
+      "source": "Mosiah 3; Doctrine and Covenants 19",
+      "date": "about 124 BC; likely summer 1829",
+      "text": "The Latter-day Saint edition's footnote to the cup of v. 39 points to two passages. King Benjamin's angel foretells that blood will come from every pore, so great will be the Messiah's anguish for his people's wickedness. In D&C 19 Christ speaks in the first person of that suffering: it made him tremble, bleed at every pore and wish he “might not drink the bitter cup,” yet he partook and finished.",
+      "cite": "Mosiah 3:7; D&C 19:16–19; Matthew 26:39, footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 27",
+      "date": "August 1830",
+      "text": "On his way to buy wine for a sacrament meeting, Joseph Smith was told it mattered not what was eaten or drunk, if done with an eye single to God's glory. The revelation then takes up v. 29: the hour is coming when the Lord will drink of the fruit of the vine on the earth with Moroni, Elias, John the Baptist, Elijah, the patriarchs, Adam, and Peter, James and John. The footnote to v. 29 points here.",
+      "cite": "D&C 27:2, 5–14; Matthew 26:29, footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Berakhot and Pesachim",
+      "date": "c. AD 200",
+      "text": "The Mishnah gives the blessings over bread, “who brings forth bread from the earth,” and over wine, “who creates the fruit of the vine,” the phrase of v. 29. On Passover night even the poorest Israelite must recline to eat, as free people do, and charity must give him four cups of wine. The KJV's “he sat down” (v. 20) translates a verb for reclining at table; these rules are later than Jesus but describe customs the scene assumes.",
+      "cite": "Mishnah Berakhot 6:1; Pesachim 10:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Rule of the Congregation (Dead Sea Scrolls)",
+      "date": "1st century BC",
+      "text": "This Qumran rule pictures the community's meal in the last days, when the Messiah is with them. When bread and new wine are set out, no one may reach for them before the priest blesses the first portion; then the Messiah of Israel stretches out his hand to the bread. The rule applies to every meal of at least ten men, so an ordinary meal rehearses the one to come, much as v. 29 points the cup toward the kingdom.",
+      "cite": "1QSa 2:11–22"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Writing on Mark's version of Gethsemane, the Jewish scholar judged the scene fundamentally historical, since a Jesus who feared death did not fit later portraits of him. Of “not what I will, but what thou wilt” he wrote, “The simple and sublime words show prayer at its highest.” He urged Jewish readers to take strength from it too, though for them Jesus was neither God nor Messiah.",
+      "cite": "Montefiore, The Synoptic Gospels, vol. 1, 333, 338"
+    },
+    {
+      "group": "early-christian",
+      "source": "Didache",
+      "date": "c. AD 100",
+      "text": "The oldest surviving Christian table prayers give thanks first over the cup, “for the holy vine of David,” and then over the broken bread, which they compare to grain scattered over the hills and gathered into one, as the church will be gathered into the kingdom. Only the baptized may eat. The order, cup before bread, differs from Matthew's and from 3 Nephi 18.",
+      "cite": "Didache 9–10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, First Apology",
+      "date": "c. AD 155",
+      "text": "Explaining Christian worship to the emperor, Justin quotes the apostles' memoirs, “which are called Gospels”: Jesus took bread, gave thanks, said “This do in remembrance of Me, this is My body,” and then said of the cup, “This is My blood.” His wording joins Matthew to Luke, the same joining the Joseph Smith Translation makes. Only the baptized who live as Christ taught may share it.",
+      "cite": "First Apology 66"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus uses v. 29 against those who denied a bodily resurrection and an earthly kingdom. Drinking from the vine belongs to the flesh, not the spirit, he argues, so the Lord cannot mean a meal in some place above the heavens; he will drink it new with risen disciples on a renewed earth. D&C 27:5 also sets that drinking “on the earth.”",
+      "cite": "Against Heresies 5.33.1"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Matthew",
+      "date": "c. AD 390",
+      "text": "Chrysostom notes that the deeds of countless kings and generals have sunk into silence while this woman's act is told everywhere, as v. 13 promised. On Gethsemane he says that “if it be possible” shows Jesus's true humanity, and that the earnest prayer, the sweat like drops of blood and the strengthening angel were recorded so that no heretic could claim he only acted the agony.",
+      "cite": "Homilies 80.2; 83.1"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Celsus, in Origen's Against Celsus",
+      "date": "c. AD 175; Origen c. AD 248",
+      "text": "The pagan critic Celsus asked why, if Jesus foretold his traitor and the one who would deny him, they did not fear him as a god and stop. He also mocked the prayer of v. 39: why does he mourn and pray to escape death? Origen replies that Celsus left out “not as I will, but as thou wilt,” and that the evangelists could have hidden the prayer but chose to record it.",
+      "cite": "Against Celsus 2.18, 24"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Matthew 26 footnotes; JST Matthew 26:22, 24–25 appendix (churchofjesuschrist.org)",
+      "Josephus, Antiquities 17.9.3; 18.2.2; 18.4.3; 20.5.3, trans. Whiston (Project Gutenberg 2848)",
+      "Pliny the Elder, Natural History 13.19–20 (Latin, penelope.uchicago.edu; our translation)",
+      "Mishnah Shabbat 23:5; Sanhedrin 4:1; 5:2; Berakhot 6:1; Pesachim 10:1 (Sefaria, William Davidson edition; paraphrased)",
+      "Rule of the Congregation 1QSa 2:11–22 (translation at bc.edu, CJL Qumran page; paraphrased)",
+      "C. G. Montefiore, The Synoptic Gospels, vol. 1 (1909), archive.org cu31924092360472",
+      "Didache (newadvent.org/fathers/0714.htm); Justin, First Apology 66 (0126.htm); Irenaeus, Against Heresies 5.33 (0103533.htm); Chrysostom, Homilies on Matthew 80, 83 (200180, 200183); Origen, Against Celsus 2 (04162.htm)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Matt): paradidomi 10x in ch. 26 (vv. 2, 15, 16, 21, 23, 24, 25, 45, 46, 48), also 25:14 paredōken; grēgoreō 26:38, 40, 41 (and 24:42, 43; 25:13); Sy eipas 26:25 and 26:64 (Mark 14:62 Egō eimi); 26:42 genēthētō to thelēma sou = 6:10; 26:28 to haima mou tēs diathēkēs without kainēs (so also Mark 14:24); aphesis only at 26:28 in Matthew (Mark 1:4; 3:29); met' emou 26:23, 38, 40; meta Iēsou 26:51, 69, 71; 26:20 anekeito (recline); 26:39 Pater mou (Mark 14:36 Abba); 26:12 entaphiasai.",
+      "VERIFIED (KJV/LDS text, showv.py): Matthew 26:1–75; 3:1–6; 6:10; 24:42; 25:13–14; 27:1; 28:7, 16; Mark 1:4; 14:1–72; Luke 22:19, 43–44; John 12:3, 5; 13:26; 18:10, 13; 19:14; 1 Corinthians 11:23–25; Exodus 24:8; Zechariah 13:7; 3 Nephi 18:1–11, 28–29; Moroni 4:3; 5:2; D&C 19:16–19; 20:75, 77, 79; 27:2, 5–14; Mosiah 3:7.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): footnotes v. 24 ‘JST Matt. 26:22, 24–25 (Appendix)’; v. 26 JST 26:22 ‘… and brake it, and blessed it, and gave to his disciples’; v. 29 JST 26:26 ‘… shall come and drink it …’ and D&C 27:5 (5–14); v. 39 cup: Mark 14:36, Mosiah 3:7, D&C 19:18 (16–19); v. 66 JST 26:67 ‘… and worthy of death.’ JST appendix: 26:22 ‘this is in remembrance of my body which I give a ransom for you’; 26:24 ‘shed for as many as shall believe on my name, for the remission of their sins’; 26:25 ‘observe to do the things which ye have seen me do, and bear record of me even unto the end.’ D&C 27 heading: Harmony, Pennsylvania, August 1830, Joseph set out to procure wine; D&C 19 heading ‘likely in the summer of 1829.’",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 17.9.3 (Archelaus; horsemen slew three thousand at the feast of unleavened bread), 20.5.3 (Cumanus; regiment in the temple cloisters ‘no more than what the former procurators of Judea did at such festivals’; soldier's indecency; not fewer than twenty thousand perished), 18.2.2 (Gratus makes Joseph Caiaphas high priest), 18.4.3 (Vitellius removes him); Pliny NH 13.19 ‘unguenta optime servantur in alabastris’, 13.20 luxury ‘maxime supervacui’, perfumes die in their own hours, ‘exceduntque quadringenos denarios librae’; m. Shabbat 23:5 (smear oil on and rinse the dead on Shabbat); m. Sanhedrin 4:1 (capital cases by day; conviction the following day; not on eve of Shabbat or Festival), 5:2 (contradicting witnesses void); m. Berakhot 6:1 (fruit of the vine; brings forth bread from the earth); m. Pesachim 10:1 (poorest reclines; not less than four cups); 1QSa 2:11–22 (priest blesses first-fruit of bread and new wine; then Messiah of Israel stretches out his hand; at each meal of at least ten men); Montefiore vol. 1, 333 (‘The scene at Gethsemane is fundamentally historic’; fear of death does not fit later conception) and 338 (‘The simple and sublime words show prayer at its highest’; ‘even though for us Jesus is neither God nor Messiah’); Didache 9–10 (cup first; ‘holy vine of David’; bread scattered over the hills; only the baptized); Justin 1 Apol. 66 (memoirs called Gospels; ‘This do in remembrance of Me’; ‘This is My blood’; Mithras); Irenaeus AH 5.33.1 (drinking of the vine pertains to flesh; not above in a super-celestial place); Chrysostom Hom. 80.2 (kings and generals forgotten, the woman's deed proclaimed), 83.1 (‘If it be possible … He showed His humanity’; sweat, angel, so heretics might not say he acts the agony); Origen C. Cels. 2.18 (traitor and perjurer foretold), 2.24 (Celsus omits ‘Nevertheless, not as I will’).",
+      "SECONDARY: the Montefiore 333 page number is inferred from the running head of the Gethsemane note before p. 338 (vol. 1, Mark 14:32–42), not seen on the page scan; reviewer may confirm. Mark 14:24 and Matt 26:28 lacking ‘new’ in the oldest manuscripts is the SBLGNT reading; the manuscript claim is not stated in the text. 1QSa dating (copy of the early 1st century BC) is the standard scholarly estimate. Caiaphas's dates (about AD 18–36) are reckoned from Josephus's sequence (Gratus's eleven years; Vitellius), not given by Josephus as years.",
+      "CLASH CHECK (grep content/, Dec 2026): Hallel and ‘sung an hymn’ (26:30) belong to psalms-113 and psalms-118 (Mishnah Pesachim 10:7), so not repeated; Pesachim 10:4–5, Josephus War 6.9.3 (lambs, ten to a company), Jubilees 49 and Philo Special Laws 2.145–148 are exodus-012's, not used; Mishnah Sanhedrin 7:5 (rending garments, cf. v. 65) is leviticus-024's, not used; ‘the poor always with you’ is in deuteronomy-015; blood of the covenant (v. 28) in exodus-024; Zechariah 13:7 (v. 31) in zechariah-013; thirty pieces (v. 15) in zechariah-011; spitting (v. 67) in isaiah-050; Irenaeus 5.33.4 is isaiah-011's, here only 5.33.1. Caiaphas ossuary and Pilate are left to matthew-027. No other Matthew chapter files existed at time of writing."
+    ]
+  }
+}
