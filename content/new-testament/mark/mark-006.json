@@ -1,0 +1,209 @@
+{
+  "book": "Mark",
+  "chapter": 6,
+  "status": "draft",
+  "overview": "In the synagogue of his home town the neighbours ask how the carpenter, the son of Mary, came by such wisdom, and Jesus can do few mighty works there for their unbelief. He sends the Twelve out two by two with a staff and sandals and nothing more, and they preach, cast out devils and anoint the sick with oil. While they are away Mark tells how Herod had John beheaded at a birthday feast. The apostles return, the crowds follow them to a desert place, and Jesus feeds five thousand from five loaves and two fishes. That night he comes to the struggling boat walking on the sea, and at Gennesaret the sick are healed by touching his garment.\n\nThe chapter ends on the disciples. After the loaves and the walk on the water they are amazed beyond measure, and Mark gives the reason: “they considered not the miracle of the loaves: for their heart was hardened” (v. 52). Matthew has them worship instead (Matthew 14:33).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "By early tradition Mark, Peter's interpreter (see Mark 1), as Latter-day Saint readers also hold."
+    },
+    {
+      "label": "Date written",
+      "text": "Most scholars date the Gospel about AD 65–75; Irenaeus places it after the deaths of Peter and Paul (Against Heresies 3.1.1)."
+    },
+    {
+      "label": "Date of events",
+      "text": "The Galilean ministry, about AD 28–30. John's death falls before the feeding; John sets the feeding near a Passover (John 6:4), and Mark's “green grass” (v. 39) fits the spring."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text has “they said” in v. 14, where the KJV has Herod say it, and in v. 20 has Herod “much perplexed” by John, where the KJV reads “did many things.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Nazareth and the villages of Galilee; Herod Antipas's court, which Josephus places at Machaerus, east of the Dead Sea; a lonely place by the lake; the plain of Gennesaret."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 13:53–58; 10:1–15; 14:1–36; Luke 4:16–30; 9:1–17; John 6:1–21. The feeding and the walk on the water are treated in Matthew 14."
+    }
+  ],
+  "hermeneutics": "Nazareth was a small village, but about an hour's walk to the north stood Sepphoris. When revolt broke out at Herod the Great's death in 4 BC, Roman forces took the town, enslaved its people and burned it (Josephus, Antiquities 17.10.9). His son Antipas rebuilt and walled it and made it the chief city of Galilee (18.2.1). *Tektōn*, the KJV's “carpenter” (v. 3), meant a builder or craftsman in wood or stone. The neighbours name his trade, his mother and his brothers, and that is their objection: they know where he came from, and a village builder does not teach in the synagogue.\n\nJosephus says Antipas sent John in chains to Machaerus, his fortress-palace east of the Dead Sea, and killed him there (Antiquities 18.5.2; see Matthew 14). Mark gives instead the guest list: lords, “high captains” (*chiliarchoi*, commanders of a thousand) and the leading men of Galilee (v. 21). Excavations at Machaerus have uncovered the Herodian palace's royal courtyard, and the Hungarian excavator Győző Vörös has argued that an apse in it held the throne where Antipas watched the dance. Other archaeologists doubt the identification, and Mark's Galilean guests could as easily point to a feast in Galilee.\n\nOlive oil was the commonest remedy of the age. The Samaritan pours oil and wine on the wounded man (Luke 10:34), and when Herod the Great lay dying his physicians had him lowered into a vessel full of oil (Antiquities 17.6.5). Mark alone among the Gospels says the Twelve “anointed with oil many that were sick” (v. 13). The only other place in the New Testament where the sick are anointed is James 5:14, where elders do it with prayer in the name of the Lord.",
+  "breakdown": [
+    {
+      "range": "6:1-6",
+      "label": "Nazareth: “Is not this the carpenter?”"
+    },
+    {
+      "range": "6:7-13",
+      "label": "The Twelve sent two by two with staff and sandals"
+    },
+    {
+      "range": "6:14-16",
+      "label": "Herod hears: “It is John, whom I beheaded”"
+    },
+    {
+      "range": "6:17-29",
+      "label": "Looking back: John's death at Herod's birthday feast"
+    },
+    {
+      "range": "6:30-34",
+      "label": "The apostles return; sheep without a shepherd"
+    },
+    {
+      "range": "6:35-44",
+      "label": "Five loaves and two fishes for five thousand"
+    },
+    {
+      "range": "6:45-52",
+      "label": "Walking on the sea; hearts hardened"
+    },
+    {
+      "range": "6:53-56",
+      "label": "Gennesaret: healed by touching the border of his garment"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern for the whole chapter, but the mission of the Twelve frames the death of John, another of Mark's sandwiches (6:7–30).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "6:1-6",
+        "text": "Rejected at home"
+      },
+      {
+        "label": "2",
+        "ref": "6:7-30",
+        "text": "The Twelve sent out and returning, with John's death between"
+      },
+      {
+        "label": "3",
+        "ref": "6:31-52",
+        "text": "Desert meal and night crossing"
+      },
+      {
+        "label": "4",
+        "ref": "6:53-56",
+        "text": "Healings at Gennesaret"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The mission frames the martyrdom",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "6:7-13",
+            "text": "Jesus sends the Twelve to preach repentance"
+          },
+          "close": {
+            "ref": "6:30",
+            "text": "The apostles gather and tell all they had done"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:14-16",
+            "text": "Herod: John risen from the dead"
+          },
+          {
+            "label": "2",
+            "ref": "6:17-29",
+            "text": "The prophet who preached repentance to Herod is killed"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Sent:** *apostellō* comes three times. Jesus sends out the Twelve (v. 7), Herod sends to seize John (v. 17), and the king sends an executioner (v. 27). The returning Twelve are called “apostles,” sent ones (v. 30), the only time the SBL text of Mark uses the noun.",
+      "**Bread:** *artos* comes seven times in six verses, from the bread the Twelve may not carry (v. 8) to the loaves the disciples did not understand (v. 52). Of its 21 uses in Mark, 18 fall in 6:1–8:21.",
+      "**Hardened:** the verb *pōroō* is used in Mark only of the disciples' hearts, here (v. 52) and at 8:17."
+    ]
+  },
+  "unit": {
+    "current": "bread-blindness",
+    "notes": [
+      "A new section opens with rejection at home (6:1) and runs to 8:26, held together by bread and by the disciples' failure to see. The disciples set out for Bethsaida in v. 45 and arrive only in 8:22, where a blind man is healed in two stages.",
+      "**Links:** “sheep not having a shepherd” (v. 34) is Moses' plea for a successor (Numbers 27:17; see Numbers 27). On the sea Jesus “would have passed by them” (v. 48), the language of God's passing by Moses and Elijah (Exodus 33:22; 1 Kings 19:11) and of Job's God, who treads on the waves and passes by unseen (Job 9:8, 11)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Mark 6",
+      "date": "1831–1833",
+      "text": "The Latter-day Saint edition's footnote on v. 20 gives the revision: John was “a holy man, and one who feared God and observed to worship him,” and when Herod heard him “he did many things for him.” The change makes John, not Herod, the one who fears God and keeps worship. Smaller changes call the desert place of vv. 31–35 a “solitary” place and have the disciples say “the time for departure is come.”",
+      "cite": "JST Mark 6:21, 32–33, 36 (Mark 6:20, 31–32, 35, footnotes)"
+    },
+    {
+      "group": "restoration",
+      "source": "Mormon 9; Ether 12",
+      "date": "c. AD 400; published 1830",
+      "text": "The footnote on “he could there do no mighty work” (v. 5) points to Moroni's argument that God has not ceased to be a God of miracles. If miracles cease among people, Moroni writes, it is because they dwindle in unbelief and know not the God in whom they should trust. In Ether he states the rule outright: where there is no faith among the children of men, God can do no miracle among them.",
+      "cite": "Mormon 9:18–21; Ether 12:12; Mark 6:5, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 42 and 52",
+      "date": "revealed 1831",
+      "text": "The footnote on “two and two” (v. 7) points to the revelation of February 1831 that sent the elders out “two by two,” preaching in the power of the Spirit. A revelation of June 1831 repeats the pairing for the elders sent to Missouri, who are to preach by the way and baptize at the water's side. Early Latter-day Saint missionaries travelled in pairs on this pattern.",
+      "cite": "D&C 42:6; 52:10; Mark 6:7, footnote b"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Avodah Zarah",
+      "date": "compiled c. AD 200",
+      "text": "The Mishnah lists the festivals of the Gentiles on which a Jew may not do business with them: the Kalends, the Saturnalia, the anniversary of a king's accession, and “the birthday of the king.” A royal birthday, in other words, counted as an idolatrous feast. Herod's birthday banquet (v. 21) was the kind of occasion strict Jews kept away from.",
+      "cite": "m. Avodah Zarah 1:3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, Dialogue with Trypho",
+      "date": "c. AD 155",
+      "text": "Justin says that when Jesus came to the Jordan he was taken for the son of Joseph the carpenter, and was himself considered a carpenter. He adds a detail no Gospel gives: Jesus used to make ploughs and yokes, which Justin reads as symbols of righteousness and of an active life.",
+      "cite": "Dialogue with Trypho 88"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Against Celsus",
+      "date": "c. AD 248",
+      "text": "The pagan critic Celsus mocked the Christian “tree of life” as an idea invented because their teacher was nailed to a cross and was a carpenter by trade. Origen replies that in none of the Gospels current in the churches is Jesus himself described as a carpenter. His copy of Mark apparently read v. 3 as Matthew does, “the carpenter's son” (Matthew 13:55).",
+      "cite": "Against Celsus 6.34, 36"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hegesippus, in Eusebius, Church History",
+      "date": "2nd century; Eusebius c. AD 325",
+      "text": "The brother named Juda in v. 3 had grandsons who were brought before the emperor Domitian as descendants of David. They owned only a small farm, worked it themselves and showed their calloused hands, and said Christ's kingdom was heavenly, not earthly. Domitian let them go, and they afterward led churches as relatives of the Lord, living into Trajan's reign.",
+      "cite": "Eusebius, Church History 3.20.1–8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Thomas (Oxyrhynchus Papyrus 1)",
+      "date": "papyrus early 3rd century",
+      "text": "A leaf found at Oxyrhynchus in Egypt in 1897 has Jesus say that a prophet is not acceptable in his own country, and adds that a physician does not cure those who know him. The second half matches the hometown proverb of Luke 4:23, “Physician, heal thyself,” and the whole fits v. 5, where Jesus heals only a few in Nazareth. The saying is logion 31 of the Coptic Gospel of Thomas.",
+      "cite": "P.Oxy. 1, logion 6 (Grenfell and Hunt, 1897); Gospel of Thomas 31"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Harmony of the Gospels",
+      "date": "c. AD 400",
+      "text": "Matthew and Luke forbid the Twelve a staff, while Mark allows “a staff only” (v. 8). Augustine answers that the staff means two things: the forbidden staff stands for even the smallest provision, and the staff allowed stands for the power to receive support from those who hear the gospel, since the workman is worthy of his meat. He explains the shoes and the second coat the same way.",
+      "cite": "Harmony of the Gospels 2.30.71–75"
+    },
+    {
+      "group": "other-ancient",
+      "source": "A pagan critic, in Macarius Magnes, Apocriticus",
+      "date": "objection 3rd century?; Macarius c. AD 400",
+      "text": "The same critic who mocked the swine of Mark 5 says those who know the place report no sea there, only a small lake near Tiberias that small boats cross in two hours and that admits no waves or storm. Mark, he says, calls it a sea and a stormy one so as to bring in a great miracle. Macarius answers that a lake with fishing boats is sea enough, and that Genesis calls any gathering of waters seas.",
+      "cite": "Apocriticus 3.6, 3.13 (trans. Crafer, 1919)"
+    }
+  ],
+  "review": {
+    "sources": [],
+    "checks": []
+  }
+}
