@@ -1,0 +1,241 @@
+{
+  "book": "Luke",
+  "chapter": 18,
+  "status": "draft",
+  "overview": "Jesus tells two parables about prayer. A widow keeps coming to a judge who fears neither God nor man until he gives her justice, and a Pharisee and a publican pray in the temple, one listing his virtues and the other asking only for mercy. People bring infants for him to touch, and a rich ruler who has kept the commandments is told to sell everything and follow. Jesus foretells his death and rising, and the Twelve understand none of it. Near Jericho a blind beggar cries out to the Son of David and receives his sight.\n\nWatch who receives. The widow, the publican, the infants and the beggar bring nothing but their need, and each is heard. The Pharisee and the ruler bring the most: fasts, tithes and a lifetime of kept commandments. The saying that closes the publican's story, “he that humbleth himself shall be exalted” (v. 14), is followed at once by a kingdom given to infants.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, Paul's companion (Against Heresies 3.1.1; Colossians 4:14), and Latter-day Saint readers accept him; many scholars agree, while others see an unnamed author of Luke and Acts."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally before Acts closes with Paul in Rome, about AD 62; most scholars date the Gospel about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "Late in the journey to Jerusalem that began at 9:51, weeks before the final Passover, about AD 30 or 33."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "On the road between Samaria and Galilee toward Jerusalem (17:11); the second parable is set in the temple courts, and the healing on the approach to Jericho (v. 35)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Vv. 1–14 are Luke's alone. Vv. 15–30: Mark 10:13–31; Matthew 19:13–30. Vv. 31–34: Mark 10:32–34; Matthew 20:17–19. Vv. 35–43: Mark 10:46–52; Matthew 20:29–34. Restoration: D&C 101:81–84; JST Luke 18:8, 27."
+    }
+  ],
+  "hermeneutics": "Widows had a claim on God written into Israel's law: God “doth execute the judgment of the fatherless and widow” and hears their cry (Deuteronomy 10:18; Exodus 22:22–23). Ben Sira, writing in Jerusalem about 180 BC, turned that into a picture very close to vv. 1–8. The Lord will not despise the widow “when she poureth out her complaint”; the prayer of the humble pierces the clouds, and the Lord will not be slack nor the Mighty “be patient toward them” (Sirach 35:14–18). In the Greek, “be patient” is the verb of v. 7, “bear long.” A hearer who knew Ben Sira would hear the widow's case as Israel's, and the judge as everything God is not.\n\nThe Pharisee does more than the law asks. The law set one fast a year, on the Day of Atonement (Leviticus 16:29), and a tithe of grain, wine, oil and flocks (Deuteronomy 14:22–23). He fasts twice a week (for Monday and Thursday fasts, see Matthew 6) and tithes all he acquires. The Mishnah (c. AD 200) records that rule for the scrupulous: whoever undertakes to be trustworthy must tithe what he eats, what he sells and what he buys, in case the seller had not tithed it (m. Demai 2:2). By that standard his boast is true.\n\nPublic prayer in the temple gathered round the daily offerings. Josephus says the priests sacrificed twice a day, “in the morning and about the ninth hour” (Antiquities 14.4.3), and Acts calls the ninth hour “the hour of prayer” (Acts 3:1; compare Luke 1:10). The publican's “be merciful” is *hilasthēti*, from the verb of atonement; the New Testament uses it elsewhere only in Hebrews 2:17, of the high priest who makes reconciliation for sins. At the place of sacrifice he asks for what the sacrifice was for.",
+  "breakdown": [
+    {
+      "range": "18:1-8",
+      "label": "The widow and the unjust judge: pray and do not faint"
+    },
+    {
+      "range": "18:9-14",
+      "label": "A Pharisee and a publican pray in the temple"
+    },
+    {
+      "range": "18:15-17",
+      "label": "Infants brought: receive the kingdom as a little child"
+    },
+    {
+      "range": "18:18-27",
+      "label": "The rich ruler: one thing lacking"
+    },
+    {
+      "range": "18:28-30",
+      "label": "Peter: we have left all; manifold more"
+    },
+    {
+      "range": "18:31-34",
+      "label": "Death and rising foretold; the Twelve understand nothing"
+    },
+    {
+      "range": "18:35-43",
+      "label": "A blind beggar near Jericho receives his sight"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence. The two opening parables form a matched pair.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "18:1-14",
+        "text": "Two parables on prayer"
+      },
+      {
+        "label": "2",
+        "ref": "18:15-30",
+        "text": "Infants and a rich ruler: who enters the kingdom"
+      },
+      {
+        "label": "3",
+        "ref": "18:31-34",
+        "text": "The third prediction, not understood"
+      },
+      {
+        "label": "4",
+        "ref": "18:35-43",
+        "text": "A blind man sees and follows"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Two parables on prayer",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "18:1",
+              "text": "The point told first: always pray, never faint"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "18:9",
+              "text": "The point told first: to those who trusted in themselves"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "18:2-3",
+              "text": "A judge and a widow in a city"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "18:10",
+              "text": "A Pharisee and a publican in the temple"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "18:4-5",
+              "text": "The judge speaks within himself"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "18:11-13",
+              "text": "Two prayers, one “with himself”"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "18:6-8",
+              "text": "“I tell you”: God will avenge speedily"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "18:14",
+              "text": "“I tell you”: this man went down justified"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**The point first:** only here does Luke give the meaning of two parables before they begin (vv. 1, 9), and both end with “I tell you” (vv. 8, 14). The judge's speech to himself (v. 4) is one of Luke's soliloquies (12:17; 16:3).",
+      "**Kingdom of God:** the phrase comes five times (vv. 16, 17, 24, 25, 29), for the infants who receive it and the rich who hardly enter. Luke alone calls the children *brephē*, infants (v. 15), and his ruler is not said to go away (compare Mark 10:22).",
+      "**Hid from them:** v. 34 says three ways that the Twelve did not understand, and “hid” (*kryptō*) returns when Jesus weeps over the city (19:42). The next scene gives sight to a blind man, who follows."
+    ]
+  },
+  "unit": {
+    "current": [
+      "wealth-kingdom",
+      "jericho"
+    ],
+    "notes": [
+      "Vv. 1–34 close the section on wealth, faith and the coming kingdom that began with the unjust steward (16:1); v. 35 brings Jesus to Jericho, the last stop before Jerusalem. At v. 15 Luke takes up Mark's order again (Mark 10:13), after long stretches of his own material since 9:51, and he leaves out the request of James and John (Mark 10:35–45), using its saying on service at the supper (22:24–27).",
+      "**Links:** v. 14 repeats the saying of 14:11, and the ruler's question (v. 18) is the lawyer's in 10:25. What is hidden in v. 34 is opened after the resurrection, when Jesus “opened he their understanding” (24:45)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 101",
+      "date": "December 1833",
+      "text": "Written to Latter-day Saints driven from their homes in Jackson County, Missouri, this revelation retells vv. 2–5 almost word for word and likens “the children of Zion” to the importunate widow. They are to importune at the feet of the judge, then the governor, then the president, and only if all refuse will the Lord arise and vex the nation. The revelation ends with a prayer for the officials themselves, that their ears may be opened and the Lord be merciful to them.",
+      "cite": "D&C 101:81–92; D&C 101 heading"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 18",
+      "date": "1830s",
+      "text": "The Latter-day Saint edition's footnotes give two changes. In v. 8 Jesus says he will come, and “when he does come, he will avenge his saints speedily,” tying the parable to the Second Coming. In v. 27, printed in the appendix, the impossible thing is defined: those who trust in riches cannot enter the kingdom, but possible with God for one who forsakes the things of this world, much as the Joseph Smith Translation conditions Matthew 19:26 (see Matthew 19).",
+      "cite": "Luke 18:7b, 8a, 27a footnotes; JST Luke 18:27 (Appendix)"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 31 and 38",
+      "date": "about 74 BC; published 1830",
+      "text": "The footnote on the Pharisee's prayer (v. 11) points to the Zoramites of the Book of Mormon, who climbed a high stand in their synagogue and thanked God that they alone were elected to be saved while all around them were cast down. Afterwards Alma tells his son Shiblon not to pray as the Zoramites do, thanking God “that we are better than our brethren,” but to ask the Lord to forgive his unworthiness and remember his brethren in mercy. The footnote on the publican's prayer (v. 13) points to this counsel.",
+      "cite": "Alma 31:13–18; 38:13–14; Luke 18:11a, 13a footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian and Jerusalem Talmuds, Berakhot",
+      "date": "compiled c. AD 400–500; prayer of the late 1st century",
+      "text": "Rabbi Nehunya ben HaKanah said a short prayer on leaving the study house, thanking God that his lot was among those who sit in the house of study and not among idlers on the street corners. They both rise early and labor, he says, but he labors for a reward and they for nothing. The Jerusalem Talmud's form contrasts the study house with theaters and circuses. Christian commentators have often set it beside v. 11, and the Montefiore entry below answers them.",
+      "cite": "b. Berakhot 28b; y. Berakhot 4:2"
+    },
+    {
+      "group": "jewish",
+      "source": "C. G. Montefiore, The Synoptic Gospels",
+      "date": "2nd edition, 1927",
+      "text": "The Jewish scholar called this parable as characteristic of Jesus as any in the Gospels and its point simply true: humility pleases God more than confidence in one's own merits. Its Pharisee, he argued, is the caricature of rabbinic religion, not its typical product, and commentators who quote Nehunya's prayer should also quote the sages of Yavneh nearby. They said, “I am a creature and my neighbour is also His creature,” and that whether one does much or little matters only if the heart is directed to heaven.",
+      "cite": "Montefiore, The Synoptic Gospels (1927), vol. 2, 552–557; b. Berakhot 17a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyprian, On the Lord's Prayer",
+      "date": "c. AD 252",
+      "text": "The bishop of Carthage uses the publican to teach how to stand before God. He prayed not with eyes boldly raised or hands proudly lifted, but beating his breast and confessing the sins shut up within. Cyprian says he deserved to be sanctified because he placed his hope of salvation not in his own innocence, since none is innocent, but in God who pardons the humble.",
+      "cite": "On the Lord's Prayer 6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Sermon 65 on the New Testament",
+      "date": "c. AD 410s",
+      "text": "Preaching on vv. 1–17, Augustine argues from the lesser to the greater: “If he then heard her prayer, who hated to be asked,” how much more will God hear, who urges us to ask? The publican stood far off, yet piety brought him close, and the Pharisee's fault was not thanksgiving but despising the man beside him. Augustine then turns to the infants of v. 15 as proof that even those without personal sin need Christ's healing.",
+      "cite": "Sermon 65 (Benedictine 115) 1–4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Marcion, who rejected the God of the Old Testament, kept a shortened Luke as his only Gospel, so Tertullian works through it chapter by chapter. On v. 38 he asks why the blind man cried “Son of David” to a Christ who, in Marcion's view, had no human descent. Jesus healed him and praised his faith, Tertullian answers, so he accepted the title, and the judge who avenges his elect (v. 7) is the Creator.",
+      "cite": "Against Marcion 4.36"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Harmony of the Gospels",
+      "date": "c. AD 400",
+      "text": "Augustine notes that Luke passes over the request of Zebedee's sons and rejoins the other evangelists at Jericho. Matthew has two blind men as Jesus leaves the city and Mark one, Bartimaeus, as he goes out, but Luke has one as he “was come nigh unto Jericho.” Augustine concludes that Luke describes a second, similar miracle, and calls that more believable than a contradiction in the Gospels.",
+      "cite": "Harmony of the Gospels 2.64.124; 2.65.125–126"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Luke 18 heading and footnotes; JST appendix, Luke 18:27; D&C 101 heading (churchofjesuschrist.org, Dec 2026)",
+      "Sirach 35 (KJV Apocrypha, ebible.org); Greek Sirach 35:19 (sacred-texts LXX, via search result)",
+      "Mishnah Demai 2:2 (Kulp, Sefaria); b. Berakhot 28b and 17a (William Davidson ed., Sefaria); y. Berakhot 4:2 (Guggenheimer, Sefaria)",
+      "Josephus, Antiquities, trans. Whiston (Project Gutenberg 2848)",
+      "C. G. Montefiore, The Synoptic Gospels, 2nd ed., vol. 2 (London: Macmillan, 1927), PDF at biblicalstudies.org.uk",
+      "Cyprian, On the Lord's Prayer (ANF 5); Augustine, Sermon 65 on the NT (NPNF 1.6) and Harmony of the Gospels (NPNF 1.6); Tertullian, Against Marcion 4 (ANF 3); Irenaeus, Against Heresies 3.1.1 (ANF 1); all newadvent.org"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): βασιλεία 5x in ch. 18 (vv. 16, 17, 24, 25, 29); βρέφος 18:15 (none in Matthew or Mark); μακροθυμέω 18:7; ὑπωπιάζω 18:5 (NT elsewhere only 1 Cor 9:27); ἱλάσκομαι 18:13 (NT elsewhere only Heb 2:17, checked book by book); κτῶμαι 18:12; πρὸς ἑαυτὸν 18:11; κρύπτω 18:34 and 19:42; ἐντρέπω 18:2, 4; ‘I tell you’ (λέγω ὑμῖν) 18:8, 14; εἶπεν ἐν ἑαυτῷ 18:4 and 16:3, διελογίζετο ἐν ἑαυτῷ 12:17, Τί ποιήσω 12:17; 16:3. SBLGNT 18:24 lacks ‘very sorrowful’ (περίλυπον γενόμενον); not mentioned in the text.",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 18:1–43; 1:10; 9:51; 10:25–28; 12:17; 14:11; 16:3; 17:11; 19:42; 22:24–27; 24:45; Mark 10:13–52; Matthew 19:13–30; 20:17–34; Exodus 22:22–23; Leviticus 16:29; Deuteronomy 10:18; 14:22–23; Acts 3:1; Hebrews 2:17; Colossians 4:14; D&C 101:81–92; Alma 31:13–18; 38:13–14.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): footnotes 18:7b JST; 18:8a ‘JST Luke 18:8 I tell you that he will come, and when he does come, he will avenge his saints speedily’; 18:11a Isa 65:5, Alma 31:16 (14–18); 18:13a Alma 38:14 (13–14); 18:27a JST text; JST appendix has only 18:27 for Luke 18–20 (‘It is impossible for them who trust in riches … but he who forsaketh the things which are of this world, it is possible with God’). D&C 101 heading: Kirtland, December 16 and 17, 1833; Saints driven from Jackson County. Footnote letters inferred from order on the page.",
+      "VERIFIED (online texts, Dec 2026): Sirach 35:14–18 KJV (‘when she poureth out her complaint’; ‘For the Lord will not be slack, neither will the Mighty be patient toward them’); Montefiore 1927 vol. 2 pp. 552–557 (Sirach 35 as source; ὑπωπιάζω ‘give a black eye’; ‘No parable in the Gospels is more characteristic’; ‘characteristic caricature or perversion’; Berakhot 28b; the Jabneh saying ‘I am a creature [of God] and my neighbour is also His creature’; ‘direct his heart to Heaven’); b. Berakhot 28b (Nehunya ben HaKana, exit prayer, street corners); b. Berakhot 17a (Sages in Yavne); y. Berakhot 4:2 (theaters and circuses); m. Demai 2:2 (tithe what he eats, sells and buys); Josephus Ant. 14.4.3 (twice a-day, in the morning and about the ninth hour); Cyprian, Lord's Prayer 6 (not with eyes lifted up boldly; beating his breast; none who is innocent; He who pardons the humble); Augustine Sermon 65 §1–4 (‘If he then heard her prayer, who hated to be asked’; ‘piety brought him close’; infants ruined in their root); Tertullian Adv. Marc. 4.36 (importunate widow; Son of David; blind man's faith); Augustine Harmony 2.64.124 (Luke leaves unnoticed the request, rejoins at Jericho), 2.65.125–126 (two miracles; ‘come near unto Jericho’); Irenaeus AH 3.1.1 (‘Luke also, the companion of Paul’).",
+      "SECONDARY: Greek Sirach 35:19 οὐδὲ μὴ μακροθυμήσῃ ἐπ᾽ αὐτοῖς (sacred-texts LXX page returned 403; confirmed from a search-engine extract of it). Montefiore's own attribution of the 18:7 link to Sirach 35:18 supports it. Ben Sira c. 180 BC is the standard dating (as in luke-012, matthew-011). Nehunya ben HaKanah dated late 1st century as a teacher of R. Ishmael (Guggenheimer's note). Augustine Sermon 65's date is approximate.",
+      "REVIEWER NOTE: the Montefiore edition used is the 1927 second edition (pre-1929), so the short quotation is allowed; luke-001 cites the 1909 edition. Augustine's Sermon 65 §4 (infants ‘ruined in their root’) is mentioned only in one clause; a psalms file already contrasts Augustine's infant guilt with Moroni 8, so Moroni 8 is not used here.",
+      "CLASH CHECK (grep content/, Dec 2026): Sirach 35:1–4 is used in proverbs-021 (sacrifice), here 35:14–18 (widow); Didache 8.1 Monday/Thursday fasts belong to matthew-006, here only a cross-link; Berakhot 28b in psalms-029 and proverbs-024 is other passages (Ps 29's eighteen mentions; Shmuel HaKatan), Nehunya's exit prayer is used nowhere else; b. Berakhot 17a in matthew-016, psalms-111, -144, proverbs-015 is other sayings, the Yavne saying is unused; psalms-075 uses Augustine's Enarration on Ps 75 for the Pharisee and publican, here Sermon 65 instead; matthew-006 and 1-samuel-001 use Cyprian, Lord's Prayer 8 and 5, here 6; matthew-021 uses Harmony 2.67–68, 2.70, here 2.64–65; matthew-019 has JST Matthew 19:26 (one clause cross-link here), D&C 137 and 3 Nephi 17 (not used), Clement's Rich Man and the Gospel of the Nazarenes (not used). m. Demai, D&C 101:81–89, Alma 31:13–18 with 38:13–14, Josephus Ant. 14.4.3, Cyprian 6 and Tertullian Adv. Marc. 4.36 appear in no other file. Re-checked against luke-001, -012, -021 drafts: no shared points."
+    ]
+  }
+}

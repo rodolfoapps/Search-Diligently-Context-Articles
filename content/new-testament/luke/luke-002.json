@@ -1,0 +1,214 @@
+{
+  "book": "Luke",
+  "chapter": 2,
+  "status": "draft",
+  "overview": "A decree of Caesar Augustus sends Joseph from Nazareth to Bethlehem with Mary, and there she gives birth and lays her son in a manger, because there is no room in the inn. An angel tells shepherds in the fields that a Saviour is born in the city of David, and a heavenly host praises God. The child is circumcised and named Jesus, then presented in the temple, where the aged Simeon takes him in his arms and Anna the prophetess speaks of him. The family returns to Nazareth. At twelve Jesus stays behind after Passover, and after three days his parents find him in the temple among the teachers.\n\nListen to the first words Luke gives Jesus. Mary says, “thy father and I have sought thee sorrowing.” He answers by naming another father: “wist ye not that I must be about my Father's business?” Then he goes home with them and is subject to them.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, by tradition the physician and companion of Paul (see Luke 1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62; most scholars date it about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "The birth falls before Herod's death in 4 BC (1:5; see Matthew 2), though Luke ties it to a census under Cyrenius (Quirinius), which Josephus dates to AD 6. The temple visit comes twelve years later."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Where the KJV reads “Joseph and his mother” (vv. 33, 43), the SBL Greek text has “his father and his mother” and “his parents.” In v. 14 it reads *eudokias*: peace among men of God's favour."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Bethlehem, a few miles south of Jerusalem; the fields nearby; the temple courts; Nazareth in Galilee."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 1:18–2:23 (birth at Bethlehem and settling at Nazareth, with magi and Egypt instead of shepherds and temple). Restoration: Helaman 14:2–6; 3 Nephi 1:15–21 (signs of the birth); Alma 7:10; JST Luke 2:1, 7, 46."
+    }
+  ],
+  "hermeneutics": "Josephus dates a Roman census of Judea to AD 6. When Herod's son Archelaus was deposed, Augustus sent Cyrenius (Quirinius), a former consul, to Syria to take account of property, and Judea was added to that province (Antiquities 17.13.5; 18.1.1). The registration set off the revolt of Judas the Galilean, which Luke knows (Acts 5:37). Herod died in 4 BC, so the dates do not meet easily. Proposals include reading v. 2 as a census held “before” Quirinius governed, an earlier post for him, or a registration under Herod. Egyptian papyri show how such orders worked: in AD 104 the prefect Gaius Vibius Maximus told everyone living away from his home district to return there for the census (P. Lond. 904).\n\nIn 9 BC Paullus Fabius Maximus, proconsul of Asia, proposed that the province begin its year on Augustus's birthday, and the decree survives on stones from Priene and other towns. It praises Providence for sending Augustus as a saviour to end war, and calls the god's birthday the beginning of good tidings (*euangelia*) for the world. Luke's angel uses the same words for a child in a manger: “good tidings” (v. 10), “a Saviour” (v. 11) and peace on earth (v. 14), announced in a story set going by Augustus's own decree (v. 1).\n\nJosephus boasts that at about fourteen he was so devoted to learning that the high priests and leading men of Jerusalem came to ask his opinion on points of the law (Life 2). A gifted boy among the teachers was a figure readers knew, and v. 47 shows the same wonder at the boy's understanding. The Mishnah, compiled about AD 200, makes thirteen the age at which a boy is subject to the commandments (m. Avot 5:21); at twelve Jesus stands at the threshold.",
+  "breakdown": [
+    {
+      "range": "2:1-7",
+      "label": "Augustus's decree; born in Bethlehem, laid in a manger"
+    },
+    {
+      "range": "2:8-14",
+      "label": "The angel and the heavenly host appear to shepherds"
+    },
+    {
+      "range": "2:15-20",
+      "label": "The shepherds find the child; Mary ponders"
+    },
+    {
+      "range": "2:21",
+      "label": "Circumcised the eighth day and named Jesus"
+    },
+    {
+      "range": "2:22-24",
+      "label": "Presented to the Lord; the offering of two birds"
+    },
+    {
+      "range": "2:25-35",
+      "label": "Simeon's song and his word to Mary"
+    },
+    {
+      "range": "2:36-38",
+      "label": "Anna the prophetess gives thanks"
+    },
+    {
+      "range": "2:39-40",
+      "label": "Return to Nazareth; the child grows"
+    },
+    {
+      "range": "2:41-50",
+      "label": "At twelve in the temple: my Father's business"
+    },
+    {
+      "range": "2:51-52",
+      "label": "Subject to his parents; increasing in wisdom and stature"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "John's birth (1:57–80) and Jesus' birth (2:1–40) are told as parallel panels (A–E / A′–E′), continuing the pattern of chapter 1. Not a chiasm.",
+    "rows": [
+      {
+        "left": { "label": "A", "ref": "1:57", "text": "Elisabeth brings forth a son" },
+        "right": { "label": "A′", "ref": "2:6-7", "text": "Mary brings forth her firstborn son" }
+      },
+      {
+        "left": { "label": "B", "ref": "1:58", "text": "Neighbours and cousins rejoice" },
+        "right": { "label": "B′", "ref": "2:8-20", "text": "Angels and shepherds praise; all who hear wonder" }
+      },
+      {
+        "left": { "label": "C", "ref": "1:59-63", "text": "Circumcised the eighth day, named John" },
+        "right": { "label": "C′", "ref": "2:21", "text": "Circumcised after eight days, named Jesus" }
+      },
+      {
+        "left": { "label": "D", "ref": "1:67-79", "text": "Zacharias, filled with the Holy Ghost, prophesies" },
+        "right": { "label": "D′", "ref": "2:25-32", "text": "Simeon, the Holy Ghost upon him, blesses God" }
+      },
+      {
+        "left": { "label": "E", "ref": "1:80", "text": "The child grew and waxed strong in spirit" },
+        "right": { "label": "E′", "ref": "2:40", "text": "The child grew and waxed strong, filled with wisdom" }
+      }
+    ],
+    "notes": [
+      "**A panel John lacks:** Jesus' story goes on to the temple at twelve (vv. 41–51) and closes with a second growth refrain (v. 52), worded like Samuel's, who “was in favour both with the LORD, and also with men” (1 Samuel 2:26).",
+      "**Mary keeps the words:** *rhema*, “saying” or “thing,” comes six times (vv. 15, 17, 19, 29, 50, 51). Twice Mary keeps them in her heart, after the shepherds (v. 19) and after the temple (v. 51).",
+      "**Sanctuary and courts:** chapter 1's temple is the *naos*, the sanctuary only priests entered (1:9, 21, 22). Here it is the *hieron*, the courts where Simeon, Anna and the boy are found (vv. 27, 37, 46)."
+    ]
+  },
+  "unit": {
+    "current": "birth-childhood",
+    "notes": [
+      "Chapter 2 closes the infancy account (1:1–2:52). It opens with Augustus's decree and ends with Jesus at twelve; 3:1 dates the next scene to the fifteenth year of Tiberius, when John comes out of the wilderness. The temple frames the two chapters, from Zacharias at the altar to the boy among the teachers, and the Gospel ends there too (24:53).",
+      "**Looking back:** Bethlehem as the city of David recalls Micah 5:2 (see Micah 5), and Simeon's “light to lighten the Gentiles” echoes Isaiah 49:6. **Looking forward:** the sword through Mary's soul (v. 35) and the finding “after three days” (v. 46) look ahead to the cross and the third day (24:7)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 2:46",
+      "date": "c. 1831–1832",
+      "text": "In Joseph Smith's revision the scene at twelve turns around: the doctors “were hearing him, and asking him questions,” where the KJV has Jesus hearing and asking them. The reading fits v. 47, where all who heard him were astonished at his answers. His revision of Matthew adds that in Nazareth Jesus needed not that any man should teach him (see Matthew 2).",
+      "cite": "Luke 2:46 footnote; JST Luke 2:46; JST Matthew 3:25"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 2:1, 7",
+      "date": "c. 1831–1832",
+      "text": "Two smaller changes adjust the setting. Augustus's decree reaches “his empire” rather than “all the world” (v. 1), and there was no room “in the inns” (v. 7). The Latter-day Saint edition's footnotes also give the Greek sense of “taxed” as enrolled or registered (vv. 1, 3, 5).",
+      "cite": "Luke 2:1, 2, 7 footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 7",
+      "date": "c. 83 BC; published 1830",
+      "text": "Preaching at Gideon, Alma says the Son of God will be born of Mary “at Jerusalem which is the land of our forefathers.” The Latter-day Saint edition's footnote on Bethlehem (v. 4) points to this verse. The Book of Mormon often uses the land of Jerusalem for the country around the city, as when Lehi's sons go up from the wilderness to it (1 Nephi 2:11; 3:9), and Bethlehem lies a few miles away.",
+      "cite": "Alma 7:10; Luke 2:4 footnote; 1 Nephi 2:11; 3:9–10"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 93",
+      "date": "revealed 1833",
+      "text": "The Latter-day Saint edition's footnote on v. 52 points to a revelation in which John records that Jesus did not receive the fulness at first but “continued from grace to grace.” Read beside it, Luke's two notices of growth in wisdom and grace (vv. 40, 52) describe a Son who grew into a fulness he did not have at birth.",
+      "cite": "D&C 93:12–14; Luke 2:52 footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "C. G. Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Claude Montefiore judged that Luke used the census of Quirinius in AD 6 or 7, known from Josephus, to bring a Galilean family to Bethlehem, the Messiah's town by Micah 5:2. He noted that a man would have registered where he lived, and that some evidence placed Quirinius in Syria about 3 BC as well, but he found a legendary reading simplest. On “their purification” (v. 22) he observed that Leviticus 12 concerns the mother alone, and that the Sinaitic Syriac reads “her.”",
+      "cite": "Montefiore, The Synoptic Gospels (1909), vol. 2, pp. 857–860"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Discussing Jesus' mother and brethren (Luke 8:19–21), Tertullian remarks in passing that a census had been taken in Judea at that time by Sentius Saturninus, from which anyone could have checked Christ's family and descent. Josephus names Saturninus as governor of Syria in Herod's last years (Antiquities 16.9.1; 17.1.1), so Tertullian's census governor differs from Luke's Cyrenius (v. 2).",
+      "cite": "Against Marcion 4.19"
+    },
+    {
+      "group": "early-christian",
+      "source": "Apostolic Constitutions",
+      "date": "c. AD 380",
+      "text": "This Greek church order gives a morning prayer that opens with the angels' song of v. 14, “Glory be to God in the highest,” and continues in an early form of the Gloria in excelsis. Its evening prayer ends with Simeon's song (vv. 29–32). The Nunc Dimittis kept that evening place: the Roman office sings it at Compline, and the 1662 Book of Common Prayer sets it after the second lesson at Evening Prayer.",
+      "cite": "Apostolic Constitutions 7.47–48; Catholic Encyclopedia, “Magnificat”; BCP 1662, Evening Prayer"
+    },
+    {
+      "group": "early-christian",
+      "source": "Egeria, Travels",
+      "date": "c. AD 381–384",
+      "text": "A pilgrim from the West describes the fortieth day after Epiphany at Jerusalem, kept “with the very highest honour” and a procession, as at Easter. Every priest and then the bishop preached on vv. 22–38: the child brought into the temple, Simeon and Anna, their words and the parents' offering. Her editors (1919) call it the earliest notice of the feast later named the Meeting, or Candlemas in the West.",
+      "cite": "Egeria, Travels 26 (McClure and Feltoe, 1919)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Basil of Caesarea, Letter 260",
+      "date": "AD 377",
+      "text": "Asked about Simeon's words, Basil reads the fall and rising of v. 34 as the worse in each person falling so the better may rise, and the sign spoken against as the cross. The sword through Mary's soul is the word that tests the heart: at the cross even she “shall be reached by some doubt,” he writes, and then be healed and confirmed in faith, as Peter was after his denial.",
+      "cite": "Letter 260.6–9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On the Flesh of Christ",
+      "date": "c. AD 206",
+      "text": "Tertullian takes the sign spoken against (v. 34) to be the virgin birth itself, which the heretics of his day disputed. He reads v. 23 against them as well: Mary came under the law of the male that opens the womb, so the child truly came from her body.",
+      "cite": "On the Flesh of Christ 23"
+    },
+    {
+      "group": "early-christian",
+      "source": "Infancy Gospel of Thomas",
+      "date": "2nd century",
+      "text": "This collection of boyhood stories ends by retelling vv. 41–52 nearly word for word, with additions. The child is “shutting the mouths of the elders and teachers,” explaining the law and the parables of the prophets, and the scribes and Pharisees bless Mary with Elisabeth's words from 1:42. Irenaeus already knew a related tale, used by the Marcosians, of the boy Jesus asking his teacher what Alpha means before he will say Beta.",
+      "cite": "Infancy Gospel of Thomas 19; Irenaeus, Against Heresies 1.20.1"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Luke 2 heading and footnotes; JST appendix, Luke 2:46; JST Matthew 3:24–26 (churchofjesuschrist.org, Dec 2026)",
+      "Josephus, Antiquities 16.9.1; 17.1.1; 17.13.5; 18.1.1; Life 2 (Whiston, Project Gutenberg 2848, 2846)",
+      "Edict of Gaius Vibius Maximus, P. Lond. 904 (AD 104), trans. Johnson, Coleman-Norton and Bourne, Ancient Roman Statutes (1961), via droitromain.univ-grenoble-alpes.fr; paraphrased",
+      "Priene calendar inscription (9 BC), Wikipedia ‘Priene calendar inscription’ (secondary; paraphrased)",
+      "m. Avot 5:21 (Sefaria)",
+      "C. G. Montefiore, The Synoptic Gospels (1909), vol. 2, archive.org cu31924092360480",
+      "Tertullian, Against Marcion 4.19; On the Flesh of Christ 23 (ANF 3); Apostolic Constitutions 7.47–48 (ANF 7); Basil, Letter 260 (NPNF 2.8); Infancy Gospel of Thomas, First Greek Form 19 (ANF 8); all newadvent.org",
+      "The Pilgrimage of Etheria, trans. M. L. McClure and C. L. Feltoe (1919), archive.org pilgrimageofethe00mccliala",
+      "Catholic Encyclopedia (1910), ‘Magnificat’ (Nunc Dimittis at Compline); Book of Common Prayer 1662, Evening Prayer (andrews.edu transcription)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): 2:33 ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ; 2:43 οἱ γονεῖς αὐτοῦ; 2:14 εὐδοκίας (genitive); 2:22 τοῦ καθαρισμοῦ αὐτῶν; 2:2 ἀπογραφὴ πρώτη … Κυρηνίου; 2:49 ἐν τοῖς τοῦ πατρός μου; ῥῆμα 6x in ch. 2 (2:15, 17, 19, 29, 50, 51); συντηρέω 2:19, διατηρέω 2:51; ἱερός 2:27, 37, 46; ναός 1:9, 21, 22 only in chs. 1–2; εὐαγγελίζω 1:19, 2:10; σωτήρ 1:47, 2:11; αὐξάνω 1:80, 2:40; 2:40 lacks πνεύματι (KJV ‘in spirit’), not used in prose; κατάλυμα 2:7; φάτνη 2:7, 12, 16.",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 2:1–52; 1:5, 9, 21–22, 42, 57–80; 3:1–2; 8:19–21; 24:7, 53; Acts 5:37; Micah 5:2; Isaiah 49:6; 1 Samuel 2:26; Leviticus 12:8; Exodus 13:2; Alma 7:10; 1 Nephi 2:11; 3:9–10; Helaman 14:2–6; 3 Nephi 1:15–21; D&C 93:11–14.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Heavenly messengers herald the birth of Jesus in Bethlehem—He is circumcised, and Simeon and Anna prophesy of His mission—At twelve years of age, He goes about His Father's business.’ Footnotes: 2:1 ‘JST Luke 2:1 … his empire’ and taxed ‘GR enrolled, registered’ (also vv. 3, 5); 2:2 taxing ‘GR enrollment’; 2:4 Bethlehem → Alma 7:10; 2:7 ‘JST Luke 2:7 … inns’; 2:46 ‘JST Luke 2:46 … and they were hearing him, and asking him questions’; 2:52 favour → D&C 93:13 (12–14). JST appendix Luke 2:46. JST Matthew 3:25 ‘for he needed not that any man should teach him’.",
+      "VERIFIED (online texts, Dec 2026): Ant. 17.13.5 (Archelaus's country laid to Syria; Cyrenius ‘sent by Caesar to take account of people's effects in Syria’); 18.1.1 (Cyrenius, a senator who had been consul; Judea added to Syria; Judas the Gaulonite); 18.2.1 (taxings concluded in the 37th year after Actium); 16.9.1 and 17.1.1 (Saturninus president of Syria under Herod); Life 2 (‘about fourteen years of age … the high priests and principal men of the city came then frequently to me’); P. Lond. 904 edict (prefect Vibius Maximus orders those away from home to return for the census, AD 104; Johnson et al. translation); m. Avot 5:21 (‘At thirteen subject to the commandments’); Montefiore vol. 2 pp. 857–860 (Luke uses Quirinius's census of 6 or 7 AD to make Jesus born at Bethlehem; Micah 5:2; Joseph would have been enrolled in Nazareth; ‘some evidence that Quirinius was governor of Syria about 3 B.C. as well as 6 A.D.’; ‘The hypothesis that the story is legendary still remains much the simplest’; 2:22 ‘their purification’ odd, Lev. xii, S.S. has ‘her’); Tertullian Marc. 4.19 (‘a census had been taken in Judæa by Sentius Saturninus’; family and descent of Christ); De Carne 23 (sign = conception and parturition of the virgin; ‘under the very law of opening the womb’); Apostolic Constitutions 7.47 (morning prayer opening ‘Glory be to God in the highest, and upon earth peace, good-will among men’) and 7.48 (evening prayer ending ‘Now, O Lord, let Your servant depart in peace’); Basil Ep. 260.6–9 (worse falls, better rises; sign = cross; sword = the word that tests; ‘shall be reached by some doubt. This is the sword’; healing, Peter); Irenaeus AH 1.20.1 (Marcosians; boy learning letters; ‘First tell me what Alpha is’); Infancy Thomas 19 (‘shutting the mouths of the elders and teachers of the people, explaining the main points of the law and the parables of the prophets’; scribes and Pharisees: ‘Blessed are you among women’); Egeria 26 in McClure and Feltoe (‘The fortieth day after the Epiphany is undoubtedly celebrated here with the very highest honour’; procession as at Easter; priests and bishop preach on Joseph and Mary, Symeon and Anna, the offering) and introduction p. xxxvii–xxxviii (Hypapante; ‘earliest extant notice of it’); Catholic Encyclopedia ‘Magnificat’ (Nunc Dimittis assigned to Compline); BCP 1662 Evening Prayer (Nunc dimittis after the New Testament lesson).",
+      "VERIFIED (secondary): Priene calendar inscription (Wikipedia: 9 BC; Paullus Fabius Maximus; year to begin on Augustus's birthday; Providence; Augustus sent as saviour to end war; birthday of the god the beginning of good tidings, εὐαγγέλια). The primary edition (IK Priene 14) was not opened; the prose paraphrases. The Apostolic Constitutions morning hymn as an early form of the Gloria in excelsis is standard (the ANF text shows the Gloria's wording). ‘Candlemas’ as the Western name of the feast is standard reference knowledge.",
+      "CLASH CHECK (grep content/, Dec 2026): micah-005 uses Justin, 1 Apol. 34 (census registers under Cyrenius) and Origen, C. Cels. 1.51 (the cave and manger), so neither is used here; matthew-022 uses Ant. 18.1.1 for Judas the Galilean and the tax question, here for the census date (a different fact); micah-004 uses Jerome's Letter 108 on the shepherds at the tower of Edar and genesis-035 Targum Pseudo-Jonathan on Migdal Eder, so neither is used; 1-samuel-003 uses Josephus Ant. 5.10.4 (Samuel at twelve), so it is not used; matthew-003 uses Life 2 for Bannus, here for the boy consulted at fourteen; leviticus-012, -005, exodus-013, numbers-003 cover the offering and firstborn law of vv. 22–24, so these get one breakdown row; leviticus-012 counts ‘law’ in vv. 22–39, so that count is not repeated; psalms-067 links Simeon to Ps 67:2, psalms-105 uses Augustine on the sword (v. 35), jeremiah-015 Jerome on v. 34; here Basil and Tertullian, not used elsewhere. matthew-002 uses Helaman 14 / 3 Nephi 1 and JST Matthew 3:24–26 in Traditions; here a Parallel accounts mention and a pointer. isaiah-007 and matthew-001 use Alma 7:10 for the virgin birth; here for ‘at Jerusalem’ and the Bethlehem footnote. No other file uses the Priene inscription, P. Lond. 904, Marc. 4.19, De Carne 23, Apostolic Constitutions 7.47–48, Egeria 26, Basil Ep. 260, or Infancy Thomas 19."
+    ]
+  }
+}

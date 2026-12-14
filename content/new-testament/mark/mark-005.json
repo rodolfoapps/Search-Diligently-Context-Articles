@@ -1,0 +1,195 @@
+{
+  "book": "Mark",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "Across the lake, in Gentile country, a man who lives among the tombs runs to Jesus. The spirit in him calls itself Legion and is allowed into a herd of about two thousand swine, which rush into the sea. The town begs Jesus to leave; the healed man is sent home to tell what the Lord has done. Back across the water, Jairus begs Jesus to come to his dying daughter. On the way a woman who has bled twelve years touches his clothes and is healed; then the girl is reported dead. Jesus takes her hand, says “Talitha cumi,” and she rises.\n\nThe second half is a story told inside another: Jairus's errand waits while the woman is found and blessed, and the delay seems to cost his daughter her life. The woman has suffered twelve years, the girl is twelve (vv. 25, 42), and Jesus asks the father for the woman's kind of faith: “only believe” (v. 36).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Early tradition names Mark, the interpreter of Peter (Papias, in Eusebius, Church History 3.39.15), as Latter-day Saint readers also hold; scholars weigh how much of Peter stands behind the Gospel (see Mark 1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Irenaeus says Mark wrote down Peter's preaching after the deaths of Peter and Paul (Against Heresies 3.1.1); most scholars date the Gospel about AD 65–75, the earliest of the four."
+    },
+    {
+      "label": "Date of events",
+      "text": "The Galilean ministry, about AD 28–30, on the far shore after the storm of 4:35–41 and back across the lake soon after."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Mark keeps Jesus' Aramaic, *talitha koum* (v. 41), and translates it for his readers. The SBL Greek text reads “Gerasenes” in v. 1, where the KJV follows later manuscripts with “Gadarenes.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The east shore of the Sea of Galilee, in the Decapolis, a league of Greek cities (v. 20); then the west shore and the house of Jairus, a ruler of the synagogue."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 8:28–34 (two men, no name, no sending home) and 9:18–26 (much shorter); Luke 8:26–56, which follows Mark closely. For the place names and the healing context, see Matthew 8 and 9."
+    }
+  ],
+  "hermeneutics": "The man lives in the Decapolis, a cluster of cities east of the Jordan founded or refounded by Greeks and run on Greek lines. Gerasa itself, modern Jerash, lies more than thirty miles from the lake (see Matthew 8 for the old puzzle of the place name). Pigs belong to such country. The Mishnah, compiled about AD 200, says flatly that no one may raise pigs anywhere (Bava Kamma 7:7), so a Jewish hearer would take a herd of two thousand as a sure mark of Gentile land. The healed man is sent home to tell his story there (vv. 19–20), the first preacher Mark sends among Gentiles.\n\nA legion was the largest unit of the Roman army, some five thousand foot soldiers. The Tenth Legion, Fretensis, served in Syria and held Jerusalem after AD 70, and its stamped bricks and tiles found there carry a boar among its emblems. Mark draws no line from the demon's name to the army, and the spirit itself explains it only by number: “for we are many.” Some scholars still hear a jab at the occupier in a Legion that begs to stay in the country (v. 10) and ends drowned among the pigs.\n\nThe law counted a woman with a long flow of blood unclean, and with her the bed she lay on and whoever touched it (Leviticus 15:25–27); touching a corpse made a person unclean seven days (Numbers 19:11). The Mishnah's tractate Zavim spells out how such impurity passes by contact. In this chapter Jesus is touched by the one woman and takes the dead girl by the hand. Mark never mentions impurity, and some scholars warn against making it the point. What he stresses is that power went out of Jesus (v. 30), and the touch heals.",
+  "breakdown": [
+    {
+      "range": "5:1-5",
+      "label": "Among the tombs: a man no chain can hold"
+    },
+    {
+      "range": "5:6-13",
+      "label": "“My name is Legion”: the spirits enter the swine"
+    },
+    {
+      "range": "5:14-17",
+      "label": "The man clothed and sane; the town begs Jesus to leave"
+    },
+    {
+      "range": "5:18-20",
+      "label": "Sent home to tell; he preaches in the Decapolis"
+    },
+    {
+      "range": "5:21-24",
+      "label": "Jairus begs Jesus to come to his dying daughter"
+    },
+    {
+      "range": "5:25-34",
+      "label": "The woman who touched his clothes: “thy faith hath made thee whole”"
+    },
+    {
+      "range": "5:35-43",
+      "label": "“Talitha cumi”: the twelve-year-old rises"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Two scenes, one on each shore. The second is one of Mark's “sandwiches”: the woman's healing is set inside Jairus's story.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "5:1-20",
+        "text": "Legion in the Gentile country"
+      },
+      {
+        "label": "2",
+        "ref": "5:21-43",
+        "text": "Jairus's daughter and the woman"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Jairus frames the woman",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "5:21-24",
+            "text": "Jairus begs for his daughter at the point of death"
+          },
+          "close": {
+            "ref": "5:35-43",
+            "text": "“Thy daughter is dead”; “only believe”; she rises"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:25-29",
+            "text": "Twelve years of bleeding; she touches and is healed"
+          },
+          {
+            "label": "2",
+            "ref": "5:30-34",
+            "text": "“Who touched my clothes?” “Daughter, thy faith hath made thee whole”"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Sandwiches:** Mark often begins one story, sets another inside it, and then finishes the first. James Edwards counts nine; five are widely recognized (3:20–35; 5:21–43; 6:7–30; 11:12–21; 14:1–11). Here the inner story explains the outer one: the woman's faith (*pistis*, v. 34) is what Jairus is told to have (*pisteue*, v. 36).",
+      "**Begged:** *parakaleō* comes five times. The spirits beg twice (vv. 10, 12), the town begs Jesus to go (v. 17), the healed man begs to go with him (v. 18), and Jairus begs for his daughter (v. 23). Only the man is refused.",
+      "**Tell and tell no one:** in Gentile country the man is sent to tell (v. 19); in Jairus's house no one is to know (v. 43)."
+    ]
+  },
+  "unit": {
+    "current": "parables-mighty-works",
+    "notes": [
+      "The section began with parables by the lake (4:1–34) and turned to deeds with the stilling of the storm (4:35–41). This chapter completes four acts of power, over wind, demons, disease and death; in 6:1 Jesus leaves for his own country and the next section begins.",
+      "**Links:** the healed man asks to be “with him” (v. 18), the phrase used when the Twelve were chosen (3:14). Peter, James and John, the only disciples allowed into the room (v. 37), are taken apart again on the mount of transfiguration (9:2) and in Gethsemane (14:33)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "1 Nephi 11",
+      "date": "vision c. 600 BC; published 1830",
+      "text": "In Nephi's vision of the ministry of the Son of God, the angel shows him multitudes sick and afflicted with devils and unclean spirits, healed by the power of the Lamb of God, the devils cast out. The Latter-day Saint edition's footnote on v. 15, where the man sits “clothed, and in his right mind,” points there. It also points to Mormon 9:24, the promise that believers will cast out devils in Christ's name.",
+      "cite": "1 Nephi 11:31; Mormon 9:24; Mark 5:15, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 46 and 42",
+      "date": "revealed 1831",
+      "text": "The footnote on “thy faith hath made thee whole” (v. 34) points to a revelation on gifts of the Spirit given at Kirtland in March 1831: to some it is given to have faith to be healed, to others faith to heal. A month earlier another revelation promised that whoever has faith to be healed, and is not appointed unto death, shall be healed. The two gifts match the two sides of the scene, the woman who believes and the one from whom power goes out.",
+      "cite": "D&C 46:19–20; 42:48; Mark 5:34, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, discourse in Nauvoo",
+      "date": "5 January 1841",
+      "text": "William Clayton's report of a sermon has Joseph Smith teach that the devil has no body, “and herein is his punishment.” He reads the request to enter the swine as proof that the spirits would rather have a swine's body than none. The same report adds that all beings with bodies have power over those without, and the devil has power over people only as they permit him.",
+      "cite": "Discourse, 5 January 1841, as Reported by William Clayton (Joseph Smith Papers), p. 8"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Kiddushin",
+      "date": "compiled c. AD 200",
+      "text": "In a list of trades a father should or should not teach his son, Rabbi Judah reports in Abba Gurya's name that “the best of doctors is to Gehenna.” Mark's remark that the woman had suffered many things of many physicians, spent all she had and grown worse (v. 26) has the same edge. Matthew leaves the physicians out (Matthew 9:20).",
+      "cite": "m. Kiddushin 4:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "compiled c. AD 500",
+      "text": "The Talmud gives Rabbi Yohanan's remedy for a woman with a flow of blood, Alexandrian gum, alum and saffron in wine, and then a string of others for when it fails: Persian onions boiled in wine, a fright at a crossroads, ashes of an ostrich egg. After each the healer says to her, in Aramaic, *qum mi-zovikh*, “arise from your flow,” with the same verb Jesus speaks to the girl. The list shows what a woman in v. 26 might have tried for twelve years.",
+      "cite": "b. Shabbat 110a–b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus reports that the Valentinian teachers read both twelves as figures of their heavenly system. The twelve-year-old girl raised from the dead was a type of Achamoth, the fallen wisdom their Christ restored. The woman who flowed for twelve years was the suffering twelfth Aeon, halted when she touched the hem, which stood for their first Tetrad. Irenaeus answers that by that logic the woman bent for eighteen years (Luke 13:11) and the man ill for thirty-eight (John 5:5) would need an eighteenth and a thirty-eighth Aeon.",
+      "cite": "Against Heresies 1.8.2; 2.20.1; 2.23.1–2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter 57",
+      "date": "c. AD 395",
+      "text": "Defending his translations against a charge of carelessness, Jerome uses v. 41 to show that the evangelists translated for sense. Mark could be accused of falsehood, he says, for rendering *Talitha cumi* as “Damsel, I say unto thee, arise,” since the Aramaic means only “Damsel, arise.” He added the words to give the force of one calling and commanding.",
+      "cite": "Letter 57.7, to Pammachius"
+    },
+    {
+      "group": "early-christian",
+      "source": "Bede, Commentary on Mark (in the Catena Aurea)",
+      "date": "early 8th century; Catena 1260s",
+      "text": "The English monk Bede reads the sandwich as history in figure. The woman is the Gentile church, called “daughter” for her faith, and the dying girl is the synagogue, to be raised when the fulness of the Gentiles has come in. Her bleeding began, he says, in the year the girl was born, because the synagogue arose among the patriarchs in the same age that the nations fell into idolatry. Aquinas preserved the reading in his chain of comments on Mark.",
+      "cite": "Catena Aurea on Mark 5:21–43 (Bede, In Marcum 2)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Acts of Pilate (Gospel of Nicodemus)",
+      "date": "4th century or later",
+      "text": "When witnesses come forward at Pilate's hearing to speak for Jesus, a woman cries from a distance that she had an issue of blood for twelve years, touched the hem of his garment and was healed. The Jews answer that their law does not receive a woman's testimony. Later Greek and Latin forms of the book give her the name Veronica.",
+      "cite": "Gospel of Nicodemus 7 (ANF 8, Greek forms A and B; Latin)"
+    },
+    {
+      "group": "other-ancient",
+      "source": "A pagan critic, in Macarius Magnes, Apocriticus",
+      "date": "objection 3rd century?; Macarius c. AD 400",
+      "text": "A Greek philosopher, often thought to draw on Porphyry, singles out Mark for inventing “an enormous number of swine.” How could two thousand pigs be kept in Judea, he asks, when Jews hated them as unclean, and how could they drown in a lake? He also charges Jesus with sending the spirits to harm others instead of ridding the whole world of them, and Macarius answers each point in turn.",
+      "cite": "Apocriticus 3.4, 3.11 (trans. Crafer, 1919)"
+    }
+  ],
+  "review": {
+    "sources": [],
+    "checks": []
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "book": "Luke",
+  "chapter": 24,
+  "status": "draft",
+  "overview": "At dawn on the first day of the week the women find the stone rolled away and the body gone, and two men in shining garments ask why they seek the living among the dead. The apostles call it idle tales. That afternoon Jesus walks unrecognized with Cleopas and another disciple to Emmaus, expounds the scriptures, and is known in the breaking of bread. Back in Jerusalem he stands among the eleven, shows his hands and feet, eats broiled fish, and opens their minds to the law, the prophets and the psalms. He leads them out to Bethany, blesses them and is parted from them.\n\nLuke tells it as one day. The tomb is visited at dawn (v. 1), the walk to Emmaus is “that same day” (v. 13), the return “the same hour” (v. 33), and nothing marks a break before Bethany. In Acts, his second volume, the parting comes after forty days (Acts 1:3).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, Paul's companion (Colossians 4:14; Irenaeus, Against Heresies 3.1.1), as Latter-day Saint readers also hold; many scholars see an unnamed admirer of Paul. Acts continues this chapter's story (Acts 1:1–12)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "The Joseph Smith Translation puts two angels at the stone before the women enter (JST Luke 24:2–4). D&C 129 (Nauvoo, 9 February 1843) quotes v. 39 to explain resurrected beings."
+    },
+    {
+      "label": "Date written",
+      "text": "Tradition places Luke after Matthew and Mark. Most scholars date it about AD 80–90; others before about AD 62, where Acts ends."
+    },
+    {
+      "label": "Date of events",
+      "text": "The first day of the week after the crucifixion, about AD 30 or 33, from early morning (v. 1) to after nightfall (vv. 29, 33)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL Greek text lacks “Peace be unto you” (v. 36), the honeycomb (v. 42) and “Amen” (v. 53), and brackets v. 40, “carried up into heaven” (v. 51) and “worshipped him” (v. 52), which some early manuscripts lack."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The tomb; the road to Emmaus, “threescore furlongs” (about seven miles) from Jerusalem, a site not securely identified (Josephus names an Emmaus near the city, Jewish War 7.6.6); a room in Jerusalem; Bethany on the Mount of Olives."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 28 (see there for the empty tomb, the guard and the commission); Mark 16:1–19; John 20–21; Acts 1:1–12; 1 Corinthians 15:5 (the appearance to Cephas). Restoration: JST Luke 24:2–4; 3 Nephi 11 (the risen Jesus at Bountiful)."
+    }
+  ],
+  "hermeneutics": "In Greek belief a ghost could be seen but not held. In the *Odyssey*, Odysseus meets his mother among the dead and three times tries to clasp her, and three times she slips from his arms like a dream or a phantom (book 11). Jewish stories knew the other test: the angel Raphael, after weeks at Tobit's table, explains, “I did neither eat nor drink, but ye did see a vision” (Tobit 12:19). The frightened disciples think they see a *pneuma*, a spirit (v. 37). Jesus answers both tests, offering his hands and feet to be handled (v. 39) and eating fish before them (v. 43). Peter's later sermon makes the meal part of the witness (Acts 10:41).\n\nJews of the period spoke of their scriptures in three parts. The prologue to Sirach (about 132 BC) refers three times to the law, the prophets and “other books of our fathers,” and Philo describes Jewish ascetics in Egypt studying the laws, the oracles of the prophets, and psalms (On the Contemplative Life 25). Verse 44 names the same three divisions, “the law of Moses,” “the prophets” and “the psalms,” the largest book of the third standing for the whole. On the road Jesus began “at Moses and all the prophets” (v. 27); in the room the claim reaches every part of the canon.\n\nAt the end of the temple service, Sirach says, the high priest Simon came down, “lifted up his hands over the whole congregation” to give the blessing, and the people bowed to worship, then were told to bless the God of all (Sirach 50:20–22). Luke closes with the same acts in order: lifted hands and a blessing (v. 50), worship (v. 52), and the disciples blessing God in the temple (v. 53).",
+  "breakdown": [
+    {
+      "range": "24:1-8",
+      "label": "The empty tomb; two men in shining garments"
+    },
+    {
+      "range": "24:9-12",
+      "label": "Idle tales to the apostles; Peter runs to see"
+    },
+    {
+      "range": "24:13-27",
+      "label": "On the Emmaus road: the stranger expounds the scriptures"
+    },
+    {
+      "range": "24:28-35",
+      "label": "Known in the breaking of bread; “The Lord is risen indeed”"
+    },
+    {
+      "range": "24:36-43",
+      "label": "In Jerusalem: hands and feet, flesh and bones, broiled fish"
+    },
+    {
+      "range": "24:44-49",
+      "label": "Understanding opened; witnesses; the promise of the Father"
+    },
+    {
+      "range": "24:50-53",
+      "label": "Bethany: the blessing, the parting, joy in the temple"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; three scenes on one day, with the Emmaus story framed by blinded and opened eyes.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "24:1-12",
+        "text": "The tomb at dawn"
+      },
+      {
+        "label": "2",
+        "ref": "24:13-35",
+        "text": "The road to Emmaus"
+      },
+      {
+        "label": "3",
+        "ref": "24:36-53",
+        "text": "Jerusalem and Bethany"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Eyes holden, eyes opened",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "24:16",
+            "text": "“Their eyes were holden that they should not know him”"
+          },
+          "close": {
+            "ref": "24:31",
+            "text": "“Their eyes were opened, and they knew him”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "24:17-24",
+            "text": "Cleopas tells the stranger what happened"
+          },
+          {
+            "label": "B",
+            "ref": "24:25-27",
+            "text": "The stranger expounds Moses and the prophets"
+          },
+          {
+            "label": "C",
+            "ref": "24:28-30",
+            "text": "“Abide with us”; bread taken, blessed, broken"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Opened:** *dianoigō* comes three times: eyes opened (v. 31), scriptures opened (v. 32), understanding opened (v. 45).",
+      "**Must:** the angels, Jesus on the road and Jesus in the room each say it had to be (*dei*, vv. 7, 26, 44), and the third day is named in each scene (vv. 7, 21, 46).",
+      "**Blessing:** *eulogeō* comes four times, at the meal (v. 30), twice at the parting (vv. 50–51), and in the book's last words (v. 53)."
+    ]
+  },
+  "unit": {
+    "current": "resurrection-ascension",
+    "notes": [
+      "The book's last subsection, one day from dawn to Bethany. Its end answers its beginning: Luke opened with the priest Zacharias coming out of the temple unable to speak to the waiting people (1:21–22), and closes with Jesus lifting his hands to bless and the disciples “continually in the temple” (v. 53).",
+      "**Looking forward:** the journey began “when the time was come that he should be received up” (9:51), and Acts uses the matching verb for the ascension (Acts 1:2, 11). The promised power from on high (v. 49) comes at Pentecost (Acts 2); Latter-day Saints also hear it in the Kirtland promise of an endowment “with power from on high” (D&C 38:32; 95:8)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1830s",
+      "text": "In the Joseph Smith Translation the women find the stone rolled away and two angels standing by it in shining garments, and the angels speak after the women have searched the tomb and bowed their faces. Luke's “two men” become angels outright, as v. 23 already calls them. The Joseph Smith Translation of Matthew 28 makes the matching change from one angel to two (see Matthew 28).",
+      "cite": "JST Luke 24:2–4 (Appendix)"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 129",
+      "date": "9 February 1843",
+      "text": "Joseph Smith taught that heaven holds two kinds of beings: angels, who are resurrected personages with bodies of flesh and bones, and the spirits of just men made perfect. He cites v. 39 as the proof. A messenger can be tested by asking him to shake hands: an angel's hand will be felt, a just spirit will not move, and the devil offers a hand in which nothing is felt. The Latter-day Saint edition's footnote to “flesh” in v. 39 points here.",
+      "cite": "D&C 129:1–9; Luke 24:39 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 130",
+      "date": "2 April 1843",
+      "text": "At Ramus, Illinois, Joseph Smith taught that when the Savior appears “we shall see that he is a man like ourselves.” In the same instructions he says the Father has a body of flesh and bones as tangible as man's, “the Son also,” while the Holy Ghost is a personage of spirit. Latter-day Saints read the risen Jesus of vv. 39–43 as the pattern for both statements.",
+      "cite": "D&C 130:1, 22"
+    },
+    {
+      "group": "restoration",
+      "source": "3 Nephi 11",
+      "date": "AD 34; published 1830",
+      "text": "The footnote to “handle me” (v. 39) points to Bountiful, where the risen Jesus invites the whole multitude to thrust their hands into his side and feel the prints of the nails. They go forth one by one until all have done it, and then bear record that he is the one the prophets foretold. In Luke the eleven and their company are invited to handle him; in 3 Nephi a whole people does.",
+      "cite": "3 Nephi 11:14–15; Luke 24:39 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 9",
+      "date": "April 1829",
+      "text": "For the Emmaus disciples' “Did not our heart burn within us” (v. 32), the footnote cites the Lord's counsel to Oliver Cowdery at Harmony: study a matter out, ask whether it is right, and if it is, your bosom shall burn within you. The footnote thus sets the burning heart on the road beside a Restoration pattern of feeling that something is true.",
+      "cite": "D&C 9:8; Luke 24:32 footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "The disputed passage on Jesus says he appeared to his followers “alive again the third day,” as the divine prophets had foretold. Most scholars judge this clause a Christian addition, since a Jewish writer was unlikely to affirm the resurrection. Either way it puts in Josephus's text the claim of vv. 44–46, that the prophets foretold the third day (for the passage's core on Pilate, see Matthew 27).",
+      "cite": "Antiquities 18.3.3 (Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "The Jewish scholar explained the fear of a “spirit” (v. 37) from popular belief: the dead lived on in Sheol in a flimsy human shape and might be called up, so an apparition would prove no resurrection. Hence, he thought, the stress on touch, flesh and bone, and eating. He doubted that Paul would have allowed the risen Jesus to eat mortal food, and noted that only Luke has him eat.",
+      "cite": "Montefiore, The Synoptic Gospels, vol. 2, 1095–1096"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ignatius of Antioch, To the Smyrnaeans",
+      "date": "c. AD 110",
+      "text": "Writing on his way to martyrdom against those who said Christ only seemed to suffer, Ignatius quotes a saying close to v. 39, “handle Me, and see that I am not an incorporeal spirit.” He adds that after the resurrection Jesus ate and drank with them as one possessed of flesh. Ignatius's Greek says a bodiless *daimonion* where Luke has *pneuma*.",
+      "cite": "Smyrnaeans 3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 208",
+      "text": "Marcion kept v. 39 in his shortened Luke, Tertullian says, but read it as “a spirit, such as you see me to be, has not bones.” Tertullian answers that Jesus would not offer hands and feet, limbs made of bones, if he had none, nor rebuke the disciples for thinking him a phantom if he were one. For him the risen body proves Luke's Jesus to be the Creator's Christ.",
+      "cite": "Against Marcion 4.43"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Against Celsus",
+      "date": "c. AD 248",
+      "text": "Origen twice names the travelers to Emmaus as Simon and Cleopas, perhaps drawing the second name from v. 34. After the resurrection, he says, Jesus had a body between the grossness of the body before his passion and a soul without a body, which is how he could join them unseen and then vanish (v. 31). His view differs from the plain flesh and bones of v. 39 that Tertullian and D&C 129 press.",
+      "cite": "Against Celsus 2.62, 68"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hegesippus, in Eusebius's Church History",
+      "date": "c. AD 170; Eusebius c. AD 325",
+      "text": "Eusebius reports that after James's death the apostles and the Lord's kin chose Symeon son of Clopas to lead the Jerusalem church, and that Hegesippus called Clopas a brother of Joseph. The Latter-day Saint edition's footnote to Cleopas (v. 18) points to John 19:25, where Mary “the wife of Cleophas” stands by the cross. The Greek spells the two names differently (*Kleopas*, *Klōpas*), and whether they are one man is debated.",
+      "cite": "Church History 3.11; Luke 24:18 footnote; John 19:25"
+    },
+    {
+      "group": "early-christian",
+      "source": "Epistle of Barnabas",
+      "date": "c. AD 100–130",
+      "text": "Barnabas explains that Christians keep the eighth day with joy because Jesus rose from the dead on it, “and when He had manifested Himself, He ascended into the heavens.” Some readers take the sentence to put the ascension on the day of resurrection, as Luke 24 seems to, with no forty days between (Acts 1:3).",
+      "cite": "Barnabas 15:9"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Celsus, in Origen's Against Celsus",
+      "date": "c. AD 175; Origen c. AD 248",
+      "text": "Celsus argued that if Jesus wished to show his power was divine, he should have appeared to those who had ill-treated him, to his judge, and to everyone. Origen concedes that the risen Jesus was not seen publicly as before, and points to Acts, where he was seen by his disciples for forty days. Every appearance in Luke 24 goes to followers, as Peter later says: “not to all the people, but unto witnesses” (Acts 10:41).",
+      "cite": "Against Celsus 2.63"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV, KJV Apocrypha and Latter-day Saint scripture text, via scripts/tools/showv.py and Project Gutenberg 124 (Tobit 12:19; Sirach prologue, 50:20–22)",
+      "Latter-day Saint edition, Luke 24 heading and footnotes; JST Luke 24:2–4 appendix; D&C 9, 129, 130 headings (churchofjesuschrist.org)",
+      "Homer, Odyssey 11, trans. Butler (classics.mit.edu); Philo, On the Contemplative Life 25, trans. Yonge (earlyjewishwritings.com)",
+      "Josephus, Antiquities 18.3.3 and Jewish War 7.6.6, trans. Whiston (Project Gutenberg 2848, 2850)",
+      "C. G. Montefiore, The Synoptic Gospels, vol. 2 (1909), archive.org cu31924092360480",
+      "Ignatius, Smyrnaeans (newadvent 0109); Tertullian, Against Marcion 4 (03124); Origen, Against Celsus 2 (04162); Eusebius, Church History 3 (250103); Epistle of Barnabas (0124)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): dianoigō 24:31, 32, 45 (3x); dei/edei 24:7, 26, 44; tritos 24:7, 21, 46; eulogeō 24:30, 50, 51, 53 (4x in ch. 24); pneuma 24:37 (and 39); psēlaphaō, sarx, ostea 24:39; Kleopas 24:18, Klōpa John 19:25; stadious hexēkonta 24:13; ekratounto 24:16; analēmpsis 9:51 only; SBLGNT 24:36 ends en mesō autōn (no ‘Peace be unto you’), 24:40 in [ ], 24:42 ichthyos optou meros (no honeycomb), 24:51 kai anephereto eis ton ouranon in [ ], 24:52 proskynēsantes auton in [ ], 24:53 ends theon (no Amen); 24:12 present but in variant marks (not mentioned in text).",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 24:1–53; 1:3, 21–22; 9:51; Acts 1:1–3, 9–12; 2; 10:41; John 19:25; 20; 1 Corinthians 15:5; Mark 16:12–13, 19; D&C 9:8; 38:32; 95:8; 105:11; 129:1–9; 130:1–2, 22; 3 Nephi 11:14–15.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Angels announce the resurrection of Christ—He walks on the Emmaus road—He appears with a body of flesh and bones, eats food, testifies of His divinity, and promises the Holy Ghost—He ascends into heaven’; footnotes 2a JST Luke 24:2–4 (Appendix); 13a ‘about 7½ miles or 12 kilometers’; 18a John 19:25; 32a D&C 9:8; 34b 1 Cor 15:5; 39a 3 Ne 11:14 (12–15); 39c D&C 129:2; 49b ‘OR clothed, invested. D&C 20:8; 38:32 (32, 38)’. JST appendix 24:2–4: two angels standing by it in shining garments; not finding the body … much perplexed; affrighted, bowed down their faces; ‘But behold the angels said unto them’. Headings: D&C 9 Harmony, April 1829, to Oliver Cowdery; D&C 129 Nauvoo, February 9, 1843; D&C 130 Ramus, April 2, 1843.",
+      "VERIFIED (online texts, Dec 2026): Odyssey 11 (Butler: ‘Thrice I sprang towards her … she flitted from my embrace as it were a dream or phantom’); Tobit 12:19 (KJV Apocrypha); Sirach prologue (law, prophets, ‘other books of our fathers’, ‘the rest of the books’; 38th year of Euergetes); Sirach 50:20–22; Philo, Contemplative Life 25 (laws, sacred oracles of the prophets, hymns and psalms); Josephus Ant. 18.3.3 (‘he appeared to them alive again the third day’), War 7.6.6 (Whiston: eight hundred discharged soldiers at Emmaus, ‘threescore furlongs’); Montefiore vol. 2, 1095–1096 (pneuma, shade in Sheol, called up magically; corporeality; doubts Paul would admit eating corruptible food; ‘only Luke makes Jesus eat’); Ignatius Smyrn. 3 (‘Lay hold, handle Me, and see that I am not an incorporeal spirit’; ate and drank as possessed of flesh); Tertullian AM 4.43 (Marcion's transposition ‘A spirit, such as you see me to be, has not bones’; hands and feet consist of bones; Creator's Christ); Origen CC 2.62 (body intermediate between grossness and a soul uncovered; Simon and Cleopas; vanished), 2.68 (bread distributed to Simon and Cleopas), 2.63 (Celsus: should have appeared to those who ill-treated him, the judge, all men; seen forty days); Eusebius HE 3.11 (Symeon son of Clopas; Hegesippus: Clopas brother of Joseph); Barnabas 15 (‘And when He had manifested Himself, He ascended into the heavens’).",
+      "SECONDARY: Josephus manuscripts differ between thirty and sixty furlongs for Emmaus in War 7.6.6 (so the Setting bullet only says Josephus names an Emmaus near the city); identifications of Emmaus (Amwas-Nicopolis, Motza, el-Qubeibeh) left out. Ignatius's Greek daimonion asōmaton is the standard text (ANF renders ‘incorporeal spirit’). The majority view that the Testimonium's resurrection clause is a Christian addition is stated as a scholarly judgment. Sirach prologue date (about 132 BC) from the 38th year of Euergetes. ‘Some readers’ for Barnabas 15:9 reflects a debated reading.",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-028 owns the empty tomb, the guard, women as witnesses (Josephus Ant. 4.8.15; m. Shevuot 4:1), Celsus 2.55, 59, JST Matthew 28, 3 Nephi 11 for worship and the baptismal words, and the commission; here 3 Nephi 11:14–15 is used only for the one-by-one touching (footnote to v. 39), and Celsus 2.63 only. job-019 uses Gregory the Great against Eutychius with Luke 24:39 and D&C 130:22 for resurrection in general; Gregory is not used, and D&C 130 here is for the Savior as ‘a man like ourselves’ with the Son's tangible body. hosea-006 uses Tertullian AM 4.43 for the women and Hosea 6:2; here 4.43 is used for Marcion's reading of v. 39. psalms-134 uses Sirach 50:16–21 for Simon's blessing behind Psalm 134; here 50:20–22 is applied to Luke's closing sequence, a different, chapter-specific point. genesis-018 uses Philo On Abraham and Josephus Ant. 1.11.2 on angels seeming to eat, so Tobit 12:19 (unused elsewhere) is used instead. leviticus-017 uses Odyssey 11 for the blood trench; here the failed embrace (a different passage). matthew-027 uses Ant. 18.3.3 for the core on Pilate; here only the resurrection clause. genesis-001 uses Barnabas 15:4–5 for thousand-year days; here 15:9. matthew-017 uses War 7.6.6 for the temple tax; here only the Emmaus clause. psalms-047, psalms-068 and 2-kings-002 treat the ascension through the Psalms and Elijah (Cyril of Jerusalem, Augustine, Athanasius); none used. isaiah-064 uses b. Sanhedrin 99a/Berakhot 34b (all prophets prophesied of the Messiah), so it was not used for v. 27. deuteronomy-034 uses Josephus on Moses' disappearance (Ant. 4.8.48), not used. psalms-050 cites Luke 24:47 briefly. Hegesippus is also used in luke-023 (James's prayer); here a different fact (Clopas)."
+    ]
+  }
+}
