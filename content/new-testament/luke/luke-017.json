@@ -1,0 +1,250 @@
+{
+  "book": "Luke",
+  "chapter": 17,
+  "status": "draft",
+  "overview": "Jesus warns his disciples against causing others to stumble and tells them to forgive a brother who repents, even seven times in a day. Faith like a mustard seed, he tells the apostles, could uproot a tree into the sea, and servants who do all they are told have only done their duty. On the border of Samaria and Galilee ten lepers cry to him from a distance; he sends them to the priests, and on the way they are cleansed. The kingdom, he tells the Pharisees, comes without signs to watch for, and the day of the Son of man will come as suddenly as the flood and the fire on Sodom.\n\nAll ten lepers obey. Only one, seeing he is healed, turns back, praising God aloud, and falls at Jesus' feet, “and he was a Samaritan” (v. 16). Jesus' question, “where are the nine?”, has an answer: on their way to the priests.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, Paul's companion (Colossians 4:14; Irenaeus, Against Heresies 3.1.1), as tradition and Latter-day Saint readers hold; many scholars see an anonymous author of Luke and Acts."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's New Testament revision (begun 1831) reads v. 21 “has already come unto you” and expands vv. 36–37 into five verses on the gathering of the saints and a new earth (JST Luke 17:21, 36–40)."
+    },
+    {
+      "label": "Date written",
+      "text": "Tradition places Luke after Matthew and Mark; most scholars date it about AD 80–90, some before about AD 62."
+    },
+    {
+      "label": "Date of events",
+      "text": "On the journey to Jerusalem, passing “through the midst of Samaria and Galilee” (v. 11; compare 9:51; 13:22), about AD 30 or 33."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The KJV's v. 36, “Two men shall be in the field,” is absent from the SBL Greek text and matches Matthew 24:40. The edition's footnote on “within you” (v. 21) notes that the Greek “you” is plural, so many translations read “among.”"
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Vv. 1–4: Matthew 18:6–7, 15, 21–22 (see Matthew 18); v. 6: Matthew 17:20; vv. 22–37: Matthew 24:17–18, 23–28, 37–41 (see Matthew 24). The lepers, Lot and Lot's wife are only in Luke. Restoration: JST Luke 17:21, 36–40."
+    }
+  ],
+  "hermeneutics": "Jews and Samaritans each had their own priests. The Samaritans' temple on Mount Gerizim, built in Alexander's day, was taken by the Jewish ruler John Hyrcanus late in the 2nd century BC, and Josephus says it was then deserted two hundred years after it was built (Antiquities 13.9.1). Samaritans still worshipped on that mountain (John 4:20), not at Jerusalem. On the border road, which pilgrims used and which was not safe (see Luke 9), disease had joined a Samaritan to nine others, and one command sent all ten “unto the priests” without saying whose.\n\nThe law put lepers outside the camp, to live alone and cry “Unclean” (Leviticus 13:45–46), and they “stood afar off” (v. 12). Only a priest could declare one clean (Leviticus 14:2–3), so “Go shew yourselves unto the priests” sends the ten off before anything has happened to them. Josephus, retelling the law, adds that a leper who recovered “returned thanks to God” with sacrifices (Antiquities 3.11.3; the exclusion itself is treated under Leviticus 13). The Samaritan gives his thanks before he reaches any altar.\n\nJesus calls him “this stranger” (v. 18), *allogenēs*, a word used nowhere else in the New Testament. It was carved on the low barrier that kept non-Jews out of the inner courts of Herod's temple. A complete warning stone found in Jerusalem in 1871 by Charles Clermont-Ganneau reads, in Greek, that no *allogenēs* is to enter within the balustrade, and whoever is caught has himself to blame for his death (Josephus describes the stones, Jewish War 5.5.2). The one leper who gives glory to God bears the label that barred him from the temple.",
+  "breakdown": [
+    {
+      "range": "17:1-4",
+      "label": "Offences; forgive seven times in a day"
+    },
+    {
+      "range": "17:5-6",
+      "label": "Increase our faith: the mustard seed and sycamine tree"
+    },
+    {
+      "range": "17:7-10",
+      "label": "The servant from the field: unprofitable servants"
+    },
+    {
+      "range": "17:11-14",
+      "label": "Ten lepers sent to the priests, cleansed on the way"
+    },
+    {
+      "range": "17:15-19",
+      "label": "The Samaritan returns: where are the nine?"
+    },
+    {
+      "range": "17:20-21",
+      "label": "The kingdom comes not with observation"
+    },
+    {
+      "range": "17:22-25",
+      "label": "The Son of man like lightning; first he must suffer"
+    },
+    {
+      "range": "17:26-30",
+      "label": "As in the days of Noah and of Lot"
+    },
+    {
+      "range": "17:31-37",
+      "label": "Remember Lot's wife; one taken, the other left"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from sayings to a healing to a discourse. Noah and Lot form a pair of matched panels.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "17:1-10",
+        "text": "Sayings to the disciples: offences, faith, duty"
+      },
+      {
+        "label": "2",
+        "ref": "17:11-19",
+        "text": "The ten lepers"
+      },
+      {
+        "label": "3",
+        "ref": "17:20-21",
+        "text": "The Pharisees' question about the kingdom"
+      },
+      {
+        "label": "4",
+        "ref": "17:22-37",
+        "text": "The day of the Son of man"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Noah and Lot",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "17:26",
+              "text": "As it was in the days of Noe"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "17:28",
+              "text": "As it was in the days of Lot"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "17:27",
+              "text": "They ate, drank, married, were given in marriage"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "17:28",
+              "text": "They ate, drank, bought, sold, planted, built"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "17:27",
+              "text": "Until the day Noe entered the ark"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "17:29",
+              "text": "The same day Lot went out of Sodom"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "17:27",
+              "text": "The flood came and destroyed them all"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "17:29",
+              "text": "Fire and brimstone destroyed them all"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Day:** *hēmera* comes eleven times, once in “seven times in a day” (v. 4) and ten times in vv. 22–31, where “the days of” Noah and Lot become “the day when the Son of man is revealed” (v. 30).",
+      "**Faith:** the apostles ask for faith (v. 5), Jesus speaks of faith like a mustard seed (v. 6), and the word comes once more, to the Samaritan: “thy faith hath made thee whole” (v. 19).",
+      "**Turning back:** the Samaritan turns back (*hypostrephō*) and is praised (vv. 15, 18); on the day of the Son of man the man in the field must not turn back, and Lot's wife is the warning (vv. 31–32)."
+    ]
+  },
+  "unit": {
+    "current": "wealth-kingdom",
+    "notes": [
+      "The chapter sits in the block from 16:1 to 18:34. Verse 11 renews the travel notice of 9:51 and 13:22, and vv. 20–37 open the theme of the coming kingdom that the widow and the judge continue (18:1–8), ending with the question whether the Son of man will find faith on the earth.",
+      "**Looking back and forward:** in the Nazareth sermon Jesus recalled that of Israel's many lepers only Naaman the Syrian was cleansed (4:27; 2 Kings 5:14); here again the foreigner answers, a living counterpart to the Samaritan of the parable (10:33). The day of the Son of man returns in chapter 21."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 17:21",
+      "date": "1831–1833",
+      "text": "The revision reads the end of v. 21 as “the kingdom of God has already come unto you,” a present kingdom among the hearers. The Latter-day Saint edition adds the note on the plural “you” and a cross-reference to D&C 65:2, a revelation of 1831 that the keys of the kingdom are committed to men on the earth and will roll forth like the stone of Daniel 2. Read together, the revision and the footnote point to a kingdom present on earth now, not a date to watch for, and that is how Latter-day Saint readers usually take the verse.",
+      "cite": "JST Luke 17:21; Luke 17:21a–c footnotes; D&C 65:2"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 17:36–40",
+      "date": "1831–1833",
+      "text": "The disciples' question “Where, Lord?” becomes “Where, Lord, shall they be taken?” The answer is glossed: wherever the saints are gathered, there the eagles, or the remainder, will be gathered. A narrator's note explains that he spoke of the gathering of his saints and of angels gathering the rest from the bed, the mill and the field, and the passage ends with new heavens, a new earth and a footstool cleansed from sin.",
+      "cite": "JST Luke 17:36–40 (Appendix); Luke 17:37a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Mosiah 2",
+      "date": "c. 124 BC; published 1830",
+      "text": "The edition's footnote on v. 10 points to King Benjamin's address at the temple in Zarahemla. If his people served the God who lends them breath from moment to moment with all their whole souls, he tells them, “yet ye would be unprofitable servants.” God asks only that they keep his commandments, and when they do he blesses them at once, so he has paid them and they remain forever in his debt, with nothing to boast of.",
+      "cite": "Mosiah 2:20–24; Luke 17:10a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Moses 7",
+      "date": "revealed December 1830",
+      "text": "The footnote on the faith that uproots a tree (v. 6) points to Joseph Smith's revelation of Enoch, received while he was revising Genesis. So great was Enoch's faith that when he spoke the word of the Lord the earth trembled, mountains fled and rivers turned from their course, and all nations feared. Where Luke speaks of what faith could do, Moses 7 tells of a man for whom it did.",
+      "cite": "Moses 7:13; Luke 17:6a footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Avot",
+      "date": "compiled c. AD 200",
+      "text": "Rabban Yohanan ben Zakkai, the teacher who refounded the sages at Yavneh after AD 70, said that if you have learned much Torah you should not claim credit for it, for this is what you were created to do. The tractate's third saying, from Antigonus of Sokho, tells disciples to be like servants who serve their master without expecting a reward. Both stand close to v. 10, where the servant has only done his duty.",
+      "cite": "m. Avot 2:8; 1:3"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Montefiore calls vv. 7–10 “a highly noble, notable and important passage” and notes that Jesus is not afraid to describe God and man as master and slave. Had the saying stood in the Talmud, he remarks, Christian scholars would have used it to prove the servile spirit of rabbinic religion. He reads it as an answer to an over-elaborated doctrine of reward: what man receives from God is grace, not wages.",
+      "cite": "Montefiore, The Synoptic Gospels, vol. 2, 1008–1009"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–212",
+      "text": "Marcion used the lepers to show Christ setting aside the Creator's law. Tertullian answers that they were healed while obeying it, on their way to the priests as the law required. He compares Elisha, who did not send Naaman to any priest, and says the Samaritan was not sent back to offer a gift because he had already paid his tribute of thanks when he glorified God. Sending a Samaritan to the priests, he adds, put him under the temple at Jerusalem, where alone the priests served.",
+      "cite": "Against Marcion 4.35"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Alexandria, Commentary on Luke",
+      "date": "c. AD 430",
+      "text": "Cyril reads “within you” as an answer to the Pharisees' curiosity about dates. Do not ask about times, he paraphrases; be found worthy, for whether you receive the kingdom depends on your own wills and lies in your own power. Tertullian had read it the same way two centuries earlier, “in your hand, within your power,” setting it beside Deuteronomy 30:11–14, the word that is neither in heaven nor beyond the sea but near you.",
+      "cite": "Commentary on Luke, Sermon 117 (Payne Smith, 1859), pp. 542–543; Against Marcion 4.35"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Thomas",
+      "date": "2nd century AD (Coptic copy, 4th century)",
+      "text": "Two sayings in this collection rework vv. 20–21. In one, if leaders say the kingdom is in heaven, the birds will get there first, and if in the sea, the fish; the kingdom is inside you and outside you, and knowing yourselves is the way to it. In the other, the kingdom will not come by waiting for it or by saying here or there, but is spread out upon the earth unseen. The heaven and the sea are Deuteronomy's pair, as in Tertullian.",
+      "cite": "Gospel of Thomas 3; 113"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Luke 17 heading and footnotes; JST Appendix, Luke 17:21, 36–40 (churchofjesuschrist.org, Dec 2026)",
+      "Josephus, Antiquities 3.11.3 and 13.9.1 (Whiston, Project Gutenberg #2848); Jewish War 5.5.2 (Whiston, #2850)",
+      "Wikipedia, ‘Temple Warning inscription’ (Greek text Μηθένα ἀλλογενῆ; 1871, Clermont-Ganneau; Istanbul Archaeology Museums; 1936 fragment, Israel Museum)",
+      "Mishnah Avot 1:3, 2:8 (Kulp, Sefaria)",
+      "C. G. Montefiore, The Synoptic Gospels (1909), vol. 2, archive.org cu31924092360480",
+      "Tertullian, Against Marcion 4.35 (ANF 3, newadvent.org); Cyril of Alexandria, Commentary on Luke, Sermon 117, trans. R. Payne Smith 1859 (tertullian.org); Gospel of Thomas 3, 113 (Blatz and Layton translations, earlychristianwritings.com)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke and all NT books): ἀλλογενής occurs only at Luke 17:18 in the NT; Σαμαρίτης in Luke 9:52, 10:33, 17:16; ἡμέρα 11x in ch. 17 (v. 4; vv. 22 twice, 24, 26 twice, 27, 28, 29, 30, 31); πίστις 3x (vv. 5, 6, 19); ὑποστρέφω vv. 15, 18; ἐπιστρέφω vv. 4, 31 (v. 31 ἐπιστρεψάτω εἰς τὰ ὀπίσω); υἱὸς τοῦ ἀνθρώπου vv. 22, 24, 26, 30; 17:21 ἐντὸς ὑμῶν; 17:36 absent; 17:5 οἱ ἀπόστολοι; 17:6 συκάμινος; 17:12 ἔστησαν πόρρωθεν.",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 17:1–37; 4:27; 9:51–53; 10:33; 13:22; 18:1–8; Matthew 17:20; 18:6–7, 15, 21–22; 21:21; 24:17–18, 23–28, 37–41; Mark 9:42; 13:15–16; Genesis 7:7; 19:24, 26; Leviticus 13:45–46; 14:2–3; Deuteronomy 30:11–14; 2 Kings 5:14; Colossians 4:14; Mosiah 2:20–24; Moses 7:13; D&C 65:2.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Jesus speaks of offenses, forgiveness, and faith—Even the faithful are unprofitable servants—Ten lepers are healed—Jesus discourses on the Second Coming’; footnotes 6a Moses 7:13; 10a Rom. 3:12, Mosiah 2:21 (20–26); 14a Lev. 13:49; 21a D&C 65:2; 21b ‘JST Luke 17:21 … has already come unto you’; 21c ‘Many translations read “among” because the pronoun “you” is plural here in Greek’; 27a Matt. 24:37; 37a JST Luke 17:36–40 (Appendix). JST appendix read in full (36 ‘Where, Lord, shall they be taken?’; 37 ‘whithersoever the saints are gathered… or, thither will the remainder be gathered together’; 38 angels gathering the remainder ‘the one from the bed, the other from the grinding, and the other from the field’; 39–40 new heavens and new earth; ‘the footstool remaineth sanctified, cleansed from all sin’).",
+      "VERIFIED (online texts, Dec 2026): Josephus Ant. 13.9.1 (Hyrcanus took Shechem and Gerizzim and the Cuthean nation, ‘who dwelt at the temple which resembled that temple which was at Jerusalem’, built by Sanballat under Alexander; ‘deserted two hundred years after it was built’); Ant. 3.11.3 (recovered leper ‘returned thanks to God, with several sorts of sacrifices’); War 5.5.2 (pillars ‘declaring the law of purity… that “no foreigner should go within that sanctuary”’); m. Avot 2:8 (‘do not claim credit for yourself, because for such a purpose were you created’) and 1:3 (servants who serve without expectation of reward); Montefiore vol. 2 pp. 1008–1009 (‘A highly noble, notable and important passage’; master and slave; ‘What grand use would have been made of this passage by the German Protestant theologians had it stood in the Talmud!’; ‘grace and goodness, and not reward’); Tertullian AM 4.35 (healed while obeying the law; Elisha and Naaman; Samaritan ‘had already paid his tribute of gratitude when he glorified God’; priests only where the temple was; ‘in your hand, within your power’; Deut 30:11–13); Cyril Sermon 117 pp. 542–543 (‘it depends upon your own wills, and is in your own power’); Thomas 3 (birds and fish; ‘the kingdom is within you, and it is outside of you’; know yourselves) and 113 (‘It will not come while people watch for it’; spread out over the earth).",
+      "VERIFIED (secondary): warning inscription details (1871, Clermont-Ganneau; Greek text with ἀλλογενῆ; wording of the penalty) per Wikipedia; Hyrcanus's capture of Gerizim dated late 2nd century BC (c. 111–107 BC in most reference works; Josephus gives no year) per standard reference; Yohanan ben Zakkai's role at Yavneh after AD 70 is a standard reference fact.",
+      "REVIEWER NOTE: Tertullian's reasoning on why the Samaritan was not sent back is summarized; his further point that the priests were to be found only where the temple was is reduced to one clause. The entry on Thomas presents the Deuteronomy link as an observation shared with Tertullian, not as a claim about Thomas's source.",
+      "CLASH CHECK (grep content/, Dec 2026): leviticus-013 owns the leper laws and uses Josephus Ant. 3.11.3 for ‘as if dead persons’ and m. Kelim 1:7; here only the thanks offering from the same section, with a cross-link. matthew-018 owns the millstone and seventy-times-seven material, matthew-017 the mustard-seed saying, matthew-024 the days of Noah, eagles and Joseph Smith—Matthew; this file gives them a clause each. psalms-112 uses m. Avot 1:3 for Psalm 112:1; here it is secondary to Avot 2:8 and applied to vv. 7–10. job-039 uses Gregory the Great on 17:37's eagles; not used here. luke-021 uses Tertullian AM 4.39 and Cyril Sermons 139–140; here AM 4.35 and Sermon 117. luke-009 (written alongside) already uses Josephus Life 52 and Ant. 20.6.1 for the Samaria road, so this file drops them and cross-links in a clause; luke-010 uses Ant. 18.2.2 for Samaritans barred from the temple, not repeated. The warning inscription, Ant. 13.9.1, Avot 2:8, Thomas 3 and 113, Moses 7:13 and Mosiah 2:20–21 (other files cite Mosiah 2:21 for Job and Nehemiah, not this saying) are otherwise unused for this point."
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "book": "Luke",
+  "chapter": 20,
+  "status": "draft",
+  "overview": "As Jesus teaches in the temple, the chief priests, scribes and elders demand his authority; he answers with a question about John's baptism that they will not answer. He tells of tenants who beat the owner's servants and kill his beloved son, and the leaders see that it is aimed at them. Spies ask about tribute to Caesar, and he asks whose image a penny bears. Sadducees pose a riddle of a woman married to seven brothers; the children of the resurrection, he answers, neither marry nor die. He asks how the Christ is David's son and Lord, and warns against scribes who devour widows' houses.\n\nLuke alone says why the spies came: to catch his words and hand him “unto the power and authority of the governor” (v. 20). They fail before the people (v. 26). Yet at the trial the charge they bring to Pilate is that he forbade giving tribute to Caesar (23:2).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, Paul's companion (Against Heresies 3.1.1; Colossians 4:14), and Latter-day Saint readers accept him; many scholars agree, while others see an unnamed author of Luke and Acts."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally before Acts closes with Paul in Rome, about AD 62; most scholars date the Gospel about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "“One of those days” (v. 1) of daily teaching in the temple before the Passover of 22:1, about AD 30 or 33."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL Greek text lacks “Why tempt ye me?” (v. 23) and reads v. 30 simply “And the second,” where the KJV follows later manuscripts. “Equal unto the angels” (v. 36) is one word, *isangeloi*, found only here."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The temple courts, among the people who came early to hear him (19:47–48; 21:37–38)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Vv. 1–19: Mark 11:27–12:12; Matthew 21:23–46. Vv. 20–40: Mark 12:13–27; Matthew 22:15–33. Vv. 41–47: Mark 12:35–40; Matthew 22:41–46; 23:1–7. Restoration: JST Luke 20:35."
+    }
+  ],
+  "hermeneutics": "Only the Roman governor could put a man to death. When Judea became a province in AD 6, Josephus says, its first governor Coponius was sent with “the power of [life and] death put into his hands by Caesar” (Jewish War 2.8.1). That is why Luke's spies aim to hand Jesus over to “the power and authority of the governor” (v. 20), and why the tribute question is the trap: an answer against Caesar would be a case for Rome. For the coin itself and the census tax, see Matthew 22. Luke makes the scene a rehearsal for 23:2, where the charge brought to Pilate is the one Jesus avoided here.\n\nJewish writers had already explained why angels do not marry. In the Book of the Watchers (1 Enoch 1–36, usually dated to the 3rd century BC), God rebukes the angels who took wives: they were spiritual, “living the eternal life, and immortal,” and so he appointed no wives for them, since marriage was given to those who die so that they might have children (1 Enoch 15:4–7). Mark and Matthew say only that the risen are “as the angels” (Mark 12:25; Matthew 22:30). Luke gives Enoch's reason: the risen cannot die any more, for they are “equal unto the angels” (vv. 35–36).\n\nLuke alone adds “for all live unto him” (v. 38; compare Mark 12:27; Matthew 22:32). The phrase is close to 4 Maccabees, a Jewish work on the martyrs of the Maccabean revolt usually dated to the 1st century AD. Its martyrs believe that, like Abraham, Isaac and Jacob, they “do not die to God, but live to God,” and that those who die for God live to him with all the patriarchs (4 Maccabees 7:19; 16:25). Readers who knew that language would hear the patriarchs of v. 37 as alive to God now.",
+  "breakdown": [
+    {
+      "range": "20:1-8",
+      "label": "By what authority? The question of John's baptism"
+    },
+    {
+      "range": "20:9-16",
+      "label": "The tenants kill the beloved son"
+    },
+    {
+      "range": "20:17-19",
+      "label": "The rejected stone; the leaders seek to seize him"
+    },
+    {
+      "range": "20:20-26",
+      "label": "Spies and the tribute: Caesar's image"
+    },
+    {
+      "range": "20:27-33",
+      "label": "The Sadducees' riddle of seven brothers"
+    },
+    {
+      "range": "20:34-40",
+      "label": "Children of the resurrection; all live unto him"
+    },
+    {
+      "range": "20:41-44",
+      "label": "David's son and David's Lord"
+    },
+    {
+      "range": "20:45-47",
+      "label": "Beware the scribes who devour widows' houses"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence through challenges, a parable and Jesus' own question. The tribute scene has a small frame.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "20:1-19",
+        "text": "Authority challenged; the parable against the leaders"
+      },
+      {
+        "label": "2",
+        "ref": "20:20-26",
+        "text": "The tribute question"
+      },
+      {
+        "label": "3",
+        "ref": "20:27-40",
+        "text": "The resurrection question"
+      },
+      {
+        "label": "4",
+        "ref": "20:41-47",
+        "text": "Jesus' question; warning against the scribes"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The tribute question",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "20:20",
+            "text": "Spies sent “that they might take hold of his words”"
+          },
+          "close": {
+            "ref": "20:26",
+            "text": "“They could not take hold of his words before the people”"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "20:21-22",
+            "text": "Flattery and the question"
+          },
+          {
+            "label": "2",
+            "ref": "20:23-25",
+            "text": "The penny: render to Caesar, render to God"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**The people:** *laos* comes six times (vv. 1, 6, 9, 19, 26, 45). Jesus teaches them; the leaders fear being stoned by them (v. 6) and dare not seize him (v. 19).",
+      "**Asked:** the verb for questioning comes three times (vv. 21, 27, 40), ending with “they durst not ask him any question at all.” Then Jesus asks his own (v. 41).",
+      "**What shall I do?** The owner of the vineyard speaks to himself like other figures in Luke's parables (12:17; 16:3) and adds “it may be,” *isōs*, found only here in the New Testament. His hope that they will “reverence” his son uses the verb of the judge who did not “regard” man (18:2, 4)."
+    ]
+  },
+  "unit": {
+    "current": "entry-temple",
+    "notes": [
+      "The Jerusalem section runs from the entry (19:28) to 21:38, framed by notices of daily teaching in the temple (19:47–48; 21:37–38). Chapter 20 is “one of those days” (v. 1). Luke has already placed the great commandment earlier, on the road (10:25–28), so here the scribes simply say “thou hast well said” (v. 39).",
+      "**Links:** v. 17 quotes Psalm 118:22 (see Psalm 118), v. 18 recalls the stone of Daniel 2 (see Daniel 2), and vv. 42–43 quote Psalm 110:1 (see Psalm 110). **Looking forward:** right after the warning about widows' houses comes the poor widow's two mites (21:1–4; see Mark 12)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Luke 20:35",
+      "date": "1830s",
+      "text": "The Latter-day Saint edition's footnote gives a one-word change: those accounted worthy to obtain that world “through resurrection from the dead,” where the KJV has “and the resurrection.” Resurrection becomes the way into that world. The footnotes on vv. 35–36 also point to D&C 131 and 132; for how Latter-day Saints read those revelations with the Sadducees' question, see Matthew 22.",
+      "cite": "Luke 20:35a, 35c, 36a footnotes; JST Luke 20:35"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 11",
+      "date": "about 82 BC; published 1830",
+      "text": "Answering the lawyer Zeezrom in Ammonihah, Amulek teaches that the mortal body is raised an immortal body, “that they can die no more,” spirit and body never to be divided again. He adds that the restoration will come to old and young, bond and free, wicked and righteous, not a hair of their heads lost and everything restored to its perfect frame. His wording matches Luke's reason for no marriage in the resurrection (v. 36), and Latter-day Saints read the two passages together as describing the same resurrected state.",
+      "cite": "Alma 11:45; Luke 20:36"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 10",
+      "date": "about 82 BC; published 1830",
+      "text": "The footnotes on “craftiness” (v. 23) and on the scribes (v. 46) send readers to the lawyers of Ammonihah. They questioned Amulek “that they might catch them in their words” and deliver them to the judges, as the spies of v. 20 wished to take hold of Jesus' words and deliver him to the governor. Amulek perceived their thoughts as Jesus perceived the spies' craftiness, called them lawyers and hypocrites, and warned that the city's destruction was being laid by its lawyers and judges.",
+      "cite": "Alma 10:13–17, 27; Luke 20:23a, 46a footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Berakhot",
+      "date": "compiled c. AD 500; saying of Rav, 3rd century",
+      "text": "Rav used to say that the world to come is not like this world. There is no eating or drinking there, no procreation, no business, no jealousy, hatred or competition; the righteous sit with crowns on their heads and enjoy the radiance of the Divine Presence. The rabbinic picture of the age to come agrees with vv. 34–36 that marriage and childbearing belong to this world.",
+      "cite": "b. Berakhot 17a"
+    },
+    {
+      "group": "jewish",
+      "source": "C. G. Montefiore, The Synoptic Gospels",
+      "date": "2nd edition, 1927",
+      "text": "Montefiore noted that v. 34 is found only in Luke: in this world people marry to continue the race and replace the dead, and in the next there is no death and so no need of marriage. He also observed that v. 35 seems to limit the resurrection to the worthy, as does Luke's resurrection of the just (14:14), and thought 4 Maccabees might be the source of “all live unto him.” The scribes' praise in v. 39, he wrote, is either hypocrisy or resignation, since they can think of nothing more to ask.",
+      "cite": "Montefiore, The Synoptic Gospels (1927), vol. 2, 574"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria, Stromata",
+      "date": "c. AD 200",
+      "text": "Some Christians in Clement's day rejected marriage and cited vv. 34–35 as their proof. Clement answers that the Lord left marriage standing and only removed any expectation of bodily desire in the resurrection. “The children of this world,” he argues, means simply those born in this age: born by generation, they beget and are begotten, and a birth that leads to death no longer belongs to one who has left this life.",
+      "cite": "Stromata 3.12 (Latin in ANF; paraphrased)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Tertullian charges that Marcion's followers altered v. 35 to read “those whom the god of that world shall account worthy,” turning the verse into evidence for a second god. They then took the children of this world who marry as the Creator's people, while those chosen by the other god should not marry even now. Tertullian answers that the Sadducees asked only about the state of that world, and that the scribes who heard the reply and praised it (v. 39) understood it that way.",
+      "cite": "Against Marcion 4.38"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On the Resurrection of the Flesh",
+      "date": "c. AD 208–212",
+      "text": "Against Christians who denied that the body rises, Tertullian argues that the Sadducees' question was about the flesh, since only the body marries and dies. Jesus answered by affirming the very thing they denied. The risen are equal unto the angels because they will no longer marry or die, putting on “the raiment of incorruption,” but they keep the substance restored to life.",
+      "cite": "On the Resurrection of the Flesh 36"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus quotes Luke's added words, “for all live to Him,” and argues that the patriarchs, though asleep, live to God and have not ceased to exist, since they are children of the resurrection. He identifies the one who spoke to Moses from the bush with the Word, who also silenced the Sadducees, and adds Daniel's answer to Cyrus that he worshipped the living God who established heaven and earth. Latter-day Saints, who read the God of the bush as Christ before his birth, make a similar identification (see Matthew 22).",
+      "cite": "Against Heresies 4.5.2"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Luke 20 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Josephus, Jewish War, trans. Whiston (Project Gutenberg 2850)",
+      "1 Enoch 15, trans. R. H. Charles (1917), pseudepigrapha.com",
+      "4 Maccabees 7:19; 16:25 as quoted in Montefiore (1927); RSV text at Fordham Internet Medieval Sourcebook for checking",
+      "b. Berakhot 17a (William Davidson ed., Sefaria)",
+      "C. G. Montefiore, The Synoptic Gospels, 2nd ed., vol. 2 (1927), PDF at biblicalstudies.org.uk",
+      "Tertullian, Against Marcion 4 and On the Resurrection of the Flesh (ANF 3); Irenaeus, Against Heresies 4 (ANF 1); all newadvent.org",
+      "Clement of Alexandria, Stromata 3 (Latin text printed in ANF 2, newadvent.org); paraphrased"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Luke): λαός 6x in ch. 20 (vv. 1, 6, 9, 19, 26, 45); ἐπερωτάω 3x (vv. 21, 27, 40); ἐπιλαμβάνομαι 20:20, 26; ἀνάστασις 4x (vv. 27, 33, 35, 36); ζάω 2x in 20:38 (πάντες γὰρ αὐτῷ ζῶσιν); ἰσάγγελος 20:36, ἐγκάθετος 20:20, ἴσως 20:13 (each only here in the NT, checked book by book); ἐντρέπω Luke 18:2, 4; 20:13 (also Matt 21:37; Mark 12:6); Τί ποιήσω 20:13; 12:17; 16:3. SBLGNT 20:23 ends εἶπεν πρὸς αὐτούς (no ‘Why tempt ye me?’), 20:30 καὶ ὁ δεύτερος only, 20:13 lacks ‘when they see him’ (not mentioned).",
+      "VERIFIED (KJV/LDS text, showv.py): Luke 20:1–47; 10:25–28; 12:17; 14:14; 16:3; 18:2, 4; 19:47–48; 21:1–4, 37–38; 22:1; 23:2; Mark 11:27–12:40; Matthew 21:23–46; 22:15–46; 23:1–7; Mark 12:25, 27; Matthew 22:30, 32; Psalm 118:22; 110:1; Alma 10:13–17, 27; 11:45; 2 Nephi 28:16.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘The chief priests oppose Jesus … Jesus teaches the law of marriage’; footnotes 20:23a Alma 10:17, D&C 10:25; 20:35a ‘JST Luke 20:35 … that world, through resurrection from …’; 20:35c D&C 132:16 (7–39); 20:36a D&C 131:2 (1–4); 132:17 (5–17); 20:46a 2 Ne 28:16, Alma 10:27; 20:18a ‘GR scatter like chaff’. No JST appendix entry for Luke 20. Footnote letters inferred from order on the page.",
+      "VERIFIED (online texts, Dec 2026): Josephus War 2.8.1 (Coponius … ‘having the power of [life and] death put into his hands by Caesar’); 1 Enoch 15:4–7 Charles (‘holy, spiritual, living the eternal life’; ‘immortal for all generations’; ‘therefore I have not appointed wives for you’; wives given to those who die); Montefiore 1927 vol. 2 p. 574 (v. 34 peculiar to Luke; marry to continue the race and supply the place of the dead; v. 35 limits resurrection to the righteous, cp. xiv. 14; 4 Macc 7:19, 16:25 quoted ‘they do not die to God, but live to God’; ‘which may be the source of our phrase’); b. Berakhot 17a (Rav: no eating, drinking, procreation, business, jealousy, hatred, competition; crowns; splendor of the Divine Presence); Tertullian Adv. Marc. 4.38 (‘Those whom the god of that world shall account worthy’; children of this world as the Creator's men; Scribes ‘Master, You have well said’); Res. 36 (question concerned the flesh; equal unto the angels, not to marry because not to die; ‘raiment of incorruption’; substance restored to life); Irenaeus AH 4.5.2 (‘for all live to Him’; ‘children of the resurrection’; His Word who spoke to Moses and put the Sadducees to silence).",
+      "VERIFIED (newadvent, Latin, Dec 2026): Clement Strom. 3.12 (Caput XII): opponents cite ‘Filii illius sæculi nec nubunt, nec nubuntur’ (Luke 20:35); ‘Dominum non reprobare matrimonium, sed remedium afferre exspectationi carnalis cupiditatis in resurrectione’; ‘filiis hujus sæculi’ (20:34) not to distinguish another age but those born in this age who beget and are begotten; generation subject to death no longer fits one separated from this life. ANF prints book 3 in Latin only, so the entry is a paraphrase. Alma 11:44 (old and young, bond and free, wicked and righteous; not a hair lost; restored to its perfect frame) checked with showv.py.",
+      "SECONDARY: Book of the Watchers dated 3rd century BC and 4 Maccabees 1st century AD are standard scholarly estimates. The 4 Maccabees quotation is Montefiore's 1927 rendering; the RSV (Fordham) was used only to confirm the verses. Alma 10–11 ‘about 82 BC’ follows the Latter-day Saint edition's chapter dating. Tertullian's dates are approximate.",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-022 has the denarius, Judas the Galilean (War 2.8.1, Ant. 18.1.1), Sadducees in Josephus, Tobit's Sarah, b. Sanhedrin 90b, D&C 132/131 and 1 Nephi 19:10, Tertullian On Idolatry 15, Justin, Thomas 100 and Augustine City of God 22.17; here only cross-links, and War 2.8.1 is used for Coponius' power of death, a different fact. matthew-021 uses Sifre Deut 312, Thomas 65–66 and Augustine Harmony 2.70 on ‘God forbid’; not used. daniel-002 has Luke 20:18 and Daniel 2:44, psalms-110 and psalms-118 have their psalms; cross-links only. 1-chronicles-011 and 2-samuel-023 use b. Berakhot 18a (the righteous called living in death), so it is not used for v. 38. 1 Enoch 15, 4 Maccabees, Rav's saying in b. Berakhot 17a, Alma 10:13–17 with Luke 20, Alma 11:45 with Luke 20:36, Adv. Marc. 4.38, Res. 36 and AH 4.5.2 appear in no other file (job-019 uses Alma 11:43–45 for Job's redeemer, a different point; genesis-022 uses AH 4.5.4). Re-checked against luke-001, -012, -021 drafts."
+    ]
+  }
+}
