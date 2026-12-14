@@ -1,0 +1,252 @@
+{
+  "book": "Matthew",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "Seeing the crowds, Jesus goes up a mountain, sits down and teaches his disciples. He pronounces nine blessings, from the poor in spirit to the persecuted, and calls his disciples the salt of the earth and the light of the world. He has come to fulfil the law and the prophets, he says, not to destroy them. Then six times he sets a saying of old beside his own word, on anger, lust, divorce, oaths, retaliation and enemies, and ends with the call to be perfect as the Father is perfect.\n\nListen for the speaker. A teacher of the law would lean on Scripture and earlier teachers. Here Jesus quotes the law and answers it six times with “But I say unto you,” and most of his sayings press past the act to the heart. At the end of the sermon the crowds notice that he taught “as one having authority” (7:28–29).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Tradition and Latter-day Saint readers name the apostle Matthew; most scholars see an anonymous author using Mark and a collection of sayings shared with Luke."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "The risen Jesus gave the sermon again to the Nephites at the temple in Bountiful, after the destruction of the thirty-fourth year of their reckoning (3 Nephi 8:5; 10:18; 11:1). The Book of Mormon was published in 1830."
+    },
+    {
+      "label": "Date written",
+      "text": "Irenaeus puts Matthew first of the Gospels; most scholars date it about AD 80–90, a few before AD 70."
+    },
+    {
+      "label": "Date of events",
+      "text": "Early in the Galilean ministry, about AD 28–30, after the calls of 4:18–22."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. “Raca” (v. 22) is an Aramaic word of contempt. The KJV follows later manuscripts in three places the SBL Greek text lacks: “without a cause” (v. 22), “by them of old time” (v. 27) and three clauses of v. 44."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "A mountain in Galilee; afterward Jesus comes down and enters Capernaum (8:1, 5). Tradition since the 4th century places it on the hill above Tabgha on the lake's northwest shore; Mount Arbel and the Horns of Hattin have also been proposed."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Luke 6:20–36 (the Sermon on the Plain: four blessings, four woes, love of enemies); Luke 11:33; 12:58–59; 14:34–35; 16:17–18. Restoration: 3 Nephi 12; JST Matthew 5."
+    }
+  ],
+  "hermeneutics": "The beatitude was an old Jewish form. Psalm 1 opens “Blessed is the man,” and the wisdom books praise the one who finds wisdom. A scroll from Qumran Cave 4 (4Q525), copied in the second half of the 1st century BC, strings such blessings together: blessed are those who hold to Wisdom's precepts, who rejoice in her, who seek her with pure hands, ending in a longer blessing on the man who has attained Wisdom and walks in the law of the Most High. Most lines balance a virtue with a vice avoided. Matthew's series sounds familiar but works differently. Each blessing pairs a condition with a promise, and the people blessed are the poor, the grieving and the persecuted, with the kingdom as their reward.\n\nNo verse of the Old Testament says “hate thine enemy” (v. 43); Leviticus 19:18 commands love of neighbour. The Community Rule from Qumran, though, binds its members to love all the sons of light and hate all the sons of darkness, each according to his guilt (1QS 1:9–10), and calls them to live perfectly before God (1:8). Against it Jesus sets the Father's sun rising on the evil and the good (v. 45), and his “perfect” in v. 48 is a love that does not sort people into lots.\n\n“Whosoever shall compel thee to go a mile” (v. 41) uses *angareuo*, the word for forced service to soldiers and officials. Epictetus tells his students that if there is a requisition and a soldier lays hold of your donkey, let it go and do not resist, or you will be beaten and lose the donkey anyway (Discourses 4.1.79). A Seleucid king's letter in Josephus promises that the Jews' beasts will not be pressed into service (Antiquities 13.2.3). Matthew uses the verb again when soldiers compel Simon of Cyrene to carry the cross (27:32).",
+  "breakdown": [
+    {
+      "range": "5:1-2",
+      "label": "On the mountain: Jesus sits and teaches his disciples"
+    },
+    {
+      "range": "5:3-12",
+      "label": "Nine blessings: the poor in spirit to the persecuted"
+    },
+    {
+      "range": "5:13-16",
+      "label": "Salt of the earth, light of the world"
+    },
+    {
+      "range": "5:17-20",
+      "label": "Not to destroy the law but to fulfil"
+    },
+    {
+      "range": "5:21-26",
+      "label": "Murder and anger: be reconciled first"
+    },
+    {
+      "range": "5:27-30",
+      "label": "Adultery and the look of lust"
+    },
+    {
+      "range": "5:31-32",
+      "label": "Divorce and the bill of divorcement"
+    },
+    {
+      "range": "5:33-37",
+      "label": "Oaths: let your yea be yea"
+    },
+    {
+      "range": "5:38-42",
+      "label": "Eye for eye: the other cheek, the second mile"
+    },
+    {
+      "range": "5:43-48",
+      "label": "Love your enemies; be perfect as your Father"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern for the whole chapter: nine blessings, a statement on the law (vv. 17–20), then six paired sayings. The first eight blessings form an inclusio.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "5:1-12",
+        "text": "Setting and blessings"
+      },
+      {
+        "label": "2",
+        "ref": "5:13-16",
+        "text": "Salt and light"
+      },
+      {
+        "label": "3",
+        "ref": "5:17-20",
+        "text": "The law fulfilled; a greater righteousness"
+      },
+      {
+        "label": "4",
+        "ref": "5:21-48",
+        "text": "Six sayings: “Ye have heard … But I say unto you”"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The first eight blessings",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "5:3",
+            "text": "Poor in spirit: theirs is the kingdom of heaven"
+          },
+          "close": {
+            "ref": "5:10",
+            "text": "Persecuted for righteousness: theirs is the kingdom of heaven"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:4-6",
+            "text": "Mourn, meek, hunger: comforted, inherit, filled"
+          },
+          {
+            "label": "2",
+            "ref": "5:7-9",
+            "text": "Merciful, pure, peacemakers: mercy, see God, children of God"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Blessed:** *makarios* comes nine times (vv. 3–11). The eighth repeats the promise of the first, and both speak of righteousness or the kingdom; the ninth turns from “they” to “ye” and leads into the sayings to the disciples.",
+      "**I say unto you:** the phrase comes six times (vv. 22, 28, 32, 34, 39, 44). Five sayings open with “Ye have heard” (vv. 21, 27, 33, 38, 43); the shorter divorce saying opens “It hath been said” (v. 31).",
+      "**Righteousness and the Father:** righteousness (*dikaiosyne*) comes three times (vv. 6, 10, 20), and “your Father” three times (vv. 16, 45, 48), last in the call to be perfect."
+    ]
+  },
+  "unit": {
+    "current": "beatitudes-law",
+    "notes": [
+      "The Sermon on the Mount runs 5:1–7:29, the first of Matthew's five discourses, each closed by “when Jesus had ended these sayings” or the like (7:28). The “law or the prophets” of v. 17 returns in 7:12, “this is the law and the prophets,” framing the body of the sermon.",
+      "**Links:** A teacher on a mountain giving commands recalls Sinai (Exodus 19–20), and the sayings quote Exodus 20:13–14, Deuteronomy 24:1, Leviticus 24:20 and 19:18. Luke gives a shorter sermon on a plain (Luke 6:20–49), and 3 Nephi 12–14 repeats the sermon at Bountiful."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "3 Nephi 12:1–12",
+      "date": "AD 34; published 1830",
+      "text": "At the temple in Bountiful there is no mountain: Jesus stretches out his hand to the multitude and opens with new blessings. Blessed are those who heed the twelve he has chosen, and more blessed those who believe the twelve's testimony and are baptized, who will be visited with fire and the Holy Ghost. Matthew's blessings then follow with additions: the poor in spirit “who come unto me,” the hungry filled with the Holy Ghost, and persecution for Jesus' name's sake. The Latter-day Saint edition's footnote on v. 3 quotes the Nephite wording.",
+      "cite": "3 Nephi 12:1–12; Matthew 5:3 footnote b"
+    },
+    {
+      "group": "restoration",
+      "source": "3 Nephi 12:17–20, 46–47",
+      "date": "AD 34; published 1830",
+      "text": "In Matthew not a jot will pass from the law till all be fulfilled; in 3 Nephi not one jot has passed away, “but in me it hath all been fulfilled.” The warning about breaking the least commandment (v. 19) becomes a summary of what is now asked: believe, repent, and come with a broken heart and a contrite spirit. In place of vv. 46–47, Jesus says the things of old under the law are fulfilled in him, old things are done away and all things have become new. Some hearers were puzzled, and he explains it again in 3 Nephi 15:2–5.",
+      "cite": "3 Nephi 12:18–20, 46–47; 15:2–5"
+    },
+    {
+      "group": "restoration",
+      "source": "3 Nephi 12:21–30",
+      "date": "AD 34; published 1830",
+      "text": "Sayings tied to the altar at Jerusalem are reworded. The gift left before the altar (vv. 23–24) becomes coming to Christ: be reconciled to your brother, then come “with full purpose of heart.” The judge, officer and farthing of vv. 25–26 give way to prison and the senine, a Nephite gold piece (Alma 11:3), with an added question whether anyone in prison can pay even one. The plucked eye and severed hand become a command to let none of these things enter the heart, and to deny oneself and take up the cross.",
+      "cite": "3 Nephi 12:23–26, 29–30; Alma 11:3"
+    },
+    {
+      "group": "restoration",
+      "source": "3 Nephi 12:22, 35, 45, 48",
+      "date": "AD 34; published 1830",
+      "text": "The anger saying lacks “without a cause,” as does the SBL Greek text, and the Latter-day Saint edition's footnote points this out; yet 3 Nephi keeps the longer KJV wording of vv. 27 and 44, which that Greek text lacks. The oath by Jerusalem drops out, and so does the rain sent on the just and the unjust. The last command reads “even as I, or your Father who is in heaven is perfect.”",
+      "cite": "3 Nephi 12:22, 27, 35, 44–45, 48; Matthew 5:22 footnote b"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Matthew 5",
+      "date": "1831",
+      "text": "The Joseph Smith Translation changes little in the chapter. It also drops “without a cause” (JST 5:24), and after the eye and hand sayings it adds, “And now this I speak, a parable concerning your sins.” It makes the least commandments of v. 19 a matter of being saved in the kingdom of heaven, and it turns v. 48 into a command: ye are therefore commanded to be perfect.",
+      "cite": "JST Matthew 5:21, 24, 33–34, 50 (KJV 5:19, 22, 30, 48)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "compiled c. AD 500",
+      "text": "Imma Shalom and her brother Rabban Gamaliel set out to expose a Christian philosopher who claimed he took no bribes. After one gift he ruled that a daughter inherits with a son, since the Torah of Moses had been replaced; after a larger gift he found a line further on in the Christian book: “I did not come to subtract from the Torah of Moses,” nor to add to it. The saying is close to v. 17, and the story turns it against the judge.",
+      "cite": "b. Shabbat 116a–b"
+    },
+    {
+      "group": "jewish",
+      "source": "Exodus Rabbah; Song of Songs Rabbah",
+      "date": "midrash collections, c. 5th–10th century AD",
+      "text": "The jot of v. 18 is the Hebrew letter yod, the smallest of the letters. The midrash tells of the yod in “multiply” in Deuteronomy 17:17, which went up to complain when Solomon tried to reason the command away, and God answered that Solomon and a thousand like him would pass before one stroke of the Torah. Song of Songs Rabbah adds that if all the world gathered to uproot the yod, they could not.",
+      "cite": "Exodus Rabbah 6:1; Song of Songs Rabbah 5:11"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Bava Metzia",
+      "date": "compiled c. AD 500",
+      "text": "A teaching recited in the study house holds that whoever shames another in public is as though he shed blood, and Rav Nahman bar Yitzhak explains that the shamed man's face goes red and then pale. The rabbis, like vv. 21–22, set contempt and insult beside murder.",
+      "cite": "b. Bava Metzia 58b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Didache",
+      "date": "c. AD 100",
+      "text": "The early church manual opens its way of life with these sayings, rearranged: bless those who curse you, pray for your enemies, and fast for those who persecute you. It puts “and thou shalt be perfect” right after turning the other cheek, keeps the impressed mile and the second, and applies the last farthing to anyone who takes alms without need. Like the Greek of v. 47, it has Gentiles where the KJV has publicans.",
+      "cite": "Didache 1:3–5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, First Apology",
+      "date": "c. AD 155",
+      "text": "Writing to the emperor Antoninus Pius, Justin offers these sayings as evidence of how Christians live: lust in the heart is adultery, love your enemies, offer the other cheek, go two miles, swear not at all. He quotes from memory, and his anger saying reads “whosoever shall be angry, is in danger of the fire,” with no “without a cause.” Those who do not live as Christ taught, he adds, are Christians only in name.",
+      "cite": "First Apology 15–16"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Our Lord's Sermon on the Mount",
+      "date": "c. AD 394",
+      "text": "Augustine reads the blessings as seven steps from humility to wisdom and matches them, in reverse order, to the spirit of the Lord in Isaiah 11:2–3: fear of the Lord with the poor in spirit, wisdom with the peacemakers. The eighth, he says, returns to the starting point, which is why the kingdom of heaven is promised in both the first and the eighth. His Latin Bible put the meek before the mourners.",
+      "cite": "Our Lord's Sermon on the Mount 1.3.10–1.4.12"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Celsus, in Origen's Against Celsus",
+      "date": "c. AD 175–180; Origen c. AD 248",
+      "text": "The pagan critic Celsus says Christians have a precept not to avenge an injury, “turn to him the other also,” but that Plato put it better long before, when Socrates told Crito that one must never return wrong for wrong. Origen grants the agreement and answers that Jesus' plain words did more good than Plato's, which even the educated find hard to follow.",
+      "cite": "Against Celsus 7.58–61; Plato, Crito 49"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Matthew 5 heading and footnotes; JST appendix, Matthew 5 (churchofjesuschrist.org, Dec 2026)",
+      "Vermes, The Complete Dead Sea Scrolls in English (4Q525 introduction and fr. 2 ii; 1QS 1:1–11), archive.org text; Puech, DJD 25 (1998), cited by Vermes",
+      "Epictetus, Discourses 4.1, trans. Long (Perseus); Josephus, Antiquities 13.2.3, trans. Whiston (Project Gutenberg)",
+      "b. Shabbat 116a–b and b. Bava Metzia 58b (William Davidson translation, Sefaria); Exodus Rabbah 6:1 and Song of Songs Rabbah 5:11 (Sefaria Midrash Rabbah, 2022)",
+      "Didache (ANF 7); Justin, First Apology 15–16 (ANF 1); Augustine, Our Lord's Sermon on the Mount (NPNF 1.6); Origen, Against Celsus 7.58–61 (ANF 4); all CCEL",
+      "Wikipedia, ‘Mount of Beatitudes’ (4th-century church; Barluzzi chapel 1937–38; Arbel and Hattin proposed)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Matt): μακάριος 9x (5:3–11, one per verse); ἐγώ as ἐγὼ δὲ λέγω ὑμῖν 6x (5:22, 28, 32, 34, 39, 44; ἐμοῦ in 5:11 is the seventh form of the lemma); ἀκούω (Ἠκούσατε) 5x (5:21, 27, 33, 38, 43); 5:31 ἐρρέθη δέ; δικαιοσύνη 3x (5:6, 10, 20); πατήρ 3x (5:16, 45, 48); τέλειος 2x in 5:48; ἀγγαρεύω 5:41 and 27:32 only; κοδράντης 5:26. SBLGNT lacks εἰκῆ ‘without a cause’ (5:22), τοῖς ἀρχαίοις ‘by them of old time’ (5:27), and ‘bless them that curse you, do good to them that hate you … despitefully use you’ (5:44); 5:47 reads ἐθνικοί (KJV publicans).",
+      "VERIFIED (word diff, Matthew 5 vs 3 Nephi 12, showv.py): 12:1–2 new blessings (heed the twelve; baptized; fire and the Holy Ghost; more blessed who believe their words); 12:3 ‘who come unto me’; 12:6 ‘filled with the Holy Ghost’; 12:10 ‘for my name's sake’; 12:13–14 ‘I give unto you to be … the light of this people’; 12:18 ‘one jot nor one tittle hath not passed away … but in me it hath all been fulfilled’; 12:19–20 rewritten (believe, repent, broken heart and contrite spirit; keep my commandments); 12:21 ‘and it is also written before you’; 12:22 lacks ‘without a cause’; 12:23–24 ‘come unto me … with full purpose of heart, and I will receive you’; 12:25 lacks judge and officer; 12:26 senine and added question; 12:27 keeps ‘by them of old time’; 12:29–30 rewritten (suffer none of these things to enter into your heart; take up your cross); 12:35 lacks Jerusalem clause; 12:44 keeps the KJV long text; 12:45 lacks the rain clause; 12:46–47 replaced (fulfilled in me; old things done away); 12:48 ‘even as I, or your Father who is in heaven’. Vv. 17, 40, 41 identical.",
+      "VERIFIED (KJV/LDS text, showv.py): Matthew 5:1–48; 7:12, 28–29; 8:1, 5; 27:32; Luke 6:20–36; 11:33; 12:58–59; 14:34; 16:17–18; Exodus 20:13–14; Leviticus 19:18; 24:20; Deuteronomy 17:17; 24:1; Psalms 1:1; Isaiah 11:2–3; 3 Nephi 2:8; 8:5; 10:18; 11:1; 12:1–48; 15:2–5; Alma 11:3–19.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Jesus preaches the Sermon on the Mount—Its teachings replace and transcend some aspects of the law of Moses…’; footnotes 1a 3 Ne. 12:1 (1–48); 3b quotes 3 Ne. 12:3; 19a JST Matt. 5:21 (Appendix); 22b ‘JST Matt. 5:24 and 3 Ne. 12:22 omit the words “without a cause”’; 22d Raca ‘contempt or derision in both Aramaic and Greek’; 30b JST 5:33–34 ‘a parable concerning your sins’; 48a JST 5:50 ‘Ye are therefore commanded to be perfect’. Appendix JST 5:21 (compare 5:19) ‘shall in no wise be saved in the kingdom of heaven’.",
+      "VERIFIED (online texts, Dec 2026): 4Q525 per Vermes (second half of 1st century BCE; ʾashre modelled on Ps 1:1; Matthew lists rewards, 4Q525 antithetic parallelism; fr. 2 ii series ending ‘Blessed is the man who has attained Wisdom, and walks in the Law of the Most High’); 1QS 1:8–10 per Vermes (live perfectly before Him; love all the sons of light … hate all the sons of darkness, each according to his guilt); Epictetus 4.1 (Long: ‘if there be a press, and a soldier should lay hold of it, let it go, do not resist’); Josephus Ant. 13.2.3 (Demetrius: ‘the beasts of the Jews be not pressed for our service’); b. Shabbat 116a–b (Imma Shalom, Gamaliel, philosopher, lamp, Libyan donkey, ‘did not come to subtract from the Torah of Moses, and I did not come to add’); Exodus Rabbah 6:1 (yod of yarbe; Solomon and a thousand like him); Song of Songs Rabbah 5:11 (yod, the smallest of all the letters); b. Bava Metzia 58b (humiliates in public, as though spilling blood; Rav Nahman bar Yitzhak, red then pallor); Didache 1:3–5 (fast for them that persecute you; ‘and thou shalt be perfect’; impress thee for one mile; last farthing; ‘Gentiles’); Justin 1 Apol. 15–16 (Matt 5:28–29, 32, 44–46; ‘whosoever shall be angry, is in danger of the fire’; two miles; swear not at all; Christians only in name); Augustine, Serm. Dom. 1.3.10–1.4.12 (seven stages; eighth returns to the starting-point; Isaiah's sevenfold operation in reverse order; meek before mourners); Origen C. Cels. 7.58 (Celsus: ‘turn to him the other also’; Plato's Crito) and 7.61 (Jesus' words more practical than Plato's).",
+      "VERIFIED (secondary): Mount of Beatitudes: 4th-century church lower on the slope, Barluzzi chapel 1937–38, Arbel and Hattin also proposed (Wikipedia).",
+      "REVIEWER NOTE: the Talmud's philosopher line has manuscript variants (some read ‘but to add’); the Davidson translation's ‘did not come to add’ is followed, and the entry avoids building on the variant. Dates for Exodus Rabbah and Song of Songs Rabbah are given as a broad range.",
+      "CLASH CHECK (grep content/, Dec 2026): Old Testament files cite single verses of 3 Nephi 12 as footnote links (job-031, job-042, ecclesiastes-004, psalms-086, psalms-037, psalms-048, zephaniah-002, deuteronomy-019, deuteronomy-024, 2-chronicles-013, proverbs-024); the brief makes this chapter the home of the verse-by-verse comparison, and none of those files makes the comparison. 4Q525, 1QS 1:9–10 (other files use 1QS 1:18–2:18 and the War Scroll), Epictetus, Josephus Ant. 13.2.3, b. Shabbat 116, b. Bava Metzia 58b, Exodus Rabbah 6:1, Song of Songs Rabbah 5:11, Justin 1 Apol. 15–16, Augustine's Sermon on the Mount and Origen C. Cels. 7.58 appear in no other file. leviticus-019 uses Didache 1:2 (love God and neighbour, negative golden rule); here 1:3–5. deuteronomy-014 and leviticus-027 use Irenaeus AH 4.13.3 on anger deepening ‘Thou shalt not kill’, so Irenaeus is not used here. 2-chronicles-030 uses Herodotus on the Persian angareion; not repeated here."
+    ]
+  }
+}

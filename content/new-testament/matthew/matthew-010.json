@@ -2,7 +2,7 @@
   "book": "Matthew",
   "chapter": 10,
   "status": "draft",
-  "overview": "Jesus gives his twelve disciples power over unclean spirits and every disease, and Matthew lists them by name, in pairs, from Simon Peter to Judas Iscariot. He sends them only to the lost sheep of Israel, with the message he and John had preached, that the kingdom of heaven is at hand, and with almost nothing: no money, no bag, no second coat. Then the instructions turn to what will happen to them: councils and scourging, governors and kings, families divided, hatred for his name. Three times he tells them not to fear, and he ends with rewards for anyone who receives them, down to a cup of cold water.\n\nThe discourse looks past this one journey. Rules for the trip to Israel's towns (vv. 5–15) give way to trials before governors and Gentiles (v. 18) that nothing in Matthew's story fulfils during Jesus' life. The words address every later messenger, and the close makes receiving the messenger the same as receiving Jesus and the Father who sent him (v. 40).",
+  "overview": "Jesus gives his twelve disciples power over unclean spirits and every disease, and Matthew lists them by name, in pairs, from Simon Peter to Judas Iscariot. He sends them only to the lost sheep of Israel, preaching that the kingdom of heaven is at hand and carrying almost nothing: no money, no bag, no second coat. Then he tells them what awaits them: councils, scourging, governors, divided families, hatred for his name. Three times he tells them not to fear, and he ends with rewards for anyone who receives them, down to a cup of cold water.\n\nThe discourse looks past this one journey. Rules for the trip to Israel's towns (vv. 5–15) give way to trials before governors and Gentiles (v. 18) that nothing in Matthew's story fulfils during Jesus' life. The words address every later messenger, and the close makes receiving the messenger the same as receiving Jesus and the Father who sent him (v. 40).",
   "historicalContext": [
     {
       "label": "Author",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Date of events",
-      "text": "The Galilean ministry, about AD 28–30. Mark 6:7–13 and Luke 9:1–10 tell of the Twelve going out and coming back; Matthew reports the sending only."
+      "text": "The Galilean ministry, about AD 28–30. Mark 6:7–13, 30 and Luke 9:1–10 tell of the Twelve going out and coming back; Matthew reports the sending only."
     },
     {
       "label": "Language",
@@ -125,7 +125,7 @@
       "group": "restoration",
       "source": "Doctrine and Covenants 18",
       "date": "June 1829",
-      "text": "Before the Church was organized, a revelation told Oliver Cowdery and David Whitmer to search out twelve disciples who would take Christ's name on them and go into all the world. Latter-day Saints read this as the beginning of a modern Quorum of the Twelve. The link to vv. 1–4 is one of office and number; the revelation does not quote the chapter.",
+      "text": "Ten months before Joseph Smith formally organized a church in April 1830, a revelation told Oliver Cowdery and David Whitmer to search out twelve disciples who would take Christ's name on them and go into all the world. Latter-day Saints read this as the beginning of a modern Quorum of the Twelve. The link to vv. 1–4 is one of office and number; the revelation does not quote the chapter.",
       "cite": "D&C 18:26–28, 37"
     },
     {
@@ -174,7 +174,7 @@
       "group": "other-ancient",
       "source": "Pliny the Younger, Letters",
       "date": "c. AD 112",
-      "text": "As governor of Bithynia, Pliny wrote to Trajan asking whether the name of Christian was itself punishable. He executed those who confessed three times and would not yield, and freed those who denied the charge, invoked the gods, offered to the emperor's statue and cursed Christ, things real Christians, he was told, could not be forced to do. His letter shows the scene of vv. 18 and 32–33 at work: brought before a governor for the name, to confess or deny.",
+      "text": "As governor of Bithynia, Pliny wrote to Trajan asking whether the name of Christian was itself punishable. He executed those who still confessed when asked a third time under threat, and freed those who denied the charge, invoked the gods, offered to the emperor's statue and cursed Christ, things real Christians, he was told, could not be forced to do. His letter shows the scene of vv. 18 and 32–33 at work: brought before a governor for the name, to confess or deny.",
       "cite": "Letters 10.96 (trans. Melmoth)"
     }
   ],
@@ -191,7 +191,7 @@
       "Pliny, Letters 10.96, trans. W. Melmoth, Project Gutenberg 2811 (numbered XCVII there)"
     ],
     "checks": [
-      "VERIFIED (KJV/LDS text, showv.py): Matthew 10:1–42; 7:28; 9:36–38; 11:1; 15:24; 28:19; Mark 3:18; 6:8–9, 11; 9:41; 13:9, 12–13; Luke 6:15–16; 9:3, 5; 10:7; 12:2–9, 51–53; 14:26–27; Acts 1:13; 1 Timothy 5:18; 1 Corinthians 9:14; 3 Nephi 12:1; 19:4 (twelve names, Jonas twice); D&C 18:26–28, 37; 24:15, 18; 60:15; 75:19–22; 84:35–38, 77–92.",
+      "VERIFIED (KJV/LDS text, showv.py): Matthew 10:1–42; 7:28; Mark 6:30; Luke 9:10; 9:36–38; 11:1; 15:24; 28:19; Mark 3:18; 6:8–9, 11; 9:41; 13:9, 12–13; Luke 6:15–16; 9:3, 5; 10:7; 12:2–9, 51–53; 14:26–27; Acts 1:13; 1 Timothy 5:18; 1 Corinthians 9:14; 3 Nephi 12:1; 19:4 (twelve names, Jonas twice); D&C 18:26–28, 37; 24:15, 18; 60:15; 75:19–22; 84:35–38, 77–92.",
       "VERIFIED (SBLGNT, grk.py): axios 7 times (vv. 10, 11, 13 twice, 37 twice, 38); dechomai 7 times (v. 14; v. 40 four times; v. 41 twice); phobeomai 4 times (vv. 26, 28 twice, 31); exousia 8:9; 9:6, 8; 10:1; v. 3 reads only Θαδδαῖος (variant mark); v. 4 Καναναῖος; v. 8 νεκροὺς ἐγείρετε printed with a variant mark (not discussed); v. 10 πήραν, τροφῆς. KJV ‘worthy’ also 7 times (showv.py).",
       "VERIFIED (D&C headings, churchofjesuschrist.org): D&C 84 Kirtland 22–23 Sept 1832; 24 Harmony July 1830; 60 Independence 8 Aug 1831; 75 Amherst 25 Jan 1832. D&C 18 dated June 1829 from general knowledge of the heading (page not parsed).",
       "VERIFIED (online texts, Dec 2026): Josephus War 2.8.4 (carry nothing but weapons; one in every city to provide for strangers; no change of garments or shoes until worn out); Diogenes Laertius 6.13 (Antisthenes: doubled cloak, stick and wallet), 6.22–23 (Diogenes: doubled cloak, wallet with food, staff on the roads); Deissmann pp. 271–273 (Aegira fragment, published 1899; sparrows cheapest food bird; ten sparrows at most 16 denarii; thrushes, beccaficoes, starlings); m. Berakhot 5:5 (agent's legal status equivalent to his own); m. Bava Metzia 7:2; Didache 13:1–2 (ANF: ‘as the workman, of his support’); Tertullian, De fuga 6; Chrysostom Hom. 33 (‘so long as we are sheep, we conquer’; ‘the help of our Shepherd departs from us’); Eusebius HE 3.1; Pliny Ep. 10.96 (Melmoth).",

@@ -1,0 +1,244 @@
+{
+  "book": "Matthew",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Matthew opens with a family tree. “The book of the generation of Jesus Christ” runs from Abraham through David and the kings of Judah, through the exile to Babylon, and down to Joseph, “the husband of Mary, of whom was born Jesus.” Verse 17 counts it as three sets of fourteen generations. Then Joseph finds his betrothed wife with child and decides to put her away quietly, until an angel in a dream tells him the child is of the Holy Ghost and is to be named Jesus, “for he shall save his people from their sins.” Joseph wakes and does as he was told.\n\nWatch the verb “begat.” Thirty-nine times a father begets a son. At v. 16 the pattern breaks: Joseph is named only as Mary's husband, and Jesus is born “of whom,” of her. The rest of the chapter explains why the line bends there.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The title “according to Matthew” and early tradition (Papias in Eusebius, Church History 3.39.16; Irenaeus, Against Heresies 3.1.1) name the apostle Matthew, the tax collector of 9:9; Latter-day Saint readers accept him as author. Most modern scholars see an anonymous Jewish-Christian author who used Mark."
+    },
+    {
+      "label": "Date written",
+      "text": "Irenaeus puts Matthew first, written while Peter and Paul preached at Rome. Most scholars date it about AD 80–90 and hold that it used Mark (the two-source view; Augustinian, Griesbach and Farrer theories order the Gospels differently); some date it before AD 70."
+    },
+    {
+      "label": "Date of events",
+      "text": "The genealogy spans Abraham (traditionally c. 2000 BC) to Jesus. The birth falls before Herod's death (2:1, 19), usually dated 4 BC."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Papias says Matthew wrote “the oracles in the Hebrew language,” and Irenaeus that he wrote among the Hebrews in their own dialect. Most scholars read our Matthew as composed in Greek, since it follows Mark's Greek wording closely."
+    },
+    {
+      "label": "First audience",
+      "text": "Not named. Usually taken to be Jewish-Christian congregations, often placed in Syria (Antioch) or Galilee, who knew Israel's scriptures well."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Luke 3:23–38 (a genealogy from Adam, through David's son Nathan); Luke 1:26–38 and 2:1–7 (the annunciation to Mary, the birth). JST Matthew 1–2. Mary in the Book of Mormon: 1 Nephi 11:13–21; Mosiah 3:8; Alma 7:10."
+    }
+  ],
+  "hermeneutics": "In Jesus' day a family tree was public evidence. Josephus opens his autobiography with his priestly pedigree, “as I have found it described in the public records” (Life 1), and says priests' marriages were registered so carefully that copies were sent to Jerusalem from Egypt and Babylon (Against Apion 1.7). The Mishnah recalls Simeon ben Azzai finding a scroll of lineages in Jerusalem that marked one man as illegitimate (m. Yevamot 4:13). A list from Abraham to Joseph was a claim others could check and dispute. Matthew's ordered, counted list makes that claim formally: Jesus is David's legal heir through Joseph.\n\nJewish marriage came in two stages. Betrothal already bound the couple in law; in rabbinic law, set down about AD 200, a betrothed woman was released only by a bill of divorce or her husband's death (m. Kiddushin 1:1), and a virgin had twelve months after betrothal to prepare before moving to her husband's house (m. Ketubot 5:2). So before they “came together,” Joseph is already “her husband” and Mary “thy wife” (vv. 19–20), and to end it he must “put her away,” that is, divorce her. His choice lay between a public accusation and a private divorce.\n\n“Son of David” had become a title for the king Israel hoped for. The Psalms of Solomon, written after Pompey took Jerusalem in 63 BC, ask God to raise up their king, the son of David, to reign over Israel (17:21). Matthew puts the title in his first line (v. 1), and the angel gives it to Joseph (v. 20), the only person other than Jesus whom Matthew calls son of David. When Joseph takes the child as his own, the title passes to Jesus.",
+  "breakdown": [
+    {
+      "range": "1:1",
+      "label": "Heading: Jesus Christ, son of David, son of Abraham"
+    },
+    {
+      "range": "1:2-6",
+      "label": "Abraham to David the king: Tamar, Rahab and Ruth named"
+    },
+    {
+      "range": "1:7-11",
+      "label": "Solomon to Jechonias and the carrying away to Babylon"
+    },
+    {
+      "range": "1:12-16",
+      "label": "After the exile: Salathiel to Joseph, husband of Mary"
+    },
+    {
+      "range": "1:17",
+      "label": "The count: three sets of fourteen generations"
+    },
+    {
+      "range": "1:18-19",
+      "label": "Mary found with child; Joseph minded to divorce her privily"
+    },
+    {
+      "range": "1:20-23",
+      "label": "The angel in a dream; Isaiah's Emmanuel fulfilled"
+    },
+    {
+      "range": "1:24-25",
+      "label": "Joseph obeys: takes Mary, names the son Jesus"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "Inclusio: the genealogy is framed by its heading (v. 1) and its count (v. 17). The birth story that follows is built on command and obedience.",
+    "frame": {
+      "open": {
+        "ref": "1:1",
+        "text": "The generation of Jesus Christ, son of David, son of Abraham"
+      },
+      "close": {
+        "ref": "1:17",
+        "text": "Abraham, David, Babylon, Christ: three fourteens"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "1:2-6",
+        "text": "Abraham to David: fourteen names"
+      },
+      {
+        "label": "B",
+        "ref": "1:6-11",
+        "text": "Solomon to Jechonias: fourteen names"
+      },
+      {
+        "label": "C",
+        "ref": "1:12-16",
+        "text": "Salathiel to Jesus: thirteen names"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Command and obedience (vv. 20–25)",
+        "type": "alternating",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:20",
+            "text": "Fear not to take unto thee Mary thy wife"
+          },
+          {
+            "label": "B",
+            "ref": "1:21",
+            "text": "Thou shalt call his name JESUS"
+          },
+          {
+            "label": "A′",
+            "ref": "1:24",
+            "text": "Took unto him his wife"
+          },
+          {
+            "label": "B′",
+            "ref": "1:25",
+            "text": "He called his name JESUS"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Fourteen:** the third set has only thirteen names unless Jechonias is counted twice, and the second reaches fourteen by passing over three kings of Judah (see 2 Kings 8 and 1 Chronicles 3). Many scholars note that the Hebrew letters of David's name, D-W-D, add up to fourteen (4 + 6 + 4), and David is the fourteenth name.",
+      "**Five mothers:** the line names a mother only five times, each with “of”: Thamar, Rachab, Ruth, “her that had been the wife of Urias,” and Mary (vv. 3, 5, 6, 16).",
+      "**Genesis:** in the Greek text the word for “generation” in v. 1, *genesis*, returns as “birth” in v. 18. The second half tells the genesis that the first half traced."
+    ]
+  },
+  "unit": {
+    "current": "genealogy-birth",
+    "notes": [
+      "Chapters 1–2 form Matthew's infancy account, before John the Baptist appears in 3:1. The Gospel is built around five long discourses, each closed by a line like “when Jesus had ended these sayings” (7:28; 11:1; 13:53; 19:1; 26:1). It also ties events to scripture with a fulfillment formula, ten times from 1:22 to 27:9, four of them in chapters 1–2.",
+      "**Looking back:** “The book of the generation” echoes “the book of the generations of Adam” (Genesis 5:1), and most of the names in vv. 2–12 come from Ruth 4:18–22 and 1 Chronicles 2–3. **Looking forward:** Luke gives a second genealogy at Jesus' baptism (Luke 3:23–38)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Matthew 1–2",
+      "date": "1831–1833",
+      "text": "Joseph Smith's revision retitles the book *The Testimony of St. Matthew* and divides this chapter in two, so that the birth story begins a new chapter (JST Matthew 2). At v. 16 it adds that Jesus was born as the prophets had written, and v. 18 opens “Now, as it is written, the birth of…” Both changes present the genealogy and the birth as prophecy fulfilled, the theme Matthew himself announces at v. 22.",
+      "cite": "Matthew 1, title footnote; 1:16d (JST Matthew 1:4); 1:18a (JST Matthew 2:1)"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 25; Mosiah 3",
+      "date": "about 559–545 BC and 124 BC (edition's dating); published 1830",
+      "text": "In Matthew an angel names the child (v. 21). The Book of Mormon has the name given in advance: Nephi writes that by the words of the prophets and “the word of the angel of God” the Messiah's name will be Jesus Christ, the Son of God. King Benjamin, repeating an angel's words, gives the same name and adds that his mother will be called Mary.",
+      "cite": "2 Nephi 25:19; Mosiah 3:2, 8; Matthew 1:16b footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 11; Helaman 5",
+      "date": "about 82 and 30 BC (edition's dating); published 1830",
+      "text": "Amulek's dispute with the lawyer Zeezrom turns on the promise of v. 21. Asked whether the Son of God will save his people in their sins, Amulek says he cannot, because no unclean thing can inherit the kingdom of heaven. Helaman later sums it up for his sons: the Lord comes to redeem his people “not … in their sins, but … from their sins,” the preposition of Matthew's angel.",
+      "cite": "Alma 11:34–37; Helaman 5:10"
+    },
+    {
+      "group": "restoration",
+      "source": "James E. Talmage, Jesus the Christ",
+      "date": "1915",
+      "text": "The apostle Talmage took up the two genealogies in his life of Christ. He held that Matthew gives the royal line, the legal successors to David's throne, while Luke gives a personal pedigree, and he proposed that Jacob (Matthew) and Heli (Luke) were brothers, one the father of Joseph and the other of Mary. Africanus (below) explained the same two names with a levirate marriage instead.",
+      "cite": "Jesus the Christ, ch. 7"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. AD 400–500",
+      "text": "Opening the story of Judah and Tamar (Genesis 38), the midrash pictures everyone occupied: the brothers with the sale of Joseph, Reuben and Jacob with mourning, Judah with taking a wife, and God with creating the light of the messianic king. From Judah and Tamar comes Perez, David's ancestor. Matthew's v. 3, “Judas begat Phares and Zara of Thamar,” leans on the same line, though for the rabbis the king was still to come.",
+      "cite": "Genesis Rabbah 85:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Shabbat",
+      "date": "compiled c. AD 500",
+      "text": "In a passing story the Talmud names a ben Stada, also called son of Pandeira, whose mother was Miriam, and explains Stada as a nickname meaning she strayed from her husband. Many scholars, among them Peter Schäfer, read such passages as late polemic answering the Gospel birth stories; others doubt they refer to Jesus at all. The name Pandeira matches the Panthera in Celsus (below).",
+      "cite": "b. Shabbat 104b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ignatius of Antioch, To the Ephesians",
+      "date": "c. AD 110",
+      "text": "Writing on his way to martyrdom in Rome, Ignatius says Jesus was conceived by Mary “of the seed of David, but by the Holy Ghost,” the two claims of vv. 1–17 and vv. 18–20 in one phrase. He adds that Mary's virginity, her childbearing and the Lord's death were three mysteries hidden from the prince of this world. He is among the earliest Christian writers outside the New Testament to mention the virgin birth.",
+      "cite": "Ignatius, Ephesians 18–19"
+    },
+    {
+      "group": "early-christian",
+      "source": "Protevangelium of James",
+      "date": "c. AD 150",
+      "text": "This early story of Mary makes Joseph an old man with sons of his own, chosen as her guardian when a dove flies out of his rod. Finding her pregnant, he weighs the choice of v. 19: hiding her sin breaks the law, but exposing her may hand innocent blood to death, so he resolves to put her away secretly. An angel then comes to him by night, as in v. 20. Its older Joseph with sons became one early explanation of the brothers of Jesus (13:55).",
+      "cite": "Protevangelium 9, 13–14"
+    },
+    {
+      "group": "early-christian",
+      "source": "Julius Africanus, Letter to Aristides",
+      "date": "c. AD 220",
+      "text": "In a letter preserved by Eusebius, Africanus explains why Matthew names Joseph's father Jacob and Luke names him Heli. One widow, called Estha by tradition, bore Jacob to Matthan of Solomon's line and then Heli to Melchi of Nathan's line; when Heli died childless, his half-brother Jacob raised up a son for him, so Joseph was Jacob's by birth and Heli's by law. Africanus admits he has no proof, and he reports that Herod burned the genealogical records while the Lord's relatives kept their own.",
+      "cite": "Eusebius, Church History 1.7"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Matthew",
+      "date": "c. AD 390",
+      "text": "Chrysostom takes Joseph's being “a just man” (v. 19) to mean virtue in every respect. The law called for punishment as well as public shame, he says, yet Joseph waived both, mastering the jealousy Proverbs calls a husband's rage. In sparing Mary he lived by “a higher rule than the law,” a sign of the grace about to come.",
+      "cite": "Homilies on Matthew 4.7; Proverbs 6:34"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Against Helvidius",
+      "date": "AD 383",
+      "text": "Helvidius, a Roman layman, argued from v. 25 that “till” meant Joseph and Mary lived as a married couple afterward, and that “firstborn” implied later children. Jerome replied that both words have two senses in scripture: “till” need not mark a change, and every only son is a firstborn, since the law calls firstborn whatever opens the womb (Numbers 18:15). The SBL Greek text of v. 25 reads only that she brought forth a son, without “her firstborn.”",
+      "cite": "Against Helvidius 5–6, 12"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Celsus, in Origen's Against Celsus",
+      "date": "c. AD 175; Origen c. AD 248",
+      "text": "The Greek philosopher Celsus put an attack in the mouth of a Jew: Mary, a poor spinner, was turned out by her carpenter husband for adultery and bore a child to a soldier named Panthera. Origen answered that the story was invented to overturn the conception by the Holy Ghost, and yet it concedes that Jesus was not born of an ordinary marriage. The charge shows that Joseph's doubt in v. 19 was known and argued over early.",
+      "cite": "Against Celsus 1.28, 32"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Matthew 1 (KJV/LDS edition, churchofjesuschrist.org study page HTML, Dec 2026): heading, footnotes, JST notes",
+      "SBL Greek New Testament (MorphGNT SBLGNT) via scripts/tools/grk.py",
+      "Josephus, Life 1, Against Apion 1.7 (Whiston, Project Gutenberg 2846, 2849)",
+      "m. Yevamot 4:13; m. Kiddushin 1:1; m. Ketubot 5:2; b. Shabbat 104b; Genesis Rabbah 85:1 (Sefaria)",
+      "Psalms of Solomon 17:21 (Greek text, sacred-texts.com; Gray in Charles 1913, paraphrased)",
+      "Eusebius, Church History 1.7, 3.39.16; Irenaeus, Against Heresies 3.1.1; Ignatius, Ephesians 18–19; Protevangelium of James 9, 13–14; Chrysostom, Homilies on Matthew 4; Jerome, Against Helvidius; Origen, Against Celsus 1 (ANF/NPNF, newadvent.org)",
+      "Talmage, Jesus the Christ (1915), ch. 7 (churchofjesuschrist.org manual)",
+      "Schäfer, Jesus in the Talmud (2007), cited for the scholarly reading only"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py): gennaō 40x in 1:1–17 = 39 active egennēsen (1:2–16) + 1 passive egennēthē (1:16); genesis 1:1 and 1:18; plēroō in fulfillment formulas 1:22; 2:15, 17, 23; 4:14; 8:17; 12:17; 13:35; 21:4; 27:9 (10; other plēroō uses 3:15; 5:17; 13:48; 23:32; 26:54, 56 are not formulas); teleō closing formula 7:28; 11:1; 13:53; 19:1; 26:1; huios Dauid 1:1, 1:20, 9:27, 12:23, 15:22, 20:30, 31, 21:9, 15 (only 1:20 of anyone but Jesus); 1:25 reads heōs hou eteken huion, without KJV ‘her firstborn’.",
+      "VERIFIED (KJV text, showv.py): names counted 14 (Abraham–David), 14 (Solomon–Jechonias), 13 (Salathiel–Jesus); mothers with ‘of’ at vv. 3, 5 (2), 6, 16; Matthew 1:1–25; 7:28; 11:1; 13:53; 19:1; 26:1; 13:55; Genesis 5:1; Luke 1:26–38; 2:1–7; 3:23–38; Ruth 4:18–22; 1 Nephi 11:13–21; Mosiah 3:2, 8; Alma 7:10; 2 Nephi 25:19; Alma 11:34–37; Helaman 5:10; Numbers 18:15; Proverbs 6:34.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Christ is born of Mary—She conceives by the power of the Holy Ghost—Our Lord is named Jesus.’ Footnotes: title ‘JST entitles this book “The Testimony of St. Matthew.”’; 16b 1 Ne. 11:18, Mosiah 3:8; 16d ‘JST Matt. 1:4 … as the prophets have written, who is called Christ.’; 18a ‘JST Matt. 2:1 Now, as it is written, the birth of …’; 19b ‘IE desired to release or divorce her secretly.’ Edition datings: 2 Nephi 25 ‘About 559–545 B.C.’; Mosiah 3 ‘About 124 B.C.’; Alma 11 ‘About 82 B.C.’; Helaman 5 ‘About 30 B.C.’",
+      "VERIFIED (online texts, Dec 2026): Eusebius HE 3.39.16 (‘Matthew wrote the oracles in the Hebrew language’); Irenaeus AH 3.1.1 (‘among the Hebrews in their own dialect, while Peter and Paul were preaching at Rome’); Josephus Life 1 (‘as I have found it described in the public records’), Apion 1.7 (copies from Egypt and Babylon sent to Jerusalem); m. Yevamot 4:13 (Ben Azzai’s scroll of lineages); m. Kiddushin 1:1 (acquired by money, document, intercourse; acquires herself by bill of divorce or husband’s death); m. Ketubot 5:2 (twelve months for a virgin); Ps. Sol. 17:21 Greek ‘raise up for them their king, son of David’; Genesis Rabbah 85:1 (Judah taking a wife, God creating the light of the messianic king); b. Shabbat 104b (ben Stada / son of Pandeira; Miriam; ‘strayed’ from her husband); Ignatius Eph. 18 (‘of the seed of David, but by the Holy Ghost’), 19 (three mysteries hidden from the prince of this world); Protevangelium 9 (dove from rod; ‘I have children, and I am an old man’), 13–14 (Joseph’s dilemma, ‘put her away from me secretly’, angel by night); Eusebius HE 1.7 (Estha; Matthan and Melchi; Jacob and Heli; ‘we can urge no testimony in its support’; Herod burned the records; Desposyni); Chrysostom Hom. Matt. 4.7 (‘a higher rule than the law’; Prov 6:34); Jerome, Against Helvidius 5–6 (‘till’ and ‘knew’ have double meaning), 12 (every only begotten is a first-born; Num 18:15); Origen, Contra Celsum 1.28, 32 (spinner; carpenter; Panthera; invented to overturn the miraculous conception); Talmage ch. 7 (royal lineage vs personal pedigree; Jacob and Heli brothers).",
+      "VERIFIED (secondary): Talmage was an apostle (ordained 1911); Schäfer (2007) reads the Talmudic Jesus passages as counter-narratives to the Gospels; the gematria D-W-D = 14 is a common scholarly proposal (e.g. Davies and Allison), stated as such. Ignatius described as ‘among the earliest’ writers outside the NT on the virgin birth (standard description).",
+      "CLASH CHECK (grep content/, Dec 2026): isaiah-007 treats Isaiah 7:14 and Matthew 1:23 (LXX parthenos, Justin, Irenaeus, Rashi, 1 Nephi 11, Mosiah 3:8, Alma 7:10, Matthew 28:20); here Emmanuel is a Breakdown row only, and the 28:20 link is not repeated. 2-kings-008/-011 and 1-chronicles-003 use the three omitted kings of 1:8 (Catena Aurea, Jerome, Hilary, Ambrosiaster); here one clause in Structure. genesis-038 uses Chrysostom Hom. 3 on Tamar; here Hom. 4.7 on Joseph. ruth-004 uses Jerome on Matthew 1:3 and Ambrose; joshua-002 uses 1:5 for Rahab; deuteronomy-022 uses 1:18–20 with Deut 22 and Hammurabi; here the Mishnah’s betrothal rules instead. micah-001 uses Genesis Rabbah 85:1 for Micah 1:15 (Adullam); here the ‘light of the messianic king’ sentence. psalms-002 uses Ps. Sol. 17:21–24 for Psalm 2:9; here only the title son of David. numbers-005 and 2-chronicles-024 use the Protevangelium for the bitter water and Zacharias’ death; here chs. 9, 13–14. ezra-007 uses Against Helvidius 7 (Ezra); here 5–6, 12. Origen C. Cels. 1.51, 1.55, 1.59–60 used elsewhere; 1.28, 32 nowhere. Africanus appears elsewhere only for chronology; HE 1.7 not used. Ignatius Eph. 18–19, Shabbat 104b, Alma 11:34–37, Helaman 5:10, 2 Nephi 25:19, Talmage ch. 7 unused elsewhere."
+    ]
+  }
+}
