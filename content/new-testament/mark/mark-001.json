@@ -1,0 +1,252 @@
+{
+  "book": "Mark",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Mark opens with no birth story and no genealogy: “The beginning of the gospel of Jesus Christ” (v. 1). John preaches and baptizes in the wilderness, and Jesus comes from Nazareth, sees the heavens torn open and hears a voice. The Spirit drives him into the wilderness for forty days among the wild beasts. Back in Galilee he proclaims that the time is fulfilled, calls four fishermen from their nets, and in the synagogue at Capernaum teaches with authority and silences an unclean spirit. At evening the city gathers at the door; after praying alone before dawn he takes his preaching through Galilee and cleanses a leper with a touch.\n\nWatch who knows who Jesus is. The voice at the Jordan speaks to him alone, “Thou art my beloved Son” (v. 11). The unclean spirits know him and are told to be quiet (vv. 24–25, 34). The people know only that his teaching is new and carries authority (v. 27).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Papias, early in the 2nd century, called Mark the interpreter of Peter (Eusebius, Church History 3.39.15). Tradition and Latter-day Saint readers take him to be John Mark (Acts 12:12, 25; 1 Peter 5:13); most scholars accept an early author named Mark."
+    },
+    {
+      "label": "Date written",
+      "text": "Irenaeus places Mark after the deaths of Peter and Paul (Against Heresies 3.1.1); Clement of Alexandria, in Peter's lifetime. Most scholars date it about AD 65–73 and take it to be the earliest Gospel."
+    },
+    {
+      "label": "Date of events",
+      "text": "John begins preaching in the fifteenth year of Tiberius (Luke 3:1), about AD 28. The Capernaum days fall early in the Galilean ministry, after John's arrest (v. 14)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text ends v. 1 at “Jesus Christ,” without “the Son of God,” which most manuscripts have. In v. 2 it reads “in Isaiah the prophet,” where the KJV has “in the prophets.”"
+    },
+    {
+      "label": "First audience",
+      "text": "Clement of Alexandria says Peter's hearers at Rome asked Mark to write (Eusebius, Church History 2.15.1). Mark explains Jewish washings (7:3–4) and translates Aramaic words for readers who did not know them."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The wilderness and the Jordan; Capernaum on the northwest shore of the Sea of Galilee, its synagogue and the house of Simon and Andrew (v. 29); the towns and synagogues of Galilee."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 3:1–4:25; 8:2–4, 14–17; Luke 3:1–22; 4:1–44; 5:12–16; John 1:19–42. The synagogue exorcism (vv. 21–28) is in Mark and Luke 4:31–37 only, and is treated here. Baptism, testing and calls are treated in Matthew 3–4."
+    }
+  ],
+  "hermeneutics": "A Greek inscription found on the Ophel in Jerusalem in 1913 records that Theodotus, a priest and head of a synagogue, son and grandson of synagogue heads, built it “for the reading of the Law and the teaching of the commandments,” with rooms and water for visitors from abroad. Most date it before AD 70. A synagogue of Jesus' day was a place to read Scripture and explain it, and a visitor could be asked to teach. That is how Jesus comes to teach at Capernaum on his first Sabbath there (v. 21), and the crowd sets his teaching beside the scribes' (v. 22; see Matthew 7).\n\nThe Sabbath ran from sunset to sunset. Josephus describes a priest on a tower of the temple who sounded a trumpet at dusk to announce the seventh day and again at evening when it ended (Jewish War 4.9.12). Carrying a burden on the Sabbath was forbidden (Jeremiah 17:21; John 5:10). The Capernaum crowd waits until “even, when the sun did set” (v. 32), Mark's double note of time, before carrying their sick to the door. The Mishnah, compiled about AD 200, exempts carrying a living person on a bed (Shabbat 10:5), so the waiting may reflect a stricter custom or simply the end of the holy day.\n\nJosephus says Moses forbade lepers to live in a city or a village; they were to go about by themselves with torn clothes, and whoever touched them became unclean (Against Apion 1.31; for the law itself see Leviticus 13–14). In Mark the leper comes to Jesus and Jesus touches him. When the man spreads the news, Jesus can no longer enter a city openly and stays “without in desert places” (v. 45). The two have traded places.",
+  "breakdown": [
+    {
+      "range": "1:1-8",
+      "label": "John in the wilderness: the way prepared"
+    },
+    {
+      "range": "1:9-11",
+      "label": "Baptism: the heavens torn, the voice “Thou art”"
+    },
+    {
+      "range": "1:12-13",
+      "label": "Forty days in the wilderness with the wild beasts"
+    },
+    {
+      "range": "1:14-15",
+      "label": "The time is fulfilled: repent and believe"
+    },
+    {
+      "range": "1:16-20",
+      "label": "Four fishermen called from their nets"
+    },
+    {
+      "range": "1:21-28",
+      "label": "Capernaum synagogue: new teaching, an unclean spirit silenced"
+    },
+    {
+      "range": "1:29-34",
+      "label": "Simon's house: a fever healed, the city at the door"
+    },
+    {
+      "range": "1:35-39",
+      "label": "Prayer before dawn, then through all Galilee"
+    },
+    {
+      "range": "1:40-45",
+      "label": "A leper touched and cleansed"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, and fast. The synagogue exorcism is framed by the crowd's astonishment at his authority.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "1:1-13",
+        "text": "Prologue in the wilderness"
+      },
+      {
+        "label": "2",
+        "ref": "1:14-20",
+        "text": "Preaching and calling"
+      },
+      {
+        "label": "3",
+        "ref": "1:21-34",
+        "text": "A Sabbath at Capernaum"
+      },
+      {
+        "label": "4",
+        "ref": "1:35-45",
+        "text": "Out through Galilee"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Authority frames the first exorcism",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "1:22",
+            "text": "Astonished: he taught as one that had authority"
+          },
+          "close": {
+            "ref": "1:27",
+            "text": "Amazed: a new teaching, with authority over spirits"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:23-24",
+            "text": "The spirit cries out: “the Holy One of God”"
+          },
+          {
+            "label": "2",
+            "ref": "1:25-26",
+            "text": "“Hold thy peace”: the spirit comes out"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Immediately:** *euthys* comes 11 times in ch. 1 and 41 times in Mark, leaving aside the adjective “straight” in v. 3. Matthew and Luke, each much longer, use it or *eutheōs* 18 and 7 times.",
+      "**Torn:** the heavens are “rent” (*schizō*, v. 10; KJV “opened”), a verb Mark uses again only when the temple veil is rent (15:38). The wilderness (*erēmos*) comes six times (vv. 3, 4, 12, 13, 35, 45).",
+      "**Muzzled:** “Hold thy peace” (v. 25) is *phimoō*, the verb Jesus speaks to the sea in 4:39."
+    ]
+  },
+  "unit": {
+    "current": [
+      "beginning",
+      "authority"
+    ],
+    "notes": [
+      "Verses 1–13 are Mark's prologue: John, the baptism and the testing, all in the wilderness. With John's arrest (v. 14) the Galilean ministry begins, and the section on authority runs to 3:35, from the first synagogue to the charge that Jesus casts out devils by Beelzebub.",
+      "**Links:** v. 2 joins Exodus 23:20 to Malachi 3:1, and v. 3 quotes Isaiah 40:3 (see Malachi 3 and Isaiah 40). John's leather girdle (v. 6) is Elijah's (2 Kings 1:8). The leper is sent to the priest with the offering of Leviticus 14 (see Leviticus 14)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Mark 1",
+      "date": "1831–1833",
+      "text": "The Latter-day Saint edition notes that the Joseph Smith Translation titles the book “The Testimony of St. Mark.” In v. 8 John says the one coming will baptize not only with water but with fire and the Holy Ghost. In vv. 12–13 the Spirit takes Jesus into the wilderness, where Satan is seeking to tempt him, so that the forty days are Jesus' own and the tempting is Satan's attempt.",
+      "cite": "Mark 1 title, 1:8a and 1:12a footnotes (JST Mark 1:6, 10–11)"
+    },
+    {
+      "group": "restoration",
+      "source": "Mosiah 3; Doctrine and Covenants 35",
+      "date": "c. 124 BC, published 1830; revealed December 1830",
+      "text": "The footnote on the devils cast out at Simon's door (v. 34) points to King Benjamin's prophecy that the Lord would go among men working miracles and cast out the “evil spirits which dwell in the hearts of the children of men.” The footnote on v. 39 points to a revelation of December 1830 promising that those who ask in his name in faith will cast out devils and heal the sick.",
+      "cite": "Mosiah 3:5–6; D&C 35:8–9; Mark 1:34, footnote b; 1:39, footnote a"
+    },
+    {
+      "group": "jewish",
+      "source": "Israel Abrahams, Studies in Pharisaism and the Gospels",
+      "date": "1917",
+      "text": "The Cambridge Jewish scholar Israel Abrahams argued that the synagogue of Jesus' day had no fixed preachers: its rulers could call on any competent worshipper to read and expound, and competence was the only qualification. He noted that Mark's reports of Jesus teaching in synagogues stop after the rejection at Nazareth (6:1–6).",
+      "cite": "Studies in Pharisaism and the Gospels, First Series, ch. 1, pp. 1–12"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Montefiore took the crowd's verdict to mean that Jesus' teaching was original: it did not lean on the sayings of older teachers, it resembled the prophets', and its authority was inspiration. On the demoniac he wrote that Mark “is involved in contradictions,” since the Messiah is and is not recognized, and he noted that Israel too is called the Holy One. He also observed that the healings of vv. 23–31 take place on the Sabbath with no one objecting.",
+      "cite": "The Synoptic Gospels, vol. 1, pp. 63–65, 68"
+    },
+    {
+      "group": "early-christian",
+      "source": "Papias, in Eusebius, Church History",
+      "date": "early 2nd century; Eusebius c. AD 325",
+      "text": "Papias, bishop of Hierapolis, passed on what “the elder” told him. Mark, “having become the interpreter of Peter,” wrote down accurately what he remembered of the Lord's words and deeds, though not in order. He had not heard the Lord himself, but followed Peter, who taught as his hearers needed, and he took care to leave nothing out and to state nothing falsely.",
+      "cite": "Eusebius, Church History 3.39.15"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus; Clement of Alexandria, in Eusebius",
+      "date": "c. AD 180; c. AD 200",
+      "text": "Irenaeus says that after the departure of Peter and Paul, Mark handed down in writing what Peter had preached. Clement of Alexandria told it two ways. In one, Peter learned by revelation that Mark had written and approved the book for the churches; in the other he “neither directly forbade nor encouraged it.” Eusebius keeps both, and reads Peter's “Babylon” (1 Peter 5:13) as Rome.",
+      "cite": "Against Heresies 3.1.1; Eusebius, Church History 2.15.1–2; 6.14.6–7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hippolytus; the Latin prologue to Mark",
+      "date": "c. AD 230; prologue of uncertain date",
+      "text": "Hippolytus of Rome, writing against Marcion, calls the evangelist “Mark, he of the maimed finger,” the earliest trace of a story that Mark was stump-fingered. A Latin prologue found with Mark in many Vulgate manuscripts, quoted under Jerome's name, makes him a Levite who served the priesthood in Israel and wrote his Gospel in Italy.",
+      "cite": "Refutation of All Heresies 7.30 (ANF 5, book 7, ch. 18); Catena Aurea on Mark 1:1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Harmony of the Gospels",
+      "date": "c. AD 400",
+      "text": "Comparing the four Gospels, Augustine judged that Mark follows Matthew closely and “looks like his attendant and epitomizer.” The view that Mark abridged Matthew held until the 19th century. Most modern scholars reverse it and take Mark as the earliest of the four (see Matthew 1).",
+      "cite": "Harmony of the Gospels 1.2.4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter 57",
+      "date": "AD 395",
+      "text": "Defending his own way of translating, Jerome pointed out that the quotation in v. 2 is “made up from two prophets” and that its words come from Malachi, though Mark names Isaiah. His copy, like the SBL text, read “Isaiah the prophet.” He named Celsus, Porphyry and Julian as critics who seized on such points.",
+      "cite": "Letter 57.9, to Pammachius"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "c. AD 417",
+      "text": "Augustine took the unclean spirit's confession in v. 24 as proof that demons can know much without love. They had “great knowledge, and no charity”: they feared his power and did not love his righteousness.",
+      "cite": "City of God 9.21"
+    },
+    {
+      "group": "early-christian",
+      "source": "Victor of Antioch, in Aquinas's Catena Aurea",
+      "date": "5th century?",
+      "text": "Comments the Catena assigns to Victor of Antioch, or to a writer under Chrysostom's name, read the wilderness of v. 13 as a place impassable by men and full of wild beasts. On v. 24 they warn that devils must not be believed even when they speak the truth. On v. 35 they say Jesus prayed to give us a model, since he himself received the prayers of men.",
+      "cite": "Catena Aurea on Mark 1:12–13, 23–28, 35–39 (Oxford trans., 1842)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Bede, Commentary on Mark",
+      "date": "c. AD 720",
+      "text": "Bede saw the order of the chapter's healings answer the order of the fall. The serpent-tongue of the devils is shut first, then the woman, who was first seduced, is cured of a fever, and third the man who listened to her is cleansed of leprosy, so that “the order of restoration” matches the order of the fall.",
+      "cite": "In Marcum 1 (Catena Aurea on Mark 1:40–45)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Mark 1 heading, title note and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Eusebius, Church History 2.15–16; 3.39.15; 6.14.6–7 (NPNF 2.1, CCEL); Irenaeus, Against Heresies 3.1.1 (ANF 1); Hippolytus, Refutation 7 (ANF 5); Augustine, Harmony of the Gospels 1.2.4 and City of God 9.21 (NPNF 1.6, 1.2, newadvent.org); Jerome, Letter 57 (NPNF 2.6)",
+      "Aquinas, Catena Aurea on Mark 1 (Oxford trans., 1842; CCEL catena2), for the prologue, Victor of Antioch and Bede",
+      "Montefiore, The Synoptic Gospels, vol. 1 (1909), archive.org cu31924092360472; Abrahams, Studies in Pharisaism and the Gospels, First Series (1917), archive.org studiesinphari00abrauoft",
+      "Josephus, Jewish War 4.9.12 and Against Apion 1.31, trans. Whiston (Project Gutenberg); m. Shabbat 10:5 (Sefaria); Wikipedia, ‘Theodotos inscription’"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Mark): 1:1 ends at Χριστοῦ with variant mark (no υἱοῦ θεοῦ); 1:2 ἐν τῷ Ἠσαΐᾳ τῷ προφήτῃ; εὐθύς lemma 42x in Mark, 1:3 εὐθείας adjective, so adverb 41x, 11 in ch. 1 (1:10, 12, 18, 20, 21, 23, 28, 29, 30, 42, 43); εὐθέως 0 in Mark. Matthew adverbial 18 (εὐθύς 6 minus 3:3 adjective + εὐθέως 13); Luke 7 (εὐθύς 3 minus 3:4, 3:5 adjectives + εὐθέως 6). Word counts Mark 1:1–16:8 11,119; Matthew 18,329; Luke 19,446. ἐξουσία 1:22, 27; ἔρημος 1:3, 4, 12, 13, 35, 45; σχίζω 1:10, 15:38 only; φιμόω 1:25, 4:39 only.",
+      "VERIFIED (KJV/LDS text, showv.py): Mark 1:1–45; Mosiah 3:5–6; D&C 35:8–9; Acts 12:12, 25; 15:37–39; 1 Peter 5:13; Luke 3:1; 4:31–37; Mark 7:3–4; Jeremiah 17:21–22; John 5:10; 2 Kings 1:8.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): title note (JST ‘The Testimony of St. Mark’); 8a JST Mark 1:6; 12a JST Mark 1:10–11; 34b Mosiah 3:6 (5–6); 39a D&C 35:9 (6–12). D&C 35 heading, December 1830.",
+      "VERIFIED (online texts): Eusebius 3.39.15 (interpreter of Peter; accurately, not in order); 2.15.1–2 (Peter by revelation pleased, sanctioned; Babylon = Rome); 6.14.6–7 (‘neither directly forbade nor encouraged it’); Irenaeus AH 3.1.1; Hippolytus Refutation 7 (ANF book 7 ch. 18; ‘Mark, he of the maimed finger’); Augustine Harmony 1.2.4 (‘attendant and epitomizer’); Jerome Letter 57.9 (‘made up from two prophets’; Celsus, Porphyry, Julian); City of God 9.21 (‘great knowledge, and no charity’).",
+      "VERIFIED (Catena Aurea on Mark 1, CCEL): prologue ‘Jerome, in Prolog’ (Levite, wrote in Italy); Pseudo-Chrys./Victor of Antioch on 1:13 (impassable, wild beasts), 1:24 (do not believe devils), 1:35 (prayed as model); Bede In Marc. 1.7 (order of restoration = order of the fall).",
+      "VERIFIED (Montefiore vol. 1): p. 63 (teaching original, like the prophets, authority = inspiration); pp. 64–65 (‘involved in contradictions’; Holy One = Messiah; Israel also the Holy One); p. 68 (Holtzmann; Shabbat 10:5; healings already on the Sabbath). Abrahams ch. 1 pp. 1–12 (any competent worshipper; synagogue teaching stops after Mark 6).",
+      "VERIFIED (online texts): Theodotus inscription (found 1913 by Weill on the Ophel; reading of the Law and teaching of the commandments; guest rooms and water for those from abroad; dated before AD 70); Josephus War 4.9.12 (trumpet at the beginning and end of the seventh day); Against Apion 1.31 (lepers not in city or village; touching makes unclean); m. Shabbat 10:5 (living person on a bed exempt).",
+      "VERIFIED (secondary): the 7.30 numbering of Hippolytus' Refutation (ANF numbers it book 7, ch. 18); date of Victor of Antioch's commentary.",
+      "CLASH CHECK (grep content/, Dec 2026): Synoptic problem and Papias on Matthew in matthew-001; baptism, John's diet and the dove in matthew-003; testing and calls in matthew-004; Malachi 3:1, Exodus 23:20 and Isaiah 40:3 in malachi-003, exodus-023, isaiah-040; leper law in leviticus-014; Ant. 3.11.3 on lepers in leviticus-013 and numbers-005, so Against Apion 1.31 used instead; m. Eduyot 1:3 on authority in matthew-007, so only cross-linked; Capernaum house excavation in matthew-008; Isaiah 52:7 Targum and the kingdom in isaiah-052. Victor of Antioch, Theodotus inscription, War 4.9.12, Against Apion 1.31 on lepers, Abrahams ch. 1 and Jerome 57.9 on Mark 1:2 not used elsewhere (1-samuel-021 and isaiah-064 cite 57.9 for other points; mark-005 cites 57.7).",
+      "REVIEWER NOTE: per the brief, the messianic secret is left to Mark 8 and euangelion and the Priene inscription to Luke 2. The outline splits this chapter across two subsections, so unit.current lists both."
+    ]
+  }
+}
