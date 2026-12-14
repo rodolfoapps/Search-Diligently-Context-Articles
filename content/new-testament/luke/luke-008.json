@@ -1,0 +1,246 @@
+{
+  "book": "Luke",
+  "chapter": 8,
+  "status": "draft",
+  "overview": "Jesus goes through towns and villages with the Twelve and with women he had healed, among them Mary Magdalene, Joanna and Susanna, who support him from their own means. He tells the parable of the sower and explains it: the seed is the word of God. His mother and brothers cannot reach him for the crowd, and he names as his family those who hear the word and do it. On the lake he stills a storm; on the far shore he frees a man possessed by Legion. Back across the water a woman touches the border of his garment and is healed, and Jairus's twelve-year-old daughter is raised.\n\nListen for the word “hear.” It comes nine times in vv. 8–21, and the teaching ends on hearers who keep the word and bring forth fruit with patience (v. 15) and on a family made of those who hear and do (v. 21).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Irenaeus names Luke, the companion of Paul, who also wrote Acts (Against Heresies 3.1.1), and Latter-day Saint readers accept him as author. Many modern scholars leave the writer unnamed (see Luke 1)."
+    },
+    {
+      "label": "Date of events",
+      "text": "The Galilean ministry, about AD 28–30. Only Luke names the women of vv. 2–3; Joanna appears again among the women at the empty tomb (24:10)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text reads “Gerasenes” in vv. 26 and 37, where the KJV has “Gadarenes” (see Matthew 8 for the place names), and it marks the physicians clause of v. 43 as a variant reading."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The towns and villages of Galilee; the lake; the country of the Gerasenes, “over against Galilee” (v. 26) on the eastern shore; then back across the water to the house of a synagogue ruler."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 13:1–23; Mark 4:1–25 (the sower; see Matthew 13); Matthew 12:46–50; Mark 3:31–35; Matthew 8:23–34; 9:18–26; Mark 4:35–5:43 (see Matthew 8, Matthew 9 and Mark 5). Restoration: the Joseph Smith Translation at vv. 1 and 23."
+    }
+  ],
+  "hermeneutics": "Women of means backed religious teachers in Jesus' world. Josephus, hostile to the Pharisees in this passage, says they had won over the women of Herod the Great's court, and when more than six thousand Pharisees refused an oath of loyalty and were fined, the wife of Herod's brother Pheroras paid the fine for them (Antiquities 17.2.4). Luke names a woman from the household of Herod's son: Joanna, wife of Chuza, the steward of Antipas (v. 3). She and the others “ministered unto him of their substance,” paying from their own purses.\n\nThe man of vv. 27–29 lives among the tombs. The Talmud lists the marks of a man out of his mind: he goes out alone at night, sleeps in a cemetery, and tears his clothes (b. Hagigah 3b). The rabbis there ask whether one might sleep among the dead on purpose, so that an impure spirit would rest on him. Luke's man wears no clothes, has no house and is driven into the wilderness. Healed, he is “clothed, and in his right mind,” and he sits at the feet of Jesus as a disciple would (v. 35; compare Mary in 10:39).\n\nOnly Luke has the spirits beg not to be sent “into the deep” (v. 31). The Greek is *abyssos*, and the footnote ties it to the bottomless pit of Revelation (9:1; 20:3). In 1 Enoch the angels who sinned are bound in the valleys of the earth until the judgment, and then “led off to the abyss of fire,” to torment and prison (1 Enoch 10:12–13). Legion's cry “torment me not” (v. 28) belongs to the same picture: the spirits know where they are bound and plead for time.",
+  "breakdown": [
+    {
+      "range": "8:1-3",
+      "label": "Through the villages: the Twelve and the women"
+    },
+    {
+      "range": "8:4-8",
+      "label": "The sower: he that hath ears to hear"
+    },
+    {
+      "range": "8:9-15",
+      "label": "The seed is the word of God"
+    },
+    {
+      "range": "8:16-18",
+      "label": "A lighted candle: take heed how ye hear"
+    },
+    {
+      "range": "8:19-21",
+      "label": "Mother and brethren: hear the word and do it"
+    },
+    {
+      "range": "8:22-25",
+      "label": "A storm on the lake: where is your faith?"
+    },
+    {
+      "range": "8:26-39",
+      "label": "Legion cast out: the man at the feet of Jesus"
+    },
+    {
+      "range": "8:40-48",
+      "label": "Jairus pleads; a woman touches his border"
+    },
+    {
+      "range": "8:49-56",
+      "label": "Maid, arise: the daughter raised"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "A sequence: the company on the road, teaching about hearing, then four mighty works. The last two are told one inside the other (see Mark 5).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "8:1-3",
+        "text": "The Twelve and the women on the road"
+      },
+      {
+        "label": "2",
+        "ref": "8:4-21",
+        "text": "Hearing the word: sower, candle, family"
+      },
+      {
+        "label": "3",
+        "ref": "8:22-39",
+        "text": "Power over the wind and Legion"
+      },
+      {
+        "label": "4",
+        "ref": "8:40-56",
+        "text": "A daughter of twelve; a woman of twelve years"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Jairus and the woman (vv. 41–56)",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "8:41-42",
+            "text": "Jairus begs: his only daughter, about twelve, is dying"
+          },
+          "close": {
+            "ref": "8:49-56",
+            "text": "Thy daughter is dead … Maid, arise"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "8:43-44",
+            "text": "Twelve years of bleeding: she touches his border"
+          },
+          {
+            "label": "B",
+            "ref": "8:45-48",
+            "text": "Who touched me? Daughter, thy faith hath made thee whole"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Hear:** *akouō* comes nine times in vv. 8–21 and once more in v. 50, when Jesus hears that the girl is dead.",
+      "**Saved:** *sōzō* comes four times: the devil takes the word “lest they should believe and be saved” (v. 12), the man “was healed” (v. 36), the woman is “made whole” (v. 48), and Jairus is told his daughter “shall be made whole” (v. 50).",
+      "**Twelve:** the Twelve go with Jesus (v. 1), the girl is about twelve, and the woman has bled twelve years (vv. 42–43). She is the only one he calls “Daughter” (v. 48)."
+    ]
+  },
+  "unit": {
+    "current": "works-faith",
+    "notes": [
+      "Luke rejoins Mark's order at the sower (v. 4) and follows Mark 4–5, leaving out the seed growing secretly, saving the mustard seed for 13:18–19, and moving the visit of Jesus' family to follow the parable. The subsection closes at v. 56; 9:1 opens the sending of the Twelve, who have been with him through these works (8:1).",
+      "**Looking back:** the woman made whole hears the words said to the woman at Simon's table (7:50), and Jairus's “one only daughter” matches the widow's only son (7:12)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "c. 1831–1833",
+      "text": "The Latter-day Saint edition's footnotes give two small revisions. In v. 1 the Twelve with Jesus become “the twelve who were ordained of him,” naming their calling as well as their presence. In v. 23 it is the disciples themselves who are filled with fear, where the KJV has the boat filling with water.",
+      "cite": "JST Luke 8:1, 23; Luke 8:1, footnote c; 8:23, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 12; 2 Nephi 28",
+      "date": "published 1830",
+      "text": "Alma explains the mysteries of God to Zeezrom in terms close to vv. 10 and 18: whoever hardens his heart receives the lesser portion of the word, and whoever does not is given the greater, until he knows the mysteries in full. The footnote to v. 18 points to Nephi's form of the rule: “unto him that receiveth I will give more,” while from those who say they have enough shall be taken away even what they have.",
+      "cite": "Alma 12:9–11; 2 Nephi 28:30; Luke 8:18, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "1 Nephi 8; Alma 32",
+      "date": "published 1830",
+      "text": "Two footnotes tie the parable's soils to Book of Mormon images. Beside those on the rock who believe for a while and fall away (v. 13) stands Lehi's dream, where some who had tasted the fruit grew ashamed and “fell away into forbidden paths.” Beside the seed that is the word of God (v. 11) stands Alma's sermon, which compares the word to a seed planted in the heart that swells if unbelief does not cast it out.",
+      "cite": "1 Nephi 8:28; Alma 32:28; Luke 8:11, footnote a; 8:13, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 29",
+      "date": "September 1830",
+      "text": "Footnote a to v. 30 sends readers to a revelation given at Fayette on where the devil and his angels came from. The devil rebelled, saying “Give me thine honor, which is my power,” and turned away a third part of the hosts of heaven, who were thrust down with him. A place was prepared for them from the beginning, which the revelation calls hell, and Legion's many spirits plead not to be sent to such a place (v. 31).",
+      "cite": "D&C 29:36–38; Luke 8:30, footnote a"
+    },
+    {
+      "group": "jewish",
+      "source": "Book of Jubilees",
+      "date": "2nd century BC",
+      "text": "Jubilees tells how unclean demons began to lead Noah's grandsons astray. Noah prays that God will imprison them “in the place of condemnation,” but Mastema, chief of the spirits, asks that some be left to serve him, and God lets a tenth remain on earth while nine parts go down. Legion makes a plea of the same kind, not to be sent into the deep (v. 31), and is let go into the swine instead.",
+      "cite": "Jubilees 10:1–11"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, The Synoptic Gospels",
+      "date": "1909",
+      "text": "Montefiore takes the women of vv. 1–3 as evidence that in his relations with women, and in his effect on them, Jesus was highly original, and he finds support in Mark 15:41. He sees “no reason to identify” Mary Magdalene with the sinner of the story before (7:37), against a long Western habit (see Luke 7).",
+      "cite": "The Synoptic Gospels, vol. 2, p. 907"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Tertullian finds the rich women who ministered of their substance, among them the wife of the king's steward, foretold by Isaiah: “Rise up, ye women that are at ease” (Isaiah 32:9). The Lord called them, he says, to prove them first as disciples and then as helpers, and they followed him in labor and served him in hope.",
+      "cite": "Against Marcion 4.19"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "To Marcion, who would not have Christ ignorant, Tertullian answers that “Who touched me?” (v. 45) is asked the way God asked Adam where he was: to draw out faith and try fear, not to learn. He adds that the woman's flow came from long ill health, not the natural flow the law had in view, so her touch discerned the law instead of breaking it.",
+      "cite": "Against Marcion 4.20"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, On the Work of Monks",
+      "date": "c. AD 401",
+      "text": "Defending monks who worked with their hands, Augustine cites these women as a pattern for the Church. Faithful women with earthly goods went with the apostles and ministered to them of their substance, he says, after the Lord's own example in vv. 2–3. He reads Paul's right to “lead about a sister, a wife” in that light (1 Corinthians 9:5).",
+      "cite": "On the Work of Monks 5–6"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyril of Alexandria, Commentary on Luke",
+      "date": "c. AD 430",
+      "text": "Cyril sees the demons that once received honor in temples reduced to begging for a herd of swine. If they have no power even over swine without leave, he reasons, they cannot harm those whom Christ has sealed. Jesus asked the spirit's name, he adds, for our instruction, not his own.",
+      "cite": "Commentary on Luke, Sermon 44 (Payne Smith, 1859)"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Philostratus, Life of Apollonius",
+      "date": "c. AD 220",
+      "text": "Philostratus tells how the sage Apollonius of Tyana met a young man at Athens possessed by a demon, which cried out like someone being branded or racked and promised to leave. Apollonius ordered it to give a sign that all could see, and a statue in the king's portico fell. The youth came to himself and put on the philosopher's cloak, as the healed man of v. 35 sits clothed at the feet of Jesus.",
+      "cite": "Life of Apollonius 4.20 (trans. Conybeare, 1912)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "Luke 8 (KJV/LDS edition, churchofjesuschrist.org study page HTML, Dec 2026): heading, footnotes 1c, 2a, 10a, 11a, 13a, 15a, 15c, 16a, 17a, 18a, 21a, 23a, 28a, 30a, 31a, 39a, 43a, 44a, 46a, 48a, 53a; JST Luke 8:1, 23",
+      "SBL Greek New Testament (MorphGNT SBLGNT) via scripts/tools/grk.py; KJV via scripts/tools/showv.py",
+      "Josephus, Antiquities 17.2.4 (Whiston, Project Gutenberg)",
+      "b. Hagigah 3b (Sefaria, William Davidson edition)",
+      "1 Enoch 10:12–13, trans. R. H. Charles (Wikisource, The Book of Enoch)",
+      "Jubilees 10:1–11, trans. R. H. Charles (pseudepigrapha.com)",
+      "C. G. Montefiore, The Synoptic Gospels (1909), vol. 2, p. 907 (archive.org cu31924092360480)",
+      "Tertullian, Against Marcion 4.19–20 (ANF 3, newadvent 03124)",
+      "Augustine, On the Work of Monks 5–6 (NPNF 1/3, newadvent 1314)",
+      "Cyril of Alexandria, Commentary on Luke, Sermon 44 (trans. R. Payne Smith, 1859, tertullian.org)",
+      "Philostratus, Life of Apollonius 4.20 (trans. F. C. Conybeare, 1912, via livius.org)",
+      "Alma 12:9–11; 2 Nephi 28:30; 1 Nephi 8:28; Alma 32:28; D&C 29:36–38 with section heading (showv.py; churchofjesuschrist.org)"
+    ],
+    "checks": [
+      "VERIFIED (grk.py --book Luke): akouō 10 in Luke 8 — 9 in 8:8–21 (8:8×2, 10, 12, 13, 14, 15, 18, 21) and 8:50; sōzō 4 (8:12, 36, 48, 50); pistis 2 (8:25, 48); thygatēr 3 (8:42, 48, 49); dōdeka 3 (8:1, 42, 43); logos 5 (8:11, 12, 13, 15, 21); monogenēs at 8:42 and 7:12.",
+      "VERIFIED (SBLGNT): Gerasenes at 8:26, 37 (KJV Gadarenes); the physicians clause of 8:43 printed with variant marks; abyssos at 8:31.",
+      "VERIFIED (KJV, showv): 8:1–56; 7:12, 50; 10:39; 24:10; 13:18–19; Mark 3:31–35; 4:14, 26–29; 5:15; 15:41; 1 Corinthians 9:5; Isaiah 32:9. 'Daughter' addressed only to the woman (8:48); 8:42, 49 are 'daughter' of Jairus.",
+      "VERIFIED (churchofjesuschrist.org): JST 8:1 '… and the twelve who were ordained of him, were with him,'; JST 8:23 '… and they were filled with fear, and were in danger.'; footnotes 11a Alma 32:28, 13a 1 Ne. 8:28, 18a 2 Ne. 28:30, 31a GR abyss (Rev 9:1; 20:3).",
+      "VERIFIED (showv): Alma 12:9–11 (lesser and greater portion of the word; mysteries in full; Zeezrom is addressed, Alma 12:1); 2 Nephi 28:30 'unto him that receiveth I will give more'; 1 Nephi 8:28 'fell away into forbidden paths'; Alma 32:28.",
+      "VERIFIED (showv; section heading): D&C 29:36–38 ('Give me thine honor, which is my power'; a third part of the hosts; thrust down; a place prepared, hell); D&C 29 heading: Fayette, New York, September 1830; Luke 8:30 footnote a D&C 29:36. CLASH: D&C 29:36 is used in isaiah-014, ezekiel-028 and job-001 for Lucifer's fall; here only for the footnote's link to Legion.",
+      "VERIFIED (Whiston): Antiquities 17.2.4 — Pharisees had the favor of the women of the court; above six thousand refused the oath; Pheroras's wife paid their fine. Josephus is hostile to them here.",
+      "VERIFIED (Sefaria): b. Hagigah 3b — the shoteh goes out alone at night, sleeps in a cemetery, rends his garment; the objection that he may sleep there so that an impure spirit rests on him.",
+      "VERIFIED (Wikisource, Charles): 1 Enoch 10:12–13, bound in the valleys of the earth till judgment, 'led off to the abyss of fire: (and) to the torment and the prison'.",
+      "VERIFIED (pseudepigrapha.com, Charles): Jubilees 10:1–11 — demons lead Noah's sons' sons astray; 'in the place of condemnation'; Mastema asks that some remain; a tenth remain, nine parts descend. Jubilees' 2nd-century BC date is standard.",
+      "VERIFIED (archive.org): Montefiore vol. 2 p. 907 — 'highly original' in his relations with women; Mark 15:41; 'There is no reason to identify her with the sinner of the preceding section.'",
+      "VERIFIED (newadvent): Tertullian AM 4.19 (wife of the king's steward; Isaiah 32:9 'Rise up, you women that are at ease'; proved first as disciples, then as assistants and helpers; labour and hope). AM 4.20 ('Who touched me?' like 'Adam, where are you?'; to challenge her faith and try her fear; her flow from disordered health, not natural functions; she discerned the law instead of breaking it). Augustine, Work of Monks 5–6 (faithful women with earthly substance ministered to the apostles, after the Lord's example; 1 Cor 9:5).",
+      "VERIFIED (tertullian.org, Payne Smith): Cyril Sermon 44 — demons once honored in temples beg for swine; no power over swine, so none over those Christ has sealed; the name asked for our instruction.",
+      "VERIFIED (livius.org, Conybeare): Philostratus, Apollonius 4.20 — Athenian youth; demon cries like those branded or racked; ordered to give a visible sign; statue in the royal portico falls; youth takes the philosopher's cloak.",
+      "CLASH CHECK (content/): mark-005 holds the Legion and Jairus material (Bava Kamma 7:7 on pigs, the Tenth Legion, Leviticus 15 and Numbers 19 impurity, Zavim, the intercalation, Joseph Smith's 5 January 1841 discourse on the swine, Irenaeus, Jerome, Bede, Acts of Pilate, Macarius) — none reused, and the 1841 discourse was dropped from this file for that reason; matthew-008 holds the storm, Gerasa/Gergesa and Origen; matthew-009 holds Jairus and the woman (pipers, Eusebius on the Paneas statue, Philostratus 4.45); matthew-013 holds the sower (mashal, Varro, D&C 86/101); luke-002 uses AM 4.19 only for the census remark; leviticus-016 uses 1 Enoch 10:4–8 (Azazel), so 10:12–13 is used here; genesis-010/011 use Jubilees 10:18–34 (10:1–11 here); proverbs-009 uses Alma 12:11 for hell; proverbs-004 uses 1 Nephi 8:28 for Proverbs 4. b. Hagigah 3b, Antiquities 17.2.4 on Pheroras's wife, AM 4.20, Work of Monks, Cyril Sermon 44 and Philostratus 4.20 appear nowhere else in content/.",
+      "REVIEWER NOTE: the women of 8:1–3 are the distinctive episode and get the hermeneutics' first paragraph and three traditions; the shared episodes (sower, family, storm, Legion, Jairus) are pointed to Matthew 8, 9, 13 and Mark 5."
+    ]
+  }
+}
