@@ -1,0 +1,226 @@
+{
+  "book": "Philemon",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Paul, a prisoner, writes with Timothy to Philemon, to Apphia and Archippus, and to the church that meets in Philemon's house. He thanks God for Philemon's love, which has refreshed the hearts of the saints. Then he makes a request. He could command, but for love's sake he appeals, as Paul the aged, for his son Onesimus, whom he begot in his bonds. Once unprofitable, Onesimus is now profitable, a play on his name, which means “useful.” Perhaps he left for a season so that Philemon might receive him forever, not now as a servant but as a brother beloved. Whatever he owes, Paul will repay, and he signs the promise with his own hand.\n\nNotice that Paul never gives an order. He asks, hints and offers to pay, and leaves the choice to Philemon, so that his kindness is given “willingly” and not of necessity (v. 14).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Paul, a prisoner, with Timothy (v. 1). Paul's authorship is not disputed, and the Muratorian list already counts the letter among his."
+    },
+    {
+      "label": "Date written",
+      "text": "From prison. Tradition places it at Rome about AD 60–62, with Colossians and Ephesians (so the Bible Dictionary); many scholars prefer an imprisonment at Ephesus about AD 54–55, and some Caesarea."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Verse 11 puns on Onesimus (“useful”): *achrēstos*, unprofitable, and *euchrēstos*, profitable. Verse 20 may pun again (*onaimēn*, “let me have joy”). The SBL text calls Apphia “the sister” (v. 2)."
+    },
+    {
+      "label": "First audience",
+      "text": "Philemon, apparently a householder at Colossae; Apphia, perhaps his wife; Archippus, told in Colossians 4:17 to fulfil his ministry; and the church in the house (v. 2). Colossians 4:9 calls Onesimus “one of you.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Onesimus, Philemon's slave, had left his master and may have wronged him (v. 18). He met Paul in prison and became a believer. Paul sends him back, apparently with Tychicus (Colossians 4:7–9)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Colossians 4:7–17 names the same companions, Epaphras, Mark, Aristarchus, Demas and Luke (vv. 23–24), with Onesimus and Archippus. Compare 2 Timothy 4:10–11."
+    }
+  ],
+  "hermeneutics": "Slaves were common in Roman households, and many bore names that praised their usefulness; Onesimus, “useful” or “beneficial,” was such a name. A slave who left without leave was a *fugitivus*, a runaway, and could be punished severely. Roman jurists, though, drew a line. Ulpian reports the view that a slave who goes to a friend of his master to get him to intercede is not a runaway, and Paulus says the same even if the slave means not to return without pardon (Digest 21.1.17.4; 21.1.43.1). Some scholars therefore suggest that Onesimus sought out Paul as such a friend, rather than simply running away. The letter itself says only that he “departed for a season” (v. 15).\n\nA letter of Pliny the Younger shows how such an appeal was made. A freedman who had offended his patron Sabinianus came to Pliny in tears and begged him to intercede. Pliny pleads, “Concede something to his youth, to his tears,” though he fears that joining his entreaties to the man's might seem “rather to compel than request” (Letters 9.21). A later note thanks Sabinianus for taking the man back (9.24).\n\nPaul writes in the same form, but he asks for more than pardon. Philemon is to receive Onesimus “as myself” (v. 17) and as a brother “both in the flesh, and in the Lord” (v. 16). And the request is not private. It is addressed to the house church too (v. 2), so Philemon would answer it in front of his congregation.",
+  "breakdown": [
+    {
+      "range": "1:1-3",
+      "label": "Greeting: to Philemon and the church in his house"
+    },
+    {
+      "range": "1:4-7",
+      "label": "Thanksgiving: love that has refreshed the saints"
+    },
+    {
+      "range": "1:8-12",
+      "label": "The appeal: my son Onesimus, begotten in my bonds"
+    },
+    {
+      "range": "1:13-16",
+      "label": "Not now as a servant: a brother beloved"
+    },
+    {
+      "range": "1:17-20",
+      "label": "Receive him as myself: put it on my account"
+    },
+    {
+      "range": "1:21-25",
+      "label": "Closing: confidence, a lodging and greetings"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: Philemon has “refreshed” the hearts of the saints (v. 7), and Paul asks him to “refresh” his heart too (v. 20). The appeal sits between.",
+    "frame": {
+      "open": {
+        "ref": "1:7",
+        "text": "“The bowels of the saints are refreshed by thee, brother”"
+      },
+      "close": {
+        "ref": "1:20",
+        "text": "“Yea, brother … refresh my bowels in the Lord”"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "1:8-9",
+        "text": "I might enjoin thee, yet for love's sake I beseech"
+      },
+      {
+        "label": "B",
+        "ref": "1:10-11",
+        "text": "My son Onesimus: once unprofitable, now profitable"
+      },
+      {
+        "label": "C",
+        "ref": "1:12",
+        "text": "Sent back to you: mine own bowels"
+      },
+      {
+        "label": "D",
+        "ref": "1:13-14",
+        "text": "Without thy mind would I do nothing"
+      },
+      {
+        "label": "E",
+        "ref": "1:15-16",
+        "text": "Not now as a servant, but a brother beloved"
+      },
+      {
+        "label": "F",
+        "ref": "1:17-19",
+        "text": "Receive him as myself; I will repay it"
+      }
+    ],
+    "notes": [
+      "**Heart:** *splanchna*, “bowels,” the seat of affection, comes three times (vv. 7, 12, 20), and in v. 12 Onesimus himself is Paul's heart.",
+      "**Refresh:** *anapauō* opens and closes the frame (vv. 7, 20), each time with the address “brother.”",
+      "**Brother and servant:** *adelphos* comes in vv. 1, 7, 16 and 20, and *doulos* (servant, slave) only in v. 16, twice, where it is outranked.",
+      "**Partner:** the *koinōnia*, “communication,” of Philemon's faith (v. 6) returns when Paul asks to be counted a *koinōnos*, “partner” (v. 17)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "appeal"
+    ],
+    "notes": [
+      "Philemon is one unit and the shortest of Paul's letters, 334 words in the SBL Greek text. It follows the usual letter form: greeting (vv. 1–3), thanksgiving (vv. 4–7), the appeal (vv. 8–22) and greetings (vv. 23–25).",
+      "**Looking back:** Colossians 4:9 sends Onesimus home as “a faithful and beloved brother,” and Colossians 3:22–4:1 addresses servants and masters. **Looking forward:** Ignatius of Antioch later names an Onesimus as bishop of Ephesus (see Traditions)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; Bible Dictionary",
+      "date": "1979",
+      "text": "The edition heads the letter “The gospel changes a servant into a brother.” The Bible Dictionary calls it a private letter about Onesimus, a slave who had robbed his master and run away to Rome, where Paul converted him. Paul sent him back to Colossae with Tychicus and asked that he be forgiven and received as a fellow Christian. The footnote on “a brother beloved” (v. 16) links the Topical Guide on brotherhood and sisterhood.",
+      "cite": "Philemon heading; 1:16, footnote a; Bible Dictionary, “Pauline Epistles”"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants",
+      "date": "1833; 1835",
+      "text": "Two Latter-day Saint texts of the 1830s pull different ways. A revelation of December 1833, given as mobs drove the Saints from Jackson County, Missouri, says it is not right for anyone to be “in bondage one to another.” A declaration on government adopted at Kirtland in 1835, when Saints were accused of stirring up slaves, says it is not right to preach to or baptize slaves against their masters' will or to make them dissatisfied. Like Paul, the 1835 text leaves the master's consent in place; the 1833 revelation states a principle against bondage itself.",
+      "cite": "D&C 101:79; 134:12"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, General Smith's Views of the Powers and Policy of the Government",
+      "date": "1844",
+      "text": "In his platform for president, Joseph Smith proposed ending slavery by 1850 through gradual emancipation, paying slaveholders from the sale of public lands in the West. A report of his views that May said he recognized the curse and iniquity of slavery but opposed the abolitionists' methods. His plan met the problem Paul faced in vv. 18–19, the owner's loss, by offering to pay it.",
+      "cite": "Joseph Smith, Views (Nauvoo, 1844), Joseph Smith Papers, historical introduction"
+    },
+    {
+      "group": "jewish",
+      "source": "Wisdom of Ben Sira (Sirach)",
+      "date": "c. 180 BC",
+      "text": "Ben Sira's advice on slaves is both harsh and humane. He recommends work and correction for a bad servant, then adds: “If thou have a servant, entreat him as a brother.” If you treat him badly and he runs away, he asks, which way will you go to seek him? Paul goes further: the returned servant is to be received as a brother in the Lord.",
+      "cite": "Sirach 33:24–31 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Gittin",
+      "date": "compiled c. 500",
+      "text": "The law of Moses forbids handing an escaped slave back to his master (Deuteronomy 23:15–16; see Deuteronomy 23). The Talmud tells of a slave who fled from abroad into the Land of Israel. When the master followed, Rabbi Ami told him to accept a promissory note for the slave's value and write him a bill of freedom, or lose him altogether. Paul sends Onesimus back, but with his own written promise to pay (v. 19).",
+      "cite": "b. Gittin 45a (William Davidson ed., Sefaria; paraphrased)"
+    },
+    {
+      "group": "jewish",
+      "source": "Philo of Alexandria, Every Good Man Is Free",
+      "date": "c. AD 20–40",
+      "text": "Philo says of the Essenes that “there is not a single slave among them.” They condemn masters, he reports, as unjust and impious, because nature brought up all people equally, like a mother, as true brothers. Their refusal of slavery was rare in the ancient world; Paul's letter accepts the household as it is while redefining the relationship inside it.",
+      "cite": "Philo, Every Good Man Is Free 79 (trans. Yonge)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ignatius of Antioch, To the Ephesians; John Knox",
+      "date": "c. 110; 1935",
+      "text": "Writing to Ephesus on his way to martyrdom, Ignatius praises its bishop Onesimus, “a man of inexpressible love.” The American scholar John Knox proposed in 1935 that this was Philemon's Onesimus, freed and grown old, and that he gathered Paul's letters at Ephesus, which would explain why so short a private note survived. Knox also argued that Archippus, not Philemon, was the owner. Since Onesimus was a common name, most scholars find the link possible but unproven.",
+      "cite": "Ignatius, Ephesians 1 (ANF 1); Knox, Philemon Among the Letters of Paul (1935)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ignatius of Antioch, To Polycarp",
+      "date": "c. 110",
+      "text": "Ignatius tells Polycarp not to despise slaves, but says they should serve all the more for the glory of God, to win a better freedom from him. “Let them not long to be set free at the public expense,” he writes, lest they become slaves of their own desires. The warning implies that some churches already used common funds to buy members' freedom.",
+      "cite": "Ignatius, To Polycarp 4 (ANF 1)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Muratorian list",
+      "date": "c. 200",
+      "text": "The Muratorian list names one letter to Philemon among Paul's letters to individuals, with Titus and two to Timothy. They were written out of personal affection, it says, yet are held sacred in the church's esteem. A short note about one slave had already become scripture.",
+      "cite": "Muratorian fragment (trans. Metzger)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Philemon",
+      "date": "c. 400",
+      "text": "Chrysostom reports that some thought the letter superfluous, since it asks a small matter for one man. He answers with its lessons: Christians must not give up on slaves even when they have done great wrong, and “we ought not to withdraw slaves from the service of their masters,” lest the faith be blasphemed as overturning society. His reading kept the household order and stressed the slave's worth.",
+      "cite": "Chrysostom, Homilies on Philemon, Argument (NPNF1 13)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Thornton Stringfellow, A Brief Examination of Scripture Testimony on the Institution of Slavery",
+      "date": "1850",
+      "text": "Defenders of American slavery made Philemon a proof text. Stringfellow, a Virginia Baptist minister, added it to the 1850 edition of his defense of slavery, describing Onesimus as a runaway whom Paul returned to his master. He contrasted Paul with the abolitionists and claimed the letter alone showed slavery was no sin in God's sight. The edition appeared the year Congress passed the Fugitive Slave Act.",
+      "cite": "Stringfellow, A Brief Examination (Washington, 1850 ed.; paraphrased)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Albert Barnes, An Inquiry into the Scriptural Views of Slavery",
+      "date": "1846",
+      "text": "Opponents of slavery read the same letter the other way. Barnes, a Philadelphia Presbyterian minister, argued that Paul had no civil power, guard or sheriff to force Onesimus back, and that nothing shows he was sent against his will. Verse 16, receiving him no longer as a servant but as a brother, made it impossible to keep him as mere property; Barnes even doubted that Onesimus had been a slave at all.",
+      "cite": "Barnes, An Inquiry into the Scriptural Views of Slavery (1846), pp. 318–330"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament via scripts/tools/grk.py --book Phlm",
+      "Latter-day Saint edition, Philemon heading and footnotes; Bible Dictionary, ‘Pauline Epistles’ (churchofjesuschrist.org, Dec 2026)",
+      "Joseph Smith Papers, ‘General Smith's Views of the Powers and Policy of the Government of the United States’, historical introduction (josephsmithpapers.org)",
+      "Digest 21.1.17.4 and 21.1.43.1 (Latin, droitromain; Scott 1932 translation consulted, paraphrased only); Pliny, Letters 9.21, 9.24 (Melmoth/Bosanquet, Project Gutenberg 2811)",
+      "Sirach 33:24–31 (KJV Apocrypha, Project Gutenberg 124); b. Gittin 45a (Sefaria, William Davidson ed.); Philo, Every Good Man Is Free 79 (Yonge, earlychristianwritings.com)",
+      "Ignatius, Ephesians 1 and To Polycarp 4 (newadvent 0104, 0110); Muratorian fragment (earlychristianwritings.com, Metzger); Chrysostom, Homilies on Philemon, Argument (newadvent 23090)",
+      "Stringfellow, A Brief Examination of Scripture Testimony on the Institution of Slavery (Washington, 1850; archive.org briefexamination00stri_1); Barnes, An Inquiry into the Scriptural Views of Slavery (1846; archive.org inquiryintoscrip00barn)",
+      "Secondary: summaries of J. Knox, Philemon Among the Letters of Paul (1935; rev. 1959), and of the amicus domini proposal (P. Lampe, B. Rapske)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Phlm): 334 words; σπλάγχνα vv. 7, 12, 20; ἀναπαύω vv. 7, 20; ἀδελφός vv. 1, 7, 16, 20; δοῦλος twice in v. 16; κοινωνία v. 6, κοινωνός v. 17; ἄχρηστον/εὔχρηστον v. 11; ὀναίμην v. 20; ἀδελφῇ v. 2; πρεσβύτης v. 9; v. 12 without ‘thou therefore receive him’; v. 25 without ἀμήν.",
+      "VERIFIED (KJV/LDS text, showv.py): Philemon 1:1–25; Colossians 3:22; 4:1, 7–17; 2 Timothy 4:10–11; Deuteronomy 23:15–16; D&C 101:79; 134:12.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘The gospel changes a servant into a brother.’; footnotes 2a Col. 4:17; 10a Col. 4:9; 16a TG Brotherhood and Sisterhood; 23a Col. 1:7; 4:12; 24a Col. 4:14; 2 Tim. 4:10; no JST change. Bible Dictionary ‘Pauline Epistles’: Philemon ‘a private letter about Onesimus, a slave who had robbed his master, Philemon, and run away to Rome’, sent back to Colosse with Tychicus, to be ‘received back as a fellow Christian’; dated with the Roman captivity (AD 60, 62).",
+      "VERIFIED (online primary texts, Dec 2026): Digest 21.1.17.4 ‘ad amicum, quem ad precandum perduceret’ not a fugitive; 21.1.43.1 ‘Qui ad amicum domini deprecaturus confugit, non est fugitivus’; Pliny 9.21 (freedman ‘threw himself at my feet’; ‘Concede something to his youth, to his tears’; ‘seem rather to compel than request’), 9.24; Sirach 33:31 ‘If thou have a servant, entreat him as a brother’, ‘which way wilt thou go to seek him?’; Gittin 45a (R. Ami: promissory note for his value, bill of manumission); Philo Prob. 79 ‘there is not a single slave among them’, they condemn masters; Ignatius Eph. 1 ‘through Onesimus, a man of inexpressible love, and your bishop in the flesh’; Pol. 4 ‘Let them not long to be set free [from slavery] at the public expense’; Muratorian (Philemon, Titus, two to Timothy, held sacred); Chrysostom Argument (superfluous; ‘we ought not to withdraw slaves from the service of their masters’; blasphemed); Stringfellow 1850 (Philemon left out of the original essay; Onesimus ‘a runaway slave’ returned with ‘a most affectionate letter’; contrast with ‘our abolition brethren’; slavery not sin ‘in the sight of God’); Barnes pp. 323–324 (no civil authority, guard or sheriff; no evidence he was sent against his inclination); JSP introduction (phase out slavery by 1850, compensation from public lands; May 1844 report: ‘the curse and iniquity of slavery’, opposed the abolitionists' methods).",
+      "SECONDARY: Knox's hypothesis (Archippus as owner, the bishop Onesimus, collection of Paul's letters at Ephesus, the ὀναίμην echo in Ignatius Eph. 2) from reference summaries; the amicus domini reading of Onesimus (Lampe, Rapske); Onesimus as a common slave name; the place and dates of the imprisonment; the Fugitive Slave Act (September 1850); Stringfellow's and Barnes's churches; the accusation context of D&C 134 (from its heading, 17 August 1835) and D&C 101 (16–17 December 1833); dates of Sirach, Philo's treatise, Ignatius and the Muratorian list.",
+      "CLASH CHECK (grep content/, Dec 2026): no other file mentions Onesimus, Knox, Stringfellow, Albert Barnes's Inquiry, Pliny 9.21/9.24, Digest 21.1, Philo Prob. 79, Sirach 33:31, Ignatius To Polycarp 4, Gittin 45a or Joseph Smith's 1844 Views. luke-015 uses Sirach 33:19–23 only. deuteronomy-023 treats Deut 23:15–16 with Philo, Virtues 124 and Hammurabi; here a pointer and Gittin 45a instead. 2-chronicles-028 uses D&C 101:79 for Israelite bondage; here with 134:12 for a different point. Other Digest passages (9.2.27.14; 48.6.7; 49.6.1) and Pliny letters (2.6; 4.22; 10.96) appear elsewhere. colossians-001 (draft present) does not treat Onesimus; Colossians 4 should point here."
+    ]
+  }
+}
