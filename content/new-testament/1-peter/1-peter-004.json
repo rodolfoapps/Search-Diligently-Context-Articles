@@ -1,0 +1,225 @@
+{
+  "book": "1 Peter",
+  "chapter": 4,
+  "status": "draft",
+  "overview": "Since Christ suffered in the flesh, the saints are to arm themselves with the same mind and live no longer to the lusts of men. They spent enough of the past in lasciviousness, revellings and idolatry, and their old companions think it strange that they no longer run with them. All will give account to him who judges the quick and the dead, and for this cause the gospel was preached also to them that are dead. The end of all things is at hand: be sober, keep fervent charity, use hospitality, minister gifts as good stewards.\n\nThey are to think the fiery trial no strange thing and to rejoice as partakers of Christ's sufferings. One who suffers as a murderer or a thief has no glory; one who suffers as a Christian need not be ashamed. Judgment begins at the house of God, so those who suffer commit their souls to a faithful Creator.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Simon Peter by the letter's own claim (1:1). For the traditional view and the view of a later writer in Peter's name, see 1 Peter 1."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text lacks “for us” (v. 1) and the second half of verse 14, and reads “glorify God in this name” (v. 16). “Fiery trial” renders a word found elsewhere only in Revelation 18:9, 18."
+    },
+    {
+      "label": "First audience",
+      "text": "The churches of Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1). Verses 3–4 describe converts from paganism whose former companions now find them strange."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "No narrative. The letter names no particular persecution; the danger is reproach for the name of Christ (v. 14) and suffering “as a Christian” (v. 16)."
+    }
+  ],
+  "hermeneutics": "About AD 111–112, Pliny the Younger governed Bithynia, one of the provinces named in 1:1, and wrote to Trajan about people brought before him as Christians. Those who denied it proved it by calling on the gods, offering wine and incense before the emperor's statue and reviling Christ, which, he had heard, real Christians could not be forced to do; some said they had left the faith twenty years before. Trajan answered that Christians were not to be sought out and that anonymous accusations were not to be received. Pliny wrote a generation or more after Peter, but his letter shows how being “reproached for the name of Christ” (v. 14) and suffering “as a Christian” (v. 16) could end before a governor in this very region (see Acts 11 for Pliny's question whether the name itself was a crime).\n\nVerses 3–4 list what the converts had left: lasciviousness, lusts, excess of wine, revellings, banquetings and abominable idolatries. In Greek writers “revellings” (*kōmoi*) were, as Thayer's lexicon describes them, the nightly processions of half-drunken men through the streets in honour of Bacchus or some other god, and “banquetings” (*potoi*) were drinking parties. Such feasts were part of civic and religious life, so dropping out of them was seen and noticed. The neighbours “think it strange” (v. 4), and Peter uses the same verb when he tells the saints to think the fiery trial no strange thing (v. 12): the surprise runs both ways.",
+  "breakdown": [
+    {
+      "range": "4:1-2",
+      "label": "Arm yourselves: the same mind as Christ"
+    },
+    {
+      "range": "4:3-5",
+      "label": "The time past: revellings, and an account to the Judge"
+    },
+    {
+      "range": "4:6",
+      "label": "The gospel preached also to them that are dead"
+    },
+    {
+      "range": "4:7-11",
+      "label": "The end is at hand: charity, hospitality and stewardship"
+    },
+    {
+      "range": "4:12-16",
+      "label": "The fiery trial: suffering as a Christian"
+    },
+    {
+      "range": "4:17-19",
+      "label": "Judgment at the house of God: a faithful Creator"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Three movements, each closing with God: the mind of Christ and the judgment of the quick and the dead, life in the last days ending in a doxology, and the fiery trial ending in trust in the Creator. Verse 6 closes a frame that opened at 3:18.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "4:1-6",
+        "text": "Done with the old life: account given to the Judge of the living and dead"
+      },
+      {
+        "label": "2",
+        "ref": "4:7-11",
+        "text": "The end at hand: love, gifts, and glory to God through Christ"
+      },
+      {
+        "label": "3",
+        "ref": "4:12-19",
+        "text": "The fiery trial: rejoice, be unashamed, commit your souls to God"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Flesh and spirit (3:18–4:6)",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "3:18",
+            "text": "“Being put to death in the flesh, but quickened by the Spirit”"
+          },
+          "close": {
+            "ref": "4:6",
+            "text": "“Judged … in the flesh, but live … in the spirit”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "3:19-22",
+            "text": "The spirits in prison; baptism; Christ exalted"
+          },
+          {
+            "label": "B",
+            "ref": "4:1-5",
+            "text": "Christ suffered in the flesh; arm yourselves with the same mind"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Flesh and spirit:** the same pair of words, flesh and spirit, stands in 3:18 and 4:6, so the preaching to the spirits and the gospel preached to the dead are best read together.",
+      "**Amen:** the doxology of verse 11 ends with “Amen,” as if the letter might close; “Beloved” (v. 12) starts again, and a second doxology comes at 5:11."
+    ]
+  },
+  "unit": {
+    "current": "dead-preached",
+    "notes": [
+      "Verses 1–6 finish the thought begun at 3:18, and “the end of all things is at hand” (v. 7) begins a short set of rules for church life. Verses 12–19 return to suffering, now sharper, with Christ's sufferings and coming glory (v. 13) looking on to the elders who share both (5:1).",
+      "**Looking back:** see 1 Peter 3 for the spirits in prison and the early readings of Christ's descent, Proverbs 10 for charity that covers sins (v. 8), and Proverbs 11 and Ezekiel 9 for judgment beginning at God's house (vv. 17–18). **Looking ahead:** 1 Peter 5 turns to the elders."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1830–1833",
+      "text": "Joseph Smith's revision puts verse 6 in the present tense, so that the gospel “is” preached to the dead, and ends the verse with their living in the spirit according to the will of God. It also addresses verse 7 to the readers (“But to you”) and in verse 8 says that charity prevents, rather than covers, a multitude of sins. The present tense fits D&C 138:57, where faithful elders go on preaching among the dead after they die.",
+      "cite": "JST 1 Peter 4:1–2, 6–8 (Latter-day Saint edition footnotes); D&C 138:57"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph F. Smith, vision of the redemption of the dead",
+      "date": "3 October 1918",
+      "text": "The 1918 vision quotes verse 6 twice: once as President Smith read it (v. 10), and again at the end of what the messengers taught the dead (vv. 33–34). Those teachings are faith in God, repentance, vicarious baptism for the remission of sins and the gift of the Holy Ghost by the laying on of hands, so that the dead “might be judged according to men in the flesh.” In the vision, verse 6 means the dead hear the same gospel as the living, with ordinances done for them by proxy (see 1 Corinthians 15 for baptism for the dead).",
+      "cite": "D&C 138:10, 33–34; 1 Peter 4:6e footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 76, 88 and 137",
+      "date": "1832–1836",
+      "text": "Joseph Smith's vision of the degrees of glory takes verse 6's words for the spirits kept in prison whom the Son visited, who received not the testimony of Jesus in the flesh but afterwards received it; they inherit the terrestrial glory (D&C 76:73–74). D&C 88:99 places those who received their part in that prison at the second trump. In 1836 D&C 137:7–9 added that those who died without the gospel but would have received it are heirs of the celestial kingdom, judged by the desire of their hearts.",
+      "cite": "D&C 76:72–74; 88:99; 137:7–9; 1 Peter 4:6e footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Times and Seasons, editorial on baptism for the dead",
+      "date": "15 April 1842",
+      "text": "An editorial signed “Ed.” in the Nauvoo Times and Seasons, written while Joseph Smith edited the paper, ended its case for baptism for the dead with the words of Peter in verses 3 and 6. A view of these things, it said, “places the human family upon an equal footing” and justifies the ways of God to man. The same editorial's reading of 3:19–20, that Christ went to bring the prisoners out, is discussed in Isaiah 42.",
+      "cite": "Times and Seasons 3 (15 April 1842): 759–761 (Joseph Smith Papers)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Shepherd of Hermas",
+      "date": "2nd century",
+      "text": "Hermas is told that the apostles and teachers who preached the name of the Son of God, after they fell asleep, preached also to those who had fallen asleep before them and gave them the seal. The seal is the water: “they descend into the water dead, and they arise alive.” Clement of Alexandria quoted the passage when he argued for preaching in Hades (see 1 Peter 3).",
+      "cite": "Shepherd of Hermas, Similitude 9.16 (ANF 2, newadvent)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus held that the Lord descended into the regions beneath the earth, preaching his advent there also and declaring the remission of sins received by those who believe in him. He meant the righteous, the prophets and the patriarchs who had foretold his coming. His reading limits the hearers to the faithful dead.",
+      "cite": "Irenaeus, Against Heresies 4.27.2 (ANF 1, newadvent)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Gospel of Peter",
+      "date": "2nd century",
+      "text": "In the Gospel of Peter, as two figures lead the risen Lord from the tomb, a voice from heaven says, “You have preached to them that sleep,” and an answer comes from the cross: “Yea.” Here the preaching to the dead has become part of the Easter story itself. For the guards at the tomb in the same text, see Matthew 28.",
+      "cite": "Gospel of Peter 10 (ANF 9, newadvent)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Scorpiace",
+      "date": "early 3rd century",
+      "text": "Against Christians who thought martyrdom could be avoided, Tertullian cited Peter's words to the Christians of Pontus: “Beloved, be not alarmed by the fiery trial.” For him verses 12–16 proved that suffering for the name was expected, and that one who suffered as a Christian should glorify God rather than flee.",
+      "cite": "Tertullian, Scorpiace 12 (ANF 3, newadvent)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Martyrdom of Polycarp",
+      "date": "mid-2nd century",
+      "text": "Pressed by the proconsul to revile Christ, the aged Polycarp answered that he had served him eighty-six years, and then declared, “I am a Christian.” He offered to explain the faith on a set day and said Christians were taught to honour the authorities ordained by God. He suffers, as verse 16 asks, for the name alone.",
+      "cite": "Martyrdom of Polycarp 9–10 (ANF 1, newadvent)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Martin Luther, The Epistles of St. Peter and St. Jude",
+      "date": "1523",
+      "text": "Luther called verse 6 a strange and remarkable text and would not accept that the gospel had been preached to those who were dead and perished. He read it of the gospel published openly to the living. On verse 14 he observed that those who persecute believers call themselves Christians and baptized.",
+      "cite": "Luther, The Epistles of St. Peter and St. Jude Preached and Explained, trans. E. H. Gillett (1859), on 4:6, 14 (Project Gutenberg 29678)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentaries on the Catholic Epistles",
+      "date": "1551",
+      "text": "Calvin found in verse 6 “a remarkable consolation to the godly,” since death brings no loss to their salvation and Christ's power extends to the dead. To be judged in the flesh, he wrote, is to be counted condemned in the world's eyes as to the outward man, while the dead still live with God in the spirit.",
+      "cite": "Calvin, Commentaries on the Catholic Epistles, trans. J. Owen, on 1 Peter 4:6 (CCEL calcom45)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Catechism of the Catholic Church",
+      "date": "1992",
+      "text": "The Catechism cites verse 6 to say that the descent among the dead brings the gospel of salvation to its complete fulfilment. It describes the descent as the reach of Christ's redemption to all people of all times and places, and closes the section with an ancient homily for Holy Saturday.",
+      "cite": "Catechism of the Catholic Church §§634–635 (vatican.va, paraphrased)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, 1 Peter 4 heading, footnotes and JST appendix (churchofjesuschrist.org)",
+      "Joseph Smith Papers: Times and Seasons 3 (15 April 1842): 759–761",
+      "Pliny, Letters 10.96–97, trans. W. Melmoth (Project Gutenberg 2811)",
+      "J. H. Thayer, Greek-English Lexicon of the New Testament, s.v. κῶμος (biblehub.com)",
+      "Shepherd of Hermas, Similitude 9.16; Irenaeus, Against Heresies 4.27.2; Gospel of Peter 10; Tertullian, Scorpiace 12; Martyrdom of Polycarp 9–10 (newadvent)",
+      "Luther, The Epistles of St. Peter and St. Jude, trans. Gillett (Project Gutenberg 29678)",
+      "Calvin, Commentaries on the Catholic Epistles, trans. Owen (CCEL calcom45.iv.v.ii)",
+      "Catechism of the Catholic Church §§634–635 (vatican.va)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py): 4:1 Χριστοῦ οὖν παθόντος σαρκὶ (no ‘for us’); 4:14 ends ἀναπαύεται (no 14b); 4:16 ἐν τῷ ὀνόματι τούτῳ; 4:3 ἀσελγείαις, ἐπιθυμίαις, οἰνοφλυγίαις, κώμοις, πότοις, ἀθεμίτοις εἰδωλολατρίαις; ξενίζω only 4:4, 4:12 in the letter; πύρωσις 1 Pet 4:12, Rev 18:9, 18 only; σάρξ/πνεῦμα 3:18 and 4:6; εὐαγγελίζω 4:6; Χριστιανός Acts 11:26; 26:28; 1 Pet 4:16.",
+      "VERIFIED (KJV/LDS text, showv.py): 1 Peter 4:1–19; 3:18–22; 5:1, 11; D&C 76:72–74; 88:99; 137:7–9; 138:10, 33–34, 57.",
+      "VERIFIED (churchofjesuschrist.org 1 Peter 4 and JST appendix): heading ‘Peter explains why the gospel is preached to the dead…’; JST 4:1–2 (‘For you who have suffered in the flesh should cease from sin…’); JST 4:6 ‘Because of this, is the gospel preached to them who are dead… live in the spirit according to the will of God’; JST 4:7 ‘But to you, the end of all things is at hand’; JST 4:8 ‘charity preventeth a multitude of sins’; 6e D&C 88:99; 138:10, 34; 16a Acts 11:26.",
+      "VERIFIED (Joseph Smith Papers): Times and Seasons 3:759–761, ‘Baptism for the Dead’, signed ‘Ed.’; p. 761 ‘places the human family upon an equal footing’, ‘justifies the ways of God to man’, and closing quotation of 4:3, 6.",
+      "VERIFIED (Gutenberg 2811, Melmoth): Pliny 10.96 (wine and incense before the statue, reviling Christ, ‘no forcing… those who are really Christians’, renounced ‘above twenty years ago’), 10.97 Trajan (not sought out; anonymous informations not received).",
+      "VERIFIED (biblehub, Thayer s.v. κῶμος): ‘a nocturnal and riotous procession of half-drunken and frolicsome fellows… in honor of Bacchus or some other deity’; Strong's/KJV πότος ‘banqueting’, NASB ‘drinking parties’.",
+      "VERIFIED (newadvent): Hermas Sim 9.16 (apostles preached to those asleep; ‘they descend into the water dead, and they arise alive’); Irenaeus AH 4.27.2; Gospel of Peter 10 (‘You have preached to them that sleep… Yea’); Scorpiace 12 (‘Beloved, be not alarmed by the fiery trial’, Christians of Pontus); Martyrdom of Polycarp 9–10.",
+      "VERIFIED (Gutenberg 29678): Luther on 4:6 (‘a strange and remarkable text… I cannot accept the sense that to those that are dead and perished, the Gospel has been preached’) and on 4:14.",
+      "VERIFIED (CCEL calcom45.iv.v.ii): Calvin on 4:6, ‘a remarkable consolation to the godly’, ‘his power extends to the dead’, ‘judged’ as condemned in the world's estimation, living with God in the spirit.",
+      "VERIFIED (vatican.va ENG0015 __P1R): CCC §634 (1 Pt 4:6; complete fulfilment; all men of all times and places), §635 (ancient homily for Holy Saturday). Paraphrased (post-1929).",
+      "SECONDARY: Joseph Smith's editorship of Times and Seasons from early 1842 (standard histories; isaiah-042 also attributes the editorial to him); Pliny's governorship dated c. AD 111–112; dates of the Shepherd of Hermas, Gospel of Peter, Scorpiace and Martyrdom of Polycarp, from standard reference works.",
+      "CLASH CHECK (grep content/, Dec 2026): 1-peter-003 holds the spirits in prison, Clement, Augustine, Rufinus, Calvin and Luther on 3:19 and CCC §§632–633; here only their comments on 4:6 and §§634–635. D&C 138:10, 33–34, 57 not used elsewhere for 4:6 (luke-016 uses 29–37, isaiah-061 18, 30–31, 42). job-014 uses D&C 76:73 for Job's question; here 76:72–74 for 4:6. isaiah-042 holds the 1842 editorial's reading of Isa 42:7 and 1 Pet 3:19; here only its close on 4:6. 1-corinthians-015 holds baptism for the dead; acts-011 holds the name ‘Christian’ and Pliny's question on the name, and john-020, 1-corinthians-008/-010, matthew-010 use other parts of 10.96; here Bithynia, the reviling test, the twenty years and Trajan's reply. matthew-028 uses Gospel of Peter 8–10 for the guards; here only the voice and the cross. john-021, acts-022 use Scorpiace 15 and 7; 1-kings-011 uses AH 4.27.1–2 for Solomon; Martyrdom of Polycarp chs. 2, 8, 14 used elsewhere, 9–10 not. proverbs-010 (4:8), proverbs-011 and ezekiel-009 (4:17–18) pointed to. Other writers' drafts (hebrews-003, -008, -011, james-001, jude-001) checked. Re-run after P1's 1-peter-001 and -002 appeared, with hebrews-001 to -012, james-001 to -003, 1-john-001 to -005 and 2-peter-001: P1 uses Polycarp Phil. 1.3, 2.1, 8, 10, Clement's Adumbrations, Calvin on 5:13 (Babylon) and Luther's 1520 Nobility, and points to 1 Peter 4 for Pliny; none overlaps the passages used here."
+    ]
+  }
+}
