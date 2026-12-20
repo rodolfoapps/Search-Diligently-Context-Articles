@@ -98,7 +98,7 @@
     "current": "cyprus-galatia",
     "notes": [
       "The church at Antioch, where 11:19–30 left Barnabas and Saul, sends them out, and the unit runs to their return there in 14:26–27, when they report how God had “opened the door of faith unto the Gentiles.”",
-      "**Looking forward:** the pattern of synagogue first, then Gentiles, repeats at Iconium (14:1), Corinth (18:6), Ephesus (19:8–9) and Rome (28:28). The Lystra visit of ch. 14 brings the apostles' first speech to hearers with no synagogue at all."
+      "**Looking forward:** the pattern of synagogue first, then Gentiles, repeats at Iconium (14:1), Corinth (18:6), Ephesus (19:8–9) and Rome (28:28). At Lystra in ch. 14 the apostles speak for the first time to a crowd of pagan townspeople."
     ]
   },
   "traditions": [
@@ -126,8 +126,8 @@
     {
       "group": "restoration",
       "source": "Book of Mormon, 3 Nephi 29; 2 Nephi 29",
-      "date": "about AD 34 and 559–545 BC by the record's dating; published 1830",
-      "text": "On how Gentile believers should speak of “the Jews,” the Book of Mormon is blunt. Mormon writes that his Gentile readers need no longer “hiss, nor spurn, nor make game of the Jews,” for the Lord remembers his covenant with them. Nephi's record has the Lord charge the Gentiles with having cursed and hated his ancient people instead of seeking to recover them. Latter-day Saint readers bring these passages to verses like 45 and 50.",
+      "date": "about AD 385 and 559–545 BC by the record's dating; published 1830",
+      "text": "On how Gentile believers should speak of “the Jews,” the Book of Mormon is blunt. Mormon tells his latter-day readers they need no longer “hiss, nor spurn, nor make game of the Jews,” for the Lord remembers his covenant with them. Nephi's record has the Lord charge the Gentiles with having cursed and hated his ancient people instead of seeking to recover them. Latter-day Saint readers bring these passages to verses like 45 and 50.",
       "cite": "3 Nephi 29:8; 2 Nephi 29:5"
     },
     {
@@ -141,7 +141,7 @@
       "group": "jewish",
       "source": "Philo, On the Special Laws 1",
       "date": "first half of 1st century AD",
-      "text": "Paul's audience includes “religious proselytes” (v. 43), and Philo, writing in Alexandria a generation earlier, explains the word. Proselytes are so called because they have come over to a new and godly way of life, leaving country, friends and kin. Moses, he says, gives them equal rank and honour with the native-born and commands that they be loved.",
+      "text": "Paul's audience includes “religious proselytes” (v. 43), and Philo, writing in Alexandria a generation earlier, explains the word. Proselytes are so called because they have come over to a new and godly way of life, leaving country, friends and kin. Moses, he says, gives them equal rank and honour with the native-born and urges that they be shown especial friendship.",
       "cite": "Philo, Special Laws 1.51–52"
     },
     {
@@ -155,14 +155,14 @@
       "group": "early-christian",
       "source": "Jerome; Augustine; John Calvin",
       "date": "392; about 397–400; 1552–1554",
-      "text": "Jerome and Augustine both thought Saul took the name Paul from his first great convert, Sergius Paulus. Augustine says he wished to be called Paul “in testimony of so great a victory,” as Roman generals took names from conquered peoples. Calvin answered that the verse refutes this reading, since Luke only says Saul also was called Paul, and that he likely bore both names from the start, as Jews with Roman citizenship often did.",
+      "text": "Jerome and Augustine both thought Saul took the name Paul from his first great convert, Sergius Paulus. Augustine says he wished to be called Paul “in testimony of so great a victory.” Calvin answered that this verse alone refutes the idea, since Luke shows Saul bearing both names before the proconsul believed, and Roman citizens commonly borrowed an Italian name.",
       "cite": "Jerome, Lives of Illustrious Men 5; Augustine, Confessions 8.4.9; Calvin on Acts 13:9"
     },
     {
       "group": "early-christian",
       "source": "John Chrysostom, Homilies on Acts",
       "date": "about 400",
-      "text": "Chrysostom reads v. 46 as obedience to the Lord's command to preach to the Jews first, not as a verdict on a people. He notes that Paul does not say “you are unworthy” but that the hearers have judged themselves so: “With great gentleness is the boldness fraught!” On v. 48 he glosses “ordained” as set apart for God.",
+      "text": "Chrysostom reads the turn of vv. 46–47 as obedience to the Lord's command in Isaiah's words, not as payback for an affront. He notes that Paul does not say “you are unworthy” but that the hearers have judged themselves so: “With great gentleness is the boldness fraught!” On v. 48 he glosses “ordained” as set apart for God.",
       "cite": "Chrysostom, Homily 30 on Acts"
     },
     {
@@ -181,7 +181,27 @@
     }
   ],
   "review": {
-    "sources": [],
-    "checks": []
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Acts 13 heading and footnotes, with JST Acts 13:48 (churchofjesuschrist.org)",
+      "Philo, On the Special Laws 1, trans. Yonge (earlychristianwritings.com/yonge/book27.html)",
+      "Josephus, Against Apion 2.11 (Project Gutenberg 2849) and Antiquities 20.7.2 (Gutenberg 2848), trans. Whiston",
+      "Lucian, Alexander the Oracle-monger, in The Works of Lucian of Samosata vol. 2, trans. H. W. and F. G. Fowler (Project Gutenberg 6585)",
+      "Jerome, Lives of Illustrious Men 5; Augustine, Confessions 8.4.9; Chrysostom, Homily 30 on Acts (newadvent 210130)",
+      "Calvin, Commentary upon the Acts of the Apostles, vol. 1, trans. Fetherstone, ed. Beveridge (CCEL calcom36)",
+      "Sergius Paulus inscriptions (Rome 1887 Tiber-curator stone; Soli; Pisidian Antioch) and Mitford's assessment, from Wikipedia ‘Sergius Paulus’ and a Biblical Archaeology Society article (secondary)",
+      "J. Jervell, Luke and the People of God (1972); J. T. Sanders, The Jews in Luke-Acts (1987), from summaries and reviews (secondary)",
+      "J. Rius-Camps and J. Read-Heimerdinger, The Message of Acts in Codex Bezae, for the Bezae reading at 13:8 (secondary)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text, showv.py): Acts 13:1–52; 4:36; 9:8; 14:1, 26–27; 15:36–39; 18:6; 19:8–9; 28:28; 2 Timothy 3:11; Romans 1:1; 11:1; Galatians 1:15; Zechariah 8:23; Isaiah 49:6; 55:3; Habakkuk 1:5; Psalms 2:7; 16:10; Articles of Faith 1:5; 1 Nephi 13:42; 2 Nephi 29:4–5; 3 Nephi 21:9; 29:8; Alma 30:48–50; D&C 90:8–9; 107:33–35.",
+      "VERIFIED (SBLGNT, grk.py --book Acts): 13:2 Aphorisate (aphorizō, only use in ch. 13); 13:7 anthypatō Sergiō Paulō andri synetō; anthypatos in Acts = 5 (13:7, 8, 12; 18:12; 19:38); 13:20 places hōs etesi tetrakosiois kai pentēkonta before kai meta tauta (variant mark); 13:43 sebomenōn prosēlytōn; 13:48 tetagmenoi; 13:50 sebomenas gynaikas tas euschēmonas; logos in ch. 13 = 8 (vv. 5, 7, 15, 26, 44, 46, 48, 49); ethnos = 4 (vv. 19, 46, 47, 48); Saulos = 4 (vv. 1, 2, 7, 9); Paulos = 8, of which 13:7 is Sergius Paulus; phobeomai ‘fear God’ = 2 (vv. 16, 26); Ioudaios in ch. 13 = 5 (vv. 5, 6, 43, 45, 50).",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 13 heading (‘Saul and Barnabas are called to missionary service—Saul, now called Paul, curses a sorcerer…’); 2c TG Setting Apart; 3a TG Authority, Priesthood; 3b TG Hands, Laying on of; 11b Alma 30:49 (48–60); 41a Hab. 1:5; 3 Ne. 21:9 (9–11); 46a Matt. 21:43; Luke 14:24; Acts 28:28; 48 JST ‘and as many as believed were ordained unto eternal life’. The 13:46 footnote does not cite 1 Nephi 13:42 or D&C 90/107; the Traditions entry presents that link as a Latter-day Saint reading, not as the footnote.",
+      "VERIFIED (online texts, Dec 2026): Philo Spec. 1.51–52 (proselytes ‘have come over’; left country, friends, relations; ‘equal rank and honour to all those who come over’; ‘especial friendship and excessive benevolence’); Against Apion 2.11 Whiston (‘many of them have come over to our laws’; some continued, others ‘had not courage enough to persevere, and so departed from them again’); Ant. 20.7.2 (Cypriot Jew who pretended to be a magician, Felix's friend); Lucian, Alexander (Rutilianus ‘had filled many high offices in Rome’, ‘suffered from religious mania’, ‘did send messenger upon messenger’); Jerome, Lives 5 (Paul took his name from Sergius Paulus, the first to believe); Augustine, Confessions 8.4.9 (‘in testimony of so great a victory’); Chrysostom Hom. 30 (‘he does not say, You are unworthy, but Have judged yourselves unworthy’; ‘With great gentleness is the boldness fraught!’; the turn not because of the affront but ‘so has (the Lord) commanded us’; v. 48 ‘set apart for God’); Calvin on 13:9 (‘this place refuteth their error who think that Paul took his name of the deputy’; two names before the deputy believed; citizens of Rome ‘borrow some Italian name’), 13:46 (‘did not take from the Jews the right of the first-begotten’; Zechariah 8:23), 13:48 (election; ‘ridiculous cavil’ to refer it to the hearers' disposition).",
+      "SECONDARY: Cyprus a senatorial province under a proconsul (Dio 54.4.1, not read directly); Pisidian Antioch a Roman colony; first-journey date about AD 46–48; the three Sergius Paulus inscriptions and their dating disputes, and Mitford's ‘at best a conjecture’ (Wikipedia; BAS article); Bezae's Etoimas at 13:8 (Rius-Camps and Read-Heimerdinger; not named in the file); Lucian section numbers 30 and 35 (Loeb numbering; the Fowler text is unnumbered) and Rutilianus as a consular; Jervell's and Sanders's theses from summaries and reviews; footnote letter for the JST note at v. 48.",
+      "CLASH CHECK (grep of content/, Dec 2026): Articles of Faith 5 is the main use in acts-006, so here one clause pointing to Acts 6 (coordinator note). Ant. 20.7.2 (Simon the Cypriot magician) is acts-024's, so one clause pointing to Acts 24. God-fearers and the Aphrodisias inscription are in acts-010; synagogue reading (Philo Hypothetica, Megillah 4:4) in luke-004: pointed to, not repeated. War 2.20.2 (Damascus wives) is in acts-009: not used. Philo Spec. 1.53 (do not revile gods) is in exodus-022: here only 1.51–52 on proselytes. Against Apion 2.40 is in acts-010 and 2.38 in acts-017: 2.11 is used nowhere else. The 450 years are in judges-002, Saul's forty years in 1-samuel-013, ‘first psalm’ at 13:33 in psalms-002, Habakkuk 1:5 in habakkuk-001, and the quotations of Psalm 16, Isaiah 49 and Isaiah 55 in those chapters: cross-linked only. 2 Nephi 29:4 (‘ancient covenant people’) is in nehemiah-001: here 29:5 and 3 Nephi 29:8 for a different point. D&C 24:15, 60:15 (dust) and 42:11 are in acts-018/-006 and not used. Nostra Aetate (matthew-023/-027) and Luther, ELCA and PBC 2001 (john-008) are not repeated. acts-014 uses Chrysostom Hom. 30 for 14:9; here Hom. 30 is used only on 13:46–48. acts-018 points its 18:6 back to this chapter. Lucian's Alexander, 1 Nephi 13:42, D&C 90:9, 107:35, 3 Nephi 29:8, Alma 30:49–50, Jerome Lives 5, Confessions 8.4.9, Jervell and Sanders appear in no other file.",
+      "REVIEWER NOTE: ‘the Jews’ (vv. 45, 50) is handled in Hermeneutics as a local opposition working through patrons, and in Traditions through Chrysostom's and Calvin's non-supersessionist readings, two Book of Mormon passages against spurning Jews, and the Jervell–Sanders debate. No anti-Jewish reading is quoted."
+    ]
   }
 }
