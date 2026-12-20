@@ -1,0 +1,962 @@
+{
+  "book": "1 Peter",
+  "outline": {
+    "sections": [
+      {
+        "id": "living-hope",
+        "title": "A living hope and a holy people",
+        "range": "1:1-2:10",
+        "subsections": [
+          {
+            "id": "hope-trial",
+            "title": "Begotten again unto a lively hope",
+            "range": "1:1-1:25"
+          },
+          {
+            "id": "living-stones",
+            "title": "Living stones and a royal priesthood",
+            "range": "2:1-2:10"
+          }
+        ]
+      },
+      {
+        "id": "conduct",
+        "title": "Conduct among the Gentiles",
+        "range": "2:11-3:22",
+        "subsections": [
+          {
+            "id": "submission",
+            "title": "Strangers and pilgrims; household duties",
+            "range": "2:11-3:7"
+          },
+          {
+            "id": "spirits-prison",
+            "title": "Suffering for righteousness; the spirits in prison",
+            "range": "3:8-3:22"
+          }
+        ]
+      },
+      {
+        "id": "suffering-glory",
+        "title": "Suffering and glory",
+        "range": "4:1-5:14",
+        "subsections": [
+          {
+            "id": "dead-preached",
+            "title": "The gospel preached to the dead; the fiery trial",
+            "range": "4:1-4:19"
+          },
+          {
+            "id": "elders",
+            "title": "Feed the flock; closing",
+            "range": "5:1-5:14"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Peter writes to chosen strangers in five regions of Asia Minor and opens with praise: God has begotten them again to a lively hope by Christ's resurrection, to an inheritance kept in heaven. Their present griefs try their faith as fire tries gold. The prophets who foretold this grace searched for its time, and angels desire to look into it. So the readers are to gird up their minds, hope to the end and be holy as God is holy, living in fear as people redeemed with the precious blood of a lamb foreordained before the world. Born again of a word that endures for ever, they must love one another from the heart.\n\nNotice the names Peter gives them. “Elect,” “strangers” and “scattered” (v. 1) were Israel's words for itself, yet vv. 14 and 18 suggest readers who once lived in Gentile ignorance. Chapter 2 completes the transfer, calling them a chosen generation and an holy nation.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "“Peter, an apostle of Jesus Christ” (v. 1), writing “by Silvanus” (5:12). Polycarp quotes the letter and Irenaeus names Peter (see Traditions), and Latter-day Saint readers accept him. Many scholars think a later disciple wrote in his name; others credit the Greek to Silvanus."
+        },
+        {
+          "label": "When revealed (Restoration)",
+          "text": "Joseph Smith's revision of the Bible (about 1831–1833) reads “object” for “end” in v. 9. The Latter-day Saint edition's footnotes tie the searching prophets of v. 11 to Jacob 4:4; 7:11 and Mosiah 13:33 (see Traditions)."
+        },
+        {
+          "label": "Date written",
+          "text": "On the traditional view, before Peter's death under Nero (about AD 64–68), from Rome, which early writers took “Babylon” (5:13) to mean (see Mark 1). Scholars who see a later writer place it about AD 70–95 (see Hermeneutics)."
+        },
+        {
+          "label": "Language",
+          "text": "Polished Greek that quotes the Septuagint. The SBL text lacks “through the Spirit” and “pure” in v. 22 and “for ever” in v. 23, and in v. 24 reads “all its glory” for “all the glory of man.”"
+        },
+        {
+          "label": "First audience",
+          "text": "“Strangers scattered” through Pontus, Galatia, Cappadocia, Asia and Bithynia (v. 1). Verses 14 and 18 suggest mostly Gentile converts; Eusebius read them as Jewish believers of the dispersion (Church History 3.4.2)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Isaiah 40:6–8 in vv. 24–25, with “the Lord” for “our God” (see Isaiah 40); Leviticus 11:44; 19:2 in v. 16 (see Leviticus 19); Exodus 24:8 behind the “sprinkling” of v. 2. The unblemished lamb: Leviticus 22. Foreordination: Romans 8."
+        }
+      ],
+      "hermeneutics": "The letter names Peter as author and Silvanus as the one “by” whom he wrote (5:12), a phrase used both of secretaries and of those who carried letters. On the traditional view, which Latter-day Saint readers share, the apostle wrote from Rome before his death under Nero, and Silvanus, Paul's companion (1 Thessalonians 1:1), may account for the polished Greek. Many scholars instead read the letter as the work of Peter's followers about AD 70–95, citing its style, its reliance on the Septuagint and churches spread across the whole region; they note that Revelation also calls Rome “Babylon” (Revelation 14:8; 17:5). Both views read “Babylon” in 5:13 as Rome, and Calvin's literal reading is given in Traditions.\n\n“Scattered” translates *diaspora* (v. 1), a word from Israel's history. The Septuagint uses it for the scattering threatened in Deuteronomy 28:25 and for the dispersion the servant would bring back (Isaiah 49:6). Peter gives the name to churches in Pontus, Galatia, Cappadocia, Asia and Bithynia, most of Asia Minor, including the regions Paul was once kept from (Acts 16:6–7). Jews had long lived there (see Acts 2 for Philo's list), but these readers had once lived in “ignorance” (v. 14).\n\nThe conduct “received by tradition from your fathers” (*patroparadotos*, v. 18) named what Roman religion prized. In Cicero's On the Nature of the Gods (45 BC) the priest Cotta says he will always defend the rites handed down and must believe “the religion of our ancestors without any proof” (3.2.5–6). To call that inheritance vain was to break with family and city, and the letter expects neighbours to take offence (2:12; 4:4).",
+      "breakdown": [
+        {
+          "range": "1:1-2",
+          "label": "Greeting: to the elect strangers of the dispersion"
+        },
+        {
+          "range": "1:3-5",
+          "label": "Begotten again to a lively hope and a kept inheritance"
+        },
+        {
+          "range": "1:6-9",
+          "label": "Faith tried by fire, more precious than gold"
+        },
+        {
+          "range": "1:10-12",
+          "label": "Prophets searched; angels desire to look"
+        },
+        {
+          "range": "1:13-16",
+          "label": "Gird up your minds: be holy as God is holy"
+        },
+        {
+          "range": "1:17-21",
+          "label": "Redeemed with the precious blood of a foreordained lamb"
+        },
+        {
+          "range": "1:22-25",
+          "label": "Love from the heart, born of the enduring word"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Blessing first, commands after: vv. 3–12 praise God, and the commands begin at v. 13. “Begotten again” in vv. 3 and 23 frames the whole.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1-2",
+            "text": "Greeting to the elect strangers"
+          },
+          {
+            "label": "2",
+            "ref": "1:3-12",
+            "text": "Blessing: hope, trial, the prophets' search"
+          },
+          {
+            "label": "3",
+            "ref": "1:13-25",
+            "text": "Commands: hope, holiness, fear, love"
+          }
+        ],
+        "secondary": [
+          {
+            "title": "Begotten again (vv. 3–23)",
+            "type": "inclusio",
+            "frame": {
+              "open": {
+                "ref": "1:3",
+                "text": "“Hath begotten us again unto a lively hope”"
+              },
+              "close": {
+                "ref": "1:23",
+                "text": "“Being born again… by the word of God, which liveth”"
+              }
+            },
+            "rows": [
+              {
+                "label": "A",
+                "ref": "1:4-12",
+                "text": "Inheritance kept, faith tried, prophets searching"
+              },
+              {
+                "label": "B",
+                "ref": "1:13-22",
+                "text": "Hope, holiness, fear and love commanded"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "**Begotten again:** the verb *anagennaō* occurs in the New Testament only in vv. 3 and 23, and “living” goes with it both times: a lively hope, a word that liveth. Chapter 2 carries the word on to a living stone and living stones (2:4–5).",
+          "**Commands held back:** vv. 1–12 contain no imperative. Four follow: hope (v. 13), be holy (v. 15), pass the time in fear (v. 17), love one another (v. 22).",
+          "**Precious:** faith is “much more precious” than gold (v. 7) and the blood is “precious” (v. 19), two words from one Greek root that also gives the “honour” of v. 7 and returns in the precious stone of 2:4–7."
+        ]
+      },
+      "unit": {
+        "current": "hope-trial",
+        "notes": [
+          "The section is the chapter itself, but its themes run straight on: the word that endures (v. 25) becomes the milk of the word (2:2), and the new birth leads to the living stones of 2:4–10. The opening blessing has the form of 2 Corinthians 1:3 and Ephesians 1:3.",
+          "**Looking back:** for Peter's call see Mark 1 and John 21; for the readers' regions, Acts 2:9 and 16:6–7. **Looking ahead:** 5:12–14 names Silvanus, Babylon and Mark, and 2 Peter 3:1 calls itself a “second epistle.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, 1 Peter 1:9",
+          "date": "about 1831–1833",
+          "text": "Joseph Smith's revision puts “object” in place of “end” in the phrase “the end of your faith” (v. 9). The Latter-day Saint edition's footnote gives the Greek behind “end” as goal, purpose or consummation, so the change chooses one sense of the word and makes salvation the thing faith aims at. A second footnote on v. 9 points to D&C 76:51–70, the vision's account of those who inherit celestial glory.",
+          "cite": "1 Peter 1:9a–b footnotes; JST 1 Peter 1:9"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Mormon, Jacob 4 and 7; Doctrine and Covenants 20",
+          "date": "about 544–421 BC by the record's dating, published 1830; 1830",
+          "text": "The Latter-day Saint edition's footnote to v. 11 sends readers to Jacob, who writes that his people knew of Christ and hoped in his glory “many hundred years before his coming,” as all the holy prophets before them had done (Jacob 4:4). Answering Sherem, Jacob says no prophet has written or prophesied without speaking of Christ (7:11). The same note cites Mosiah 13:33–35 (see Isaiah 53) and D&C 20:26, which promises eternal life to those before Christ who believed the prophets. Read with these passages, v. 11 means the prophets knew Christ himself and searched only for the time.",
+          "cite": "1 Peter 1:11a footnote; Jacob 4:4; 7:11; D&C 20:26"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Mormon, Ether 3 and Mosiah 4; chapter heading",
+          "date": "Mosiah 4 about 124 BC by the record's dating; published 1830",
+          "text": "The Latter-day Saint edition's heading sums up the chapter as showing that Christ “was foreordained to be the Redeemer.” In Ether the premortal Lord tells the brother of Jared that he was prepared from the foundation of the world to redeem his people (Ether 3:14), and King Benjamin twice speaks of an atonement prepared from the foundation of the world (Mosiah 4:6–7). The edition's footnote to v. 20 notes that the Greek says “foreknown”; on the foreordination of others, see Romans 8.",
+          "cite": "1 Peter 1 heading; 1:20a–b footnotes; Ether 3:14; Mosiah 4:6–7"
+        },
+        {
+          "group": "jewish",
+          "source": "Wisdom of Solomon",
+          "date": "c. 1st century BC",
+          "text": "Wisdom says of the righteous, whose sufferings look like ruin, that God proved them and found them worthy: “As gold in the furnace hath he tried them” (3:6). At the time of their visitation they will shine (3:7), close to the day of visitation of 2:12. Peter uses the same image in v. 7 but calls tried faith more precious than gold, which perishes; on the trying of faith in James 1:3, see James 1.",
+          "cite": "Wisdom of Solomon 3:5–7 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Enoch, Book of the Watchers",
+          "date": "c. 3rd century BC",
+          "text": "Enoch opens his book by saying the angels showed him a vision he understood, “not for this generation, but for a remote one” (1 Enoch 1:2). Daniel too is told that his words are sealed till the time of the end (Daniel 12:9). Peter's prophets learn the same thing, that they served a later generation (v. 12). The Qumran commentary on Habakkuk (see Habakkuk 2) and the Talmud's saying that the prophets spoke only of the days of the Messiah (see Isaiah 64) make related claims.",
+          "cite": "1 Enoch 1:2 (trans. Charles, 1917); Daniel 12:9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Polycarp, Letter to the Philippians",
+          "date": "c. AD 110–135",
+          "text": "Polycarp of Smyrna quotes 1 Peter often without naming it. He speaks of Christ, in whom the Philippians believe without seeing him and rejoice “with joy unspeakable and full of glory” (1.3; v. 8), and urges them to gird up their loins and trust the God who raised Christ and gave him glory (2.1; vv. 13, 21). Eusebius noted that Polycarp drew testimonies from the first epistle of Peter (Church History 4.14.9).",
+          "cite": "Polycarp, Philippians 1.3; 2.1; Eusebius, Church History 4.14.9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Against Heresies",
+          "date": "c. AD 180",
+          "text": "Irenaeus is among the first writers to quote the letter under Peter's name. Arguing that both Testaments speak of one Christ, he sets Isaiah 25:9 beside v. 8: “Peter says in his Epistle: Whom, not seeing, you love.” For him the joy the prophet foresaw and the joy the apostle describes are one.",
+          "cite": "Against Heresies 4.9.2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Eusebius, Church History",
+          "date": "c. AD 325",
+          "text": "Eusebius lists one epistle of Peter, “that called the first,” as acknowledged, used freely by the ancient elders as undisputed, while the second was not received into the canon (3.3.1; see 2 Peter 1). He adds that Papias drew testimonies from it (3.39.17) and reads v. 1 as addressed to Jews of the dispersion in the five regions, where Peter had preached to the circumcision (3.4.2).",
+          "cite": "Church History 3.3.1; 3.4.2; 3.39.17"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria, Adumbrations on 1 Peter",
+          "date": "c. AD 200; Latin version, 6th century",
+          "text": "Clement's notes on the letter survive in a Latin version. He says the prophets spoke with wisdom because the Spirit of Christ was in them, and reads the angels who desire to look (v. 12) as good angels longing for that perfection, “not the apostate angels, as most suspect.” On v. 20 he says Christ was foreknown before every creature because he was Christ, and was manifested in the last times by taking a body.",
+          "cite": "Adumbrations on 1 Peter 1:10–12, 20 (ANF 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentaries on the Catholic Epistles",
+          "date": "1551",
+          "text": "Calvin took “Babylon” (5:13) literally, holding that Peter worked where most Jews lived, and many lived in and around Babylon. He called the Roman reading an “allegorical figment” that grew from belief in Peter's Roman episcopate, and his comment on 5:13 shows that the question touched the papacy's claim to Peter's chair. His English translator's note (1855) lists the views then held: Babylon in Egypt, in Mesopotamia, or Rome as in Revelation 17–18.",
+          "cite": "Calvin, Commentaries on the Catholic Epistles, Argument to 1 Peter and on 5:13 (trans. J. Owen, 1855)"
+        }
+      ]
+    },
+    "2": {
+      "overview": "New birth must grow: lay aside malice and desire the milk of the word. Coming to Christ, the living stone rejected by men and chosen by God, believers are built up as living stones into a spiritual house and an holy priesthood. To those who believe he is the chief corner stone; to the disobedient, a stone of stumbling. They are a chosen generation, a royal priesthood, an holy nation, a peculiar people, once not a people and now God's. As strangers and pilgrims they must abstain from fleshly lusts and live so well among the Gentiles that slanderers glorify God. They submit to the king and his governors, and servants bear even unjust blows, following Christ, who bore our sins on the tree.\n\nNotice how the titles become duties. The royal priesthood of v. 9 is the people told to submit in v. 13, and the chapter closes with Christ's wounds as a pattern for slaves.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Peter, writing “by Silvanus” (5:12). For the traditional view and the view of a later writer in his name, see 1 Peter 1."
+        },
+        {
+          "label": "Date written",
+          "text": "See 1 Peter 1. On the traditional date, “the king” of vv. 13 and 17 was Nero; on the later dates, one of the Flavian emperors."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. “Priesthood” (hierateuma, vv. 5, 9) occurs only here in the New Testament. Verse 6 follows the Septuagint's “shall not be confounded” (Isaiah 28:16). The SBL text adds “unto salvation” in v. 2 and reads “for you” in v. 21."
+        },
+        {
+          "label": "First audience",
+          "text": "Believers who were once “not a people” (v. 10), slandered “as evildoers” (v. 12). Household slaves (oiketai, v. 18) are addressed directly; masters are not addressed at all."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Isaiah 28:16; Psalm 118:22; 8:14 (see Isaiah 28, Psalm 118, Matthew 21); Exodus 19:5–6; Isaiah 43:20–21 (see Exodus 19); Hosea 2:23; Romans 9:33; 13:1–7; Isaiah 53 (see Isaiah 53). Restoration: D&C 50:44."
+        }
+      ],
+      "hermeneutics": "Peter's “Honour the king” (v. 17) stops short of worship, and in his provinces the line was visible. Cassius Dio reports that Augustus let the provincials of Asia and Bithynia dedicate precincts to himself at Pergamum and Nicomedia, a custom later emperors continued (51.20.6–7). Peter keeps “fear” for God and gives the king the honour owed to all men, changing Proverbs 24:21, which pairs God and king (see Proverbs 24). On how this ended before a governor, see 1 Peter 4.\n\nPliny's letter from Bithynia about AD 112 (treated in 1 Peter 4) adds a detail that bears on v. 12. The Christians he questioned said they bound themselves by oath to commit no fraud, theft or adultery and never to deny a trust, and he found nothing worse than “an absurd and extravagant superstition” (Letters 10.96). The slander of v. 12 and the good works it hopes will answer it are both there.\n\nSlaves in a household lived under a master's temper. Seneca, writing in the 60s, describes slaves who may not move their lips at dinner, for whom “a cough, a sneeze, or a hiccup” is punished with the lash (Moral Letters 47.3). “Buffeted” (v. 20) is the verb for blows with the fist used of the beating of Jesus (Matthew 26:67). Peter speaks to such slaves as people able to choose patient endurance and calls it “thankworthy” (vv. 19–20), using the word for grace (see Ephesians 5 for the household codes).",
+      "breakdown": [
+        {
+          "range": "2:1-3",
+          "label": "Lay aside malice; desire the milk of the word"
+        },
+        {
+          "range": "2:4-8",
+          "label": "Living stones built on the rejected corner stone"
+        },
+        {
+          "range": "2:9-10",
+          "label": "A chosen generation, a royal priesthood, God's people"
+        },
+        {
+          "range": "2:11-12",
+          "label": "Strangers and pilgrims: honest conduct among the Gentiles"
+        },
+        {
+          "range": "2:13-17",
+          "label": "Submit to king and governors; honour all men"
+        },
+        {
+          "range": "2:18-20",
+          "label": "Servants: patient under unjust suffering"
+        },
+        {
+          "range": "2:21-25",
+          "label": "Christ's example: he bore our sins on the tree"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Identity first, conduct after. Verses 1–10 say who the readers are, through the stone texts and Israel's titles; v. 11 heads the conduct that follows, which runs through the household code to 3:7. Isaiah 53 shapes the close.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-10",
+            "text": "Who you are: living stones, God's people"
+          },
+          {
+            "label": "2",
+            "ref": "2:11-12",
+            "text": "How to live among the Gentiles"
+          },
+          {
+            "label": "3",
+            "ref": "2:13-25",
+            "text": "Submission to rulers and masters, after Christ"
+          }
+        ],
+        "secondary": [
+          {
+            "title": "Honour (v. 17)",
+            "type": "inclusio",
+            "frame": {
+              "open": {
+                "ref": "2:17",
+                "text": "“Honour all men”"
+              },
+              "close": {
+                "ref": "2:17",
+                "text": "“Honour the king”"
+              }
+            },
+            "rows": [
+              {
+                "label": "A",
+                "ref": "2:17",
+                "text": "Love the brotherhood"
+              },
+              {
+                "label": "B",
+                "ref": "2:17",
+                "text": "Fear God"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "**Living:** the living stone and living stones (vv. 4–5) carry on the lively hope and living word of 1:3 and 1:23, and Christ died so that believers “should live unto righteousness” (v. 24).",
+          "**Submit:** *hypotassō* opens both duties (vv. 13, 18); “well doing” (vv. 15, 20) and “suffer” (four times in vv. 19–23) carry the argument from the state to the household.",
+          "**Isaiah 53:** vv. 22–25 draw in turn on Isaiah 53:9, 12, 5 and 6, ending with sheep gone astray and the Shepherd and Bishop of souls."
+        ]
+      },
+      "unit": {
+        "current": [
+          "living-stones",
+          "submission"
+        ],
+        "notes": [
+          "Verses 1–10 close the first section: the stones and titles complete the new birth of chapter 1. “Dearly beloved, I beseech you” (v. 11) opens the second, whose household code runs on to wives and husbands (3:1–7).",
+          "**Looking back:** for the stone texts in Jesus' teaching see Matthew 21; for Israel's titles, Exodus 19 and Deuteronomy 7. **Looking ahead:** the Shepherd of v. 25 returns as the chief Shepherd (5:4), and Revelation 1:6 again makes believers kings and priests."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition; Doctrine and Covenants 76",
+          "date": "edition 1979; revealed 16 February 1832",
+          "text": "The Latter-day Saint edition's heading says the Saints “hold a royal priesthood and are a peculiar people,” and its footnote to v. 9 points to the Topical Guide entries on priesthood and the Melchizedek Priesthood. Latter-day Saints read the phrase as describing a priesthood conferred by ordination as well as the calling of a whole people. The vision of D&C 76 describes those who inherit celestial glory as priests and kings after the order of Melchizedek (76:56–57); for that order, see Hebrews 7.",
+          "cite": "1 Peter 2 heading; 2:5d, 9c footnotes; D&C 76:56–57"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 50",
+          "date": "9 May 1831",
+          "text": "In a revelation at Kirtland about discerning false spirits, the Lord calls himself “the good shepherd, and the stone of Israel” and promises that whoever builds on this rock will never fall (D&C 50:44). The Latter-day Saint edition links it to v. 4. The verse joins the two images that open and close this chapter, the living stone (v. 4) and the Shepherd of souls (v. 25).",
+          "cite": "1 Peter 2:4a footnote; D&C 50 heading; 50:44"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Mormon, 2 Nephi 31 and 3 Nephi 27",
+          "date": "about 559–545 BC and AD 34–35 by the record's dating; published 1830",
+          "text": "Nephi teaches that Christ, by being baptized, set the example, and that no one is saved without following the example of the Son of the living God to the end (2 Nephi 31:9, 16). The risen Christ asks his disciples what manner of men they ought to be and answers, “even as I am” (3 Nephi 27:27). Where v. 21 makes Christ's patient suffering the example, these passages carry the pattern into baptism and the whole of discipleship.",
+          "cite": "2 Nephi 31:9, 16; 3 Nephi 27:27"
+        },
+        {
+          "group": "jewish",
+          "source": "Jubilees",
+          "date": "c. 2nd century BC",
+          "text": "Jubilees retells the promise to Abraham at Beersheba: Isaac's seed would be the portion of the Most High, God's own possession above all nations, “a kingdom and priests and a holy nation” (16:18). The book carries Exodus 19:6 back to Abraham; Peter carries it forward to Gentile converts. On the rabbinic readings of the verse, see Exodus 19.",
+          "cite": "Jubilees 16:17–18 (trans. Charles)"
+        },
+        {
+          "group": "jewish",
+          "source": "Philo, On Abraham",
+          "date": "c. AD 40",
+          "text": "Philo says the marriage of Abraham and Sarah was to produce the most God-loving of nations, one that received “priesthood and prophecy on behalf of the whole human race” (On Abraham 98). In his reading Israel's priesthood serves all peoples. Peter's priests likewise declare God's praises (v. 9) before Gentiles who watch their conduct (v. 12).",
+          "cite": "On Abraham 98 (Yonge)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Polycarp, Letter to the Philippians",
+          "date": "c. AD 110–135",
+          "text": "Polycarp builds his call to patience from vv. 21–24: Christ bore our sins in his body on the tree, did no sin, had no guile in his mouth, and set us an example, so “Let us then be imitators of His patience” (8.1–2). He also urges conduct blameless among the Gentiles, so that the Lord's name is not blasphemed (10.2; v. 12).",
+          "cite": "Polycarp, Philippians 8.1–2; 10.2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Theophilus of Antioch, To Autolycus",
+          "date": "c. AD 180",
+          "text": "Theophilus told the pagan Autolycus that he would honour the emperor, not by worshipping him but by praying for him: “honour the king, be subject to him, and pray for him” (1.11). He then quotes Proverbs 24:21, which keeps fear for God and king alike, where Peter separates them (see Proverbs 24). For Polycarp's answer to the proconsul on the same line, see 1 Peter 4.",
+          "cite": "To Autolycus 1.11 (ANF 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria, Adumbrations on 1 Peter",
+          "date": "c. AD 200; Latin version, 6th century",
+          "text": "Clement calls believers royal “because we are called to sovereignty and belong to Christ,” and a priesthood because of the offering made by prayers and instruction, by which souls are gained for God. His Latin text of v. 23 has Christ commit himself to the one who judged him unjustly, where the KJV has God who judges righteously, and he explains it either of Christ himself or of God.",
+          "cite": "Adumbrations on 1 Peter 2:9, 23 (ANF 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 426",
+          "text": "Commenting on the priests of Revelation 20:6, Augustine says the name does not belong to bishops and presbyters alone: “we call all priests because they are members of the one Priest,” and he cites v. 9 (20.10). In his account the ordained clergy and the priestly people stand side by side.",
+          "cite": "City of God 20.10 (NPNF I.2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther, To the Christian Nobility of the German Nation",
+          "date": "1520",
+          "text": "Luther argued that “through baptism all of us are consecrated to the priesthood,” citing v. 9 against the division of clergy from laity. A bishop's ordination, he said, is like ten royal brothers choosing one of themselves to administer the inheritance: the office differs, the standing does not. In The Babylonian Captivity of the Church, the same year, he called priests ministers chosen from among believers who act in their name. Protestants call this the priesthood of all believers.",
+          "cite": "Open Letter to the Christian Nobility; Babylonian Captivity of the Church (Works of Martin Luther, vol. 2, 1915)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Second Vatican Council, Lumen Gentium",
+          "date": "21 November 1964",
+          "text": "The Council says the baptized are consecrated as a spiritual house and a holy priesthood to offer spiritual sacrifices and proclaim the praises of him who called them (vv. 5, 9). It adds that this common priesthood of the faithful and the ministerial priesthood differ in essence and not only in degree, while each shares in its own way in the one priesthood of Christ (paraphrased).",
+          "cite": "Lumen Gentium 10"
+        }
+      ]
+    },
+    "3": {
+      "overview": "Wives are to be in subjection to their husbands, so that husbands who obey not the word may be won by their wives' chaste conduct, adorned with a meek and quiet spirit, as Sara obeyed Abraham. Husbands are to dwell with their wives according to knowledge and honour them as heirs together of the grace of life. All are to be of one mind and render blessing for railing. Those who suffer for righteousness are happy, ready to give a reason of the hope that is in them, with meekness and fear.\n\nChrist also suffered for sins, the just for the unjust, put to death in the flesh but quickened by the Spirit, by which he went and preached unto the spirits in prison, who were disobedient in Noah's day, when eight souls were saved by water. Baptism is the like figure. President Joseph F. Smith's vision of the dead began as he read these verses.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Simon Peter by the letter's own claim (1:1), writing “by Silvanus” (5:12). For the traditional view and the view of a later writer in Peter's name, see 1 Peter 1."
+        },
+        {
+          "label": "Date written",
+          "text": "On the traditional view, before Peter's death at Rome in the 60s; on the view of a later writer, in the last decades of the first century (see 1 Peter 1)."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text reads “sanctify Christ as Lord in your hearts” (v. 15), where the KJV has “the Lord God.” “Answer” (v. 21) renders a word found nowhere else in the New Testament."
+        },
+        {
+          "label": "First audience",
+          "text": "Christians scattered through Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1), many of them converts from paganism (4:3). Some of the wives had husbands who did not believe (v. 1)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "No narrative. Verses 19–20 look back to Noah's day and the ark (Genesis 6–7), and verse 22 to Christ gone into heaven, with angels, authorities and powers made subject to him."
+        }
+      ],
+      "hermeneutics": "Greek moralists expected a wife to worship her husband's gods and to shut the door on foreign rites (see Titus 2 for Plutarch's advice). The wives of verse 1 have already broken that rule by believing, so their faith was itself a disturbance in the house. Peter does not tell them to leave or to argue; he asks for conduct the husband can watch (vv. 1–2) and for the quiet ornament that pagan moralists also praised. The household keeps its honour while its religion divides it. For the wider household code, see Ephesians 5.\n\nReaders who knew 1 Enoch had a story of spirits shut up since the flood. There the angels who sinned are bound in darkness until the judgment (10:4–6), Enoch goes and speaks to them all together (13:3), and an angel shows him a place called “the prison of the angels” (21:10); the giants born of them become evil spirits on the earth (15:8–9). With that story in mind, “went,” “preached” and “spirits in prison” can be heard as Christ announcing his triumph to rebellious powers, the note on which verse 22 ends. The verb is *kēryssō*, to proclaim as a herald, which differs from the verb for preaching good news in 4:6. Whether Peter means fallen angels or the human dead is the main dispute over the passage (see Genesis 6 for the Watchers).\n\nThe “answer of a good conscience” (v. 21) is *eperōtēma*. In second-century papyri the word and its verb belong to the language of contracts, where a party, formally questioned, declared assent; Moulton and Milligan thought this usage helps with the verse. Read so, baptism saves as a pledge given to God when he asks, since the putting away of the filth of the flesh is ruled out in the same breath.",
+      "breakdown": [
+        {
+          "range": "3:1-6",
+          "label": "Wives: won without the word, the hidden man of the heart"
+        },
+        {
+          "range": "3:7",
+          "label": "Husbands: heirs together of the grace of life"
+        },
+        {
+          "range": "3:8-12",
+          "label": "Be of one mind: blessing for railing, as Psalm 34"
+        },
+        {
+          "range": "3:13-17",
+          "label": "Suffering for righteousness: a reason of the hope"
+        },
+        {
+          "range": "3:18-20",
+          "label": "Christ suffered once: he preached unto the spirits in prison"
+        },
+        {
+          "range": "3:21-22",
+          "label": "Baptism the like figure: Christ at God's right hand"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Three steps: the household, the whole church, then Christ as the pattern for both.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "3:1-7",
+            "text": "Wives and husbands: conduct that wins and honour that is shared"
+          },
+          {
+            "label": "2",
+            "ref": "3:8-17",
+            "text": "All of you: bless, suffer for well doing, answer for your hope"
+          },
+          {
+            "label": "3",
+            "ref": "3:18-22",
+            "text": "Christ: suffered, preached to the spirits, raised and exalted"
+          }
+        ],
+        "notes": [
+          "**Likewise:** *homoiōs* opens the word to wives (v. 1) and to husbands (v. 7), carrying on the call to submit that began at 2:13 and 2:18.",
+          "**Suffer and good:** the verb *paschō*, “suffer,” returns at vv. 14, 17 and 18, and “good” runs through vv. 10–21, so that Christ's suffering “for sins” (v. 18) caps the call to suffer for well doing (v. 17).",
+          "**Conduct:** “conversation,” which means behaviour, comes at vv. 1, 2 and 16, tying the wives' silent witness to the good conduct that shames accusers."
+        ]
+      },
+      "unit": {
+        "current": [
+          "submission",
+          "spirits-prison"
+        ],
+        "notes": [
+          "The chapter straddles two subsections. Verses 1–7 close the household teaching begun at 2:11 (servants at 2:18–25); “finally” (v. 8) turns to the whole church. Verses 18–22 open a thought that 4:1–6 complete, since “Christ hath suffered for us in the flesh” (4:1) picks up 3:18.",
+          "**Looking back:** see Psalm 34 for vv. 10–12, Genesis 7 for Noah's eight souls, and Romans 6 for baptism as burial. **Looking ahead:** 1 Peter 4 takes up the gospel preached to the dead (4:6), and 2 Peter 2 returns to Noah and the angels that sinned."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph F. Smith, vision of the redemption of the dead",
+          "date": "3 October 1918",
+          "text": "President Joseph F. Smith wrote that while pondering the Atonement his mind “reverted to the writings of the apostle Peter” to the saints of the scattered provinces. He read the third and fourth chapters, was more impressed by them than ever before, and quoted 3:18–20 and 4:6; then the eyes of his understanding were opened and he saw the hosts of the dead (vv. 5–11). What the vision shows of the messengers and of the generation of the flood is discussed in Luke 16 and Genesis 7, and the opened prison in Isaiah 61.",
+          "cite": "D&C 138:1–11; 1 Peter 3:19c footnote"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1830–1833",
+          "text": "Joseph Smith's revision begins verse 20 “Some of whom were disobedient in the days of Noah,” so that the spirits Christ visited are not all the flood's rebels. The Latter-day Saint edition's footnote to verse 19 links the preaching to Luke 1:79, light to those that sit in darkness, and to D&C 138. The revision also reads “conduct” for “conversation” in verses 1, 2 and 16.",
+          "cite": "JST 1 Peter 3:1, 2, 16, 20 (Latter-day Saint edition footnotes and JST appendix)"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Sanhedrin 10:3",
+          "date": "c. AD 200",
+          "text": "Among those who have no share in the world to come, the Mishnah names the generation of the flood, reading Genesis 6:3, “My spirit shall not always strive with man,” to mean they will neither live again nor stand in the judgment. Rabbi Nehemiah adds that they will not stand even among the wicked at the judgment. Against that closed case, Peter's picture of Christ preaching to exactly that generation is striking.",
+          "cite": "m. Sanhedrin 10:3 (Sefaria, paraphrased)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria, Stromata",
+          "date": "c. AD 200",
+          "text": "Clement argued that “the Lord preached the Gospel to those in Hades,” and asked whether Peter meant only those who perished in the flood or all who were kept in ward. He held that the apostles, following the Lord, preached there too, to the Gentiles, and that souls freed from the body perceive more clearly. His chapter heading sums it up: the gospel was preached to Jews and Gentiles in Hades.",
+          "cite": "Clement of Alexandria, Stromata 6.6 (ANF 2, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Rufinus, Commentary on the Apostles' Creed",
+          "date": "c. AD 404",
+          "text": "Rufinus observed that the creed of his church at Aquileia said Christ “descended into hell,” though the creeds of Rome and of the East lacked the clause. He explained it from 1 Peter: Christ went down to the spirits shut up in prison who believed not in the days of Noah. The clause later stood in the Apostles' Creed (see Ephesians 4 for Irenaeus and the creed).",
+          "cite": "Rufinus, Commentary on the Apostles' Creed 18, 28 (NPNF 2.3, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, Letter 164, to Evodius",
+          "date": "AD 414",
+          "text": "Evodius asked why Christ should preach only to those disobedient in Noah's time, when thousands had died between the flood and the Passion. Augustine held it beyond question that the Lord descended into hell, rejected the idea that hell was then emptied, and doubted that this text speaks of the descent at all. He read it of Christ coming in the Spirit in Noah's own day, when the building of the ark was “a preaching of mercy” and the people were shut in ignorance as in a prison.",
+          "cite": "Augustine, Letter 164.1–2, 12, 16–18 (NPNF 1.1, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, Confessions",
+          "date": "c. AD 397–400",
+          "text": "Augustine remembered his mother Monica as a wife like those of verse 1. She served her pagan husband “as her lord,” tried to win him by her behaviour, waited until his anger passed before explaining herself, and gained him for God near the end of his life. Her way of preaching by conduct follows the verse closely, though Augustine does not cite it.",
+          "cite": "Augustine, Confessions 9.9.19–22 (NPNF 1.1, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther, The Epistles of St. Peter and St. Jude",
+          "date": "1523",
+          "text": "Luther read verse 15 as addressed to all Christians, “clergy and laity, male and female,” every one of whom should know the ground of his faith and defend it. He turned the verse against leaving belief to councils and popes. Of verse 19 he confessed that he did not certainly know what Peter meant, and he preferred to read it of Christ preaching through the apostles after the resurrection.",
+          "cite": "Luther, The Epistles of St. Peter and St. Jude Preached and Explained, trans. E. H. Gillett (1859), on 3:15, 19 (Project Gutenberg 29678)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentaries on the Catholic Epistles",
+          "date": "1551",
+          "text": "Calvin rejected the reading that Christ preached through the apostles to unbelievers and took “spirits” to mean souls apart from their bodies. He read the passage of Christ's grace made known to godly souls, waiting as in a watchtower rather than a prison. He took “disobedient” to mean that the godly lived mixed among unbelievers, while admitting that “the Greek construction is at variance” with that meaning.",
+          "cite": "Calvin, Commentaries on the Catholic Epistles, trans. J. Owen, on 1 Peter 3:19 (CCEL calcom45)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Catechism of the Catholic Church",
+          "date": "1992",
+          "text": "The Catechism cites verses 18–19 for Christ's descent among the dead as Saviour, bringing the good news to the spirits held there. It names the place Sheol or Hades and says he went to free the just who had gone before him, and that he neither released the damned nor destroyed the hell of damnation.",
+          "cite": "Catechism of the Catholic Church §§632–633 (vatican.va, paraphrased)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Spitta; Selwyn; Dalton",
+          "date": "1890–1965",
+          "text": "Since Friedrich Spitta's study of 1890, and more widely through Selwyn's commentary of 1946 and William Dalton's study of 1965, many scholars have read the “spirits” as the fallen angels of 1 Enoch, held in prison since the flood. On this view Christ proclaimed his victory to them, which verse 22, with angels and powers made subject, appears to confirm. For the Watchers, see Genesis 6.",
+          "cite": "F. Spitta, Christi Predigt an die Geister (1890); W. J. Dalton, Christ's Proclamation to the Spirits (1965), as summarised in secondary sources"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Celsus, in Origen's Against Celsus",
+          "date": "c. AD 248, quoting Celsus (late 2nd century)",
+          "text": "Celsus mocked the Christians: having failed to win the living, did Jesus go to Hades to win those there? Origen did not deny it; he answered that Christ, as a soul without a body, dwelt among souls without bodies and converted those who were willing. The exchange shows that the preaching to the dead was known, and ridiculed, outside the church.",
+          "cite": "Origen, Against Celsus 2.43 (ANF 4, newadvent)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Since Christ suffered in the flesh, the saints are to arm themselves with the same mind and live no longer to the lusts of men. They spent enough of the past in lasciviousness, revellings and idolatry, and their old companions think it strange that they no longer run with them. All will give account to him who judges the quick and the dead, and for this cause the gospel was preached also to them that are dead. The end of all things is at hand: be sober, keep fervent charity, use hospitality, minister gifts as good stewards.\n\nThey are to think the fiery trial no strange thing and to rejoice as partakers of Christ's sufferings. One who suffers as a murderer or a thief has no glory; one who suffers as a Christian need not be ashamed. Judgment begins at the house of God, so those who suffer commit their souls to a faithful Creator.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Simon Peter by the letter's own claim (1:1). For the traditional view and the view of a later writer in Peter's name, see 1 Peter 1."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text lacks “for us” (v. 1) and the second half of verse 14, and reads “glorify God in this name” (v. 16). “Fiery trial” renders a word found elsewhere only in Revelation 18:9, 18."
+        },
+        {
+          "label": "First audience",
+          "text": "The churches of Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1). Verses 3–4 describe converts from paganism whose former companions now find them strange."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "No narrative. The letter names no particular persecution; the danger is reproach for the name of Christ (v. 14) and suffering “as a Christian” (v. 16)."
+        }
+      ],
+      "hermeneutics": "About AD 111–112, Pliny the Younger governed Bithynia, one of the provinces named in 1:1, and wrote to Trajan about people brought before him as Christians. Those who denied it proved it by calling on the gods, offering wine and incense before the emperor's statue and reviling Christ, which, he had heard, real Christians could not be forced to do; some said they had left the faith twenty years before. Trajan answered that Christians were not to be sought out and that anonymous accusations were not to be received. Pliny wrote a generation or more after Peter, but his letter shows how being “reproached for the name of Christ” (v. 14) and suffering “as a Christian” (v. 16) could end before a governor in this very region (see Acts 11 for Pliny's question whether the name itself was a crime).\n\nVerses 3–4 list what the converts had left: lasciviousness, lusts, excess of wine, revellings, banquetings and abominable idolatries. In Greek writers “revellings” (*kōmoi*) were, as Thayer's lexicon describes them, the nightly processions of half-drunken men through the streets in honour of Bacchus or some other god, and “banquetings” (*potoi*) were drinking parties. Such feasts were part of civic and religious life, so dropping out of them was seen and noticed. The neighbours “think it strange” (v. 4), and Peter uses the same verb when he tells the saints to think the fiery trial no strange thing (v. 12): the surprise runs both ways.",
+      "breakdown": [
+        {
+          "range": "4:1-2",
+          "label": "Arm yourselves: the same mind as Christ"
+        },
+        {
+          "range": "4:3-5",
+          "label": "The time past: revellings, and an account to the Judge"
+        },
+        {
+          "range": "4:6",
+          "label": "The gospel preached also to them that are dead"
+        },
+        {
+          "range": "4:7-11",
+          "label": "The end is at hand: charity, hospitality and stewardship"
+        },
+        {
+          "range": "4:12-16",
+          "label": "The fiery trial: suffering as a Christian"
+        },
+        {
+          "range": "4:17-19",
+          "label": "Judgment at the house of God: a faithful Creator"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Three movements, each closing with God: the mind of Christ and the judgment of the quick and the dead, life in the last days ending in a doxology, and the fiery trial ending in trust in the Creator. Verse 6 closes a frame that opened at 3:18.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-6",
+            "text": "Done with the old life: account given to the Judge of the living and dead"
+          },
+          {
+            "label": "2",
+            "ref": "4:7-11",
+            "text": "The end at hand: love, gifts, and glory to God through Christ"
+          },
+          {
+            "label": "3",
+            "ref": "4:12-19",
+            "text": "The fiery trial: rejoice, be unashamed, commit your souls to God"
+          }
+        ],
+        "secondary": [
+          {
+            "title": "Flesh and spirit (3:18–4:6)",
+            "type": "inclusio",
+            "frame": {
+              "open": {
+                "ref": "3:18",
+                "text": "“Being put to death in the flesh, but quickened by the Spirit”"
+              },
+              "close": {
+                "ref": "4:6",
+                "text": "“Judged … in the flesh, but live … in the spirit”"
+              }
+            },
+            "rows": [
+              {
+                "label": "A",
+                "ref": "3:19-22",
+                "text": "The spirits in prison; baptism; Christ exalted"
+              },
+              {
+                "label": "B",
+                "ref": "4:1-5",
+                "text": "Christ suffered in the flesh; arm yourselves with the same mind"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "**Flesh and spirit:** the same pair of words, flesh and spirit, stands in 3:18 and 4:6, so the preaching to the spirits and the gospel preached to the dead are best read together.",
+          "**Amen:** the doxology of verse 11 ends with “Amen,” as if the letter might close; “Beloved” (v. 12) starts again, and a second doxology comes at 5:11."
+        ]
+      },
+      "unit": {
+        "current": "dead-preached",
+        "notes": [
+          "Verses 1–6 finish the thought begun at 3:18, and “the end of all things is at hand” (v. 7) begins a short set of rules for church life. Verses 12–19 return to suffering, now sharper, with Christ's sufferings and coming glory (v. 13) looking on to the elders who share both (5:1).",
+          "**Looking back:** see 1 Peter 3 for the spirits in prison and the early readings of Christ's descent, Proverbs 10 for charity that covers sins (v. 8), and Proverbs 11 and Ezekiel 9 for judgment beginning at God's house (vv. 17–18). **Looking ahead:** 1 Peter 5 turns to the elders."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation",
+          "date": "1830–1833",
+          "text": "Joseph Smith's revision puts verse 6 in the present tense, so that the gospel “is” preached to the dead, and ends the verse with their living in the spirit according to the will of God. It also addresses verse 7 to the readers (“But to you”) and in verse 8 says that charity prevents, rather than covers, a multitude of sins. The present tense fits D&C 138:57, where faithful elders go on preaching among the dead after they die.",
+          "cite": "JST 1 Peter 4:1–2, 6–8 (Latter-day Saint edition footnotes); D&C 138:57"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph F. Smith, vision of the redemption of the dead",
+          "date": "3 October 1918",
+          "text": "The 1918 vision quotes verse 6 twice: once as President Smith read it (v. 10), and again at the end of what the messengers taught the dead (vv. 33–34). Those teachings are faith in God, repentance, vicarious baptism for the remission of sins and the gift of the Holy Ghost by the laying on of hands, so that the dead “might be judged according to men in the flesh.” In the vision, verse 6 means the dead hear the same gospel as the living, with ordinances done for them by proxy (see 1 Corinthians 15 for baptism for the dead).",
+          "cite": "D&C 138:10, 33–34; 1 Peter 4:6e footnote"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 76, 88 and 137",
+          "date": "1832–1836",
+          "text": "Joseph Smith's vision of the degrees of glory takes verse 6's words for the spirits kept in prison whom the Son visited, who received not the testimony of Jesus in the flesh but afterwards received it; they inherit the terrestrial glory (D&C 76:73–74). D&C 88:99 places those who received their part in that prison at the second trump. In 1836 D&C 137:7–9 added that those who died without the gospel but would have received it are heirs of the celestial kingdom, judged by the desire of their hearts.",
+          "cite": "D&C 76:72–74; 88:99; 137:7–9; 1 Peter 4:6e footnote"
+        },
+        {
+          "group": "restoration",
+          "source": "Times and Seasons, editorial on baptism for the dead",
+          "date": "15 April 1842",
+          "text": "An editorial signed “Ed.” in the Nauvoo Times and Seasons, written while Joseph Smith edited the paper, ended its case for baptism for the dead with the words of Peter in verses 3 and 6. A view of these things, it said, “places the human family upon an equal footing” and justifies the ways of God to man. The same editorial's reading of 3:19–20, that Christ went to bring the prisoners out, is discussed in Isaiah 42.",
+          "cite": "Times and Seasons 3 (15 April 1842): 759–761 (Joseph Smith Papers)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Shepherd of Hermas",
+          "date": "2nd century",
+          "text": "Hermas is told that the apostles and teachers who preached the name of the Son of God, after they fell asleep, preached also to those who had fallen asleep before them and gave them the seal. The seal is the water: “they descend into the water dead, and they arise alive.” Clement of Alexandria quoted the passage when he argued for preaching in Hades (see 1 Peter 3).",
+          "cite": "Shepherd of Hermas, Similitude 9.16 (ANF 2, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Against Heresies",
+          "date": "c. AD 180",
+          "text": "Irenaeus held that the Lord descended into the regions beneath the earth, preaching his advent there also and declaring the remission of sins received by those who believe in him. He meant the righteous, the prophets and the patriarchs who had foretold his coming. His reading limits the hearers to the faithful dead.",
+          "cite": "Irenaeus, Against Heresies 4.27.2 (ANF 1, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gospel of Peter",
+          "date": "2nd century",
+          "text": "In the Gospel of Peter, as two figures lead the risen Lord from the tomb, a voice from heaven says, “You have preached to them that sleep,” and an answer comes from the cross: “Yea.” Here the preaching to the dead has become part of the Easter story itself. For the guards at the tomb in the same text, see Matthew 28.",
+          "cite": "Gospel of Peter 10 (ANF 9, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Scorpiace",
+          "date": "early 3rd century",
+          "text": "Against Christians who thought martyrdom could be avoided, Tertullian cited Peter's words to the Christians of Pontus: “Beloved, be not alarmed by the fiery trial.” For him verses 12–16 proved that suffering for the name was expected, and that one who suffered as a Christian should glorify God rather than flee.",
+          "cite": "Tertullian, Scorpiace 12 (ANF 3, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martyrdom of Polycarp",
+          "date": "mid-2nd century",
+          "text": "Pressed by the proconsul to revile Christ, the aged Polycarp answered that he had served him eighty-six years, and then declared, “I am a Christian.” He offered to explain the faith on a set day and said Christians were taught to honour the authorities ordained by God. He suffers, as verse 16 asks, for the name alone.",
+          "cite": "Martyrdom of Polycarp 9–10 (ANF 1, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther, The Epistles of St. Peter and St. Jude",
+          "date": "1523",
+          "text": "Luther called verse 6 a strange and remarkable text and would not accept that the gospel had been preached to those who were dead and perished. He read it of the gospel published openly to the living. On verse 14 he observed that those who persecute believers call themselves Christians and baptized.",
+          "cite": "Luther, The Epistles of St. Peter and St. Jude Preached and Explained, trans. E. H. Gillett (1859), on 4:6, 14 (Project Gutenberg 29678)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentaries on the Catholic Epistles",
+          "date": "1551",
+          "text": "Calvin found in verse 6 “a remarkable consolation to the godly,” since death brings no loss to their salvation and Christ's power extends to the dead. To be judged in the flesh, he wrote, is to be counted condemned in the world's eyes as to the outward man, while the dead still live with God in the spirit.",
+          "cite": "Calvin, Commentaries on the Catholic Epistles, trans. J. Owen, on 1 Peter 4:6 (CCEL calcom45)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Catechism of the Catholic Church",
+          "date": "1992",
+          "text": "The Catechism cites verse 6 to say that the descent among the dead brings the gospel of salvation to its complete fulfilment. It describes the descent as the reach of Christ's redemption to all people of all times and places, and closes the section with an ancient homily for Holy Saturday.",
+          "cite": "Catechism of the Catholic Church §§634–635 (vatican.va, paraphrased)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "Peter writes to the elders as a fellow elder and a witness of the sufferings of Christ. They are to feed the flock of God willingly, without greed for filthy lucre, as examples to the flock rather than lords over God's heritage, and when the chief Shepherd appears they will receive a crown of glory that fadeth not away. The younger are to submit to the elder, and all are to be clothed with humility, for God resists the proud. They may cast all their care upon him, for he cares for them.\n\nTheir adversary the devil walks about as a roaring lion; they are to resist him, steadfast in the faith, knowing that their brethren in the world suffer the same. After they have suffered a while, the God of all grace will make them perfect. Peter has written briefly by Silvanus, and sends greetings from the church at Babylon and from Marcus his son.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Simon Peter, who calls himself a fellow elder and a witness of Christ's sufferings (v. 1), writing “by Silvanus” (v. 12). For authorship, Silvanus's role and the view of a later writer, see 1 Peter 1."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text adds “according to God” after “willingly” (v. 2), makes verse 10 a promise (“will restore”), and lacks “glory and” (v. 11) and “Jesus. Amen” (v. 14). “Chief Shepherd” occurs only here."
+        },
+        {
+          "label": "First audience",
+          "text": "The elders and the younger members of the churches of Asia Minor (1:1), whose brethren elsewhere in the world suffer the same afflictions (v. 9)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "No narrative. The letter is sent from “Babylon” (v. 13), which early readers took as a figure for Rome (see 1 Peter 1), and Mark, whom Peter calls his son, is with him."
+        }
+      ],
+      "hermeneutics": "The “crown of glory that fadeth not away” (v. 4) is, in Greek, an amaranthine crown. Pliny the Elder describes the amaranth as a flower that comes to life again when moistened with water, used for winter garlands and named because it never fades. The crowns won at the games, of pine or wild celery, withered in days (see 1 Corinthians 9). Peter's word, a cousin of the “inheritance … that fadeth not away” in 1:4, sets the elder's reward against every garland that dies.\n\nShepherd was an old picture for those who rule God's people, and Ezekiel 34 condemns shepherds who feed themselves and rule with force. Peter has already called Christ the “Shepherd and Bishop of your souls” (2:25). The elders are now to shepherd the flock and to take the oversight (v. 2), the verb from which “bishop” comes, so that they share both of Christ's titles under the “chief Shepherd” (v. 4). Their danger is to rule “as being lords” (v. 3), the word used for the Gentile rulers who lord it over their subjects (Mark 10:42). For the overseer as shepherd in the Damascus Document, see Acts 20.\n\nAncient letters often named the person who carried them. “By Silvanus … I have written” (v. 12) uses the same phrase as the Jerusalem council's letter, which the apostles “wrote … by them,” Judas and Silas, to Antioch (Acts 15:22–23). Silvanus may have carried this letter, written it down, or both.",
+      "breakdown": [
+        {
+          "range": "5:1-4",
+          "label": "Feed the flock: the chief Shepherd's unfading crown"
+        },
+        {
+          "range": "5:5-7",
+          "label": "Clothed with humility: cast all your care on him"
+        },
+        {
+          "range": "5:8-9",
+          "label": "Be sober: the adversary as a roaring lion"
+        },
+        {
+          "range": "5:10-11",
+          "label": "The God of all grace: perfect, stablish, strengthen"
+        },
+        {
+          "range": "5:12-14",
+          "label": "Greetings: Silvanus, Babylon, Marcus and the kiss of charity"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Charges to the elders and the younger lead to a warning, a promise and a doxology, then the greetings.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1-7",
+            "text": "Elders and younger: shepherd the flock, be humble"
+          },
+          {
+            "label": "2",
+            "ref": "5:8-11",
+            "text": "The adversary resisted; the God of all grace; doxology"
+          },
+          {
+            "label": "3",
+            "ref": "5:12-14",
+            "text": "Silvanus, the church at Babylon, Marcus, peace"
+          }
+        ],
+        "notes": [
+          "**Shepherd words:** “feed” (*poimainō*), “flock” twice (vv. 2–3) and “chief Shepherd” (v. 4) carry on 2:25, where Christ is the Shepherd of souls.",
+          "**Humility:** “humility” and “humble” come three times in vv. 5–6 (with “courteous” at 3:8, the same root in some texts), and “God resisteth the proud” quotes the Greek of Proverbs 3:34.",
+          "**Suffering and glory:** verse 1 pairs Christ's sufferings with the glory to be revealed, and verse 10 makes the same turn for the readers: after they have suffered a while, eternal glory."
+        ]
+      },
+      "unit": {
+        "current": "elders",
+        "notes": [
+          "“The elders” (v. 1) opens the last charge, and the doxology of verse 11 closes the letter's teaching before the personal greetings. The suffering and glory of 4:13 return in verse 1 and verse 10, and the call to humility gathers up the submission taught since 2:13.",
+          "**Looking back:** see John 21 for “feed my sheep” and its Latter-day Saint readings, Acts 20 for elders as overseers, and 1 Peter 1 for Silvanus, Mark and Babylon. **Looking ahead:** 2 Peter 1 claims the same author and speaks of his coming death."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition; Articles and Covenants",
+          "date": "1830; 1979–1981",
+          "text": "The Latter-day Saint edition's heading reads “The elders are to feed the flock of God,” and its footnote to verse 1 points to the Topical Guide on elders and the Melchizedek Priesthood, linking Peter's elders to the office of that name in the restored church. The 1830 Articles and Covenants charge elders to teach, baptize and watch over the church (D&C 20:42), much as Peter's “taking the oversight” does, which the footnote to verse 2 glosses as overseeing, guarding and watching. For D&C 112:14 and feeding the sheep, see John 21.",
+          "cite": "1 Peter 5 heading; 5:1a, 2a, 2c footnotes; D&C 20:42"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith, letter from Liberty Jail",
+          "date": "March 1839",
+          "text": "Writing from Liberty Jail, Joseph Smith warned that the rights of the priesthood can be handled only upon principles of righteousness. When men use it to gratify pride or to exercise control or dominion or compulsion over souls, “the heavens withdraw themselves” and the authority is lost (D&C 121:36–37). The footnote to verse 3, on lords over God's heritage, points to the persuasion and long-suffering of vv. 41–42, which Proverbs 25 discusses.",
+          "cite": "D&C 121:36–37; 1 Peter 5:3a footnote"
+        },
+        {
+          "group": "jewish",
+          "source": "Joseph and Asenath",
+          "date": "1st century BC to 2nd century AD (disputed)",
+          "text": "In this Greek Jewish romance, Asenath, newly turned from idols, prays that the ancient, savage and cruel lion, father of the Egyptians' gods, is pursuing her. She names him the devil, who in his wrath is trying to swallow her up, and begs God to rescue her from his mouth. The picture is close to Peter's adversary who seeks whom he may devour, and it belongs, as in 1 Peter, to a convert who has left the old gods. The lion here is the power behind the idols, as Peter's adversary stands behind the abuse his readers suffer from their neighbours (4:4).",
+          "cite": "Joseph and Asenath 12, trans. E. W. Brooks (1918), archive.org"
+        },
+        {
+          "group": "early-christian",
+          "source": "1 Clement",
+          "date": "c. AD 96",
+          "text": "Writing from Rome to Corinth, where “the young” had risen “against those advanced in years,” Clement told the authors of the quarrel to submit themselves to the presbyters and to bend the knees of their hearts. They were to lay aside proud self-confidence and accept a humble but honourable place in the flock of Christ. The order of verse 5, younger subject to elder and all clothed with humility, is the same, and both letters claim to come from the church at Rome.",
+          "cite": "1 Clement 3, 57 (ANF 1, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Polycarp, Letter to the Philippians",
+          "date": "c. AD 110–140",
+          "text": "Polycarp of Smyrna, who knew 1 Peter, told the presbyters to be compassionate and merciful to all, bringing back those that wander, visiting the sick, and not neglecting the widow, the orphan or the poor. They are to keep far from all covetousness, the warning Peter gives against filthy lucre. In the previous chapter he had told the younger to be subject to the presbyters and deacons, as verse 5 does, and his whole letter borrows freely from Peter's.",
+          "cite": "Polycarp, Philippians 5–6 (ANF 1, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ignatius and Polycarp, letter closings",
+          "date": "c. AD 110",
+          "text": "Ignatius closed his letter to Rome, “Now I write these things to you from Smyrna by the Ephesians,” and his letter to Smyrna by naming Burrhus in the same way. Polycarp ended his letter to Philippi by saying he had written by Crescens, whom he commended as one who had acted blamelessly. These closings show how readers would hear Peter's “by Silvanus,” as naming the man who brought the letter and could vouch for it.",
+          "cite": "Ignatius, Romans 10; Smyrnaeans 12; Polycarp, Philippians 14 (ANF 1, newadvent)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentaries on the Catholic Epistles",
+          "date": "1551",
+          "text": "Calvin found three vices in verses 2–3: sloth, desire of gain and lust for power, answered by willingness, liberality and meekness. He took the “heritage” (*klēroi*, lots) to be the local churches, farms of the Lord's estate each given to a presbyter. Some, he wrote, very ignorantly think the word means the clergy, and he wished the Fathers had never confined to a few what Scripture gives the whole church.",
+          "cite": "Calvin, Commentaries on the Catholic Epistles, trans. J. Owen, on 1 Peter 5:1–4 (CCEL calcom45)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther; John Calvin",
+          "date": "1523",
+          "text": "Luther thought verse 8 worthy to be written in golden letters. We live, he said, in the devil's kingdom, like a pilgrim lodging at an inn where he knows all the household are robbers, and the true sword against the enemy is to be firm in the faith (v. 9). Calvin, writing on the same verse, warned that the church has to do with “no common enemy” and too often turns peace into sloth.",
+          "cite": "Luther, The Epistles of St. Peter and St. Jude, trans. E. H. Gillett (1859), on 5:8–9 (Project Gutenberg 29678); Calvin, Commentaries on the Catholic Epistles, trans. J. Owen, on 1 Peter 5:8 (CCEL calcom45)"
+        },
+        {
+          "group": "early-christian",
+          "source": "E. J. Quigley, The Divine Office",
+          "date": "1920",
+          "text": "Quigley's study of the Roman Breviary explains the short reading of Compline, the office that ends the day, from verses 8–9, “Fratres, sobrii estote et vigilate.” He traced it to monasteries where the abbot gave a short lesson before night prayer, and where monks who had missed the lesson said Peter's warning in its place. So the roaring lion became the last scripture of the monastic day.",
+          "cite": "E. J. Quigley, The Divine Office: A Study of the Roman Breviary (1920), on Compline (Project Gutenberg 10058)"
+        }
+      ]
+    }
+  }
+}

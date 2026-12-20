@@ -719,10 +719,12 @@
           "slug": "1-peter",
           "unit": "chapter",
           "chapters": 5,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/1-peter.json",
+          "chaptersWithContent": 5,
+          "complete": true,
+          "status": {
+            "draft": 5
+          }
         },
         {
           "name": "2 Peter",
