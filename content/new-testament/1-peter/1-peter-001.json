@@ -1,0 +1,223 @@
+{
+  "book": "1 Peter",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Peter writes to chosen strangers in five regions of Asia Minor and opens with praise: God has begotten them again to a lively hope by Christ's resurrection, to an inheritance kept in heaven. Their present griefs try their faith as fire tries gold. The prophets who foretold this grace searched for its time, and angels desire to look into it. So the readers are to gird up their minds, hope to the end and be holy as God is holy, living in fear as people redeemed with the precious blood of a lamb foreordained before the world. Born again of a word that endures for ever, they must love one another from the heart.\n\nNotice the names Peter gives them. “Elect,” “strangers” and “scattered” (v. 1) were Israel's words for itself, yet vv. 14 and 18 suggest readers who once lived in Gentile ignorance. Chapter 2 completes the transfer, calling them a chosen generation and an holy nation.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "“Peter, an apostle of Jesus Christ” (v. 1), writing “by Silvanus” (5:12). Polycarp quotes the letter and Irenaeus names Peter (see Traditions), and Latter-day Saint readers accept him. Many scholars think a later disciple wrote in his name; others credit the Greek to Silvanus."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's revision of the Bible (about 1831–1833) reads “object” for “end” in v. 9. The Latter-day Saint edition's footnotes tie the searching prophets of v. 11 to Jacob 4:4; 7:11 and Mosiah 13:33 (see Traditions)."
+    },
+    {
+      "label": "Date written",
+      "text": "On the traditional view, before Peter's death under Nero (about AD 64–68), from Rome, which early writers took “Babylon” (5:13) to mean (see Mark 1). Scholars who see a later writer place it about AD 70–95 (see Hermeneutics)."
+    },
+    {
+      "label": "Language",
+      "text": "Polished Greek that quotes the Septuagint. The SBL text lacks “through the Spirit” and “pure” in v. 22 and “for ever” in v. 23, and in v. 24 reads “all its glory” for “all the glory of man.”"
+    },
+    {
+      "label": "First audience",
+      "text": "“Strangers scattered” through Pontus, Galatia, Cappadocia, Asia and Bithynia (v. 1). Verses 14 and 18 suggest mostly Gentile converts; Eusebius read them as Jewish believers of the dispersion (Church History 3.4.2)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Isaiah 40:6–8 in vv. 24–25, with “the Lord” for “our God” (see Isaiah 40); Leviticus 11:44; 19:2 in v. 16 (see Leviticus 19); Exodus 24:8 behind the “sprinkling” of v. 2. The unblemished lamb: Leviticus 22. Foreordination: Romans 8."
+    }
+  ],
+  "hermeneutics": "The letter names Peter as author and Silvanus as the one “by” whom he wrote (5:12), a phrase used both of secretaries and of those who carried letters. On the traditional view, which Latter-day Saint readers share, the apostle wrote from Rome before his death under Nero, and Silvanus, Paul's companion (1 Thessalonians 1:1), may account for the polished Greek. Many scholars instead read the letter as the work of Peter's followers about AD 70–95, citing its style, its reliance on the Septuagint and churches spread across the whole region; they note that Revelation also calls Rome “Babylon” (Revelation 14:8; 17:5). Both views read “Babylon” in 5:13 as Rome, and Calvin's literal reading is given in Traditions.\n\n“Scattered” translates *diaspora* (v. 1), a word from Israel's history. The Septuagint uses it for the scattering threatened in Deuteronomy 28:25 and for the dispersion the servant would bring back (Isaiah 49:6). Peter gives the name to churches in Pontus, Galatia, Cappadocia, Asia and Bithynia, most of Asia Minor, including the regions Paul was once kept from (Acts 16:6–7). Jews had long lived there (see Acts 2 for Philo's list), but these readers had once lived in “ignorance” (v. 14).\n\nThe conduct “received by tradition from your fathers” (*patroparadotos*, v. 18) named what Roman religion prized. In Cicero's On the Nature of the Gods (45 BC) the priest Cotta says he will always defend the rites handed down and must believe “the religion of our ancestors without any proof” (3.2.5–6). To call that inheritance vain was to break with family and city, and the letter expects neighbours to take offence (2:12; 4:4).",
+  "breakdown": [
+    {
+      "range": "1:1-2",
+      "label": "Greeting: to the elect strangers of the dispersion"
+    },
+    {
+      "range": "1:3-5",
+      "label": "Begotten again to a lively hope and a kept inheritance"
+    },
+    {
+      "range": "1:6-9",
+      "label": "Faith tried by fire, more precious than gold"
+    },
+    {
+      "range": "1:10-12",
+      "label": "Prophets searched; angels desire to look"
+    },
+    {
+      "range": "1:13-16",
+      "label": "Gird up your minds: be holy as God is holy"
+    },
+    {
+      "range": "1:17-21",
+      "label": "Redeemed with the precious blood of a foreordained lamb"
+    },
+    {
+      "range": "1:22-25",
+      "label": "Love from the heart, born of the enduring word"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Blessing first, commands after: vv. 3–12 praise God, and the commands begin at v. 13. “Begotten again” in vv. 3 and 23 frames the whole.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "1:1-2",
+        "text": "Greeting to the elect strangers"
+      },
+      {
+        "label": "2",
+        "ref": "1:3-12",
+        "text": "Blessing: hope, trial, the prophets' search"
+      },
+      {
+        "label": "3",
+        "ref": "1:13-25",
+        "text": "Commands: hope, holiness, fear, love"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Begotten again (vv. 3–23)",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "1:3",
+            "text": "“Hath begotten us again unto a lively hope”"
+          },
+          "close": {
+            "ref": "1:23",
+            "text": "“Being born again… by the word of God, which liveth”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:4-12",
+            "text": "Inheritance kept, faith tried, prophets searching"
+          },
+          {
+            "label": "B",
+            "ref": "1:13-22",
+            "text": "Hope, holiness, fear and love commanded"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Begotten again:** the verb *anagennaō* occurs in the New Testament only in vv. 3 and 23, and “living” goes with it both times: a lively hope, a word that liveth. Chapter 2 carries the word on to a living stone and living stones (2:4–5).",
+      "**Commands held back:** vv. 1–12 contain no imperative. Four follow: hope (v. 13), be holy (v. 15), pass the time in fear (v. 17), love one another (v. 22).",
+      "**Precious:** faith is “much more precious” than gold (v. 7) and the blood is “precious” (v. 19), two words from one Greek root that also gives the “honour” of v. 7 and returns in the precious stone of 2:4–7."
+    ]
+  },
+  "unit": {
+    "current": "hope-trial",
+    "notes": [
+      "The section is the chapter itself, but its themes run straight on: the word that endures (v. 25) becomes the milk of the word (2:2), and the new birth leads to the living stones of 2:4–10. The opening blessing has the form of 2 Corinthians 1:3 and Ephesians 1:3.",
+      "**Looking back:** for Peter's call see Mark 1 and John 21; for the readers' regions, Acts 2:9 and 16:6–7. **Looking ahead:** 5:12–14 names Silvanus, Babylon and Mark, and 2 Peter 3:1 calls itself a “second epistle.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, 1 Peter 1:9",
+      "date": "about 1831–1833",
+      "text": "Joseph Smith's revision puts “object” in place of “end” in the phrase “the end of your faith” (v. 9). The Latter-day Saint edition's footnote gives the Greek behind “end” as goal, purpose or consummation, so the change chooses one sense of the word and makes salvation the thing faith aims at. A second footnote on v. 9 points to D&C 76:51–70, the vision's account of those who inherit celestial glory.",
+      "cite": "1 Peter 1:9a–b footnotes; JST 1 Peter 1:9"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Jacob 4 and 7; Doctrine and Covenants 20",
+      "date": "about 544–421 BC by the record's dating, published 1830; 1830",
+      "text": "The Latter-day Saint edition's footnote to v. 11 sends readers to Jacob, who writes that his people knew of Christ and hoped in his glory “many hundred years before his coming,” as all the holy prophets before them had done (Jacob 4:4). Answering Sherem, Jacob says no prophet has written or prophesied without speaking of Christ (7:11). The same note cites Mosiah 13:33–35 (see Isaiah 53) and D&C 20:26, which promises eternal life to those before Christ who believed the prophets. Read with these passages, v. 11 means the prophets knew Christ himself and searched only for the time.",
+      "cite": "1 Peter 1:11a footnote; Jacob 4:4; 7:11; D&C 20:26"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Ether 3 and Mosiah 4; chapter heading",
+      "date": "Mosiah 4 about 124 BC by the record's dating; published 1830",
+      "text": "The Latter-day Saint edition's heading sums up the chapter as showing that Christ “was foreordained to be the Redeemer.” In Ether the premortal Lord tells the brother of Jared that he was prepared from the foundation of the world to redeem his people (Ether 3:14), and King Benjamin twice speaks of an atonement prepared from the foundation of the world (Mosiah 4:6–7). The edition's footnote to v. 20 notes that the Greek says “foreknown”; on the foreordination of others, see Romans 8.",
+      "cite": "1 Peter 1 heading; 1:20a–b footnotes; Ether 3:14; Mosiah 4:6–7"
+    },
+    {
+      "group": "jewish",
+      "source": "Wisdom of Solomon",
+      "date": "c. 1st century BC",
+      "text": "Wisdom says of the righteous, whose sufferings look like ruin, that God proved them and found them worthy: “As gold in the furnace hath he tried them” (3:6). At the time of their visitation they will shine (3:7), close to the day of visitation of 2:12. Peter uses the same image in v. 7 but calls tried faith more precious than gold, which perishes; on the trying of faith in James 1:3, see James 1.",
+      "cite": "Wisdom of Solomon 3:5–7 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "1 Enoch, Book of the Watchers",
+      "date": "c. 3rd century BC",
+      "text": "Enoch opens his book by saying the angels showed him a vision he understood, “not for this generation, but for a remote one” (1 Enoch 1:2). Daniel too is told that his words are sealed till the time of the end (Daniel 12:9). Peter's prophets learn the same thing, that they served a later generation (v. 12). The Qumran commentary on Habakkuk (see Habakkuk 2) and the Talmud's saying that the prophets spoke only of the days of the Messiah (see Isaiah 64) make related claims.",
+      "cite": "1 Enoch 1:2 (trans. Charles, 1917); Daniel 12:9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Polycarp, Letter to the Philippians",
+      "date": "c. AD 110–135",
+      "text": "Polycarp of Smyrna quotes 1 Peter often without naming it. He speaks of Christ, in whom the Philippians believe without seeing him and rejoice “with joy unspeakable and full of glory” (1.3; v. 8), and urges them to gird up their loins and trust the God who raised Christ and gave him glory (2.1; vv. 13, 21). Eusebius noted that Polycarp drew testimonies from the first epistle of Peter (Church History 4.14.9).",
+      "cite": "Polycarp, Philippians 1.3; 2.1; Eusebius, Church History 4.14.9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus is among the first writers to quote the letter under Peter's name. Arguing that both Testaments speak of one Christ, he sets Isaiah 25:9 beside v. 8: “Peter says in his Epistle: Whom, not seeing, you love.” For him the joy the prophet foresaw and the joy the apostle describes are one.",
+      "cite": "Against Heresies 4.9.2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Eusebius, Church History",
+      "date": "c. AD 325",
+      "text": "Eusebius lists one epistle of Peter, “that called the first,” as acknowledged, used freely by the ancient elders as undisputed, while the second was not received into the canon (3.3.1; see 2 Peter 1). He adds that Papias drew testimonies from it (3.39.17) and reads v. 1 as addressed to Jews of the dispersion in the five regions, where Peter had preached to the circumcision (3.4.2).",
+      "cite": "Church History 3.3.1; 3.4.2; 3.39.17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria, Adumbrations on 1 Peter",
+      "date": "c. AD 200; Latin version, 6th century",
+      "text": "Clement's notes on the letter survive in a Latin version. He says the prophets spoke with wisdom because the Spirit of Christ was in them, and reads the angels who desire to look (v. 12) as good angels longing for that perfection, “not the apostate angels, as most suspect.” On v. 20 he says Christ was foreknown before every creature because he was Christ, and was manifested in the last times by taking a body.",
+      "cite": "Adumbrations on 1 Peter 1:10–12, 20 (ANF 2)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentaries on the Catholic Epistles",
+      "date": "1551",
+      "text": "Calvin took “Babylon” (5:13) literally, holding that Peter worked where most Jews lived, and many lived in and around Babylon. He called the Roman reading an “allegorical figment” that grew from belief in Peter's Roman episcopate, and his comment on 5:13 shows that the question touched the papacy's claim to Peter's chair. His English translator's note (1855) lists the views then held: Babylon in Egypt, in Mesopotamia, or Rome as in Revelation 17–18.",
+      "cite": "Calvin, Commentaries on the Catholic Epistles, Argument to 1 Peter and on 5:13 (trans. J. Owen, 1855)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, 1 Peter 1 heading and footnotes (churchofjesuschrist.org/study/scriptures/nt/1-pet/1)",
+      "Book of Mormon chapter headings for Jacob 4, Mosiah 4, Ether 3; D&C 20 and 76 (churchofjesuschrist.org)",
+      "Septuagint (Brenton Greek text, ebible.org grcbrent): Deuteronomy 28:25; Isaiah 40:6–8; 49:6",
+      "Cicero, On the Nature of the Gods 3.2, trans. C. D. Yonge (Project Gutenberg 14988)",
+      "Wisdom of Solomon 3, KJV Apocrypha (Project Gutenberg 124)",
+      "1 Enoch 1, trans. R. H. Charles (pseudepigrapha.com)",
+      "Polycarp, Letter to the Philippians (ANF 1, newadvent.org 0136)",
+      "Irenaeus, Against Heresies 4.9 (ANF 1, newadvent.org 0103409)",
+      "Eusebius, Church History 3.3, 3.4, 3.39, 4.14 (NPNF II.1, newadvent.org 250103, 250104)",
+      "Clement of Alexandria, Adumbrations on 1 Peter (ANF 2, newadvent.org 0211)",
+      "Calvin, Commentaries on the Catholic Epistles, trans. J. Owen (CCEL calcom45)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py): ἀναγεννάω only 1 Pet 1:3, 23 in the NT; ζάω 1:3, 23 (and 2:4, 5, 24); ἐλπίς 1:3, 21, ἐλπίζω 1:13; πίστις 1:5, 7, 9, 21; ἀποκάλυψις 1:7, 13; πολύτιμος 1:7, τίμιος 1:19, τιμή 1:7 (and 2:7), ἔντιμος 2:4, 6; διασπορά 1:1; πατροπαράδοτος 1:18; προεγνωσμένου 1:20 (‘foreknown’). Imperatives in ch. 1 only at 1:13 ἐλπίσατε, 1:15 γενήθητε, 1:17 ἀναστράφητε, 1:22 ἀγαπήσατε (none in 1:1–12). Variants: 1:22 lacks διὰ πνεύματος and καθαρᾶς (ἐκ καρδίας); 1:23 lacks εἰς τὸν αἰῶνα; 1:24 πᾶσα δόξα αὐτῆς; 1:25 ῥῆμα κυρίου (LXX Isa 40:8 τοῦ θεοῦ ἡμῶν).",
+      "VERIFIED (KJV/LDS text, showv.py): 1 Peter 1:1–25; 2:12; 4:4; 5:12–13; Jacob 4:4; 7:11; D&C 20:26; 76:51; Mosiah 4:6–7; 13:33; Ether 3:14; Daniel 12:9; Leviticus 11:44; Isaiah 40:6–8.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘The trial of our faith precedes salvation—Christ was foreordained to be the Redeemer.’ Footnotes 2f Ex. 24:8; 9a GR goal, purpose, consummation, with JST 1 Pet. 1:9 ‘… object of your faith …’ (the only JST note in chs. 1–2); 9b D&C 76:51 (51–70); 11a Jacob 4:4; 7:11; Mosiah 13:33 (33–35); D&C 20:26; 20a GR ‘Having been foreknown before the foundation’; 20b TG Foreordination; 25a Ps. 119:89. Book of Mormon headings: Jacob 4 ‘About 544–421 B.C.’; Mosiah 4 ‘About 124 B.C.’; Ether 3 undated.",
+      "VERIFIED (LXX, Brenton Greek): Deut 28:25 ἔσῃ διασπορὰ ἐν πάσαις βασιλείαις τῆς γῆς; Isa 49:6 τὴν διασπορὰν τοῦ Ἰσραὴλ ἐπιστρέψαι; Isa 40:8 τὸ δὲ ῥῆμα τοῦ θεοῦ ἡμῶν μένει εἰς τὸν αἰῶνα.",
+      "VERIFIED (online texts, Dec 2026): Cicero ND 3.2 (Yonge: Cotta will always defend the rites; ‘I must believe the religion of our ancestors without any proof’); Wisdom 3:5–7 (‘As gold in the furnace hath he tried them’; ‘in the time of their visitation they shall shine’); 1 Enoch 1:2 (‘not for this generation, but for a remote one which is for to come’); Polycarp, Phil. 1.3 (‘rejoice with joy unspeakable and full of glory’), 2.1 (girding loins; raised him from the dead and gave him glory); Irenaeus AH 4.9.2 (Isa 25:9, then ‘Peter says in his Epistle: Whom, not seeing, you love’); Eusebius 3.3.1 (‘One epistle of Peter, that called the first, is acknowledged’; ancient elders used it; second not canonical), 3.4.2 (‘Hebrews of the dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia’), 3.39.17 (Papias used testimonies from 1 John and Peter), 4.14.9 (Polycarp used testimonies from the First Epistle of Peter); Clement, Adumbrations (Spirit of Christ in the prophets; ‘not the apostate angels, as most suspect’; ‘foreknown before every creature, because He was Christ’); Calvin, Argument (‘this allegorical figment ought to be regarded as nothing’; many Jews in Babylon) and on 5:13 (‘Papists’; Peter's chair), Owen's note listing Egypt, Assyria, Mesopotamia, Rome.",
+      "SECONDARY: standard reference dates, not checked in a primary source: Polycarp's letter c. AD 110–135; Irenaeus c. 180; Clement's Adumbrations c. 200 and the Latin version under Cassiodorus (ANF introduction); Eusebius c. 325; Book of the Watchers 3rd century BC; Wisdom 1st century BC; Calvin's commentary 1551; Cicero ND 45 BC; Peter's death under Nero c. AD 64–68; the scholarly range AD 70–95; the use of ‘by’ (διά) for secretaries and letter carriers; ‘Irenaeus among the first to cite it under Peter's name’.",
+      "CLASH CHECK (grep content/, Dec 2026, re-run after batch drafts appeared: 1-peter-003, -004; hebrews-001 to -013; james-001, -002; 1-john-001 to -005; jude-001; final re-grep also with 1-peter-005 and 2-peter-001): 2-peter-001 holds Eusebius 3.3.1 and 3.25.3 for the second epistle's disputed status, so here only the first epistle's acknowledged status, with a pointer; 1-peter-005 points here for Babylon; acts-002 holds Philo, Embassy 281–282 (diaspora list incl. Bithynia and Pontus), so only a pointer here; acts-014/-016/-019 hold Josephus Ant. 12.3.4 (Jews settled in Phrygia and Lydia), not used; genesis-047 holds Philo, Confusion 77–80 on sojourners, not used; james-001 holds Sirach 2 (gold tried in fire) and the trying of faith, so Wisdom 3:5–7 (unused; others use 3:8 and 3:14) with a pointer; isaiah-064 holds b. Berakhot 34b and habakkuk-002 1QpHab 7: one clause each; isaiah-040 holds Isa 40:6–8 in vv. 24–25; leviticus-019/-022 hold vv. 16 and 19; romans-008 holds foreordination (Alma 13, Abraham 3); mark-001 holds Eusebius 2.15 on ‘Babylon’ as Rome; 2 Peter's disputed status is left to 2-peter-001; jude-001 uses Clement's Adumbrations on Jude and Calvin on Jude, 1-peter-003 Calvin on 3:19 (other passages here). Unused elsewhere: Jacob 4:4, Ether 3:14, Mosiah 4:6–7 (psalms-036 cites 4:6 only in a list; james-002 avoided Mosiah 4), D&C 20:26, 1 Enoch 1:2, Cicero ND 3.2 (romans-001 uses 2.4), Polycarp Phil. 1.3, 2.1, Irenaeus 4.9.2, Eusebius 3.3.1 (acts-020's ‘3.3.1’ is Irenaeus), 3.4.2, 4.14.9, Calvin's Argument to 1 Peter. Jacob 7 is used in 1-john-002 for Sherem's denial; here only 7:11 in the footnote's sense.",
+      "AUTHORSHIP: this file is the main home (brief); 1-peter-003 points here. Traditional/Latter-day Saint and scholarly views stated side by side in Author, Date written and Hermeneutics; Calvin's literal Babylon added so the Rome reading is not the only one shown."
+    ]
+  }
+}
