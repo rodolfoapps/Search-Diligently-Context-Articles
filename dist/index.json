@@ -653,10 +653,12 @@
           "slug": "2-timothy",
           "unit": "chapter",
           "chapters": 4,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/2-timothy.json",
+          "chaptersWithContent": 4,
+          "complete": true,
+          "status": {
+            "draft": 4
+          }
         },
         {
           "name": "Titus",
