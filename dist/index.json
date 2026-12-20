@@ -591,10 +591,12 @@
           "slug": "ephesians",
           "unit": "chapter",
           "chapters": 6,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/ephesians.json",
+          "chaptersWithContent": 6,
+          "complete": true,
+          "status": {
+            "draft": 6
+          }
         },
         {
           "name": "Philippians",
@@ -631,10 +633,12 @@
           "slug": "2-thessalonians",
           "unit": "chapter",
           "chapters": 3,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/2-thessalonians.json",
+          "chaptersWithContent": 3,
+          "complete": true,
+          "status": {
+            "draft": 3
+          }
         },
         {
           "name": "1 Timothy",
@@ -677,10 +681,12 @@
           "slug": "philemon",
           "unit": "chapter",
           "chapters": 1,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/philemon.json",
+          "chaptersWithContent": 1,
+          "complete": true,
+          "status": {
+            "draft": 1
+          }
         },
         {
           "name": "Hebrews",

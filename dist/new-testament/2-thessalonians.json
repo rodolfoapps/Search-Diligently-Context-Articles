@@ -1,0 +1,623 @@
+{
+  "book": "2 Thessalonians",
+  "outline": {
+    "sections": [
+      {
+        "id": "judgment-and-day",
+        "title": "Judgment and the day of the Lord",
+        "range": "1:1-2:17",
+        "subsections": [
+          {
+            "id": "righteous-judgment",
+            "title": "Persecution and righteous judgment",
+            "range": "1:1-1:12"
+          },
+          {
+            "id": "falling-away",
+            "title": "The falling away and the man of sin",
+            "range": "2:1-2:17"
+          }
+        ]
+      },
+      {
+        "id": "work",
+        "title": "Prayer and work",
+        "range": "3:1-3:18",
+        "subsections": [
+          {
+            "id": "idleness",
+            "title": "Prayer and the idle",
+            "range": "3:1-3:18"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Paul, Silvanus and Timothy greet the Thessalonian church again, in almost the words of their first letter. They thank God that the believers' faith grows and their love abounds, and Paul boasts of their patience under persecution in the other churches. Their suffering, he says, is a token of God's righteous judgment. God will repay tribulation to those who trouble them and give rest to the troubled when the Lord Jesus is revealed from heaven with his mighty angels, in flaming fire, taking vengeance on those who know not God and obey not the gospel. They will be punished with everlasting destruction from his presence. A prayer closes the chapter: that God would count the readers worthy of their calling.\n\nNotice how the trouble turns around. The readers are “troubled” now (v. 7); at the Lord's coming the troublers receive trouble and the troubled receive rest (v. 6).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, Silvanus and Timothy, as in 1 Thessalonians 1:1. Polycarp, Irenaeus and the Muratorian list knew it as Paul's, as Latter-day Saint readers generally do. Since Schmidt (1801) and Wrede (1903) many scholars have judged it an imitation; opinion is divided."
+        },
+        {
+          "label": "Date written",
+          "text": "If Paul's, from Corinth soon after 1 Thessalonians, about AD 50–51. The KJV subscription says Athens; the Latter-day Saint edition's note says recent scholarship favors Corinth. Scholars who doubt Paul's authorship date it late in the first century."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. Verses 8–10 borrow the wording of Greek Isaiah and the Psalms (see Hermeneutics). The JST makes the three senders “the servants of God the Father and our Lord Jesus Christ” (v. 1)."
+        },
+        {
+          "label": "First audience",
+          "text": "The young church at Thessalonica, mostly Gentile converts (1 Thessalonians 1:9), still under the persecution that began when the church was founded (v. 4)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "News had reached Paul that the persecution continued and that some were shaken by claims about the day of the Lord (2:2). For the city and the riot at Jason's house, see Acts 17."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Acts 17:1–10 (the founding visit); 1 Thessalonians 1:6 and 2:14 (the same persecution). Restoration: JST 2 Thessalonians 1:1."
+        }
+      ],
+      "hermeneutics": "Did Paul write this letter? Its greeting, thanksgivings and closing prayers follow 1 Thessalonians so closely, sometimes word for word, that since William Wrede (1903) many scholars have argued that a later writer copied the earlier letter. They note that 1 Thessalonians says the day comes “as a thief in the night” (5:2), while chapter 2 here lists events that must come first, and that the warning against forged letters (2:2) and the signature of 3:17 sound like a later age. Others answer that the same three men wrote both letters within months, so repeated phrasing is natural, and that apocalyptic writers often held suddenness and signs together.\n\nVerses 5–7 read suffering as a sign of coming justice, as Jewish martyr stories did. 2 Maccabees calls the persecution under Antiochus “a chastening” of God's people, while God waits to punish the nations until they reach “the fulness of their sins” (6:12–16). The last of seven martyred brothers tells the king he has not escaped “the judgment of Almighty God,” while his brothers have suffered only “a short pain” (7:35–36). Paul gives the same reversal a new center: rest and recompense come when the Lord Jesus is revealed.\n\nThe picture of that coming is woven from Greek scripture. The words “from the presence of the Lord” and “the glory of his power” (v. 9) repeat the Septuagint of Isaiah 2:10, 19 and 21, dropping only the word “fear.” “In flaming fire taking vengeance” (v. 8) echoes Isaiah 66:15, “them that know not God” echoes Jeremiah 10:25, and “glorified in his saints” (v. 10) echoes Psalm 89:7 (88:8 in the Greek). In those books the words describe the LORD; here they describe the Lord Jesus.",
+      "breakdown": [
+        {
+          "range": "1:1-2",
+          "label": "Greeting: Paul, Silvanus and Timothy write again"
+        },
+        {
+          "range": "1:3-4",
+          "label": "Thanksgiving: growing faith and patience under persecution"
+        },
+        {
+          "range": "1:5-7",
+          "label": "Righteous judgment: trouble for the troublers, rest for the troubled"
+        },
+        {
+          "range": "1:8-10",
+          "label": "The Lord revealed: flaming fire and everlasting destruction"
+        },
+        {
+          "range": "1:11-12",
+          "label": "Prayer: counted worthy of this calling"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "An inclusio: thanks “always” (v. 3) and prayer “always” (v. 11) frame the picture of judgment between them.",
+        "frame": {
+          "open": {
+            "ref": "1:3",
+            "text": "“We are bound to thank God always for you”"
+          },
+          "close": {
+            "ref": "1:11",
+            "text": "“We pray always for you”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:4",
+            "text": "Paul glories in their patience in persecutions and tribulations"
+          },
+          {
+            "label": "B",
+            "ref": "1:5",
+            "text": "A token of righteous judgment: counted worthy of the kingdom"
+          },
+          {
+            "label": "C",
+            "ref": "1:6-7",
+            "text": "Tribulation to the troublers, rest to the troubled"
+          },
+          {
+            "label": "D",
+            "ref": "1:7-8",
+            "text": "The Lord Jesus revealed with mighty angels in flaming fire"
+          },
+          {
+            "label": "E",
+            "ref": "1:9",
+            "text": "Everlasting destruction from the presence of the Lord"
+          },
+          {
+            "label": "F",
+            "ref": "1:10",
+            "text": "Glorified in his saints in that day"
+          }
+        ],
+        "notes": [
+          "**Trouble for trouble:** the SBL Greek text uses *thlipsis* (tribulation) in vv. 4 and 6 and *thlibō* (trouble) in vv. 6 and 7, so the readers' tribulation is paid back in kind.",
+          "**Worthy:** “counted worthy” of the kingdom (v. 5, *kataxioō*) returns in the prayer that God “count you worthy” of this calling (v. 11, *axioō*).",
+          "**Bound to thank:** “we are bound to thank God” (v. 3) recurs in 2:13; nowhere else in Paul's letters is thanks called a debt (*opheilomen*)."
+        ]
+      },
+      "unit": {
+        "current": [
+          "righteous-judgment"
+        ],
+        "notes": [
+          "The thanksgiving grows into a picture of the Lord's coming, and that picture prepares for chapter 2, where Paul corrects those who say the day is already present. The section on judgment and the day runs through 2:17.",
+          "**Looking back:** 1 Thessalonians 1:6 and 2:14 tell of the same persecution, and Acts 17:5–9 of the riot that began it. **Looking forward:** the readers' “patience” (v. 4) returns in Paul's prayer for “the patient waiting for Christ” (3:5), the same Greek word."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation (Latter-day Saint edition)",
+          "date": "1830s; footnoted 1979",
+          "text": "The Latter-day Saint edition's chapter heading reads the chapter as a prophecy of the Second Coming and of vengeance on the ungodly. Its JST footnote on v. 1 makes the senders “the servants of God the Father and our Lord Jesus Christ.” The JST makes the same change in the greeting of 1 Thessalonians, so both letters open by naming the writers' office.",
+          "cite": "2 Thessalonians 1 heading; 1:1, footnote a (JST)"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants",
+          "date": "1831",
+          "text": "The footnote on “patience” (v. 4) gives the Greek sense “endurance” and points to a revelation given to elders newly arrived in Missouri. He that is faithful in tribulation, it says, has the greater reward in the kingdom of heaven, “for after much tribulation come the blessings.” Latter-day Saints read it as making the link Paul makes in v. 5 between present suffering and future worthiness. The revelation was given to elders who had just reached Jackson County, where they too would soon face hostility from their neighbors.",
+          "cite": "2 Thessalonians 1:4, footnote b; D&C 58:2–4"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants",
+          "date": "1832",
+          "text": "Two footnotes link vv. 7–9 to Joseph Smith and Sidney Rigdon's vision of the degrees of glory. On “his mighty angels” (v. 7) the note cites the holy angels seen worshipping before God's throne. On “everlasting destruction” (v. 9) the Topical Guide link on the sons of perdition leads to D&C 76:43–44, where those who deny the Son after he is revealed go into “everlasting punishment.” For the sense of “eternal” punishment in D&C 19:6–12, see Matthew 25.",
+          "cite": "2 Thessalonians 1:7, footnote d; 1:9, footnote c; D&C 76:21, 43–44"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary (Latter-day Saint edition)",
+          "date": "1979",
+          "text": "The Bible Dictionary groups 1 and 2 Thessalonians as letters written from Corinth during Paul's first visit to Europe, about AD 50 and 51. It explains the second letter from changes in the church since the first: the persecution continued (1:4), the hope of an immediate return of the Lord had stirred an unhealthy excitement (2:2) and seemed to excuse idleness (3:6), and Paul's own teaching had been misunderstood (3:17). It treats the letter as Paul's and does not take up the modern authorship debate.",
+          "cite": "Bible Dictionary, “Pauline Epistles”"
+        },
+        {
+          "group": "jewish",
+          "source": "1 Enoch (Book of the Watchers)",
+          "date": "3rd–2nd century BC",
+          "text": "The opening of 1 Enoch pictures God coming down to judge “with ten thousands of His holy ones,” to destroy the ungodly and convict all flesh of their works. Jude 14–15 quotes this verse by name. Paul's Lord comes with his mighty angels (v. 7) to a judgment of the same shape, though the words Paul borrows are Isaiah's rather than Enoch's. Both texts picture the judge surrounded by a heavenly army rather than coming alone.",
+          "cite": "1 Enoch 1:9 (trans. Charles, 1912); Jude 1:14–15"
+        },
+        {
+          "group": "early-christian",
+          "source": "Polycarp of Smyrna, Letter to the Philippians",
+          "date": "c. 110–140",
+          "text": "Polycarp tells the Philippians that Paul “boasts of you in all those Churches,” wording close to v. 4, where Paul glories in the Thessalonians among the churches of God. Since v. 4 was written to Thessalonica, scholars debate whether Polycarp mixed up the two Macedonian churches or knew a saying Paul applied to both. Either way, it is among the earliest echoes of the letter.",
+          "cite": "Polycarp, Philippians 11 (ANF 1)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus; the Muratorian list",
+          "date": "c. 180; c. 200",
+          "text": "Irenaeus cites the second letter to the Thessalonians by name as Paul's, reading 2:8–9 in his argument against the Gnostics. The Muratorian list of books, probably from Rome, counts Paul's letters to seven churches and adds that he wrote a second time to the Corinthians and the Thessalonians “for the sake of admonition.” No early reader is known to have doubted the letter; the doubts are modern.",
+          "cite": "Irenaeus, Against Heresies 3.7.2; Muratorian fragment (trans. Metzger)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. 207–208",
+          "text": "Marcion taught that the just God of the Old Testament was not the good Father of Jesus. Tertullian answered with vv. 6–8: Paul's God repays tribulation and takes vengeance, so he is the Creator. He adds that “the heretic, however, has erased the flaming fire” from his copy, and that v. 9 uses the words of Isaiah. The dispute shows that Marcion's edition of Paul, made in the mid-second century, already contained this letter.",
+          "cite": "Tertullian, Against Marcion 5.16 (ANF 3)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on 2 Thessalonians",
+          "date": "c. 400",
+          "text": "Chrysostom explains the second letter by what happened after the first. Some reported words as Paul's that he never said, and others went “even to forge Epistles as written by him.” That, he says, is why Paul warns against letters “as from us” (2:2) and signs this one with his own hand (3:17). He reads the letter as a pastor's correction of a rumor, written while the first letter was still fresh in the readers' minds.",
+          "cite": "Chrysostom, Homilies on 2 Thessalonians, Argument and Homily 1 (NPNF1 13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on 2 Thessalonians",
+          "date": "c. 400",
+          "text": "On “everlasting destruction” (v. 9), Chrysostom rebukes hearers who hoped that hell would be temporary and not eternal. “How then is that temporary which is everlasting?” he asks. For him the word of v. 9 settles the question; other Christian writers, then and later, read “everlasting” as describing the punisher or the kind of punishment rather than its length.",
+          "cite": "Chrysostom, Homily 3 on 2 Thessalonians (NPNF1 13)"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Paul turns to the coming of the Lord and the gathering of the saints to him. Some at Thessalonica had been shaken, by a spirit, a report or a forged letter, into thinking the day had already come. It will not come, he says, until a falling away comes first and the man of sin is revealed, the son of perdition, who exalts himself above all that is called God and sits in the temple of God. Something now withholds him until it is taken out of the way; then the Lord will consume him. His coming works with lying wonders, and those who did not love the truth receive strong delusion. The chapter ends in thanks that God chose the readers, a charge to hold the traditions they were taught, and a prayer.\n\nNotice how Paul answers an excited rumor: not with a date but with an order of events. First the falling away, then the day (v. 3).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, with Silvanus and Timothy (1:1). The modern debate over authorship turns partly on this chapter's signs before the day; see 2 Thessalonians 1."
+        },
+        {
+          "label": "Date written",
+          "text": "If Paul's, soon after 1 Thessalonians, about AD 50–51, from Corinth (see 2 Thessalonians 1). The temple of v. 4 was still standing; it fell in AD 70."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. *Apostasia* (v. 3) means revolt or defection. The SBL text reads “day of the Lord” (v. 2), “man of lawlessness” for “man of sin” (v. 3), and lacks “as God” (v. 4). The JST rewrites vv. 2–3 and 7–9."
+        },
+        {
+          "label": "First audience",
+          "text": "The same young church, persecuted (1:4) and now unsettled by claims about the Lord's coming. Paul had taught them about these things while he was with them (v. 5)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Some claimed, by a spirit, a word or a letter “as from us,” that the day was “at hand” (v. 2); the Greek perfect means it had already come. Paul's signature in 3:17 answers the forged letter."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Matthew 24:4–24 and Mark 13:5–23 (deceivers, false signs, the abomination in the holy place); Daniel 11:36; 1 John 2:18; Revelation 13:13–14. Restoration: JST 2 Thessalonians 2:2–3, 7–9."
+        }
+      ],
+      "hermeneutics": "*Apostasia* was a charged word for Jewish readers. In the Greek of 1 Maccabees 2:15 it names the forced revolt from the law under Antiochus IV, whose officers came to Modein to make the people sacrifice. Daniel's king who will “magnify himself above every god” (Daniel 11:36) is Antiochus, and vv. 3–4 borrow that language (see Daniel 11). Elsewhere in the New Testament the noun appears only in Acts 21:21, of forsaking Moses. Paul's hearers would hear a revolt against God, not merely drifting.\n\nThe temple scene had a recent model. In AD 40 the emperor Gaius (Caligula) ordered a statue of himself set up in the Jerusalem temple. Philo, who led a Jewish embassy to him, reports the cry that met the news: Gaius had ordered a colossal statue of himself “in the holy of holies” under the name of Jupiter (Embassy to Gaius 188). To make a man into a god, Philo says, is the worst of impieties (118). The plan collapsed with Gaius's murder, but a man who “sitteth in the temple of God, shewing himself that he is God” (v. 4) was not hard to imagine (see Matthew 24 for Josephus' account).\n\nForged writings were a known problem, which is why v. 2 warns against a letter “as from us.” In the next century the physician Galen saw a book on sale in Rome under his name; a learned buyer read two lines and declared the title false (On My Own Books, preface). Paul's answer is to sign his letters (3:17) and to point to what he had taught face to face (v. 5).",
+      "breakdown": [
+        {
+          "range": "2:1-2",
+          "label": "Concerning his coming: be not shaken by spirit, word or letter"
+        },
+        {
+          "range": "2:3-4",
+          "label": "First the falling away: the man of sin revealed"
+        },
+        {
+          "range": "2:5-7",
+          "label": "What withholdeth: the mystery of iniquity already works"
+        },
+        {
+          "range": "2:8-10",
+          "label": "The wicked one destroyed: lying wonders for the perishing"
+        },
+        {
+          "range": "2:11-12",
+          "label": "Strong delusion: those who believed not the truth"
+        },
+        {
+          "range": "2:13-15",
+          "label": "Thanksgiving: chosen to salvation; hold the traditions"
+        },
+        {
+          "range": "2:16-17",
+          "label": "Prayer: comfort and stablish your hearts"
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: the lawless one's coming imitates the Lord's, and those who perish are set against those who are chosen. Not a chiasm.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "2:1",
+              "text": "The coming of our Lord Jesus Christ"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "2:9",
+              "text": "Whose coming is after the working of Satan"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "1:7",
+              "text": "The Lord Jesus revealed from heaven"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "2:3-8",
+              "text": "The man of sin revealed in his time"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "2:10",
+              "text": "They received not the love of the truth"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "2:13",
+              "text": "Chosen through belief of the truth"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "2:11-12",
+              "text": "Strong delusion: believe a lie and be damned"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "2:14",
+              "text": "Called to obtain the glory of our Lord"
+            }
+          }
+        ],
+        "notes": [
+          "**Revealed:** the verb *apokalyptō* is used three times, all of the lawless one (vv. 3, 6, 8), while the Lord's *apokalypsis*, his revealing, came in 1:7.",
+          "**Coming:** *parousia* names the Lord's coming in vv. 1 and 8 and the lawless one's in v. 9.",
+          "**Truth and the lie:** *alētheia* comes in vv. 10, 12 and 13, *pseudos* in v. 9 (“lying wonders”) and v. 11 (“a lie”). *Energeia*, “working,” is Satan's in v. 9 and the delusion God sends in v. 11.",
+          "**Restrains:** *katechō* comes twice, neuter for “what withholdeth” (v. 6) and masculine for “he who now letteth” (v. 7), which is part of why readers disagree on what it is."
+        ]
+      },
+      "unit": {
+        "current": [
+          "falling-away"
+        ],
+        "notes": [
+          "The answer to the rumor (vv. 1–12) turns in v. 13 to thanksgiving and in v. 15 to a charge to hold the traditions, and the prayer of vv. 16–17 closes the section begun in 1:1. Chapter 3 turns to the idle.",
+          "**Looking back:** Jesus warned of false Christs whose signs would deceive, if possible, the very elect (Matthew 24:24), and Paul warned the Ephesian elders of wolves from within (see Acts 20). **Looking forward:** 1 John 2:18 says many antichrists are already present."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition; Joseph Smith Translation",
+          "date": "1830s; footnoted 1979",
+          "text": "The edition's chapter heading reads the chapter as teaching that apostasy must precede the Second Coming. Its footnote on “falling away” (v. 3) gives the Greek sense “apostasy, defection” and links the Topical Guide entry on the apostasy of the early Christian church, and the JST reads “there shall come a falling away first.” Latter-day Saints read the verse as foretelling a general apostasy that a later restoration would answer (see Acts 20).",
+          "cite": "2 Thessalonians 2 heading; 2:3, footnotes a–b (JST)"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation (appendix)",
+          "date": "1830s",
+          "text": "The JST rewrites vv. 7–9. Satan works the mystery of iniquity, and “Christ suffereth him to work” until the time is fulfilled. In v. 9 the subject becomes the Lord Jesus, whose coming is not until after a falling away brought about by the working of Satan. The signs and lying wonders thus belong to the falling away rather than to a single figure's coming.",
+          "cite": "JST 2 Thessalonians 2:7–9 (Appendix); 2:7, footnote a"
+        },
+        {
+          "group": "restoration",
+          "source": "James E. Talmage, The Great Apostasy",
+          "date": "1909",
+          "text": "Talmage, an apostle from 1911, reads vv. 1–4 as Paul's correction of the belief that the advent was near, adding that “even forgery was suspected.” On v. 7 he explains that “let” meant restrain, and he reports two readings of the restrainer: the apostles' presence or Roman government. As Roman power declined, he argues, the mystery of iniquity worked unchecked in a church that had fallen away.",
+          "cite": "Talmage, The Great Apostasy, ch. 2 §31; ch. 3 §§6–8"
+        },
+        {
+          "group": "restoration",
+          "source": "James E. Talmage, The Great Apostasy",
+          "date": "1909",
+          "text": "In a note Talmage insists that his application of the passage “is in no way peculiar” to Latter-day Saints. He cites Adam Clarke quoting Bishop Thomas Newton and James MacKnight, Protestant commentators who identified the apostasy with the Roman church and the man of sin with the papacy. His reading thus stands in a long Protestant line (see Calvin below), though he applies it to a wider loss of authority.",
+          "cite": "Talmage, The Great Apostasy, ch. 9, note 4"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Sanhedrin",
+          "date": "compiled c. 500",
+          "text": "Rabbinic tradition also expected a decline before the redemption. A teaching in Sanhedrin 97a says that in the generation when the son of David comes, the houses of study will become brothels, truth will be lacking, as Isaiah 59:15 says, and the kingdom will turn to heresy. Rabbi Yitzhak and Rabbi Nehemya are named with parts of the list. It describes a world falling apart rather than one deceiver.",
+          "cite": "b. Sanhedrin 97a (William Davidson ed., Sefaria; paraphrased)"
+        },
+        {
+          "group": "jewish",
+          "source": "Sibylline Oracles, Book 3",
+          "date": "1st century BC–1st century AD (disputed)",
+          "text": "A Jewish oracle foretells that Belial will come and “shall raise the dead and do many signs among men,” leading many astray, both faithful Hebrews and the lawless. Bate's 1918 edition notes that the passage may have a Christian hand, and that its “Sebastenes” may mean either the Augusti or Samaria. The signs and lying wonders of v. 9 belong to the same expectation of a wonder-working deceiver.",
+          "cite": "Sibylline Oracles 3.63–74 (trans. Bate, 1918)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Against Heresies",
+          "date": "c. 180",
+          "text": "Irenaeus reads the man of sin as the Antichrist, an apostate who will gather up in himself “all satanic apostasy” and sit in the temple at Jerusalem as though he were Christ. He joins the passage to Daniel's ten kings. Elsewhere he reads vv. 8–9 so that the coming after the working of Satan belongs to the wicked one, not to the Lord.",
+          "cite": "Irenaeus, Against Heresies 5.25.1–4; 3.7.2 (ANF 1)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, On the Resurrection of the Flesh",
+          "date": "c. 210",
+          "text": "Tertullian names the restrainer of vv. 6–7: “What obstacle is there but the Roman state.” When the empire is scattered into ten kingdoms, he says, the Antichrist will appear. He reads the falling away as the falling away of the present empire, and the letter of v. 2 as one forged by false apostles.",
+          "cite": "Tertullian, On the Resurrection of the Flesh 24 (ANF 3)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyril of Jerusalem, Catechetical Lectures",
+          "date": "c. 350",
+          "text": "Teaching candidates for baptism, Cyril applies v. 3 to his own day: “Thus wrote Paul, and now is the falling away.” He means the Arian and Sabellian controversies, which filled the church with heretics in disguise. The temple of v. 4, he says, is the Jews' ruined temple, which the Antichrist will rebuild, not the church.",
+          "cite": "Cyril of Jerusalem, Catechetical Lecture 15.9, 15 (NPNF2 7)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on 2 Thessalonians",
+          "date": "c. 400",
+          "text": "Chrysostom reports that some took the restrainer to be the grace of the Spirit and others the Roman empire, “to whom I most of all accede.” Paul spoke darkly, he thinks, to avoid offending Rome. He calls Nero, who wished to be thought a god, a type of the Antichrist.",
+          "cite": "Chrysostom, Homily 4 on 2 Thessalonians (NPNF1 13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. 426",
+          "text": "Augustine lists the readings of his time: the Roman empire, Nero alive or risen, hypocrites within the church. He is unsure whether the temple is the ruined Jewish one or the church. Of what withholds the man of sin (v. 6) he writes, “I frankly confess I do not know what he means.”",
+          "cite": "Augustine, City of God 20.19 (NPNF1 2)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentary on 2 Thessalonians",
+          "date": "1550",
+          "text": "Calvin rejects the Roman-empire reading as too silly to need refuting. The falling away, he writes, is “a certain general revolt of the visible Church,” and the man of sin is not one person but a kingdom, which he finds in the papacy. This was a polemical Reformation reading; Catholic writers answered it in kind.",
+          "cite": "Calvin, Commentaries on Thessalonians, on 2:3–4 (trans. Pringle)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Henry Newman, The Patristical Idea of Antichrist",
+          "date": "1838",
+          "text": "Newman, then an Anglican priest, answered the Protestant reading from the church fathers. He grants that the restrainer is Rome, as all the ancients said, but argues that Rome in prophecy still remains. “Antichrist is one man, an individual, not a power or a kingdom,” he insists. He feared that the falling away was beginning in efforts to do without religion.",
+          "cite": "Newman, Discussions and Arguments, ‘The Patristical Idea of Antichrist’, Lecture 1"
+        }
+      ]
+    },
+    "3": {
+      "overview": "Paul asks for prayer that the word may run freely and that he be delivered from wicked men, and he trusts the Lord to keep the readers from evil. Then he turns to a problem. Some in the church walk disorderly, working not at all but busy in others' affairs, and he commands the rest to withdraw from them. Paul and his companions had worked night and day so as not to eat anyone's bread for nothing, though they had the right to support, to give an example. The rule he gave in person still stands: if any would not work, neither should he eat. Let the idle work quietly and eat their own bread, and let the others not grow weary in doing well. Paul then signs the greeting with his own hand.\n\nNotice the balance of vv. 14–15. The church is to keep company away from the idle brother, yet “count him not as an enemy.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, with Silvanus and Timothy (1:1); he adds a greeting in his own hand (v. 17). For the modern authorship debate, see 2 Thessalonians 1."
+        },
+        {
+          "label": "Date written",
+          "text": "If Paul's, about AD 50–51. The KJV subscription says the letter was written from Athens; the Latter-day Saint edition's note says recent scholarship concludes both letters were most likely written from Corinth."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. *Ataktōs* (vv. 6, 11), “disorderly,” was used in papyri of skipping work. Verse 11 is a pun, *mēden ergazomenous alla periergazomenous*, “not working but working around.” The SBL text has no closing “Amen” (v. 18)."
+        },
+        {
+          "label": "First audience",
+          "text": "The Thessalonian church, largely working people. Paul had already told them to “work with your own hands” (1 Thessalonians 4:11) and to warn the unruly (5:14)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Paul had supported himself by his trade at Thessalonica (1 Thessalonians 2:9); Acts 18:3 calls him a tentmaker. Some believers had stopped working, perhaps stirred by talk of the day (2:2) or relying on richer members."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "1 Thessalonians 2:9; 4:11–12; 5:14; Acts 20:34 (Paul's own hands supplied his needs); 1 Corinthians 9:6–15 (the right to support, not used). Restoration: D&C 42:42; 75:29."
+        }
+      ],
+      "hermeneutics": "Paul's word for the idle, *ataktōs*, “disorderly” (v. 6), was at home in the workshop. George Milligan's 1908 commentary pointed to two contracts from Oxyrhynchus in Egypt. In an apprenticeship of AD 66 (P.Oxy. 275), a father must make up any days on which the boy “plays the truant,” using the verb of v. 7; a weaver's contract about 120 years later (P.Oxy. 725) uses it the same way. Milligan concluded that Paul meant believers who neglected their daily work, not open wrongdoers, and he linked their idleness to the expected coming of the Lord.\n\nMany Greeks and Romans of rank looked down on paid hand work as fit only for slaves (see Ephesians 4 for Cicero's verdict on workshops). Paul, an educated man who could claim support as an apostle (v. 9), chose instead to labor “night and day” (v. 8), and he made his trade part of his teaching: the work itself was the example he left them.\n\nThe poor of a Roman city often lived as clients of a patron. Juvenal mocks the morning crowd scrambling for “the meagre dole set down upon the threshold” of a rich man's house (Satire 1). Some scholars propose that the idle at Thessalonica had become clients of wealthier believers; others follow Milligan in tying the idleness to excitement about the day. The text names no cause, only the remedy: work quietly and eat your own bread (v. 12).",
+      "breakdown": [
+        {
+          "range": "3:1-2",
+          "label": "Pray for us: that the word may run freely"
+        },
+        {
+          "range": "3:3-5",
+          "label": "The Lord is faithful: hearts directed to God's love"
+        },
+        {
+          "range": "3:6-9",
+          "label": "Withdraw from the disorderly: Paul's own example of work"
+        },
+        {
+          "range": "3:10-12",
+          "label": "If any would not work: neither should he eat"
+        },
+        {
+          "range": "3:13-15",
+          "label": "Be not weary in well doing: admonish as a brother"
+        },
+        {
+          "range": "3:16-18",
+          "label": "Closing: peace and Paul's signature"
+        }
+      ],
+      "structure": {
+        "type": "alternating",
+        "summary": "Alternating: four commands (A) are interleaved with two pictures of conduct (B), Paul's orderly work and the idlers' disorder.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "3:4",
+            "text": "Confidence that you will do what we command"
+          },
+          {
+            "label": "A′",
+            "ref": "3:6",
+            "text": "We command you: withdraw from every brother that walketh disorderly"
+          },
+          {
+            "label": "B",
+            "ref": "3:7-9",
+            "text": "We behaved not disorderly; we worked night and day"
+          },
+          {
+            "label": "A″",
+            "ref": "3:10",
+            "text": "This we commanded you: if any would not work"
+          },
+          {
+            "label": "B′",
+            "ref": "3:11",
+            "text": "Some walk disorderly, working not at all"
+          },
+          {
+            "label": "A‴",
+            "ref": "3:12",
+            "text": "We command and exhort: work with quietness, eat your own bread"
+          }
+        ],
+        "notes": [
+          "**Command:** *parangellō* comes four times (vv. 4, 6, 10, 12); in v. 12 Paul softens it with “exhort.”",
+          "**Working:** *ergazomai* comes in vv. 8, 10, 11 and 12, and v. 11 adds *periergazomai*, “to be a busybody.”",
+          "**Disorderly:** *ataktōs* (vv. 6, 11) brackets *ataktéō* (v. 7): Paul's team did not “behave disorderly,” and the idlers do.",
+          "**Bread and example:** Paul's team ate no one's bread for nothing (v. 8); the idle must eat their own (v. 12). *Mimeomai*, “follow” (vv. 7, 9), makes that work an example to copy."
+        ]
+      },
+      "unit": {
+        "current": [
+          "idleness"
+        ],
+        "notes": [
+          "Chapter 3 is the letter's second section: requests for prayer (vv. 1–5), the charge about the idle (vv. 6–15), and the close in Paul's own hand (vv. 16–18). The signature, “the token in every epistle” (v. 17), answers the letter forged in his name (2:2).",
+          "**Looking back:** 1 Thessalonians 4:11–12 and 5:14 had urged work and warned the unruly. **Looking forward:** Paul defends working for his keep in 1 Corinthians 9 and Acts 20:34; for his other signatures, see Galatians 6."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition; Book of Mormon",
+          "date": "1979; published 1830",
+          "text": "The edition's chapter heading sums up vv. 6–15 as Paul preaching “the gospel of work.” On “withdraw yourselves” (v. 6) the footnote links the Book of Mormon church under Alma, whose hardened members' names were blotted out, and Alma's call to come out from the wicked, with the Topical Guide on excommunication. Paul's own aim is narrower: the withdrawal is meant to shame and restore a brother (vv. 14–15).",
+          "cite": "2 Thessalonians 3 heading; 3:6, footnote a; Alma 1:24; 5:57"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants",
+          "date": "1831; 1832",
+          "text": "A revelation given at Kirtland, which Latter-day Saints know as the law of the church, commands: “Thou shalt not be idle.” The idle, it goes on, shall not eat the bread or wear the garments of the laborer, which is close to v. 10. A revelation of the next year adds that the idler shall have no place in the church unless he repents. Latter-day Saints have read these as restating Paul's rule for a church that was then gathering poor converts and trying to live consecration.",
+          "cite": "D&C 42:42; 75:29"
+        },
+        {
+          "group": "restoration",
+          "source": "Book of Mormon",
+          "date": "published 1830",
+          "text": "Alma 1 tells of Nehor, who taught that priests and teachers should not labor with their hands but be supported by the people. Against him it sets the church's priests, who left their labor to teach and then returned to it, “and thus they were all equal.” Paul makes the same point with his own example: he had the right to be supported but worked so as not to burden anyone (vv. 8–9).",
+          "cite": "Alma 1:3, 26"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Avot; Babylonian Talmud, Nedarim",
+          "date": "1st century BC (saying); compiled c. 200 and c. 500",
+          "text": "Shemaiah, a teacher of the generation before Hillel, told his hearers to love work and to hate lording it over others. In the Talmud, Rabbi Yehuda and Rabbi Shimon each say that labor is great because it honors the one who does it. Paul, trained as a Pharisee, kept a trade as many sages did, and he presents work as honorable rather than as a burden to be escaped.",
+          "cite": "m. Avot 1:10; b. Nedarim 49b (Sefaria; paraphrased)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Didache",
+          "date": "late 1st–early 2nd century",
+          "text": "The Didache tells churches how to treat traveling believers. A visitor may stay two or three days; one who wants to settle and has a trade must work and eat, and one without a trade must not live idle among them. “But if he wills not to do, he is a Christ-monger,” it warns, one who trades on the name of Christ. The rule of v. 10 has become church order.",
+          "cite": "Didache 12 (ANF 7)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Polycarp of Smyrna, Letter to the Philippians",
+          "date": "c. 110–140",
+          "text": "Grieving over Valens, a presbyter at Philippi who had fallen into greed, Polycarp urges the church to be moderate and “do not count such as enemies,” the wording of v. 15. He adds that they should call such people back as suffering and straying members, so as to save the whole body. The verse thus became early guidance for church discipline.",
+          "cite": "Polycarp, Philippians 11 (ANF 1)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on 2 Thessalonians",
+          "date": "c. 400",
+          "text": "Chrysostom reads v. 11 as cause and effect: the idle who are able to work “must needs be a busybody.” Alms, he says, belong to those unable to work and to those who teach, as the ox that treads the corn is not muzzled (Deuteronomy 25:4). Yet he limits the discipline: withdraw from the idle and reprove them, but do not let them starve. Even the prayers of the saints, he adds, are no excuse for idleness.",
+          "cite": "Chrysostom, Homily 5 on 2 Thessalonians (NPNF1 13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, On the Work of Monks",
+          "date": "c. 401",
+          "text": "Some monks at Carthage refused manual labor, claiming that the rule of v. 10 meant spiritual work, such as prayer, psalms and reading. Augustine answers that Paul meant the work of the hands, as his own example in vv. 8–9 shows. Monks can sing divine songs while working, he says, “like as rowers with a boat-song,” and so cheer their toil.",
+          "cite": "Augustine, On the Work of Monks 1–2, 20 (NPNF1 3)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Theodoret of Cyrrhus; John Chrysostom",
+          "date": "5th century; c. 400",
+          "text": "Greek commentators differed on what the disorder was. Theodoret took the “disorderly” of 1 Thessalonians 5:14 and of v. 11 here to be the idle, while Chrysostom described them more broadly as all who act against what pleases God. Milligan's papyri later tipped modern opinion toward Theodoret's narrower reading, though the two views shade into each other: idleness was itself a breach of order.",
+          "cite": "Theodoret on 1 Thessalonians 5:14 and 2 Thessalonians 3:11; Chrysostom on 1 Thessalonians 5:14 (as cited by Milligan 1908, Note G)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. 207–208",
+          "text": "Against Marcion, who rejected the Old Testament God, Tertullian finds the Creator's law even in v. 10. The charge that the one who will not work shall not eat, he says, “is in strict accordance with the precept” that the ox treading out the grain must not be muzzled. The worker eats, the one who refuses work does not, and both rules come from the same God. For Tertullian, Paul's practical ethics show that his gospel had not broken with the law.",
+          "cite": "Tertullian, Against Marcion 5.16 (ANF 3)"
+        }
+      ]
+    }
+  }
+}
