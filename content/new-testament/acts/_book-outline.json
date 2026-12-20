@@ -1,0 +1,137 @@
+{
+  "book": "Acts",
+  "sections": [
+    {
+      "id": "jerusalem",
+      "title": "Witnesses in Jerusalem",
+      "range": "1:1–8:3",
+      "subsections": [
+        {
+          "id": "ascension-matthias",
+          "title": "The ascension and the choosing of Matthias",
+          "range": "1:1–26"
+        },
+        {
+          "id": "pentecost",
+          "title": "Pentecost and Peter's sermon",
+          "range": "2:1–47"
+        },
+        {
+          "id": "temple-healing",
+          "title": "The healing at the temple gate and the apostles on trial",
+          "range": "3:1–4:31"
+        },
+        {
+          "id": "community-goods",
+          "title": "All things common; Ananias and Sapphira; Gamaliel",
+          "range": "4:32–5:42"
+        },
+        {
+          "id": "seven-stephen",
+          "title": "The Seven and Stephen",
+          "range": "6:1–8:3"
+        }
+      ]
+    },
+    {
+      "id": "judea-samaria",
+      "title": "Judea, Samaria and the first Gentiles",
+      "range": "8:4–12:25",
+      "subsections": [
+        {
+          "id": "philip",
+          "title": "Philip in Samaria and the Ethiopian",
+          "range": "8:4–40"
+        },
+        {
+          "id": "saul-conversion",
+          "title": "The conversion of Saul",
+          "range": "9:1–31"
+        },
+        {
+          "id": "peter-cornelius",
+          "title": "Peter, Cornelius and the Gentiles",
+          "range": "9:32–11:18"
+        },
+        {
+          "id": "antioch-herod",
+          "title": "Antioch, Herod Agrippa and Peter's escape",
+          "range": "11:19–12:25"
+        }
+      ]
+    },
+    {
+      "id": "first-journey",
+      "title": "The first journey and the Jerusalem council",
+      "range": "13:1–15:35",
+      "subsections": [
+        {
+          "id": "cyprus-galatia",
+          "title": "Cyprus, Pisidian Antioch, Lystra",
+          "range": "13:1–14:28"
+        },
+        {
+          "id": "council",
+          "title": "The Jerusalem council",
+          "range": "15:1–35"
+        }
+      ]
+    },
+    {
+      "id": "second-journey",
+      "title": "The second journey",
+      "range": "15:36–18:22",
+      "subsections": [
+        {
+          "id": "macedonia",
+          "title": "Into Macedonia: Philippi, Thessalonica, Berea",
+          "range": "15:36–17:15"
+        },
+        {
+          "id": "athens-corinth",
+          "title": "Athens and Corinth",
+          "range": "17:16–18:22"
+        }
+      ]
+    },
+    {
+      "id": "third-journey",
+      "title": "The third journey",
+      "range": "18:23–21:16",
+      "subsections": [
+        {
+          "id": "ephesus",
+          "title": "Apollos and Ephesus",
+          "range": "18:23–19:41"
+        },
+        {
+          "id": "farewell-journey",
+          "title": "Troas, Miletus and the road to Jerusalem",
+          "range": "20:1–21:16"
+        }
+      ]
+    },
+    {
+      "id": "paul-on-trial",
+      "title": "Paul's arrest, trials and journey to Rome",
+      "range": "21:17–28:31",
+      "subsections": [
+        {
+          "id": "arrest-defense",
+          "title": "Arrest in the temple and Paul's defense",
+          "range": "21:17–23:35"
+        },
+        {
+          "id": "caesarea-trials",
+          "title": "Before Felix, Festus and Agrippa",
+          "range": "24:1–26:32"
+        },
+        {
+          "id": "voyage-rome",
+          "title": "Shipwreck, Malta and Rome",
+          "range": "27:1–28:31"
+        }
+      ]
+    }
+  ]
+}
