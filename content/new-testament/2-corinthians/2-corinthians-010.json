@@ -97,14 +97,14 @@
       "group": "restoration",
       "source": "Latter-day Saint edition footnotes, vv. 15–18",
       "date": "1979",
-      "text": "On other men's labours (v. 15) the footnote cites Romans 15:20, Paul's resolve not to build on another man's foundation. On v. 17 it adds Alma 26:16, where Ammon, accused of boasting, says he will boast of his God (see Jeremiah 9 for that passage and for Jeremiah's saying). On v. 18 the note points to Luke 18:14, where the publican, not the Pharisee who commended himself, goes home justified.",
+      "text": "On other men's labours (v. 15) the footnote cites Romans 15:20, Paul's resolve not to build on another man's foundation. On v. 17 it adds Alma 26:16, where Ammon, accused of boasting, says he will boast of his God (see Jeremiah 9 for that passage and for Jeremiah's saying). On v. 18 the note points to Luke 18:14, where the publican, not the Pharisee who commended himself, goes home justified. Latter-day Saint readers take the three notes together as one rule for boasting: credit given to God, not claimed from another's work.",
       "cite": "2 Corinthians 10:15a, 17a, 18a footnotes; Romans 15:20; Alma 26:16; Luke 18:14"
     },
     {
       "group": "jewish",
       "source": "Philo, On the Confusion of Tongues",
       "date": "early 1st century AD",
-      "text": "Philo reads the tower of Babel as a stronghold built of plausible arguments to turn the mind away from God. He applies to it Gideon's vow to break down the tower of Penuel (Judges 8:9) and calls for the overthrow of every reasoning that leads away from holiness. Paul's casting down of reasonings (*logismoi*) and every high thing (v. 5) uses the same picture of argument as fortification.",
+      "text": "Philo reads the tower of Babel as a stronghold built of plausible arguments to turn the mind away from God. He applies to it Gideon's vow to break down the tower of Penuel (Judges 8:9) and calls for the overthrow of every reasoning that leads away from holiness. Paul's casting down of reasonings (*logismoi*) and every high thing (v. 5) uses the same picture of argument as fortification. Philo's enemy is the mind's own sophistry; Paul's is the reasoning of rivals at Corinth.",
       "cite": "On the Confusion of Tongues 128–131; Judges 8:9"
     },
     {
@@ -118,7 +118,7 @@
       "group": "early-christian",
       "source": "John Chrysostom, Homily 22 on 2 Corinthians",
       "date": "c. AD 390s",
-      "text": "On v. 10 Chrysostom gives the critics' charge as he understood it: Paul wrote great things of himself, but in person was worth no consideration. On v. 13 he imagines the rivals' own boast, “we have converted the world,” and reached the ends of the earth. Paul's claim, by contrast, stops at the province God measured out to him.",
+      "text": "On v. 10 Chrysostom gives the critics' charge as he understood it: Paul wrote great things of himself, but in person was worth no consideration. Paul's reply in v. 11 is itself restrained, he notes, for Paul does not promise great deeds to match great words, only that he will be the same in deed. On v. 13 Chrysostom imagines the rivals' boast, “we have converted the world,” while Paul's claim stops at the province God measured out to him.",
       "cite": "Homilies on 2 Corinthians 22.2–3"
     },
     {
@@ -137,10 +137,10 @@
     },
     {
       "group": "early-christian",
-      "source": "Adolf Hausrath and later critics",
-      "date": "1870",
-      "text": "Hausrath's case that chs. 10–13 are the earlier letter of tears rests on echoes between the two parts. In 13:10 Paul writes while absent so that he need not use sharpness when present, and in 2:3 he says he wrote so that he would not have sorrow when he came. The readiness to punish disobedience in 10:6 matches the test of obedience in 2:9. Others answer that the echoes fit one letter as well as two.",
-      "cite": "Hausrath, Der Vier-Capitelbrief des Paulus an die Korinther (1870); 2 Corinthians 2:3, 9; 10:6; 13:10"
+      "source": "Adolf Hausrath; J. H. Kennedy",
+      "date": "1870; 1900",
+      "text": "Hausrath, a Heidelberg professor, argued in an 1870 pamphlet that the letter breaks after ch. 9 and that chs. 10–13 were written first, in the conflict Paul describes in 2:4. Kennedy later pressed the echoes between the two parts: in 13:10 Paul writes while absent so that he need not deal sharply when present, as in 2:3 he wrote so that he would not have sorrow when he came, and the readiness to punish disobedience in 10:6 matches the test of obedience in 2:9. Those who hold the letter to be one answer that such echoes fit a single letter as well as two.",
+      "cite": "Hausrath, Der Vierkapitelbrief des Paulus an die Korinther (1870); Kennedy, The Second and Third Epistles of St. Paul to the Corinthians (1900); 2 Corinthians 2:3–4, 9; 10:6; 13:10"
     },
     {
       "group": "other-ancient",
@@ -161,14 +161,14 @@
       "Augustine, On Christian Doctrine 4.7 (NPNF 1.2, newadvent 12024)",
       "John Calvin, Commentary on Corinthians vol. 2, trans. Pringle (1849; ccel calcom40)",
       "Seneca, Moral Letters 40, trans. Gummere (Loeb 1917; Wikisource)",
-      "Secondary: surveys of partition theories (Semler, Hausrath, Furnish's and Thrall's commentaries, summarized in reference works)"
+      "Secondary: J. H. Kennedy, ‘Are There Two Epistles in 2 Corinthians?’ (swartzentrover.com); NTS article on the origin of 2 Corinthians (Cambridge) for Hausrath's title; reference-work summaries of Semler"
     ],
     "checks": [
       "VERIFIED (SBLGNT, grk.py --book 2Cor): κανών 10:13, 15, 16 (3x); μέτρον twice in 10:13; καυχάομαι 6x in ch. 10 (10:8, 13, 15, 16, 17 twice), 17x in 10:1–13:13, 3x in 1:1–9:15; συνίστημι 10:12, 18; καθαίρεσις 10:4, 8 and 13:10 (εἰς οἰκοδομὴν καὶ οὐκ εἰς καθαίρεσιν); ὀχύρωμα and λογισμός 10:4–5; SBL 10:7 ends οὕτως καὶ ἡμεῖς (no final Χριστοῦ).",
       "VERIFIED (KJV/LDS text, showv.py): 2 Corinthians 10:1–18; 1:1; 2:3–4, 9; 7:8; 8:16–18; 12:18; 13:10; 1 Corinthians 1:31; 4:21; Romans 15:20; Galatians 2:7–9; Jeremiah 9:23–24; Proverbs 21:22; Judges 8:9; 1 Samuel 16:7; Luke 18:14; Alma 26:16; D&C 19:23; 25:5, 14.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Bring every thought into obedience—Paul glories in the Lord.’; footnotes 1a D&C 19:23; 25:5 (5, 14); 7a 1 Sam 16:7; 8a 2 Cor 13:10; 10b 2 Cor 11:6; 15a Rom 15:20; 17a Jer 9:24 (23–24), Alma 26:16 (11–16); 18a Luke 18:14. No JST change in ch. 10.",
       "VERIFIED (online primary texts, Dec 2026): LXX Prov 21:22 πόλεις ὀχυρὰς ἐπέβη σοφὸς καὶ καθεῖλε τὸ ὀχύρωμα; Sagalassos edict ἔταξα κανόνα τῶν ὑπηρεσιῶν; Philo Conf. 128–131 (tower built of plausible arguments; Gideon ‘I will overthrow this tower’; overthrow of reasonings turning the mind from holiness); Chrysostom Hom. 21 (‘enters upon points involving more of reproof, making allusion to the false apostles’; meekness put forward to shame them; severer than 1 Cor 4:21) and Hom. 22 (‘he writes great things of himself, but when he is present he is worthy of no consideration’; ‘we have converted the world, we have reached unto the ends of the earth’; province God apportioned); Augustine Doctr. Chr. 4.7.15 (11:6 ‘as if granting so much to his detractors’; models of eloquence from epistles detractors confessed weighty and powerful); Calvin on 10:1–6 (‘ministers of the word and pastors to be standard-bearers’; gentleness first); Seneca Ep. 40.1–4, 14 (‘I never receive a letter from you without being in your company forthwith’; speech should not rush; ‘I bid you be slow of speech’).",
-      "VERIFIED (secondary only): Semler's partition proposal (1770s; sources give 1771 and 1776) and Hausrath's 1870 identification of chs. 10–13 with the tearful letter and his argument from 2:3/13:10 and 2:9/10:6, from reference-work summaries, not read in the originals; the reading of κανών against the Sagalassos edict is the commentators' proposal (Judge, Furnish), stated as such.",
+      "VERIFIED (secondary only): Semler's partition proposal (1770s; sources give 1771 and 1776), Hausrath's 1870 pamphlet (title as cited in NTS; Kennedy's review: break after ch. 9, four points of conflict), and the 2:3/13:10 and 2:9/10:6 echoes as Kennedy's argument (J. H. Kennedy's article, swartzentrover.com; his 1900 book title and date from bibliographies, not opened). The reading of κανών against the Sagalassos edict is the commentators' proposal, stated as such.",
       "CLASH CHECK (grep content/, Dec 2026): 1-corinthians-001 uses Dio Chrysostom 8.9 on the sophists at the Isthmus, so it is not used here; 1-corinthians-002 handles 10:10 with Aristotle's ‘demonstration’, here a pointer; acts-014 holds the Acts of Paul and Thecla on Paul's appearance, pointer only; jeremiah-009 holds Alma 26 and Paul's use of Jeremiah 9:24, pointer only; proverbs-025 uses D&C 121:41–43 for authority by gentleness, so it is not used here. 2-corinthians-001 leaves partition theories to this chapter (one clause there). No file uses Semler, Hausrath, LXX Prov 21:22, the Sagalassos edict, Philo Conf. 128–131, Chrysostom Hom. 21–22, Calvin on 2 Cor 10 or Seneca Ep. 40."
     ]
   }
