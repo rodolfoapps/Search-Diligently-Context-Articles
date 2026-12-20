@@ -1,0 +1,117 @@
+{
+  "book": "1 Corinthians",
+  "sections": [
+    {
+      "id": "divisions",
+      "title": "Divisions and wisdom",
+      "range": "1:1-4:21",
+      "subsections": [
+        {
+          "id": "greeting-factions",
+          "title": "Greeting; factions",
+          "range": "1:1-1:17"
+        },
+        {
+          "id": "wisdom-cross",
+          "title": "The wisdom of the cross",
+          "range": "1:18-2:16"
+        },
+        {
+          "id": "ministers",
+          "title": "Servants and the temple of God",
+          "range": "3:1-4:21"
+        }
+      ]
+    },
+    {
+      "id": "conduct",
+      "title": "Reported problems",
+      "range": "5:1-6:20",
+      "subsections": [
+        {
+          "id": "incest-lawsuits",
+          "title": "Incest and lawsuits",
+          "range": "5:1-6:11"
+        },
+        {
+          "id": "body-temple",
+          "title": "The body as temple",
+          "range": "6:12-6:20"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions from the Corinthians",
+      "range": "7:1-11:34",
+      "subsections": [
+        {
+          "id": "marriage",
+          "title": "Marriage and celibacy",
+          "range": "7:1-7:40"
+        },
+        {
+          "id": "idol-meat",
+          "title": "Food offered to idols; Paul's rights",
+          "range": "8:1-10:33"
+        },
+        {
+          "id": "worship",
+          "title": "Head coverings and the Lord's supper",
+          "range": "11:1-11:34"
+        }
+      ]
+    },
+    {
+      "id": "spiritual-gifts",
+      "title": "Spiritual gifts",
+      "range": "12:1-14:40",
+      "subsections": [
+        {
+          "id": "one-body",
+          "title": "Many gifts, one body",
+          "range": "12:1-12:31"
+        },
+        {
+          "id": "charity",
+          "title": "Charity",
+          "range": "13:1-13:13"
+        },
+        {
+          "id": "tongues-prophecy",
+          "title": "Tongues and prophecy",
+          "range": "14:1-14:40"
+        }
+      ]
+    },
+    {
+      "id": "resurrection",
+      "title": "The resurrection",
+      "range": "15:1-15:58",
+      "subsections": [
+        {
+          "id": "witnesses-resurrection",
+          "title": "The witnesses and the hope",
+          "range": "15:1-15:34"
+        },
+        {
+          "id": "resurrection-body",
+          "title": "The resurrection body",
+          "range": "15:35-15:58"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Collection and farewell",
+      "range": "16:1-16:24",
+      "subsections": [
+        {
+          "id": "collection-farewell",
+          "title": "The collection, plans and greetings",
+          "range": "16:1-16:24"
+        }
+      ]
+    }
+  ]
+}

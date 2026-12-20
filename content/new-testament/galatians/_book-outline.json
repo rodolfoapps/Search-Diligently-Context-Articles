@@ -1,0 +1,56 @@
+{
+  "book": "Galatians",
+  "sections": [
+    {
+      "id": "gospel-origin",
+      "title": "Paul's gospel and its source",
+      "range": "1:1-2:21",
+      "subsections": [
+        {
+          "id": "no-other-gospel",
+          "title": "No other gospel; Paul's call",
+          "range": "1:1-1:24"
+        },
+        {
+          "id": "jerusalem-antioch",
+          "title": "Jerusalem and Antioch",
+          "range": "2:1-2:21"
+        }
+      ]
+    },
+    {
+      "id": "faith-law",
+      "title": "Faith and the law",
+      "range": "3:1-4:31",
+      "subsections": [
+        {
+          "id": "abraham-law",
+          "title": "Abraham, the curse and the promise",
+          "range": "3:1-3:29"
+        },
+        {
+          "id": "sons-heirs",
+          "title": "Sons and heirs; Hagar and Sarah",
+          "range": "4:1-4:31"
+        }
+      ]
+    },
+    {
+      "id": "freedom",
+      "title": "Freedom in the Spirit",
+      "range": "5:1-6:18",
+      "subsections": [
+        {
+          "id": "liberty-spirit",
+          "title": "Liberty and the fruit of the Spirit",
+          "range": "5:1-5:26"
+        },
+        {
+          "id": "burdens-closing",
+          "title": "Bearing burdens; the closing in Paul's hand",
+          "range": "6:1-6:18"
+        }
+      ]
+    }
+  ]
+}

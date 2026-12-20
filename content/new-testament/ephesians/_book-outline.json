@@ -1,0 +1,54 @@
+{
+  "book": "Ephesians",
+  "sections": [
+    {
+      "id": "blessings",
+      "title": "Blessings in Christ",
+      "range": "1:1-3:21",
+      "subsections": [
+        {
+          "id": "chosen-sealed",
+          "title": "Chosen, redeemed and sealed",
+          "range": "1:1-1:23"
+        },
+        {
+          "id": "grace-peace",
+          "title": "Saved by grace; Jew and Gentile one",
+          "range": "2:1-2:22"
+        },
+        {
+          "id": "mystery-prayer",
+          "title": "The mystery revealed; Paul's prayer",
+          "range": "3:1-3:21"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "title": "Walking worthy",
+      "range": "4:1-6:24",
+      "subsections": [
+        {
+          "id": "unity-gifts",
+          "title": "Unity and gifts for the body",
+          "range": "4:1-4:16"
+        },
+        {
+          "id": "new-man",
+          "title": "Put on the new man",
+          "range": "4:17-5:20"
+        },
+        {
+          "id": "household",
+          "title": "Husbands and wives, children, servants",
+          "range": "5:21-6:9"
+        },
+        {
+          "id": "armor",
+          "title": "The armor of God",
+          "range": "6:10-6:24"
+        }
+      ]
+    }
+  ]
+}

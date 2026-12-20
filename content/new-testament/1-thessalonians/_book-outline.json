@@ -1,0 +1,39 @@
+{
+  "book": "1 Thessalonians",
+  "sections": [
+    {
+      "id": "remembrance",
+      "title": "Thanksgiving and remembrance",
+      "range": "1:1-3:13",
+      "subsections": [
+        {
+          "id": "work-of-faith",
+          "title": "Work of faith and turning from idols",
+          "range": "1:1-1:10"
+        },
+        {
+          "id": "paul-among-them",
+          "title": "Paul among them; Timothy's report",
+          "range": "2:1-3:13"
+        }
+      ]
+    },
+    {
+      "id": "instruction",
+      "title": "Instruction and hope",
+      "range": "4:1-5:28",
+      "subsections": [
+        {
+          "id": "holiness-coming",
+          "title": "Holiness and the coming of the Lord",
+          "range": "4:1-4:18"
+        },
+        {
+          "id": "day-of-lord",
+          "title": "The day of the Lord; closing charges",
+          "range": "5:1-5:28"
+        }
+      ]
+    }
+  ]
+}

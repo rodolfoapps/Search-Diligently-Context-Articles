@@ -1,0 +1,61 @@
+{
+  "book": "2 Corinthians",
+  "sections": [
+    {
+      "id": "ministry-defended",
+      "title": "Paul's ministry explained",
+      "range": "1:1-7:16",
+      "subsections": [
+        {
+          "id": "comfort-plans",
+          "title": "Comfort and changed plans",
+          "range": "1:1-2:13"
+        },
+        {
+          "id": "new-covenant",
+          "title": "Ministers of a new covenant",
+          "range": "2:14-4:6"
+        },
+        {
+          "id": "treasure-earthen",
+          "title": "Treasure in earthen vessels; the heavenly house",
+          "range": "4:7-5:10"
+        },
+        {
+          "id": "reconciliation",
+          "title": "The ministry of reconciliation",
+          "range": "5:11-7:16"
+        }
+      ]
+    },
+    {
+      "id": "collection",
+      "title": "The collection for Jerusalem",
+      "range": "8:1-9:15",
+      "subsections": [
+        {
+          "id": "grace-giving",
+          "title": "The grace of giving",
+          "range": "8:1-9:15"
+        }
+      ]
+    },
+    {
+      "id": "apostleship",
+      "title": "Paul defends his apostleship",
+      "range": "10:1-13:14",
+      "subsections": [
+        {
+          "id": "boasting",
+          "title": "Weapons and boasting",
+          "range": "10:1-11:33"
+        },
+        {
+          "id": "visions-thorn",
+          "title": "Visions, the thorn and final warnings",
+          "range": "12:1-13:14"
+        }
+      ]
+    }
+  ]
+}

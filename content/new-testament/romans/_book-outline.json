@@ -1,0 +1,122 @@
+{
+  "book": "Romans",
+  "sections": [
+    {
+      "id": "gospel-wrath",
+      "title": "The gospel and the need of all",
+      "range": "1:1-3:20",
+      "subsections": [
+        {
+          "id": "greeting-theme",
+          "title": "Greeting and theme: the righteousness of God",
+          "range": "1:1-1:17"
+        },
+        {
+          "id": "gentiles-jews",
+          "title": "Gentile and Jew under sin",
+          "range": "1:18-3:20"
+        }
+      ]
+    },
+    {
+      "id": "justification",
+      "title": "Righteousness by faith",
+      "range": "3:21-5:21",
+      "subsections": [
+        {
+          "id": "faith-righteousness",
+          "title": "Righteousness through faith; Abraham",
+          "range": "3:21-4:25"
+        },
+        {
+          "id": "adam-christ",
+          "title": "Peace with God; Adam and Christ",
+          "range": "5:1-5:21"
+        }
+      ]
+    },
+    {
+      "id": "new-life",
+      "title": "Life in Christ and the Spirit",
+      "range": "6:1-8:39",
+      "subsections": [
+        {
+          "id": "dead-to-sin",
+          "title": "Dead to sin, alive to God",
+          "range": "6:1-7:6"
+        },
+        {
+          "id": "law-and-sin",
+          "title": "The law and the struggle with sin",
+          "range": "7:7-7:25"
+        },
+        {
+          "id": "spirit-life",
+          "title": "Life in the Spirit; children and heirs",
+          "range": "8:1-8:39"
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "title": "God and Israel",
+      "range": "9:1-11:36",
+      "subsections": [
+        {
+          "id": "election",
+          "title": "The election of Israel",
+          "range": "9:1-9:33"
+        },
+        {
+          "id": "word-near",
+          "title": "The word of faith",
+          "range": "10:1-10:21"
+        },
+        {
+          "id": "olive-tree",
+          "title": "The remnant and the olive tree",
+          "range": "11:1-11:36"
+        }
+      ]
+    },
+    {
+      "id": "living-sacrifice",
+      "title": "The life of the community",
+      "range": "12:1-15:13",
+      "subsections": [
+        {
+          "id": "gifts-love",
+          "title": "A living sacrifice; gifts and love",
+          "range": "12:1-12:21"
+        },
+        {
+          "id": "powers-love",
+          "title": "Rulers, love and the day at hand",
+          "range": "13:1-13:14"
+        },
+        {
+          "id": "strong-weak",
+          "title": "The strong and the weak",
+          "range": "14:1-15:13"
+        }
+      ]
+    },
+    {
+      "id": "plans-greetings",
+      "title": "Paul's plans and greetings",
+      "range": "15:14-16:27",
+      "subsections": [
+        {
+          "id": "mission-plans",
+          "title": "Paul's mission and plans",
+          "range": "15:14-15:33"
+        },
+        {
+          "id": "greetings",
+          "title": "Greetings, warning and doxology",
+          "range": "16:1-16:27"
+        }
+      ]
+    }
+  ]
+}

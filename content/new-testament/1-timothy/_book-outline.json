@@ -1,0 +1,56 @@
+{
+  "book": "1 Timothy",
+  "sections": [
+    {
+      "id": "sound-doctrine",
+      "title": "Sound doctrine and worship",
+      "range": "1:1-2:15",
+      "subsections": [
+        {
+          "id": "charge-grace",
+          "title": "The charge and Paul's testimony of grace",
+          "range": "1:1-1:20"
+        },
+        {
+          "id": "prayer-worship",
+          "title": "Prayer and conduct in worship",
+          "range": "2:1-2:15"
+        }
+      ]
+    },
+    {
+      "id": "church-order",
+      "title": "Order in the household of God",
+      "range": "3:1-6:2",
+      "subsections": [
+        {
+          "id": "bishops-deacons",
+          "title": "Bishops and deacons; the mystery of godliness",
+          "range": "3:1-3:16"
+        },
+        {
+          "id": "good-minister",
+          "title": "Latter times and the good minister",
+          "range": "4:1-4:16"
+        },
+        {
+          "id": "widows-elders",
+          "title": "Widows, elders and servants",
+          "range": "5:1-6:2"
+        }
+      ]
+    },
+    {
+      "id": "final-charge",
+      "title": "Final charge",
+      "range": "6:3-6:21",
+      "subsections": [
+        {
+          "id": "godliness-gain",
+          "title": "Godliness and gain; the good fight",
+          "range": "6:3-6:21"
+        }
+      ]
+    }
+  ]
+}
