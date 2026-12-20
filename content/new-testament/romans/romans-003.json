@@ -1,0 +1,245 @@
+{
+  "book": "Romans",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "Paul fields the questions his argument has raised. The Jew still has an advantage, for Israel was given “the oracles of God,” and human unbelief cannot cancel God's faithfulness. Some claim he teaches “Let us do evil, that good may come”; he calls that slander. A chain of scriptures proves Jews and Gentiles alike under sin, so by the deeds of the law no flesh will be justified. “But now” God's righteousness is shown apart from the law, through faith of Jesus Christ, to all who believe. They are justified freely by his grace through the redemption in Christ. Boasting is shut out, one God justifies circumcised and uncircumcised alike, and the law stands.\n\nNotice how the chapter ends. Having said a man is justified “without the deeds of the law” (v. 28), Paul refuses the conclusion that faith voids the law: “we establish the law” (v. 31). Every later reading, on either side of the debates over faith and works, has had to account for that verse.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Paul (1:1), writing through the scribe Tertius (16:22)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's revision of the Bible (about 1831–1833) changes vv. 1–2, 5–8 and 24; the Latter-day Saint edition links v. 20 to 2 Nephi 2:5 and 25:23 (see Traditions)."
+    },
+    {
+      "label": "Date written",
+      "text": "About AD 56–57, from Corinth, as Paul prepared to carry the collection to Jerusalem (15:25–26; see Acts 20); traditional and most scholarly datings agree within a year or two."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. “Faith of Jesus Christ” (*pistis Iēsou Christou*, v. 22; compare v. 26) can mean faith in Christ or Christ's own faithfulness, and scholars divide. The SBL text lacks “and upon all” in v. 22 and reads “for” where v. 28 has “therefore.”"
+    },
+    {
+      "label": "First audience",
+      "text": "Believers in Rome, mostly Gentile with Jewish members (1:13; 2:17), whom Paul had not yet visited."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Galatians 2:16 makes the same claim about works of the law, drawing like v. 20 on Psalm 143:2 (see Psalm 143). Verses 10–18 quote Psalms 14, 5, 140, 10 and 36 and Isaiah 59 (see those chapters)."
+    }
+  ],
+  "hermeneutics": "Romans was written to be read aloud, and in 3:1–8 Paul argues the way popular philosophers taught, in the style later called diatribe: he voices an imagined objector, then answers with *mē genoito*, “God forbid” (KJV), literally “may it not be.” The Stoic teacher Epictetus, a generation after Paul, does the same. “What then?” a pupil asks: since he is not gifted, should he give up the effort? “May it not be!” (Discourses 1.2.35–36). Elsewhere a hearer draws a false conclusion about what philosophers teach, and Epictetus rejects it with the same phrase (1.29.9). Read this way, vv. 5–8 are not Paul's own doubts but objections he raises in order to knock down, the method of a teacher rather than a confession.\n\n“Works of the law” (vv. 20, 28) was a phrase with a history. A letter from the Dead Sea Scrolls known as 4QMMT, probably written in the 2nd century BC, sets out about twenty rulings on sacrifice, priestly gifts and purity, calls them “some of the works of the Torah” (*ma'ase ha-torah*), and tells its reader that doing them will be reckoned to him as righteousness. Paul's Greek *erga nomou* matches the Hebrew. His readers would hear a known expression for specific practices of the law, though scholars still debate how much of the law Paul has in view.\n\nThe word behind “propitiation” in v. 25, *hilastērion*, names the mercy seat in the Greek Exodus and Leviticus (see Exodus 37 and Leviticus 16). It also appears in 4 Maccabees 17:22, a Jewish work of about Paul's century, where the martyrs' blood and their death as a *hilastērion* preserved Israel (see Mark 10). So a reader could hear either a place of atonement or a death that atones, and interpreters have taken v. 25 both ways.",
+  "breakdown": [
+    {
+      "range": "3:1-4",
+      "label": "The Jew's advantage: entrusted with God's oracles"
+    },
+    {
+      "range": "3:5-8",
+      "label": "Objections: why judge sin that shows God's righteousness?"
+    },
+    {
+      "range": "3:9-18",
+      "label": "All under sin: a chain of scriptures"
+    },
+    {
+      "range": "3:19-20",
+      "label": "Every mouth stopped; no flesh justified by law"
+    },
+    {
+      "range": "3:21-26",
+      "label": "But now: God's righteousness through faith of Christ"
+    },
+    {
+      "range": "3:27-31",
+      "label": "Boasting excluded; one God; the law established"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, from objections to verdict to remedy, with a framed chain of scriptures in the middle.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "3:1-8",
+        "text": "Questions and answers"
+      },
+      {
+        "label": "2",
+        "ref": "3:9-20",
+        "text": "The verdict: all under sin"
+      },
+      {
+        "label": "3",
+        "ref": "3:21-26",
+        "text": "The righteousness of God shown"
+      },
+      {
+        "label": "4",
+        "ref": "3:27-31",
+        "text": "What follows: no boasting, one God, the law upheld"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The chain of scriptures (vv. 10–18)",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "3:10",
+            "text": "“There is none righteous, no, not one”"
+          },
+          "close": {
+            "ref": "3:18",
+            "text": "“There is no fear of God before their eyes”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "3:11-12",
+            "text": "None understands, none seeks God, none does good"
+          },
+          {
+            "label": "B",
+            "ref": "3:13-14",
+            "text": "Throat, tongue, lips, mouth"
+          },
+          {
+            "label": "C",
+            "ref": "3:15-17",
+            "text": "Feet swift to shed blood; ways of ruin"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**There is none:** *ouk estin* comes six times in vv. 10–18, five times in the opening lines and once in the closing line. Between them the body is named from throat to feet.",
+      "**God forbid:** *mē genoito* answers a false conclusion at vv. 4, 6 and 31, three of its ten uses in Romans.",
+      "**Law and righteousness:** *nomos* comes eleven times, all from v. 19 on. *Dikaiosynē*, “righteousness,” comes four times in vv. 21–26, where v. 26 adds that God is “just” and “the justifier.”"
+    ]
+  },
+  "unit": {
+    "current": [
+      "gentiles-jews",
+      "faith-righteousness"
+    ],
+    "notes": [
+      "Verses 1–20 close the indictment that began at 1:18: Gentiles in chapter 1, the Jew in chapter 2, and now everyone. Verse 21 opens the section on righteousness by faith, which runs to 4:25. Verses 21–26 return to the theme Paul announced in 1:17 (see Romans 1 and Habakkuk 2).",
+      "**Looking forward:** Chapter 4 tests v. 28 on Abraham and answers vv. 29–31 one by one, and 5:1, 9 restate the result: “justified by faith” and “justified by his blood.”"
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Romans 3",
+      "date": "about 1831–1833",
+      "text": "Joseph Smith's revision has v. 1 ask what advantage the Jew has over the Gentile, and what profit is circumcision to one “who is not a Jew from the heart,” tying the question back to 2:28–29. In vv. 5–8 the speaker becomes a man who fears God, the “lie” of v. 7 is what the Jews call it, and the slanderous slogan is declared “false.” Verse 24 adds “only” to justified by his grace, as Luther's German, below, adds “alone” at v. 28.",
+      "cite": "JST Romans 3:1–2, 24 (Romans 3:1a, 24a footnotes); JST Romans 3:5–8 (appendix)"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, 2 Nephi 2",
+      "date": "about 588–570 BC by the record's dating; published 1830",
+      "text": "The edition's footnote on v. 20 points to Lehi's teaching to his son Jacob: “by the law no flesh is justified,” and by the law men are cut off. Lehi's remedy runs close to vv. 24–25: redemption comes through the Holy Messiah, who offers himself as a sacrifice to satisfy the law for the broken-hearted. No flesh can dwell with God, he adds, except through the Messiah's merits, mercy and grace.",
+      "cite": "Romans 3:20c footnote; 2 Nephi 2:5–8"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 25; Doctrine and Covenants 20",
+      "date": "about 559–545 BC by the record's dating, published 1830; revealed 1830",
+      "text": "The same footnote lists 2 Nephi 25:23, “by grace that we are saved, after all we can do” (Job 34 cites it among other passages). Nephi adds that his people keep the law of Moses though it “hath become dead” to them, much as v. 31 upholds the law through faith. The footnote on v. 24 cites D&C 20:30–31, which calls justification and sanctification through grace “just and true,” the second for those who love and serve God with all their might.",
+      "cite": "Romans 3:20a, 24b footnotes; 2 Nephi 25:23–25; D&C 20:30–32"
+    },
+    {
+      "group": "restoration",
+      "source": "Brad Wilcox, “His Grace Is Sufficient”",
+      "date": "2011",
+      "text": "Latter-day Saints have read “after all we can do” in more than one way. Some hear a sequence, with grace given once a person's own effort is spent. In a Brigham Young University devotional, Wilcox, following Bruce C. Hafen, argued that grace is not held back until afterward: Christ is not waiting at the finish line, and grace is the steady power that makes the effort possible.",
+      "cite": "Wilcox, BYU devotional, 12 July 2011 (paraphrased)"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, Judaism and St. Paul",
+      "date": "1914",
+      "text": "Montefiore, a founder of Liberal Judaism in England, found the argument of Romans strange beside the rabbis, for whom God's forgiveness and human repentance always opened a way out of sin, with the Day of Atonement as its outward sign. What Paul says only the Son could do was done, he wrote, “constantly, hour by hour, and year by year.” Acts 22 gives his conclusion about Paul's background, and Sanders (below) took up his question in 1977.",
+      "cite": "Judaism and St. Paul, pp. 74–76"
+    },
+    {
+      "group": "jewish",
+      "source": "Pamela Eisenbaum, Paul Was Not a Christian",
+      "date": "2009",
+      "text": "Eisenbaum, a Jewish scholar of Paul, reads v. 30's two phrases, “by faith” for the circumcised and “through faith” for the uncircumcised, as two works of one God: Israel justified by God's covenant faithfulness, Gentiles through Jesus' faithfulness. Her reading builds on the faithfulness sense of v. 22. Critics answer that vv. 9, 20 and 23 count Jews among those who need justifying (Romans 11 takes up the larger question).",
+      "cite": "Eisenbaum, Paul Was Not a Christian (2009), paraphrased; review by J. D. Kim, Denver Journal"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Commentary on Romans",
+      "date": "c. AD 246; Latin version by Rufinus c. 406",
+      "text": "Origen's commentary, known mainly in Rufinus's Latin, gives v. 28 an example: the thief on the cross, who had no time for works, was justified by faith alone and promised paradise (Luke 23:43). He adds the sinful woman of Luke 7. Elsewhere in the same work he warns readers not to grow careless, as if faith by itself were enough. Trent and the Reformers both later appealed to these pages.",
+      "cite": "Commentary on Romans 3.9 (Rufinus); compare 3.6"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Romans",
+      "date": "c. AD 390s",
+      "text": "Chrysostom asks what the law of faith in v. 27 can be, and answers, “It is, being saved by grace.” Paul, he says, calls faith a law to soften the novelty of the idea. God has not only saved but justified without needing works, asking for faith only. The believing Jew and the Gentile are both left with nothing to boast of before the other.",
+      "cite": "Homilies on Romans 7, on 3:27"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, On the Spirit and the Letter",
+      "date": "AD 412",
+      "text": "Writing against Pelagius's followers, Augustine denies that the law of works means Judaism and the law of faith Christianity. Both command the same things; the difference is who supplies the power. By the law of works God gives the command, and by the law of faith we say to God, “Give me what You command.” Faith asks for the grace to do what the law requires.",
+      "cite": "On the Spirit and the Letter 21–22 (ch. 13)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Martin Luther, German New Testament and Open Letter on Translating",
+      "date": "1522; 1530",
+      "text": "Luther's German New Testament renders v. 28 “justified without the works of the law, by faith alone” (*allein durch den Glauben*). Answering critics in 1530, he granted that the letters of *sola* are not in Paul's text. German idiom, he argued, needs “alone” when one thing is affirmed and another denied, and the word gives the sense of the verse. Habakkuk 2 tells of his earlier struggle over God's righteousness in 1:17.",
+      "cite": "Septembertestament (1522), Romans 3:28; Open Letter on Translating (8 September 1530)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Council of Trent, Session 6",
+      "date": "13 January 1547",
+      "text": "Trent's decree on justification takes up Paul's words “justified by faith” and “freely.” Faith is “the beginning of human salvation,” the root of all justification, and justification is free because nothing that comes before it, faith or works, merits the grace. Its ninth canon condemns the claim that faith alone justifies if that means nothing else cooperates and no preparation of the will is needed.",
+      "cite": "Session 6, Decree on Justification, ch. 8; canon 9"
+    },
+    {
+      "group": "early-christian",
+      "source": "The New Perspective on Paul: Sanders, Dunn, Wright",
+      "date": "1977; 1983",
+      "text": "Sanders argued that the Judaism of Paul's day was not a religion of earning: Israel was elected by grace, and keeping the law was the response, a pattern he called covenantal nomism. Dunn, who named the New Perspective in a 1982 lecture, read “works of the law” as the practices that marked Jews off from Gentiles, such as circumcision, food laws and the Sabbath, and made v. 29 central. Wright developed the view, while other scholars defend the older Protestant reading of these verses.",
+      "cite": "Sanders, Paul and Palestinian Judaism (1977); Dunn, “The New Perspective on Paul” (1983), paraphrased"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Romans 3 heading, footnotes and JST appendix (churchofjesuschrist.org study pages for nt/rom/3 and jst/jst-rom/3)",
+      "Epictetus, Discourses 1.2 and 1.29, Greek text (Perseus, Schenkl)",
+      "4QMMT: M. Abegg, ‘Paul, Works of the Law and MMT’, BAR 1994 (excerpt); Wikipedia summary of 4QMMT (secondary)",
+      "4 Maccabees 17:22, Brenton (1851) and Greek (ebible.org eng-Brenton, grcbrent)",
+      "Montefiore, Judaism and St. Paul (1914), archive.org cu31924029293630",
+      "Eisenbaum (2009) through J. D. Kim's review, Denver Journal (secondary)",
+      "Origen, Commentary on Romans, through search summaries and a quotation on latinhymns.blogspot.com (secondary)",
+      "Chrysostom, Homilies on Romans 7 (newadvent 210207); Augustine, On the Spirit and the Letter (newadvent 1502)",
+      "Luther, Open Letter on Translating, trans. Gary Mann (Project Wittenberg)",
+      "Council of Trent, Session 6, trans. Waterworth 1848 (history.hanover.edu/texts/trent/ct06.html)",
+      "Brad Wilcox, ‘His Grace Is Sufficient’ (speeches.byu.edu)",
+      "Sanders, Dunn, Wright: standard reference summaries (secondary)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Rom): 3:22 lacks kai epi pantas (‘and upon all’); 3:28 logizometha gar (KJV ‘therefore’ = oun); pistis Iēsou Christou in 3:22; hilastērion only at 3:25; mē genoito at 3:4, 3:6, 3:31 and seven more times in Romans (6:2, 15; 7:7, 13; 9:14; 11:1, 11) = 10; ouk estin in 3:10, 11 (twice), 12 (twice), 18 = 6; nomos 11 times in 3:19–31 (vv. 19, 20, 21, 27, 28, 31) and not in 3:1–18; dikaiosynē in 3:21, 22, 25, 26 (and 3:5); dikaioō in 3:4, 20, 24, 26, 28, 30; ergon at 3:20, 27, 28; 3:13–17 throat (larynx), tongues, lips, mouth, feet.",
+      "VERIFIED (KJV/LDS text, showv.py): Romans 3:1–31; 1:17; 2:28–29; 5:1, 9; 15:25–26; 16:22; Galatians 2:16; Psalms 51:4; 143:2; Acts 20:2–3; 2 Nephi 2:5–8; 25:23–26; D&C 20:29–32; Luke 23:43 (cited).",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Romans 3 footnotes 1a JST Rom. 3:1–2 (‘over the Gentile… who is not a Jew from the heart’); 5a JST Rom. 3:5–8 (Appendix); 20a 2 Ne. 25:23; 20c 2 Ne. 2:5 (5–8); 24a JST Rom. 3:24 ‘justified only by his grace’; 24b D&C 20:30; 25b GR ‘mercy seat’. JST appendix Rom. 3:5–8 (‘I speak as a man who fears God’; ‘my lie, (as it is called of the Jews,)’; ‘But this is false.’). No JST change at 3:28 in the edition (no ‘alone’ there). Heading dates: 2 Nephi 2 ‘About 588–570 B.C.’; 2 Nephi 25 ‘About 559–545 B.C.’",
+      "VERIFIED (online texts, Dec 2026): Epictetus 1.2.35–36 (τί οὖν; … ἀποστῶ τῆς ἐπιμελείας…; μὴ γένοιτο) and 1.29.9 (ὑμεῖς οὖν οἱ φιλόσοφοι διδάσκετε καταφρονεῖν τῶν βασιλέων; — μὴ γένοιτο), Perseus Greek; 4 Maccabees 17:22 Greek τοῦ ἱλαστηρίου θανάτου αὐτῶν and Brenton ‘their propitiatory death’; Montefiore pp. 74–76 (‘constructed by God's forgiveness and man's repentance. Its outward symbol was the Day of Atonement’; ‘was done according to Rabbinic Judaism constantly, hour by hour, and year by year’); Chrysostom Hom. 7 on Romans (‘what is the law of faith? It is, being saved by grace’; ‘without needing works, but looking for faith only’; ‘calls the faith also a law… allay the seeming novelty’); Augustine, Spirit and Letter 21–22 (not Judaism vs Christianity; ‘Do what I command you’, ‘Give me what You command’); Trent Session 6 (13 January 1547) ch. 8 (‘faith is the beginning of human salvation, the foundation, and the root of all Justification’; ‘none of those things which precede justification-whether faith or works-merit the grace’) and canon 9; Luther, Open Letter (8 Sept 1530: ‘the letters s-o-l-a are not there’; German idiom; conveys the sense); Wilcox 12 July 2011 (Christ ‘not waiting at the finish line’; Hafen: grace ‘not necessarily limited in time to “after”’; ‘constant energy source’).",
+      "SECONDARY: 4QMMT's content (about twenty halakhot on sacrifice, priestly gifts, purity), its phrase miqsat ma'ase ha-torah and its closing ‘reckoned to you as righteousness’ from Abegg's BAR excerpt and the Wikipedia summary, not the Qimron–Strugnell edition; its 2nd-century BC date is the editors'. 4 Maccabees' date (1st century AD) is the usual estimate. Origen, Commentary on Romans 3.9 (thief justified by faith without works; sinful woman of Luke 7) and 3.6 (warning ‘if faith alone sufficed’) from search summaries, Scheck-based scholarship and a quoted passage, not the Latin text; dates c. 246 and Rufinus c. 406 standard. Eisenbaum's reading of 3:30 from Kim's review, not the book. Sanders 1977 (covenantal nomism), Dunn's Manson lecture (1982, published 1983) and Wright are standard summaries. Chrysostom's Romans homilies dated to the 390s at Antioch by convention. Luther's 1522 wording ‘allein durch den Glauben’ is standard reference knowledge, not checked in a facsimile.",
+      "CLASH CHECK (grep content/, Dec 2026): psalms-005, -010, -014, -036, -053, -140 and isaiah-059 hold the catena of vv. 10–18; here only a cross-link and the structure note. psalms-143 holds Psalm 143:2 in v. 20; cross-link. psalms-051 holds v. 4. exodus-037 holds hilastērion as the mercy seat (Traditions) and leviticus-016 the mercy seat; here a clause and cross-links. mark-010 uses 4 Maccabees 6:29; 17:21–22 for a ransoming death; here only the word hilastērion in 17:22, with a cross-link. habakkuk-002 holds Luther's 1545 preface (tower experience); here his 1522 translation and 1530 letter. job-034 lists 2 Nephi 25:23; here the footnote and Nephi's wording on keeping the law. acts-020 uses Trent Session 23; here Session 6. acts-022 uses Montefiore pp. 90–92 for Paul's Diaspora background; here pp. 74–76 on repentance and forgiveness. exodus-031 uses Spirit and the Letter 28; here 21–22. matthew-020, judges-020, 1-kings-020 and psalms-018 cite D&C 20:30–31 for other points. Epictetus appears in mark-015, john-021 and matthew-005, not Discourses 1.2 or 1.29. No file uses 4QMMT for ‘works of the law’ (numbers-019 uses it for red-heifer purity), Origen's or Chrysostom's Romans commentaries, Eisenbaum, Wilcox, Sanders 1977 or Dunn. No Romans, Galatians or Ephesians chapter drafts existed when checked; Wesley's Aldersgate experience is left to romans-001 to avoid a double use."
+    ]
+  }
+}

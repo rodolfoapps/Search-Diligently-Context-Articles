@@ -1,0 +1,265 @@
+{
+  "book": "Romans",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "Paul draws the result of chapters 3–4: justified by faith, believers have peace with God and stand in grace. They boast in hope, and even in trouble, because trouble works patience, proven character and hope, and God's love has been poured into their hearts by the Holy Ghost. Christ died for the ungodly while they were still sinners and enemies, so the reconciled can be all the more sure of being saved by his life. Paul then sets Adam beside Christ. Through one man sin and death entered the world and reached everyone; through one man grace and life have come to many. The law came in so the offence would abound, but grace abounded more.\n\nNotice the sentence that breaks off. Verse 12 begins “as by one man,” and the matching “even so” never comes. Paul stops to explain death before the law (vv. 13–17) and only finishes the comparison in v. 18.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Paul, with Tertius as his scribe (16:22); see Romans 1."
+    },
+    {
+      "label": "Date written",
+      "text": "About AD 56–57, from Corinth, as Paul prepared to carry the collection to Jerusalem (15:25–26; Acts 20:2–3). Traditional and scholarly dates largely agree."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. In v. 1 the SBL text reads “we have peace,” as the KJV does; many early manuscripts read “let us have peace.” The closing words of v. 12, *eph’ hō* (“for that”), are the most debated phrase of the chapter (see Traditions)."
+    },
+    {
+      "label": "First audience",
+      "text": "Believers in Rome, Jews and Gentiles, a church Paul had not yet visited (1:10–13)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Paul's other Adam and Christ comparison, centered on resurrection: 1 Corinthians 15:21–22, 45–49 (see 1 Corinthians 15). The story behind vv. 12–14 is Genesis 3."
+    }
+  ],
+  "hermeneutics": "Paul's Greek and Roman readers admired a death for someone worth it. Seneca, a contemporary of Paul, asks why a wise man makes friends and answers: “to have someone for whom I may die” (Letters 9.10). Verse 7 grants that much. A man might perhaps dare to die for a good man, a benefactor or friend. Paul's point turns on the contrast: Christ died for the ungodly, for sinners, for enemies (vv. 6, 8, 10), people no one would choose to die for.\n\nJewish writers before and after Paul were already asking how Adam's sin touched his children. The Wisdom of Solomon says God made man to be immortal, but “through envy of the devil came death into the world” (2:23–24). Ben Sira blames Eve: “through her we all die” (Sirach 25:24). A generation after Paul, 2 Esdras laments that Adam bore a wicked heart and transgressed, “and so be all they that are born of him” (3:21–22). Paul enters this conversation, names Adam alone as the one man, and holds two claims together: death came through one, and all have sinned (v. 12).\n\nThe chapter argues like a rabbi. The first of the seven rules of interpretation that the Tosefta credits to Hillel is *qal va-ḥomer*, from the lighter to the weightier (t. Sanhedrin 7:11). Paul uses it four times, each marked by “much more” (vv. 9, 10, 15, 17). If God reconciled enemies by a death, much more will he save friends by a life; if one man's offence brought death to many, much more will grace abound. The form tells the hearer that Adam and Christ are not equal weights.",
+  "breakdown": [
+    {
+      "range": "5:1-5",
+      "label": "Peace with God; boasting in hope and in tribulation"
+    },
+    {
+      "range": "5:6-11",
+      "label": "Christ died for the ungodly; enemies reconciled"
+    },
+    {
+      "range": "5:12-14",
+      "label": "By one man sin and death entered the world"
+    },
+    {
+      "range": "5:15-17",
+      "label": "Not as the offence: the free gift abounds"
+    },
+    {
+      "range": "5:18-19",
+      "label": "One offence, one righteous act, for all men"
+    },
+    {
+      "range": "5:20-21",
+      "label": "The law entered; grace reigns unto eternal life"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels in vv. 15–21 set Adam's act beside Christ's, line by line; vv. 1–11 move in sequence.",
+    "frame": {
+      "open": {
+        "ref": "5:12",
+        "text": "“As by one man sin entered into the world” (left unfinished)"
+      },
+      "close": {
+        "ref": "5:18",
+        "text": "“Even so by the righteousness of one”: the sentence completed"
+      }
+    },
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "5:15",
+          "text": "Through the offence of one, many dead"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "5:15",
+          "text": "The gift by grace of one man abounds to many"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "5:16",
+          "text": "Judgment from one offence to condemnation"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "5:16",
+          "text": "Free gift from many offences to justification"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "5:17",
+          "text": "Death reigned by one"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "5:17",
+          "text": "Receivers of grace reign in life by one"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "5:18",
+          "text": "One offence: condemnation upon all men"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "5:18",
+          "text": "One righteousness: justification of life upon all men"
+        }
+      },
+      {
+        "left": {
+          "label": "E",
+          "ref": "5:19",
+          "text": "One man's disobedience: many made sinners"
+        },
+        "right": {
+          "label": "E′",
+          "ref": "5:19",
+          "text": "One man's obedience: many made righteous"
+        }
+      },
+      {
+        "left": {
+          "label": "F",
+          "ref": "5:21",
+          "text": "Sin reigned unto death"
+        },
+        "right": {
+          "label": "F′",
+          "ref": "5:21",
+          "text": "Grace reigns unto eternal life"
+        }
+      }
+    ],
+    "notes": [
+      "**One:** the Greek *heis* comes twelve times in vv. 12–19, always for Adam or for Christ. Against that one stand “all men” and “the many” on both sides of the panels.",
+      "**Reign:** *basileuō* comes five times (vv. 14, 17 twice, 21 twice). Death and sin reign on the left; on the right, believers “reign in life” and grace reigns. Romans 6:12 picks up the verb: “Let not sin therefore reign.”",
+      "**Not as:** vv. 15–16 open with “not as,” so the panels compare and contrast at once. The KJV marks vv. 13–17 as a parenthesis, the explanation Paul inserts before he completes v. 12."
+    ]
+  },
+  "unit": {
+    "current": "adam-christ",
+    "notes": [
+      "“Therefore being justified by faith” (v. 1) gathers up 3:21–4:25. In Romans 5–8 the Greek word for Lord comes only in a closing refrain, “through (or in) Jesus Christ our Lord” (5:1, 11, 21; 6:23; 7:25; 8:39), which marks off the sections. Because of that refrain many readers open a new unit at 5:1; the outline keeps ch. 5 with the argument it concludes. Either way, v. 20's question about grace abounding launches ch. 6.",
+      "**Looking back and forward:** vv. 12–14 read Genesis 3 (see Genesis 3). Paul returns to Adam and Christ in 1 Corinthians 15:21–22, 45, where the subject is the resurrection of the body."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Articles of Faith 2",
+      "date": "1842",
+      "text": "In the list of beliefs he sent to the Chicago editor John Wentworth, Joseph Smith wrote that men will be punished “for their own sins, and not for Adam's transgression.” Latter-day Saints read the many made sinners of v. 19 in that light. King Benjamin gives a reason in the Book of Mormon: little children fall as in Adam, by nature, and the blood of Christ atones for their sins. Ezekiel 18 sets the same article beside that chapter's rule that the son shall not bear the father's iniquity.",
+      "cite": "Articles of Faith 1:2; Mosiah 3:16; Ezekiel 18:20"
+    },
+    {
+      "group": "restoration",
+      "source": "Moses 6",
+      "date": "revealed 1830",
+      "text": "In Enoch's preaching Adam asks why men must repent and be baptized, and the Lord answers that he has forgiven Adam's transgression in the garden. From this, Enoch says, came the saying that the Son of God “hath atoned for original guilt,” so that the sins of the parents cannot be answered on the children, who are whole from the foundation of the world. Latter-day Saint readers bring the phrase to v. 12, the verse on which Western churches built the doctrine of original sin.",
+      "cite": "Moses 6:53–54"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnote on v. 13",
+      "date": "1979",
+      "text": "On “sin is not imputed when there is no law,” the footnote sends readers to Romans 4:15 and to two Book of Mormon sermons. Jacob teaches that where no law is given there is no punishment and no condemnation, and that the Atonement satisfies justice for all who have not the law. Alma asks how a man could sin if there were no law. Both make Paul's aside a principle of judgment.",
+      "cite": "Romans 5:13 footnote b; 2 Nephi 9:25–26; Alma 42:17"
+    },
+    {
+      "group": "restoration",
+      "source": "2 Nephi 2 and Doctrine and Covenants 93",
+      "date": "c. 588–570 BC; 1833",
+      "text": "Lehi tells his sons that the Messiah comes to redeem the children of men from the fall, and because they are redeemed “they have become free forever,” able to act for themselves. A revelation of 1833 says that God, having redeemed man from the fall, made men again innocent in their infant state. Both read Paul's free gift that came upon all men (v. 18) as already given to every child. Genesis 3 has the line just before it, that Adam fell that men might be.",
+      "cite": "2 Nephi 2:26; D&C 93:38; 2 Nephi 2:25"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Baruch",
+      "date": "c. AD 100",
+      "text": "This Jewish apocalypse, written after the temple's fall, agrees with Paul that Adam first sinned and brought untimely death upon all. It then insists that each of his descendants has prepared his own torment or chosen his own glory. Its summary, “each of us has been the Adam of his own soul,” is often set beside v. 12's “all have sinned.”",
+      "cite": "2 Baruch 54:15, 19 (trans. Charles)"
+    },
+    {
+      "group": "jewish",
+      "source": "Sifra",
+      "date": "3rd century AD",
+      "text": "On Leviticus 5:17, Rabbi Yose argues the way Paul does in vv. 15–17. Adam received one negative command, broke it, and death was decreed for him and all his generations. Since the measure of reward is greater than the measure of punishment, how much more will one who keeps the law earn merit for his descendants to the end of all generations. Rashi repeats the teaching in his commentary on the verse.",
+      "cite": "Sifra, Vayikra Dibbura deChovah 12:10; Rashi on Leviticus 5:17"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, Judaism and St. Paul",
+      "date": "1914",
+      "text": "Writing for liberal Jews, Montefiore found vv. 12–21 the part of Paul they could least use. For the modern liberal Jew, he said, Adam has disappeared, and with him the fall and its effects; a long discussion of the sin of Adam and of those between Adam and Moses “is wearisome to us.” He pressed what the theory left open: what became of humanity between Adam and Moses, and of the Gentiles before Christ. Romans 3 gives his contrast between Paul and rabbinic repentance.",
+      "cite": "Montefiore, Judaism and St. Paul, pp. 135–139"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus builds his idea of recapitulation, Christ summing up and reversing Adam, on v. 19. Adam was formed from virgin soil, and by his disobedience “the many were made sinners”; Christ was born from a virgin, and by his obedience many are justified. He uses the parallel against teachers who denied that Christ truly took flesh: a real reversal needed a real man.",
+      "cite": "Against Heresies 3.18.7"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Romans",
+      "date": "c. AD 390s",
+      "text": "Chrysostom reads “for that all have sinned” to mean that after Adam fell, even those who never ate of the tree became mortal from him. He finds it unlikely that one man's disobedience could make another a sinner, since such a man would not deserve punishment. In v. 19, he says, “sinners” means liable to punishment and condemned to death. Greek-speaking churches have generally kept this reading.",
+      "cite": "Homilies on Romans 10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, against the Pelagians",
+      "date": "AD 412; c. 420",
+      "text": "The Pelagians held that sin passed from Adam by imitation. Augustine replied that Paul would then have named the devil, and that v. 12 teaches propagation, sin passed on by birth. His Latin read *in quo omnes peccaverunt*, “in whom all have sinned,” and he cited “the sainted Hilary,” the commentator now called Ambrosiaster, for taking it as “in Adam.” This reading of v. 12 became the Western doctrine of original sin.",
+      "cite": "On Merit and the Forgiveness of Sins 1.9–11; Against Two Letters of the Pelagians 4.4.7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Council of Trent, Decree on Original Sin",
+      "date": "17 June 1546",
+      "text": "Answering the Reformation, the council anathematized anyone who said Adam's sin harmed only himself or passed on death but not sin, and it quoted v. 12 as its proof. Adam's sin, it declared, is transfused into all “by propagation, not by imitation,” Augustine's phrase. It also ruled that v. 12 must be understood as the church had always understood it, the ground for baptizing infants for the remission of sins.",
+      "cite": "Session 5, canons 2–4 (trans. Waterworth, 1848)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Romans",
+      "date": "1540",
+      "text": "Calvin agreed with Augustine against the Pelagians: if sin came by imitation, Christ would be only the exemplar and not the cause of righteousness. He read v. 12 as speaking of inborn, hereditary depravity, not of each person's own sins. He also faulted Erasmus, whose New Testament of 1516 had translated *eph’ hō* as “inasmuch as” and was accused of reviving Pelagius.",
+      "cite": "Calvin, Commentary on Romans 5:12–14 (trans. Owen)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "Latter-day Saint edition, Romans 5 heading and footnotes (churchofjesuschrist.org study page, fetched Dec 2026)",
+      "Seneca, Moral Letters 9, trans. R. M. Gummere (Wikisource)",
+      "Wisdom 2, Sirach 25, 2 Esdras 3 (KJV Apocrypha, ebible.org eng-kjv)",
+      "Tosefta Sanhedrin 7 (Sefaria, Silverstein translation; segment 7:5 = 7:11 in standard numbering); Sifra, Vayikra Dibbura deChovah 12:10 (Sefaria); Rashi on Leviticus 5:17 (Rosenbaum–Silbermann, Sefaria)",
+      "2 Baruch 54, trans. R. H. Charles (pseudepigrapha.com, lightly modernized)",
+      "C. G. Montefiore, Judaism and St. Paul (London: Goschen, 1914), archive.org cu31924029293630 (djvu text)",
+      "Irenaeus, Against Heresies 3.18 (newadvent 0103318); Chrysostom, Homilies on Romans 10 (newadvent 210210); Augustine, On Merit and the Forgiveness of Sins 1 (newadvent 15011); Against Two Letters of the Pelagians 4 (newadvent 15094)",
+      "Council of Trent, Session 5, trans. J. Waterworth 1848 (history.hanover.edu/texts/trent/ct05.html)",
+      "Calvin, Commentary on Romans, trans. J. Owen (CCEL calcom38, ix.vi)",
+      "Joseph Smith Papers / 1-nephi-018 check for the Wentworth letter (Times and Seasons, 1 March 1842)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Rom): 5:1 ⸀ἔχομεν (variant marker); 5:12 ἐφ’ ᾧ; εἷς 12 occurrences in 6 verses, all within 5:12–19 (find 5:12-19 = whole-chapter count 12); μᾶλλον 4 (5:9, 10, 15, 17), each πολλῷ μᾶλλον; βασιλεύω 5 (5:14; 17 twice; 21 twice); 6:12 βασιλευέτω; Ἀδάμ twice, both v. 14; κύριος in 5:1–8:39 only at 5:1, 5:11, 5:21, 6:23, 7:25, 8:39.",
+      "VERIFIED (KJV/LDS text, showv.py): Romans 5:1–21; 1:10–13; 3:8; 4:15; 6:12; 7:25; 8:39; 15:25–26; 16:22; Acts 20:2–3; 1 Corinthians 15:21–22, 45; Genesis 3:6; Ezekiel 18:20 (via ezekiel-018); Articles of Faith 1:2; Mosiah 3:16; Moses 6:53–55; 2 Nephi 2:25–26; 9:25–26; Alma 42:17; D&C 93:38.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Romans 5 heading ‘Man is justified through the blood of Christ—Adam fell, and Christ atoned that man might be saved’; footnotes 13b Rom. 4:15; 2 Ne. 9:25; Alma 42:17 (12–24); 14b GR type, pattern; 1 Cor. 15:45; 11a GR reconciliation; no JST footnote in Romans 5.",
+      "VERIFIED (online texts, Dec 2026): Seneca Ep. 9.10 (Gummere: ‘In order to have someone for whom I may die’); Wisdom 2:23–24 KJV (‘through envy of the devil came death into the world’); Sirach 25:24 KJV (‘Of the woman came the beginning of sin, and through her we all die’); 2 Esdras 3:21–22 KJV (‘the first Adam bearing a wicked heart transgressed … and so be all they that are born of him’); t. Sanhedrin 7 (Hillel expounded seven principles before the elders of Betheira, kal vachomer first); Sifra Dibbura deChovah 12:10 (R. Yossi: first man, one negative commandment, many deaths for him and his generations; how much more merit); Rashi on Lev 5:17 (same, attributed to R. José; measure of good greater); 2 Baruch 54:15, 19 (‘Adam first sinned And brought untimely death upon all’; ‘each of us has been the Adam of his own soul’); Montefiore 1914 pp. 135–139 (‘Adam has disappeared; so have his fall and his sin, and their effects’; ‘A long discussion concerning the sort of sin which Adam sinned, the sort of sin which people sinned between Adam and Moses … is wearisome to us’; ‘What happened to humanity between Adam and Moses? What happened to all the Gentiles between Moses and Christ?’; page numbers read from running heads in the djvu text, approximate); Irenaeus AH 3.18.7 (‘by the disobedience of the one man who was originally moulded from virgin soil, the many were made sinners’); Chrysostom Hom. Rom. 10 (‘he having once fallen, even they that had not eaten of the tree did from him, all of them, become mortal’; ‘sinners … liable to punishment and condemned to death’; another becoming a sinner ‘unlikely’); Augustine, Merits 1.9 (imitation vs natural descent), 1.10 (‘This indicates propagation, not imitation; for if imitation were meant, he would have said, By the devil’), 1.11; Against Two Letters 4.4.7 (‘the sainted Hilary … wherein, that is, in Adam, all have sinned’); Trent Session 5 canons 2–4 (Rom 5:12 quoted twice; ‘by propagation, not by imitation’; infants baptized); Calvin on 5:12 (‘Christ would in this case become only the exemplar and not the cause of righteousness’; ‘innate and hereditary depravity’; ‘The less excusable is Erasmus’).",
+      "SECONDARY: the variant ‘let us have peace’ (ἔχωμεν) in many early manuscripts (Sinaiticus first hand, A, B, C, D) is standard textual summary; only the SBL variant marker was seen. Erasmus's 1516 rendering of eph’ hō as quatenus and the charge of Pelagianism (Titelmans, Lee) are from search summaries (Renaissance Quarterly; Biblical Annals), not the Annotations themselves. Ambrosiaster's identification with Augustine's ‘Hilary’ and his c. 375 date, Augustine's dates (412; c. 420), Chrysostom's Romans homilies in the 390s, 2 Baruch c. AD 100, Sifra's 3rd-century date, Seneca as Paul's contemporary, the Eastern reading of 5:12 in Greek churches, and Paul's date (AD 56–57) are standard reference facts. Book of Mormon date for 2 Nephi 2 follows the edition's page footer, as in genesis-003.",
+      "CLASH CHECK (grep content/, Dec 2026): genesis-003 holds 2 Nephi 2:15–25 (‘Adam fell that men might be’), 2 Esdras 7:48 (7:118) and a clause on Moses 6:54; here 2 Nephi 2:26 and 2 Esdras 3:21–22, with a pointer to Genesis 3 for 2:25. psalms-051, ezekiel-018, 2-kings-014 and deuteronomy-024 use Article of Faith 2 and Moses 6:54 for Psalm 51:5 and Ezekiel 18; docs/briefs/pauline-letters.md makes this chapter their main home, so they are kept, tied to v. 19 and v. 12 and pointing to Ezekiel 18. psalms-058 and ezekiel-018 use Moses 6:55 (not quoted here). leviticus-004 and numbers-015 use Mosiah 3:11–12; here Mosiah 3:16. psalms-049 uses D&C 93:38 for Psalm 49:15; here for v. 18. luke-013 uses b. Shabbat 55a–b (four who died through the serpent), so it is not used. luke-023 uses Irenaeus 3.18.5; here 3.18.7. proverbs-025 uses Chrysostom Homily 22 on Romans; here Homily 10. ezekiel-018 uses Augustine Enchiridion 46; leviticus-004 Enchiridion 41; romans-006 (this writer) uses Enchiridion 42–43. matthew-001 and 2-kings-011 use Ambrosiaster for Matthew 1; here only as Augustine's ‘Hilary’. acts-020 uses Trent for another question; R2's romans-003 is assigned Trent Session 6 (justification); this file uses Session 5 only. romans-003 (R2 draft) uses Montefiore pp. 74–76 for rabbinic repentance and the Day of Atonement and Acts 22 for his view of Paul's background, so this entry uses only his remarks on Adam (pp. 135–139) and points to Romans 3. Seneca's Letter 9, Wisdom 2:23–24, Sirach 25:24, Hillel's seven rules, Sifra 12:10 and 2 Baruch 54 appear in no other file."
+    ]
+  }
+}
