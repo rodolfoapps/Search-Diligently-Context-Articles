@@ -1,0 +1,155 @@
+{
+  "book": "1 Timothy",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "Paul greets Timothy, his “own son in the faith,” and reminds him why he was left at Ephesus: to stop certain men from teaching other doctrine, fables and endless genealogies. These would-be teachers of the law do not understand it. The law is good, Paul says, but it is made for the lawless, and he lists the sinners it condemns. Then he turns to his own story. Once a blasphemer and a persecutor, he obtained mercy, and he names himself chief of the sinners Christ came to save. A doxology follows, then a charge to Timothy to war a good warfare, unlike Hymenaeus and Alexander, whom Paul has delivered to Satan.\n\nNotice where the two halves meet. The law is made for “sinners” (v. 9), and Christ came “to save sinners” (v. 15), the only two uses of the word in the chapter. Paul puts himself at the head of the second list, so that his own life becomes the “pattern” of mercy for all who believe after him (v. 16).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The letter names Paul (v. 1). Irenaeus and later tradition accept it as his, and Latter-day Saint readers likewise read it as Paul's. Many scholars think a follower wrote 1–2 Timothy and Titus in his name after his death (see Hermeneutics)."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62–64, between a release from Paul's first Roman imprisonment and a second one (Eusebius, Church History 2.22; see Acts 28). Scholars who see a later author usually place it near AD 100, some earlier or later."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text lacks “Lord” in v. 1 and “wise” in v. 17. Calling 1–2 Timothy and Titus the “Pastoral” letters, as a group, is usually traced to lectures Paul Anton gave at Halle in 1726–27."
+    },
+    {
+      "label": "First audience",
+      "text": "Timothy, Paul's companion since Lystra, son of a believing Jewish mother and a Greek father (Acts 16:1–3; see Acts 16), left at Ephesus while Paul went on to Macedonia (v. 3)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Ephesus (see Acts 19). In Acts, Timothy had already gone ahead into Macedonia when Paul left Ephesus (19:22; 20:1), so many place this charge after the years Acts covers."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Hymenaeus in 2 Timothy 2:17–18; an Alexander in Acts 19:33 and 2 Timothy 4:14. Delivering to Satan: 1 Corinthians 5:5. Paul as persecutor: Acts 8:3; 22:4; Galatians 1:13; 1 Corinthians 15:9."
+    }
+  ],
+  "hermeneutics": "Early Christians knew that letters could circulate under Paul's name. The Muratorian fragment, a list of accepted books usually dated to the late second century, counts two letters to Timothy and one to Titus as sacred for church discipline, and in the same breath rejects letters to the Laodiceans and Alexandrians as forged in Paul's name. The Pastorals' own record is mixed. Marcion's collection of Paul, about AD 140, did not include them, and the papyrus P46, about AD 200, breaks off in 1 Thessalonians with too few lost leaves, on most estimates, to have held them. Yet Polycarp, early in the second century, already echoes 1 Timothy 6:7 and 6:10 (Philippians 4.1). P. N. Harrison counted 175 words in the three letters found nowhere else in the New Testament (1921), and “godliness” (*eusebeia*), used ten times in them, never appears in Paul's other letters. Those who hold to Paul's authorship point to a secretary, a new subject and Paul's old age.\n\nThe sinners of vv. 9–10 follow the second half of the Ten Commandments. Smiting father or mother answers the fifth (Exodus 21:15), manslayers the sixth, whoremongers and those who “defile themselves with mankind” the seventh, liars and perjured persons the ninth. Between them stand the “menstealers,” slave-takers, where the eighth commandment belongs. Philo of Alexandria, Paul's older contemporary, treats kidnapping under that commandment: a kidnapper “also is a thief,” who steals the most excellent thing on earth (Special Laws 4.13). Paul answers the would-be teachers of the law (v. 7) with the law's own order.",
+  "breakdown": [
+    { "range": "1:1-2", "label": "Greeting: Paul to Timothy, his son in the faith" },
+    { "range": "1:3-7", "label": "The charge at Ephesus: no fables or endless genealogies" },
+    { "range": "1:8-11", "label": "The law is good, made for the lawless" },
+    { "range": "1:12-14", "label": "Paul's thanks: a persecutor shown mercy" },
+    { "range": "1:15-17", "label": "The faithful saying: Christ came to save sinners" },
+    { "range": "1:18-20", "label": "The charge renewed; Hymenaeus and Alexander" }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio: the charge, with faith and a good conscience, opens and closes the chapter around Paul's own story.",
+    "frame": {
+      "open": { "ref": "1:3-5", "text": "Charge some… the end of the commandment is charity, a good conscience, faith unfeigned" },
+      "close": { "ref": "1:18-19", "text": "This charge I commit unto thee… holding faith, and a good conscience" }
+    },
+    "rows": [
+      { "label": "A", "ref": "1:6-7", "text": "Some have swerved: would-be teachers of the law" },
+      { "label": "B", "ref": "1:8-11", "text": "The law is for sinners" },
+      { "label": "C", "ref": "1:12-14", "text": "Paul, once a blasphemer, obtains mercy" },
+      { "label": "D", "ref": "1:15-16", "text": "Christ came to save sinners; Paul the chief, a pattern" },
+      { "label": "E", "ref": "1:17", "text": "Doxology to the King eternal" }
+    ],
+    "notes": [
+      "**The charge:** the noun *parangelia* comes only at v. 5 and v. 18, with the verb at v. 3, and “good conscience” only at vv. 5 and 19. Some have “swerved” from the goal (v. 6) and others have made “shipwreck” (v. 19), so the frame names both the goal and its loss.",
+      "**Mercy twice:** “I obtained mercy” comes at v. 13 with a reason, ignorance in unbelief, and again at v. 16 with a purpose, a pattern for later believers.",
+      "**Blasphemy:** Paul was once a “blasphemer” (v. 13). He hands Hymenaeus and Alexander over so that they may “learn not to blaspheme” (v. 20)."
+    ]
+  },
+  "unit": {
+    "current": "charge-grace",
+    "notes": [
+      "Chapter 1 opens the letter's first section, on sound doctrine and worship (1:1–2:15). The charge given at v. 3 is renewed at v. 18, and 2:1 begins the instructions that follow from it with “therefore.”",
+      "**Looking forward:** Timothy is told again to “fight the good fight of faith” (6:12) and to keep what is committed to his trust (6:20). **Looking back:** Acts 9 tells how the persecutor was turned, and 1 Corinthians 15:9 has Paul call himself the least of the apostles for the same reason."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 78, 104 and 132",
+      "date": "1832–1843",
+      "text": "The Latter-day Saint edition's footnote on v. 20 links Paul's handing over to Satan with a phrase of modern revelation: whoever breaks the covenant shall be “delivered over to the buffetings of Satan until the day of redemption.” In 1834 the members of the united order were given power to deliver an unrepentant transgressor to those buffetings, so that he could not bring evil on them (D&C 104:10). As in v. 20, the sentence protects the community and still looks to a later redemption.",
+      "cite": "1 Timothy 1:20, footnote c; D&C 78:12; 104:9–10; 132:26"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes, vv. 6 and 19",
+      "date": "1979",
+      "text": "At those who have “swerved” into vain jangling (v. 6) and those who have made shipwreck of the faith (v. 19), the footnotes send readers to the Topical Guide entry “Apostasy of the Early Christian Church.” Latter-day Saints read such verses among the signs of a coming falling away (see Acts 20). The v. 19 footnote also cites Nephi's promise that whoever holds fast to the word of God will not be overpowered by the fiery darts of the adversary.",
+      "cite": "1 Timothy 1:6b, 19a–b footnotes; 1 Nephi 15:24"
+    },
+    {
+      "group": "jewish",
+      "source": "Pseudo-Philo, Biblical Antiquities",
+      "date": "late 1st century AD",
+      "text": "This Jewish retelling of the Bible from Adam to David opens with genealogies far fuller than Genesis. Adam begets a daughter named Noaba, then twelve sons and eight daughters after Seth, all named, and Seth's children are named too. Its translator M. R. James noted that almost all the names are imaginary and called them the author's “fabulous genealogies.” The book shows what genealogical lore could look like in Paul's century, though no one can say whether the teachers of v. 4 used anything like it.",
+      "cite": "Biblical Antiquities 1:1–6 (trans. M. R. James, 1917)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "baraita of the 2nd century; compiled c. AD 500",
+      "text": "A teaching of the sages asks what the commandment against stealing in the Ten Commandments forbids. Because it stands next to murder and adultery, which carry death, it must speak of a capital crime too, and so it forbids stealing people; the theft of property is forbidden in Leviticus 19:11. On this reading the “menstealers” of v. 10 stand exactly where the Decalogue's eighth commandment stands.",
+      "cite": "b. Sanhedrin 86a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus opens his great work against the Gnostic teachers with v. 4. Certain men, he writes, bring in lying words and “vain genealogies,” which, as the apostle says, minister questions rather than godly edifying. In his reading the genealogies were the chains of heavenly powers that the Valentinians traced from the first principle down to the world, so the Pastorals' warning became a weapon against them.",
+      "cite": "Against Heresies 1, preface 1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria; Tertullian",
+      "date": "c. AD 200–210",
+      "text": "The letters' warnings were felt by those they seemed to target. Clement says that, convicted by the words about “knowledge falsely so called” (6:20), the heretics reject the letters to Timothy. Tertullian wonders why Marcion kept the short letter to Philemon but rejected the two to Timothy and the one to Titus, which all treat of church discipline. For both writers the rejection itself counted as evidence against the rejecters.",
+      "cite": "Clement, Stromata 2.11; Tertullian, Against Marcion 5.21"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, On the Spirit and the Letter",
+      "date": "AD 412",
+      "text": "Augustine sets v. 8 beside v. 9 as a puzzle the apostle meant his readers to solve: how is the law good if it is not made for the righteous? The unrighteous use it lawfully, he answers, when it leads them like a schoolmaster to grace (Galatians 3:24). Once made righteous, they use it lawfully by turning it on the unrighteous, to alarm them in their turn.",
+      "cite": "On the Spirit and the Letter 16 (ch. 10)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on 1 Timothy",
+      "date": "c. AD 397",
+      "text": "How could Paul, blameless in the law's righteousness (Philippians 3:6), be chief of sinners? Compared with God's righteousness, Chrysostom answers, even the righteous are sinners, as a rich man is poor beside a king's treasury. He explains v. 16 with a city of criminals: if the king pardons the very worst of them, no one else will doubt that pardon is real.",
+      "cite": "Homily 4 on 1 Timothy"
+    },
+    {
+      "group": "early-christian",
+      "source": "Thomas Bilney; John Bunyan",
+      "date": "1527; 1666",
+      "text": "Two English Protestants told their conversions through v. 15. Writing to Bishop Tunstall, the Cambridge scholar Bilney, later burned at Norwich in 1531, recalled buying Erasmus's Latin New Testament and finding at first reading “O most sweet and comfortable sentence to my soul!” Bunyan named his spiritual autobiography Grace Abounding to the Chief of Sinners, joining Romans 5:20 to Paul's “chief.”",
+      "cite": "Foxe, Acts and Monuments (Bilney's letter); Bunyan, Grace Abounding (1666)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament via scripts/tools/grk.py --book 1Tim (also 2Tim, Titus and the ten other letters for vocabulary checks)",
+      "Latter-day Saint edition, 1 Timothy 1 heading and footnotes (churchofjesuschrist.org study page HTML, Dec 2026)",
+      "Muratorian fragment, trans. Metzger (earlychristianwritings.com; paraphrased, as the translation is modern)",
+      "P. N. Harrison, The Problem of the Pastoral Epistles (Oxford, 1921), archive.org full text (problemofpastora00harruoft)",
+      "Polycarp, Philippians 4 (newadvent 0136); Eusebius, Church History 2.22 (newadvent 250102)",
+      "Philo, Special Laws 4.13 (Yonge, earlyjewishwritings.com book30); b. Sanhedrin 86a (Sefaria, William Davidson edition; paraphrased)",
+      "Pseudo-Philo, Biblical Antiquities, trans. M. R. James (1917), archive.org (biblicalantiquit00pseu_0)",
+      "Irenaeus, Against Heresies 1, preface (newadvent 0103100); Clement, Stromata 2 (newadvent 02102); Tertullian, Against Marcion 5 (newadvent 03125); Augustine, On the Spirit and the Letter (newadvent 1502); Chrysostom, Homilies on 1 Timothy 3–4 (newadvent 230603, 230604)",
+      "Foxe, Acts and Monuments, ch. 171 ‘Thomas Bilney’ (exclassics.com/foxe/foxe172.htm); Bunyan, Grace Abounding (Project Gutenberg 654)",
+      "Search summaries on P46's lost leaves (Kenyon's estimate) and on the date of the Muratorian fragment"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book 1Tim): 1:1 Christou Iēsou kata epitagēn… kai Christou Iēsou tēs elpidos hēmōn (no kyriou, so KJV ‘Lord’ absent); 1:17 monō theō (no sophō, ‘wise’ absent); hamartōlos only at 1:9 and 1:15 in ch. 1; eleaō (ēleēthēn) at 1:13 and 1:16 only; parangelia at 1:5 and 1:18, parangellō at 1:3; syneidēsis at 1:5 and 1:19, both with agathos; blasphēmos 1:13, blasphēmeō 1:20; nomos at 1:8, 1:9; pistos ho logos at 1:15, 3:1, 4:9; 2 Tim 2:11; Titus 3:8 (five). eusebeia: 1 Tim 8 (2:2; 3:16; 4:7, 8; 6:3, 5, 6, 11), 2 Tim 1, Titus 1 = ten; zero in Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1–2 Thessalonians, Philemon. hygiainō: 1 Tim 2, 2 Tim 2, Titus 4; zero in the other ten letters (‘sound’ doctrine not used in the Hermeneutics as a count, only eusebeia).",
+      "VERIFIED (KJV/LDS text, showv.py): 1 Timothy 1:1–20; 4:9, 14; 6:7, 10, 12, 20; 2 Timothy 2:11, 17–18; 4:14; Titus 3:8; Acts 8:3; 16:1–3; 19:22, 33; 20:1, 4; 22:4; Galatians 1:13; 1 Corinthians 5:5; 15:9; Exodus 20:12–16; 21:15–16; Deuteronomy 24:7; Leviticus 19:11; D&C 78:12; 82:21; 104:9–10; 132:26; 1 Nephi 15:24; D&C 6:13.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Counsel is given to teach true doctrine only—Christ came to save repentant sinners’; footnotes 6b TG Apostasy of the Early Christian Church; 19a 1 Ne. 15:24, D&C 6:13; 19b TG Apostasy of Individuals, Apostasy of the Early Christian Church; 20c 1 Cor. 5:5, D&C 78:12, 104:10 (9–10), 132:26; 3a 1 Tim 6:3, 3 Ne 11:40; 10d GR kidnappers; 16c TG Example. No JST change for 1 Timothy 1 (the JST appendix lists only chs. 2, 3, 6).",
+      "VERIFIED (online primary texts, Dec 2026): Muratorian fragment (Metzger: one to Philemon, one to Titus, two to Timothy ‘held sacred… for the regulation of ecclesiastical discipline’; Laodiceans and Alexandrians ‘forged in Paul's name to [further] the heresy of Marcion’); Tertullian, Against Marcion 5.21 (‘rejected the two epistles to Timothy and the one to Titus, which all treat of ecclesiastical discipline’; Philemon kept for its brevity); Clement, Stromata 2.11 (end of ch. 11: quoting 1 Tim 6:20–21, ‘Convicted by this utterance, the heretics reject the Epistles to Timothy’); Polycarp, Philippians 4.1 (‘the love of money is the root of all evils… as we brought nothing into the world, so we can carry nothing out’); Harrison 1921 ch. I.1 (vocabulary of some 902 words, 54 proper names; of 848, 306 not in the ten Paulines; ‘One hundred and seventy-five, the so-called Pastoral Hapax Legomena, appear in no other N.T. writing’; 1 Tim 96, 2 Tim 60, Titus 43) and Introduction (technical use of ‘Pastoral’ traced by Zahn to Paul Anton's Halle lectures of 1726–7, ed. 1753–5; Harrison adds that Anton himself may not have limited the word this way, hence ‘usually traced’); Eusebius HE 2.22.2 (sent again on the ministry of preaching; second time in Rome; 2 Timothy written in that imprisonment); Philo, Spec. Laws 4.13 (‘CONCERNING KIDNAPPERS… A kidnapper also is a thief; but… a thief who steals the very most excellent thing that exists upon the earth’); b. Sanhedrin 86a (baraita: ‘You shall not steal’ in the Decalogue speaks of abducting people, by the principle of context with ‘You shall not kill; you shall not commit adultery’, capital cases; the Leviticus 19:11 ‘You shall not steal’ speaks of property; Rabbi Yoshiya derives the prohibition on abduction from it); Pseudo-Philo 1:1–6 (Adam begat three sons and one daughter, Cain, Noaba, Abel and Seth; after Seth 12 sons and 8 daughters, named; Seth's 3 sons and 2 daughters named) with James's note (‘almost all the names of sons and all those of daughters are imaginary’) and Introduction §§7–8 (date at the closing years of the first century; ‘his fabulous genealogies’); Irenaeus AH 1 pref. 1 (‘lying words and vain genealogies, which, as the apostle says, minister questions rather than godly edifying’); Augustine, Spirit and Letter 16 (ch. 10, ‘How the Law Was Not Made for a Righteous Man’; the unrighteous lawfully use the law as a schoolmaster to grace; the righteous use it ‘to alarm the unrighteous’); Chrysostom Hom. 4 (righteous in the law yet chief of sinners compared with God's righteousness; rich man poor ‘upon a comparison with the treasures of kings’; populous city, the most wicked pardoned so none doubt); Foxe ch. 171 (Bilney's letter to Tunstall: New Testament ‘first set forth by Erasmus’, ‘allured rather by the Latin’; ‘at the first reading… I chanced upon this sentence of St. Paul, (O most sweet and comfortable sentence to my soul!) in 1 Tim. i. 15’; Norwich, A.D. 1531); Bunyan, Grace Abounding (Gutenberg title ‘Grace Abounding to the Chief of Sinners’).",
+      "SECONDARY: P46's date (about AD 200) and the estimate that its lost final leaves could not hold the Pastorals (Kenyon; disputed, e.g. a scribe adding leaves) from search summaries, not the edition; the Muratorian fragment's usual late-2nd-century date (some argue 4th); Marcion's canon about AD 140; Polycarp's letter early in the 2nd century; Bilney's letter dated 1527 and his Cambridge career; Grace Abounding's 1666 publication; Irenaeus's Valentinian ‘genealogies’ as emanations (standard reading of AH 1.1–8, not re-read for this entry); Chrysostom's homilies on 1 Timothy dated c. 397 (Antioch or Constantinople is uncertain); the Latter-day Saint edition footnotes dated 1979; the defenses of Pauline authorship (secretary, new subject, age) as a summary of standard commentary positions. Decalogue mapping of vv. 9–10 is a widely held interpretation, stated with the texts cited.",
+      "CLASH CHECK (grep content/, Dec 2026): no file uses the Muratorian fragment on the Pastorals (luke-001 and acts-028 use it for Luke and for the end of Acts), Tertullian Against Marcion 5.21, Clement Stromata 2.11, Harrison, Polycarp Philippians 4.1, Philo Special Laws 4.13 (exodus-022 uses 4.11–12 on animal theft), b. Sanhedrin 86a, Pseudo-Philo 1 (many files use other chapters), Irenaeus AH 1 preface, Spirit and Letter 16 (romans-001/-002/-003 and exodus-031 use other chapters), Chrysostom's homilies on 1 Timothy, Bilney, Bunyan, D&C 78:12/104:10/132:26 for the buffetings of Satan (psalms-078, numbers-013 and psalms-104 cite other verses of those sections). 3 Nephi 11:40 (footnote 3a) is not used because romans-016 already uses it for teaching contrary to the doctrine. acts-028 uses Eusebius 2.22 for the second captivity; here one clause with a pointer. acts-020 is the main home for the apostasy reading; here only the v. 6/19 footnotes, with a pointer. Pseudonymity as a theme: no other Pauline file yet holds the Pastorals question (ephesians-001 and 2-thessalonians-001 are their letters' own homes)."
+    ]
+  }
+}
