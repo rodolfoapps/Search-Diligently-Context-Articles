@@ -29,30 +29,77 @@
       "text": "Prisca and Aquila: Acts 18:2, 18, 26; 1 Corinthians 16:19; 2 Timothy 4:19. Rufus: Mark 15:21. Gaius: 1 Corinthians 1:14. Erastus: Acts 19:22; 2 Timothy 4:20. Restoration: JST Romans 16:10, 11, 16."
     }
   ],
-  "hermeneutics": "Paul calls Phoebe a *prostatis* of many (v. 2), a word the KJV gives as “succourer.” In the Greek cities it meant a patron or protector, someone with means and standing who acted for others. Inscriptions from a stele found near Corinth honor Junia Theodora, a Roman woman living there about the same years, for receiving and helping Lycian travelers and exiles, and they praise her with words from the same family. Read against that background, Phoebe is not only a helper but a benefactor whom Paul now asks Rome to help in turn, “in whatsoever business she hath need” (v. 2). A commended traveler who arrived with a letter would usually be expected to explain it as well.\n\nThe names point to the households of Rome. A great man's slaves and freedmen were known by his name, and Paul greets “them that be of the household of Narcissus” (v. 11). Tacitus says Narcissus, the powerful freedman of Claudius, was driven to his death in AD 54 (Annals 13.1); J. B. Lightfoot proposed in 1868 that his people had passed into the emperor's household and kept his name, and that Aristobulus was a grandson of Herod the Great who lived privately in Rome. Names like Ampliatus, Urbanus, Hermes and Julia are common in Roman burial inscriptions of slaves and freedmen. The proposals cannot be proved, but they suggest believers drawn largely from such households, meeting in several groups across the city (vv. 5, 14, 15).",
+  "hermeneutics": "Paul calls Phoebe a *prostatis* of many (v. 2), a word the KJV gives as “succourer.” In the Greek cities it meant a patron or protector, someone with means and standing who acted for others. Inscriptions from a stele found near Corinth honor Junia Theodora, a Roman woman living there in the middle of the first century, for receiving and helping Lycian travelers and exiles, and they praise her with words from the same family. Read against that background, Phoebe is not only a helper but a benefactor whom Paul now asks Rome to help in turn, “in whatsoever business she hath need” (v. 2).\n\nThe names point to the households of Rome. A great man's slaves and freedmen were known by his name, and Paul greets “them that be of the household of Narcissus” (v. 11). Tacitus says Narcissus, the powerful freedman of Claudius, was driven to his death in AD 54 (Annals 13.1); J. B. Lightfoot proposed in 1868 that his people had passed into the emperor's household and kept his name, and that Aristobulus was a grandson of Herod the Great who lived as a private citizen, perhaps at Rome. Urbanus, Stachys, Ampliatus and Julia are names found often among imperial slaves and freedmen in Roman inscriptions. The proposals cannot be proved, but they suggest believers drawn largely from such households, meeting in several groups across the city (vv. 5, 14, 15).",
   "breakdown": [
-    { "range": "16:1-2", "label": "Phoebe commended: deacon of Cenchrea, patron of many" },
-    { "range": "16:3-5a", "label": "Prisca and Aquila, and the church in their house" },
-    { "range": "16:5b-7", "label": "Epaenetus, Mary, Andronicus and Junia" },
-    { "range": "16:8-13", "label": "Beloved, approved and laboring: greetings by name" },
-    { "range": "16:14-16", "label": "Groups with their members; the holy kiss" },
-    { "range": "16:17-20", "label": "Beware of dividers; Satan crushed under your feet" },
-    { "range": "16:21-23", "label": "Greetings from Timothy, Tertius, Gaius and Erastus" },
-    { "range": "16:24", "label": "Grace with you all (KJV; absent in many manuscripts)" },
-    { "range": "16:25-27", "label": "Doxology to the only wise God" }
+    {
+      "range": "16:1-2",
+      "label": "Phoebe commended: deacon of Cenchrea, patron of many"
+    },
+    {
+      "range": "16:3-5",
+      "label": "Prisca and Aquila, their house church, and Epaenetus"
+    },
+    {
+      "range": "16:6-7",
+      "label": "Mary, Andronicus and Junia"
+    },
+    {
+      "range": "16:8-13",
+      "label": "Beloved, approved and laboring: greetings by name"
+    },
+    {
+      "range": "16:14-16",
+      "label": "Groups with their members; the holy kiss"
+    },
+    {
+      "range": "16:17-20",
+      "label": "Beware of dividers; Satan crushed under your feet"
+    },
+    {
+      "range": "16:21-23",
+      "label": "Greetings from Timothy, Tertius, Gaius and Erastus"
+    },
+    {
+      "range": "16:24",
+      "label": "Grace with you all (KJV; absent in many manuscripts)"
+    },
+    {
+      "range": "16:25-27",
+      "label": "Doxology to the only wise God"
+    }
   ],
   "structure": {
     "type": "sequence",
     "summary": "No strong pattern; the chapter moves in sequence through the usual parts of a Pauline closing: commendation, greetings, warning, blessing, greetings from others, and a final doxology.",
     "rows": [
-      { "label": "1", "ref": "16:1-2", "text": "Commendation of the letter's bearer" },
-      { "label": "2", "ref": "16:3-16", "text": "Greet: Paul's greetings to Rome" },
-      { "label": "3", "ref": "16:17-20", "text": "Warning and the blessing of peace" },
-      { "label": "4", "ref": "16:21-23", "text": "Greetings from Corinth" },
-      { "label": "5", "ref": "16:25-27", "text": "Doxology" }
+      {
+        "label": "1",
+        "ref": "16:1-2",
+        "text": "Commendation of the letter's bearer"
+      },
+      {
+        "label": "2",
+        "ref": "16:3-16",
+        "text": "Greet: Paul's greetings to Rome"
+      },
+      {
+        "label": "3",
+        "ref": "16:17-20",
+        "text": "Warning and the blessing of peace"
+      },
+      {
+        "label": "4",
+        "ref": "16:21-23",
+        "text": "Greetings from Corinth"
+      },
+      {
+        "label": "5",
+        "ref": "16:25-27",
+        "text": "Doxology"
+      }
     ],
     "notes": [
-      "**Greet:** *aspazomai* comes twenty-one times in vv. 3–23, sixteen times as the command “greet” or “salute” to Rome, then as greetings sent from Paul's companions.",
+      "**Greet:** *aspazomai* comes twenty-one times in vv. 3–23: sixteen times as the command “greet” or “salute,” then as greetings sent from the churches and from Paul's companions.",
       "**Labor:** *kopiaō*, a word Paul uses for his own apostolic toil (1 Corinthians 15:10; Galatians 4:11), is said here only of women: Mary (v. 6), Tryphena and Tryphosa, and Persis (v. 12).",
       "**Kinsmen:** *syngenēs* marks Jewish believers: Andronicus and Junia (v. 7), Herodion (v. 11), and Lucius, Jason and Sosipater (v. 21)."
     ]
@@ -60,7 +107,7 @@
   "unit": {
     "current": "greetings",
     "notes": [
-      "The chapter closes the letter, but its edges moved in copying. The doxology stands after 16:23 in most early manuscripts, after 14:23 in most later ones, after 15:33 in P46, in both places in some, and nowhere in a few. Where it stands after 14:23, v. 24 usually ends the letter. Origen says Marcion cut the text from 14:23 on.",
+      "The chapter closes the letter, but its edges moved in copying. The doxology stands after 16:23 in most early manuscripts, after 14:23 in most later ones, after 15:33 in P46, in both places in some, and nowhere in a few. Where it stands after 14:23, v. 24 usually ends the letter, and Origen reports that Marcion's text stopped at 14:23.",
       "**Looking back:** “obedience of faith” among all nations (v. 26) repeats 1:5, and v. 20 echoes Genesis 3:15. **Looking forward:** Paul's other letters set limits on women speaking in church (1 Corinthians 14:34–35; 1 Timothy 2:11–12); readers weigh those passages and this list differently."
     ]
   },
@@ -69,7 +116,7 @@
       "group": "restoration",
       "source": "Joseph Smith Translation, Romans 16",
       "date": "early 1830s",
-      "text": "The Latter-day Saint edition's footnotes give three small changes. Those “of Aristobulus' household” and “of the household of Narcissus” become those of their church (vv. 10–11), so that the greeting goes to congregations, and the “holy kiss” of v. 16 becomes a holy salutation. The revision keeps every name and leaves Phoebe's title and v. 7 as the KJV has them.",
+      "text": "The Latter-day Saint edition's footnotes give three small changes. Those “of Aristobulus' household” and “of the household of Narcissus” become those of their church (vv. 10–11), so that the greeting goes to congregations, and the holy kiss of v. 16 becomes a holy salutation, as at 1 Corinthians 16:20 (see 1 Corinthians 16). The revision keeps every name and leaves Phoebe's title and v. 7 as the KJV has them.",
       "cite": "Romans 16:10a, 11a, 16a footnotes"
     },
     {
@@ -83,7 +130,7 @@
       "group": "restoration",
       "source": "Latter-day Saint Bible Dictionary, “Apostle”",
       "date": "1979; revised",
-      "text": "The dictionary defines the word as one sent forth and describes the office held by the Twelve, then and in the restored church. It adds that the title was also applied to others outside the Twelve, naming Paul, James the Lord's brother and Barnabas. It does not discuss Andronicus and Junia, whose phrase in v. 7 readers place within one of these two senses or the other.",
+      "text": "The dictionary defines the word as one sent forth and describes the office held by the Twelve, then and in the restored church. It adds that the title was also applied to others outside the Twelve, naming Paul, James the Lord's brother and Barnabas. It does not discuss Andronicus and Junia in v. 7.",
       "cite": "Bible Dictionary, “Apostle”"
     },
     {
@@ -96,16 +143,16 @@
     {
       "group": "jewish",
       "source": "Targum Pseudo-Jonathan, Genesis 3:15",
-      "date": "compiled c. 7th–8th century AD, older traditions",
-      "text": "This Aramaic paraphrase makes the curse on the serpent a promise for the end. When the woman's children keep the commandments they will strike the serpent's head, and “they shall make a remedy for the heel in the days of the King Meshiha.” Paul's “God of peace shall bruise Satan under your feet” (v. 20) reads the same verse as a hope to be fulfilled soon.",
+      "date": "compiled after the 7th century AD, from older traditions",
+      "text": "This Aramaic paraphrase makes the curse on the serpent a promise for the end. When the woman's children keep the commandments they will strike the serpent's head, and in the days of the King Messiah they will make “a remedy for the heel.” Paul's promise that the God of peace will bruise Satan under the Romans' feet (v. 20) reads the same verse as a hope to be fulfilled soon.",
       "cite": "Targum Pseudo-Jonathan on Genesis 3:15 (trans. Etheridge, 1862)"
     },
     {
       "group": "early-christian",
       "source": "Origen, Commentary on Romans",
       "date": "c. AD 246; Latin of Rufinus, 405–406",
-      "text": "Origen's commentary survives mainly in Rufinus's shortened Latin. On Phoebe he says that the passage teaches, with apostolic authority, that women were also appointed to the ministry of the church, and that those who help many deserve such honor. He also read Junia as a woman.",
-      "cite": "Commentary on Romans 10.17, 10.21 (Latin of Rufinus)"
+      "text": "Origen's commentary survives mainly in Rufinus's shortened Latin. On Phoebe he says the passage teaches, with apostolic authority, that women too were appointed to the ministry of the church, and that those who help many deserve such honor. He took Junia in v. 7 to be a woman, as all known commentators did for the next thousand years.",
+      "cite": "Commentary on Romans 10.17 (Latin of Rufinus)"
     },
     {
       "group": "early-christian",
@@ -118,7 +165,7 @@
       "group": "early-christian",
       "source": "John Chrysostom, Homilies on Romans 31",
       "date": "c. AD 390s",
-      "text": "On v. 7 Chrysostom treats “of note among the apostles” as praise of the highest kind. To be apostles at all is great, he says, and to be notable among them greater still: “how great is the devotion of this woman” to be counted worthy of the name of apostle. For him Junia is a woman and an apostle.",
+      "text": "Chrysostom treats Paul's phrase in v. 7 as praise of the highest kind. To be apostles at all is great, he says, and to be notable among them greater still: “how great is the devotion of this woman” to be counted worthy of the name of apostle. For him Junia is a woman and an apostle.",
       "cite": "Homilies on Romans 31"
     },
     {
@@ -132,26 +179,40 @@
       "group": "early-christian",
       "source": "John Calvin, Commentary on Romans",
       "date": "1540",
-      "text": "Calvin says Phoebe held “a most honorable and a most holy function” and identifies it with the care of the poor by widows in 1 Timothy 5:9. On v. 7 he takes “apostles” in a wider sense, for those who planted churches by carrying the gospel from place to place, and keeps the strict sense for the Twelve. He gives Andronicus and Junia no comment on sex.",
+      "text": "Calvin says Phoebe held “a most honorable and a most holy function” and identifies it with the care of the poor by widows in 1 Timothy 5:9. On v. 7 he takes “apostles” in a wider sense, for those who planted churches by carrying the gospel from place to place, and keeps the strict sense for the Twelve. He does not raise the question of Junia's sex.",
       "cite": "Calvin, Commentary on Romans 16:1–2, 7, trans. Owen (1849)"
     },
     {
       "group": "early-christian",
       "source": "Later readers of v. 7",
       "date": "13th century to the present",
-      "text": "Giles of Rome, about 1300, is the first known writer to make Junia a man, Junias, a name not found elsewhere. Printed Greek Testaments followed: the Nestle editions accented the name as masculine from 1927 until the 1990s, when the feminine was restored. Debate has since turned to whether the phrase means “outstanding among the apostles” or “well known to the apostles,” argued by Burer and Wallace (2001) and answered by Bauckham and Epp (2005).",
+      "text": "Giles of Rome, around 1300, is the first known writer to make Junia a man, Junias, a name not found elsewhere. Printed Greek Testaments followed: the Nestle editions accented the name as masculine from 1927 until the 1990s, when the feminine was restored. Debate has since turned to whether the phrase means outstanding *among* the apostles or well known *to* them, argued by Burer and Wallace (2001) and answered by Bauckham (2002) and Epp (2005).",
       "cite": "Burer and Wallace, NTS 47 (2001); Bauckham, Gospel Women (2002); Epp, Junia (2005)"
     },
     {
       "group": "other-ancient",
       "source": "Pliny the Younger, Letters 10.96",
       "date": "c. AD 112",
-      "text": "Investigating Christians in Bithynia, Pliny tortured “two female slaves, who were called deaconesses” (*ministrae*) to learn the truth about their meetings. His Latin word may render the Greek *diakonos* used of Phoebe. Within fifty years of Romans, women held a recognized title among Christians in Asia Minor, and Pliny chose them to question.",
-      "cite": "Pliny, Letters 10.96.8"
+      "text": "Investigating Christians in Bithynia, Pliny had two slave women tortured, “who were called *ministrae*,” to learn the truth about their meetings. The Latin word may render the Greek *diakonos* used of Phoebe, and William Melmoth's 18th-century translation renders it as women who officiated in the rites, with a note supposing they held Phoebe's office. Within fifty years of Romans, women held a recognized title among Christians in Asia Minor.",
+      "cite": "Pliny, Letters 10.96.8 (trans. Melmoth, rev. Bosanquet 1915)"
     }
   ],
   "review": {
-    "sources": [],
-    "checks": []
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT SBLGNT) via scripts/tools/grk.py --book Rom; raw MorphGNT file (github.com/morphgnt/sblgnt 66-Ro-morphgnt.txt); SBLGNT apparatus as printed at ebible.org/grc_sblgnt/ROM14, ROM16 and summarized at biblegateway.com (SBLGNT)",
+      "Latter-day Saint edition, Romans 16 heading and footnotes incl. JST footnotes (churchofjesuschrist.org, Dec 2026); Bible Dictionary ‘Apostle’ (churchofjesuschrist.org); Camille Fronk Olson, ‘Phebe’, Ensign Aug. 2019 (churchofjesuschrist.org)",
+      "Tacitus, Annals 13.1 (Church and Brodribb, Perseus); Josephus, War 2.11.6 (Whiston, Project Gutenberg 2850); Targum Pseudo-Jonathan on Genesis 3:15 (Etheridge 1862, Sefaria API)",
+      "Chrysostom, Homilies on Romans 30–31 (NPNF 1/11, newadvent 210230, 210231); Justin, First Apology 65 (newadvent 0126); Tertullian, On Prayer 18 (newadvent 0322); Calvin, Commentary on Romans 16 (trans. Owen 1849, ccel.org calcom38.xx.i); Pliny, Letters 10.96 (Melmoth, rev. Bosanquet 1915, Project Gutenberg 2811; Latin as quoted in Sanday and Headlam)",
+      "Secondary: Sanday and Headlam, ICC Romans (1895) on ch. 16 (biblehub.com: Narcissus, Aristobulus after Lightfoot, Ampliatus in the Domitilla catacomb, Hermas, Junia, Pliny's ministrae); ISBE ‘Caesar's Household’ (Lightfoot, Philippians 1868, pp. 171–178 summarized); R. A. Kearsley, ‘Women in Public Life in the Roman East: Iunia Theodora, Claudia Metrodora and Phoebe’, Tyndale Bulletin 50.2 (1999), abstract and summaries; NET Bible tc note on Romans 16:25–27 (biblia.com) for the doxology's placements and Gamble on v. 24; Wikipedia ‘Junia (New Testament person)’ and ‘Romans 16’; search summaries of Origen's Commentary on Romans 10.17 (Scheck's translation not read)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Rom and raw MorphGNT): Romans in this text ends at 16:24, which it prints (Ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ πάντων ὑμῶν. Ἀμήν); 16:25–27 are absent from its text and 14:23 ends without the doxology. SBLGNT apparatus: ‘Ἡ χάρις … ὑμῶν RP ] – WH Treg [NIV]’ and ‘Ἀμήν RP ] [doxology 16:25–27] WH Treg [NIV]’; ‘ἐστίν WH Treg ] + doxology (14:24–26) RP’. (ebible.org labels the fourth edition NA28; Bible Gateway's SBLGNT notes say NIV; the file avoids naming it.) Other readings: 16:1 διάκονον; 16:2 προστάτις; 16:5 Ἀσίας (KJV Achaia; RP Ἀχαΐας); 16:6 Μαρίαν/Μαριάμ, εἰς ὑμᾶς (KJV ‘on us’); 16:7 Ἰουνίαν accented feminine (apparatus shows Ἰουνιᾶν in another edition), ἐπίσημοι ἐν τοῖς ἀποστόλοις; 16:12 Περσίδα τὴν ἀγαπητήν; 16:22 Τέρτιος ὁ γράψας τὴν ἐπιστολήν; 16:23 Ἔραστος ὁ οἰκονόμος τῆς πόλεως.",
+      "VERIFIED (counts, grk.py): ἀσπάζομαι 21x in 16:3–23 (16 imperatives ἀσπάσασθε: vv. 3, 5, 6, 7, 8, 9, 10 ×2, 11 ×2, 12 ×2, 13, 14, 15, 16; then 16:16 Ἀσπάζονται, 21, 22, 23 ×2); κοπιάω 16:6, 12 ×2 only (of Mary, Tryphena and Tryphosa, Persis); συγγενής 16:7, 11, 21; διάκονος in Romans 13:4 ×2, 15:8, 16:1; ὑπακοὴ πίστεως 1:5. Names greeted in vv. 3–15 counted by hand from the Greek: 24 (Prisca, Aquila, Epaenetus, Mary, Andronicus, Junia, Ampliatus, Urbanus, Stachys, Apelles, Herodion, Tryphaena, Tryphosa, Persis, Rufus, Asyncritus, Phlegon, Hermes, Patrobas, Hermas, Philologus, Julia, Nereus, Olympas); 7 women; plus Rufus's mother and Nereus's sister; Aristobulus and Narcissus named only for their households.",
+      "VERIFIED (KJV/LDS text, showv.py): Romans 16:1–27; 1:5; 15:8; 14:23; Acts 18:2, 18, 26; 19:22; 20:4; 1 Corinthians 1:14; 14:34–35 (not quoted); 15:10; 16:19, 20; 2 Corinthians 13:12; 1 Thessalonians 5:12, 26; 1 Peter 5:14; 1 Timothy 2:11–12 (not quoted); 5:9; 2 Timothy 4:19, 20; Galatians 4:11; Ephesians 6:21; Mark 15:21; Genesis 3:15; 2 Nephi 26:21; 3 Nephi 11:40; Moroni 7:3–4; Revelation 22:21.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Romans 16 heading; footnotes 10a ‘JST Rom. 16:10 … church.’ on ‘household’; 11a ‘JST Rom. 16:11 … church …’ on ‘household’; 16a ‘JST Rom. 16:16 … salutation …’ on ‘kiss’; 17b Acts 20:30; 1 Cor 1:10; 2 Thes 3:6; 2 Ne 26:21; 17d 3 Ne 11:40; 20a Moro 7:3; 20b GR crush; Gen 3:15; 24a Rev 22:21; 25b D&C 6:7; 42:65; 121:27. No footnote on Phebe's ‘servant’ or on v. 7. Bible Dictionary ‘Apostle’: ‘one sent forth’; the Twelve; the title also applied to Paul, James (Gal 1:19) and Barnabas (1 Cor 9:5–6; Acts 14:14); no mention of Junia. Ensign Aug. 2019 ‘Phebe’ by Camille Fronk Olson: KJV ‘servant’ for Phebe and ‘minister’ for Tychicus, ‘the Greek word is the same’; prostatis as ‘benefactor, protector, patron, or leader’; trusted ‘to deliver this important letter from a considerable distance’; applied to ministering sisters and brothers.",
+      "VERIFIED (online primary texts, Dec 2026): Chrysostom Hom. Rom. 30 (Phebe ‘a deaconess (A.V. servant)’; ‘he has added her rank, by mentioning her being deaconess’); Hom. 31 (Mary: ‘the women of those days were more spirited than lions, sharing with the Apostles their labors’; Priscilla instructing Apollos read with 1 Tim 2; Junia: ‘Oh! How great is the devotion (φιλοσοφία) of this woman, that she should be even counted worthy of the appellation of apostle!’; Phoebe addressed ‘as having the office of deaconess’, unlike Tryphena and Persis); Justin 1 Apol. 65 (‘Having ended the prayers, we salute one another with a kiss’); Tertullian Or. 18 (kiss of peace ‘the seal of prayer’, withheld by those fasting); Calvin on 16:1–2 (‘a most honorable and a most holy function in the Church’; the service of widows in 1 Tim 5:9) and 16:7 (apostles ‘not … in its proper and common meaning, but extends it wider’, those who planted churches; strict sense for the Twelve); Pliny 10.96.8 Latin ‘ex duabus ancillis, quae ministrae dicebantur’ (via Sanday–Headlam), Melmoth ‘two female slaves … who were said to officiate in their religious rites’, Melmoth's note 1068 supposing ‘the same office as Phoebe’; Tacitus Ann. 13.1 (Narcissus ‘driven to suicide by his cruel imprisonment’); Josephus War 2.11.6 (an Aristobulus who ‘died a private person’); Targum Ps.-Jonathan Gen 3:15 (Etheridge: ‘they shall make a remedy for the heel in the days of the King Meshiha’).",
+      "VERIFIED (secondary only): Origen on Phoebe (Comm. Rom. 10.17; women appointed to the church's ministry by apostolic authority) and Origen's feminine reading of Junia, from secondary summaries; Origen's date (c. 246) and Rufinus's translation (405–406); Origen on Marcion and 14:23 (Lightfoot, Metzger and NET note summaries); the doxology's placements (NET tc note: after 16:23 P61 ℵ B C D 81 1739 etc.; after 14:23 Ψ 0209vid 𝔐; after 15:33 P46; both 14:23 and 16:23 A P 33 104; omitted F G 629) and Gamble on v. 24; Junia Theodora stele near Corinth (Kearsley 1999: Lycian decrees; cognate of προστάτις); Lightfoot 1868 on the households of Narcissus and Aristobulus and on names in Roman columbaria; names Urbanus, Stachys, Ampliatus, Julia among imperial slaves (Sanday–Headlam); Giles of Rome as first masculine reading, Nestle editions masculine from 1927 to the 1990s (Wikipedia; exact NA27 year not stated in the file), Burer and Wallace NTS 2001, Bauckham 2002, Epp 2005 (Wikipedia; not read); the Ephesus hypothesis for ch. 16 and its decline (standard commentary knowledge; not tied to a single source); dates of Justin (c. 155), Tertullian's On Prayer (c. 200), Pliny's letter (c. 112), Calvin's commentary (1540) from standard reference.",
+      "CLASH CHECK (grep content/, Dec 2026): acts-018 uses Chrysostom's Homilies on Acts for Priscilla; here his Homilies on Romans 30–31, a different text and point. acts-019 and genesis-048 use the Erastus inscription; here Erastus is a cross-reference only. mark-015 has Rufus and Mark 15:21; cross-reference only. galatians-006 is the assigned home for Tertius and letter-writing; pointed to. john-020, matthew-010, acts-011 and acts-025 use Pliny 10.96 for other facts (hymn, trial, the name Christian); here only the ministrae of 10.96.8. john-008 uses the Testament of Levi 18, so it was not used for v. 20; genesis-029 uses Genesis Rabbah 70:12 on kissing, so it was not used for the holy kiss. genesis-003 does not use the Targum on 3:15. 1-corinthians-016 (drafted alongside) has the JST ‘holy salutation’ for 1 Corinthians 16:20 and Justin's First Apology 67 for the collection; here the JST at Romans 16:16 with a pointer, and First Apology 65 for the kiss. No file uses the Ensign ‘Phebe’ article, Bible Dictionary ‘Apostle’, Chrysostom Hom. Rom. 30–31, Calvin on Romans 16, Junia Theodora, Lightfoot's ‘Caesar's Household’, Tacitus Ann. 13.1 or the Junia debate. 1-corinthians-011, -014 and 1-timothy-002 do not yet exist; they are to point here for women in Paul's congregations."
+    ]
   }
 }

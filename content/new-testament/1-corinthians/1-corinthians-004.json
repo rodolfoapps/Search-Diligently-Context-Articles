@@ -1,0 +1,172 @@
+{
+  "book": "1 Corinthians",
+  "chapter": 4,
+  "status": "draft",
+  "overview": "Paul asks to be counted, with Apollos, as servants of Christ and stewards of God's mysteries. A steward must be faithful, and his judge is the Lord, so Paul cares little for the Corinthians' verdict or even his own; nothing should be judged before the Lord comes. Then he turns to irony. The Corinthians are already full, rich and reigning, while the apostles are like men condemned to die in the arena: fools, weak, hungry, beaten, working with their hands. He writes as their father, not one of their many tutors, sends Timothy, and asks whether he should come with a rod or in love.\n\nListen for the change of voice at v. 8. Until then Paul argues; from there he mocks. “Now ye are full, now ye are rich” sounds like praise, and the list that follows shows what apostles actually look like (vv. 9–13). Verse 10 sets “we” against “ye” three times.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Paul, writing with Sosthenes (1:1); the letter's authorship is not disputed. Apollos, named again in v. 6, had taught at Corinth after Paul left (Acts 18:27–19:1)."
+    },
+    {
+      "label": "Date written",
+      "text": "From Ephesus, where Paul meant to stay until Pentecost (16:8); usually dated about AD 53–55 (see Acts 19)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. “Man's judgment” (v. 3) is literally “a human day,” set against the Lord's coming (v. 5; 3:13). The SBL Greek of v. 6 is terse: “not beyond what is written.” The JST reads “against myself” in v. 4."
+    },
+    {
+      "label": "First audience",
+      "text": "The church Paul had founded at Corinth (v. 15; Acts 18:1–11), some of whom were saying he would not come back (v. 18)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Paul is at Ephesus and has sent Timothy ahead (v. 17; 16:10–11), probably by way of Macedonia (Acts 19:22). He plans to follow soon (v. 19; 16:5–8)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Paul's other lists of hardships: 2 Corinthians 4:8–12; 6:4–10; 11:23–29. His work with his own hands: Acts 18:3; 20:34; 1 Thessalonians 2:9 (see 1 Corinthians 9)."
+    }
+  ],
+  "hermeneutics": "Stoic teachers made a paradox famous: only the wise man is rich, free and a king. Cicero, mocking Stoic rigor in a speech of 63 BC, lists Zeno's sayings that wise men, “if they be ever such beggars, they are the only rich men,” and that even in slavery they are kings (For Murena 29.61). Some Corinthians, proud of their wisdom (3:18), seem to have talked this way about themselves. Paul hands their claims back in v. 8, full, rich, reigning, and wishes it were so, since then the apostles would reign too. The irony works only if the boast was familiar.\n\nApostles set forth last, “as it were appointed to death” (v. 9), belong to the arena. Seneca went to a midday show expecting wit and relaxation and found nothing but killing: in the morning men were thrown to lions and bears, and “at noon, they throw them to the spectators” (Letters 7.3–4). Paul's word for spectacle is *theatron*, the place of viewing and the show itself. Seneca elsewhere calls a brave man matched with evil fortune a sight worthy of a god (On Providence 2.9). Paul's apostles are watched by angels and men as well, but as the last act of condemned men, not as heroes.\n\nThe “instructors” of v. 15 are *paidagōgoi*. In a Greek household the paidagogue was a slave who walked a boy to school and kept watch over his conduct. In Plato's Lysis Socrates finds it strange that a free boy should be ruled by such a slave, who controls him “by taking me to school” (Lysis 208c). Paul grants that the Corinthians may have ten thousand guides, but they have one father, the man who begot them through the gospel. The choice of v. 21, a rod or a spirit of meekness, belongs to the same household picture (compare Galatians 3:24–25).",
+  "breakdown": [
+    { "range": "4:1-5", "label": "Stewards judged by the Lord, not by you" },
+    { "range": "4:6-7", "label": "Not beyond what is written: nothing you did not receive" },
+    { "range": "4:8-13", "label": "You reign as kings; we are a spectacle" },
+    { "range": "4:14-17", "label": "A father, not a tutor: Timothy sent" },
+    { "range": "4:18-21", "label": "Some are puffed up: a rod or love?" }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, with a set of antitheses at its center (v. 10).",
+    "rows": [
+      { "label": "1", "ref": "4:1-5", "text": "Servants and stewards: the Lord judges" },
+      { "label": "2", "ref": "4:6-7", "text": "Applied to Paul and Apollos" },
+      { "label": "3", "ref": "4:8-13", "text": "Kings and condemned men" },
+      { "label": "4", "ref": "4:14-17", "text": "Father and children" },
+      { "label": "5", "ref": "4:18-21", "text": "The coming visit" }
+    ],
+    "secondary": [
+      {
+        "title": "We and ye (v. 10)",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": { "label": "A", "ref": "4:10", "text": "We are fools for Christ's sake" },
+            "right": { "label": "A′", "ref": "4:10", "text": "Ye are wise in Christ" }
+          },
+          {
+            "left": { "label": "B", "ref": "4:10", "text": "We are weak" },
+            "right": { "label": "B′", "ref": "4:10", "text": "Ye are strong" }
+          },
+          {
+            "left": { "label": "C", "ref": "4:10", "text": "Ye are honourable" },
+            "right": { "label": "C′", "ref": "4:10", "text": "We are despised" }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Puffed up:** *physioō* comes six times in the letter, four of them between 4:6 and 5:2 (4:6, 18, 19; 5:2). The other two say that knowledge puffs up (8:1) and charity does not (13:4).",
+      "**Judging:** vv. 3–5 use the verb four times (*anakrinō* three times, *krinō* once) and end with the only verdict that counts, praise from God.",
+      "**The turn:** the third pair of v. 10 reverses the order, so the list ends on “despised” and runs straight into the hardships of vv. 11–13, where each insult meets an answer: reviled, we bless; persecuted, we suffer it; defamed, we entreat."
+    ]
+  },
+  "unit": {
+    "current": "ministers",
+    "notes": [
+      "Chapter 4 closes the letter's first section (1:1–4:21), which began with the report from Chloe's household of rival loyalties to Paul, Apollos and Cephas (1:11–12). Its last subsection treats teachers as servants: planter and waterer (3:6), builders (3:10), now stewards (4:1). The question of v. 21 rounds it off, and 5:1 opens a new report.",
+      "**Looking forward:** “be ye followers of me” (v. 16) returns at 11:1, and Timothy's visit at 16:10–11. The hardship list grows much longer in 2 Corinthians 11:23–29."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation; Doctrine and Covenants 123",
+      "date": "early 1830s; 1839",
+      "text": "The Joseph Smith Translation has Paul say in v. 4 that he knows nothing against himself, a clear conscience that still does not acquit him, since the Lord is his judge (compare Job 27). On “the hidden things of darkness” (v. 5) the footnote points to D&C 123:13, from Joseph Smith's letter written in Liberty Jail in March 1839. There the Saints are to wear out their lives bringing such things to light by gathering the facts of their persecution. Paul leaves that disclosure to the Lord at his coming; the revelation gives the Saints a share in it now.",
+      "cite": "1 Corinthians 4:4a, 5a footnotes; JST 1 Corinthians 4:4; D&C 123:1–13 and heading"
+    },
+    {
+      "group": "restoration",
+      "source": "Mosiah 4",
+      "date": "c. 124 BC; published 1830",
+      "text": "On the question of v. 7, what the Corinthians have that they did not receive, the footnote cites King Benjamin's “are we not all beggars?” Benjamin's people depend on God for food, raiment and every kind of riches. He draws from it a duty to give to the beggar; Paul draws a reason not to boast.",
+      "cite": "1 Corinthians 4:7b footnote; Mosiah 4:16–19"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; 1 Nephi 11; D&C 42",
+      "date": "1979; published 1830; 1831",
+      "text": "The footnote glosses “apostles last” (v. 9) as “last apostles” and links it to Nephi's vision of the multitudes gathered to fight “against the apostles of the Lamb” after the Lamb was slain. On “appointed to death” it cites D&C 42:48, where those with faith to be healed are healed unless they are appointed unto death. Read together, the notes treat the apostles' danger as foreseen and their deaths as within God's appointment.",
+      "cite": "1 Corinthians 4:9a, 9b footnotes; 1 Nephi 11:33–34; D&C 42:48"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; D&C 42",
+      "date": "1979; 1831",
+      "text": "Footnotes on the kingdom “in power” (v. 20) point to the Topical Guide's entry on the power of the priesthood and to D&C 42:14, where those who do not receive the Spirit are not to teach. Latter-day Saints often read Paul's “power” as authority and the Spirit's presence, set against eloquence. The footnote on v. 18, where some are puffed up, lists the Topical Guide entry on the apostasy of the early Christian church (see Acts 20).",
+      "cite": "1 Corinthians 4:18a, 20a footnotes; D&C 18:47; 42:14"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Bava Metzia; Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 200; c. AD 500",
+      "text": "The Mishnah ranks a teacher above a father. If a man finds his father's lost object and his teacher's, he returns the teacher's first, since his father brought him into this world and his teacher, who taught him wisdom, brings him into the world to come. A Talmudic saying adds that whoever teaches another man's son Torah is counted as if he had begotten him (see Numbers 3). Paul claims both titles at once: he is their father because he brought them the gospel (v. 15).",
+      "cite": "m. Bava Metzia 2:11; b. Sanhedrin 19b"
+    },
+    {
+      "group": "jewish",
+      "source": "Philo, On Sobriety",
+      "date": "early 1st century AD",
+      "text": "Philo of Alexandria gives the Stoic boast a Jewish turn. The man who inherits God's blessing, he says, is alone nobly born, “not rich, but all-wealthy,” the only king and the only free man. For Philo all this is God's gift, and the right answer is hymns of thanks to the giver. Paul's question in v. 7 runs the same way, though he aims it at people who boast as if they had not received.",
+      "cite": "On Sobriety 56–58 (trans. Yonge)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on 1 Corinthians",
+      "date": "c. AD 390",
+      "text": "Chrysostom explains “in a figure transferred” (v. 6). Paul had argued in his own name and Apollos's so that the Corinthians would take the rebuke without resentment; now he drops the mask and shows that other leaders were meant. Chrysostom compares a physician who asks a sick child's father or tutor to hand him his food. This was not hypocrisy, he says, but condescension and tact.",
+      "cite": "Homily 12 on 1 Corinthians (on 4:6)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on 1 Corinthians",
+      "date": "c. AD 390",
+      "text": "On v. 15 Chrysostom notes Paul's care for the other teachers. He calls them tutors, not parasites, and adds “in Christ,” so as not to wound them. The name of father, he says, shows “the exceeding greatness of his love” more than any claim to rank.",
+      "cite": "Homily 13 on 1 Corinthians (on 4:15)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, On the Predestination of the Saints",
+      "date": "c. AD 428–429",
+      "text": "Augustine says v. 7 changed his mind. He had once thought that faith came from ourselves and earned God's further gifts, but answering a question from Simplician about Romans 9 he came to this verse, and “God's grace overcame.” He credits Cyprian, whose collection of proof texts set it under the heading that we must boast in nothing, since nothing is our own.",
+      "cite": "On the Predestination of the Saints 7–8 (chs. 3–4)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ignatius, To the Ephesians; Epistle of Barnabas",
+      "date": "c. AD 110; c. AD 130",
+      "text": "Paul's rare word for “offscouring” (*peripsēma*, v. 13) became a phrase of devotion in early Christian letters. Ignatius, under guard on the road to martyrdom in Rome, writes that his spirit is “made an offscouring for the Cross,” and goes straight on to Paul's questions about the wise (1:20). The Epistle of Barnabas twice calls its writer the offscouring of his readers, so that a word of abuse at Corinth turned into self-description.",
+      "cite": "Ignatius, Ephesians 8:1; 18:1 (Lightfoot); Barnabas 4:9; 6:5"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book 1Cor",
+      "Latter-day Saint edition, 1 Corinthians 4 heading and footnotes (churchofjesuschrist.org study page HTML, Dec 2026); D&C 123 heading (same site)",
+      "Cicero, For Murena 29.61 (Yonge 1856, Perseus); Seneca, Letters 7.3–5 (Gummere 1917, Wikisource); Seneca, On Providence 2 (Stewart 1889, Standard Ebooks); Plato, Lysis 208c (Lamb, Perseus)",
+      "m. Bava Metzia 2:11; b. Sanhedrin 19b (Sefaria, William Davidson edition; paraphrased); Philo, On Sobriety 56–58 (Yonge, earlychristianwritings.com)",
+      "Chrysostom, Homilies 12 and 13 on 1 Corinthians (NPNF 1/12, newadvent 220112, 220113); Augustine, On the Predestination of the Saints (NPNF 1/5, newadvent 15121); Ignatius, Ephesians (Lightfoot, earlychristianwritings.com; Roberts–Donaldson, newadvent 0104); Barnabas (Lightfoot, earlychristianwritings.com)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book 1Cor): φυσιόω 6x in the letter: 4:6, 18, 19; 5:2; 8:1; 13:4. ἀνακρίνω 3x in 4:3–4 (4:3 twice, 4:4), κρίνω 4:5 (4 judging verbs in vv. 3–5). 4:3 ὑπὸ ἀνθρωπίνης ἡμέρας (‘a human day’). 4:6 reads Μὴ ὑπὲρ ἃ γέγραπται with no infinitive (KJV ‘to think’). 4:9 ἐσχάτους, ἐπιθανατίους, θέατρον. 4:13 περικαθάρματα, περίψημα. 4:15 μυρίους παιδαγωγοὺς … οὐ πολλοὺς πατέρας … ἐγέννησα; πατήρ only here in ch. 4. 4:21 ῥάβδῳ … πνεύματί τε πραΰτητος.",
+      "VERIFIED (KJV/LDS text, showv.py): 1 Corinthians 4:1–21; 1:1, 11–12, 20; 3:6, 10, 13, 18; 8:1; 11:1; 13:4; 16:5–11; Acts 18:1–11, 27–28; 19:1, 22; 20:34; 2 Corinthians 4:8–12; 6:4–10; 11:23–29; 1 Thessalonians 2:9–11; Galatians 3:24–25; Job 27:6; Mosiah 4:16–19; 1 Nephi 11:33–34; D&C 42:14, 48; 18:47; 123:1–14.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026, footnotes read from page JSON): heading ‘Christ’s ministers must be faithful—The Apostles suffer, minister, and keep the faith—The kingdom of God is not in word but in power.’ 1a TG Mysteries of Godliness; 4a ‘JST 1 Cor. 4:4 … against myself …’; 5a D&C 123:13; 7b Mosiah 4:19; 9a ‘GR last apostles. Rom. 1:1; 1 Ne. 11:34 (33–34)’; 9b D&C 42:48; 12c D&C 38:40; 16a GR imitators, 1 Cor. 11:1; 18a TG Apostasy of the Early Christian Church; 20a 1 Cor. 1:18; D&C 18:47; 42:14; TG Priesthood, Power of. D&C 123 heading: written in Liberty Jail, excerpt from an epistle of about 22 March 1839.",
+      "VERIFIED (online primary texts, Dec 2026): Cicero, Murena 29.61 (Yonge: wise men ‘if they be ever such beggars, they are the only rich men; if they be in slavery, they are kings’); Seneca, Ep. 7.3–4 (Gummere: midday exhibition ‘expecting some fun, wit, and relaxation’; ‘In the morning they throw men to the lions and the bears; at noon, they throw them to the spectators’); Seneca, Prov. 2 (Stewart: ‘a brave man matched with evil fortune’; ‘a sight worthy to be viewed by a god’); Plato, Lysis 208c (Lamb: tutor a slave; ‘a free man controlled by a slave!’; ‘By taking me to school’); m. Bava Metzia 2:11 (teacher's lost item first: father brought him into this world, teacher brings him to the World-to-Come); b. Sanhedrin 19b (R. Shmuel bar Nahmani for R. Yonatan: teaching another's son Torah as if he sired him); Philo, Sobr. 56–58 (‘not rich, but allwealthy’; only king; only free man; requite the benefactor with hymns); Chrysostom Hom. 12 (removes the mask; physician, father or tutor; ‘not hypocrisy, but condescension … and tact’); Hom. 13 (tutors not parasites; ‘in Christ’; ‘the exceeding greatness of his love’); Augustine, Praed. 7–8 (convinced chiefly by 1 Cor 4:7; Cyprian ‘we must boast in nothing, since nothing is our own’; question from Simplician, Romans 9; ‘God's grace overcame’); Ignatius, Eph. 18:1 (Lightfoot: ‘My spirit is made an offscouring for the Cross’, then 1 Cor 1:20); Eph. 8:1 (Lightfoot renders the same word ‘I devote myself for you’); Barnabas 4:9 (‘your devoted slave’), 6:5 (‘the offscouring of your love’).",
+      "VERIFIED (secondary only): that the Greek of Ignatius, Eph. 8:1, 18:1 and Barnabas 4:9, 6:5 is περίψημα (lexicon summaries; the English translations differ); dates of the Murena speech (63 BC), Ignatius (c. AD 110), Barnabas (c. AD 130), Chrysostom's homilies (c. AD 390) and Augustine's treatise (c. 428–429); the 1 Corinthians date range AD 53–55 (standard reference works); that the Stoic paradox lies behind v. 8 is a common scholarly reading, stated here as ‘seem to have’.",
+      "CLASH CHECK (grep content/, Dec 2026): job-027 uses LXX Job 27:6 with the Greek idiom of 4:4; here the JST reading, with a pointer. numbers-003 uses b. Sanhedrin 19b for the same Torah-teaching saying on Numbers 3:1; here it is subordinate to m. Bava Metzia 2:11 (unused elsewhere) and points to Numbers 3. john-015 uses Philo, On Sobriety 55 (friend and slave); here 56–58. 1-corinthians-009 holds Mosiah 18:24–26, 27:5 and Alma 30:32–33 on self-support and Xenophon on fees, so 4:12's manual labour gets only a pointer to 1 Corinthians 9; nehemiah-005 and -010 use Mosiah 27:5 and 18:26. acts-012 uses Seneca, Moral Letters 5.7 (a different letter). 1-corinthians-001 uses Chrysostom Hom. 3, 1 Clement 47 and Dio Chrysostom on sophists; not repeated. No file uses Murena, Seneca Ep. 7 or On Providence, Lysis, m. Bava Metzia 2:11, Chrysostom Hom. 12–13, Augustine's Predestination 7–8, Ignatius Eph. 18:1, Barnabas 6:5, Mosiah 4:19, 1 Nephi 11:34 or D&C 123:13."
+    ]
+  }
+}
