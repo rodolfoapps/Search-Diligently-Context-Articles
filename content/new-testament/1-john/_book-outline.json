@@ -1,0 +1,51 @@
+{
+  "book": "1 John",
+  "sections": [
+    {
+      "id": "light",
+      "title": "Walking in the light",
+      "range": "1:1-2:29",
+      "subsections": [
+        {
+          "id": "word-life",
+          "title": "The Word of life and walking in light",
+          "range": "1:1-2:11"
+        },
+        {
+          "id": "antichrist",
+          "title": "Love not the world; antichrists",
+          "range": "2:12-2:29"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "title": "Children of God and love",
+      "range": "3:1-4:21",
+      "subsections": [
+        {
+          "id": "sons-god",
+          "title": "Now are we the sons of God",
+          "range": "3:1-3:24"
+        },
+        {
+          "id": "god-love",
+          "title": "Try the spirits; God is love",
+          "range": "4:1-4:21"
+        }
+      ]
+    },
+    {
+      "id": "witness",
+      "title": "Faith and the witness",
+      "range": "5:1-5:21",
+      "subsections": [
+        {
+          "id": "witness",
+          "title": "The witness of God and eternal life",
+          "range": "5:1-5:21"
+        }
+      ]
+    }
+  ]
+}

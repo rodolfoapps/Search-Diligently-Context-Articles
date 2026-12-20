@@ -1,0 +1,73 @@
+{
+  "book": "James",
+  "sections": [
+    {
+      "id": "trials-word",
+      "title": "Trials, wisdom and the word",
+      "range": "1:1-1:27",
+      "subsections": [
+        {
+          "id": "ask-god",
+          "title": "Ask of God",
+          "range": "1:1-1:18"
+        },
+        {
+          "id": "doers",
+          "title": "Doers of the word",
+          "range": "1:19-1:27"
+        }
+      ]
+    },
+    {
+      "id": "faith-works",
+      "title": "Partiality, faith and works",
+      "range": "2:1-2:26",
+      "subsections": [
+        {
+          "id": "partiality",
+          "title": "Respect of persons",
+          "range": "2:1-2:13"
+        },
+        {
+          "id": "works",
+          "title": "Faith without works is dead",
+          "range": "2:14-2:26"
+        }
+      ]
+    },
+    {
+      "id": "tongue-wisdom",
+      "title": "The tongue and the two wisdoms",
+      "range": "3:1-4:17",
+      "subsections": [
+        {
+          "id": "tongue",
+          "title": "The tongue a fire",
+          "range": "3:1-3:18"
+        },
+        {
+          "id": "humility",
+          "title": "Draw nigh to God; boast not of tomorrow",
+          "range": "4:1-4:17"
+        }
+      ]
+    },
+    {
+      "id": "rich-patience",
+      "title": "The rich, patience and prayer",
+      "range": "5:1-5:20",
+      "subsections": [
+        {
+          "id": "rich-patience",
+          "title": "Woe to the rich; be patient",
+          "range": "5:1-5:12"
+        },
+        {
+          "id": "anointing",
+          "title": "Anointing the sick and the prayer of faith",
+          "range": "5:13-5:20"
+        }
+      ]
+    }
+  ]
+}

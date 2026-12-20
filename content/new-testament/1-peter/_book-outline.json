@@ -1,0 +1,56 @@
+{
+  "book": "1 Peter",
+  "sections": [
+    {
+      "id": "living-hope",
+      "title": "A living hope and a holy people",
+      "range": "1:1-2:10",
+      "subsections": [
+        {
+          "id": "hope-trial",
+          "title": "Begotten again unto a lively hope",
+          "range": "1:1-1:25"
+        },
+        {
+          "id": "living-stones",
+          "title": "Living stones and a royal priesthood",
+          "range": "2:1-2:10"
+        }
+      ]
+    },
+    {
+      "id": "conduct",
+      "title": "Conduct among the Gentiles",
+      "range": "2:11-3:22",
+      "subsections": [
+        {
+          "id": "submission",
+          "title": "Strangers and pilgrims; household duties",
+          "range": "2:11-3:7"
+        },
+        {
+          "id": "spirits-prison",
+          "title": "Suffering for righteousness; the spirits in prison",
+          "range": "3:8-3:22"
+        }
+      ]
+    },
+    {
+      "id": "suffering-glory",
+      "title": "Suffering and glory",
+      "range": "4:1-5:14",
+      "subsections": [
+        {
+          "id": "dead-preached",
+          "title": "The gospel preached to the dead; the fiery trial",
+          "range": "4:1-4:19"
+        },
+        {
+          "id": "elders",
+          "title": "Feed the flock; closing",
+          "range": "5:1-5:14"
+        }
+      ]
+    }
+  ]
+}
