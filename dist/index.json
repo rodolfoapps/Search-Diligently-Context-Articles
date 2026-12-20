@@ -555,24 +555,20 @@
           "slug": "1-corinthians",
           "unit": "chapter",
           "chapters": 16,
-          "file": "new-testament/1-corinthians.json",
-          "chaptersWithContent": 15,
+          "file": null,
+          "chaptersWithContent": 0,
           "complete": false,
-          "status": {
-            "draft": 15
-          }
+          "status": {}
         },
         {
           "name": "2 Corinthians",
           "slug": "2-corinthians",
           "unit": "chapter",
           "chapters": 13,
-          "file": "new-testament/2-corinthians.json",
-          "chaptersWithContent": 8,
+          "file": null,
+          "chaptersWithContent": 0,
           "complete": false,
-          "status": {
-            "draft": 8
-          }
+          "status": {}
         },
         {
           "name": "Galatians",
@@ -599,12 +595,10 @@
           "slug": "philippians",
           "unit": "chapter",
           "chapters": 4,
-          "file": "new-testament/philippians.json",
-          "chaptersWithContent": 1,
+          "file": null,
+          "chaptersWithContent": 0,
           "complete": false,
-          "status": {
-            "draft": 1
-          }
+          "status": {}
         },
         {
           "name": "Colossians",
