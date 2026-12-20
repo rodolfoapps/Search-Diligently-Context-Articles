@@ -1,0 +1,187 @@
+{
+  "book": "Acts",
+  "chapter": 22,
+  "status": "draft",
+  "overview": "From the stairs of the fortress Paul speaks to the crowd in the Hebrew tongue, and they grow quieter. He tells of his schooling under Gamaliel, his zeal against the Way, the light near Damascus, and Ananias, who bade him be baptized. Later, praying in the temple, he saw the Lord in a trance and was sent to the Gentiles. At that word the crowd cries out against him. The tribune orders him examined by scourging, but as they bind him Paul asks whether it is lawful to scourge a Roman uncondemned.\n\nNotice who sends Paul away from Jerusalem. In Acts 9 the brethren hurry him off to Tarsus because of a plot (9:29–30). Here the Lord himself tells him in the temple to leave quickly, because they will not receive his testimony (vv. 17–21). The crowd hears him out until the word “Gentiles” (vv. 21–22). For how the three conversion accounts differ, see Acts 9.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Acts names no author; Irenaeus names Luke. The speech is Luke's account of Paul's words, written as the other speeches of Acts are (see Acts 2)."
+    },
+    {
+      "label": "Date of events",
+      "text": "The day of the arrest and the morning after (v. 30), near Pentecost of about AD 57 (20:16)."
+    },
+    {
+      "label": "Language",
+      "text": "Paul speaks “in the Hebrew tongue” (v. 2), probably Aramaic, Judea's spoken language. The SBL Greek text lacks “and were afraid” (v. 9) and “unto his death” (v. 20), and has “his name” for “the name of the Lord” (v. 16)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The stairs of the Antonia above the temple's outer court, then the fortress barracks, where Paul is tied up for the lash (vv. 24–25)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Acts 9:1–19 and 26:9–18 (compared at Acts 9); Paul's zeal in Galatians 1:13–14 and Philippians 3:5–6; beaten with rods three times (2 Corinthians 11:25). Restoration: JST Acts 22:29–30."
+    }
+  ],
+  "hermeneutics": "Josephus records the same effect from the other side of the war. Sent by Titus to speak to the defenders of besieged Jerusalem, he spoke “in the Hebrew language,” and a great sadness and silence fell on the people (Jewish War 6.2.1; compare 5.9.2). Greek was the tribune's language and the empire's (21:37). The language of home told the crowd that the man on the stairs was one of them, and it bought Paul a hearing until he spoke of the Gentiles.\n\nStrabo says the people of Tarsus were so given to philosophy and the whole round of learning that they surpassed Athens and Alexandria. Yet few foreigners came there to study, and the city's own scholars finished their education abroad and seldom came home (Geography 14.5.13). Paul's “born in Tarsus … yet brought up in this city” (v. 3) fits that pattern: a native of a famous school town who went abroad to study, though to Jerusalem and the law of the fathers.\n\nUnder Claudius, Dio Cassius says, Messalina and the imperial freedmen sold the citizenship, at first for large sums, later so cheaply that people joked it could be had for a few bits of broken glass (Roman History 60.17.5–6). The tribune's “with a great sum” (v. 28) belongs to that market, and his name, Claudius Lysias (23:26), looks like a Greek's who took the emperor's name with the franchise. Paul's “I was free born” outranks him. For the laws that protected a citizen from the rods, see Acts 16.",
+  "breakdown": [
+    {
+      "range": "22:1-5",
+      "label": "Paul's credentials: Tarsus, Gamaliel and zeal against the Way"
+    },
+    {
+      "range": "22:6-11",
+      "label": "The light near Damascus: the voice of Jesus of Nazareth"
+    },
+    {
+      "range": "22:12-16",
+      "label": "Ananias: see, bear witness, be baptized"
+    },
+    {
+      "range": "22:17-21",
+      "label": "The trance in the temple: sent far to the Gentiles"
+    },
+    {
+      "range": "22:22-24",
+      "label": "The crowd's outcry: away with such a fellow"
+    },
+    {
+      "range": "22:25-30",
+      "label": "Under the lash: a Roman, free born; the council summoned"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "The speech (vv. 1–21) runs as a life: upbringing, persecution, calling, commission. It breaks off at the word “Gentiles,” and the scene after it (vv. 22–30) moves from the crowd into the Roman fort.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "22:1-5",
+        "text": "A Jew of Jerusalem's schooling and zeal"
+      },
+      {
+        "label": "2",
+        "ref": "22:6-16",
+        "text": "The light, the voice and Ananias"
+      },
+      {
+        "label": "3",
+        "ref": "22:17-21",
+        "text": "The temple vision and the sending to the Gentiles"
+      },
+      {
+        "label": "4",
+        "ref": "22:22-30",
+        "text": "The outcry, the lash and the citizen's claim"
+      }
+    ],
+    "notes": [
+      "**Hear:** the speech opens with “hear ye my defence” (v. 1), and the verb comes eight times (vv. 1, 2, 7, 9, 14, 15, 22, 26). The crowd hears the Hebrew tongue, Paul hears a voice his companions do not, and he is to witness what he has seen and heard.",
+      "**Stephen's garments:** Paul recalls keeping the clothes of Stephen's killers (v. 20; 7:58), and this crowd throws off its own clothes and cries for his death (vv. 22–23).",
+      "**Roman:** the word comes four times in five verses (vv. 25–29), and each time the balance shifts further from the tribune to his prisoner."
+    ]
+  },
+  "unit": {
+    "current": "arrest-defense",
+    "notes": [
+      "This is the first of Paul's defenses in the unit that runs from his arrest (21:17) to his transfer to Caesarea (23:35). He answers the people here and the council in 23:1–10, and the tribune's question of what the charge is (v. 30) stays open before Felix and Festus (chapters 24–25).",
+      "The conversion account is the second of three. Acts 9 compares them; Acts 26 gives the last, before Agrippa."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 39",
+      "date": "January 5, 1831",
+      "text": "Ananias's words in v. 16 return in a revelation to James Covel, a Methodist minister of about forty years who had covenanted to obey what the Lord told him through Joseph Smith: “Arise and be baptized, and wash away your sins.” The Latter-day Saint edition footnotes v. 16 to Topical Guide entries on baptism, its necessity and conversion, and Latter-day Saints read the verse as tying baptism to the remission of sins. The next section says Covel received the word with gladness but rejected it for fear of persecution (D&C 40:1–2).",
+      "cite": "D&C 39 heading, 39:10; 40:1–2; Acts 22:16a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1831–1833 (revision)",
+      "text": "Joseph Smith's revision moves “he loosed him from his bands” out of v. 30, the next day, and into v. 29, the moment the tribune learns that Paul is a Roman. It answers a question Calvin also raised (below), why a citizen stayed bound overnight. The Latter-day Saint edition prints the change in its appendix; for the revision's change at 9:7, see Acts 9.",
+      "cite": "JST Acts 22:29–30 (Appendix); Acts 22:29a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "current edition",
+      "text": "The footnote on the trance (v. 18) points to the Topical Guide's postmortal appearances of Jesus Christ, so that the temple vision stands beside the Damascus road. The crowd that listens until one word and then cries for Paul's death (v. 22) is footnoted to Isaiah's line as Nephi gives it, about those who make a man an offender for a word (2 Nephi 27:32).",
+      "cite": "Acts 22:18a, 22a footnotes; 2 Nephi 27:32"
+    },
+    {
+      "group": "jewish",
+      "source": "Claude Montefiore, Judaism and St. Paul",
+      "date": "1914",
+      "text": "Montefiore, a founder of Liberal Judaism in England, doubted v. 3. He was disposed, he wrote, to look with much suspicion on the claim in Acts that Paul was brought up at Gamaliel's feet, even though it is put in Paul's mouth. Judged by the letters, he concluded that “Paul was no Rabbinic Jew” but a Jew of the Greek-speaking Diaspora.",
+      "cite": "Judaism and St. Paul, pp. 90–92"
+    },
+    {
+      "group": "jewish",
+      "source": "Heinrich Graetz, History of the Jews",
+      "date": "1893 (English edition)",
+      "text": "Graetz, the leading Jewish historian of the nineteenth century, wrote of Saul as born in Tarsus of the tribe of Benjamin. He gave him only a limited knowledge of Judean writings, familiar with scripture through the Greek translation, and so did not grant Luke's “perfect manner of the law of the fathers.” Graetz and Montefiore read Paul as a Jew of the Diaspora; many scholars since have weighed Galatians 1:14 and Philippians 3:5 on Luke's side.",
+      "cite": "History of the Jews, vol. 2, pp. 223–224"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, On Illustrious Men",
+      "date": "c. AD 392",
+      "text": "Jerome adds what Acts does not say about how a Jew came to be born in Tarsus. Paul, he writes, was of the tribe of Benjamin and the town of Giscalis in Judea; when the Romans took it, he moved with his parents to Tarsus, and they sent him to Jerusalem to study the law under Gamaliel. Scholars generally treat the Giscalis story as a tradition of uncertain worth.",
+      "cite": "On Illustrious Men 5"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom says the shared tongue subdued the crowd, since “they had a sort of awe for that language” (v. 2). He reads each phrase of v. 3 as a credential. Sitting at Gamaliel's feet shows perseverance, diligence and reverence for the teacher, and the law of the fathers shows a man bred in that law, not one likely to change lightly or without strong cause.",
+      "cite": "Homilies on Acts 47"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "On vv. 25–29 Chrysostom insists that Paul did not lie, for a false claim would have been found out and punished worse. The officers, he guesses, suspected a pretext from Paul's poverty. From “I was free born” he infers that Paul's father was a Roman too, and he notes that the title was a great privilege then, before all were named Romans, which he dates to Hadrian; the general grant came in fact under Caracalla in 212.",
+      "cite": "Homilies on Acts 48"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Scorpiace",
+      "date": "c. AD 203–213",
+      "text": "Writing to strengthen Christians facing martyrdom, Tertullian turns Paul's citizenship into a figure of his death. At Rome, he says, Paul “obtains a birth suited to Roman citizenship” when he rises again, ennobled by martyrdom under Nero. The free birth of v. 28 is matched by a second birth in the city itself.",
+      "cite": "Scorpiace 15"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary upon the Acts of the Apostles",
+      "date": "1552–1554",
+      "text": "Calvin notes that Paul pleads first the privilege of the city, then common law against punishment without a hearing, and that the privilege, not equity, saved him. Since it was death to claim citizenship falsely, he thinks Paul must have offered proof; and a man could be free born in a province without ever seeing Rome. He asks why the frightened tribune left Paul bound until the morrow, and guesses he would not show his fear.",
+      "cite": "Commentary on Acts 22:25–30"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Acts 22 heading and footnotes; JST appendix, JST Acts 22:29–30; D&C 39 heading (churchofjesuschrist.org, page source parsed, Dec 2026)",
+      "Josephus, Jewish War, trans. Whiston (Project Gutenberg 2850)",
+      "Strabo, Geography, trans. H. L. Jones, Loeb vol. 6 (1929), archive.org (paraphrased)",
+      "Dio Cassius, Roman History, trans. E. Cary, Loeb vol. 7 (1924), archive.org dios-roman-history.-vol.-7-loeb-175",
+      "C. G. Montefiore, Judaism and St. Paul (London: Goschen, 1914), archive.org cu31924029293630",
+      "H. Graetz, History of the Jews, vol. 2 (Philadelphia: Jewish Publication Society, 1893), archive.org",
+      "Jerome, On Illustrious Men (NPNF 2/3, newadvent 2708); Tertullian, Scorpiace (ANF 3, newadvent 0318); Chrysostom, Homilies on Acts 47–48 (NPNF 1/11, newadvent 210147, 210148)",
+      "Calvin, Commentary upon the Acts of the Apostles, vol. 2, ed. Beveridge (Calvin Translation Society, 1844), archive.org commentaryuponth02calvuoft, pp. 308–311"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): 22:2 τῇ Ἑβραΐδι διαλέκτῳ (also 21:40; 26:14); 22:9 lacks ‘and were afraid’ (τὸ μὲν φῶς ἐθεάσαντο τὴν δὲ φωνὴν οὐκ ἤκουσαν); 22:16 τὸ ὄνομα ⸀αὐτοῦ (‘his name’); 22:20 lacks ‘unto his death’ (συνευδοκῶν καὶ φυλάσσων); 22:28 πολλοῦ κεφαλαίου … ἐγὼ δὲ καὶ γεγέννημαι; Ῥωμαῖος 22:25, 26, 27, 29; ἀκούω 22:1, 2, 7, 9, 14, 15, 22, 26 (8x); 22:22 Αἶρε (cf. 21:36).",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 22:1–30; 7:58; 9:26–30; 20:16; 21:37, 40; 23:26; Galatians 1:13–14; Philippians 3:5–6; 2 Corinthians 11:25; 2 Nephi 27:32; D&C 39:10; 40:1–2.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 22 heading (‘Paul recounts the story of his conversion and also tells of seeing Jesus in a vision—He is accorded some privileges as a Roman citizen’); footnotes 16a (TG Baptism; Baptism, Essential; Conversion), 18a (TG Jesus Christ, Appearances, Postmortal), 22a (2 Ne. 27:32), 29a (JST Acts 22:29–30 (Appendix)); JST appendix text ‘…because he had bound him, and he loosed him from his bands. 30 On the morrow…’; D&C 39 heading (to James Covel, Fayette, New York, January 5, 1831; Methodist minister for about forty years; covenanted to obey).",
+      "VERIFIED (online primary texts, Dec 2026): Josephus War 6.2.1 (Josephus declared Caesar's message ‘in the Hebrew language’; ‘a great sadness and silence were observed among the people’), 5.9.2 (‘in their own language’); Strabo 14.5.13 (Tarsians devoted to philosophy and the whole round of education, surpassing Athens and Alexandria; learners all natives, foreigners not inclined to sojourn; natives complete their education abroad and few return); Dio 60.17 (many bought citizenship ‘from Messalina and the imperial freedmen’; at first only for large sums; ‘a man could become a citizen by giving the right person some bits of broken glass’; new citizens accused of not adopting Claudius' name, Cary's note: adding Claudius to their names); Montefiore pp. 90–92 (‘disposed to look with much suspicion upon the statement in the Acts, and none the less because it is put into the mouth of the Apostle’; ‘Paul was no Rabbinic Jew’; Tarsus and the Diaspora); Graetz vol. 2 pp. 223–224 (born in Tarsus, tribe of Benjamin; ‘a limited knowledge of Judaean writings, and was only familiar with the Scriptures through the Greek translation’); Jerome Vir. ill. 5 (tribe of Benjamin, ‘the town of Giscalis in Judea’; moved with his parents to Tarsus; sent to Jerusalem to study law; educated by Gamaliel); Chrysostom Hom. 47 (‘the using the same tongue subdued them’; ‘they had a sort of awe for that language’; ‘at his feet, showing his perseverance, his assiduity’; ‘the law of the fathers’; not likely he should change lightly), Hom. 48 (‘Paul lied not’; ‘perhaps surmising this from his poverty’; ‘So then his father also was a Roman’; ‘from the time of Hadrian that all were named Romans’); Tertullian Scorp. 15 (‘Then does Paul obtain a birth suited to Roman citizenship, when in Rome he springs to life again ennobled by martyrdom’; Nero); Calvin vol. 2 pp. 309–311 (‘the privilege of the city, then he defendeth himself by common law’; ‘escaped rather by the privilege than by common equity’; ‘it was death for any man to pretend the freedom of the city falsely’; provincials made free of the city; why not loosed ‘until the morrow’, ‘lest he should show some token of fear’).",
+      "VERIFIED (secondary only): ‘Hebrew tongue’ as probably Aramaic is the usual scholarly view; the arrest about AD 57; universal citizenship under Caracalla in AD 212 (Constitutio Antoniniana); reading Claudius Lysias's name as taken with a purchased franchise is a common commentary inference; Dio's section numbers 60.17.5–6 are not printed in the archive.org text of Cary's Loeb (only the chapter, 17) and are taken from standard numbering; Strabo's Loeb is paraphrased only; Montefiore as a founder of Liberal Judaism and Graetz's standing are standard reference descriptions; scholars' view of the Giscalis tradition and of Paul's training is a general summary; dates for Jerome's On Illustrious Men (c. 392), Scorpiace (c. 203–213), Chrysostom's homilies (c. 400) and the JST (1831–1833) are standard.",
+      "CLASH CHECK: acts-009 owns the three-account comparison, 9:7 vs 22:9 and JST Acts 9:7 (with Chrysostom and Calvin on the hearing); here only pointers, and Chrysostom Hom. 47's ‘two voices’ remark is not used. acts-016 owns the laws on scourging citizens (Cicero, Porcian law); here a pointer, and Calvin's list of those laws is left out. acts-023 uses Chrysostom Hom. 48–49 for 23:1–8 (boldness to Ananias, Pharisee by descent); here Hom. 48 on 22:25–29 only, a different passage and point. acts-005 owns Gamaliel (m. Sotah, Avot, Recognitions) with a forward pointer to 22:3; here Montefiore, Graetz, Jerome and Strabo, used in no other file for this point. acts-018 uses Dio 60.6.6 and acts-019 Strabo 14.1.22–23; here Dio 60.17 and Strabo 14.5.13. john-021 uses Scorpiace 15 for Peter ‘girt by another’; here the next sentence, on Paul. mark-013 uses m. Makkot 3:12 with 22:19, so it is not used. Montefiore's Synoptic Gospels is used in Mark files; Judaism and St. Paul in none. War 6.2.1, D&C 39:10, 2 Nephi 27:32 with Acts 22:22, Graetz and Jerome Vir. ill. 5 appear in no other content file."
+    ]
+  }
+}

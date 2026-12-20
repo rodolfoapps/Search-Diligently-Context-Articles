@@ -1,0 +1,227 @@
+{
+  "book": "Acts",
+  "chapter": 25,
+  "status": "draft",
+  "overview": "Three days after reaching his province, the new governor Porcius Festus goes up to Jerusalem. The chief priests ask him to send for Paul, meaning to ambush him on the road, and Festus tells them to come down to Caesarea instead. There they bring grievous charges they cannot prove, and Paul denies any offense against the law, the temple or Caesar. When Festus, wishing to please the Jews, asks whether he will be tried at Jerusalem, Paul appeals to Caesar. King Agrippa and Bernice arrive, Festus lays the case before the king, and the next day Paul is brought before them in great pomp, so that Festus may have something to write to the emperor.\n\nNotice how Festus retells the story to Agrippa (vv. 14–21). He gives his own doubt about such questions (v. 20) as the reason he proposed Jerusalem, not his wish to please the accusers (v. 9).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, Paul's companion, by early tradition (Irenaeus, Against Heresies 3.14.1) and in Latter-day Saint reading; many scholars leave the author of Acts unnamed."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62, where Acts breaks off; most scholars prefer about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "Soon after Festus arrived, usually dated AD 59 or 60 (see Acts 24). Festus died in office about AD 62 (see John 18)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. “I appeal unto Caesar” is *Kaisara epikaloumai* (v. 11). “Augustus” (vv. 21, 25) renders *Sebastos*, the Greek form of the emperor's title, and “my lord” (v. 26) is *kyrios*. The edition's footnote gives “religion” for “superstition” (v. 19)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem, then Caesarea: the governor's judgment seat (*bēma*, vv. 6, 10, 17) and a place of hearing filled with officers and the principal men of the city (v. 23)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Festus's report to Agrippa (vv. 14–21) retells vv. 1–12. The ambush of v. 3 repeats 23:12–15 (footnoted). The finding of nothing worthy of death (v. 25) echoes Lysias (23:29, footnoted), and Agrippa repeats it (26:31–32)."
+    }
+  ],
+  "hermeneutics": "Josephus gives Festus a short, busy term. On arriving he found the country troubled by robbers and caught most of them (Jewish War 2.14.1). Men with daggers hidden under their garments were killing in Jerusalem, and Festus sent horsemen and foot soldiers against an impostor who had promised his followers deliverance if they would follow him into the wilderness, destroying leader and followers alike (Antiquities 20.8.10). A governor new to so unsettled a province had reason to go up to Jerusalem within three days (v. 1) and to want the goodwill of its leaders (v. 9).\n\nMost readers take Paul's appeal as a citizen's right. The Julian law on public violence, as the jurist Ulpian summarizes it, punished an official who killed or flogged a Roman citizen in disregard of his appeal (Digest 48.6.7). Governors sent such cases on: about AD 112 Pliny marked accused Christians who were citizens to be sent to Rome (Letters 10.96.4), and Felix had sent certain priests to Rome in bonds to plead before Caesar (Josephus, Life 3; see Acts 27). Festus confers with his council (v. 12) and grants the appeal. A trial at Jerusalem would have brought Paul within reach of those who had laid wait for him (v. 3).\n\nAn appeal also left the first judge with paperwork. The jurist Marcian says that after an appeal letters must be sent to the judge who will hear it, whether the emperor or another, and calls them letters dismissory (Digest 49.6.1). That is Festus's difficulty in vv. 26–27. He must send a prisoner to Rome with a written account, but he has found no crime to name, so he asks Agrippa, who knows Jewish customs, to help him find one.",
+  "breakdown": [
+    {
+      "range": "25:1-5",
+      "label": "Festus at Jerusalem refuses to send for Paul"
+    },
+    {
+      "range": "25:6-8",
+      "label": "Hearing at Caesarea; charges unproved; Paul denies offense"
+    },
+    {
+      "range": "25:9-12",
+      "label": "Festus proposes Jerusalem; Paul appeals unto Caesar"
+    },
+    {
+      "range": "25:13-21",
+      "label": "Agrippa and Bernice arrive; Festus retells the case"
+    },
+    {
+      "range": "25:22",
+      "label": "Agrippa asks to hear Paul himself"
+    },
+    {
+      "range": "25:23-27",
+      "label": "Paul brought forth in pomp; nothing to write"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: the events at Jerusalem and Caesarea (vv. 2–12) and Festus's retelling to Agrippa (vv. 15–21), in the same order. Not a chiasm.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "25:2-3",
+          "text": "Chief priests ask for Paul at Jerusalem"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "25:15-16",
+          "text": "They desired judgment; not the manner of the Romans"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "25:6-7",
+          "text": "Next day on the judgment seat; charges unproved"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "25:17-19",
+          "text": "Without delay; questions of their religion and one Jesus"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "25:9",
+          "text": "Willing to do the Jews a pleasure"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "25:20",
+          "text": "Because I doubted of such manner of questions"
+        }
+      },
+      {
+        "left": {
+          "label": "D",
+          "ref": "25:11-12",
+          "text": "I appeal unto Caesar"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "25:21",
+          "text": "Appealed to the hearing of Augustus"
+        }
+      }
+    ],
+    "notes": [
+      "**The motive changes:** at C Luke gives Festus's reason as a wish to please the Jews; at C′ Festus gives his own perplexity.",
+      "**Judgment seat:** *bēma* comes three times (vv. 6, 10, 17). Paul says he already stands at Caesar's judgment seat (v. 10), since the governor judges for the emperor.",
+      "**Caesar:** *Kaisar* comes six times in vv. 8–21, more than in all the rest of Acts, and *Sebastos* twice (vv. 21, 25)."
+    ]
+  },
+  "unit": {
+    "current": "caesarea-trials",
+    "notes": [
+      "The Caesarea trials continue. Festus inherits the case Felix left (24:27) and turns a local hearing into a case bound for Rome. The appeal (v. 11) sets in motion Paul's plan to see Rome (19:21) and the Lord's word that he must bear witness there (23:11). The audience Festus arranges (vv. 23–27) is the setting of Paul's defense before Agrippa in chapter 26.",
+      "**Looking forward:** Agrippa's verdict that Paul might have been set free had he not appealed (26:32) turns the appeal back on itself."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 134",
+      "date": "17 August 1835",
+      "text": "A declaration on government adopted at a general assembly in Kirtland holds that civil magistrates should restrain crime “but never control conscience” (v. 4), and that no religious society may try anyone for property or life (v. 10). Paul's case shows both halves: religious leaders seek his death over questions of their own religion (v. 19), and a Roman court stands between them. This is a thematic link; the edition does not footnote it here.",
+      "cite": "D&C 134 heading; 134:4, 10"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 101; Joseph Smith in Washington",
+      "date": "16–17 December 1833; November 1839",
+      "text": "A revelation to the Saints driven from Jackson County told them to importune for redress at the feet of the judge, then the governor, then the president (D&C 101:86–89; see Luke 18 for the parable it applies). In late November 1839 Joseph Smith and Elias Higbee carried that appeal to Washington and met President Martin Van Buren, who declined to help. Latter-day Saint readers have seen in their petition a modern counterpart to Paul's appeal to the highest civil authority.",
+      "cite": "D&C 101:76–77, 86–89; Joseph Smith Papers, letter of 5 December 1839, historical introduction"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "c. AD 500–600 (Rabbi Hanina, 3rd century)",
+      "text": "On Moses' charge to “hear the causes between your brethren” (Deuteronomy 1:16), Rabbi Hanina says a court may not hear one litigant before the other arrives. Festus claims the same rule for Rome, that no man is given up before he meets his accusers face to face (v. 16), and John 7:51 has Nicodemus appeal to it in Jewish law.",
+      "cite": "b. Sanhedrin 7b"
+    },
+    {
+      "group": "jewish",
+      "source": "R. Gottheil and S. Krauss, Jewish Encyclopedia, “Festus, Porcius”",
+      "date": "1903",
+      "text": "The Jewish Encyclopedia judges Festus “more just than his predecessor,” but says he could not ease the bitterness Jews felt after their loss in the dispute over Caesarea. It notes that Felix left him the suit with Paul, whom he sent to Rome after Paul appealed to the emperor as a Roman citizen. It also credits him with letting the Jews send an embassy to Nero against his own ruling (for which see Acts 26).",
+      "cite": "Jewish Encyclopedia 5:378"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom asks why Paul appealed when he had already been told he would bear witness at Rome (23:11). Paul did it because he believed, he answers; to rush into danger on the strength of the promise would have been “a tempting of God.” Paul does his own part, all that lies in him, and commits the rest to God. Faith, on this reading, does not excuse a believer from using the lawful means at hand.",
+      "cite": "Homilies on Acts 51"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "On Festus's account to Agrippa, Chrysostom notes that the governor makes much of Roman fairness, and that in saying he doubted such questions (v. 20) he “casts a veil also over his own wrong.” He hears Festus's passing mention of a dead man named Jesus (v. 19) as the offhand phrase of a man in office who did not care about such things.",
+      "cite": "Homilies on Acts 51"
+    },
+    {
+      "group": "early-christian",
+      "source": "Eusebius, Church History",
+      "date": "c. AD 325",
+      "text": "Eusebius records that Festus was sent by Nero to succeed Felix and that under him Paul, having made his defense, was sent bound to Rome. He then dates the death of James, the Lord's brother, from this point: once Paul's appeal had taken him out of reach, the Jerusalem leaders, frustrated in the snares they had laid for him, turned against James. The appeal thus becomes, in his telling, a turning point for the church at Jerusalem as well.",
+      "cite": "Church History 2.22.1; 2.23.1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Letter 185 (to Boniface)",
+      "date": "c. AD 417",
+      "text": "Arguing that Christians may seek the help of civil law, Augustine points to Paul, who claimed his citizenship against scourging and appealed to Caesar so as not to be handed to those who sought to kill him. The emperor was “a Roman emperor, indeed, but not a Christian,” and Paul still did not hesitate to invoke Roman law.",
+      "cite": "Letter 185.7.28"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Acts",
+      "date": "1552–54",
+      "text": "Calvin takes the appeal as proof that believers may “crave help of the laws and politic order” when they are wronged. God, who appointed courts, also lets his people use them lawfully. He adds that whoever appeals begins a new action, so Paul's case passes out of Festus's hands.",
+      "cite": "Commentary on Acts, on 25:11"
+    },
+    {
+      "group": "early-christian",
+      "source": "Matthew Henry, Commentary on the Whole Bible",
+      "date": "1708–10",
+      "text": "Henry calls the appeal Paul's last resort, “the last refuge of oppressed innocency,” taken when no other way to justice was left. He compares David, who fled from Saul to the land of the Philistines (1 Samuel 27:1), and finds it a hard case that Paul must seek safety from Nero.",
+      "cite": "Commentary, Acts 25"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Suetonius, Life of Augustus",
+      "date": "c. AD 120",
+      "text": "Suetonius says Augustus “always abhorred the title of Lord” as ill-omened and offensive. When a theater crowd applied a line praising a just and gracious lord to him, he stopped them with a gesture and rebuked them by proclamation the next day, and he forbade even his children and grandchildren to address him so. Festus, writing of Nero two generations later, calls the emperor simply his lord (v. 26).",
+      "cite": "Augustus 53"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py --book Acts",
+      "Latter-day Saint edition, Acts 25 heading and footnotes; D&C 101 and 134 headings (churchofjesuschrist.org, Dec 2026)",
+      "Joseph Smith Papers, letter of Joseph Smith and Elias Higbee, 5 December 1839, historical introduction (josephsmithpapers.org)",
+      "Josephus, Jewish War 2.14.1; Antiquities 20.8.10; Life 3 (Whiston, Project Gutenberg 2850, 2848, 2846)",
+      "Digest 48.6.7 and 49.6.1 (Latin, Mommsen and Krüger, and trans. S. P. Scott 1932 for sense only, droitromain.univ-grenoble-alpes.fr)",
+      "Pliny, Letters 10.96 (Latin, thelatinlibrary.com; trans. Melmoth, Project Gutenberg)",
+      "Babylonian Talmud, Sanhedrin 7b (Sefaria, William Davidson edition)",
+      "R. Gottheil and S. Krauss, ‘Festus, Porcius’ (jewishencyclopedia.com/articles/6100)",
+      "Chrysostom, Homilies on Acts 51 (newadvent 210151); Eusebius, Church History 2.22–23 (newadvent 250102); Augustine, Letter 185 (newadvent 1102185); Calvin, Commentary on Acts, trans. Beveridge (ccel.org calcom37.xiii.ii); Matthew Henry, Commentary (ccel.org mhc6.Acts.xxvi)",
+      "Suetonius, Augustus 53 (trans. Thomson, rev. Forester, Project Gutenberg 6400)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): Kaisar 6x in ch. 25 (vv. 8, 10, 11, 12 twice, 21), elsewhere in Acts only 17:7; 26:32; 27:24; 28:19; Sebastos 25:21, 25; bēma 25:6, 10, 17 (8x in Acts); epikaleō in the sense of appeal 25:11, 12, 21, 25 and 26:32; Kaisara epikaloumai 25:11; deisidaimonia 25:19 only (deisidaimōn 17:22); tō kyriō 25:26.",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 25:1–27; 17:7; 19:21; 22:25; 23:11, 12–15, 29; 24:27; 26:31–32; John 7:51; Deuteronomy 1:16; 1 Samuel 27:1; D&C 101:76–77, 86–89; 134:4, 10.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 25 heading ‘Paul, before Festus, appeals unto Cæsar—Agrippa desires to hear Paul’; footnotes 3a Acts 23:12; 5a Acts 18:14, TG Wickedness; 11a Acts 26:32; 19a GR religion; 20a GR ‘was perplexed concerning this inquiry or dispute’; 25a Acts 23:29. No JST change in Acts 25. D&C 134 heading (general assembly, Kirtland, 17 August 1835); D&C 101 heading (Kirtland, 16 and 17 December 1833).",
+      "VERIFIED (online texts, Dec 2026): War 2.14.1 (Festus caught the greatest part of the robbers; Albinus did not act like him); Ant. 20.8.10 (sicarii with daggers under garments; Festus sent horsemen and footmen against an impostor promising deliverance to those who followed him into the wilderness; destroyed him and his followers); Life 3 (priests ‘whom on a small and trifling occasion Felix had put into bonds, and sent to Rome to plead their cause before Caesar’); Digest 48.6.7 (Ulpian, de officio proconsulis 8: ‘Lege Iulia de vi publica tenetur, qui, cum imperium potestatemve haberet, civem Romanum adversus provocationem necaverit verberaverit’); Digest 49.6.1 (Marcian, de appellationibus 2: letters to the judge of appeal ‘sive principem’, called ‘litteras dimissorias sive apostolos’); Pliny 10.96.4 (‘quia cives Romani erant, adnotavi in urbem remittendos’); b. Sanhedrin 7b (R. Hanina on Deut 1:16: warning to a court not to hear one litigant before the other comes); JE ‘Festus, Porcius’ (procurator about 60–62; ‘more just than his predecessor’; bitterness from ‘the affair of Cæsarea’; Felix left him the suit with Paul; appeal as a Roman citizen; sicarii; embassy to Nero; vol. V p. 378, signed G. S. Kr.); Chrysostom Hom. 51 (‘a tempting of God to be bold on account of that declaration’; ‘he does his part, all that in him lies’; ‘he casts a veil also over his own wrong’; ‘as being a man in office, and not caring for these things’); Eusebius HE 2.22.1 (‘Festus was sent by Nero to be Felix's successor. Under him Paul, having made his defense, was sent bound to Rome’), 2.23.1 (after Paul's appeal and sending to Rome the Jews turned against James); Augustine Letter 185.7.28 (‘a Roman emperor, indeed, but not a Christian’; ‘did not hesitate to invoke the protection of the Roman laws’); Calvin on 25:11 (‘we may crave help of the laws and politic order’; ‘God, who hath appointed judgment-seats, doth also grant liberty to his to use the same lawfully’; ‘he which appealeth commenceth a new action’); Henry on Acts 25 (‘the last refuge of oppressed innocency’; David and 1 Sam 27:1; ‘a hard case’ to appeal to ‘a Nero’); Suetonius Aug. 53 (‘He always abhorred the title of Lord’; ‘O just and gracious lord’; proclamation; children and grandchildren); Joseph Smith Papers (Smith and Higbee arrived in Washington 28 November 1839, met Van Buren 29 November; he declined to help).",
+      "SECONDARY ONLY: the dates AD 59/60 for Festus's arrival and AD 62 for his death are standard reference datings, not stated in the sources. The reading of the appeal as a citizen's right (and the debate over whether provocatio applied before sentence) rests on standard commentary; the Digest texts are verified but are later jurists' summaries. Scott's Digest translation is post-1929 and used for sense only; renderings here are paraphrase. The date of Calvin's Acts commentary (1552–54), Chrysostom's homilies (c. 400) and Suetonius (c. 120) are standard approximations. The dating of R. Hanina to the 3rd century follows standard reference works.",
+      "CLASH CHECK (grep content/, Dec 2026): no content file uses War 2.14.1, Ant. 20.8.10, Digest 48.6.7 or 49.6.1 (matthew-013 uses Digest 9.2.27.14), Pliny 10.96.4, D&C 134:4 or 134:10 (jeremiah-027, ezra-007, micah-004 and joshua-020 use 134:1, 3, 7, 2), JE ‘Festus’, Eusebius HE 2.22.1 or 2.23.1 (luke-023 and others use other parts of 2.23), Augustine Letter 185.28 (luke-014 uses 185.24), Matthew Henry, Suetonius Aug. 53 (john-020 uses Domitian), or b. Sanhedrin 7b on Deut 1:16 (jeremiah-021 and proverbs-007 use other sayings on the same folio). luke-018 is the main home for D&C 101:81–89 as a reading of the parable; here a pointer only, with the 1839 petition as new matter. john-018 is the main home for Festus's death and Ant. 20.9.1, so only a pointer in Historical Context. acts-027 (draft) tells Josephus's Life 3 voyage, including the priests Felix sent to Rome, so here one clause and a cross-link. acts-026 uses Ant. 20.8.11 (Agrippa's dining room and the wall) and is the main home for Agrippa II and Bernice, so the wall is not told here and Agrippa and Bernice get one clause. acts-016 holds Roman citizenship and Cicero's Porcian law; not repeated. Chrysostom Hom. 51 is used in acts-024 for 24:24–25, here for 25:9–20; Calvin is used in acts-023 and acts-024 for other verses."
+    ]
+  }
+}
