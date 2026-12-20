@@ -747,30 +747,36 @@
           "slug": "1-john",
           "unit": "chapter",
           "chapters": 5,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/1-john.json",
+          "chaptersWithContent": 5,
+          "complete": true,
+          "status": {
+            "draft": 5
+          }
         },
         {
           "name": "2 John",
           "slug": "2-john",
           "unit": "chapter",
           "chapters": 1,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/2-john.json",
+          "chaptersWithContent": 1,
+          "complete": true,
+          "status": {
+            "draft": 1
+          }
         },
         {
           "name": "3 John",
           "slug": "3-john",
           "unit": "chapter",
           "chapters": 1,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/3-john.json",
+          "chaptersWithContent": 1,
+          "complete": true,
+          "status": {
+            "draft": 1
+          }
         },
         {
           "name": "Jude",
