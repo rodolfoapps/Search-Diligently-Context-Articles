@@ -1,0 +1,208 @@
+{
+  "book": "Acts",
+  "chapter": 17,
+  "status": "draft",
+  "overview": "At Thessalonica Paul reasons in the synagogue for three sabbaths that the Christ had to suffer and rise. Some Jews, many God-fearing Greeks and leading women believe; others raise a mob, attack Jason's house and accuse the missionaries of proclaiming another king. Sent on by night to Berea, Paul finds hearers who search the scriptures daily, until trouble follows from Thessalonica. He waits alone at Athens, a city full of idols, argues in synagogue and marketplace, and is brought to the Areopagus. There he speaks of an altar to an unknown god, a Creator who needs no temple, and a day of judgment by a man raised from the dead. Some mock; a few believe.\n\nNotice where the speech starts. To synagogue hearers Paul opens the scriptures (vv. 2–3, 11); at Athens he quotes no scripture at all and begins from an Athenian altar and a Greek poet.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, by tradition and in Latter-day Saint reading; many scholars leave the author unnamed. The narrator's “we” has lapsed since 16:17 (see Acts 16)."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62; most scholars date Acts about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "About AD 50, soon after Philippi. Acts gives three sabbaths at Thessalonica (v. 2), though Philippians 4:16 says gifts came there “once and again.”"
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL Greek text reads “made of one” for “made of one blood” (v. 26) and “seek God” for “seek the Lord” (v. 27). The footnote on v. 22 glosses “too superstitious” as “most religious.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Thessalonica, the chief city of Macedonia, on the Roman road west from Philippi; Berea, inland; Athens, its marketplace and the Areopagus, the Hill of Ares, or the council named for it."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Thessalonians 1:9; 2:1–2, 14; 3:1–2, where Paul is “left at Athens alone” and sends Timothy back; Acts has Silas and Timothy stay in Berea and rejoin him later (v. 14; 18:5). Restoration: JST Acts 17:27."
+    }
+  ],
+  "hermeneutics": "Luke calls the rulers of Thessalonica *politarchai* (vv. 6, 8), a title almost unknown in Greek literature. Inscriptions from Thessalonica and other Macedonian towns use it often, among them the stone from the Roman arch over the city's Vardar Gate, now in the British Museum, which lists six politarchs. As with the *stratēgoi* of Philippi (16:20), Luke gives each city its own officials. Before them the charge is political: acting against “the decrees of Caesar” by naming another king (v. 7).\n\nAthenian readers had heard a charge like “a setter forth of strange gods” (v. 18) before. The indictment of Socrates, as Xenophon reports it, accused him of refusing the city's gods and “importing strange divinities of his own” (Memorabilia 1.1.1). Luke's Paul, like Socrates, argues daily in the marketplace with whoever comes by (v. 17), and he is led to the Areopagus, the hill and the old council that in Roman times still had a say in religious matters. The Epicureans held that the gods take no part in human affairs; the Stoics saw the divine filling the world. The speech gives each something to hear, and both a resurrection to reject.\n\nAltars to nameless gods were real. Pausanias, touring Greece about AD 150, saw at Phalerum, the old harbor of Athens, “altars of the gods named Unknown” (Description of Greece 1.1.4). Diogenes Laertius tells how the Cretan seer Epimenides ended a plague by loosing black and white sheep from the Areopagus and sacrificing wherever they lay down, so that altars without names were still found around Athens (Lives 1.110). No altar with Paul's singular wording has been found. Paul's hearers would know the custom: an altar set up in case some god had been left out.",
+  "breakdown": [
+    { "range": "17:1-4", "label": "Thessalonica: three sabbaths reasoning from the scriptures" },
+    { "range": "17:5-9", "label": "A mob at Jason's house: another king" },
+    { "range": "17:10-12", "label": "Berea: searching the scriptures daily" },
+    { "range": "17:13-15", "label": "Trouble follows; Paul taken to Athens" },
+    { "range": "17:16-21", "label": "Athens: idols, marketplace, philosophers, Areopagus" },
+    { "range": "17:22-23", "label": "To the unknown god" },
+    { "range": "17:24-29", "label": "The Creator who needs nothing; his offspring" },
+    { "range": "17:30-31", "label": "Repent: a day of judgment, a man raised" },
+    { "range": "17:32-34", "label": "Some mock; Dionysius and Damaris believe" }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two city scenes told as parallel panels (A–E / A′–E′), then a longer scene at Athens built around one speech. Not a chiasm.",
+    "rows": [
+      {
+        "left": { "label": "A", "ref": "17:1", "text": "Thessalonica: a synagogue of the Jews" },
+        "right": { "label": "A′", "ref": "17:10", "text": "Berea: the synagogue of the Jews" }
+      },
+      {
+        "left": { "label": "B", "ref": "17:2-3", "text": "Reasoning out of the scriptures" },
+        "right": { "label": "B′", "ref": "17:11", "text": "Searching the scriptures daily" }
+      },
+      {
+        "left": { "label": "C", "ref": "17:4", "text": "Some believe, with Greeks and chief women" },
+        "right": { "label": "C′", "ref": "17:12", "text": "Many believe, with honourable Greek women" }
+      },
+      {
+        "left": { "label": "D", "ref": "17:5-9", "text": "Jews stir the city; the rulers troubled" },
+        "right": { "label": "D′", "ref": "17:13", "text": "Jews from Thessalonica stir the people" }
+      },
+      {
+        "left": { "label": "E", "ref": "17:10", "text": "The brethren send them away by night" },
+        "right": { "label": "E′", "ref": "17:14-15", "text": "The brethren send Paul to the sea" }
+      }
+    ],
+    "notes": [
+      "**Unknown and ignorance:** the speech turns on one Greek root. The altar is “to the unknown god” (*agnōstos*), whom they worship “ignorantly” (*agnoeō*, v. 23), and God has overlooked “the times of this ignorance” (*agnoia*, v. 30).",
+      "**All:** *pas* comes eight times in vv. 22–31: God made all things, gives all life, made every nation, commands all men to repent, and gives assurance to all.",
+      "**Setter forth:** the philosophers call Paul a *katangeleus* of strange gods (v. 18); he answers with the verb from the same root, “him declare I unto you” (v. 23). Resurrection (*anastasis*) is named at the start and end of the Athens scene (vv. 18, 32)."
+    ]
+  },
+  "unit": {
+    "current": ["macedonia", "athens-corinth"],
+    "notes": [
+      "The Macedonian part of the second journey ends when Paul is escorted from Berea to Athens (v. 15). Verse 16 opens the next part, Athens and then Corinth, which runs until Paul sails back to Caesarea (18:22). Paul waits at Athens for Silas and Timothy, who reach him only at Corinth (18:5).",
+      "**Looking back:** at Lystra Paul made the same appeal to the living God who made heaven and earth and let the nations walk in their own ways (14:15–17), and v. 31 reuses Psalm 9:8 (see Psalm 9). **Looking forward:** 1 Thessalonians recalls how its readers turned “to God from idols” (1 Thessalonians 1:9)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; First Presidency",
+      "date": "1979; 1909",
+      "text": "Latter-day Saints read “we are the offspring of God” (v. 29) literally, of spirits born to God before mortal life. The edition's footnotes on “offspring” point to Topical Guide entries on man's existence before birth and on man as a spirit child of Heavenly Father, and the chapter heading repeats the phrase. A 1909 First Presidency statement calls man the direct and lineal offspring of Deity and speaks of God as the “Father of spirits” (Hebrews 12:9). Abraham 3:22–23 supplies the spirits organized before the world was.",
+      "cite": "Acts 17 heading; 17:28b, 29a footnotes; “The Origin of Man,” Improvement Era 13 (Nov. 1909); Hebrews 12:9; Abraham 3:22–23"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Acts 17:27",
+      "date": "early 1830s",
+      "text": "The revision makes the seeking a matter of will. Where the KJV says men should seek the Lord if haply they might feel after him, the Joseph Smith Translation reads “if they are willing to find him,” and keeps that he is not far from every one of us. The footnote on “feel” points to D&C 101:8, where people who were slow to hear the Lord in peace “feel after” him in trouble.",
+      "cite": "Acts 17:27b, 27c footnotes; JST Acts 17:27; D&C 101:8"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; Book of Mormon",
+      "date": "1979; published 1830",
+      "text": "On the Bereans who “searched the scriptures daily” (v. 11) the footnote points to the Topical Guide's “Scriptures, Study of,” and on Paul's reasoning from them at Thessalonica (v. 2) to Alma 14:1, where hearers in Ammonihah began to repent and search the scriptures. The sons of Mosiah are praised in the same terms: they had searched the scriptures diligently to know the word of God (Alma 17:2).",
+      "cite": "Acts 17:2b, 11a footnotes; Alma 14:1; 17:2"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; Moroni 8",
+      "date": "1979; published 1830",
+      "text": "The footnotes read Paul's “ignorance” through Restoration scripture. The unknown god (v. 23) is tied to D&C 93:19, sayings given so that hearers may know how to worship and what they worship. On God having “winked at” the times of ignorance (v. 30), the notes point to 2 Nephi 9:25–26 and D&C 76:72, on those without law, and to Moroni 8:22, where the power of redemption comes on all who have no law.",
+      "cite": "Acts 17:23b, 30a, 30b footnotes; D&C 93:19; 2 Nephi 9:25–26; D&C 76:72; Moroni 8:22"
+    },
+    {
+      "group": "jewish",
+      "source": "Aristobulus",
+      "date": "2nd century BC",
+      "text": "An Alexandrian Jewish writer, quoted by Eusebius, used the same poem as Paul two centuries earlier. He quotes the opening of Aratus's Phaenomena, including “For we his offspring are,” and says he has taken out the name of Zeus that runs through the verses, since the poets' thought is directed to God. Paul's quotation follows a path Greek-speaking Jews had already opened (see Proverbs 8 for Aristobulus on wisdom).",
+      "cite": "Eusebius, Preparation for the Gospel 13.12"
+    },
+    {
+      "group": "jewish",
+      "source": "Wisdom of Solomon",
+      "date": "c. 1st century BC",
+      "text": "This Greek Jewish book makes Paul's two moves in the same order. Those who worship nature are less to blame, “for they peradventure err, seeking God, and desirous to find him,” yet they should have found the Lord of the world (13:6–9). Worse are those who call gods the work of men's hands, gold and silver shaped by art, or a stone (13:10), close to v. 29.",
+      "cite": "Wisdom of Solomon 13:1–10 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Against Apion",
+      "date": "c. AD 95",
+      "text": "Answering critics of the Jews, Josephus calls Athens intolerant of new gods. The Athenians, he says, put Socrates to death for speaking of a demon that gave him signs, nearly condemned Anaxagoras for calling the sun a ball of fire, and lately slew a priestess for initiating people into strange gods, as their law forbade. Read beside v. 18, the danger in the philosophers' phrase is plain.",
+      "cite": "Against Apion 2.38 (Whiston numbering; 2.262–268)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria, Stromata",
+      "date": "c. AD 200",
+      "text": "Clement uses the Areopagus speech to argue that philosophers reached part of the truth. By quoting Aratus, he says, Paul shows that he “approves of what had been well spoken by the Greeks,” and the Greeks who honored the unknown god were worshipping the Creator in a roundabout way, though true knowledge came only through the Son. Earlier in the same book he names the Cretan prophet of Titus 1:12 as Epimenides.",
+      "cite": "Stromata 1.19; 1.14"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom explains the confusion of v. 18. The Athenians, he says, “supposed Anastasis (the Resurrection) to be some deity,” being used to worship female divinities, which accounts for the plural “strange gods.” The altar, he adds, was raised for fear that some god was still unknown to them.",
+      "cite": "Homilies on Acts 38"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter 70; Commentary on Titus",
+      "date": "c. AD 397; 387–388",
+      "text": "Defending Christian use of pagan learning, Jerome says Paul “skilfully turns a chance inscription into a proof of the faith” and calls Aratus as a witness. In his commentary on Titus he reports a fuller inscription, to the gods of Asia, Europe and Africa, to unknown and foreign gods, which Paul made singular. Many later commentators doubted that Jerome had the same altar in view.",
+      "cite": "Jerome, Letter 70.2; Commentary on Titus 1:12"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Prescription against Heretics",
+      "date": "c. AD 200",
+      "text": "Tertullian draws the opposite lesson: Paul had been at Athens and met its “human wisdom,” he says, and so he warned against philosophy (Colossians 2:8). He then asks, “What indeed has Athens to do with Jerusalem?” and rejects a Christianity mixed of Stoic and Platonic parts. Clement and Tertullian, writing about the same time, read the same scene in opposite ways.",
+      "cite": "Prescription against Heretics 7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Dionysius of Corinth; John Chrysostom",
+      "date": "c. AD 170; c. AD 390",
+      "text": "Luke names two converts, and later tradition gave them a history. Dionysius, bishop of Corinth, wrote that Dionysius the Areopagite, converted by Paul as Acts relates, was the first bishop of Athens. Chrysostom speaks of “that Areopagite” following the apostle “he and his wife,” which readers took to mean Damaris (v. 34).",
+      "cite": "Eusebius, Church History 4.23.3; 3.4.10; Chrysostom, On the Priesthood 4.7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Pseudo-Dionysius the Areopagite",
+      "date": "c. AD 500",
+      "text": "About AD 500 a Greek Christian writing in the Neoplatonist manner published treatises under the name of Paul's Athenian convert. They shaped teaching on God, angels and the sacraments in East and West for a thousand years. Lorenzo Valla in the 15th century and Erasmus after him argued that their language could not belong to the first century, and most scholars now agree.",
+      "cite": "Corpus Dionysiacum; Valla, Annotations on the New Testament"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Aratus, Phaenomena",
+      "date": "c. 275 BC",
+      "text": "Aratus came from Soli in Cilicia, the province of Paul's Tarsus. His poem on the stars opens with Zeus filling the streets, markets and harbors, and then: “For we are also his offspring.” Paul's appeal to certain of the Athenians' own poets (v. 28) points to this line, nearly word for word in the Greek; the Stoic Cleanthes' hymn to Zeus has a close parallel, which may explain the plural.",
+      "cite": "Aratus, Phaenomena 1–5 (trans. Mair, 1921)"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Epimenides, via Isho'dad of Merv",
+      "date": "c. 600 BC (?); commentary c. AD 850",
+      "text": "A ninth-century Syriac commentary on Acts by Isho'dad of Merv says that “in him we live” comes from a poem in which Minos praises Zeus against the Cretans who claimed his tomb. From it J. Rendel Harris reconstructed a Greek quatrain whose second line is the saying on Cretan liars in Titus 1:12 and whose fourth is v. 28. The reconstruction is widely cited and unproved.",
+      "cite": "Isho'dad of Merv, Commentary on Acts 17:28 (ed. M. D. Gibson); Harris, Expositor (1906–1912)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book Acts",
+      "Latter-day Saint edition, Acts 17 heading, footnotes and JST footnote (churchofjesuschrist.org study page HTML, Dec 2026)",
+      "First Presidency, “The Origin of Man” (Nov. 1909), reprinted Ensign Feb. 2002 (churchofjesuschrist.org)",
+      "Eusebius, Preparation for the Gospel 13.12 (Gifford, tertullian.org); Wisdom of Solomon 13 (KJV Apocrypha, Project Gutenberg 124); Josephus, Against Apion 2.38 (Whiston, Project Gutenberg 2849)",
+      "Clement, Stromata 1.14, 1.19 (ANF 2, newadvent 02101); Chrysostom, Homilies on Acts 38 (newadvent 210138), Homily 3 on Titus (newadvent 23083), On the Priesthood 4.7 (newadvent 19224); Jerome, Letter 70 (newadvent 3001070); Tertullian, Prescription 7 (newadvent 0311); Eusebius, Church History 4.23 (newadvent 250104)",
+      "Xenophon, Memorabilia 1.1.1 (Dakyns, Project Gutenberg 1177); Diogenes Laertius 1.110 (Yonge, Project Gutenberg 57342); Pausanias 1.1.4 (Jones and Ormerod 1918, theoi.com); Aratus, Phaenomena 1–5 (Mair 1921, theoi.com)",
+      "Secondary: Wikipedia ‘Politarch’ and holylandphotos (Vardar Gate inscription); reference summaries on the Areopagus council; Stanford Encyclopedia of Philosophy and Wikipedia ‘Pseudo-Dionysius the Areopagite’; Wikipedia ‘Epimenides’ (Isho'dad, Harris); Ellicott and other commentaries on Acts 17:23 (Jerome on Titus)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): πολιτάρχης 17:6, 8 only in NT; σπερμολόγος 17:18, Ἀρεοπαγίτης 17:34 and δεισιδαίμων 17:22 only in NT (all 27 books looped); γραφή 17:2, 11; συναγωγή 17:1, 10, 17; ἀδελφός 17:6, 10, 14; ταράσσω 17:8, 13; ἄγνωστος 17:23, ἀγνοέω 17:23, ἄγνοια 17:30; καταγγελεύς 17:18; καταγγέλλω 17:3, 13, 23; ἀνάστασις 17:18, 32; πᾶς 8x in 17:22–31 (vv. 22, 24, 25 twice, 26 twice, 30, 31); SBL 17:26 ἐξ ἑνός (no αἵματος), 17:27 ζητεῖν τὸν θεόν (KJV ‘the Lord’); 17:28 Τοῦ γὰρ καὶ γένος ἐσμέν.",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 17:1–34; 14:15–17; 16:17, 20; 18:1, 5; 7:48; Psalms 9:8; 1 Thessalonians 1:1, 9; 2:2, 14–16; 3:1–2; Philippians 4:16; Titus 1:12; 1 Corinthians 15:33; Hebrews 12:9; Abraham 3:22–23; Alma 14:1; 17:2; D&C 93:19; 76:24, 72; 2 Nephi 9:25–26; Moroni 8:22; Deuteronomy 32:8.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘… Paul, in Athens, preaches from Mars’ Hill about the unknown god—He says, We are the offspring of God.’; footnotes 2b Alma 14:1; 11a TG Scriptures, Study of; 19a GR Hill of Ares (Mars), probably the civil council; 22a GR most religious; 23b D&C 93:19; 26c D&C 38:25; 26i Deut 32:8; Job 14:5; 27b ‘JST Acts 17:27 … if they are willing to find him, for he is not far from every one of us;’; 27c D&C 101:8; 28b TG Man, Antemortal Existence of; 29a TG Man, a Spirit Child of Heavenly Father (and others); 30a Acts 14:16; 1 Pet 1:14; 2 Ne 9:25 (25–27); D&C 76:72; 30b OR overlooked, disregarded; Moro 8:22 (9–26). ‘The Origin of Man’ (1909 text as reprinted 2002): ‘proclaims man to be the direct and lineal offspring of Deity’; ‘Father of spirits’; ‘literally the sons and daughters of Deity.’ It does not cite Acts 17; the entry does not claim it does.",
+      "VERIFIED (online primary texts, Dec 2026): Eusebius PE 13.12 (Aristobulus quotes Aratus incl. ‘For we his offspring are’; ‘by taking away the name of Zeus which runs through the poems; for it is to God that their thought is sent up’); Wisdom 13:6 (‘for they peradventure err, seeking God, and desirous to find him’), 13:9–10; Against Apion 2.38 (Socrates, Anaxagoras, Diagoras, Protagoras; priestess slain for initiating ‘into the worship of strange gods’); Clement Strom. 1.19 (Paul ‘approves of what had been well spoken by the Greeks’; unknown God worshipped ‘in a roundabout way’), 1.14 (Epimenides, Titus 1:12); Chrysostom Hom. Acts 38 (‘they supposed Anastasis (the Resurrection) to be some deity, being accustomed to worship female divinities also’; altar for fear another god was unknown); Jerome Ep. 70.2 (‘skilfully turns a chance inscription into a proof of the faith’; Aratus ‘For we are also his offspring’); Tertullian Praescr. 7 (Colossians 2:8 ‘See that no one beguile you through philosophy’; ‘become acquainted with that human wisdom’; ‘What indeed has Athens to do with Jerusalem?’; ‘mottled Christianity of Stoic, Platonic, and dialectic composition’); Eusebius HE 4.23.3 (Dionysius the Areopagite converted by Paul, first bishop of Athens); Chrysostom Sac. 4.7 (‘that Areopagite … followed the apostle, he and his wife’); Xenophon Mem. 1.1.1 (‘importing strange divinities of his own’); Diogenes Laertius 1.110 (black and white sheep led to the Areopagus; ‘altars without names’ in the boroughs); Pausanias 1.1.4 (‘altars of the gods named Unknown’); Aratus Phaen. 1–5 (Mair: ‘For we are also his offspring’).",
+      "VERIFIED (secondary only): politarch inscriptions and the Vardar Gate stone (British Museum; six politarchs; 2nd century AD) from Wikipedia and holylandphotos; the Areopagus council's religious oversight in Roman times from reference summaries (Bruce Winter and others); Epicurean and Stoic positions (standard); Jerome's Titus inscription (‘To the Gods of Asia and Europe and Africa, to unknown and strange Gods’) via Ellicott and other commentaries, not read in Jerome's own text; Pseudo-Dionysius's date, Valla and Erasmus (SEP, Wikipedia); Isho'dad's attribution and Harris's reconstruction (Wikipedia ‘Epimenides’; Gibson edition and Harris articles not read; Cleanthes' parallel line (secondary summaries); Aratus's Greek εἰμέν vs Acts ἐσμέν (‘nearly word for word’); Aratus's dates; Dionysius of Corinth's date; Jerome's Letter 70 date (c. 397) and Titus commentary (387–388).",
+      "CLASH CHECK (grep content/, Dec 2026): isaiah-046 uses Acts 17:29 as an echo of Isaiah's idol satire, so the offspring/idols argument is not repeated as a main point here. genesis-010 uses 17:26–27 with Deuteronomy 32:8; psalms-009 uses 17:31 with Psalm 9:8; here each only as a pointer. proverbs-008 uses Aristobulus (PE 13.12) for wisdom and the seventh day; here the Aratus quotation in the same chapter, a different point, with a pointer. isaiah-044 uses Wisdom 13:11–19 (the carpenter); here 13:1–10. ezekiel-010 uses Pseudo-Dionysius's Celestial Hierarchy for cherubim; here the authorship question only. job-009 mentions Aratus via Gregory's Moralia (star names), a different point. matthew-010 uses Diogenes Laertius 6 (Cynics); here 1.110. john-002 uses Pausanias 6.26; here 1.1.4. No file uses Against Apion 2.38, Clement Strom. 1.19, Chrysostom Hom. Acts 38 or Sac. 4.7, Jerome Ep. 70, Tertullian Praescr. 7, Eusebius HE 4.23.3, Xenophon Mem. 1.1.1, the politarch inscriptions, Isho'dad, or ‘The Origin of Man’. Other Acts drafts re-checked before finishing; see report."
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "book": "Acts",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "Ananias and his wife Sapphira sell a property, keep back part of the price and lay the rest at the apostles' feet. Peter tells Ananias he has lied to the Holy Ghost, and he falls dead; three hours later Sapphira repeats the lie and dies at Peter's feet, and great fear comes on the church. Signs multiply until the sick are laid in the streets for Peter's shadow to fall on them. The high priest jails the apostles, an angel frees them by night, and at dawn they are teaching in the temple again. Before the council they answer that they must obey God. Gamaliel, a Pharisee, counsels restraint, and they are beaten, released and go away rejoicing.\n\nListen for men set against God. Ananias has lied “not unto men, but unto God” (v. 4); the apostles “ought to obey God rather than men” (v. 29); and Gamaliel weighs whether this work is “of men” or “of God” (vv. 38–39).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Tradition and Latter-day Saint readers name Luke, author of the Gospel; many scholars treat Acts as anonymous (see Luke 1)."
+    },
+    {
+      "label": "Date written",
+      "text": "About AD 62 by the traditional view; most scholars date it about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "The early 30s AD, before the choosing of the Seven (ch. 6). The Theudas whom Josephus describes rose under the governor Fadus, about AD 44–46 (see Hermeneutics)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. In the SBL Greek text *ekklēsia*, “church,” first appears in Acts at v. 11; the KJV's “the church” at 2:47 follows later manuscripts. The SBL text also lacks “the high priest” in v. 24."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem: the believers' meeting, Solomon's porch (v. 12), the common prison, and the council, convened with “all the senate of the children of Israel” (v. 21)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Joshua 7 (Achan's hidden spoil; see Joshua 7); Acts 4:1–22 (the first hearing); 12:6–11 and 16:25–26 (later prison releases). Restoration: JST Acts 5:13, 39."
+    }
+  ],
+  "hermeneutics": "The Community Rule from Qumran had a penalty for exactly this offence. A member who “lied deliberately in matters of property” was barred from the community's pure meal for a year and lost a quarter of his food ration (1QS 6:24–25). That is discipline inside a body that required property to be pooled. In Acts, sharing was voluntary (v. 4), and the death comes with no sentence spoken; Peter only exposes the lie. Luke's verb for “kept back” (v. 2) is the one the Greek Old Testament uses for Achan (see Joshua 7).\n\nJosephus says that the Sadducees, though men of the highest rank, could do almost nothing on their own. When they held office they followed the Pharisees' views, “because the multitude would not otherwise bear them” (Antiquities 18.1.4). The chapter shows the same balance. The high priest's party are Sadducees (v. 17), the captain brings the apostles in without violence for fear of being stoned by the people (v. 26), and the council gives way to a Pharisee “had in reputation among all the people” (v. 34).\n\nGamaliel's examples raise a question of dates. Josephus tells of Theudas, a self-styled prophet who led crowds to the Jordan under the governor Fadus, about AD 44–46 (Antiquities 20.5.1). That is about a decade after Gamaliel's speech, and Gamaliel puts Theudas before Judas, who revolted at the census of AD 6 (20.5.2; see Luke 2). Proposals include a slip by Luke, a slip by Josephus, or an earlier Theudas among the many rebels after Herod's death, which was Whiston's view. For Theudas's promised wonders, see Matthew 7.",
+  "breakdown": [
+    {
+      "range": "5:1-6",
+      "label": "Ananias keeps back part of the price and dies"
+    },
+    {
+      "range": "5:7-11",
+      "label": "Sapphira tells the same lie; great fear on the church"
+    },
+    {
+      "range": "5:12-16",
+      "label": "Signs in Solomon's porch; the sick laid in Peter's shadow"
+    },
+    {
+      "range": "5:17-26",
+      "label": "Prison, an angel opens the doors, teaching at dawn"
+    },
+    {
+      "range": "5:27-32",
+      "label": "Before the council: obey God rather than men"
+    },
+    {
+      "range": "5:33-39",
+      "label": "Gamaliel's counsel: Theudas, Judas and a work of God"
+    },
+    {
+      "range": "5:40-42",
+      "label": "Beaten and released, they rejoice and keep teaching"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern for the whole chapter; the two deaths are told as parallel panels.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "5:1-11",
+        "text": "Ananias and Sapphira"
+      },
+      {
+        "label": "2",
+        "ref": "5:12-16",
+        "text": "Signs and growth"
+      },
+      {
+        "label": "3",
+        "ref": "5:17-42",
+        "text": "Second arrest, hearing and release"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Two deaths",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "5:1-2",
+              "text": "Ananias sells and keeps back part"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "5:7",
+              "text": "Sapphira comes in, not knowing"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "5:3-4",
+              "text": "Peter: why lie to the Holy Ghost?"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "5:8-9",
+              "text": "Peter: why tempt the Spirit of the Lord?"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "5:5",
+              "text": "He falls down and gives up the ghost; great fear"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "5:10",
+              "text": "She falls at his feet and yields up the ghost"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "5:6",
+              "text": "The young men carry him out and bury him"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "5:10-11",
+              "text": "They bury her by her husband; great fear"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Feet:** *pous* comes five times from 4:35 to 5:10. Gifts are laid at the apostles' feet (4:35, 37; 5:2), the feet of the buriers are at the door (v. 9), and Sapphira falls at Peter's feet (v. 10).",
+      "**Men and God:** *anthrōpos* comes seven times, and three times men are set against God (vv. 4, 29, 38–39).",
+      "**A second hearing:** the high priest's “Did not we straitly command you” (v. 28) recalls 4:17–18. Threats (4:21) become a beating (v. 40)."
+    ]
+  },
+  "unit": {
+    "current": "community-goods",
+    "notes": [
+      "The unit opened at 4:32 with the common life and Barnabas; Ananias and Sapphira are its counterexample. The summary of vv. 12–16 echoes 2:43 and 4:33, and the unit closes with the apostles teaching daily in the temple and in houses (v. 42), before trouble arises inside the community over the widows (6:1).",
+      "**Looking back:** the edition's footnote on v. 5 points to Nadab and Abihu, struck down before the Lord (Leviticus 10:2). **Looking forward:** Paul calls himself a pupil of Gamaliel (22:3), and an angel opens a prison for Peter again (12:7)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 19 and 105",
+      "date": "1829–1830; June 1834",
+      "text": "The Latter-day Saint edition's footnotes tie Ananias to two revelations about holding property back. Martin Harris is told not to covet his own property but to impart it freely to the printing of the Book of Mormon, and in 1834 the Saints in Missouri are rebuked because they “do not impart of their substance” to the poor and afflicted. The same footnote cites Achan's hidden silver and gold (Joshua 7:21).",
+      "cite": "Acts 5:1a, 2b footnotes; D&C 19:26; 105:3"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "early 1830s",
+      "text": "Joseph Smith's revision changes two words of Luke's account. In v. 13 it is the rulers, where the KJV has “the rest,” who dare not join the apostles, while the people magnify them. In v. 39 Gamaliel's “lest haply ye be found” becomes a warning, “be careful, therefore,” lest the council fight against God.",
+      "cite": "JST Acts 5:13, 39; Acts 5:13a, 39a footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 3 and 30",
+      "date": "July 1828; September 1830",
+      "text": "Two verses of the chapter carry footnotes to early revelations. Gamaliel's reasoning (v. 38) is linked to the Lord's words to Joseph Smith after the loss of the manuscript, that it is not the work of God that is frustrated, but “the work of men.” The apostles' answer in v. 29 is linked to the rebuke of David Whitmer, who had “feared man” and not relied on the Lord for strength.",
+      "cite": "Acts 5:29a, 38b footnotes; D&C 3:3; 30:1"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Avot and Sotah",
+      "date": "c. AD 200",
+      "text": "The Mishnah remembers Rabban Gamaliel the Elder, the teacher of v. 34, among the great sages. It preserves his advice to get a teacher, keep clear of doubt, and not tithe by guesswork. Its list of losses at the deaths of sages says that when he died the honor of the Torah ceased, and purity and separateness died. Acts and the Mishnah agree on his standing; only Acts records his part in the apostles' trial.",
+      "cite": "m. Avot 1:16; m. Sotah 9:15"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah, Avot",
+      "date": "c. AD 200",
+      "text": "A rabbinic saying runs close to Gamaliel's test in vv. 38–39. Rabbi Yohanan the Sandal-maker, a 2nd-century sage, taught that every assembly that is for the sake of heaven will endure in the end, and every assembly not for the sake of heaven will not. Both make survival the sign of whether a movement is from God, and both leave the verdict to time.",
+      "cite": "m. Avot 4:11"
+    },
+    {
+      "group": "early-christian",
+      "source": "Pseudo-Clementine Recognitions",
+      "date": "Latin version c. AD 407; earlier sources",
+      "text": "This early Christian novel about Clement of Rome makes Gamaliel “secretly our brother in the faith,” who stayed in the council at the apostles' request. When the priests rage at the apostles in the temple, he stills them with Acts' argument: if the work is of human counsel it will soon end, and if it is from God, who can overpower God's will? He then offers to debate them publicly the next day.",
+      "cite": "Recognitions 1.65–66 (ANF 8)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Against Celsus",
+      "date": "c. AD 248",
+      "text": "Answering the pagan Celsus, Origen lists Jews who had claimed to be someone great and whose followers scattered at their deaths. Following Acts, he names first a Theudas “before the birth of Christ,” then Judas the Galilean in the days of the census. Origen thus reads Gamaliel's Theudas as an earlier figure than the one Josephus places under Fadus, one of the solutions still proposed.",
+      "cite": "Against Celsus 1.57"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "To hearers who thought Peter harsh, Chrysostom answers that the crime was sacrilege. No one forced Ananias to sell or to give, he says; but once he promised the money it became sacred, and taking it back was theft from a holy treasury. He sets the case beside Achan, “the son of Charmi,” who coveted the devoted thing, and beside the man stoned for gathering sticks on the Sabbath.",
+      "cite": "Homily 12 on Acts"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "On the sick laid out for Peter's shadow (v. 15), Chrysostom remarks that the people showed a faith greater than was shown even toward Christ, since no one in the Gospels waits for his shadow. He explains it by Jesus' promise that those who believe would do “greater works than these” (John 14:12). He adds that Peter drew the most attention because he had given the sermons and worked the miracles.",
+      "cite": "Homily 12 on Acts"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter 130",
+      "date": "AD 414",
+      "text": "Writing to Demetrias, a young Roman noblewoman taking vows, Jerome calls Ananias and Sapphira timid and deceitful stewards. Having vowed their money to God, they kept back part as though it were their own, out of fear of famine. Their sudden death, he says, came not from cruelty but as a warning to others, and he urges Demetrias not to hold back anything she has given.",
+      "cite": "Letter 130.14"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Cassian, Conferences",
+      "date": "c. AD 426",
+      "text": "Cassian finds Ananias and Sapphira at the root of a kind of false monk he despised, the Sarabaites, who left the communities to manage their own affairs and money. Peter, he says, cut off that baleful plant by the couple's speedy death, without room for penance, and the dread of it kept the fault rare. When the example faded from memory, the kind revived.",
+      "cite": "Conferences 18.7"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Acts 5 heading and footnotes, including JST Acts 5:13, 39 (churchofjesuschrist.org, Dec 2026)",
+      "Community Rule 1QS 6:24–25 (Vermes translation, ccat.sas.upenn.edu)",
+      "Josephus, Antiquities 18.1.4; 20.5.1–2 with Whiston's notes (Project Gutenberg 2848)",
+      "m. Avot 1:16, 4:11; m. Sotah 9:15 (Hebrew, Sefaria API)",
+      "Pseudo-Clementine Recognitions 1.65–66 (ANF 8, biblehub.com library)",
+      "Origen, Against Celsus 1.57 (ANF 4); Chrysostom, Homily 12 on Acts (NPNF 1/11); Jerome, Letter 130 (NPNF 2/6); Cassian, Conferences 18.7 (NPNF 2/11); all newadvent.org"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): ἐκκλησία first in Acts at 5:11 (then 7:38; 8:1, 3); 2:47 SBL ends ἐπὶ τὸ αὐτό (no ‘to the church’); νοσφίζομαι 5:2, 3 only in Acts; πούς 5x in 4:35–5:10 (4:35, 37; 5:2, 9, 10); ἄνθρωπος 7x in ch. 5 (vv. 4, 28, 29, 34, 35, 38 ×2); θεός paired with men at vv. 4, 29, 38–39; ἐκψύχω 5:5, 10 (and 12:23); φόβος 5:5, 11; 5:24 lacks ὁ ἱερεύς (KJV ‘the high priest’).",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 5:1–42; 2:43, 47; 4:17–18, 21, 33, 35, 37; 6:1; 12:6–11; 16:25–26; 22:3; Joshua 7:1, 21; Leviticus 10:2; D&C 3:3; 19:26; 30:1; 105:3–5; 1 Nephi 16:2.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 5 footnotes 1a Acts 4:34; D&C 19:26 (25–26); 2b Josh. 7:21; D&C 105:3 (2–10); 5a Lev. 10:2; 13a ‘JST Acts 5:13 … rulers …’ on ‘rest’; 29a Ex. 1:17; D&C 30:1; 34a Acts 22:3; 38b D&C 3:3; JS—H 1:23; 39a ‘JST Acts 5:39 … be careful, therefore, lest ye be …’ on ‘lest haply ye be’. Letters as the page reports them.",
+      "VERIFIED (online texts, Dec 2026): 1QS 6:24–25 (Vermes: ‘If one of them has lied deliberately in matters of property, he shall be excluded from the pure Meal … for one year and shall do penance with respect to one quarter of his food’); Ant. 18.1.4 (Sadducees ‘able to do almost nothing of themselves … they addict themselves to the notions of the Pharisees, because the multitude would not otherwise bear them’); Ant. 20.5.1 (Fadus; Theudas ‘a certain magician’ claims to be a prophet, would divide the Jordan; horsemen; head cut off); 20.5.2 (sons of ‘that Judas who caused the people to revolt, when Cyrenius came to take an account of the estates’; James and Simon crucified by Alexander); Whiston's notes (Theudas under Fadus ‘about A.D. 45 or 46, could not be’ the Theudas of Acts 5:36; perhaps one of the unnamed rebels after Herod, Ant. 17.10); m. Avot 1:16 (עשה לך רב, הסתלק מן הספק, אל תרבה לעשר אומדות); m. Sotah 9:15 (משמת רבן גמליאל הזקן בטל כבוד התורה ומתה טהרה ופרישות); m. Avot 4:11 (R. Yohanan ha-Sandlar: כל כנסיה שהיא לשם שמים סופה להתקיים); Recognitions 1.65 (Gamaliel ‘secretly our brother in the faith’, remained ‘by our advice’; ‘refrain from these men’; of human counsel vs from God; ‘who can overpower the will of God?’; debate next day), 1.66; Origen C. Cels. 1.57 (‘a certain Theudas among the Jews before the birth of Christ’; then Judas a Galilean in the days of the census); Chrysostom Hom. 12 (shadow: ‘Great faith, surpassing what had been shown in the case of Christ’; John 14:12; Peter heeded for his harangues and miracles; sacrilege; ‘this money was become sacred’; ‘We neither obliged you to sell’; gathering sticks; ‘The son of Charmi coveted the devoted thing’); Jerome Ep. 130.14 (‘timid stewards … deceitful ones’; vowed money; fear of famine; stroke ‘meant not in cruelty towards them but as a warning to others’); Cassian Conf. 18.7 (Sarabaites; ‘that baleful plant revived … in the persons of Ananias and Sapphira … cut off by the severity of the Apostle Peter’; no room for penitence; precedent faded).",
+      "SECONDARY ONLY: Recognitions 1.65 wording via a biblehub page summary (ANF translation), not a full-text read; dates of the Recognitions (Rufinus's Latin c. 407), Origen's Against Celsus (c. 248), Jerome's Letter 130 (414) and the D&C 3, 19, 30, 105 headings are standard reference dates; D&C 19's date given as a range because the edition heading (March 1830) and later historical dating (summer 1829) differ. That LXX Joshua 7:1 uses νοσφίζομαι is taken from joshua-007, which verified it, and is stated here only in a cross-link.",
+      "CLASH CHECK (grep content/, Dec 2026): joshua-007 holds the Achan/Ananias link and the shared verb νοσφίζομαι; here one clause and a pointer. matthew-007 uses Ant. 20.5.1 for Theudas's wonders and matthew-024 and john-006 point to it; here only the dating question, as the brief assigns. matthew-022 and luke-020 use Ant. 18.1.1 and War 2.8.1 for Judas and the tax, and luke-002 holds the census; here only Ant. 20.5.2 for the date, with a pointer. matthew-022 uses Ant. 18.1.4 for the Sadducees' doctrine; here the second half of the section, on their dependence on the Pharisees. micah-007 uses m. Sotah 9:15 for the footsteps of the Messiah (a different paragraph); john-014 uses the first saying of m. Avot 4:11 (R. Eliezer ben Yaakov's advocate), here the second (R. Yohanan the Sandal-maker). matthew-023 uses Avot sayings of Shimon son of Gamaliel; not reused. matthew-006 and others cite Jerome's Letter 130 at other sections; here 130.14 only. No other file uses 1QS 6:24–25, the Recognitions, Origen C. Cels. 1.57, Chrysostom Hom. 12 on Acts, Cassian Conf. 18.7, or the Acts 5 footnotes to D&C 3, 19, 30 and 105.",
+      "REVIEWER NOTE: Rabbi Yohanan the Sandal-maker's dating (2nd century, a pupil of Akiva) is the usual identification. The proposals on Theudas are stated without choosing; Whiston's view is named as his."
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "book": "Acts",
+  "chapter": 9,
+  "status": "draft",
+  "overview": "Saul carries the high priest's letters toward Damascus. Near the city a light from heaven throws him down, and a voice asks why he persecutes; the speaker is Jesus. Blind and fasting for three days, he waits until the Lord sends a reluctant disciple, Ananias, to lay hands on him. Something like scales falls from his eyes, and he is baptized. He preaches in the synagogues, escapes in a basket over the wall, is vouched for by Barnabas in Jerusalem, and is sent home to Tarsus. Then Peter heals Aeneas at Lydda and raises Tabitha at Joppa.\n\nNotice that Luke tells this meeting three times, and the details move. Here the men with Saul hear a voice but see no one (v. 7); in Paul's telling they see the light but do not hear the voice (22:9). Here the commission comes through Ananias (v. 15); before Agrippa, Jesus gives it directly and Ananias is gone (26:16–18).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Acts names no author but continues the “former treatise” to Theophilus (1:1). Irenaeus (Against Heresies 3.14.1) names Luke, Paul's companion, as do Latter-day Saint readers; many scholars leave the author unnamed."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's New Testament revision (begun 1831) rewrites v. 7 to agree with 22:9. The Book of Mormon (1830) tells a close parallel in Alma's conversion (Mosiah 27; Alma 36)."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62, when Acts breaks off with Paul awaiting trial; many scholars prefer about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "Saul's conversion is usually placed about AD 33–36. Paul says he went into Arabia, returned to Damascus, and reached Jerusalem only after three years (Galatians 1:17–18), where Acts says “many days” (v. 23)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL Greek text lacks the words from “it is hard for thee” to “the Lord said unto him” (vv. 5–6), which echo 26:14 and 22:10. In v. 31 it reads one “church,” not “churches.”"
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Acts 22:3–16 and 26:9–18 (Paul's own tellings); Galatians 1:13–24; 1 Corinthians 9:1; 15:8; 2 Corinthians 11:32–33 (the basket). Restoration: JST Acts 9:7; Mosiah 27:8–24; Alma 36:6–24."
+    }
+  ],
+  "hermeneutics": "A high priest's writ reaching Jews outside Judea had precedent. When Simon was high priest, about 139 BC, a Roman consul wrote to kings and cities that any fugitives from Judea should be handed over to Simon, “that he may punish them according to their own law” (1 Maccabees 15:21). Whatever force such letters still had in Saul's day, they show the high priest claiming to judge Jews abroad. Saul's letters are addressed to the synagogues (v. 2), and they work only if the synagogues of Damascus accept his warrant to bring prisoners back bound to Jerusalem.\n\nDamascus had a large Jewish community, and its pull reached beyond Jews by birth. Josephus says that when the revolt broke out in AD 66 the Damascenes penned up their Jews in the gymnasium and killed ten thousand of them, but hid the plan from their own wives, who were almost all given to the Jewish religion (Jewish War 2.20.2; Eleazar's speech at Masada makes it eighteen thousand, 7.8.7). Saul expects to find followers of “this way” there, “whether they were men or women” (v. 2), in synagogues of that kind.\n\nPaul's own account of the basket adds a ruler. At Damascus, he writes, the governor under Aretas the king guarded the city to seize him (2 Corinthians 11:32). Aretas IV ruled the Nabataean kingdom from about 9 BC to about AD 40, so the escape falls before that date, though how his officer came to watch Damascus is debated. Acts names Jewish plotters watching the gates (vv. 23–24); Paul names the king's man. Both keep the wall and the basket.",
+  "breakdown": [
+    {
+      "range": "9:1-2",
+      "label": "Saul asks for letters against the Way"
+    },
+    {
+      "range": "9:3-9",
+      "label": "Light and voice on the road; three days blind"
+    },
+    {
+      "range": "9:10-16",
+      "label": "The Lord sends Ananias: a chosen vessel"
+    },
+    {
+      "range": "9:17-19",
+      "label": "Hands laid on, sight restored, Saul baptized"
+    },
+    {
+      "range": "9:20-25",
+      "label": "Preaching in Damascus; let down in a basket"
+    },
+    {
+      "range": "9:26-31",
+      "label": "Barnabas vouches; Saul sent to Tarsus; the church at rest"
+    },
+    {
+      "range": "9:32-35",
+      "label": "Peter heals Aeneas at Lydda"
+    },
+    {
+      "range": "9:36-43",
+      "label": "Tabitha raised at Joppa; Peter lodges with a tanner"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, with two answering visions at its start.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "9:1-9",
+        "text": "Saul on the Damascus road"
+      },
+      {
+        "label": "2",
+        "ref": "9:10-19",
+        "text": "Ananias sent to Saul"
+      },
+      {
+        "label": "3",
+        "ref": "9:20-31",
+        "text": "Saul preaches and is hunted"
+      },
+      {
+        "label": "4",
+        "ref": "9:32-43",
+        "text": "Peter at Lydda and Joppa"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Two visions answer each other",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "9:4",
+              "text": "“Saul, Saul”: called by name"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "9:10",
+              "text": "“Ananias”: called by name"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "9:5",
+              "text": "“Who art thou, Lord?”"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "9:13-14",
+              "text": "“Lord, I have heard… how much evil”"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "9:6",
+              "text": "“Arise, and go into the city”"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "9:11",
+              "text": "“Arise, and go into the street… Straight”"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "9:12",
+              "text": "Saul sees Ananias coming to him"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "9:17",
+              "text": "Ananias comes and lays on hands"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Arise:** *anistēmi* comes eight times and binds the two halves. Saul is told to arise and does (vv. 6, 18), Ananias is told to arise (v. 11), Aeneas is told and arises (v. 34), Peter arises to go (v. 39), and Tabitha is told to arise and is raised up (vv. 40–41).",
+      "**The name:** Jesus' name comes six times in Saul's story, from those who call on it (vv. 14, 21) to Saul bearing it and suffering for it (vv. 15–16) and speaking boldly in it (vv. 27–28).",
+      "**Tabitha and Jairus's daughter:** Peter puts the mourners out and says “Tabitha, arise” (v. 40), as Jesus put them out and said “Talitha cumi” with Peter in the room (Mark 5:37–41)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "saul-conversion",
+      "peter-cornelius"
+    ],
+    "notes": [
+      "Saul's conversion (9:1–31) closes with a summary: the church has peace throughout Judea, Galilee and Samaria (v. 31). Verse 32 turns to Peter, whose travels bring him to Simon the tanner's house in Joppa, where Cornelius's men will find him (10:6). Peter stays at the center until 11:18.",
+      "**Looking forward:** Paul retells the meeting twice. To the Jerusalem crowd Ananias is “a devout man according to the law” (22:12); before Agrippa all fall to the earth and Jesus speaks “in the Hebrew tongue” (26:14). See Acts 22 and 26."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation",
+      "date": "1831–1833",
+      "text": "The Latter-day Saint edition's footnote on v. 7 gives Joseph Smith's revision, which turns the verse around to match Paul's later telling. The men with Saul “saw indeed the light, and were afraid,” but did not hear the voice of the one who spoke to him (compare 22:9). The revision settles the question by the wording of chapter 22, where Chrysostom and Calvin (below) settle it by explaining what kind of hearing each verse means.",
+      "cite": "Acts 9:7 footnote (JST Acts 9:7); Acts 22:9"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Mosiah 27",
+      "date": "about 100 BC; published 1830",
+      "text": "The Book of Mormon tells of another young persecutor stopped by heaven while out to destroy the church. An angel speaks to Alma and the sons of Mosiah with a voice like thunder and asks, “why persecutest thou the church of God?” They fall to the earth, and Alma is struck dumb and weak and carried helpless to his father. After two days and nights of fasting and prayer he stands and says he is born of the Spirit.",
+      "cite": "Mosiah 27:8–24"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Alma 36",
+      "date": "about 74 BC; published 1830",
+      "text": "Years later Alma tells his son Helaman that he lay three days and three nights unable to open his mouth or use his limbs, as Saul was three days without sight (v. 9). The Latter-day Saint edition's footnote on “no man” in v. 7 points to Alma 36:11, where the angel's further words were heard by Alma's companions while Alma himself heard no more. The two scenes run in reverse: in Acts the companions miss what the one man hears.",
+      "cite": "Acts 9:7 footnote; Alma 36:6–11"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 18 and 121",
+      "date": "June 1829; March 1839",
+      "text": "In a revelation of June 1829 the Lord tells Oliver Cowdery and David Whitmer that he speaks to them as to Paul his apostle, since they are called with the same calling. From Liberty Jail in 1839 Joseph Smith wrote that a man who abuses priesthood is left to himself “to kick against the pricks, to persecute the saints.” The edition's footnote on “kick” in v. 5 points to that verse, so the words the SBL Greek lacks at v. 5 still carry a cross-reference.",
+      "cite": "D&C 18:9; 121:38; Acts 9:5 footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Kaufmann Kohler, Jewish Encyclopedia",
+      "date": "1905",
+      "text": "Kohler, a Reform rabbi and scholar, wrote the encyclopedia's section on Paul's conversion. He grants “a historical kernel” to the story told in Acts 9, 22 and 26: a vision in which Jesus appeared and asked why Saul persecuted him. He suggests the experience came as a kind of mental paroxysm in visions, and he doubts Acts' picture of Paul as a Pharisaic persecutor. Where Chrysostom and Calvin harmonize the details, Kohler asks what experience lies behind them.",
+      "cite": "Jewish Encyclopedia, “Saul of Tarsus,” Paul's Conversion"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clementine Recognitions",
+      "date": "Latin by Rufinus, c. AD 400, from older Greek sources",
+      "text": "This romance, told in the voice of Clement of Rome and drawing on Jewish-Christian material, has its own story of the persecutor. An unnamed enemy stirs a riot in the temple and throws James headlong from the steps. Then word comes from Gamaliel that the man has a commission from Caiaphas to arrest believers and go to Damascus with his letters, because he thinks Peter has fled there. The passage never names him, but most readers identify him with Saul.",
+      "cite": "Recognitions 1.70–71"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Arguing that the Creator's own scriptures foretold Paul, Tertullian reads Jacob's blessing of Benjamin as his portrait, since Paul was of that tribe (Genesis 49:27; Philippians 3:5). The ravening wolf devours prey in the morning, as Saul in his early life ravaged the Lord's sheep; at night it gives nourishment, as Paul in his later years fed the fold “as the teacher of the Gentiles.” He finds Paul also in King Saul, the Benjamite who hunted David and then felt remorse.",
+      "cite": "Against Marcion 5.1"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom asks why the light struck Saul on the road, not in Jerusalem or inside Damascus. So that no crowd could tell it in different ways, he answers, and Saul alone, the man sent to persecute, would be its trustworthy narrator. On v. 7 he says the companions heard Paul's voice answering but saw no one he answered, since the Lord let them hear only “what was less important.”",
+      "cite": "Homilies on Acts 19"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom calls Tabitha the first dead person Peter raises. Luke gives her name, he says, because it matched her character, and she was as active and wakeful as the antelope it names. He notes that Peter, like Christ with Jairus's daughter, gives her life by his word and then lifts her by the hand, “first the life, then the strength.”",
+      "cite": "Homilies on Acts 21"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Acts",
+      "date": "1552",
+      "text": "Calvin admits that Luke's narration here does not in all points agree with Paul's in chapter 22. He reconciles them by supposing the companions heard the sound without discerning who spoke, so that Paul alone knew the speech of Christ while the rest heard “a dark and doubtful voice.” Luke's point in saying they saw no man, Calvin adds, is that the voice came from God and from no man.",
+      "cite": "Commentary on Acts, on 9:7"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py --book Acts",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Acts 9 heading and footnotes; JST Acts 9:7 appendix page; D&C 18 and 121 headings (churchofjesuschrist.org)",
+      "1 Maccabees 15:15–23, KJV Apocrypha (Project Gutenberg 124)",
+      "Josephus, Jewish War 2.20.2; 7.8.7, trans. Whiston (Project Gutenberg 2850)",
+      "Kaufmann Kohler, ‘Saul of Tarsus’ (Paul's Conversion), Jewish Encyclopedia (1905), jewishencyclopedia.com/articles/13232-saul-of-tarsus",
+      "Recognitions 1.70–71, ANF 8 (newadvent.org/fathers/080401.htm); Tertullian, Against Marcion 5.1 (newadvent 03125); Chrysostom, Homilies on Acts 19 and 21 (newadvent 210119, 210121)",
+      "Calvin, Commentary on Acts, vol. 1, on 9:7, trans. Beveridge (ccel.org/ccel/calvin/calcom36.xvi.ii.html)",
+      "Metzger, Textual Commentary, on Acts 9:5–6, as quoted in secondary summaries (uasvbible.org; textus-receptus.com) — secondary only"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): 9:5 ends at ὃν σὺ διώκεις and 9:6 begins ἀλλὰ ἀνάστηθι, lacking KJV ‘it is hard for thee … the Lord said unto him’; 9:31 singular ἡ ἐκκλησία … εἶχεν; 9:7 ἀκούοντες μὲν τῆς φωνῆς μηδένα δὲ θεωροῦντες; 22:9 τὸ μὲν φῶς ἐθεάσαντο τὴν δὲ φωνὴν οὐκ ἤκουσαν; 26:14 τῇ Ἑβραΐδι διαλέκτῳ and σκληρόν σοι πρὸς κέντρα λακτίζειν; ἀνίστημι 8x in 9:1–43 (vv. 6, 11, 18, 34 bis, 39, 40, 41); ὄνομα 11x, of which Jesus' name 6x (vv. 14, 15, 16, 21, 27, 28) and ‘named’ 5x (vv. 10, 11, 12, 33, 36); ὅραμα 9:10, 12; ὁδός 9:2, 17, 27.",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 9:1–43; 1:1; 21:40; 22:3–16; 26:9–19; Galatians 1:13–24; 1 Corinthians 9:1; 15:8; 2 Corinthians 11:32–33; Mark 5:37–41; Genesis 49:27; Philippians 3:5; Joshua 2:15; Daniel 10:7; Mosiah 27:11–24; Alma 36:6–11; D&C 18:9; 121:38.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 9 footnotes 4a Ezek 1:28, Ether 3:6, Moses 1:9; 4b Acts 22:7, 26:14; 5 ‘kick’ D&C 121:38; 7 JST Acts 9:7 ‘And they who were journeying with him saw indeed the light, and were afraid;’ (the page states the rest: they heard not the voice of him who spoke to him); 7 ‘voice’ Acts 22:9; 7 ‘no man’ Dan 10:7, Alma 36:11 (6–11); 25 basket Josh 2:15; 26 Gal 1:18. D&C 18 heading ‘Fayette, New York, June 1829’; D&C 121 heading, Liberty Jail, letter dated March 20, 1839.",
+      "VERIFIED (online texts, Dec 2026): 1 Macc 15:21 (‘deliver them unto Simon the high priest, that he may punish them according to their own law’); War 2.20.2 (Damascenes slew ten thousand Jews cooped in the place of public exercises; distrusted their wives ‘almost all of them addicted to the Jewish religion’) and 7.8.7 (Eleazar: those of Damascus cut the throats of eighteen thousand Jews); Kohler, JE ‘Saul of Tarsus’ (‘possibly a historical kernel to the story related in the Acts (vii. 58-ix. 1-31, xxii. 3-21, xxvi. 10-19)’; vision ‘Saul, Saul, why persecutest thou me?’; ‘possibly the result of a mental paroxysm experienced in the form of visions’; doubts the persecutor picture); Recognitions 1.70–71 (‘that enemy attacked James, and threw him headlong from the top of the steps’; tidings from Gamaliel that the enemy had a commission from Caiaphas to arrest believers and go to Damascus with his letters, believing Peter had fled there); Tertullian AM 5.1 (Benjamin shall ravin as a wolf; Paul of the tribe of Benjamin; morning devastates the Lord's sheep as persecutor; evening ‘educate the fold of Christ, as the teacher of the Gentiles’; Saul and David); Chrysostom Hom. 19 (why not in Jerusalem or Damascus: that he alone should be the authentic narrator; companions ‘heard the voice of Paul’, the Lord ‘suffered them to be hearers of what was less important’), Hom. 21 (Tabitha's name matched her character, ‘as active and wakeful … as an antelope’; ‘first the life, then the strength’; Jairus's daughter taken by the hand; ‘the first dead person that he raises’); Calvin on 9:7 (narration ‘doth not in all points agree’ with ch. 22; heard the sound but did not discern who spake; ‘a dark and doubtful voice’; voice proceeded from no man but from God), read via a page summary of the CCEL text.",
+      "SECONDARY: the history of the KJV words in 9:5–6 (absent from Greek manuscripts at this place, found in Vulgate copies, put into printed Greek by Erasmus in 1516) from summaries quoting Metzger's Textual Commentary, not the book itself; the Language bullet says only that the SBL text lacks them and that they echo 26:14 and 22:10. Aretas IV's reign (about 9 BC–AD 40) and the debate over Nabataean control of Damascus, Simon's high priesthood about 139 BC (1 Macc 14–15), the conversion date (about AD 33–36), Tertullian's date (c. 207–208), the Recognitions' date and sources (Rufinus c. 400; older Greek Jewish-Christian material) and the common identification of the ‘enemy’ with Saul, Kohler's role as a Reform rabbi, Calvin's Acts vol. 1 date (1552), and the Book of Mormon page dates for Mosiah 27 (about 100 BC) and Alma 36 (about 74 BC) are standard reference facts, not checked against a primary page.",
+      "CLASH CHECK (grep content/, Dec 2026): daniel-010 notes the footnote link of Dan 10:7 to Acts 9:7 and Alma 36 in one clause; here Alma 36 and Mosiah 27 are the main treatment. psalms-053 uses Augustine on ‘why persecutest thou me’ (Christ in his members), so Augustine is not used for it here. john-003 uses Mosiah 27:24–26 for ‘born again’; here 27:8–24 for the persecutor's conversion. micah-003 cites D&C 121:38 only as a footnote. matthew-014 uses Aretas for Antipas's war (Ant. 18.5.1); here 2 Cor 11:32 for the Damascus escape. 1 Macc 15:21, War 2.20.2 and 7.8.7, Kohler's ‘Saul of Tarsus’, Recognitions 1.70–71, Tertullian AM 5.1, Chrysostom Hom. Acts 19 and 21, Calvin on Acts and D&C 18:9 for Paul's calling appear in no other content file. Joseph Smith–History 1:24–25 (acts-026's assignment) and the goads proverb of 26:14 (Euripides) are left to acts-026. Other Acts drafts present at finish (acts-004, -014, -016, -018) use other Chrysostom homilies and other Tertullian and Calvin passages; no overlap."
+    ]
+  }
+}

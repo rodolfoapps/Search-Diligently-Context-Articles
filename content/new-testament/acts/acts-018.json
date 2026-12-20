@@ -1,0 +1,233 @@
+{
+  "book": "Acts",
+  "chapter": 18,
+  "status": "draft",
+  "overview": "Paul leaves Athens for Corinth and lodges with Aquila and Priscilla, Jews lately expelled from Rome by Claudius, and works with them making tents. When Silas and Timothy arrive he testifies that Jesus is the Christ; opposed in the synagogue, he moves next door to the house of Justus, and the synagogue's ruler Crispus believes. A night vision tells him to keep speaking, and he stays eighteen months. Before the proconsul Gallio he is not even asked to answer. He shaves his head at Cenchrea for a vow and sails for Syria; at Ephesus Priscilla and Aquila teach the eloquent Apollos.\n\nListen to Gallio. He hears the charge as “a question of words and names, and of your law” (v. 15) and will not judge it. It is the first time in Acts that a Roman governor rules on a charge against Paul, and he treats it as a quarrel inside Judaism, not a crime (compare 23:29; 25:18–19).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, Paul's companion, by early tradition (Irenaeus, Against Heresies 3.14.1) and in Latter-day Saint reading; some scholars see an unnamed author of Luke and Acts. The “we” passages resume only at 20:5."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62, where Acts leaves Paul in Rome; most scholars date it about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "Gallio's year as proconsul of Achaia, fixed by an inscription at Delphi to about AD 51–52 (see Hermeneutics), places Paul's eighteen months at Corinth about AD 50–52. It is the firmest date in Paul's career."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL Greek text has Paul “pressed by the word” (v. 5), names his host Titius Justus (v. 7), lacks the clause about keeping the feast at Jerusalem (v. 21) and names Priscilla before Aquila in v. 26."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Corinth, refounded by Julius Caesar as a Roman colony in 44 BC and capital of the province of Achaia; Cenchrea was its harbor on the eastern gulf. Ephesus, Caesarea and Antioch follow (vv. 19–22)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "1 Thessalonians 3:6 (Timothy's return); 1 Corinthians 1:1, 12–16; 3:4–6; 16:12, 19; 2 Corinthians 1:19; 11:9; Romans 16:3–5. The Joseph Smith Translation makes no change here."
+    }
+  ],
+  "hermeneutics": "Nine fragments of a letter from the emperor Claudius, found at Delphi early in the twentieth century, name “Junius Gallio, my friend and proconsul.” The letter is dated by Claudius's twenty-sixth acclamation as imperator, which fell in AD 52. Proconsuls of a senatorial province such as Achaia normally served one year, taking office in early summer, so Gallio governed in 51–52, or less likely 52–53. Seneca, his younger brother, remembers that Gallio began to run a fever in Achaia and took ship at once, saying the illness was in the place, not his body (Moral Epistles 104.1). A one-year governor puts the trial of vv. 12–17 within a few months, and most chronologies of Paul's life are counted outward from it.\n\nCorinth was a Roman colony, its public inscriptions in Latin, and its governor heard cases in the open forum. Excavators have identified a raised stone speaking platform in the middle of the forum as the rostra, the *bēma* or “judgment seat” Luke names three times (vv. 12, 16, 17). The scene is public. Gallio throws out the case before Paul opens his mouth, and the crowd beats Sosthenes in front of the platform while the governor looks away. A Roman judge had wide discretion over charges that fell outside the criminal law, and Gallio uses it.\n\nJosephus describes a vow Bernice, the sister of Agrippa II, was keeping at Jerusalem in AD 66: people afflicted by sickness or other distress vowed to abstain from wine and shave their heads for thirty days before they offered sacrifices (War 2.15.1). Paul's shorn head at Cenchrea (v. 18) belongs to that world of private vows, though Luke does not say what Paul vowed or when the offering was brought. The Greek could even make Aquila the one who shaved; most readers take it of Paul. For the vow at the temple, see Acts 21:23–26 and Numbers 6.",
+  "breakdown": [
+    {
+      "range": "18:1-4",
+      "label": "Corinth: tentmaking with Aquila and Priscilla"
+    },
+    {
+      "range": "18:5-8",
+      "label": "Rejected in the synagogue; the house of Justus"
+    },
+    {
+      "range": "18:9-11",
+      "label": "Night vision: I have much people in this city"
+    },
+    {
+      "range": "18:12-17",
+      "label": "Before Gallio's judgment seat"
+    },
+    {
+      "range": "18:18-22",
+      "label": "Vow at Cenchrea; Ephesus, Caesarea and Antioch"
+    },
+    {
+      "range": "18:23",
+      "label": "Setting out again through Galatia and Phrygia"
+    },
+    {
+      "range": "18:24-28",
+      "label": "Apollos taught the way of God more perfectly"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence. The same words frame it: Paul testifies, and Apollos shows from the scriptures, that Jesus is the Christ.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "18:1-11",
+        "text": "Corinth: from the synagogue to the house next door"
+      },
+      {
+        "label": "2",
+        "ref": "18:12-17",
+        "text": "Gallio's judgment seat"
+      },
+      {
+        "label": "3",
+        "ref": "18:18-23",
+        "text": "The journey home and out again"
+      },
+      {
+        "label": "4",
+        "ref": "18:24-28",
+        "text": "Apollos at Ephesus and Corinth"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "That Jesus was Christ",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "18:5",
+            "text": "Paul “testified to the Jews that Jesus was Christ”"
+          },
+          "close": {
+            "ref": "18:28",
+            "text": "Apollos shows “by the scriptures that Jesus was Christ”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "18:6-17",
+            "text": "Paul opposed, protected and acquitted at Corinth"
+          },
+          {
+            "label": "B",
+            "ref": "18:18-27",
+            "text": "Paul leaves; Priscilla and Aquila prepare Apollos"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Jesus was Christ:** the Greek of v. 5 and v. 28 is the same five words (*einai ton christon Iēsoun*), once for Paul and once for Apollos, who waters what Paul planted (1 Corinthians 3:6).",
+      "**The judgment seat:** *bēma* comes three times (vv. 12, 16, 17), and Gallio is named three times. A ruler of the synagogue stands on each side of the trial: Crispus believes (v. 8), Sosthenes is beaten (v. 17).",
+      "**Jews and synagogue:** “Jew” or “Jews” comes ten times in the Greek and the synagogue four times (vv. 4, 7, 19, 26). Paul leaves it at Corinth (v. 7) and enters it again at Ephesus (v. 19)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "athens-corinth",
+      "ephesus"
+    ],
+    "notes": [
+      "The second journey, begun at 15:36, ends when Paul greets the church and goes down to Antioch (v. 22). Verse 23 starts the third with the same strengthening of disciples (14:22; 15:41), and Apollos's arrival at Ephesus (v. 24) opens the Ephesus section that runs through chapter 19.",
+      "**Looking back:** “from henceforth I will go unto the Gentiles” (v. 6) repeats 13:46 (see Acts 13), and the words about blood on their heads echo the watchman of Ezekiel 33:4. **Looking forward:** Paul's promise to return “if God will” (v. 21) is kept in 19:1, and his letters to Corinth name Crispus, Sosthenes and Apollos (1 Corinthians 1:1, 12–14)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 111",
+      "date": "revealed 6 August 1836",
+      "text": "The Latter-day Saint edition's footnote on “I have much people in this city” (v. 10) points to a revelation given at Salem, Massachusetts. Joseph Smith, Sidney Rigdon, Hyrum Smith and Oliver Cowdery had gone there from Kirtland, deep in debt, on a report of money to be had. No money came, but the revelation told them the Lord had many people in that city to be gathered in due time, much as Paul was told at Corinth.",
+      "cite": "Acts 18:10 footnote a; D&C 111:1–2 and heading"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 100 and 42",
+      "date": "revealed 1833 and 1831",
+      "text": "Two footnotes on Apollos point to modern revelations. Apollos, “mighty in the scriptures” (v. 24), is linked to Sidney Rigdon, promised in 1833 power to be mighty in expounding all scriptures as Joseph Smith's spokesman. The letter of commendation that went with Apollos to Achaia (v. 27) is linked to D&C 42:11, which lets no one preach unless the church knows he has authority and has been regularly ordained (for Apollos and John's baptism, see Acts 19).",
+      "cite": "Acts 18:24 footnote b; 18:27 footnote a; D&C 100:9–11; 42:11"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 30",
+      "date": "c. 76–74 BC by the record's dating; published 1830",
+      "text": "The charge against Paul, that he persuades men to worship God contrary to the law (v. 13), carries a footnote to the Book of Mormon story of Korihor. Under the Nephite judges “there was no law against a man's belief,” since such a law would set people on unequal grounds. Gallio reaches a similar line from Roman practice: he will judge wrongdoing, not words and names.",
+      "cite": "Acts 18:13 footnote a; Alma 30:7–11"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah Nazir",
+      "date": "compiled c. AD 200",
+      "text": "The rabbis asked what became of a nazirite vow kept outside the land of Israel. The house of Shammai required thirty more days in the land before the offerings; the house of Hillel required the whole term again. The Mishnah tells of Queen Helena of Adiabene, who kept a seven-year vow abroad and was made to repeat it in the land. If anything like these rules applied to Paul, a vow ended at Cenchrea still looked toward Jerusalem, the city he was hurrying to (v. 21).",
+      "cite": "m. Nazir 3:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, Antiquities",
+      "date": "c. AD 93",
+      "text": "Josephus tells of an earlier expulsion of Jews from Rome, under Tiberius in AD 19. Four Jewish swindlers took gifts from Fulvia, a noblewoman who had embraced Judaism, for the temple at Jerusalem and kept them, and Tiberius banished all the Jews, drafting four thousand for service in Sardinia. Josephus never mentions Claudius's expulsion, though Orosius later claimed him as a source for it (below).",
+      "cite": "Antiquities 18.3.5"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Preaching at Constantinople, Chrysostom says Gallio “seems to me to have been a sensible man,” since he refused a charge that touched no wrong done to the city. He takes the beaten Sosthenes to be a believer, the Sosthenes who joins Paul in greeting the Corinthians (1 Corinthians 1:1). On v. 18 he notes that Priscilla, “a woman also,” sails with Paul, and that he leaves the couple at Ephesus to teach.",
+      "cite": "Homilies on Acts 39, 40"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome and Augustine, letters",
+      "date": "c. AD 404–405",
+      "text": "Arguing that Peter and Paul both made allowances for Jewish believers, Jerome pressed Augustine with v. 18. Even if Paul circumcised Timothy out of fear, why did he grow his hair under a vow of his own and shave it at Cenchrea as the Nazarites did? Augustine answered that Paul kept such rites to show he did not condemn what God had once appointed as if it were idolatry, not because he thought them needed for salvation.",
+      "cite": "Augustine, Letter 75.9 (Jerome's Letter 112); Letter 82.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Orosius, History against the Pagans",
+      "date": "AD 417",
+      "text": "Orosius, a Spanish priest writing at Augustine's urging, is the first to date Claudius's edict: the emperor's ninth year, about AD 49, citing Josephus. He quotes Suetonius with the name as Christ (*Christo*) and admits he cannot tell whether Claudius meant to restrain Jews rioting against Christ or to expel Christians with them as members of a kindred religion. His date is still the usual one for Aquila's arrival “lately come from Italy” (v. 2).",
+      "cite": "Orosius, History 7.6.15–16"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Suetonius, Life of Claudius",
+      "date": "c. AD 121",
+      "text": "Among Claudius's acts the Roman biographer lists one line: since the Jews were constantly making disturbances at the instigation of Chrestus, he expelled them from Rome. Suetonius gives no date and seems to think Chrestus was in Rome. Many scholars read the name as a common misspelling of Christ and the disturbances as quarrels over Jesus in Rome's synagogues; others take Chrestus for an unknown agitator.",
+      "cite": "Claudius 25.4"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Cassius Dio, Roman History",
+      "date": "c. AD 230",
+      "text": "Dio, under the year AD 41, says the Jews of Rome had grown so many that removing them would cause a riot. So Claudius did not drive them out, but ordered them to keep their way of life and not hold meetings. Some scholars see two measures, a ban on meetings in 41 and the expulsion Acts reports later; others think Dio and Suetonius describe one decree.",
+      "cite": "Roman History 60.6.6"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Seneca, Natural Questions",
+      "date": "c. AD 62–64",
+      "text": "Seneca draws his brother Gallio as a man everyone loved too little and who hated flattery above all faults; no mortal, he writes, is as pleasant to one person as Gallio is to all. The portrait fits the governor of vv. 14–17, courteous to the accusers and unmoved by their case. Gallio later fell with his brother, dying under Nero.",
+      "cite": "Natural Questions 4a, preface 10–11"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book Acts",
+      "Latter-day Saint edition, Acts 18 heading and footnotes; D&C 22, 42, 100, 111 headings (churchofjesuschrist.org, Dec 2026)",
+      "Delphi (Gallio) inscription: Wikipedia ‘Delphi Inscription’ (FD III 4:286; SIG³ 801d), with reconstructed translation",
+      "Seneca, Moral Epistles 104.1 (Gummere, Wikisource); Natural Questions 4a praef. 10–11 (Latin, thelatinlibrary.com; paraphrased)",
+      "Josephus, Jewish War 2.15.1 (Whiston, Gutenberg 2850); Antiquities 18.3.5 (Whiston, Gutenberg 2848)",
+      "m. Nazir 3:6 (William Davidson edition, Sefaria API)",
+      "Chrysostom, Homilies on Acts 39–40 (NPNF 1/11, newadvent.org 210139, 210140); Augustine, Letters 75 and 82 (NPNF 1/1, newadvent.org 1102075, 1102082)",
+      "Orosius, Historiae adversus paganos 7.6.15–16 (Latin, thelatinlibrary.com; paraphrased)",
+      "Suetonius, Claudius 25.4 (Rolfe, LacusCurtius; Thomson/Forester, Gutenberg 6400); Cassius Dio 60.6.6 (Cary, LacusCurtius)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): 18:5 and 18:28 both εἶναι τὸν χριστὸν Ἰησοῦν; 18:5 συνείχετο τῷ λόγῳ (KJV ‘in the spirit’); 18:7 Τιτίου Ἰούστου; 18:21 lacks ‘I must by all means keep this feast that cometh in Jerusalem’; 18:26 Πρίσκιλλα καὶ Ἀκύλας (KJV ‘Aquila and Priscilla’), 18:18 Priscilla first, 18:2 Aquila first; βῆμα 3x (18:12, 16, 17); Γαλλίων 3x (18:12, 14, 17); ἀρχισυνάγωγος 18:8, 17; Ἰουδαῖος 10x in 8 verses (18:2 ×2, 4, 5, 12, 14 ×2, 19, 24, 28); συναγωγή 4x (18:4, 7, 19, 26); στηρίζω 18:23.",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 18:1–28; 13:46; 14:22; 15:41; 19:1; 21:23–26; 23:29; 25:18–19; Ezekiel 33:4; Numbers 6:18; 1 Thessalonians 3:6; 1 Corinthians 1:1, 12–16; 3:4–6; 16:12, 19; 2 Corinthians 1:19; 11:9; Romans 16:3–5; D&C 42:11; 100:9–11; 111:1–11; Alma 30:7.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 18 heading ‘Being rejected by the Jews, Paul turns to the Gentiles…’; footnotes 6a Matt 10:14, Acts 13:51, D&C 24:15, 60:15; 6b Ezek 33:4; 10a D&C 111:2 (2–11); 13a Alma 30:7 (7–11); 15a Acts 23:29; 18a TG Vow; 24b D&C 100:11; 25d Acts 19:3; 27a D&C 42:11. No JST footnote in Acts 18. D&C 111 heading (Salem, 6 Aug 1836; debt from the Kirtland Temple and Missouri; Joseph Smith, Sidney Rigdon, Hyrum Smith, Oliver Cowdery; no money forthcoming); D&C 100 heading (Perrysburg, 12 Oct 1833); D&C 42 heading (9 and 23 Feb 1831); Alma 30 heading ‘About 76–74 B.C.’",
+      "VERIFIED (online texts, Dec 2026): Seneca Ep. 104.1 (Gummere: ‘my master Gallio's words, when he began to develop a fever in Achaia and took ship at once, insisting that the disease was not of the body but of the place’; Wikisource note: elder brother, born Annaeus Novatus, adopted by L. Junius Gallio, proconsul 51–52); NQ 4a praef. 10–11 (Latin: ‘Gallionem … quem nemo non parum amat’; hated flattery; ‘nemo mortalium uni tam dulcis est quam hic omnibus’); War 2.15.1 (Bernice's vow: afflicted vow, abstain from wine and shave the head thirty days before sacrifices); m. Nazir 3:6 (vow outside the land; Shammai thirty days, Hillel from the beginning; Helena's seven years, 21 in all, R. Yehuda 14); Ant. 18.3.5 (four Jews, Fulvia, Tiberius banished all Jews, 4,000 to Sardinia); Chrysostom Hom. 39 (‘This Gallio seems to me to have been a sensible man’; Sosthenes ‘evidently a believer … always present with Paul’; 1 Cor 1:14 Crispus), Hom. 40 (‘lo, a woman also’; left at Ephesus ‘that they should teach’; vow a Jewish custom); Augustine Letter 75.9 = Jerome (Acts 18:18; hair grown under a vow and shaved at Cenchrea as the Nazarites); Letter 82.8 (Augustine: Paul's design was to prevent men believing he condemned the former rites as idolatry, not to imply salvation by them); Orosius 7.6.15–16 (Latin: ninth year, ‘Iosephus refert’; Suetonius quoted as ‘impulsore Christo’; cannot tell whether Jews rioting against Christ were restrained or Christians expelled too ‘uelut cognatae religionis homines’); Suetonius Claud. 25.4 (Rolfe: ‘Since the Jews constantly made disturbances at the instigation of Chrestus, he expelled them from Rome’); Dio 60.6.6 (Cary: ‘he did not drive them out, but ordered them … not to hold meetings’; book 60 covers AD 41).",
+      "VERIFIED (secondary only): Gallio inscription (nine fragments; ‘L. Junius Gallio, my friend and proconsul’; 26th acclamation, AD 52) from Wikipedia's reconstructed text, not an epigraphic edition; one-year proconsular terms beginning about midsummer, and the 51–52 vs 52–53 options, are standard scholarly reckoning; Corinth refounded 44 BC, Latin public inscriptions, the forum rostra identified as the bēma, governors' discretion in cases extra ordinem (Sherwin-White's thesis, stated generally); scholarly views on Chrestus and on Dio and Suetonius as one or two measures; ‘the Greek could make Aquila the one who shaved’ (grammatical ambiguity of κειράμενος, noted by many commentators); Gallio's death under Nero (Tacitus Ann. 15.73 and Dio 62.25, not checked directly).",
+      "CLASH CHECK (grep content/, Dec 2026): no file uses the Gallio inscription, Seneca on Gallio, Suetonius Claud. 25.4, Dio 60.6.6, Orosius, War 2.15.1, Ant. 18.3.5, m. Nazir 3:6, Chrysostom's Homilies on Acts 39–40, Augustine Letter 82, D&C 111, D&C 100:11, D&C 42:11 or Alma 30:7. numbers-006 and numbers-030 cite Acts 18:18 only as an example of a vow, with m. Nazir 1:2–3 (not used here). ezekiel-003 owns Acts 18:6 with the watchman (D&C 88:81); here one clause on Ezekiel 33:4 from the footnote. mark-013 and proverbs-016 use D&C 100:5–8 for speaking in the hour; here D&C 100:9–11 for Sidney Rigdon and the scriptures, a different verse and point. Jerome's Letter 112 (Augustine 75) is used in john-009 (§13), 2-chronicles-026 (§2) and jonah-004 (§22) for other sections; §9 on Acts 18:18 is used only here. Apollos and John's baptism are left to acts-019 (one clause and pointer here). Other Acts drafts checked before finishing (acts-004, -009, -010, -014, -015, -016, -017, -020): acts-015 uses Augustine Letters 28.3, 75.3–8 and 82.22 for Peter at Antioch and notes this file's 75.9 and 82.8 for the vow; acts-017 uses Chrysostom Hom. 38 (here 39–40); acts-004 uses D&C 42 for consecration (42:30–39), not 42:11. None uses Gallio, Claudius's edict, Suetonius, Dio, Orosius, Seneca, m. Nazir or D&C 111.",
+      "REVIEWER NOTE: the Overview's ‘first time in Acts that a Roman governor rules on a charge against Paul’ counts Sergius Paulus (13:7–12) as a hearer, not a judge, and the Philippian magistrates (16:20–39) as city officials. Chrysostom is cited for both homilies 39 and 40 in one entry."
+    ]
+  }
+}

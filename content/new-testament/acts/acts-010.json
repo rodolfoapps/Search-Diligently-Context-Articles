@@ -1,0 +1,234 @@
+{
+  "book": "Acts",
+  "chapter": 10,
+  "status": "draft",
+  "overview": "At Caesarea a devout Roman centurion, Cornelius, sees an angel at the ninth hour and is told to send to Joppa for Peter. The next day at noon Peter, hungry on a rooftop, sees a great sheet let down full of animals and hears, “Rise, Peter; kill, and eat.” While he puzzles, the messengers arrive, and the Spirit tells him to go. In Cornelius's house he says God has shown him to call no man common or unclean, and he tells of Jesus' ministry, death and resurrection. Before he finishes, the Holy Ghost falls on the Gentile listeners, and he has them baptized.\n\nNotice the interruption. Peter is still speaking when the Spirit falls (v. 44). At Pentecost baptism came first and the gift was promised after it (2:38), and in Samaria the Spirit came through the apostles' hands after baptism (8:16–17). Here God acts first, and Peter can only ask who could forbid water (v. 47).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Unnamed in the book; Luke, Paul's companion, by early tradition (Irenaeus, Against Heresies 3.14.1) and in Latter-day Saint reading. Many scholars treat the author as unknown."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "No Joseph Smith Translation change. At Nauvoo on 20 March 1842 Joseph Smith taught from vv. 44–48 that Cornelius received the Holy Ghost before baptism but its gift only after."
+    },
+    {
+      "label": "Date of events",
+      "text": "Between Saul's conversion (about AD 33–36) and the death of Herod Agrippa I in AD 44 (12:23); Acts gives no year. The story spans four days (v. 30)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Peter's sentence at v. 36 breaks off and starts again, as the KJV's parentheses show. The SBL Greek text lacks “fasting” (v. 30) and “he shall tell thee what thou oughtest to do” (v. 6), and reads “men” without “three” (v. 19)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Caesarea, Herod's harbor city and the seat of the Roman governors, and Joppa, about thirty miles south along the coast, where Peter lodges with Simon the tanner by the sea (v. 6)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Peter retells the vision and the Spirit's coming at Jerusalem (11:4–17) and at the council (15:7–9). Leviticus 11 and Mark 7:18–19 bear on the food question (see Leviticus 11)."
+    }
+  ],
+  "hermeneutics": "Cornelius belongs to a known type: Gentiles drawn to Israel's God without becoming Jews. Josephus boasts that there is no city, Greek or barbarian, where the Sabbath rest has not reached, and where Jewish fasts, lamps and food laws are not kept, along with the charitable sharing of goods (Against Apion 2.40). A later inscription from Aphrodisias in Asia Minor lists *theosebeis*, “God-fearers,” apart from Jews and proselytes. Cornelius prays always and gives much alms (v. 2), yet stays uncircumcised.\n\nThe sharper line was the table. In Jubilees, written in the 2nd century BC, Abraham charges Jacob, “Separate thyself from the nations, and eat not with them” (22:16). Peter states the same reserve: it is unlawful for a Jew to keep company with or come in to one of another nation (v. 28; see Matthew 8 for the Mishnah's rule on Gentile houses). When he returns, the complaint is not about baptism but about the meal: “Thou wentest in to men uncircumcised, and didst eat with them” (11:3).\n\nPeter's host matters too. The Mishnah, compiled about AD 200, groups a tannery with animal carcasses and graves: all must stand fifty cubits outside a town, and Rabbi Akiva would allow a tannery on any side but the west, where the wind would carry the smell in (Bava Batra 2:9). Simon the tanner's house is twice placed “by the sea side” (vv. 6, 32). Peter is already lodging with a man whose trade handled hides when the voice tells him to kill and eat.",
+  "breakdown": [
+    {
+      "range": "10:1-8",
+      "label": "Cornelius's vision at the ninth hour"
+    },
+    {
+      "range": "10:9-16",
+      "label": "Peter's rooftop vision: kill and eat, three times"
+    },
+    {
+      "range": "10:17-23",
+      "label": "The messengers at the gate; the Spirit says go"
+    },
+    {
+      "range": "10:24-33",
+      "label": "Peter enters the centurion's house"
+    },
+    {
+      "range": "10:34-43",
+      "label": "Peter's sermon: God no respecter of persons"
+    },
+    {
+      "range": "10:44-48",
+      "label": "The Holy Ghost falls on Gentiles; they are baptized"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, built on two visions that are told and retold.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "10:1-8",
+        "text": "Cornelius's vision"
+      },
+      {
+        "label": "2",
+        "ref": "10:9-23",
+        "text": "Peter's vision and the messengers"
+      },
+      {
+        "label": "3",
+        "ref": "10:24-33",
+        "text": "The meeting in Caesarea"
+      },
+      {
+        "label": "4",
+        "ref": "10:34-43",
+        "text": "Peter's sermon"
+      },
+      {
+        "label": "5",
+        "ref": "10:44-48",
+        "text": "The Spirit and the water"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Two visions, two praying men",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "10:3",
+              "text": "About the ninth hour, at prayer"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "10:9",
+              "text": "About the sixth hour, at prayer"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "10:4",
+              "text": "“What is it, Lord?”"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "10:14",
+              "text": "“Not so, Lord”"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "10:5",
+              "text": "Send men to Joppa"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "10:20",
+              "text": "Go with them, doubting nothing"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Told and retold:** Cornelius's vision is narrated (vv. 3–6), reported by his men (v. 22) and told again by Cornelius (vv. 30–32); Peter tells it a fourth time in 11:13–14. The men add that he is of good report among the Jews, and Cornelius adds that the angel was a man in bright clothing.",
+      "**Common and unclean:** *koinos* and *akathartos* each come twice, first of food (v. 14) and then of people (v. 28), with the verb “call common” between them (v. 15).",
+      "**Fearing God:** Cornelius is one who fears God (vv. 2, 22), and Peter's sermon turns on the same word: in every nation he that fears him is accepted (v. 35)."
+    ]
+  },
+  "unit": {
+    "current": "peter-cornelius",
+    "notes": [
+      "The section runs from Peter's tour at 9:32 to the Jerusalem believers' verdict that God has granted the Gentiles repentance unto life (11:18). Chapter 10 holds the event and 11:1–18 its defense, where Peter tells the vision again and recalls the Lord's word about baptism with the Holy Ghost (11:16).",
+      "**Looking backward and forward:** Jonah sailed from the same Joppa to flee a mission to Gentiles (Jonah 1:3; see Jonah 1). At the council Peter recalls that God chose his mouth for the Gentiles and put no difference between them and Israel (15:7–9)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, discourse at Nauvoo",
+      "date": "20 March 1842",
+      "text": "Speaking on a Sunday when a two-year-old girl, Marian Lyon, lay dead before the congregation, Joseph Smith turned to baptism and used Cornelius to separate two things. Cornelius received the Holy Ghost before he was baptized as “the convincing power of God unto him” of the gospel's truth, but he could not receive the gift of the Holy Ghost until after baptism. Had he refused the ordinances, Joseph Smith said, the Holy Ghost that convinced him would have left him. Latter-day Saints draw on this distinction between the Holy Ghost and its gift to read v. 44 beside 2:38.",
+      "cite": "Discourse, 20 March 1842, as reported by Wilford Woodruff, journal p. 137 (Joseph Smith Papers)"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Helaman 5 and 3 Nephi 9",
+      "date": "about 30 BC; AD 34; published 1830",
+      "text": "The Book of Mormon has its own scene of outsiders filled with the Spirit before any baptism is told. In a prison in the land of Nephi about three hundred Lamanites, encircled by a pillar of fire, feel the Holy Spirit enter their hearts, speak marvelous words, and see angels minister to them. Later the voice of Christ says these Lamanites were baptized with fire and with the Holy Ghost at their conversion, “and they knew it not.” As at Caesarea, the outpouring falls on people the believers had counted as outsiders and convinces the rest.",
+      "cite": "Helaman 5:43–50; 3 Nephi 9:20"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 112",
+      "date": "23 July 1837",
+      "text": "A revelation to Thomas B. Marsh, president of the Twelve, opens with the angel's words to Cornelius turned to a new hearer: the Lord has heard his prayers, and “thine alms have come up as a memorial before me.” His alms count on behalf of the Twelve, who are to carry the Lord's name to all nations, kindreds, tongues and people. The phrase that sent Peter to a Gentile house here belongs to the mission that sends the apostles abroad.",
+      "cite": "D&C 112:1; Acts 10:4, 31"
+    },
+    {
+      "group": "jewish",
+      "source": "Kaufmann Kohler, Jewish Encyclopedia",
+      "date": "1905",
+      "text": "Kohler's article on Peter reads the Cornelius story as a window on the first Jewish believers in Jesus. Peter's vision, in which he is told to eat the food of the heathen to win a Gentile, seems to him to reflect an early split in that community over concessions to “proselytes of the gate,” Gentiles attached to Judaism without full conversion. He sets the story beside the council of Acts 15, where James's side insists on the Noachian laws as the condition for admitting such converts.",
+      "cite": "Jewish Encyclopedia, “Simon Cephas,” Head of the Church"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Against teachers who set the God of the law apart from the Father of Jesus, Irenaeus takes Peter's words at Caesarea as a sample of what the apostles preached. The voice that called clean what God had cleansed came, he says, from the same God who had distinguished clean and unclean through the law and now purified the Gentiles through his Son's blood. Cornelius already feared that God; what he lacked was knowledge of the Son, so Peter goes on to tell of Jesus of Nazareth (vv. 36–38).",
+      "cite": "Against Heresies 3.12.7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Against Celsus",
+      "date": "c. AD 248",
+      "text": "Answering the pagan Celsus, who said Jewish believers had deserted the law of their fathers, Origen replies that Jewish converts still lived by it, and so did Peter for a long time. The rooftop vision shows Peter still keeping the rules on clean and unclean animals, he says, and still needing a vision before he would share the word with Cornelius. He sets the scene beside Galatians 2, where Peter later drew back from eating with Gentiles at Antioch.",
+      "cite": "Against Celsus 2.1"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom sets the two conversions side by side: when Paul was to be brought over there was no angel but the Lord himself, while the chief of the apostles is fetched to Cornelius. He praises the centurion for caring for the soldiers of his household as well as his family. Peter commands the water only once he has cleared himself, Chrysostom says, and when he defends himself at Jerusalem (11:17) his plea is in effect “God baptized them, not I.”",
+      "cite": "Homilies on Acts 22, 24"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, On Christian Doctrine",
+      "date": "c. AD 397",
+      "text": "In his preface Augustine warns readers not to wait for teaching straight from heaven. Paul, struck down by the voice of God, was still sent to a man for the sacraments, and Cornelius, though an angel announced that his prayers were heard, was “handed over to Peter for instruction.” God could have done everything through angels, he says, but chose to make human beings the ministers of his word to one another.",
+      "cite": "On Christian Doctrine, Preface 6"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Acts",
+      "date": "1552",
+      "text": "Calvin asks how Cornelius's prayers and alms could please God before he knew Christ. Prayer obtains nothing, he answers, unless faith goes before it, so Cornelius must already have heard something of the promised Mediator and stood with the old fathers who hoped for a Redeemer not yet revealed. His alms were accepted by God's mercy, not as merits that earned him faith, a reading that comes close to Irenaeus's.",
+      "cite": "Commentary on Acts, on 10:1–6"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py --book Acts",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Acts 10 heading and footnotes; D&C 112 heading (churchofjesuschrist.org)",
+      "Discourse, 20 March 1842, as Reported by Wilford Woodruff, p. 4 of the JSP transcript (journal p. 137), josephsmithpapers.org",
+      "Josephus, Against Apion 2.40 (Project Gutenberg 2849), trans. Whiston",
+      "Jubilees 22, trans. R. H. Charles, pseudepigrapha.com/jubilees/22.htm",
+      "Mishnah Bava Batra 2:9 (Sefaria, William Davidson edition)",
+      "Kaufmann Kohler, ‘Simon Cephas’, Jewish Encyclopedia (1905), jewishencyclopedia.com/articles/13739-simon-cephas",
+      "Irenaeus, Against Heresies 3.12.7 and 3.14.1 (newadvent 0103312, 0103314); Origen, Against Celsus 2.1 (newadvent 04162); Chrysostom, Homilies on Acts 22 and 24 (newadvent 210122, 210124); Augustine, On Christian Doctrine, Preface 6 (newadvent 12020)",
+      "Calvin, Commentary on Acts, vol. 1, on 10:1–6 (ccel.org/ccel/calvin/calcom36.xvii.i.html)",
+      "Aphrodisias inscription (Reynolds and Tannenbaum, Jews and Godfearers at Aphrodisias, 1987) — secondary only"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): 10:6 ends παρὰ θάλασσαν (no ‘he shall tell thee what thou oughtest to do’); 10:30 ἤμην τὴν ἐνάτην προσευχόμενος (no ‘fasting’); 10:19 Ἰδοὺ ἄνδρες ζητοῦντές σε (no ‘three’); 10:32 ends παρὰ θάλασσαν; 10:36 τὸν λόγον ὃν ἀπέστειλεν … οὗτός ἐστιν πάντων κύριος; κοινός 10:14, 28; ἀκάθαρτος 10:14, 28; κοινόω 10:15; φοβέομαι 10:2, 22, 35; ὅραμα 10:3, 17, 19; ἐλεημοσύνη 10:2, 4, 31; ἐπιπίπτω 10:44; βυρσεύς 10:6, 32.",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 10:1–48; 2:38; 8:15–17; 11:2–5, 13–18; 12:23; 15:7–9; Galatians 2:11–12; Jonah 1:3; Mark 7:18–19; Helaman 5:43–50; 3 Nephi 9:20; D&C 112:1; 1:35; 38:16; 1 Nephi 17:35; 2 Nephi 26:33.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 10 heading ‘An angel ministers to Cornelius—Peter, in a vision, is commanded to take the gospel to the Gentiles…’; no JST footnotes in the chapter; footnotes include 14 Lev 11:2; 15 Lev 20:25, Acts 11:9, 1 Ne 17:35; 26 Rev 19:10, D&C 20:19; 28 2 Ne 26:33, Hel 3:28; 34 D&C 1:35, 38:16. D&C 112 heading ‘at Kirtland, Ohio, July 23, 1837’ to Thomas B. Marsh.",
+      "VERIFIED (online texts, Dec 2026): JSP Woodruff report of 20 March 1842 (‘Cornelius received the Holy Ghost before he was Baptized which was the convincing power of God unto him of the truth of the gospel, but he could not receive the gift of the Holy Ghost untill after he was Baptized’; the Holy Ghost ‘would have left him’ had he not taken the ordinances; occasion: death of two-year-old Marian Lyon, body presented in the assembly); Against Apion 2.40 (no city of Grecians or barbarians whither the seventh-day rest hath not come; fasts, lamps, food prohibitions; ‘charitable distribution of our goods’); Jubilees 22 (‘Separate thyself from the nations, And eat not with them’); m. Bava Batra 2:9 (carcasses, graves and a tannery fifty cubits from the city; R. Akiva: any side except the west); Kohler, JE ‘Simon Cephas’ (Cornelius story, Peter told in a vision to partake of the food of the heathen, ‘seems to indicate an early split in the Judæo-Christian Church’; concessions to ‘the proselytes of the gate’; council presided over by James insisting on the Noachian laws); Irenaeus AH 3.12.7 (God who through the law distinguished clean and unclean purified the Gentiles through the blood of his Son; ‘The knowledge of the Son was, however, wanting to him’) and 3.14.1 (Luke inseparable from Paul, the ‘we’ of Acts 16); Origen CC 2.1 (Jewish converts have not deserted the law; Peter ‘seems to have observed for a considerable time the Jewish observances’; needed a vision to communicate to Cornelius; Galatians 2, Peter separated from Gentiles); Chrysostom Hom. 22 (‘When Paul was to be brought over, there is no angel, but the Lord Himself’; chief Apostle brought to these Gentiles; careful of his soldiers also) and Hom. 24 (‘God baptized them, not I’; commands baptism after he has cleared himself; before baptism they received the Spirit); Augustine DDC Preface 6 (Paul sent to a man to receive the sacraments; Cornelius ‘was yet handed over to Peter for instruction’; God chose men as ministers of his word); Calvin on 10:1–6 (prayer obtains nothing unless faith goes before; Cornelius had heard of the Mediator, among the old fathers; alms accepted by mercy), read via a page summary of the CCEL text.",
+      "SECONDARY: the Aphrodisias inscription (theosebeis listed separately from Jews and proselytes; date disputed, 3rd century or later) from summaries of Reynolds and Tannenbaum (1987) and the dating debate; Jubilees' 2nd-century BC date and Charles's verse number 22:16 (the online page does not number verses clearly); Caesarea as Herod's harbor and the governors' seat, and the Joppa–Caesarea distance (about thirty miles); the Helaman 5 page date (about 30 BC); the Augustine (c. 397), Origen (c. 248) and Irenaeus (c. 180) dates; Calvin's Acts vol. 1 (1552); Kohler's role. The ‘Italian band’ (Cohors II Italica, attested in Syria by AD 69) was considered for Setting and left out as uncertain.",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-008 uses m. Oholot 18:7 with Acts 10:28; here only a pointer (‘see Matthew 8’) and Jubilees 22:16 instead. leviticus-011 retells Peter's vision and Mark 7:19; here a pointer in Parallel accounts. john-012 uses Antiquities 14.7.2 (‘those that worshipped God’), and acts-016 (another writer's draft) uses Antiquities 20.2.4 (Izates), so both were dropped here in favour of Against Apion 2.40; acts-015 (another writer's draft) uses Juvenal 14.96–106 for Gentiles approaching Judaism by degrees, so it was dropped here too. john-003 uses Chrysostom's Homilies on John 25 for Acts 10:47; here Homilies on Acts 22 and 24. deuteronomy-010 and 1-samuel-002 use ‘no respecter of persons’ and 10:35 with 1 Nephi 17:35; jonah-004 uses 2 Nephi 26:33; none of these is used here. jonah-001 holds the Joppa link to Jonah; here a forward/backward pointer only. psalms-146 holds Midrash Tehillim 146:4 on clean animals; not used. psalms-009 holds Tosefta Sanhedrin 13:2 (righteous Gentiles); not used. psalms-034 cites 3 Nephi 9:20 for the broken heart; here for the Lamanites' unknowing baptism of fire. The 20 March 1842 discourse, D&C 112:1, Helaman 5:43–50, Kohler's ‘Simon Cephas’, Irenaeus 3.12.7 (judges-011's ‘3.12.78’ is Ambrose), Origen CC 2.1, Augustine DDC Preface 6 and Against Apion 2.40, Jubilees 22 and m. Bava Batra 2:9 appear in no other content file. acts-011 will share Peter's retelling (11:1–18) and may draw on Chrysostom Hom. 24 for it; this file uses that homily only for 10:47–48."
+    ]
+  }
+}

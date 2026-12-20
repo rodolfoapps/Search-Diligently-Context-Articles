@@ -1,0 +1,236 @@
+{
+  "book": "Acts",
+  "chapter": 15,
+  "status": "draft",
+  "overview": "Teachers from Judea tell the believers at Antioch that without circumcision they cannot be saved. After sharp dispute the church sends Paul and Barnabas to the apostles and elders at Jerusalem, where believing Pharisees press the same demand. Peter recalls how God gave the Holy Ghost to Gentiles through his preaching, Barnabas and Paul tell of signs among them, and James proposes that Gentile believers only abstain from idol offerings, fornication, things strangled and blood. A letter carried by Judas and Silas brings joy at Antioch. Later Paul and Barnabas quarrel over John Mark and part, Barnabas for Cyprus, Paul with Silas through Syria and Cilicia.\n\nNotice the order of James's argument. He starts from what Simeon, that is Peter, has told: God visited the Gentiles “to take out of them a people for his name.” Only then does he add that “the words of the prophets” agree (vv. 14–15). The event comes first, and Scripture confirms it.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, Paul's companion, by early tradition (Irenaeus, Against Heresies 3.14.1) and in Latter-day Saint reading; many scholars see an unnamed author using sources."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "A revelation dated 1830 says that in the apostles' days a “great contention” arose over the law of circumcision (D&C 74:2–3)."
+    },
+    {
+      "label": "Date of events",
+      "text": "The council is usually dated about AD 48–49, between the first and second journeys; the second journey begins at v. 36."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text lacks v. 34 and, in v. 24, the words “saying, Ye must be circumcised, and keep the law.” In v. 33 it reads “to those who sent them” for “unto the apostles.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Antioch in Syria and Jerusalem, by way of Phenice and Samaria (v. 3). The letter goes to Gentile believers in Antioch, Syria and Cilicia (v. 23)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Galatians 2:1–10, a Jerusalem meeting with James, Cephas and John, and 2:11–14, Paul's clash with Peter at Antioch (see Hermeneutics). The decree recurs in 16:4 and 21:25."
+    }
+  ],
+  "hermeneutics": "Romans knew that Gentiles drew near to Judaism by degrees. Juvenal, early in the 2nd century, mocks a father who reveres the Sabbath and keeps from pork, and sons who go further: “in time they take to circumcision” and keep the law handed down by Moses (Satires 14.96–106). Only that last step made a man a full proselyte. The men from Judea (v. 1) and the believing Pharisees (v. 5) ask Gentile believers to take it. James's answer leaves them nearer the father's place, keeping a few rules without circumcision (vv. 19–20).\n\nThe four abstentions follow laws that Leviticus 17–18 lays on “the stranger” living among Israel as well as on Israelites: no sacrifice to other gods, no eating of blood, no meat from an animal whose blood was not poured out, and no forbidden unions (Leviticus 17:8, 10, 13; 18:26; see Leviticus 17). James's remark that Moses is read in every city each sabbath (v. 21) suggests the rules let Gentile and Jewish believers share a table. The rabbinic laws for all Noah's descendants (see Genesis 9) cover wider ground; the decree asks for less and centers on food and sex.\n\nPaul tells of his own visit to Jerusalem with Barnabas and Titus in Galatians 2:1–10. He met privately with James, Cephas and John, Titus was not compelled to be circumcised, and the leaders “added nothing” to him but asked that he remember the poor. Most scholars, with J. B. Lightfoot (1865), take this as Paul's view of the council, though he names no decree. W. M. Ramsay (1895) and others identify it with the famine visit of Acts 11:30, which would put Galatians before the council; some think Luke has joined two meetings into one.",
+  "breakdown": [
+    {
+      "range": "15:1-5",
+      "label": "Circumcision demanded; the question goes up to Jerusalem"
+    },
+    {
+      "range": "15:6-11",
+      "label": "Peter: no difference, saved through grace"
+    },
+    {
+      "range": "15:12",
+      "label": "Barnabas and Paul tell of signs among Gentiles"
+    },
+    {
+      "range": "15:13-21",
+      "label": "James: the prophets agree; four abstentions"
+    },
+    {
+      "range": "15:22-29",
+      "label": "The letter: it seemed good to the Holy Ghost"
+    },
+    {
+      "range": "15:30-35",
+      "label": "Antioch rejoices; Judas and Silas exhort"
+    },
+    {
+      "range": "15:36-41",
+      "label": "Paul and Barnabas part over John Mark"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, and Peter's speech closes the question the chapter opens with.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "15:1-5",
+        "text": "The dispute at Antioch and Jerusalem"
+      },
+      {
+        "label": "2",
+        "ref": "15:6-21",
+        "text": "The assembly: Peter, Barnabas and Paul, James"
+      },
+      {
+        "label": "3",
+        "ref": "15:22-35",
+        "text": "The letter and its reception"
+      },
+      {
+        "label": "4",
+        "ref": "15:36-41",
+        "text": "The parting of Paul and Barnabas"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Cannot be saved / shall be saved",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "15:1",
+            "text": "“Except ye be circumcised … ye cannot be saved”"
+          },
+          "close": {
+            "ref": "15:11",
+            "text": "“Through the grace … we shall be saved, even as they”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "15:5",
+            "text": "Circumcise them and command them to keep the law"
+          },
+          {
+            "label": "B",
+            "ref": "15:7-9",
+            "text": "God gave them the Holy Ghost and put no difference"
+          },
+          {
+            "label": "C",
+            "ref": "15:10",
+            "text": "Why put a yoke on the disciples' neck?"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Saved:** *sōthēnai* comes only at v. 1 and v. 11. The men from Judea make Gentiles become like Jews to be saved; Peter has Jews saved like Gentiles, “even as they.” These are his last words in Acts.",
+      "**It seemed good:** *edoxen* comes three times: to the apostles and elders with the whole church (v. 22), to the assembly “with one accord” (v. 25), and to the Holy Ghost “and to us” (v. 28). “Apostles and elders” come together five times (vv. 2, 4, 6, 22, 23).",
+      "**The list, twice:** James's order runs idols, fornication, strangled, blood (v. 20); the letter's runs idol offerings, blood, strangled, fornication (v. 29), the order Acts 21:25 keeps."
+    ]
+  },
+  "unit": {
+    "current": [
+      "council",
+      "macedonia"
+    ],
+    "notes": [
+      "The council (15:1–35) answers the question the mission to the Gentiles raised (14:27) and ends with Paul and Barnabas back at Antioch (v. 35), closing the section that began there in 13:1. Verses 36–41 open the second journey; Barnabas is not named again in Acts after v. 39.",
+      "**Looking back and forward:** Peter's speech recalls Cornelius (10:44–48; 11:15–18), and James quotes Amos 9:11–12 in its Greek form (see Amos 9). Paul delivers the decrees to the cities of the first journey (16:4), and James repeats them to him in Jerusalem years later (21:25)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 74",
+      "date": "1830",
+      "text": "A revelation explaining 1 Corinthians 7:14 says that in the apostles' days the law of circumcision was kept among all the Jews who did not believe the gospel, and “there arose a great contention among the people” over it. The contention it describes was in the home: unbelieving husbands wanted their children circumcised and brought under the law of Moses, a law already fulfilled. Leviticus 12 takes up its teaching on little children; the edition's footnote on v. 24 adds Mormon's word that in Christ the law of circumcision is done away.",
+      "cite": "D&C 74:2–4; Acts 15:24 footnote; Moroni 8:8"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "1979",
+      "text": "The footnote on “Gentiles” in v. 14 points to Abraham 2:10, where all who receive the gospel are called after Abraham's name and counted his seed (see Isaiah 44). The one on “residue” in v. 17 points to Mormon's sermon, in which angels prepare the way for the residue of men to have faith in Christ. The footnote on “one accord” in v. 25 cites the Topical Guide on common consent, the Latter-day Saint practice of sustaining decisions by the members' vote.",
+      "cite": "Acts 15:14, 17, 25 footnotes; Abraham 2:10; Moroni 7:32"
+    },
+    {
+      "group": "jewish",
+      "source": "Book of Jubilees",
+      "date": "2nd century BC",
+      "text": "Two centuries before the council, Jubilees has Noah command his grandsons to observe righteousness, cover their shame, bless their Creator, honor father and mother, love their neighbor and guard their souls “from fornication and uncleanness and all iniquity.” He then warns that whoever eats the blood of any flesh will be destroyed from the earth. Like the decree, this rule for Noah's descendants singles out fornication and blood without requiring circumcision of them.",
+      "cite": "Jubilees 7:20, 28–31 (trans. Charles)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yevamot",
+      "date": "baraita of the late 1st–2nd century; compiled c. AD 500",
+      "text": "The rabbis went on debating what makes a Gentile a Jew. In a teaching from the generation after the council, Rabbi Eliezer counts a convert who was circumcised but not immersed, as the patriarchs were circumcised; Rabbi Joshua counts one who immersed but was not circumcised, as the matriarchs immersed. The Sages require both, but Rabbi Joshua's view shows that circumcision's place in conversion could still be argued.",
+      "cite": "b. Yevamot 46a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus retells the council to show that the apostles knew no God but the God of the law. The apostles who were with James, he says, “allowed the Gentiles to act freely,” while they themselves kept the customs of the law, as Peter's withdrawal at Antioch shows (Galatians 2:12). His text of the decree lacks things strangled and adds a negative form of the golden rule, a reading of the Western text (see Acts 8).",
+      "cite": "Against Heresies 3.12.14–15"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On Modesty",
+      "date": "c. AD 210–220",
+      "text": "Tertullian, by then a Montanist, uses the decree to argue that the church cannot pardon adultery. The apostles freed the Gentiles from the many burdens to bind them to abstinence from the worst, and they set fornication between idolatry and blood, which he reads as human blood, that is, murder. Sins so carefully singled out, he concludes, were never meant to be forgiven (Leviticus 17 notes his different use of the blood rule in the Apology).",
+      "cite": "On Modesty 12"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Against Celsus",
+      "date": "c. AD 248",
+      "text": "Origen gives a reason for each of the food rules the council named. Meat offered to idols is sacrificed to demons, and a man of God must not share the table of demons. Strangled animals still have their blood in them, and blood, he says, is reported to be the food of demons, so eating it might let such spirits feed alongside the eater.",
+      "cite": "Against Celsus 8.29–30"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Reply to Faustus",
+      "date": "c. AD 400",
+      "text": "Augustine is unsure whether the decree's blood means meat with the blood still in it or the crime of murder. Either way, he says, the apostles chose an easy observance that could burden no one and joined Gentile and Jewish believers in the one cornerstone. In his own day, with no Jewish believers left in the church, no Christian felt bound to avoid thrushes or small birds whose blood had not been poured out, and the few who did were laughed at.",
+      "cite": "Reply to Faustus 32.13"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom watches the order of speakers. James, who was bishop as they say, speaks last; Peter speaks more strongly and James more mildly, and Paul is heard without being silenced. “There was no arrogance in the Church,” he tells his hearers. Amos 9 gives his reading of the quotation from Amos.",
+      "cite": "Homilies on Acts 33"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "On the quarrel over Mark (vv. 37–39), Chrysostom asks whether the two withdrew in enmity and answers, “God forbid!” The sharp contention, *paroxysmos*, was in his view part of a plan of divine Providence: it parted them for separate work and did Mark much good. Which of them advised best, he says, is not for us to pronounce.",
+      "cite": "Homilies on Acts 34"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome and Augustine, Letters",
+      "date": "AD 394–405",
+      "text": "Following Origen and other Greek writers who were answering Porphyry's charge that the apostles quarreled, Jerome read Paul's rebuke of Peter at Antioch (Galatians 2:11–14) as a planned pretense, and he reminded Augustine that Peter had been the prime mover of the decree at Jerusalem. Augustine objected that if Scripture could contain a useful falsehood, its authority would collapse. In his last word on the matter he held that Peter really erred and deserved praise for the humility with which he took the rebuke.",
+      "cite": "Augustine, Letters 28.3; 75.3–8 (Jerome, Letter 112); 82.22"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Acts 15 heading and footnotes; D&C 74 heading (churchofjesuschrist.org)",
+      "Juvenal, Satires 14.96–106, trans. G. G. Ramsay 1918 (tertullian.org/fathers/juvenal_satires_14.htm)",
+      "Jubilees 7, trans. R. H. Charles (pseudepigrapha.com)",
+      "b. Yevamot 46a, William Davidson edition (Sefaria API)",
+      "Irenaeus, Against Heresies 3.12 (newadvent 0103312); Tertullian, On Modesty (0407); Origen, Against Celsus 8 (04168); Augustine, Reply to Faustus 32 (140632); Chrysostom, Homilies on Acts 33–34 (210133, 210134); Augustine, Letters 28, 75 (= Jerome 112), 82 (1102028, 1102075, 1102082)",
+      "Search summaries of J. B. Lightfoot, Galatians (1865), W. M. Ramsay, St. Paul the Traveller (1895), and later surveys (Expositor's Greek Testament; Themelios), for the Galatians 2 options"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): 15:34 absent; 15:24 lacks legontes peritemnesthai kai tērein ton nomon; 15:33 pros tous aposteilantas autous; sōzō in Acts 15 only at vv. 1 (sōthēnai) and 11 (sōthēnai); dokeō at vv. 22, 25, 28 (edoxe/edoxen); apostolos and presbyteros each at vv. 2, 4, 6, 22, 23; Petros not after 15:7 in Acts (search 15:8–28:31: 0); Barnabas not after 15:39 (search 15:40–28:31: 0); Symeōn at 15:14; peritemnō at vv. 1, 5 only; 15:20 order eidōla, porneia, pnikton, haima; 15:29 eidōlothyta, haima, pnikta, porneia; 694 words in Acts 15.",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 15:1–41; 10:44–48; 11:15–18, 27–30; 12:25; 13:13; 16:1–4; 21:25; Galatians 1:18; 2:1–14; Leviticus 17:8, 10, 13; 18:26; Amos 9:11–12; D&C 74:1–7; Moroni 7:32; 8:8; Abraham 2:9–11; D&C 7:7; Joseph Smith—History 1:72.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 15 heading (‘Great dissension arises at Antioch concerning circumcision…’); 40 footnote markers and 40 unlabelled cross-references, matched by order: 2b Gal. 2:1; 7b (Peter) D&C 7:7, JS—H 1:72; 14a (Gentiles) Abr. 2:10; 16a Amos 9:11; 17a (residue) Moro. 7:32; 20a Acts 21:25; 20d TG Blood, Eating of; 24a (circumcised) Gen. 17:11, Moro. 8:8; 25a (one) TG Common Consent; 37b Col. 4:10, 2 Tim. 4:11. Pairing inferred from order, flag for review. No JST change in Acts 15. D&C 74 heading: ‘at Wayne County, New York, in 1830.’",
+      "VERIFIED (online texts, Dec 2026): Juvenal 14 (Ramsay 1918: ‘a father who reveres the Sabbath’; swine's flesh from which their father abstained; ‘and in time they take to circumcision’; ‘they learn and practise and revere the Jewish law’); Jubilees 7:20 (righteousness, cover shame, bless Creator, honour father and mother, love neighbour, ‘guard their souls from fornication and uncleanness and all iniquity’), 7:28–31 (whoso eateth the blood of any flesh destroyed; cover the blood); b. Yevamot 46a (R. Eliezer: circumcised not immersed is a convert, forefathers; R. Yehoshua: immersed not circumcised, foremothers; Rabbis require both); Irenaeus AH 3.12.14 (decree as ‘abstain from the vanities of idols, and from fornication, and from blood’ and the letter ‘from meats offered to idols, and from blood, and from fornication’, each with a negative golden rule; no things strangled), 3.12.15 (‘the apostles who were with James allowed the Gentiles to act freely’; they themselves observed the law; Peter withdrew); Tertullian, Modesty 12 (‘from sacrifices, and from fornications, and from blood’; fornication between idolatry and murder; blood ‘much more upon human blood’; ‘loosed us from the more numerous, that we might be bound up to abstinence from the more noxious’; no pardon); Origen, Celsus 8.29–30 (idol meat ‘sacrificed to demons’, table of demons; strangled ‘because the blood is still in them’; blood ‘said to be the food of demons’); Augustine, Faustus 32.13 (blood as unbled flesh or murder, unsettled; ‘an easy observance that could not be burdensome’; Cornerstone; ‘no Christian feels bound to abstain from thrushes or small birds’; those afraid ‘are laughed at’); Chrysostom Hom. 33 (‘This (James) was bishop, as they say, and therefore he speaks last’; ‘Peter indeed spoke more strongly, but James here more mildly’; ‘After Peter Paul speaks, and none silences him’; ‘There was no arrogance in the Church’), Hom. 34 (‘Did they withdraw in enmity? God forbid!’; paroxysmos; ‘a plan of the Divine Providence’; beneficial to Mark; ‘which of them advised best, it is not for us to pronounce’); Augustine, Letter 28.3 (dated ‘A.D. 394 or 395’; falsehood in the sacred books would be disastrous); Jerome in Aug. Letter 75 (= Jerome 112) §§3–4, 6 (followed Origen, Didymus, Apollinaris, Eusebius of Emesa, Theodore of Heraclea; ‘the blasphemies of Porphyry, who accuses Paul of presumption’), §§7–8 (Jerusalem meeting; Peter ‘the prime mover in issuing the decree’); Augustine, Letter 82.8 (‘Peter was not acting uprightly’), 82.22 (Peter's ‘holy and loving humility’).",
+      "SECONDARY: the Galatians 2 options (Lightfoot 1865 equating Gal 2:1–10 with Acts 15; Ramsay 1895 with Acts 11:30, 12:25; a two-meeting or two-source view) and ‘most scholars’ from search summaries of older surveys, not read in the originals. Date of the council (about AD 48–49), Tertullian's Montanist period and On Modesty's date, Origen's Against Celsus c. 248, Augustine's Reply to Faustus c. 400 and Letter 82 c. 405, Chrysostom's Homilies on Acts c. 400, Jerome's Galatians commentary (386), Juvenal's date (early 2nd century) and the line numbers 14.96–106 and the baraita's tannaitic date are standard reference facts. That Irenaeus's form is the Western text (Codex Bezae: no ‘things strangled’, negative golden rule) is standard textual summary; Bezae itself not inspected. The four abstentions matched to Leviticus 17:8, 10, 13 and 18 are an interpretation many commentators hold, stated as ‘follow’ with the texts cited.",
+      "CLASH CHECK (grep content/, Dec 2026): genesis-009 holds b. Sanhedrin 56a–b (Noahide laws) and Jubilees 7:1–14; here only Jubilees 7:20, 28–31, and the Noahide comparison is one clause pointing to Genesis 9. leviticus-017 uses Acts 15 with Leviticus 17–18, Tertullian Apology 9 and Biblis (Eusebius 5.1.26); here Leviticus 17–18 is the decree's background with a cross-link, Tertullian is On Modesty 12 (luke-015 uses On Modesty for the prodigal, a different point), and Biblis is not used. leviticus-003, deuteronomy-012 and john-006 mention the blood rule in Acts 15; not repeated. amos-009 holds the LXX form of Amos 9:11–12 and Chrysostom Hom. 33 on David's tabernacle; here Amos 9 gets a cross-link and Hom. 33 is used for the order of speakers. leviticus-012 uses D&C 74 and Moroni 8:8 for little children; here D&C 74 is used for the apostolic-age contention, with a cross-link. isaiah-044 and ruth-001 use Abraham 2:10; here only as the footnote on v. 14, with a cross-link. 1-chronicles-013 uses common consent for ‘seemed good to all the people’; here only as the v. 25 footnote. matthew-016 uses D&C 7:7 for Peter's keys, so the v. 7 footnote is recorded here but not written up. ruth-001 uses Yevamot 47b; here 46a. john-009 and 2-chronicles-026 use Jerome's Letter 112 (§13 Minei; §2), jonah-004 Augustine 75.22; here §§3–11 on Galatians 2. joel-002 uses Irenaeus 3.12.1; here 3.12.14–15. acts-016 (A7 draft) uses Josephus Ant. 20.2.4 on Izates for Timothy's circumcision, so a planned Hermeneutics paragraph on Izates was replaced with Juvenal 14 (matthew-014 uses Satire 3.14 and ezekiel-002 another satire, not 14). acts-016 uses b. Yevamot 45b; here 46a. acts-018 (A8 draft) uses Augustine Letter 75.9 and 82.8 for Paul's vow; here 28.3, 75.3–8 and 82.22 on Peter at Antioch, and 82.8 only in checks. acts-010 (A4 draft) uses Against Celsus 2.1 and Jubilees 22:16; here Against Celsus 8.29–30 and Jubilees 7. No file uses Origen Against Celsus 8, Reply to Faustus 32, Chrysostom Hom. 34, Augustine Letters 28 or 82 on Peter. The Western text of the decree gets its one clause here in the Irenaeus entry, per docs/briefs/acts.md (acts-008 main)."
+    ]
+  }
+}
