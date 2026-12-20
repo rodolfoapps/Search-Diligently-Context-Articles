@@ -2,7 +2,7 @@
   "book": "Colossians",
   "chapter": 1,
   "status": "draft",
-  "overview": "Paul and Timothy write to believers at Colosse whom Paul has never met. He gives thanks for the faith, love and hope they learned from Epaphras, and prays that they may be filled with the knowledge of God's will and walk worthy of the Lord. The prayer turns into praise of the Son: the image of the invisible God, firstborn of every creature, in whom all things were created and hold together; head of the church, firstborn from the dead, through whom God reconciles all things by the blood of his cross. Paul then applies this to his readers, once enemies and now reconciled, and to his own sufferings for the church and his work of preaching the mystery, “Christ in you, the hope of glory.”\n\nNotice the title “firstborn” used twice (vv. 15, 18). The same word names the Son's place over creation and his rising from the dead, so the passage moves from the making of the world to its remaking.",
+  "overview": "Paul and Timothy write to believers at Colosse whom Paul has never met. He gives thanks for the faith, love and hope they learned from Epaphras, and prays that they may be filled with the knowledge of God's will and walk worthy of the Lord. The prayer turns into praise of the Son: the image of the invisible God, firstborn of every creature, in whom all things were created and hold together; head of the church, firstborn from the dead, through whom God reconciles all things by the blood of his cross. Paul then turns to his readers, once enemies and now reconciled, and to his own sufferings and preaching of the mystery, “Christ in you, the hope of glory.”\n\nNotice the title “firstborn” used twice (vv. 15, 18). The same word names the Son's place over creation and his rising from the dead, so the passage moves from the making of the world to its remaking.",
   "historicalContext": [
     {
       "label": "Author",
@@ -25,40 +25,105 @@
       "text": "Philippians 2:6–11, the other Christ hymn in Paul's letters (see Philippians 2); John 1:1–3 and Hebrews 1:2–3 on the Son as maker of all things. Restoration: D&C 93:21–22; 88:13; Moses 1:32–33."
     }
   ],
-  "hermeneutics": "Jewish teachers in the Greek world had already given titles like these to God's Wisdom and Word. Philo of Alexandria, a contemporary of Paul, says Moses called the heavenly wisdom by many names: “the beginning, and the image, and the sight of God” (Allegorical Interpretation 1.43). Elsewhere he calls the Word God's firstborn (see John 1). Two of the hymn's titles, image (v. 15) and beginning (v. 18), stand side by side in Philo's list. What no Wisdom text says is the hymn's second use of firstborn, “from the dead.”\n\nJewish writings of the period filled the heavens with ranks of unseen powers. The Testament of Levi places “thrones, dominions” in one of the upper heavens, where hymns are always offered to God (3:8), and 2 Enoch sees in the seventh heaven archangels, dominions, orders and governments, cherubim, seraphim and thrones (20:1); the dates of both books are debated. Readers who knew such lists would hear v. 16 naming the highest of them and saying they were created in the Son and for him. Chapter 2 builds on this when it calls Christ the head of all principality and power (2:10) and warns against worshipping angels (2:18).\n\nGreek philosophers described the world's relation to the divine with prepositions. The Stoic emperor Marcus Aurelius, a century after Paul, addresses Nature: “from thee are all things, in thee all things subsist” (Meditations 4.23). Paul uses a formula of the same kind for God in Romans 11:36. The hymn speaks of all things in him, through him and unto him, held together by him (vv. 16–17), and then says the same one made peace “through the blood of his cross” (v. 20), something no philosopher's formula could say.",
+  "hermeneutics": "Jewish teachers in the Greek world had already given titles like these to God's Wisdom and Word. Philo of Alexandria, a contemporary of Paul, says Moses called the heavenly wisdom by many names: “the beginning, and the image, and the sight of God” (Allegorical Interpretation 1.43). Elsewhere he calls the Word God's firstborn (see John 1). Two of the hymn's titles, image (v. 15) and beginning (v. 18), stand side by side in Philo's list. What no Wisdom text says is the hymn's second use of firstborn, “from the dead.”\n\nJewish writings of the period filled the heavens with ranks of unseen powers. The Testament of Levi places “thrones, dominions” in one of the upper heavens, where hymns are always offered to God (3:8), and 2 Enoch sees in the seventh heaven archangels, dominions, orders and governments, cherubim, seraphim and thrones (20:1); the dates of both books are debated. Readers who knew such lists would hear v. 16 naming the highest of them and saying they were created in the Son and for him. Chapter 2 builds on this when it calls Christ the head of all principality and power (2:10) and warns against worshipping angels (2:18).\n\nGreek philosophers named the causes of things with prepositions. Seneca, writing in Paul's lifetime, reports Plato's five causes in Latin phrases: that out of which, by which, in which, according to which and for the sake of which a thing is made, and applies them to the universe, whose maker is God (Moral Letters 65.8–10). The hymn gives the Son several of these roles: all things were created in him, through him and for him, and in him they hold together (vv. 16–17). Then it says the same one made peace “through the blood of his cross” (v. 20), something no account of causes could say. For the Stoic formula behind Romans 11:36, see Romans 11.",
   "breakdown": [
-    { "range": "1:1-2", "label": "Greeting from Paul and Timothy to Colosse" },
-    { "range": "1:3-8", "label": "Thanksgiving: faith, love, hope, and Epaphras" },
-    { "range": "1:9-14", "label": "Prayer: knowledge, a worthy walk, the Son's kingdom" },
-    { "range": "1:15-17", "label": "The Son: image of God, firstborn of creation" },
-    { "range": "1:18-20", "label": "The Son: head, firstborn from the dead, reconciler" },
-    { "range": "1:21-23", "label": "You, once alienated, now reconciled" },
-    { "range": "1:24-29", "label": "Paul's sufferings and the mystery: Christ in you" },
-    { "range": "2:1-5", "label": "Paul's conflict for Colosse and Laodicea", "overflow": true }
+    {
+      "range": "1:1-2",
+      "label": "Greeting from Paul and Timothy to Colosse"
+    },
+    {
+      "range": "1:3-8",
+      "label": "Thanksgiving: faith, love, hope, and Epaphras"
+    },
+    {
+      "range": "1:9-14",
+      "label": "Prayer: knowledge, a worthy walk, the Son's kingdom"
+    },
+    {
+      "range": "1:15-17",
+      "label": "The Son: image of God, firstborn of creation"
+    },
+    {
+      "range": "1:18-20",
+      "label": "The Son: head, firstborn from the dead, reconciler"
+    },
+    {
+      "range": "1:21-23",
+      "label": "You, once alienated, now reconciled"
+    },
+    {
+      "range": "1:24-29",
+      "label": "Paul's sufferings and the mystery: Christ in you"
+    },
+    {
+      "range": "2:1-5",
+      "label": "Paul's conflict for Colosse and Laodicea",
+      "overflow": true
+    }
   ],
   "structure": {
     "type": "parallel-panels",
     "summary": "Parallel panels: the two stanzas of the hymn (vv. 15–16 and 18b–20) answer each other line by line around a short bridge (vv. 17–18a). Not a chiasm.",
     "rows": [
       {
-        "left": { "label": "A", "ref": "1:15", "text": "Who is the image of the invisible God" },
-        "right": { "label": "A′", "ref": "1:18", "text": "Who is the beginning" }
+        "left": {
+          "label": "A",
+          "ref": "1:15",
+          "text": "Who is the image of the invisible God"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "1:18",
+          "text": "Who is the beginning"
+        }
       },
       {
-        "left": { "label": "B", "ref": "1:15", "text": "Firstborn of every creature" },
-        "right": { "label": "B′", "ref": "1:18", "text": "Firstborn from the dead" }
+        "left": {
+          "label": "B",
+          "ref": "1:15",
+          "text": "Firstborn of every creature"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "1:18",
+          "text": "Firstborn from the dead"
+        }
       },
       {
-        "left": { "label": "C", "ref": "1:16", "text": "For in him were all things created" },
-        "right": { "label": "C′", "ref": "1:19", "text": "For in him all fulness should dwell" }
+        "left": {
+          "label": "C",
+          "ref": "1:16",
+          "text": "For in him were all things created"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "1:19",
+          "text": "For in him all fulness should dwell"
+        }
       },
       {
-        "left": { "label": "D", "ref": "1:16", "text": "Things in heaven and in earth" },
-        "right": { "label": "D′", "ref": "1:20", "text": "Things in earth or in heaven" }
+        "left": {
+          "label": "D",
+          "ref": "1:16",
+          "text": "Things in heaven and in earth"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "1:20",
+          "text": "Things in earth or in heaven"
+        }
       },
       {
-        "left": { "label": "E", "ref": "1:16", "text": "All things through him and for him" },
-        "right": { "label": "E′", "ref": "1:20", "text": "Through him to reconcile all things to himself" }
+        "left": {
+          "label": "E",
+          "ref": "1:16",
+          "text": "All things through him and for him"
+        },
+        "right": {
+          "label": "E′",
+          "ref": "1:20",
+          "text": "Through him to reconcile all things to himself"
+        }
       }
     ],
     "notes": [
@@ -87,7 +152,7 @@
       "group": "restoration",
       "source": "Doctrine and Covenants 88",
       "date": "revealed 1832–33",
-      "text": "On “by him all things consist” (v. 17) the Latter-day Saint edition's footnote points to D&C 88:13. There the light of Christ is in all things and gives life to all things, “the law by which all things are governed.” The revelation reads the hymn's holding-together as light proceeding from God's presence to fill the immensity of space (88:12).",
+      "text": "On v. 17, where all things consist by the Son, the Latter-day Saint edition's footnote points to D&C 88:13. There the light of Christ is in all things and gives life to all things, “the law by which all things are governed.” The revelation reads the hymn's holding-together as light that proceeds from God's presence to fill the immensity of space (88:12), so that sun, moon and stars and the understanding of human beings are lit by the same power (88:7–11).",
       "cite": "Colossians 1:17, footnote a; D&C 88:6–13"
     },
     {
@@ -99,10 +164,10 @@
     },
     {
       "group": "restoration",
-      "source": "Latter-day Saint edition; Joseph Smith Translation",
-      "date": "1979; early 1830s",
-      "text": "On “the image of the invisible God” (v. 15) the footnotes point to the Topical Guide entries on the Godhead and on God's body and corporeal nature, and Latter-day Saints read the image beside D&C 130:22, which gives the Father a body of flesh and bones. The Joseph Smith Translation of v. 6 says the gospel has come “as in all generations of the world.” That fits Moses 5:58–59, where the gospel was preached from the beginning.",
-      "cite": "Colossians 1:15, footnotes a, b; 1:6, footnote a; JST Colossians 1:6; D&C 130:22; Moses 5:58–59"
+      "source": "Joseph Smith Translation; Moses 5",
+      "date": "early 1830s",
+      "text": "The Joseph Smith Translation of v. 6 adds that the gospel has come to the Colossians as it has come in all generations of the world. Latter-day Saints read the change beside Moses 5:58–59, where the gospel “began to be preached, from the beginning” by holy angels and by God's own voice. The hymn's claim that the Son stands before all things (v. 17) thus has a counterpart in a gospel that is as old as the world. For the footnotes that read the “form of God” as bodily, see Philippians 2.",
+      "cite": "Colossians 1:6, footnote a; JST Colossians 1:6; Moses 5:58–59"
     },
     {
       "group": "early-christian",
@@ -144,16 +209,16 @@
     "sources": [
       "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book Col",
       "Latter-day Saint edition, Colossians 1 heading, footnotes and JST footnote (churchofjesuschrist.org study page HTML, Dec 2026); Bible Dictionary, “Firstborn” and “Pauline Epistles” (churchofjesuschrist.org)",
-      "Philo, Allegorical Interpretation 1.43 (Yonge, earlychristianwritings.com book2); Testament of Levi 3 (ANF 8, Sinker, ccel anf08.iii.v); 2 Enoch 20:1 (Morfill and Charles, pseudepigrapha.com enochs2); Marcus Aurelius, Meditations 4.23 (Casaubon, Project Gutenberg 2680)",
+      "Philo, Allegorical Interpretation 1.43 (Yonge, earlychristianwritings.com book2); Testament of Levi 3 (ANF 8, Sinker, ccel anf08.iii.v); 2 Enoch 20:1 (Morfill and Charles, pseudepigrapha.com enochs2); Seneca, Moral Letters 65 (Gummere, Wikisource; Latin, thelatinlibrary.com seneca.ep7)",
       "Tertullian, Against Marcion 5.19 (newadvent 03125); Origen, De Principiis 1.1.8, 1.2.4, 1.2.6 (newadvent 04121); Athanasius, Discourses Against the Arians 2.62–63 (newadvent 28162); Chrysostom, Homilies on Colossians 3 (newadvent 230303); Summa, Supplement q. 25 a. 1 (newadvent summa 5025); Calvin, Commentary on Colossians 1:24–29 (ccel calcom42.v.ii.vi)"
     ],
     "checks": [
       "VERIFIED (SBLGNT, grk.py --book Col): 1:2 ends πατρὸς ἡμῶν (no ‘and the Lord Jesus Christ’); 1:14 has no διὰ τοῦ αἵματος αὐτοῦ; 1:15 ὅς ἐστιν εἰκὼν … πρωτότοκος πάσης κτίσεως; 1:16 ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα ἐν τοῖς οὐρανοῖς καὶ ἐπὶ τῆς γῆς … τὰ πάντα δι’ αὐτοῦ καὶ εἰς αὐτὸν ἔκτισται; 1:18 ὅς ἐστιν ἀρχή, πρωτότοκος ἐκ τῶν νεκρῶν; 1:19 ὅτι ἐν αὐτῷ εὐδόκησεν πᾶν τὸ πλήρωμα κατοικῆσαι; 1:20 δι’ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν … εἴτε τὰ ἐπὶ τῆς γῆς εἴτε τὰ ἐν τοῖς οὐρανοῖς; πᾶς 8x in 1:15–20 (vv. 15, 16 twice, 17 twice, 18, 19, 20); πρωτότοκος only 1:15, 18 in Colossians; πλήρωμα 1:19; 2:9; v. 28 πάντα ἄνθρωπον three times.",
-      "VERIFIED (KJV/LDS text, showv.py): Colossians 1:1–29; 2:1–5, 9–10, 18–19; 4:3, 13, 18; Romans 11:36; 8:29; Ephesians 1:22–23; Philippians 2:6–7; John 1:3; Hebrews 1:2–3; Psalms 89:27; Exodus 33:20; Genesis 5:3; D&C 93:21–23; 88:6–13; 76:24; 130:22; Moses 1:32–33; 5:58–59.",
+      "VERIFIED (KJV/LDS text, showv.py): Colossians 1:1–29; 2:1–5, 9–10, 18–19; 4:3, 13, 18; Romans 11:36; 8:29; Ephesians 1:22–23; Philippians 2:6–7; John 1:3; Hebrews 1:2–3; Psalms 89:27; Exodus 33:20; Genesis 5:3; D&C 93:21–23; 88:6–13; 76:24; Moses 1:32–33; 5:58–59.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Redemption comes through Christ—He created all things, is in the image of God, and is the Firstborn of the Father.’; footnotes 6a ‘JST Col. 1:6 … as in all generations of the world …’; 15a TG God, Body of, Corporeal Nature; 15b TG Godhead; 15c TG Firstborn; Jesus Christ, Firstborn; 16b TG Creation; 16d TG Jesus Christ, Creator; 17a D&C 88:13 (5–13). Bible Dictionary ‘Firstborn’: Jesus ‘the firstborn of the spirit children of our Heavenly Father … the first to rise from the dead’ citing Col. 1:13–18 and D&C 93:21–22. Bible Dictionary ‘Pauline Epistles’: Philippians, Colossians, Ephesians, Philemon ‘were all written from Rome.’",
-      "VERIFIED (online primary texts, Dec 2026): Philo Leg. 1.43 (‘he called it the beginning, and the image, and the sight of God’); T. Levi 3 (ANF 8: ‘in the heaven next to this are thrones, dominions, in which hymns are ever offered to God’); 2 Enoch 20:1 (‘archangels, incorporeal forces, and dominions, orders and governments, Cherubim and seraphim, thrones’); Marcus Aurelius (Casaubon, Gutenberg 2680, his IV.XIX = standard 4.23: ‘from thee are all things, in thee all things subsist, and to thee all tend’); Tertullian Marc. 5.19 (Son seen in ancient times as the image; Exodus 33:20; ‘first-begotten before every creature’; v. 16 quoted); Origen Princ. 1.1.8 (‘the apostle does not say the image of God invisible to men or invisible to sinners’; God invisible by nature), 1.2.4 (generation as eternal as brilliancy from the sun), 1.2.6 (image as Seth of Adam); Athanasius Ar. 2.62–63 (Only-begotten from generation, First-born ‘because of His condescension to the creation’; ‘for in Him all things were created’; Arians: ‘If He is First-born of all creation, it is plain that He too is one of the creation’; ‘He is First-born above the rest of the creatures’; ‘of the whole creation’); Chrysostom Hom. Col. 3 (‘he said not first created, but firstborn’; firstfruits, first to rise, ‘showing that the rest also are such’; first of the Church and of men as of the creation); Supplement q. 25 a. 1 (saints’ works ‘for the whole Church in general’, citing Col 1:24; merits ‘the common property of the whole Church’); Calvin on 1:24 (sufferings ‘profitable to all the pious … by adorning the doctrine of the gospel’; Papists use the blood of martyrs ‘along with the blood of Christ’ as expiation, ‘the treasure of the Church’).",
+      "VERIFIED (online primary texts, Dec 2026): Philo Leg. 1.43 (‘he called it the beginning, and the image, and the sight of God’); T. Levi 3 (ANF 8: ‘in the heaven next to this are thrones, dominions, in which hymns are ever offered to God’); 2 Enoch 20:1 (‘archangels, incorporeal forces, and dominions, orders and governments, Cherubim and seraphim, thrones’); Seneca Ep. 65.8 Latin (‘Quinque ergo causae sunt, ut Plato dicit: id ex quo, id a quo, id in quo, id ad quod, id propter quod’), 65.9–10 Gummere (‘The universe also, in Plato's opinion, possesses all these elements. The agent is God’); Tertullian Marc. 5.19 (Son seen in ancient times as the image; Exodus 33:20; ‘first-begotten before every creature’; v. 16 quoted); Origen Princ. 1.1.8 (‘the apostle does not say the image of God invisible to men or invisible to sinners’; God invisible by nature), 1.2.4 (generation as eternal as brilliancy from the sun), 1.2.6 (image as Seth of Adam); Athanasius Ar. 2.62–63 (Only-begotten from generation, First-born ‘because of His condescension to the creation’; ‘for in Him all things were created’; Arians: ‘If He is First-born of all creation, it is plain that He too is one of the creation’; ‘He is First-born above the rest of the creatures’; ‘of the whole creation’); Chrysostom Hom. Col. 3 (‘he said not first created, but firstborn’; firstfruits, first to rise, ‘showing that the rest also are such’; first of the Church and of men as of the creation); Supplement q. 25 a. 1 (saints’ works ‘for the whole Church in general’, citing Col 1:24; merits ‘the common property of the whole Church’); Calvin on 1:24 (sufferings ‘profitable to all the pious … by adorning the doctrine of the gospel’; Papists use the blood of martyrs ‘along with the blood of Christ’ as expiation, ‘the treasure of the Church’).",
       "VERIFIED (secondary only): Marcion's Apostolikon included Colossians (standard reference works); the Supplement compiled after Aquinas's death (1274) from his Sentences commentary; Calvin's Colossians commentary dated 1548; dates of Against Marcion book 5, De Principiis, the Discourses and Chrysostom's homilies are standard reference dates; dating of T. Levi and 2 Enoch left as ‘debated’; ‘many scholars read vv. 15–20 as a hymn’ is a general statement of scholarship; authorship and date views (Rome, Ephesus, post-Pauline) are standard summaries.",
-      "CLASH CHECK (grep content/, Dec 2026): john-001 uses Philo, Confusion of Tongues 146 (Logos as firstborn, image) — here Allegorical Interpretation 1.43 instead, with a pointer to John 1. proverbs-008 holds Colossians 1:15–17 with Proverbs 8:22, Wisdom 7:26, Origen De Principiis 1.2.1–2 and Athanasius 2.44–53 — here Origen 1.1.8 and 1.2.4–6 and Athanasius 2.62–63 for v. 15's ‘image’ and ‘firstborn’, with a pointer to Proverbs 8 for ‘created me’. psalms-089 uses D&C 93:21 for the psalm's firstborn — here D&C 93:21–22 with the Bible Dictionary's use of Colossians 1, and a pointer. 1-corinthians-008 uses D&C 76:24 for the prepositions of 1 Corinthians 8:6 — here a clause and a pointer. job-026 uses Moses 1:33 for Job 26:13; here Moses 1:32–33 for v. 16. isaiah-014 uses 2 Enoch 29 (Satanail) — here 2 Enoch 20 for angelic ranks. acts-017 uses Tertullian's Prescription 7 on Colossians 2:8; here Against Marcion 5.19. No file uses Philo Leg. 1.43, T. Levi 3, Marcus Aurelius, D&C 88:13, Origen Princ. 1.1.8, Athanasius 2.62–63, Chrysostom's Colossians homilies, Summa Suppl. q. 25 or Calvin on Colossians. Ephesians and Philippians files not yet present in content/ when checked; authorship left to ephesians-001 and the Philippians hymn to philippians-002 (one clause each here)."
+      "CLASH CHECK (grep content/, Dec 2026): john-001 uses Philo, Confusion of Tongues 146 (Logos as firstborn, image) — here Allegorical Interpretation 1.43 instead, with a pointer to John 1. proverbs-008 holds Colossians 1:15–17 with Proverbs 8:22, Wisdom 7:26, Origen De Principiis 1.2.1–2 and Athanasius 2.44–53 — here Origen 1.1.8 and 1.2.4–6 and Athanasius 2.62–63 for v. 15's ‘image’ and ‘firstborn’, with a pointer to Proverbs 8 for ‘created me’. psalms-089 uses D&C 93:21 for the psalm's firstborn — here D&C 93:21–22 with the Bible Dictionary's use of Colossians 1, and a pointer. 1-corinthians-008 uses D&C 76:24 for the prepositions of 1 Corinthians 8:6 — here a clause and a pointer. job-026 uses Moses 1:33 for Job 26:13; here Moses 1:32–33 for v. 16. isaiah-014 uses 2 Enoch 29 (Satanail) — here 2 Enoch 20 for angelic ranks. acts-017 uses Tertullian's Prescription 7 on Colossians 2:8; here Against Marcion 5.19. romans-011 uses Marcus Aurelius 4.23 with Romans 11:36 — so it is not used here; Seneca Ep. 65 instead, with a pointer to Romans 11. romans-008 and romans-012 use T. Levi 3 for the ‘bloodless offering’ (3:6); here 3:8 for thrones and dominions. No file uses Philo Leg. 1.43, Seneca Ep. 65 (Plato's five causes), D&C 88:13, Origen Princ. 1.1.8, Athanasius 2.62–63, Chrysostom's Colossians homilies, Summa Suppl. q. 25 or Calvin on Colossians. Re-checked against new drafts ephesians-001/-002 and philippians-001/-002: philippians-002 uses the 2:6 footnote (TG God, Body of) with D&C 130:22 for a bodily reading of ‘form of God’ — so the parallel 1:15 footnotes and D&C 130:22 were dropped here for a pointer to Philippians 2. Authorship left to ephesians-001 (one clause here); the Philippians hymn left to philippians-002 (one clause in Parallel accounts)."
     ]
   }
 }
