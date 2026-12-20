@@ -1,0 +1,231 @@
+{
+  "book": "John",
+  "chapter": 16,
+  "status": "draft",
+  "overview": "Jesus warns the disciples that they will be put out of the synagogues and that those who kill them will think it a service to God. He says his going away is to their advantage, because then the Comforter will come, convict the world, and guide them into all truth. His saying “a little while” puzzles them, so he likens their coming grief to a woman in labor whose pain turns to joy. He promises that the Father will answer prayer in his name, and when they claim to understand him at last, he tells them they will scatter and leave him alone. He closes: “be of good cheer; I have overcome the world.”\n\nNotice the disciples' “Lo, now speakest thou plainly” (v. 29). Jesus has just said the hour of plain speech is still coming (v. 25), and his reply, “Do ye now believe?” (v. 31), questions their confidence before he foretells that they will scatter.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The beloved disciple's witness (21:20–24), named as John son of Zebedee by Irenaeus and in Latter-day Saint reading; many scholars see a Johannine circle shaping it (see John 1)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's revision (1831–1833) changes v. 23: “ye shall ask me nothing but it shall be done unto you.” D&C 50:40–41 (May 1831) and 78:17–18 (March 1832) repeat “ye cannot bear” and “I have overcome the world.”"
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally late in John's life, at Ephesus; most scholars date the Gospel about AD 90–100."
+    },
+    {
+      "label": "Date of events",
+      "text": "The night of the last supper, before Jesus crosses the Kidron (18:1), about AD 30 or 33."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text lacks “because I go to the Father” in v. 16, which the disciples quote in v. 17, and in v. 23 places “in my name” with the Father's giving, not with the asking."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Warnings of persecution: Matthew 10:17–22; Mark 13:9–13; Luke 21:12–17. The scattering: Mark 14:27 (see Matthew 26). Restoration: 3 Nephi 17:2–3; 18:20; 27:28–29; JST John 16:23."
+    }
+  ],
+  "hermeneutics": "The phrase “doeth God service” (v. 2) is literally “offers worship” (*latreia*), the word for sacrificial service. Some Jews of the period held that killing a renegade could be such worship. Philo, writing in Alexandria in the early first century, says that those zealous for virtue should punish people who abandon the honour due to the one God at once, bringing them before no court or council, and he praises the one man in the law who did so, Phinehas of Numbers 25 (Special Laws 1.54–57). Paul later describes himself as a persecutor in just this spirit, “exceedingly zealous” for his fathers' traditions (Galatians 1:13–14; Acts 26:9–11). Jesus warns his followers that their killers will be devout people.\n\nBirth pains were a stock image for the distress before God's deliverance (Isaiah 26:17–18; 66:7–9), and Mark calls the wars and famines before the end “the beginnings of sorrows,” literally of birth pangs (Mark 13:8). One of the Thanksgiving Hymns found at Qumran (1QHa XI 8–12) describes the speaker's distress as a woman's labor with her firstborn: amid the breakers of death she delivers a male, a wonderful counselor in his might. John's woman has “her hour” (v. 21), the word used for Jesus' own hour, and her joy is that “a man” is born. The disciples' grief belongs to that labor.\n\nGreek readers knew the death scene of Socrates. In Plato's *Phaedo*, his friends break down as he drinks the poison, Phaedo weeping at the thought of parting from such a friend, and Socrates, calm, tells them to be quiet and have patience (Phaedo 117c–e). Jesus treats grief differently. He names their sorrow (v. 6), says it will be turned into joy (v. 20), and gives his going away as their gain (v. 7).",
+  "breakdown": [
+    {
+      "range": "16:1-4",
+      "label": "Put out of synagogues; killing as service to God"
+    },
+    {
+      "range": "16:5-7",
+      "label": "Sorrow at his going; it is expedient"
+    },
+    {
+      "range": "16:8-11",
+      "label": "The Comforter convicts the world: sin, righteousness, judgment"
+    },
+    {
+      "range": "16:12-15",
+      "label": "The Spirit of truth guides into all truth"
+    },
+    {
+      "range": "16:16-19",
+      "label": "“A little while”: the disciples are puzzled"
+    },
+    {
+      "range": "16:20-24",
+      "label": "Sorrow turned to joy; ask in my name"
+    },
+    {
+      "range": "16:25-28",
+      "label": "Proverbs and plain speech; the Father himself loves you"
+    },
+    {
+      "range": "16:29-33",
+      "label": "“Now speakest thou plainly”; scattered, yet not alone"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, framed by “These things have I spoken unto you” (vv. 1, 33).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "16:1-4",
+        "text": "Persecution foretold"
+      },
+      {
+        "label": "2",
+        "ref": "16:5-15",
+        "text": "The going away and the Spirit's work"
+      },
+      {
+        "label": "3",
+        "ref": "16:16-24",
+        "text": "A little while: sorrow and joy"
+      },
+      {
+        "label": "4",
+        "ref": "16:25-33",
+        "text": "Plain speech, belief and scattering"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "These things have I spoken unto you",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "16:1",
+            "text": "“That ye should not be offended”"
+          },
+          "close": {
+            "ref": "16:33",
+            "text": "“That in me ye might have peace”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "16:4",
+            "text": "That ye may remember that I told you"
+          },
+          {
+            "label": "B",
+            "ref": "16:6",
+            "text": "Sorrow hath filled your heart"
+          },
+          {
+            "label": "C",
+            "ref": "16:25",
+            "text": "Spoken in proverbs, till plain speech comes"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**These things have I spoken:** *tauta lelalēka* comes five times (vv. 1, 4, 6, 25, 33), each time pausing the talk to say why he is telling them.",
+      "**A little while:** *mikron* comes seven times in four verses (vv. 16–19), as the disciples repeat the phrase back and Jesus repeats their question.",
+      "**Sorrow and joy:** “sorrow” (*lypē*) comes four times (vv. 6, 20, 21, 22) and “joy” (*chara*) four times (vv. 20, 21, 22, 24); after v. 22 only joy is left."
+    ]
+  },
+  "unit": {
+    "current": "farewell-discourse",
+    "notes": [
+      "The farewell discourse closes here, at the end of the table talk that began after Judas left (13:31). Chapter 17 turns from speaking to the disciples to speaking to the Father. Many readers see 16:4–33 going back over themes of chapter 14: going away, the Comforter, asking in his name, peace.",
+      "**Looking forward:** the scattering of v. 32 begins at the arrest (18:8–9), and the promised joy comes when the disciples see the risen Lord and hear “Peace be unto you” (20:19–20)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation; 3 Nephi 18 and 27",
+      "date": "1831–1833; AD 34, published 1830",
+      "text": "The Latter-day Saint edition's footnote gives the Joseph Smith Translation of v. 23: “ye shall ask me nothing but it shall be done unto you.” The revision turns a statement about asking no questions into a promise about what will be done. At Bountiful the risen Jesus gives the promise of vv. 23–24 twice: whatever they ask the Father in his name, which is right, believing, shall be given, and he repeats it in his last words before going to the Father.",
+      "cite": "John 16:23 footnote a (JST John 16:23); 3 Nephi 18:20; 27:28–29"
+    },
+    {
+      "group": "restoration",
+      "source": "3 Nephi 17; Doctrine and Covenants 50 and 78",
+      "date": "AD 34, published 1830; May 1831; March 1832",
+      "text": "The footnote on “bear” in v. 12 sends readers to three echoes of the saying. At Bountiful Jesus tells the Nephites they are weak and cannot understand all his words, and sends them home to ponder and ask the Father in his name. In D&C 50 and 78 the Lord tells the elders they are little children who cannot bear all things now, then adds the words of v. 33: he has overcome the world, and they should be of good cheer, “for I will lead you along.”",
+      "cite": "John 16:12 footnote b; 16:33 footnote e; 3 Nephi 17:2–3; D&C 50:40–41; 78:17–18"
+    },
+    {
+      "group": "restoration",
+      "source": "3 Nephi 28; Doctrine and Covenants 84",
+      "date": "AD 34, published 1830; September 1832",
+      "text": "On v. 15, where all the Father has belongs to the Son, the footnote points to passages that pass this inheritance on to disciples. The three Nephites are promised fulness of joy, to be as Jesus is, as he is as the Father. In the revelation on priesthood, whoever receives the Father receives his kingdom, “therefore all that my Father hath shall be given unto him.” Latter-day Saints read v. 15 with these as the reach of what the Spirit will show the disciples.",
+      "cite": "John 16:15 footnote a; 3 Nephi 28:10; D&C 84:38; 76:59"
+    },
+    {
+      "group": "jewish",
+      "source": "Testament of Judah",
+      "date": "2nd century BC in origin, with later Christian additions",
+      "text": "Judah's farewell speech to his sons teaches that two spirits wait upon every person, a spirit of truth and a spirit of error. The spirit of truth “testifieth all things, and accuseth all,” and the sinner is burned up by his own heart and cannot raise his face to the Judge. John's “Spirit of truth” (v. 13) likewise convicts (v. 8), and 1 John 4:6 sets the same two spirits side by side.",
+      "cite": "Testament of Judah 20:1–5 (ANF 8); 1 John 4:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Sanhedrin",
+      "date": "compiled c. AD 500; sayings of 3rd–4th century sages",
+      "text": "The rabbis spoke of the pains that precede and accompany the Messiah's coming. Ulla and Rabba each said, in effect, let him come, but after I am dead, so that I do not see him. A baraita has Rabbi Elazar's students ask how to be spared those pains, and he answers with Torah study and acts of kindness. Jesus also expects pain before joy (vv. 20–22), but he promises the disciples will see him again.",
+      "cite": "b. Sanhedrin 98b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On the Veiling of Virgins",
+      "date": "c. AD 208–212",
+      "text": "Writing as a follower of the New Prophecy (Montanism), Tertullian quotes v. 12 to show why discipline may advance after the apostles. The Lord had “many things to say” that the disciples could not yet bear, and the Paraclete was sent to guide into truth. Righteousness, he argues, grew like a person: through the Law and the Prophets to infancy, through the Gospel to youth, and now “through the Paraclete” to maturity.",
+      "cite": "On the Veiling of Virgins 1"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus reports the opposite reaction to prophetic claims. Some, to frustrate the gift of the Spirit, rejected the part of the gospel “presented by John's Gospel,” where the Lord promised to send the Paraclete, and so set aside both the Gospel and the prophetic Spirit. With Tertullian, he shows how quickly the promise of vv. 7–13 became disputed ground.",
+      "cite": "Against Heresies 3.11.9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on the Gospel of John",
+      "date": "c. AD 420",
+      "text": "Augustine warns new believers against teachers who use v. 12 to claim that Christ held back truths from the apostles and that they now reveal them. He likens such secret teaching to the “stolen waters” of Proverbs 9:17, and says secrecy makes poison taste sweeter to the curious. Where Tertullian read the verse as an opening for new discipline, Augustine reads it as a guard against novelty.",
+      "cite": "Tractates on John 97"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on the Gospel of John",
+      "date": "c. AD 420",
+      "text": "On “he shall not speak of himself; but whatsoever he shall hear” (v. 13), Augustine says the Spirit's hearing is his knowing, and his knowing is his being, which he has from the one from whom he proceeds. He then asks why the Spirit should not proceed from the Son as well, since he is also the Spirit of the Son, and points to the risen Jesus breathing on the disciples (20:22). This reading of vv. 13–15 fed the Western addition of “and the Son” to the creed, which Eastern churches have rejected.",
+      "cite": "Tractates on John 99"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on John",
+      "date": "c. AD 391",
+      "text": "Chrysostom notes that the prophets too compare despondency to the pains of childbirth. His point is that the pain itself produces the joy, “the pang of childbirth is the cause of joy,” so the death that grieves the disciples is what brings forth a new man. He hears the resurrection in the man born into the world (v. 21), born now into the kingdom, not into death.",
+      "cite": "Homilies on John 79"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, John 16 heading and footnotes (churchofjesuschrist.org/study/scriptures/nt/john/16)",
+      "Philo, On the Special Laws 1.54–57, trans. Yonge (earlyjewishwritings.com/text/philo/book27.html)",
+      "E. Schuller and C. Newsom, The Hodayot (Thanksgiving Psalms): A Study Edition of 1QHa (SBL, 2012), col. XI, lines 8–12 (sbl-site.org PDF; modern translation, paraphrased)",
+      "Plato, Phaedo, trans. Jowett (Project Gutenberg 1658)",
+      "Testaments of the Twelve Patriarchs, trans. R. Sinker, ANF 8 (ccel.org/ccel/schaff/anf08.iii.vi.html)",
+      "Babylonian Talmud, Sanhedrin 98b, William Davidson edition (Sefaria API)",
+      "Tertullian, On the Veiling of Virgins 1 (newadvent 0403); Irenaeus, Against Heresies 3.11 (0103311); Augustine, Tractates 97 and 99 (1701097, 1701099); Chrysostom, Homily 79 on John (240179)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book John): latreian prospherein 16:2; aposynagōgos 9:22, 12:42, 16:2 (3x in John); ōra 16:2, 4, 21, 25, 32; tauta lelalēka 16:1, 4, 6, 25, 33 (lalēo 10x in the chapter); mikron 7x in 16:16–19; lypē 16:6, 20, 21, 22; chara 16:20, 21, 22, 24; paroimia 16:25 (2x), 29; parrēsia 16:25, 29 (9x in John); paraklētos 16:7 only in this chapter; anthrōpos 16:21; 16:16 ends ‘ye shall see me’ (no ‘because I go to the Father’); 16:23 order ‘if ye ask the Father any thing he will give it you in my name’; Mark 13:8 ōdinōn.",
+      "VERIFIED (KJV/LDS text, showv.py): John 16:1–33; 13:1; 18:1; 20:19–20; 1 John 4:6; Mark 14:27; Galatians 1:13–14; Acts 26:9–11; Numbers 25:11–13; Isaiah 26:17–18; 66:7–9; 3 Nephi 17:2–3; 18:20; 27:28–29; 28:10; D&C 50:40–42; 78:17–18; 84:38; 76:59.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading; 12a John 15:15, 3 Ne. 15:16; 12b Heb. 5:11, 3 Ne. 17:2, D&C 50:40, 78:18; 15a 3 Ne. 28:10, D&C 76:59, 84:38; 23a ‘JST John 16:23: nothing but it shall be done unto you’; 24a D&C 66:9; 33e Rev. 12:11, D&C 50:41, 76:107. Letter pairings read by order from the page.",
+      "VERIFIED (online texts, Dec 2026): Philo Spec. Laws 1.54 (those not attending to the honour due to the one God deserve punishment), 1.55 (punish out of hand, not bringing them before judgment seat, council or magistrates), 1.56–57 (one man in the history of the law who ventured on this exploit; God praised his zeal); 1QHa XI 8–11 (Schuller–Newsom: distress like a woman giving birth to her firstborn; in the breakers of death she delivers a male; ‘a wonderful counselor with his power’); Phaedo 117c–e (Jowett: wept ‘at the thought of my own calamity in having to part from such a friend’; ‘Be quiet, then, and have patience’); T. Judah 20 (ANF 8: ‘two spirits wait upon man—the spirit of truth and the spirit of error’; ‘testifieth all things, and accuseth all’; sinner burnt by his own heart, cannot raise face to the Judge); b. Sanhedrin 98b (Ulla and Rabba: let the Messiah come after my death so I will not see him; R. Elazar's students: Torah study and acts of kindness spare one the pains); Tertullian Virg. Vel. 1 (‘I have many things to say to you, but you are not yet able to bear them’; Law and Prophets to infancy, Gospel to youth, ‘through the Paraclete’ to maturity); Irenaeus AH 3.11.9 (do not admit the aspect ‘presented by John's Gospel, in which the Lord promised that He would send the Paraclete’; set aside both Gospel and prophetic Spirit); Augustine Tr. 97 (on 16:12–13; ‘foolish and brazen-faced’ teachers claiming hidden truths; hidden bread and stolen waters; secrecy seasons poisons for the curious); Tr. 99 (on 16:13; hearing = knowing = being; ‘Why, then, should we not believe that the Holy Spirit proceeds also from the Son’; breathing on the disciples); Chrysostom Hom. 79 (prophets use childbirth comparison; ‘the pang of childbirth is the cause of joy’; ‘a man is born’ of the resurrection).",
+      "SECONDARY: Philo's ‘one man’ in Spec. Laws 1.56 is identified with Phinehas (Numbers 25) from the passage's content and Colson's summary; Yonge's wording of 1.54 says ‘some of the Gentiles’, so the file avoids saying whom Philo meant. D&C 50 (May 1831), 78 (March 1832) and 84 (September 1832) dates from the edition's section headings, as recorded in other files. The Testaments' date (2nd century BC origin, Christian additions) and the later East–West dispute over the filioque are standard reference facts. Tertullian's date and Montanist period are standard estimates.",
+      "CLASH CHECK (grep content/, Dec 2026): no other John file existed at first check. numbers-025 uses m. Sanhedrin 9:6 for zealots; here Philo Spec. Laws 1.54–57, not used elsewhere (deuteronomy-018 uses Spec. Laws 1.59–65). isaiah-026/-066, micah-005 and jeremiah-030 treat the birth image on the Old Testament side; micah-005 uses Rav's nine months and jeremiah-030 R. Yohanan's fear from Sanhedrin 98b; here only Ulla, Rabba and R. Elazar's baraita. psalms-041 uses 1QHa col. 13; here col. XI. Paraclete as a term is left to john-014, aposynagōgos to john-009 (one clause each here). Tertullian (Montanist) appears in mark-002 and luke-009 for other works; Virg. Vel. 1, Irenaeus 3.11.9, T. Judah 20, Phaedo 117, and Augustine Tr. 97, 99 appear in no other file."
+    ]
+  }
+}

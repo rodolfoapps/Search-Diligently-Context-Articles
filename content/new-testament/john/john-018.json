@@ -1,0 +1,221 @@
+{
+  "book": "John",
+  "chapter": 18,
+  "status": "draft",
+  "overview": "When the prayer is ended, Jesus crosses the Kidron with his disciples into a garden. Judas brings a band of soldiers and temple officers with torches. Jesus goes out to meet them, and at his “I am he” they fall back. Peter cuts off Malchus's ear. Jesus is bound and taken first to Annas, who questions him and sends him on to Caiaphas, while Peter denies him three times by a fire in the courtyard. At dawn the priests bring him to Pilate but will not enter the praetorium. Pilate questions Jesus inside, finds no fault, and offers to release him; the crowd asks for Barabbas.\n\nListen to the two answers given in the same night. In the garden Jesus says “I am” three times to the men who have come to take him (vv. 5, 6, 8). In the courtyard Peter answers twice, “I am not” (vv. 17, 25).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Unnamed, but the book claims the witness of the disciple whom Jesus loved (21:20–24), perhaps the “other disciple” of v. 15. Irenaeus (Against Heresies 3.1.1) and Latter-day Saint readers name John son of Zebedee; many scholars see a Johannine circle behind it."
+    },
+    {
+      "label": "Date written",
+      "text": "Late in John's life at Ephesus by tradition; about AD 90–100 for most scholars. P52, a scrap bought in Egypt in 1920, holds parts of vv. 31–33, 37–38; usually dated about AD 125–175, it is the earliest known New Testament fragment."
+    },
+    {
+      "label": "Date of events",
+      "text": "The night after the supper and the early morning that followed (v. 28), at Passover, about AD 30 or 33. In John the priests have not yet eaten the Passover (v. 28; see John 19)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "A garden across the Kidron (v. 1); the house of Annas, high priest about AD 6–15 (see Luke 3), and of Caiaphas; Pilate's praetorium, the governor's residence in Jerusalem."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 26:47–27:26 (see Matthew 26–27 for Caiaphas and Pilate); Mark 14:43–15:15; Luke 22:47–23:25. Only John names Peter as the swordsman and Malchus as the servant, and only John has the hearing before Annas."
+    }
+  ],
+  "hermeneutics": "Annas held the high priesthood only from about AD 6 to 15, but his family kept it. Josephus says the elder Ananus was counted most fortunate, for five of his sons served as high priest after him, “which had never happened to any other” of their high priests (Antiquities 20.9.1). Only John adds that Caiaphas was his son-in-law (v. 13). Taking Jesus first to Annas, who has no office that year, shows where the power of that house lay, and John lets the old man question Jesus about his disciples and teaching (v. 19).\n\nThe same passage in Josephus bears on v. 31. When Judea became a province in AD 6, its governor came with power over life and death (Jewish War 2.8.1). In AD 62 a younger Ananus, son of Annas, used a gap between governors to convene the Sanhedrin and have James the Lord's brother stoned; citizens protested to the incoming governor that Ananus had no right to assemble a Sanhedrin without his consent, and he lost the office after three months. In John the priests' “It is not lawful for us to put any man to death” also decides the manner of death: Roman crucifixion, being “lifted up,” as Jesus had signified (v. 32; 12:32–33), and not the stoning attempted earlier (8:59; 10:31).\n\nThe Mishnah (c. AD 200) rules that “the dwelling-places of non-Jews are unclean” (Ohalot 18:7), counting them a source of corpse impurity. That impurity lasted seven days (Numbers 19:11), and the law barred those defiled by a dead body from keeping the Passover on its day (Numbers 9:6–10). So the priests stand outside the praetorium to stay fit for the feast (v. 28), and Pilate must go out to them and back in to Jesus.",
+  "breakdown": [
+    {
+      "range": "18:1-3",
+      "label": "Across the Kidron to a garden; Judas brings the band"
+    },
+    {
+      "range": "18:4-9",
+      "label": "“I am he”: they fall back; let these go"
+    },
+    {
+      "range": "18:10-11",
+      "label": "Peter's sword, Malchus's ear, the cup the Father gives"
+    },
+    {
+      "range": "18:12-14",
+      "label": "Bound and led to Annas, father-in-law of Caiaphas"
+    },
+    {
+      "range": "18:15-18",
+      "label": "Another disciple brings Peter in; first denial at the fire"
+    },
+    {
+      "range": "18:19-24",
+      "label": "Annas questions Jesus; an officer strikes him; sent to Caiaphas"
+    },
+    {
+      "range": "18:25-27",
+      "label": "Second and third denials; the cock crows"
+    },
+    {
+      "range": "18:28-32",
+      "label": "At the praetorium at dawn: not lawful to put to death"
+    },
+    {
+      "range": "18:33-37",
+      "label": "Inside: a kingdom not of this world; witness to the truth"
+    },
+    {
+      "range": "18:38-40",
+      "label": "What is truth? No fault; Barabbas chosen"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern overall; the chapter moves from garden to high priest to governor, with Peter's denials wrapped around the hearing before Annas.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "18:1-11",
+        "text": "The arrest in the garden"
+      },
+      {
+        "label": "2",
+        "ref": "18:12-27",
+        "text": "Annas questions Jesus; Peter denies him"
+      },
+      {
+        "label": "3",
+        "ref": "18:28-40",
+        "text": "Before Pilate (continues to 19:16; see John 19)"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Peter outside, Jesus inside",
+        "type": "alternating",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "18:15-18",
+            "text": "Peter at the door and the fire: “I am not”"
+          },
+          {
+            "label": "B",
+            "ref": "18:19-24",
+            "text": "Jesus before Annas: “in secret have I said nothing”"
+          },
+          {
+            "label": "A′",
+            "ref": "18:25-27",
+            "text": "Peter at the fire: “I am not”; the cock crows"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**I am, I am not:** *egō eimi* comes three times in the garden (vv. 5, 6, 8; for John's “I am” sayings, see John 8). Peter's *ouk eimi* comes twice (vv. 17, 25), and his third denial has no words at all (v. 27).",
+      "**A fire of coals:** *anthrakia* occurs in the New Testament only here (v. 18) and at 21:9, the fire by the sea where Jesus asks Peter three times whether he loves him.",
+      "**His own words fulfilled:** “that the saying might be fulfilled” is used for Jesus's sayings (vv. 9, 32), with the verb John keeps elsewhere for scripture (19:24, 36)."
+    ]
+  },
+  "unit": {
+    "current": "arrest-trial",
+    "notes": [
+      "The passion begins when the prayer ends and Jesus goes out over the Kidron (v. 1; 17:1). The unit runs through the hearings and Pilate's judgment to the handing over in 19:16, and the gardens of 18:1 and 19:41 frame the whole passion.",
+      "**Looking back:** v. 14 recalls Caiaphas's counsel that one man should die for the people (11:49–52). **Looking forward:** Peter's three denials beside a charcoal fire are met by three questions beside another (21:9–17)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "3 Nephi 11; Doctrine and Covenants 93",
+      "date": "AD 34, published 1830; 6 May 1833",
+      "text": "The Latter-day Saint edition's footnote on “cup” in v. 11 points to the risen Christ's first words at Bountiful, that he has “drunk out of that bitter cup which the Father hath given me.” The footnote on “truth” in v. 37 sends readers to 3 Nephi 11:31–41, where he declares his doctrine. Latter-day Saints also set Pilate's question beside a revelation of 1833, a thematic link and not a footnote: truth is knowledge of things as they are, as they were and as they are to come.",
+      "cite": "John 18:11a, 37d footnotes; 3 Nephi 11:11, 31–41; D&C 93:24"
+    },
+    {
+      "group": "restoration",
+      "source": "Spencer W. Kimball, “Peter, My Brother”",
+      "date": "1971",
+      "text": "Speaking at Brigham Young University as a member of the Quorum of the Twelve, Kimball defended Peter against a minister's sermon blaming his fear of man. He weighed several readings of the denial without settling on one: fear, confusion about what was unfolding, expediency, frustration after being stopped from using his sword (v. 11), or a wish to stay free to lead. He stressed that Peter denied knowing Jesus, not that Jesus was the Christ, and asked readers to give him the benefit of the doubt.",
+      "cite": "Kimball, BYU devotional, 13 July 1971 (Speeches of the Year, 1971)"
+    },
+    {
+      "group": "jewish",
+      "source": "Jerusalem Talmud and Babylonian Talmud",
+      "date": "c. AD 400–500, citing earlier teachers",
+      "text": "Rabbinic tradition remembers that the Jewish courts lost capital cases about the time of this chapter. A teaching in the Jerusalem Talmud says that forty years before the temple was destroyed, the right to judge capital cases was taken from Israel. The Babylonian Talmud tells it differently: the Sanhedrin left its Chamber of Hewn Stone forty years before the destruction and so stopped hearing capital cases, choosing to withdraw rather than fail to punish so many murderers. Either way, the memory sits close to the priests' words in v. 31.",
+      "cite": "y. Sanhedrin 1:1 (18a); 7:2 (24b); b. Avodah Zarah 8b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Against Celsus",
+      "date": "c. AD 248",
+      "text": "The pagan critic Celsus, speaking through a Jew, mocked Jesus as one caught trying to hide and escape in disgrace, betrayed by his own disciples. Origen answers from this chapter: knowing all that should come upon him, Jesus went out and asked whom they sought, and at “I am he” they fell back. He was not taken against his will, Origen says, but gave himself up at the fitting time as the Lamb of God, and asked that the disciples be let go.",
+      "cite": "Against Celsus 2.9–10"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on John 112",
+      "date": "c. AD 420",
+      "text": "Augustine makes the fall of the arresting party a sign of hidden power. One voice saying “I am he,” without any weapon, threw down the soldiers and servants with their torches. “What will He do when He comes as judge,” he asks, if he did this while giving himself up to be judged? They seized him only because he allowed it, he says, for he had come to be taken.",
+      "cite": "Tractates on the Gospel of John 112.3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on John 113",
+      "date": "c. AD 420",
+      "text": "Augustine reads the first denial more severely than Kimball would. The pillar of greatest strength trembled at a maid's voice, he says. Peter was asked only whether he was a disciple, but to deny being Christ's disciple is to deny Christ, so that a Christian who says he is not one denies him too. He also notes the fire, since it was cold even at the spring equinox (v. 18).",
+      "cite": "Tractates on the Gospel of John 113.2–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on John 115",
+      "date": "c. AD 420",
+      "text": "Augustine weighs the wording of v. 36. Jesus does not say his kingdom is not in this world but not of it, and not that it is not here but “not from hence.” His kingdom is here until the harvest, mixed with tares, yet it only sojourns as a stranger in the world. Of Pilate's question he says that Pilate did not wait for an answer, because he had just remembered the Passover custom by which he hoped to release Jesus.",
+      "cite": "Tractates on the Gospel of John 115.2, 5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Acts of Pilate (Gospel of Nicodemus)",
+      "date": "4th century or earlier",
+      "text": "This apocryphal trial narrative retells the chapter with additions. When Jesus enters the praetorium, the images on the Roman standards bow down and do him reverence. Pilate's question gets the answer John leaves out: “Truth is of heaven,” Jesus says, and when Pilate asks whether there is no truth on earth, Jesus points to those who speak the truth being judged by those with authority on earth.",
+      "cite": "Acts of Pilate 1.5; 3.2 (trans. M. R. James, 1924)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Francis Bacon, Essays",
+      "date": "1625",
+      "text": "The English statesman's essay “Of Truth” opens with v. 38 and made it proverbial: “jesting Pilate” asked what truth is and “would not stay for an answer.” Bacon took the question as a sceptic's shrug, of a piece with those who delight in giddiness and count it bondage to fix a belief. Augustine had explained the same haste by Pilate's eagerness to release Jesus.",
+      "cite": "Bacon, Essays, “Of Truth” (1625)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Good Friday liturgy; J. S. Bach",
+      "date": "liturgical tradition; 1724",
+      "text": "Western churches read John 18–19 as the Passion of Good Friday, so this chapter's arrest, denials and trial are heard every year on the day of the crucifixion. Johann Sebastian Bach set the two chapters in Luther's German as the St John Passion, first performed at Leipzig on Good Friday 1724, with the evangelist singing John's narrative and the chorus taking the crowd's cries for Barabbas.",
+      "cite": "Roman Missal, Good Friday; Bach, Johannes-Passion, BWV 245"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, John 18 heading and footnotes (churchofjesuschrist.org/study/scriptures/nt/john/18)",
+      "Josephus, Antiquities 20.9.1 (Project Gutenberg 2848) and Jewish War 2.8.1 (2850), trans. Whiston",
+      "Mishnah Ohalot 18:7; y. Sanhedrin 1:1 and 7:2 (Guggenheimer); b. Avodah Zarah 8b (Sefaria API)",
+      "Origen, Against Celsus 2 (newadvent 04162); Augustine, Tractates on John 112, 113, 115 (newadvent 1701112, 1701113, 1701115)",
+      "Acts of Pilate, trans. M. R. James, The Apocryphal New Testament (1924), earlychristianwritings.com/text/gospelnicodemus.html",
+      "Francis Bacon, Essays (Project Gutenberg 575)",
+      "Spencer W. Kimball, ‘Peter, My Brother’, BYU devotional 13 July 1971: speeches.byu.edu metadata; text as reprinted in The Ministry of Peter, the Chief Apostle, Appendix (rsc.byu.edu)",
+      "P52: Brent Nongbri, NTS (2020) and HTR (2005) abstracts; Cambridge Core summaries"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book John): egō eimi 18:5, 6, 8; ouk eimi 18:17, 25; arneomai 18:25, 27; anthrakia 18:18 and 21:9 only (searched all NT books); kēpos 18:1, 26; 19:41 (2x); plēroō 18:9, 32; 19:24, 36; Annas 18:13, 24 only in John; Kaiaphas 11:49; 18:13, 14, 24, 28; praitōrion 18:28 (2x), 33; 19:9; basileia 18:36 (3x), elsewhere in John only 3:3, 5; alētheia 18:37 (2x), 38; 18:17 thyrōros paidiskē.",
+      "VERIFIED (KJV/LDS text, showv.py): John 18:1–40; 2:4; 6:39; 8:59; 10:31; 11:49–52; 12:32–33; 17:1, 12; 19:24, 36, 41; 21:9, 15–17, 20–24; Luke 3:2; Numbers 9:6, 10; 19:11; 3 Nephi 11:11, 31; D&C 93:24.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026, footnotes read from page HTML with markers): 11a ‘cup’ → 3 Ne. 11:11; 37d ‘truth’ → 3 Ne. 11:31 (31–41), TG Truth; 13a Annas → Matt. 26:57; Luke 3:2; no JST footnotes in John 18. D&C 93:24 is not footnoted here and is presented as a thematic link. D&C 93 dated 6 May 1833 per its section heading (standard).",
+      "VERIFIED (online texts, Dec 2026): Ant. 20.9.1 (eldest Ananus ‘a most fortunate man; for he had five sons who had all performed the office of a high priest … which had never happened to any other of our high priests’; younger Ananus, Sadducee, assembled the sanhedrim while Festus dead and Albinus on the road, James stoned; ‘not lawful for Ananus to assemble a sanhedrim without his consent’; deposed after three months); War 2.8.1 (Coponius ‘having the power of [life and] death put into his hands by Caesar’); m. Ohalot 18:7 (‘The dwelling-places of non-Jews are unclean’; forty days); y. Sanhedrin 1:1 and 7:2 (‘Forty years before the Temple was destroyed, criminal jurisdiction was removed from Israel’); b. Avodah Zarah 8b (Sanhedrin exiled from the Chamber of Hewn Stone forty years before; Rav Nahman b. Yitzhak: no longer judged capital cases; because murderers were numerous); Origen c. Cels. 2.9 (Celsus: ‘found attempting to conceal himself, and endeavouring to escape in a most disgraceful manner’, betrayed by disciples) and 2.10 (quotes John 18:4–8; not taken prisoner against his will; Lamb of God); Augustine Tr. 112.3 (‘His own single voice uttering the words, I am [He], without any weapon … prostrated’; ‘What will He do when He comes as judge, who did this when giving Himself up to be judged?’), 113.2 (‘the pillar of greatest strength has at a single breath of air trembled’; denying discipleship is denying Christ), 113.3 (cold ‘even at the vernal equinox’), 115.2 (not ‘in this world’ but ‘of this world’; ‘not from hence’; tares till harvest; sojourns as a stranger), 115.5 (did not wait; recalled the custom); Acts of Pilate 1.5 (ensigns bowed and did reverence), 3.2 (‘Truth is of heaven’; ‘Is there not truth upon earth?’; those who speak truth judged by those with authority upon earth); Bacon, ‘Of Truth’ (opening sentence exact; giddiness, bondage to fix a belief).",
+      "SECONDARY: Kimball's talk text is unavailable on speeches.byu.edu; its content (Rev. Dorsey E. Dent's editorial; fear, confusion, expediency, being stopped from using the sword, preserving himself to lead; denied association, not divinity; ‘benefit of the doubt’) is from the RSC reprint as summarized by the fetch tool, not read in full. P52 facts (bought by Grenfell in Egypt 1920; Roberts 1935; John 18:31–33, 37–38; Roberts 100–150, Orsini–Clarysse 125–175, Nongbri possibly into the 3rd century) from scholarly abstracts and summaries. Annas's dates (AD 6–15) as in luke-003 from Ant. 18.2.1–2. y. Sanhedrin folio numbers (18a, 24b) are the standard Venice pagination, not checked on a page image. Good Friday reading of John 18–19 in the Roman rite and the St John Passion's first performance (Leipzig, Good Friday, 7 April 1724) are standard reference facts, not checked against a primary source. Augustine's Tractates dated c. 420 (the range usually given is 406–420).",
+      "CLASH CHECK (grep content/, Dec 2026): Ant. 20.9.1 appears in matthew-013 only for James's death as testimony to ‘Jesus who was called Christ’; here it is used for Annas's five sons and the Sanhedrin needing the governor's consent. Coponius appears in mark-012, matthew-022, luke-010, luke-020 for the census and tax; here War 2.8.1's power of life and death. luke-003 uses Ant. 18.2.1–2 for Annas's term; here only the dates with a cross-link. matthew-021 uses b. Pesachim 57a on the house of Hanin, so it was not used. 3 Nephi 11:11 is used in mark-014 via Mark 14:36's footnote; here via John's own footnote on v. 11, in one clause. The Acts of Pilate appears in mark-005 (ch. 7), luke-008 and luke-023 (Part I 9–10; Descent into Hades), mark-015 (Gospel of Peter, not Acts of Pilate); here chs. 1 and 3, unused elsewhere. No content file uses Against Celsus 2.9–10, Augustine's Tractates 112–115, m. Ohalot 18:7, y. Sanhedrin 1:1, b. Avodah Zarah 8b, Bacon, Kimball's talk, P52 or Bach. Peter's denials: Matthew 26, Mark 14 and Luke 22 hold the Synoptic versions (Augustine, Harmony 3.2.7 on the cock in mark-014); here only John's features (the other disciple, the doorkeeper, the fire, Malchus's kinsman). The seven-scene trial chiasm is treated in john-019, not here."
+    ]
+  }
+}
