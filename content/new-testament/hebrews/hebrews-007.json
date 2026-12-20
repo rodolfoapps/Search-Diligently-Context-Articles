@@ -1,0 +1,230 @@
+{
+  "book": "Hebrews",
+  "chapter": 7,
+  "status": "draft",
+  "overview": "Melchizedek, king of Salem and priest of the most high God, met Abraham returning from the slaughter of the kings, blessed him, and received a tenth of the spoils. Hebrews reads his name as “King of righteousness” and his city as “peace.” Since Genesis gives him no father, mother, descent, birth or death, he is “made like unto the Son of God” and abides a priest continually. Abraham paid him tithes, and Levi, still in Abraham's loins, paid through him; the less is blessed of the better.\n\nIf perfection had come through the Levitical priesthood, why would Psalm 110 promise another priest of a different order? A change of priesthood means a change of law. Jesus sprang from Judah and is priest by the power of an endless life, sworn in with an oath. The Levites were many because death cut them off; he ever lives to make intercession, and he offered himself once for all.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Not named (see Hebrews 1)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's revision of the Bible (about 1831–1833) changes vv. 3, 19–21 and 26–27 (JST 7:25–26): the priesthood, not the man, is without father or mother, and Christ is “made ruler over the heavens” (see Traditions)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Verse 3 strings together three rare adjectives: *apatōr*, *amētōr*, *agenealogētos*. In v. 21 the SBL text ends the quotation at “a priest for ever,” without “after the order of Melchisedec.”"
+    },
+    {
+      "label": "First audience",
+      "text": "Believers who knew the Levitical priesthood, its tithes and its daily sacrifices (vv. 5, 27), and who needed assurance that Jesus, from Judah, was a true high priest (v. 14)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Genesis 14:17–20 (see Genesis 14); Psalm 110:4 (see Psalm 110). Tithes to Levi: Numbers 18:21–26. Restoration: JST Genesis 14:25–40; Alma 13:14–19; D&C 84:6–17; 107:1–4."
+    }
+  ],
+  "hermeneutics": "Jewish interpreters treated the silences of Scripture as meaningful. Philo says Sarah is “said not to have had a mother,” because Genesis 20:12 names only her father, and he builds an allegory on the gap (On Drunkenness 61). Hebrews reads Genesis 14 the same way. The story names no parents, no ancestry, no birth and no death for Melchizedek, so v. 3 can describe him as without all four. The argument rests on what the text leaves out, which explains why v. 8 can say “he liveth” on the strength of Psalm 110 alone.\n\nFor a priest, a missing genealogy was a disqualification. When the exiles returned, priests whose register could not be found were “as polluted, put from the priesthood” (Ezra 2:62; see Daniel 12). Hebrews turns that rule around. Melchizedek is a priest whose descent “is not counted from them” (v. 6), and Jesus came from Judah, “of which tribe Moses spake nothing concerning priesthood” (v. 14; see 1 Chronicles 5). A priesthood without Levi's pedigree had to rest on something other than birth, and Hebrews finds it in “the power of an endless life” (v. 16).\n\nThe title “priest of the most high God” was not only ancient. The Hasmonean rulers, who were priests and kings at once, used it of themselves: the Talmud preserves the memory that their documents were dated by the year of Yohanan, high priest of God Most High (b. Rosh Hashanah 18b, paraphrased). A decree of Augustus quoted by Josephus names “Hyrcanus the high priest of the Almighty God” (Antiquities 16.6.2). Hearers who knew priest-kings from Levi would notice that Hebrews claims the old double office for a king from Judah.",
+  "breakdown": [
+    {
+      "range": "7:1-3",
+      "label": "Melchizedek: king of righteousness, priest continually"
+    },
+    {
+      "range": "7:4-7",
+      "label": "Abraham paid tithes: the less blessed of the better"
+    },
+    {
+      "range": "7:8-10",
+      "label": "Levi paid tithes in Abraham's loins"
+    },
+    {
+      "range": "7:11-14",
+      "label": "Another priest: a change of priesthood and law"
+    },
+    {
+      "range": "7:15-19",
+      "label": "The power of an endless life: a better hope"
+    },
+    {
+      "range": "7:20-22",
+      "label": "Made priest with an oath: surety of a better testament"
+    },
+    {
+      "range": "7:23-25",
+      "label": "An unchangeable priesthood: able to save to the uttermost"
+    },
+    {
+      "range": "7:26-28",
+      "label": "Holy, harmless, undefiled: offered himself once"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "Two movements: Genesis 14 shows Melchizedek greater than Abraham and Levi (vv. 1–10), and Psalm 110:4 shows a new priest replacing the old order (vv. 11–28), argued from the words “another,” “for ever” and “sware.”",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "7:1-10",
+        "text": "Genesis 14: Melchizedek greater than Abraham and Levi"
+      },
+      {
+        "label": "2",
+        "ref": "7:11-19",
+        "text": "Psalm 110:4, “another priest”: a new order and law"
+      },
+      {
+        "label": "3",
+        "ref": "7:20-25",
+        "text": "Psalm 110:4, “sware” and “for ever”: an oath and an endless priesthood"
+      },
+      {
+        "label": "4",
+        "ref": "7:26-28",
+        "text": "Such an high priest became us"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The meeting (vv. 1–10)",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "7:1",
+            "text": "Who met Abraham returning from the slaughter of the kings"
+          },
+          "close": {
+            "ref": "7:10",
+            "text": "When Melchisedec met him"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "7:2-3",
+            "text": "Name, title and lack of genealogy"
+          },
+          {
+            "label": "B",
+            "ref": "7:4-7",
+            "text": "Tithes and blessing"
+          },
+          {
+            "label": "C",
+            "ref": "7:8-9",
+            "text": "Levi tithed in Abraham"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Met:** the same Greek verb opens and closes vv. 1–10, framing the reading of Genesis 14.",
+      "**Tithes:** the noun “tenth” comes four times (vv. 2, 4, 8, 9) and the verbs for tithing three times (vv. 5, 6, 9), all in vv. 1–10.",
+      "**Oath:** *horkōmosia*, “oath,” comes four times (vv. 20 twice, 21, 28) and nowhere else in the New Testament. “Perfection” and “made perfect” mark vv. 11, 19 and 28, and v. 28 sets the law against the oath."
+    ]
+  },
+  "unit": {
+    "current": "melchizedek",
+    "notes": [
+      "Chapter 7 is the teaching the author postponed at 5:11 and resumed at 6:20 with Psalm 110:4. It closes the comparison of priests begun at 4:14, and 8:1 sums it up: “We have such an high priest.”",
+      "**Looking back:** Genesis 14 and Psalm 110 for Melchizedek in Jewish and Latter-day Saint sources, Numbers 18 for the Levites' tithes, and Hebrews 5 for Christ's call. **Looking forward:** Hebrews 8 for the better covenant and Hebrews 9–10 for the offering made once."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Hebrews 7:3",
+      "date": "about 1831–1833",
+      "text": "The revision makes the order, not Melchizedek, without father, mother or descent (see Psalm 110). It then adds a sentence: all who are ordained to this priesthood “are made like unto the Son of God,” abiding priests continually. What Hebrews says of one figure becomes a description of everyone who holds the priesthood. Alma 13 takes a similar view of the high priests of that order (see Genesis 14 and Hebrews 4).",
+      "cite": "JST Hebrews 7:3 (appendix); Hebrews 7:3a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Hebrews 7:19–21",
+      "date": "about 1831–1833",
+      "text": "In the revision the law “was administered without an oath and made nothing perfect,” bringing in a better hope, and v. 20 says that this high priest was not without an oath. The contrast of vv. 20–21 thus moves into v. 19, and the law is faulted for lacking an oath. The edition's footnote at v. 19 points to the Topical Guide on the oath and covenant of the priesthood, which Latter-day Saints read with D&C 84:33–40 (see Psalm 110).",
+      "cite": "JST Hebrews 7:19–21 (appendix); Hebrews 7:19a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Hebrews 7:25–26",
+      "date": "about 1831–1833",
+      "text": "Where the KJV says Christ was made higher than the heavens, the revision has him “made ruler over the heavens.” In the next verse the KJV says he need not offer first for his own sins; the revision adds the reason, that he knew no sins, so that his one offering was only for the people. The change removes any hint that the high priest of v. 27 had sins of his own to offer for.",
+      "cite": "JST Hebrews 7:25–26 (appendix; KJV 7:26–27); Hebrews 7:26a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 76 and 84",
+      "date": "1832",
+      "text": "The footnote at v. 3 points to D&C 84:17, where the priesthood continues in the church in all generations and is “without beginning of days or end of years.” D&C 76:57 names the heirs of glory priests of the Most High after the order of Melchizedek, which was after the order of Enoch and of the Only Begotten Son. Both put Hebrews' “for ever” in the priesthood itself. For the lesser law of v. 12, Latter-day Saints look to D&C 84:23–27 (see Exodus 34).",
+      "cite": "D&C 84:17; 76:57; Hebrews 7:3b footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Josephus, The Jewish War",
+      "date": "about AD 75–79",
+      "text": "Telling of Jerusalem's fall, Josephus says its founder was a powerful Canaanite whose name meant “the Righteous King,” Melchizedek. Because of this he was the first priest of God, built the first temple there, and renamed Salem as Jerusalem. Like Hebrews, Josephus reads the name as “king of righteousness” and makes Salem Jerusalem. His Melchizedek has a people and a temple, which Hebrews never mentions.",
+      "cite": "Jewish War 6.10.1 (6.438; Whiston)"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "about AD 400–500",
+      "text": "The midrash offers rival readings of Genesis 14:18. One rabbi says Melchizedek was born circumcised, finding this in the word “Salem,” whole. Another says he revealed to Abraham the laws of the high priesthood, the bread standing for the showbread and the wine for the drink offerings; the majority say he revealed the Torah. In the second reading, as in Hebrews, Melchizedek hands a priesthood to Abraham's line.",
+      "cite": "Genesis Rabbah 43:6 (Sefaria; paraphrased)"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Enoch",
+      "date": "date disputed; perhaps 1st century AD",
+      "text": "An appendix to this Enoch book tells of Sopanima, the aged and barren wife of Noah's brother Nir, who conceives without a husband and dies before giving birth. The child comes out of her body already marked with the badge of priesthood, and Noah and Nir name him Melchizedek. Before the flood an angel takes him to paradise so that he may serve as priest in a later age. The story gives him the miraculous origin that Hebrews only implies from silence.",
+      "cite": "2 Enoch 71–72 (as summarized in secondary studies)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Hippolytus of Rome, Refutation of All Heresies",
+      "date": "about AD 225",
+      "text": "Hippolytus reports that a banker named Theodotus taught “that a certain Melchisedec constitutes the greatest power,” greater than Christ. His followers held that Christ was made after the likeness of Melchizedek, reversing Hebrews 7:3, where Melchizedek is likened to the Son. Hippolytus treats the group as a branch of those who called Jesus a mere man.",
+      "cite": "Refutation of All Heresies 7.24 (ANF 5; 7.36 in modern editions)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Hebrews",
+      "date": "about AD 403–404 (published after his death)",
+      "text": "Chrysostom explains the names, “Sedec means righteousness; and Melchi, King,” and insists that Melchizedek died and had parents. He was without father and mother, Chrysostom says, from Scripture's not recording them. Melchizedek is the type and Christ the reality; the one is without genealogy by silence, the other in truth.",
+      "cite": "Homilies on Hebrews 12 (NPNF 1.14)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter to Evangelus",
+      "date": "AD 398",
+      "text": "Evangelus sent Jerome an anonymous treatise that identified Melchizedek with the Holy Spirit. Jerome rejected the idea as absurd and held that Melchizedek was a real man, possibly Shem the son of Noah, as the Jews said. The letter shows the question of who Melchizedek was still alive in the late fourth century, with angelic and divine readings set against human ones.",
+      "cite": "Jerome, Letter 73 (NPNF 2.6, editor's summary)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "The Church of Jesus Christ of Latter-day Saints, Hebrews 7 (heading and footnotes) and Joseph Smith Translation appendix, Hebrews 7:3, 19–21, 25–26, churchofjesuschrist.org",
+      "Philo, On Drunkenness 61, trans. C. D. Yonge (1854)",
+      "Josephus, Antiquities 16.6.2 and Jewish War 6.10.1, trans. William Whiston (Project Gutenberg 2848, 2850)",
+      "b. Rosh Hashanah 18b and Genesis Rabbah 43:6, Sefaria",
+      "2 Enoch 71–72: secondary summaries (Israel Bible Center article; A. Orlov's studies as cited there)",
+      "Hippolytus, Refutation 7 (ANF 5, newadvent 050107); Chrysostom, Homilies on Hebrews 12–13 (NPNF 1.14, newadvent 240212–240213); Jerome, Letter 73 (NPNF 2.6, newadvent 3001073)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text, showv.py): Hebrews 7:1–28; 8:1; Genesis 14:18–20; 20:12; Psalm 110:4; Ezra 2:61–63; Numbers 18:21–26; Alma 13:14–19; D&C 76:56–58; D&C 84:6–7, 14–18, 23–27, 33–40; D&C 107:1–4.",
+      "VERIFIED (SBLGNT, grk.py --book Heb): 7:3 ἀπάτωρ ἀμήτωρ ἀγενεαλόγητος, ἀφωμοιωμένος, μένει ἱερεὺς εἰς τὸ διηνεκές; συναντάω at 7:1 (συναντήσας) and 7:10 (συνήντησεν); δεκάτη 7:2, 4, 8, 9; δεκατόω 7:6, 9; ἀποδεκατόω 7:5; ὁρκωμοσία 7:20 twice, 21, 28, nowhere else in the NT; τελείωσις 7:11, τελειόω 7:19, 28; 7:12 μετατιθεμένης… μετάθεσις; 7:16 ζωῆς ἀκαταλύτου; 7:25 εἰς τὸ παντελές; 7:21 ends Σὺ ἱερεὺς εἰς τὸν αἰῶνα without κατὰ τὴν τάξιν Μελχισέδεκ.",
+      "VERIFIED (Latter-day Saint edition, Dec 2026): heading; footnotes 3a (JST Heb. 7:3, Appendix), 3b (D&C 84:17), 19a (JST Heb. 7:19–21; TG Oath; Priesthood, Oath and Covenant), 26a (JST Heb. 7:25–26). JST appendix text read in full; quoted wording is exact. The task's lead for JST 7:19–21 and 25–26 is confirmed; no other JST changes in Hebrews 7.",
+      "VERIFIED (Yonge): On Drunkenness 61, Sarah “said not to have had a mother.” SECONDARY: the Greek ἀμήτωρ in Philo's text was not checked against a Greek edition.",
+      "VERIFIED (Whiston): Ant. 16.6.2 “Hyrcanus the high priest of the Almighty God”; War 6.10.1 “a potent man among the Canaanites… [Melchisedek], the Righteous King… the first priest of God, and first built a temple.” SECONDARY: the Greek θεοῦ ὑψίστου in Ant. 16.163 and the Niese number War 6.438 are from reference works, not a Greek text.",
+      "VERIFIED (Sefaria): b. Rosh Hashanah 18b, citing Megillat Ta'anit on 3 Tishrei, documents dated in the year of Yohanan high priest to God Most High; Genesis Rabbah 43:6, born circumcised, the laws of the high priesthood (showbread, libations), the Rabbis' view that he revealed Torah. Both paraphrased per house rule.",
+      "SECONDARY ONLY: 2 Enoch 71–72 (Sopanima, the posthumous birth, the badge of priesthood, the naming by Noah and Nir, the removal to paradise, and the date) is from secondary summaries; no primary translation was read. Readers should check against a standard edition before approval.",
+      "VERIFIED (newadvent): Hippolytus, Refutation 7.24, Theodotus the banker, “a certain Melchisedec constitutes the greatest power,” Christ “according to the likeness”; Chrysostom Homily 12, “Sedec means righteousness; and Melchi, King,” “from its not being expressed,” type and reality. SECONDARY: the modern numbering 7.36 for Refutation 7.24 is from reference works.",
+      "SECONDARY: Jerome, Letter 73 is given in NPNF only as an editor's summary (Holy Spirit identification rejected, a real man, possibly Shem as the Jews said, date 398); the full letter was not read. Fuller lists of patristic views (Origen and Didymus on an angel) were not verified and are not used. Epiphanius, Panarion 55, was not verified and is not used.",
+      "CLASH CHECK (grep content/, Dec 2026): genesis-014 and psalms-110 hold JST Genesis 14, Alma 13, D&C 84:14 and 107:1–4, the first half of JST Hebrews 7:3, Josephus Ant. 1.10, Philo Alleg. 3.79–82, Nedarim 32b, 11QMelchizedek, Justin, Cyprian, Augustine and the 27 August 1843 discourse; all pointed to, not repeated. hebrews-004 uses Alma 13:1–16 and D&C 84:24; pointed to. hebrews-001 uses the Burgess report of 27 August 1843; not repeated. No file uses the second half of JST 7:3, JST 7:19–21 or 7:25–26, D&C 84:17, D&C 76:57, War 6.10.1, Genesis Rabbah 43:6 (isaiah-041 uses 43:3), 2 Enoch 71–72, Hippolytus 7.24 (mark-001 uses 7.30), Chrysostom Homily 12, Jerome Letter 73 (acts-020 uses Letter 146) or Philo On Drunkenness 61. Ant. 16.6.2 is in acts-019 and ephesians-002 for other parts of the decree; here only the title. b. Rosh Hashanah 18b is in several files for the fasts; here the dating formula. Ezra 2:62 is in daniel-012; cross-linked. D&C 84:23–27 is widely used; given as a clause with a pointer to Exodus 34."
+    ]
+  }
+}
