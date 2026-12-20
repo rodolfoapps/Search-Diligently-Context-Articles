@@ -639,10 +639,12 @@
           "slug": "1-timothy",
           "unit": "chapter",
           "chapters": 6,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/1-timothy.json",
+          "chaptersWithContent": 6,
+          "complete": true,
+          "status": {
+            "draft": 6
+          }
         },
         {
           "name": "2 Timothy",
