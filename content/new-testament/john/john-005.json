@@ -1,0 +1,235 @@
+{
+  "book": "John",
+  "chapter": 5,
+  "status": "draft",
+  "overview": "At an unnamed feast Jesus comes to the pool of Bethesda in Jerusalem, where the sick lie under five porches, and finds a man who has been ill thirty-eight years and has no one to put him in the water. Jesus tells him to rise, take up his bed and walk, and he does. It is the Sabbath, and the man is challenged for carrying his bed. When Jesus answers, “My Father worketh hitherto, and I work,” the leaders seek to kill him, and Jesus speaks at length about the Son, life, judgment and the witnesses who stand behind him.\n\nWatch how the argument moves. Jesus never defends the healing as permitted on the Sabbath. He ties his work to the Father's work, and from v. 31 the speech turns into a courtroom defense, calling John, the works, the Father, the scriptures and finally Moses as witnesses.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The beloved disciple of 21:20–24, whom Irenaeus and Latter-day Saint readers identify as John son of Zebedee; many scholars see a Johannine circle shaping his testimony (see John 1)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "On 16 February 1832, while revising this chapter for the Joseph Smith Translation, Joseph Smith and Sidney Rigdon received new wording for v. 29, and the vision recorded as D&C 76 followed (D&C 76:15–19)."
+    },
+    {
+      "label": "Date of events",
+      "text": "During the ministry, about AD 28–32. John does not name the feast (v. 1); the Latter-day Saint edition's footnote notes that Byzantine manuscripts read “the feast,” implicitly Passover."
+    },
+    {
+      "label": "Language",
+      "text": "Greek; manuscripts spell the pool's “Hebrew” name Bethesda, Bethzatha or Bethsaida. The SBL Greek text lacks the waiting for the water and the angel (vv. 3b–4), as do the earliest papyri and the 4th-century codices Sinaiticus and Vaticanus."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem: a pool by the sheep gate (Nehemiah 3:1; the KJV supplies “market”), then the temple (v. 14)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "No Synoptic account of this healing, though “Arise, and take up thy bed, and walk” recurs in Mark 2:9–11, and Sabbath disputes fill Matthew 12. Restoration: D&C 76:15–17; JST John 5:29, 34, 36."
+    }
+  ],
+  "hermeneutics": "North of the temple, beside the Church of St. Anne, excavators have uncovered two large rock-cut basins divided by a dam. The northern one began as a reservoir; the southern was added about 200 BC. Colonnades around the four sides and one along the dam would make five porches. The Copper Scroll from Qumran lists a hiding place at Beth Eshdatayin, a dual form that many scholars connect with the two pools. By the 1st century BC small baths had been cut in caves east of the pools, and under Hadrian a sanctuary of Asclepius and Serapis stood there. John's details fit a real place where the sick gathered for cures.\n\nCarrying a load through Jerusalem's gates on the Sabbath was forbidden as far back as Jeremiah 17:21–22, which is why the man's bed draws the charge (v. 10). Jews also asked how God himself keeps the day, since the world goes on. Philo of Alexandria, Jesus' contemporary, answers that God never ceases from creating: “it is the property of God to be creating” (Allegorical Interpretation 1.5–6). A later midrash has four rabbis tell a skeptic in Rome that God carries only within his own courtyard, which is the whole world (Exodus Rabbah 30:9). Jesus' “My Father worketh hitherto” (v. 17) starts from a point many accepted; the offense lies in “and I work.”\n\nA matter was established by two or three witnesses (Deuteronomy 19:15), and a person could not testify about his own status. When Rabbi Zekharya ben HaKatzav swore that his wife had not been violated in the siege of Jerusalem, the sages replied that a man cannot testify about himself (Mishnah Ketubot 2:9; compiled about AD 200). So Jesus grants the rule (v. 31) and calls other witnesses.",
+  "breakdown": [
+    {
+      "range": "5:1-9",
+      "label": "Bethesda: thirty-eight years ill; “Rise, take up thy bed”"
+    },
+    {
+      "range": "5:10-13",
+      "label": "The Sabbath objection: who told you to carry it?"
+    },
+    {
+      "range": "5:14-18",
+      "label": "Found in the temple; “My Father worketh hitherto, and I work”"
+    },
+    {
+      "range": "5:19-23",
+      "label": "The Son does what he sees the Father do"
+    },
+    {
+      "range": "5:24-30",
+      "label": "Life and judgment given to the Son; graves opened"
+    },
+    {
+      "range": "5:31-40",
+      "label": "The witnesses: John, the works, the Father, the scriptures"
+    },
+    {
+      "range": "5:41-47",
+      "label": "Honour from men; Moses will accuse you"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern for the whole chapter: a sign, a dispute, then a single speech in two parts. The first part (vv. 19–30) is framed by an inclusio.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "5:1-9",
+        "text": "The healing at the pool"
+      },
+      {
+        "label": "2",
+        "ref": "5:10-18",
+        "text": "The Sabbath dispute"
+      },
+      {
+        "label": "3",
+        "ref": "5:19-30",
+        "text": "The Son's work: life and judgment"
+      },
+      {
+        "label": "4",
+        "ref": "5:31-47",
+        "text": "The witnesses and the accuser"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The Son's work",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "5:19",
+            "text": "The Son can do nothing of himself"
+          },
+          "close": {
+            "ref": "5:30",
+            "text": "I can of mine own self do nothing"
+          }
+        },
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:20-23",
+            "text": "The Father shows, raises, commits judgment"
+          },
+          {
+            "label": "2",
+            "ref": "5:24-29",
+            "text": "The hour comes: the dead hear and live"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Whole:** *hygiēs* (“whole”) comes five times in the story (vv. 6, 9, 11, 14, 15). John uses it once more, when Jesus recalls this healing at the next feast (7:23).",
+      "**Witness:** the verb *martyreō* comes seven times and the noun *martyria* four times in vv. 31–39, eleven uses in seven verses.",
+      "**The hour:** “Verily, verily” opens three sayings (vv. 19, 24, 25), and “the hour is coming” comes twice: first “and now is,” for the dead who hear and live (v. 25), then for “all that are in the graves” (v. 28)."
+    ]
+  },
+  "unit": {
+    "current": "sabbath-healing",
+    "notes": [
+      "The unit opens with a feast and a journey to Jerusalem (v. 1), as the first temple visit did (2:13), and ends with the speech; 6:1 moves to Galilee. John has numbered two signs in Galilee (2:11; 4:54) and does not number this one.",
+      "**Looking forward:** the plot to kill Jesus (v. 18) keeps him out of Judea in 7:1, and at the feast of tabernacles he defends the Sabbath healing again (7:21–23). The voice that calls the dead from their graves (v. 28) calls Lazarus out in 11:43."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 76",
+      "date": "16 February 1832",
+      "text": "Joseph Smith and Sidney Rigdon record that while translating they came to v. 29 and were given new words: those who have done good come forth “in the resurrection of the just,” and those who have done evil in the resurrection of the unjust. The change caused them to marvel, and as they meditated the Lord opened their eyes and they saw the vision of the glories that fills the rest of the section. The Latter-day Saint edition's footnotes on vv. 28–29 give the revised reading and point to D&C 76:16–17. For the phrases' roots in Daniel 12:2, see Daniel 12.",
+      "cite": "D&C 76:15–19; John 5:28 footnote b, 29 footnote b"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, John 5",
+      "date": "1832",
+      "text": "The Joseph Smith Translation also changes the witness of John the Baptist. In v. 34 Jesus says John “received not his testimony of man, but of God,” and adds that the hearers themselves call John a prophet. Verse 36 becomes a greater witness than John's testimony. The Baptist's witness is not set aside but ranked below the Father's.",
+      "cite": "JST John 5:35, 37 (John 5:34 footnote a, 36 footnote a)"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; Doctrine and Covenants 138",
+      "date": "edition heading; vision of 3 October 1918",
+      "text": "The edition's chapter heading reads v. 25 as a promise that Jesus will take the gospel to the dead, and the footnote points to the Topical Guide's Salvation for the Dead and to Isaiah 24:22 and 61:1. Joseph F. Smith's vision of 1918 describes the Son of God appearing among the spirits of the faithful dead and preaching to them the doctrine of the resurrection. The vision adds that his voice was not raised among the wicked, and that he sent messengers to them instead.",
+      "cite": "John 5 heading; 5:25 footnotes a–b; D&C 138:18–20, 37"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, discourse of 7 April 1844",
+      "date": "1844 (William Clayton's report)",
+      "text": "Preaching at the funeral of King Follett in Nauvoo, Joseph Smith joined v. 19 with v. 26: as the Father has power in himself, so has the Son. In Clayton's report Jesus says, “I do the things that I saw the father do,” and Joseph Smith reads this as the Son following the Father's path, laying down his life and taking it up again. Latter-day Saints cite the sermon for their teaching that the Father was once as the Son is.",
+      "cite": "Discourse, 7 April 1844, as Reported by William Clayton, p. 4 (Joseph Smith Papers)"
+    },
+    {
+      "group": "jewish",
+      "source": "1 Enoch (the Parables)",
+      "date": "probably 1st century BC or AD",
+      "text": "The Parables of Enoch, a Jewish apocalypse preserved in Ethiopic, picture a heavenly Son of Man who sits on the throne of his glory, and “the sum of judgement was given unto the Son of Man.” Verse 27 makes the same pairing: the Father has given Jesus authority to judge because he is the Son of man. Both build on the one like a son of man in Daniel 7:13–14.",
+      "cite": "1 Enoch 69:27 (Charles); Daniel 7:13–14"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Taanit",
+      "date": "Rabbi Yohanan, 3rd century; compiled c. AD 500",
+      "text": "Rabbi Yohanan taught that God keeps three keys in his own hand and hands them to no agent: the key of rain, the key of birth, and the key of the resurrection of the dead, proved from Ezekiel 37:13. Set beside that teaching, vv. 21 and 26 claim much: the Father who raises the dead has given the Son to quicken whom he will and to have life in himself. For the same teaching on Elijah and the widow's son, see 1 Kings 17.",
+      "cite": "b. Taanit 2a"
+    },
+    {
+      "group": "jewish",
+      "source": "Assumption of Moses",
+      "date": "early 1st century AD",
+      "text": "This Jewish farewell speech of Moses, known from a single Latin manuscript, has Joshua mourn that Israel is losing the man who prayed for them night and day with his knees on the earth. Moses answers that God appointed him “to pray for the people, and to make intercession for their sins.” Jesus' warning that Moses, in whom they trust, will accuse them (v. 45) turns that hope around: the intercessor becomes the accuser.",
+      "cite": "Assumption of Moses 11–12 (trans. Deane, 1891)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On Baptism",
+      "date": "c. AD 200",
+      "text": "Tertullian already knew the angel of v. 4. An angel used to stir the pool at Bethsaida, he writes, and whoever went down first was healed. He takes the pool as a figure of baptism: waters that once remedied bodily defects now heal the spirit, and where the pool healed one person once a year, baptism saves whole peoples every day.",
+      "cite": "On Baptism 5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on the Gospel of John",
+      "date": "c. AD 406–420",
+      "text": "Augustine reads the five porches as the five books of Moses, which showed the sick their sin but could not heal them. Forty is a number of fulfilment and love has two commandments, so a man ill thirty-eight years lacks two of forty. Jesus therefore gives two commands: “take up thy bed,” bearing one's neighbour in love, and “walk,” going toward God.",
+      "cite": "Tractate 17.2–9"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on John",
+      "date": "c. AD 390",
+      "text": "The Greek of v. 39 can mean “Search the scriptures” or “Ye search the scriptures,” and modern translations divide. Chrysostom takes it as a command. Jesus did not send them to a mere reading, he says, but to a careful search, because the meaning lies like a treasure hidden deep and must be dug out.",
+      "cite": "Homily 41.1 on John"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Against teachers who set Moses' God apart from Christ's Father, Irenaeus quotes v. 46 and argues that the Son of God is implanted everywhere in Moses' writings. He speaks with Abraham when about to eat with him, and with Moses from the bush. The name of the Passover too, Irenaeus says, foretold the passion.",
+      "cite": "Against Heresies 4.10.1"
+    },
+    {
+      "group": "other-ancient",
+      "source": "A pagan critic, in Macarius Magnes, Apocriticus",
+      "date": "3rd–4th century; Macarius c. AD 400",
+      "text": "A Greek critic, often identified with Porphyry, called v. 46 foolish: nothing Moses wrote survives, he said, since his writings burned with the temple, and what bears Moses' name was written 1,180 years later by Ezra. Even granting Moses wrote it, nowhere does he call Christ God. Macarius answers that Moses spoke of a prophet to come and of the cross in his rod, and that the same Spirit taught Ezra and Moses.",
+      "cite": "Apocriticus 3.3, 3.10 (trans. Crafer, 1919)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, John 5 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Wikipedia, ‘Pool of Bethesda’ (St. Anne's; two pools and dam; southern pool c. 200 BC; 1st-century BC baths; Hadrian's Asclepius–Serapis temple; name variants); Encyclopaedia Judaica ‘Copper Scroll’ via encyclopedia.com (Bet-Eshdatain, dual, item 57); Wikipedia ‘John 5’ and Fee, EQ 54 (1982) via search results on the manuscript evidence for vv. 3b–4",
+      "Philo, Allegorical Interpretation 1.5–6, trans. Yonge (earlyjewishwritings.com); Exodus Rabbah 30:9, m. Ketubot 2:9, b. Taanit 2a (Sefaria)",
+      "1 Enoch 69:27, trans. Charles (Wikisource via search); Assumption of Moses, trans. Deane, Pseudepigrapha (1891), ccel.org",
+      "Tertullian, On Baptism 5 (ANF 3); Augustine, Tractate 17 on John (NPNF 1.7); Chrysostom, Homily 41 on John (NPNF 1.14); Irenaeus, Against Heresies 4.10.1 (ANF 1); all newadvent.org",
+      "Macarius Magnes, Apocriticus 3.3, 3.10, trans. Crafer (1919), tertullian.org",
+      "Joseph Smith Papers, Discourse, 7 April 1844, as Reported by William Clayton, p. 4"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book John): 5:3 ends at ξηρῶν (no ‘waiting for the moving of the water’); 5:4 absent; 5:16 lacks ‘and sought to slay him’; 5:2 Βηθεσδά with variant marker, προβατικῇ (no noun for ‘market’); ὑγιής 5x in ch. 5 (5:6, 9, 11, 14, 15), 6x in John (also 7:23); μαρτυρέω 7x (5:31, 32 bis, 33, 36, 37, 39) and μαρτυρία 4x (5:31, 32, 34, 36) = 11 in seven verses (5:31–34, 36, 37, 39); ἀμήν 6x in 3 verses (5:19, 24, 25); ὥρα at 5:25, 28 (and 35, ‘for a season’); ἐργάζομαι 2x in 5:17; Ἐραυνᾶτε (5:39) parsed 2PAI by MorphGNT, form identical with the imperative.",
+      "VERIFIED (KJV/LDS text, showv.py): John 5:1–47; 2:11, 13; 4:54; 7:1, 19–23; 11:43–44; 21:20–24; Mark 2:9–11; Nehemiah 3:1; Jeremiah 17:21–22; Deuteronomy 19:15; Daniel 12:2; D&C 76:11–19; 29:26; 138:11–12, 18–20, 37.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Jesus heals an invalid on the Sabbath—He explains why men must honor the Son—Jesus promises to take the gospel to the dead—Man is resurrected, judged, and assigned his glory by the Son—Jesus obeys the divine law of witnesses’; 1a ‘The Koine Greek manuscripts of the Gospels (Byzantine) read “the feast,” implicitly the Passover’; 25a TG Salvation for the Dead; 25b Isa. 24:22; 61:1; 28b D&C 76:16–17; 29b JST John 5:29 ‘in the resurrection of the just … of the unjust’; 34a JST John 5:35 ‘And he received not his testimony of man, but of God, and ye yourselves say that he is a prophet’; 36a JST John 5:37 ‘a greater witness than the testimony of John’.",
+      "VERIFIED (online texts, Dec 2026): Philo Leg. All. 1.5–6 (Yonge: ‘it is the property of God to be creating’; ‘never ceases from creating’); Exodus Rabbah 30:9 (Gamliel, Yehoshua, Elazar b. Azarya, Akiva in Rome; heretic asks why God does not keep Shabbat; carrying within his courtyard; Isaiah 6:3; Jeremiah 23:24); m. Ketubot 2:9 (a person is not deemed credible by his own testimony; R. Zekharya ben HaKatzav; ‘a person cannot testify about himself’); b. Taanit 2a (R. Yohanan: three keys not transmitted to an intermediary, rain, birthing, resurrection; Ezek 37:13); 1 Enoch 69:27 (Charles: ‘the sum of judgement was given unto the Son of Man’); Assumption of Moses (Deane: knees pressed to the earth, praying; ‘appointed me to pray for the people, and to make intercession for their sins’); Tertullian Bapt. 5 (angel stirred the pool at Bethsaida; bodily defects / heal the spirit; one once a year / whole peoples daily); Augustine Tract. 17.2–9 (five porches = five books; 38 = 40 less two; bed = neighbour, walk = toward God); Chrysostom Hom. 41.1 (‘not to a mere reading, but a careful and considerate search’; treasure hidden deep); Irenaeus AH 4.10.1 (Son implanted everywhere in Moses' writings; Abraham, bush, Passover); Apocriticus 3.3 (writings burnt with the temple; 1180 years; Ezra; not called God) and 3.10 (prophet, rod, same Spirit taught Ezra and Moses); JSP Clayton report p. 4 (‘as the father hath had power in himself even so hath the son’; ‘I do the things that I saw the father do’; lay down life and take it up).",
+      "VERIFIED (secondary): Bethesda excavation details and the Asclepius–Serapis sanctuary (Wikipedia); the Copper Scroll's Bet-Eshdatain as a dual form (Encyclopaedia Judaica via encyclopedia.com; the column number is not given, so none is cited); P66, P75, Sinaiticus and Vaticanus lacking 5:3b–4 (Wikipedia ‘John 5’; several secondary summaries); ‘five porches’ as four sides plus the dam is the usual reconstruction; the Parables of Enoch's date is debated; Assumption of Moses chapter numbering (11–12) follows Charles's division, as Deane does not number verses; identification of Macarius's critic with Porphyry is a common but disputed view, so the entry says ‘often identified’.",
+      "CLASH CHECK (grep content/, Dec 2026): daniel-012 uses D&C 76:15–17 and Augustine City of God 20.23 with John 5:28–29; the brief makes this file the main home for D&C 76:15–17, so the entry adds the marvel and the vision that followed and cross-links Daniel 12; City of God is not used. 1-kings-017 and deuteronomy-011 use b. Taanit 2a for Elijah and for rain; here the resurrection key is applied to vv. 21, 26, with a cross-link. matthew-012 uses the King Follett sermon (Woodruff report) for the unpardonable sin; here Clayton's report on John 5:19, 26. mark-001 uses m. Shabbat 10:5 and matthew-012 m. Shabbat 7:2, so neither is used; Jeremiah 17:21 appears in mark-001 only as a passing citation. deuteronomy-028 uses Irenaeus AH 4.10.2; here 4.10.1. mark-005 and mark-006 use Apocriticus 3.4, 3.6, 3.13; here 3.3 and 3.10. zechariah-003 mentions the Assumption of Moses only via Jude 9. No other file uses Bethesda, the Copper Scroll, Philo Leg. All. 1.5–6, Exodus Rabbah 30:9, m. Ketubot 2:9, 1 Enoch 69:27, Tertullian Bapt. 5, Augustine Tract. 17 or Chrysostom Hom. 41 on John."
+    ]
+  }
+}

@@ -66,8 +66,13 @@ def main():
     else:
         if not args.lemma:
             raise SystemExit("count/find needs a lemma")
-        target = norm(args.lemma)
-        hits = [(k, t) for k in keys for t, lem, _, _ in verses[k] if norm(lem) == target]
+        # Exact lemma match first (keeps breathings and accents, so εἷς "one" is not
+        # confused with εἰς "into"); fall back to an accent-blind match only if none.
+        exact = unicodedata.normalize("NFC", args.lemma)
+        hits = [(k, t) for k in keys for t, lem, _, _ in verses[k] if unicodedata.normalize("NFC", lem) == exact]
+        if not any(unicodedata.normalize("NFC", lem) == exact for v in verses.values() for _, lem, _, _ in v):
+            target = norm(args.lemma)
+            hits = [(k, t) for k in keys for t, lem, _, _ in verses[k] if norm(lem) == target]
         for k, t in hits:
             print(f"{k[0]}:{k[1]}\t{t}")
         print(f"{len(hits)} occurrence(s) of {args.lemma} in {len(set(k for k, _ in hits))} verse(s)")
