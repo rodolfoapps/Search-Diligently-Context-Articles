@@ -627,10 +627,12 @@
           "slug": "1-thessalonians",
           "unit": "chapter",
           "chapters": 5,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/1-thessalonians.json",
+          "chaptersWithContent": 5,
+          "complete": true,
+          "status": {
+            "draft": 5
+          }
         },
         {
           "name": "2 Thessalonians",
