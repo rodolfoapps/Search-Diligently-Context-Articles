@@ -1,0 +1,239 @@
+{
+  "book": "James",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "James greets the twelve tribes scattered abroad and opens with a paradox: count trials as joy, because tested faith produces patience, and patience makes a person whole. Whoever lacks wisdom should ask God, who gives to all freely and does not scold, but must ask without wavering. The lowly brother is lifted up, while the rich man fades like grass. Temptation comes from a person's own desire, not from God, from whom every good gift comes down. Hearers must become doers, unlike the man who glances in a mirror and forgets his face. Pure religion is to care for orphans and widows and stay unspotted from the world.\n\nNotice how the chapter is joined together. Verse 4 ends “wanting nothing” and v. 5 begins “if any of you lack,” the same Greek verb. The trials of v. 2 turn into the temptation of vv. 12–14. Short sayings are linked by catchwords, so each verse reads best beside its neighbours.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "“James, a servant of God” (v. 1), by tradition the Lord's brother who led the Jerusalem church (Galatians 1:19; Acts 15:13; see Acts 15 and Galatians 1), as Latter-day Saint readers also hold. Many scholars see a later writer using his name."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's revision of the Bible (about 1831–1833) changes vv. 2, 12 and 27, and D&C 42:68 restates v. 5. Joseph Smith wrote that v. 5 led him to pray in 1820 (see Traditions)."
+    },
+    {
+      "label": "Date written",
+      "text": "Unknown. If the Lord's brother wrote it, before his death in AD 62 (see Matthew 13), and some place it in the 40s, among the earliest Christian writings. Scholars who see a later writer date it about AD 80–100."
+    },
+    {
+      "label": "Language",
+      "text": "Greek, polished, with much wordplay. *Dipsychos*, “double minded” (v. 8), occurs in the New Testament only in James (also 4:8). The SBL text lacks “the Lord” in v. 12 and “among you” in v. 26, and reads “Ye know” for “Wherefore” in v. 19."
+    },
+    {
+      "label": "First audience",
+      "text": "“The twelve tribes which are scattered abroad” (v. 1): Jewish believers living outside the land, or the church as a renewed Israel. The letter names no city (compare 1 Peter 1:1)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Wisdom asked of God: 1 Kings 3:5–12 (see 1 Kings 3). Hearing and doing: Matthew 7:24–27. The grass that withers: Isaiah 40:6–8. Restoration: D&C 42:68; 67:9; Joseph Smith–History 1:11–13."
+    }
+  ],
+  "hermeneutics": "Letters from Jerusalem to Israel abroad were an old form. Jeremiah wrote from Jerusalem to the exiles in Babylon (Jeremiah 29:1), and 2 Baruch, a Jewish apocalypse written after AD 70, closes with a letter Baruch sends by an eagle to “the nine and a half tribes” beyond the Euphrates (77:19–78:1). The northern tribes had been lost since the Assyrian conquest, so to write to all twelve is to speak as though Israel were already whole again. The greeting *chairein* opens only two other letters in the New Testament: the Jerusalem council's letter that followed James's proposal (Acts 15:19–23; see Acts 15) and a Roman officer's (23:26).\n\nThe opening sayings stand close to Jewish wisdom teaching. Ben Sira, writing in Jerusalem about 180 BC, tells the one who comes to serve the Lord to prepare for temptation, since gold is tried in the fire, and pronounces woe on “the sinner that goeth two ways” (Sirach 2:1, 5, 12). He also meets the excuse of v. 13: “Say not thou, It is through the Lord that I fell away” (15:11; on the free will that follows, see Romans 7). Read beside him, vv. 2–18 answer a known objection: God tests and gives, but lures no one to evil.\n\nAncient mirrors were polished bronze or silver, and moralists made them tools of self-knowledge. Seneca, writing in the early 60s AD, says mirrors were discovered “in order that man might come to know himself,” so that the handsome would shun disgrace and the old would think of death (Natural Questions 1.17.4). James's hearer has the mirror but not the lesson: he looks, goes away and forgets (vv. 23–24). The one who is blessed “looketh into” the law of liberty, *parakypsas*, the stooping look of the disciples into the empty tomb (John 20:5), and stays there.",
+  "breakdown": [
+    {
+      "range": "1:1",
+      "label": "Greeting to the twelve tribes scattered abroad"
+    },
+    {
+      "range": "1:2-4",
+      "label": "Count trials joy: patience makes perfect"
+    },
+    {
+      "range": "1:5-8",
+      "label": "Ask God for wisdom, in faith, nothing wavering"
+    },
+    {
+      "range": "1:9-11",
+      "label": "The lowly exalted; the rich fade like grass"
+    },
+    {
+      "range": "1:12-15",
+      "label": "The crown of life; desire breeds sin and death"
+    },
+    {
+      "range": "1:16-18",
+      "label": "Every good gift from the Father of lights"
+    },
+    {
+      "range": "1:19-21",
+      "label": "Swift to hear, slow to wrath: receive the word"
+    },
+    {
+      "range": "1:22-25",
+      "label": "Doers, not hearers only: the man and the mirror"
+    },
+    {
+      "range": "1:26-27",
+      "label": "Vain religion and pure religion"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence through short sayings linked by catchwords. A small inclusio of trial and endurance frames vv. 2–12.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "1:1",
+        "text": "Greeting"
+      },
+      {
+        "label": "2",
+        "ref": "1:2-18",
+        "text": "Trials, wisdom and the gifts of God"
+      },
+      {
+        "label": "3",
+        "ref": "1:19-27",
+        "text": "Hearing and doing the word"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Trial and endurance (vv. 2–12)",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "1:2-4",
+            "text": "Divers temptations; the trying of your faith worketh patience"
+          },
+          "close": {
+            "ref": "1:12",
+            "text": "Blessed is the man that endureth temptation… when he is tried"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:5-8",
+            "text": "Ask in faith, nothing wavering"
+          },
+          {
+            "label": "B",
+            "ref": "1:9-11",
+            "text": "The lowly and the rich"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Catchwords:** “wanting” (v. 4) and “lack” (v. 5) are one verb, *leipō*, and “let him ask” is repeated in vv. 5–6. Trial (*peirasmos*, vv. 2, 12) turns into tempting (*peirazō*, four times in vv. 13–14).",
+      "**The frame:** patience (*hypomonē*, vv. 3–4) and testing (*dokimion*, v. 3) return as “endureth” (*hypomenei*) and “tried” (*dokimos*) in v. 12.",
+      "**Perfect:** *teleios* comes four times (v. 4 twice, vv. 17, 25), for patience, the gift from above and the law of liberty.",
+      "**Hearer and doer:** each noun comes three times in vv. 22–25, which end in a beatitude, “blessed,” as v. 12 began."
+    ]
+  },
+  "unit": {
+    "current": [
+      "ask-god",
+      "doers"
+    ],
+    "notes": [
+      "Verse 1 is the letter's only greeting, and the chapter sounds themes the letter develops later: patience in trials (5:7–11), the rich (5:1–6), the tongue (1:26; chapter 3), wisdom from above (3:13–18) and prayer in faith (5:13–18). The outline divides at v. 19, where “my beloved brethren” turns from receiving to doing.",
+      "**Looking back:** Solomon asks for wisdom (1 Kings 3). **Looking forward:** “doers of the word” prepares the argument on faith and works in 2:14–26 (see James 2)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith–History",
+      "date": "begun 1838; published 1842",
+      "text": "In the history he began in 1838, Joseph Smith says that during the religious contests near his home he read v. 5, and “never did any passage of scripture come with more power.” Since the teachers of the sects read the same passages so differently, he resolved to do as James directs and ask of God, and in the spring of 1820 he went into the woods to pray. The Latter-day Saint edition's footnote on v. 5 points to this account; for its likeness to Solomon's request for wisdom, see 1 Kings 3.",
+      "cite": "Joseph Smith–History 1:11–14; James 1:5a footnote; History, circa June 1839–circa 1841 [Draft 2], pp. 2–3 (Joseph Smith Papers)"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, History, circa summer 1832",
+      "date": "about 1832",
+      "text": "Joseph Smith's account of about 1832 does not cite James. It says that from age twelve to fifteen he pondered and searched the scriptures, found no denomination built on the gospel he read there, and cried to the Lord for mercy. A pillar of light came down, and the Lord said to him, “thy sins are forgiven thee.” The accounts differ in emphasis and detail, and readers weigh those differences in different ways.",
+      "cite": "History, circa Summer 1832, pp. 2–3 (Joseph Smith Papers)"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, Journal, 1835–1836",
+      "date": "9 November 1835",
+      "text": "Telling his story to a visitor, Robert Matthews, Joseph Smith said he went to “the silent grove” with two promises in mind: ask and you shall receive (Matthew 7:7), and the words of v. 5. In this account a pillar of fire rests on him, one personage appears and then another, who says his sins are forgiven, and he sees many angels; he gives his age as about fourteen. Here James's verse stands beside Jesus' promise, where the 1838 history gives it alone.",
+      "cite": "Journal, 1835–1836, pp. 23–24 (Joseph Smith Papers)"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 42",
+      "date": "February 1831",
+      "text": "A revelation received at Kirtland, given as the promised law for the Saints in Ohio, repeats v. 5 as the Lord's own word: whoever lacks wisdom should “ask of me,” and he will give liberally and not upbraid. The footnote on v. 5 lists it first. For the same verse beside the Preacher's search for wisdom, see Ecclesiastes 7.",
+      "cite": "D&C 42:68; James 1:5a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, James 1",
+      "date": "about 1831–1833",
+      "text": "Joseph Smith's revision changes three phrases. The “divers temptations” of v. 2 become “many afflictions,” the man who “endureth temptation” in v. 12 becomes one who “resisteth temptation,” and v. 27 asks the believer to stay unspotted from “the vices of the world.” The first two changes separate outward trials from the inner enticement of vv. 13–14, which the Greek covers with one family of words.",
+      "cite": "James 1:2a, 12b, 27g footnotes (JST James 1:2, 12, 27)"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 67; Moroni 7",
+      "date": "November 1831; c. AD 400",
+      "text": "The footnotes on v. 17 point to a revelation given when the elders were considering publishing the revelations, which says that what is righteous “cometh down from above, from the Father of lights.” It is the only other place the title appears in Latter-day Saint scripture. Another footnote cites Moroni 7:12, where all good things come of God and evil of the devil (for another use of that verse, see Isaiah 45).",
+      "cite": "D&C 67:9; Moroni 7:12–13; James 1:17b, 17d–e footnotes"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. 5th century AD",
+      "text": "On God's testing of Abraham (Genesis 22:1) the midrash cites Psalm 11:5, that the Lord tests the righteous. Rabbi Yonatan compares a potter, who does not knock on his fragile vessels but on the sturdy ones, and Rabbi Elazar a farmer who yokes the strong cow, not the weak. The rabbis faced the question v. 13 raises, how God can try anyone, and answered that he tests to prove strength, not to make the righteous fall.",
+      "cite": "Genesis Rabbah 55:2"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Kiddushin",
+      "date": "early 2nd century AD; compiled c. AD 500",
+      "text": "The sages gathered in an upper room at Lydda were asked whether study or action is greater. Rabbi Tarfon said action and Rabbi Akiva said study, and all agreed that study is greater because it leads to action. Verse 22 makes the same demand without the debate; for Shimon son of Gamaliel's saying that action, not study, is the main thing (m. Avot 1:17), see Matthew 23.",
+      "cite": "b. Kiddushin 40b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Shepherd of Hermas",
+      "date": "c. AD 100–150",
+      "text": "Hermas, writing at Rome, tells the reader to ask of the Lord without doubting, for God is not like men, who remember wrongs done to them. Those who doubt are “double-souled,” Hermas's word for James's *dipsychos* (v. 8), and they obtain none of their requests. Scholars debate whether Hermas knew James or both drew on shared teaching, but the pairing of asking, doubting and a God who bears no grudge matches vv. 5–8.",
+      "cite": "Shepherd of Hermas, Mandate 9 (ANF 2)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, On Illustrious Men; Eusebius, Church History",
+      "date": "AD 392; c. AD 325",
+      "text": "Jerome's catalogue says James the Lord's brother, made bishop of Jerusalem soon after the Passion, wrote a single letter, which some claimed was published by another under his name and gained authority only gradually. Eusebius had already counted it among the disputed books, though it was read publicly in very many churches (for the same passage on Jude, see Jude 1). Jerome took James to be a son of the sister of Jesus' mother; for the brothers of Jesus, see Matthew 13.",
+      "cite": "Jerome, On Illustrious Men 2; Eusebius, Church History 2.23.25; 3.25.3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Martin Luther, Preface to James and Jude",
+      "date": "1522",
+      "text": "Luther praised James for setting up no human teaching and pressing God's law hard, yet he did not count it an apostle's writing. He guessed it was the work of some good, devout man who gathered sayings from the apostles' disciples. His test was whether a book teaches Christ, and his verdict on its teaching about faith and works is given at James 2.",
+      "cite": "Vorrede auff die Episteln Sanct Jacobi vnnd Judas, Das Newe Testament Deutzsch (Wittenberg, 1522)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py --book Jas (and Acts, John, Luke, 1Pet)",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py; .cache/src scripture volumes for phrase searches",
+      "Latter-day Saint edition, James 1 heading and footnotes (churchofjesuschrist.org study page HTML, Dec 2026); D&C 42 and 67 headings",
+      "Joseph Smith Papers: History, circa Summer 1832, pp. 2–3; Journal, 1835–1836, pp. 23–24; History, circa June 1839–circa 1841 [Draft 2], pp. 2–3 (josephsmithpapers.org)",
+      "Jeremiah 29:1 (KJV); 2 Baruch 77–78, trans. R. H. Charles (pseudepigrapha.com)",
+      "Sirach 2 and 15, KJV Apocrypha (ebible.org eng-kjv)",
+      "Seneca, Natural Questions 1.17.4, trans. John Clarke, Physical Science in the Time of Nero (1910), Project Gutenberg 76392",
+      "Genesis Rabbah 55:2 (Sefaria Midrash Rabbah, 2022); b. Kiddushin 40b (William Davidson edition, Sefaria); m. Avot 1:17 (Kulp, Sefaria)",
+      "Shepherd of Hermas, Mandate 9 (ANF 2, newadvent.org 02012)",
+      "Jerome, On Illustrious Men 2 (NPNF II.3, newadvent.org 2708); Eusebius, Church History 2.23.25 and 3.25.3 (NPNF II.1, newadvent.org 250102, 250103)",
+      "Luther, Das Newe Testament Deutzsch (1522), preface to James and Jude (de.wikisource.org/wiki/Das_Newe_Testament_Deutzsch/Jak)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Jas): 1:1 χαίρειν, δώδεκα φυλαῖς ταῖς ἐν τῇ διασπορᾷ; χαίρειν as a letter greeting only Acts 15:23, 23:26, Jas 1:1 (2 John 10–11 use it otherwise); διασπορά only John 7:35, Jas 1:1, 1 Pet 1:1; λείπω 1:4, 1:5; πειρασμός 1:2, 12; πειράζω four times in 1:13–14; ὑπομονή 1:3, 4, ὑπομένω 1:12; δοκίμιον 1:3, δόκιμος 1:12; τέλειος 1:4 (twice), 17, 25; ἀκροατής and ποιητής each three times in 1:22–25; μακάριος 1:12, 25; δίψυχος only Jas 1:8 and 4:8 in the NT; παρακύπτω Luke 24:12, John 20:5, 11, Jas 1:25, 1 Pet 1:12. SBL 1:12 ἐπηγγείλατο without ὁ κύριος; 1:19 Ἴστε for KJV ‘Wherefore’; 1:26 lacks ἐν ὑμῖν.",
+      "VERIFIED (KJV/LDS text, showv.py): James 1:1–27; Joseph Smith–History 1:5–14; D&C 42:68; 67:4, 9; Moroni 7:12–13; Acts 15:23; Galatians 1:19; 2:9; 1 Corinthians 15:7; Mark 6:3; Isaiah 40:6–8; Jeremiah 29:1; 1 Peter 1:1; Matthew 7:7, 24; Genesis 22:1. Phrase search of all five volumes: ‘Father of lights’ only James 1:17 and D&C 67:9.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): James 1 heading ‘If any of you lack wisdom, let him ask of God—Resist temptation—Be doers of the word—James explains how to recognize pure religion’; footnotes 1b TG Israel, Twelve Tribes of; 2a JST ‘… many afflictions;’; 5a D&C 42:68; JS—H 1:11; 5d GR reproaches, censures; 8a 1 Kgs 18:21, Ps 12:2, Hosea 10:2; 10a Isa 40:6–8; 12b JST ‘… resisteth temptation …’; 17b Moro. 7:12 (12–13); 17d D&C 67:9; 17e D&C 67:4, 9; 21d GR implanted; 23b 1 Cor 13:12; 27b D&C 44:6; 27f D&C 59:9; 27g JST ‘… the vices of the world.’ D&C 42 heading: Kirtland, February 9 and 23, 1831, the ‘law’ promised for Ohio; D&C 67 heading: Hiram, early November 1831, a special conference considering publication of the revelations.",
+      "VERIFIED (josephsmithpapers.org, Dec 2026): History c. Summer 1832 p. 2 (‘from the age of twelve years to fifteen I pondered many things in my heart’; ‘no society or denomination that built upon the gospel of Jesus Christ’), p. 3 (‘I cried unto the Lord for mercy’; ‘a piller of fire light’; ‘Joseph <my son> thy sins are forgiven thee’); no citation of James 1:5 and no ‘wisdom’ or ‘ask’ on pp. 2–3. Journal 1835–1836 p. 23 (‘I retired to the silent grove’; ‘ask and you shall receive knock and it shall be opened seek and you shall find and again, if any man lack wisdom let him ask of God’; visitor Robert Matthews), p. 24 (pillar of fire; a personage, then another; ‘thy sins are forgiven thee’; ‘I saw many angels in this vision’; ‘about 14. years old’). History c. June 1839–c. 1841 [Draft 2] p. 2 (‘I was one day reading the Epistle of James, First Chapter and fifth verse’; ‘Never did any passage of scripture come with more power to the heart of man’), p. 3 (‘I at last came to the determination to ask of God’); introduction: history begun in 1838.",
+      "VERIFIED (online texts, Dec 2026): 2 Baruch 77:19 (‘one I sent by an eagle to the nine and a half tribes’), 78:1 (Charles); Sirach 2:1 (‘prepare thy soul for temptation’), 2:5 (‘gold is tried in the fire’), 2:12 (‘the sinner that goeth two ways’), 15:11 (‘Say not thou, It is through the Lord that I fell away’); Seneca NQ 1.17.4 Clarke (‘mirrors were discovered in order that man might come to know himself’; the comely to shun degrading conduct; the grey-beard to think of death); Genesis Rabbah 55:2 (Ps 11:5; R. Yonatan's flax and potter; R. Elazar's two cows); b. Kiddushin 40b (Tarfon and the Elders in the loft of the house of Nit'za in Lod; action greater/study greater; ‘study is greater … as study leads to action’); m. Avot 1:17 (‘Study is not the most important thing, but actions’); Hermas Mandate 9 (‘ask of Him without doubting’; ‘He is not like men, who remember evils done against them’; ‘those who doubt regarding God are double-souled, and obtain not one of their requests’); Jerome, Ill. Men 2 (bishop of Jerusalem after the passion; ‘wrote a single epistle’; ‘claimed by some to have been published by some one else under his name, and gradually … to have gained authority’; son of Mary sister of the Lord's mother); Eusebius 2.23.25 (‘it is disputed; at least, not many of the ancients have mentioned it’; ‘read publicly in very many churches’), 3.25.3 (‘so-called epistle of James’ among the disputed); Luther's 1522 preface (‘gar keyn menschen lere setzt vnd Gottis gesetz hart treybt’; ‘acht ich sie fur keyns Apostel schrifft’; ‘yrgent eyn gut frum man gewesen, der ettlich spruch von der Apostelln Jungern gefasset’; ‘Was Christum nicht leret, das ist nicht Apostolisch’).",
+      "SECONDARY: 2 Baruch's date after AD 70 and Ben Sira's c. 180 BC are standard; Seneca's Natural Questions dated c. AD 62–65 by convention; Hermas's date and the debate over whether Hermas knew James are from standard introductions, not checked in a monograph; Genesis Rabbah's 5th-century date and the Talmud's c. AD 500 compilation are conventional; Jerome's work dated 392 by convention; the scholarly dating of James (40s if authentic; AD 80–100 for a later writer) and the view of a later writer from standard introductions; the date of James's death (AD 62) rests on Josephus as used in matthew-013, not rechecked here.",
+      "CLASH CHECK (grep content/, Dec 2026, including this batch's drafts jude-001 and hebrews-011): 1-kings-003 holds JS—H 1:11–13 for Solomon's wisdom (1 Kings 3:12 footnote); here the 1838 account as the main treatment of James 1:5, with a pointer. 1-samuel-009, matthew-015, isaiah-029 and 2-timothy-003 use other verses of the 1838 account; no file uses the 1832 history or the 1835 journal account. ecclesiastes-007 lists D&C 42:68 among footnotes; here it is the restatement of v. 5, with a pointer. matthew-013 holds Josephus Ant. 20.9.1 (James's death) and the brothers question; numbers-006, isaiah-003, luke-023, luke-024 and acts-012 use Hegesippus (Eusebius 2.23.4–16) and other James traditions: none repeated; pointers to Matthew 13, Acts 15 and Galatians 1. jude-001 uses Eusebius 2.23.25 and 3.25.3 for Jude: here one clause on James with a pointer to Jude 1. 1-corinthians-015 uses Jerome, Ill. Men 2 for the Gospel of the Hebrews appearance; here the same chapter for the letter's authorship. romans-007 uses Sirach 15:11–17 for free will and yetzer; here 15:11's ‘say not’ formula against v. 13, with a pointer. matthew-023 uses m. Avot 1:17: pointer only; job-008 uses a different passage of b. Kiddushin 40b (R. Elazar b. Tzadok's tree). Hermas is used elsewhere only for Mandates 2, 4 and 11. isaiah-045 uses Moroni 7:12 for evil as calamity; here its link to v. 17. No file uses 2 Baruch 77–78, Sirach 2, Seneca NQ 1.17, Genesis Rabbah 55, D&C 67:9, JST James 1 or Luther's preface to James. Luther's 1522 general preface (‘epistle of straw’) is left to james-002."
+    ]
+  }
+}
