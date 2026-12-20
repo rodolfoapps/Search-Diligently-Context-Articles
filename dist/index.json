@@ -711,10 +711,12 @@
           "slug": "james",
           "unit": "chapter",
           "chapters": 5,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/james.json",
+          "chaptersWithContent": 5,
+          "complete": true,
+          "status": {
+            "draft": 5
+          }
         },
         {
           "name": "1 Peter",
