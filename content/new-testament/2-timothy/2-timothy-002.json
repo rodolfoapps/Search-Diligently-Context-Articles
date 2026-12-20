@@ -2,7 +2,7 @@
   "book": "2 Timothy",
   "chapter": 2,
   "status": "draft",
-  "overview": "Paul tells Timothy to be strong in grace and to hand what he has heard on to faithful men who can teach others. He should endure hardship like a soldier, compete by the rules like an athlete, and labor like a farmer who eats first from the crop. Paul is bound as a criminal, but the word of God is not bound. A “faithful saying” follows: dying with Christ means living with him. Timothy is to avoid quarrels over words and be a workman unashamed, rightly dividing the word of truth. Hymenaeus and Philetus teach that the resurrection is already past, yet God's foundation stands sealed. Vessels in a great house differ; whoever purges himself becomes a vessel unto honour. The Lord's servant must be gentle, teaching opponents in the hope they will escape the devil's snare.\n\nNotice the last line of the faithful saying (vv. 11–13). Three lines match what we do with what Christ does; the fourth breaks the pattern: “If we believe not, yet he abideth faithful.”",
+  "overview": "Paul tells Timothy to be strong in grace and to hand on what he heard to faithful men. He should endure hardship like a soldier, compete by the rules like an athlete, and labor like a farmer who eats first from the crop. Paul is bound as a criminal, but the word of God is not bound. A “faithful saying” follows: dying with Christ means living with him. Timothy must shun quarrels over words and be a workman rightly dividing the word of truth. Hymenaeus and Philetus teach that the resurrection is already past, yet God's foundation stands sealed. Whoever purges himself becomes a vessel unto honour. The Lord's servant must be gentle, teaching opponents in the hope they will escape the devil's snare.\n\nNotice the last line of the faithful saying (vv. 11–13). Three lines match what we do with what Christ does; the fourth breaks the pattern: “If we believe not, yet he abideth faithful.”",
   "historicalContext": [
     {
       "label": "Author",
@@ -27,33 +27,86 @@
   ],
   "hermeneutics": "Philosophers of Paul's day liked to call life a campaign. Seneca, writing to Lucilius in the last years of Nero, asks whether he would choose life in a tavern or life in a camp, and answers that “life, Lucilius, is really a battle” (Moral Letters 96.5). Epictetus, a generation later, tells a complaining pupil that every man's life is a kind of warfare, long and varied, and that each must keep his post, do the soldier's duty and act at the general's nod (Discourses 3.24). Paul's soldier fits that commonplace, but with a sharper focus: he does not tangle himself in civilian business because he wants to please the one who enlisted him (v. 4). The man who signed him up, not the cause in general, is the one to satisfy.\n\nThe athlete has a rulebook. At Olympia, Pausanias reports, athletes, their fathers and brothers and their trainers swore an oath over slices of boar's flesh before the statue of Zeus of Oaths that they would commit no wrong against the games; the athletes swore as well that they had kept the training rules for ten months (Description of Greece 5.24.9). Fines from those who broke the rules paid for bronze statues of Zeus, the *Zanes*, set up on the path to the stadium where every competitor passed them (5.21.2). Paul's phrase “strive lawfully” (v. 5) uses the adverb *nomimōs*, “by the rules.” A winner who cheated lost his wreath and paid for a statue that kept his name on display.",
   "breakdown": [
-    { "range": "2:1-2", "label": "Be strong in grace; commit the teaching to faithful men" },
-    { "range": "2:3-7", "label": "Three pictures: soldier, athlete, farmer" },
-    { "range": "2:8-10", "label": "Remember Christ raised; the word of God not bound" },
-    { "range": "2:11-13", "label": "The faithful saying: dying, enduring, denying, believing not" },
-    { "range": "2:14-18", "label": "A workman approved; Hymenaeus and Philetus" },
-    { "range": "2:19-21", "label": "God's sure foundation; vessels in a great house" },
-    { "range": "2:22-26", "label": "Flee lusts; the Lord's servant gentle and apt to teach" }
+    {
+      "range": "2:1-2",
+      "label": "Be strong in grace; commit the teaching to faithful men"
+    },
+    {
+      "range": "2:3-7",
+      "label": "Three pictures: soldier, athlete, farmer"
+    },
+    {
+      "range": "2:8-10",
+      "label": "Remember Christ raised; the word of God not bound"
+    },
+    {
+      "range": "2:11-13",
+      "label": "The faithful saying: dying, enduring, denying, believing not"
+    },
+    {
+      "range": "2:14-18",
+      "label": "A workman approved; Hymenaeus and Philetus"
+    },
+    {
+      "range": "2:19-21",
+      "label": "God's sure foundation; vessels in a great house"
+    },
+    {
+      "range": "2:22-26",
+      "label": "Flee lusts; the Lord's servant gentle and apt to teach"
+    }
   ],
   "structure": {
     "type": "parallel-panels",
     "summary": "The faithful saying of vv. 11–13, set as four conditions and their results. The rest of the chapter moves in sequence from images (vv. 3–6) to warnings (vv. 14–26).",
     "rows": [
       {
-        "left": { "label": "A", "ref": "2:11", "text": "If we be dead with him" },
-        "right": { "label": "A′", "ref": "2:11", "text": "we shall also live with him" }
+        "left": {
+          "label": "A",
+          "ref": "2:11",
+          "text": "If we be dead with him"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "2:11",
+          "text": "we shall also live with him"
+        }
       },
       {
-        "left": { "label": "B", "ref": "2:12", "text": "If we suffer (endure)" },
-        "right": { "label": "B′", "ref": "2:12", "text": "we shall also reign with him" }
+        "left": {
+          "label": "B",
+          "ref": "2:12",
+          "text": "If we suffer (endure)"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "2:12",
+          "text": "we shall also reign with him"
+        }
       },
       {
-        "left": { "label": "C", "ref": "2:12", "text": "If we deny him" },
-        "right": { "label": "C′", "ref": "2:12", "text": "he also will deny us" }
+        "left": {
+          "label": "C",
+          "ref": "2:12",
+          "text": "If we deny him"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "2:12",
+          "text": "he also will deny us"
+        }
       },
       {
-        "left": { "label": "D", "ref": "2:13", "text": "If we believe not" },
-        "right": { "label": "D′", "ref": "2:13", "text": "yet he abideth faithful; he cannot deny himself" }
+        "left": {
+          "label": "D",
+          "ref": "2:13",
+          "text": "If we believe not"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "2:13",
+          "text": "yet he abideth faithful; he cannot deny himself"
+        }
       }
     ],
     "notes": [
@@ -81,7 +134,7 @@
       "group": "restoration",
       "source": "Latter-day Saint edition; Moses 7",
       "date": "1979; revealed December 1830",
-      "text": "Two footnotes give the chapter's darker lines a Restoration setting. On “if we deny him” (v. 12) the note cites 2 Nephi 31:14, where it would be better never to have known Christ than to deny him after receiving the Holy Ghost. On the devil's snare (v. 26), where people are “taken captive by him,” it cites Enoch's vision of Satan with a great chain in his hand, veiling the earth in darkness.",
+      "text": "Two footnotes give the chapter's darker lines a Restoration setting. On denying Christ (v. 12) the note cites 2 Nephi 31:14, where Nephi hears that it would be better never to have known Christ than to deny him after receiving the Holy Ghost. On the devil's snare (v. 26), where people are “taken captive by him,” it cites Enoch's vision of Satan holding a great chain, veiling the whole earth in darkness while he looked up and laughed. The Topical Guide entry on spiritual bondage is added.",
       "cite": "2 Timothy 2:12c, 26a footnotes; 2 Nephi 31:14; D&C 101:5; Moses 7:26"
     },
     {
@@ -92,10 +145,17 @@
       "cite": "2 Timothy 2:2a, 15a, 25b footnotes; D&C 38:23; 20:53"
     },
     {
+      "group": "jewish",
+      "source": "Septuagint, Proverbs",
+      "date": "3rd–2nd century BC",
+      "text": "The Greek translators of Proverbs used Paul's rare verb twice for a road, not a text. Wisdom, if you acknowledge her in all your ways, will “rightly direct thy paths” (Proverbs 3:6, Brenton), and righteousness cuts straight blameless paths (11:5). Brenton's footnote gives the literal sense, “divide,” and points to this chapter. Read against these lines, v. 15 pictures a teacher who keeps the word on a straight course, which fits the swerving of v. 18.",
+      "cite": "Proverbs 3:6; 11:5 LXX (Brenton 1851)"
+    },
+    {
       "group": "early-christian",
       "source": "Polycarp, Letter to the Philippians",
       "date": "c. AD 110–135",
-      "text": "The bishop of Smyrna echoes v. 12 when he tells the deacons that if we please Christ in this world, and live worthily of him, “we shall also reign together with Him.” Two chapters later he condemns whoever twists the Lord's sayings to his own lusts and says there is no resurrection or judgment, calling such a man the firstborn of Satan. His two concerns are this chapter's: endurance rewarded, and a denied resurrection.",
+      "text": "The bishop of Smyrna echoes v. 12 when he tells the deacons that if we please Christ in this world, and live worthily of him, “we shall also reign together with Him.” Two chapters later he condemns whoever twists the Lord's sayings to his own lusts and says there is no resurrection or judgment, calling such a man the firstborn of Satan. His two concerns are this chapter's: endurance rewarded, and a denied resurrection. The letter is one of the earliest witnesses that the Pastoral Letters were being read.",
       "cite": "Polycarp, Philippians 5.2; 7.1"
     },
     {
@@ -109,14 +169,14 @@
       "group": "early-christian",
       "source": "Tertullian, On the Resurrection of the Flesh",
       "date": "c. AD 210",
-      "text": "Tertullian describes Christians of his day who still said “resurrection” but meant something present. Death, they held, was ignorance of God, and resurrection was waking to the truth, received in baptism; their slogan warned of woe to whoever had not risen in this body. He takes them to be the heirs of v. 18's teachers, saying the word aloud while denying the rising of the flesh.",
+      "text": "Tertullian describes Christians of his day who still said “resurrection” but meant something present. Death, they held, was ignorance of God, and resurrection was waking to the truth, received in baptism; their slogan warned of woe to whoever had not risen in this body. The teaching is the one v. 18 condemns, now argued at length, and Tertullian spends much of the treatise insisting that the flesh itself will rise.",
       "cite": "On the Resurrection of the Flesh 19"
     },
     {
       "group": "early-christian",
       "source": "John Chrysostom, Homilies on 2 Timothy",
       "date": "late 4th century",
-      "text": "Chrysostom spells out “strive lawfully” (v. 5). It is not enough to enter the lists, be anointed and fight, he says, unless the wrestler keeps all the laws of the exercise in diet, temperance and sobriety and every rule of the wrestling school. Of v. 18 he says the error looks small, but if the resurrection is already past, judgment and retribution vanish with it.",
+      "text": "Chrysostom spells out “strive lawfully” (v. 5). It is not enough to enter the lists, be anointed and fight, he says, unless the wrestler keeps all the laws of the exercise in diet, temperance and sobriety and every rule of the wrestling school. Of v. 18 he says the error looks small, but if the resurrection is already past, judgment and retribution vanish with it. A small slip in doctrine, he warns, can overturn the whole.",
       "cite": "Homilies 4 and 5 on 2 Timothy"
     },
     {
@@ -138,6 +198,7 @@
     "sources": [
       "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book 2Tim",
       "Latter-day Saint edition, 2 Timothy 2 heading and footnotes (churchofjesuschrist.org study page HTML, Dec 2026)",
+      "Septuagint Proverbs 3 and 11 (Brenton 1851, Greek and English, ebible.org)",
       "Seneca, Moral Letters 96 (Gummere trans., Wikisource); Epictetus, Discourses 3.24 (Long trans., Project Gutenberg 10661); Pausanias 5.21.2, 5.24.9 (Jones and Ormerod 1918, theoi.com)",
       "Polycarp, Philippians (ANF 1, newadvent 0136); Acts of Paul (M. R. James 1924, earlychristianwritings.com); Tertullian, On the Resurrection of the Flesh 19 (ANF 3, newadvent 0316); Chrysostom, Homilies 4–6 on 2 Timothy (newadvent 230704–230706); Origen, On First Principles 3.1 (ANF 4, newadvent 04123)",
       "Secondary: Scofield's booklet and its date (Boston University missiology biography; Concordia Theological Seminary text citing Ehlert; HistoryNet), not read in the original"
@@ -146,8 +207,9 @@
       "VERIFIED (SBLGNT, grk.py --book 2Tim): στρατιώτης 2:3, στρατεύομαι and στρατολογέω 2:4, ἐμπλέκομαι 2:4; ἀθλέω twice in 2:5, νομίμως 2:5, στεφανόω 2:5; γεωργός 2:6; εἰ four times in 2:11–13 (2:11, 12 twice, 13); πιστός 2:2, 11, 13; ἀρνέομαι 3x in 2:12–13; ὀρθοτομέω, ἐργάτης, ἀνεπαίσχυντος 2:15; προκόπτω 2:16 (also 3:9, 13; 3 total in the letter); γάγγραινα 2:17; ἀνάστασις 2:18; σκεῦος 2:20, 21; SBL 2:3 συγκακοπάθησον (KJV ‘endure hardness’); SBL 2:19 ὄνομα κυρίου (KJV ‘of Christ’), Ἔγνω κύριος τοὺς ὄντας αὐτοῦ. πιστὸς ὁ λόγος in 1 Tim 1:15; 3:1; 4:9; 2 Tim 2:11; Titus 3:8 (grk.py on 1Tim, 2Tim, Titus).",
       "VERIFIED (KJV/LDS text, showv.py): 2 Timothy 2:1–26; 3:9–13; 4:7–8, 10; 1 Timothy 1:15, 20; 3:1; 4:9; Titus 3:8; Numbers 16:5, 26; 1 Corinthians 9:7–10, 24–25; 15:3, 12; Romans 6:8; 9:21; Matthew 10:33; 3 Nephi 11:29–30; 2 Nephi 31:14; D&C 18:20; 19:31; 20:53; 38:23; 101:5; 136:23; Moses 7:26.",
       "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Christ gives eternal glory to the elect—Shun contention and seek godliness.’; footnotes 2a D&C 38:23; TG Teaching; 3a GR afflictions, vexations; 5a GR compete in a contest; 5b 1 Cor 9:25; 6a 1 Cor 9:10; 12c Matt 10:33 (32–33); Rom 1:16; 2 Ne 31:14 (12–21); D&C 101:5; 14a GR dispute not about words; 15a TG Scriptures, Study of; 15b GR setting forth without perversion, distortion; 17a GR teaching will spread like gangrene; 17b 1 Tim 1:20; 20a GR clay, earthenware; 21b Isa 52:11; 23b D&C 19:31 (29–31); 24a 3 Ne 11:29 (29–30); D&C 18:20; 136:23; 25b D&C 20:53; 26a Moses 7:26; TG Bondage, Spiritual. No JST footnote in 2 Timothy 2.",
+      "VERIFIED (ebible.org Brenton LXX, Greek and English, Dec 2026): Prov 3:6 ἵνα ὀρθοτομῇ τὰς ὁδούς σου (‘that she may rightly direct thy paths’, note ‘Gr. divide. See 2 Tim 2.’); Prov 11:5 Δικαιοσύνη ἀμώμους ὀρθοτομεῖ ὁδούς (‘Righteousness traces out blameless paths’, note ‘Gr. right divides’). Septuagint Proverbs date (3rd–2nd century BC) is standard, secondary.",
       "VERIFIED (online primary texts, Dec 2026): Seneca Ep. 96.5 (‘life in a café or life in a camp. And yet life, Lucilius, is really a battle’); Epictetus 3.24 (‘every man's life is a kind of warfare, and it is long and diversified’; ‘observe the duty of a soldier and do every thing at the nod of the general’); Pausanias 5.24.9 (Zeus Oath-god; athletes, fathers, brothers, trainers swear on boar's flesh; ten successive months of training), 5.21.2 (Zanes from fines on athletes who broke the rules; on the way to the stadium); Polycarp Phil. 5.2 (‘if we live worthily of Him, we shall also reign together with Him’), 7.1 (perverts the oracles of the Lord to his own lusts, neither resurrection nor judgment, first-born of Satan); Acts of Paul 3.14 (Demas and Hermogenes to Thamyris: resurrection ‘already come to pass in the children which we have, and we rise again when we have come to the knowledge of the true God’); Tertullian Res. 19 (death as ignorance of God; resurrection on access to truth; baptism; ‘Woe… to him who has not risen in the present body’); Chrysostom Hom. 4 (‘It is not enough that he enters into the lists, that he is anointed… diet, to temperance and sobriety, and all the rules of the wrestling school’), Hom. 5 (resurrection past removes judgment and retribution); Origen Princ. 3.1.21–22 (2 Tim 2:20–21 set against the potter of Rom 9:21; reconciled).",
-      "VERIFIED (secondary only): Scofield's booklet, its 1888 date (some sources give 1882) and its dispensational divisions (Jew, Gentile, church; law and grace; dispensations) from summaries of the booklet's contents; ‘older commentators… teaching the word straight’ reflects Chrysostom/Calvin-type readings summarized in reference works, not checked text by text; Polycarp's date range (standard); Origen's date for On First Principles (standard). Tertullian does not name Hymenaeus in ch. 19; the entry says he takes these teachers to be heirs of v. 18 — CHECK wording against Res. 24–25 before approval if a reviewer wants a direct citation of 2 Tim 2:18 in Tertullian.",
+      "VERIFIED (secondary only): Scofield's booklet, its 1888 date (some sources give 1882) and its dispensational divisions (Jew, Gentile, church; law and grace; dispensations) from summaries of the booklet's contents; ‘older commentators… teaching the word straight’ reflects Chrysostom/Calvin-type readings summarized in reference works, not checked text by text; Polycarp's date range (standard); Origen's date for On First Principles (standard). The Tertullian entry links his opponents to v. 18 as the writer's comparison; ch. 19 itself is not quoted as citing 2 Tim 2:18.",
       "CLASH CHECK (grep content/, Dec 2026): numbers-016 holds the Korah quotation in v. 19 and jeremiah-018 the vessels of vv. 20–21 against Romans 9 (one clause each here). 1-corinthians-007 uses Epictetus 3.22 (the undistracted Cynic, the army in battle order); here 3.24, a different passage. 1-corinthians-009 uses Philo on athletes; 2-kings-001 uses Pausanias 5.14.1; here 5.21.2 and 5.24.9, unused elsewhere. matthew-007 and 1-corinthians-015 use m. Avot 1:1 for chains of tradition, so v. 2 only points to 1 Corinthians 15. acts-014 uses the Acts of Paul 3.1–3 for Onesiphorus and Paul's looks; 2-corinthians-010 uses it for another point; here 3.14, the resurrection claim. No file uses Seneca Ep. 96, Polycarp Phil. 5.2 or 7.1, Tertullian Res. 19, Chrysostom on 2 Timothy, Origen Princ. 3.1.21–22, or Scofield. Origen Princ. 3.1.21–22 also bears on Romans 9:21; the Romans 9 writer may want it for the potter, so this entry keeps to v. 21's side."
     ]
   }
