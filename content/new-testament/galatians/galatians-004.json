@@ -1,0 +1,239 @@
+{
+  "book": "Galatians",
+  "chapter": 4,
+  "status": "draft",
+  "overview": "Paul compares believers before Christ to an heir who is still a child: lord of the estate in name, no different from a slave, kept under guardians until the date his father set. In the fulness of time God sent his Son, born of a woman and under the law, to make them sons, and sent the Spirit crying “Abba, Father.” Why, then, turn back to weak and beggarly elements and keep days and months? Paul recalls how they welcomed him in his illness, calls them children he is in labour with again, and reads Abraham's two sons as an allegory of two covenants.\n\nNotice the birth language. Paul travails until Christ is formed in them (v. 19), and Isaiah's barren woman, who never travailed, has more children than the married wife (v. 27). The Greek verb is the same in both verses.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Paul (1:1), writing with “all the brethren which are with me” (1:2). His authorship of Galatians is not disputed."
+    },
+    {
+      "label": "Date written",
+      "text": "About AD 48–49 if Paul wrote to the churches of the first journey before the Jerusalem council, or about AD 53–57 if to the Galatian people of the interior; scholars remain divided (see Acts 15)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text reads “our hearts” (v. 6), “an heir through God” (v. 7), “your temptation” (v. 14), and “our mother” without “all” (v. 26). “Allegory” is Paul's own verb, *allēgoroumena* (v. 24)."
+    },
+    {
+      "label": "First audience",
+      "text": "Gentile believers who had once served gods “which by nature are no gods” (v. 8) and were now being urged to keep the Jewish calendar and the law (vv. 10, 21)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Romans 8:14–17 (adoption, “Abba, Father,” heirs); Mark 14:36 (Jesus' own “Abba”); Genesis 16 and 21 (Hagar, Ishmael and Isaac; v. 30 quotes 21:10); Isaiah 54:1 (v. 27)."
+    }
+  ],
+  "hermeneutics": "Roman law had a set place for the heir of vv. 1–2. A father could name guardians (*tutores*) for his under-age children in his will, and a boy stayed under guardianship until puberty, which one school of jurists fixed at fourteen years (Gaius, Institutes 1.144, 196). Paul's heir is owner of everything in law and has no more say than a slave. His one change is the end date. Roman law fixed it, but Paul says the father appointed it (v. 2), so that “the fulness of the time” in v. 4 becomes God's own decision.\n\nHagar's name pointed toward Arabia. Josephus says Ishmael's twelve sons filled the land from the Euphrates to the Red Sea and called it Nabatene, an Arabian nation (Antiquities 1.12.4; Genesis 25:13). The Aramaic Targum Onkelos renders Shur and Bered, where the angel found Hagar, as *Ḥagra* (Genesis 16:7, 14), and a Nabataean city called Hegra stood in northwest Arabia. Paul had spent time in Arabia himself (1:17). When he writes that “this Agar is mount Sinai in Arabia” (v. 25), many interpreters hear a link of name and place his hearers could have caught.\n\nIn v. 14 the Galatians did not despise Paul's weakness “nor rejected” it, and the Greek verb means “spat out.” Pliny the Elder writes that people spat to protect themselves from epilepsy and to repel the evil eye (Natural History 28.7). A visibly sick preacher was the kind of sight people spat at. The Galatians instead received him “as an angel of God” and would have given him their own eyes (v. 15).",
+  "breakdown": [
+    {
+      "range": "4:1-3",
+      "label": "The child heir is no better than a slave"
+    },
+    {
+      "range": "4:4-7",
+      "label": "God sends his Son and the Spirit: sons and heirs"
+    },
+    {
+      "range": "4:8-11",
+      "label": "Why turn back to weak and beggarly elements?"
+    },
+    {
+      "range": "4:12-20",
+      "label": "Paul's appeal: their welcome, his labour pains"
+    },
+    {
+      "range": "4:21-27",
+      "label": "Two women, two covenants, two Jerusalems"
+    },
+    {
+      "range": "4:28-31",
+      "label": "Children of promise: cast out the bondwoman"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the chapter moves in sequence, and the allegory lines its terms up in two columns.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "4:1-11",
+        "text": "Heirs: from slaves to sons, and the danger of going back"
+      },
+      {
+        "label": "2",
+        "ref": "4:12-20",
+        "text": "A personal appeal"
+      },
+      {
+        "label": "3",
+        "ref": "4:21-31",
+        "text": "The allegory of Hagar and the free woman"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Paul's two columns (vv. 22–29)",
+        "type": "parallel-panels",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "4:22",
+              "text": "A son by a bondmaid"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "4:22",
+              "text": "A son by a freewoman"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "4:23",
+              "text": "Born after the flesh"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "4:23",
+              "text": "Born by promise"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "4:24-25",
+              "text": "Sinai, Agar, Jerusalem which now is: bondage"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "4:26",
+              "text": "Jerusalem which is above: free, our mother"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "4:29",
+              "text": "He that was born after the flesh persecuted"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "4:29",
+              "text": "Him that was born after the Spirit"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Columns:** “answereth to” in v. 25 is *systoichei*, “stands in the same row.” Only one side is fully named. Hagar appears twice (vv. 24–25) but Sarah never in the letter, and the second covenant is left unstated.",
+      "**Labour:** *ōdinō* comes only at v. 19 (Paul in travail) and v. 27 (the barren woman who “travailest not”).",
+      "**Sons and heirs:** *huios* comes five times in vv. 4–7. “Heir” and “servant” stand in both v. 1 and v. 7, and the allegory ends on the same question of who “shall not be heir” (v. 30)."
+    ]
+  },
+  "unit": {
+    "current": "sons-heirs",
+    "notes": [
+      "“Now I say” (v. 1) picks up the last words of chapter 3, “heirs according to the promise” (3:29), and the chapter closes the letter's argument from Scripture. “Stand fast therefore” (5:1) draws the conclusion, and some editions print 5:1 with chapter 4.",
+      "**Looking back and forward:** v. 30 quotes Sarah's demand in Genesis 21:10, and v. 27 quotes Isaiah 54:1 (see Isaiah 54). Romans 8:14–17 repeats the Spirit's cry of “Abba, Father,” and Hebrews 12:22 names the heavenly Jerusalem."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "2 Nephi 2",
+      "date": "published 1830",
+      "text": "Lehi, blessing his son Jacob, says “the Messiah cometh in the fulness of time” to redeem the children of men from the fall. The words run close to vv. 4–5, where God sends his Son when the fulness of the time had come, to redeem those under the law. Lehi draws a conclusion like Paul's as well: the redeemed are free to act for themselves and to choose liberty (2 Nephi 2:27; see Romans 5 for Lehi on the fall).",
+      "cite": "2 Nephi 2:26–27"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition footnotes",
+      "date": "1979",
+      "text": "The footnotes on “heir of God” (v. 7) point to Topical Guide entries on sons and daughters of God and on man's potential to become like the Father, reading Paul's inheritance as exaltation (Romans 8 gives D&C 76 and 84 on joint-heirs). On “bondage” in v. 9 the note cites a revelation of 1832: “whoso cometh not unto me is under the bondage of sin.” The Galatians' slavery to the elements is read there as slavery to sin.",
+      "cite": "Galatians 4:7b–c, 9a footnotes; D&C 84:49–51"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 132; Abraham 2",
+      "date": "recorded 1843; published 1842",
+      "text": "The footnote on Abraham's two sons (v. 22) sends readers to D&C 132:30–34 and Abraham 2:9–11. There Abraham's promises are extended to Joseph Smith and the Saints, “because ye are of Abraham,” and all who receive the gospel are counted his seed. Latter-day Saints therefore hear the “children of promise” of v. 28 as a covenant renewed with them, while Genesis 16 and 21 take up what D&C 132 says about Hagar herself.",
+      "cite": "Galatians 4:22a footnote; D&C 132:30–32; Abraham 2:9–11"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Esdras (4 Ezra)",
+      "date": "c. AD 100",
+      "text": "A Jewish apocalypse written after Rome destroyed the temple. Ezra meets a woman who was barren thirty years and now mourns her only son, and as he comforts her she turns into a city being built; the angel explains, “This woman, whom thou sawest, is Sion.” Like Paul, the writer pictures Jerusalem as a once-barren mother, but the city he is shown is Zion itself restored (Genesis 15 gives 2 Baruch's heavenly Jerusalem).",
+      "cite": "2 Esdras 9:43–45; 10:25–27, 44–46 (KJV Apocrypha)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Taanit",
+      "date": "baraita of the 2nd century; compiled c. AD 500",
+      "text": "In a drought Rabbi Eliezer led the fast-day prayer and was not answered. His pupil Rabbi Akiva then addressed God as Father and King, saying Israel had no king but him, and rain fell; a heavenly voice explained that Akiva was answered because he was forgiving. Calling on God as Father was at home in Jewish prayer, and Paul keeps the Aramaic word for it in v. 6 (see Mark 14 for *Abba*).",
+      "cite": "b. Taanit 25b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, On First Principles",
+      "date": "c. AD 220–230",
+      "text": "Origen cites vv. 21–24 as Paul's own warrant for reading the Old Testament spiritually. Paul rebukes those who read the law without seeing that “allegories are contained under what is written,” and Origen weighs his wording: those who desire to be under the law, not those who are, and a call to hear that means to understand. Through Origen these verses became a charter for allegorical reading of the whole law.",
+      "cite": "On First Principles 4.1.13 (ANF numbering; 4.2.6 in modern editions)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Commentary on Galatians",
+      "date": "c. AD 395",
+      "text": "Trained in Antioch's more literal school, Chrysostom corrects the term: “Contrary to usage, he calls a type an allegory.” The story really happened, he says, and also announced what was to come. He reads the barren woman of v. 27 as the church of the Gentiles and the married wife as the synagogue, a contrast between church and synagogue that runs through most early Christian readings of the passage.",
+      "cite": "Commentary on Galatians 4.24–27 (NPNF 1.13)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "c. AD 418–420",
+      "text": "Augustine quotes vv. 21–31 in full as he traces his two cities, calling Paul's reading an interpretation “handed down to us with apostolic authority.” The earthly Jerusalem was an image of the heavenly city, he says, and Hagar and her son were an image of that image. Isaac, born when nature could give no child, stands for the citizens of the free city, born by grace (Genesis 4 has the two cities' beginnings).",
+      "cite": "City of God 15.2–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Marcion cut Abraham out of Galatians 3, Tertullian complains, but like a thief who drops some of the loot he left the allegory of the two sons untouched. Tertullian turns vv. 4–9 against Marcion's unknown god: the God who sent his Son in the fulness of time is the one who made the times and seasons, and the Father the Spirit cries to is the Creator. “Who is (our) Father, but He who is also our Maker?”",
+      "cite": "Against Marcion 5.4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Martin Luther, Commentary on Galatians",
+      "date": "1535",
+      "text": "Luther warns that allegories are dangerous unless one knows Christian doctrine well, and that they prove little; Paul paints this one only after winning his argument. He notes a report that the Arabians call Sinai Hagar, and suggests the likeness of names gave Paul the idea. He admits he would have made Jerusalem stand for Sarah, and says Paul's choice shows that the gift of allegory is not given to everyone.",
+      "cite": "Commentary on Galatians, on 4:21–25 (trans. Graebner)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py --book Gal",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Galatians 4 heading and footnotes; D&C 84 and 132 headings (churchofjesuschrist.org)",
+      "Gaius, Institutes 1.144–145, 196 (Latin, thelatinlibrary.com/gaius1.html)",
+      "Josephus, Antiquities 1.12.4 (Whiston, Project Gutenberg 2848)",
+      "Targum Onkelos on Genesis 16:7, 14; 20:1 (Sefaria, Aramaic and Metsudah English)",
+      "Pliny the Elder, Natural History 28.7 (Bostock and Riley 1855, Perseus)",
+      "2 Esdras 9–10 (KJV Apocrypha, en.wikisource.org)",
+      "b. Taanit 25b (Sefaria, William Davidson edition)",
+      "Origen, On First Principles 4 (ANF 4, newadvent 04124); Chrysostom, Commentary on Galatians 4 (NPNF 1.13, newadvent 23104); Augustine, City of God 15 (NPNF 1.2, newadvent 120115); Tertullian, Against Marcion 5 (ANF 3, newadvent 03125)",
+      "Martin Luther, Commentary on the Epistle to the Galatians (1535), abridged trans. T. Graebner (Project Gutenberg 1549), paraphrased"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Gal): 4:6 ⸀ἡμῶν (KJV ‘your’), Αββα ὁ πατήρ, Αββα only here in Galatians; 4:7 κληρονόμος ⸂διὰ θεοῦ⸃ (KJV ‘of God through Christ’); 4:14 ⸀ὑμῶν (KJV ‘my temptation’), ἐξεπτύσατε (ἐκπτύω); 4:24 ἀλληγορούμενα; 4:25 συστοιχεῖ, Ἀραβίᾳ; 4:26 μήτηρ ἡμῶν without πάντων; 4:28 ὑμεῖς … ἐστέ (KJV ‘we … are’); 4:2 ἐπιτρόπους, οἰκονόμους, προθεσμίας; ὠδίνω only 4:19, 4:27 in Galatians; Ἁγάρ 4:24, 4:25 only; Σάρρα 0 in Galatians; υἱός 5x in 4:4–7 (vv. 4, 6 x2, 7 x2); δοῦλος 4:1, 4:7; κληρονόμος 4:1, 4:7; κληρονομέω 4:30; τέκνον 4:19 (⸀, KJV ‘little children’), 25, 27, 28, 31.",
+      "VERIFIED (KJV/LDS text, showv.py): Galatians 4:1–31; 1:1–2, 17; 3:29; 5:1; Genesis 16:7, 14; 20:1; 21:10; 25:13; Isaiah 54:1; Romans 8:15; Hebrews 12:22; 2 Nephi 2:26–27; D&C 84:49–51; D&C 132:30–32; Abraham 2:9–11.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Galatians 4 heading (‘The Saints are children of God by adoption…He compares the two covenants’); footnotes 7b TG Sons and Daughters of God; 7c TG Eternal Life; Man, Potential to Become like Heavenly Father; 9a D&C 84:51 (50–51); 22a Gen. 16:2 (1–3); D&C 132:30 (30–34), 65; Abr. 2:9 (9–11); 26a TG Jerusalem, New. No JST footnote in Galatians 4. D&C 132 heading: ‘recorded July 12, 1843.’",
+      "VERIFIED (online texts, Dec 2026): Gaius 1.144 (‘Permissum est itaque parentibus liberis…testamento tutores dare: Masculini quidem sexus inpuberibus’), 1.196 (males freed from tutela at puberty; the other school ‘qui XIIII annos explevit’); Josephus Ant. 1.12.4 (Ismael's twelve sons ‘inhabited all the country from Euphrates to the Red Sea, and called it Nabatene. They are an Arabian nation’); Onkelos Gen 16:7 באורחא דחגרא, 16:14 בין רקם ובין חגרא, 20:1 likewise; Pliny NH 28.7 (‘We are in the habit of spitting…as a preservative from epilepsy…we repel fascinations’); 2 Esdras 9:43–45 (barren thirty years), 10:25–27 (woman vanishes, ‘a city builded’), 10:44 (‘This woman, whom thou sawest, is Sion’), 10:45–46 (thirty years before Solomon built the city); b. Taanit 25b (R. Eliezer twenty-four blessings unanswered; R. Akiva ‘Our Father, our King, we have no king other than You’; rain; Divine Voice: forgiving); Origen, First Principles 4.1.13 (‘judging that those do not understand it who do not reflect that allegories are contained under what is written’; ‘You who desire to be under the law, not You that are under the law’; hearing ‘understood to mean comprehending and knowing’); Chrysostom, Gal. 4 (‘Contrary to usage, he calls a type an allegory’; barren woman ‘the Church of the Gentiles’; ‘she which has the husband? plainly the Synagogue’); Augustine, City of God 15.2 (quotes Gal 4:21–31; ‘This interpretation of the passage, handed down to us with apostolic authority’; Hagar and her son ‘an image of this image’), 15.3 (Isaac typifies ‘the children of grace, the citizens of the free city’); Tertullian, Against Marcion 5.4 (‘Fie on Marcion's sponge!’; ‘as, in the case of thieves, something of the stolen goods is apt to drop’; Abraham's two sons left untouched; ‘Who is (our) Father, but He who is also our Maker?’; elements as rudiments); Luther/Graebner on 4:21–25 (allegories ‘dangerous things’; ‘not very convincing, but like pictures’; ‘The Arabians call Mount Sinai Agar’; ‘I would have been tempted to call Jerusalem, Sarah’; ‘not everybody has the gift of allegory’) paraphrased, since Graebner's translation is later than 1929.",
+      "SECONDARY: the north/south Galatian views and dates (AD 48–49; 53–57) from standard reference; Hegra (Mada'in Salih) as a Nabataean city in northwest Arabia, and the proposal that Paul plays on Hagar/Hegra or an Arabic word for rock, from standard commentary summaries; the Proculian school's fourteen years (Gaius names only ‘diversae scholae auctores’); Chrysostom's commentary dated c. 395, Origen's work c. 220–230, Against Marcion c. 207–208, City of God 15 c. 418–420, 4 Ezra c. AD 100, from standard reference; ‘Antioch's more literal school’ is the usual description of Antiochene exegesis; the Taanit baraita's 2nd-century setting from the sages named.",
+      "CLASH CHECK (grep content/, Dec 2026): genesis-016 holds Hammurabi §§144–147, Nuzi, Shur and Sinuhe, D&C 132:34–35, 37, 65, Philo On Mating, Genesis Rabbah 45, Josephus Ant. 1.10.4, Targum Pseudo-Jonathan 16:13, Clement Stromata 1.5, Augustine City of God 16.25 and a Galatians 4 entry; genesis-021 holds Hammurabi §§146, 170–171, Josephus Ant. 1.12.3, Genesis Rabbah 53, PRE 30, Augustine City of God 16.31; isaiah-054 holds Targum Jonathan, b. Berakhot 10a, 2 Clement 2, Justin 1 Apol. 53. None of these is used here; Josephus is 1.12.4 (Nabatene) and Onkelos (not Pseudo-Jonathan) on 16:7, 14. genesis-015 uses 2 Baruch 4 for the heavenly Jerusalem, so 2 Esdras 10 is used here with a pointer. mark-014 holds Abba (b. Taanit 23b, Hanan ha-Nehba); here b. Taanit 25b (Akiva) with a pointer. romans-008 uses Gaius 1.97–99 on adoption; here 1.144, 196 on guardians. mark-007 uses Pliny NH 28.7 for healing with spittle; here the same chapter for spitting against epilepsy and fascination, a different fact. romans-005 and -006 use 2 Nephi 2:26 for freedom after the fall; here its ‘fulness of time’ wording beside vv. 4–5. genesis-004 uses City of God 15.1, 5; here 15.2–3. proverbs-022 uses First Principles 4 for the threefold sense; here 4.1.13 on Galatians. exodus-019 notes Galatians 4:25 for Sinai's location; not repeated. No content file uses Origen, Chrysostom or Luther on Galatians 4, Tertullian Against Marcion 5.4, Gaius 1.144, Onkelos's Ḥagra, Josephus 1.12.4 or 2 Esdras 10."
+    ]
+  }
+}
