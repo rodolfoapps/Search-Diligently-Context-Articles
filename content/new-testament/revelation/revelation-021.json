@@ -1,0 +1,264 @@
+{
+  "book": "Revelation",
+  "chapter": 21,
+  "status": "draft",
+  "overview": "John sees a new heaven and a new earth, with no more sea, and the holy city, new Jerusalem, coming down from God prepared as a bride. A voice from the throne announces that God's tabernacle is with men: he will wipe away their tears, and death, sorrow and pain will be no more. The one on the throne makes all things new, offers the water of life freely, and names those whose part is the lake of fire. An angel of the vials then carries John to a high mountain to see the city: a golden cube twelve thousand furlongs each way, with pearl gates named for the tribes and jeweled foundations named for the apostles.\n\nNotice how much of the city is described by what it lacks: no sea, no death, no temple, no sun or moon, no night, nothing that defiles. What is removed is what the book's earlier visions had to fight.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "John, who names himself again in v. 2 (“I John”); for authorship see Revelation 1."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "The edition's notes show no Joseph Smith Translation change. Ether 13:2–10 (published 1830), Moses 7:62–64 (December 1830) and D&C 84:2–5 (September 1832) speak of a New Jerusalem, and D&C 130:9 (1843) of the earth made like crystal."
+    },
+    {
+      "label": "Date written",
+      "text": "See Revelation 1: late in Domitian's reign, about AD 95, by Irenaeus's account; some scholars prefer a date under or just after Nero."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The SBL text has the voice of v. 3 come “out of the throne” and lacks “and be their God” (v. 3), “God” in v. 4, “great” in v. 10 and “of them which are saved” (v. 24)."
+    },
+    {
+      "label": "First audience",
+      "text": "The seven churches of Asia (1:4, 11), to whom the promises to “him that overcometh” were first made (2:7–3:21; here v. 7)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Isaiah 25:8; 54:11–12; 60:11, 19; 65:17; Ezekiel 40:2–5; 48:30–35; Tobit 13:16–17; Galatians 4:26; Hebrews 11:10; 2 Peter 3:13. Restoration: Ether 13:2–10; Moses 7:62–64; D&C 84:2–5; 130:9; 137:4."
+    }
+  ],
+  "hermeneutics": "Herodotus, writing in the fifth century BC, describes Babylon as the most magnificent city he knew: a square, each face 120 furlongs, so that its circuit came to 480, with a wall two hundred cubits high (Histories 1.178). John's city also “lieth foursquare” (v. 16), but each side runs twelve thousand furlongs, about 1,400 miles or 2,200 km, a hundred times the side of Herodotus's Babylon, and its gates are never shut (v. 25). Coming straight after the fall of Babylon in chapters 17–18, the numbers set one city against the other.\n\nSolomon's oracle, the inner room where the ark stood, was a cube twenty cubits in length, breadth and height, overlaid with pure gold (1 Kings 6:20). John's city is a cube of “pure gold” (vv. 16, 18). That explains v. 22. The city needs no temple because all of it has become the most holy place, where God dwells with his people. Ezekiel's city was named “The LORD is there” (Ezekiel 48:35), yet its sanctuary stood apart in the priests' portion (see Ezekiel 48).\n\nThe high priest wore a breastplate of twelve stones engraved with the names of the twelve tribes (Exodus 28:17–21). Eight of John's twelve foundation stones have the same Greek names as stones of the breastplate in the Septuagint: jasper, sapphire, emerald, sardius, chrysolite, beryl, topaz and amethyst. The city wears what the high priest wore, with the tribes on its gates and the apostles on its foundations (vv. 12–14). Isaiah had promised foundations of sapphires and gates of carbuncles (Isaiah 54:11–12), and Tobit a Jerusalem of sapphire and emerald (see Isaiah 54); for Philo and Josephus on the stones, see Exodus 28.",
+  "breakdown": [
+    {
+      "range": "21:1-2",
+      "label": "New heaven and earth: the holy city comes down"
+    },
+    {
+      "range": "21:3-4",
+      "label": "God's tabernacle with men: no more tears or death"
+    },
+    {
+      "range": "21:5-8",
+      "label": "The one on the throne: all things new"
+    },
+    {
+      "range": "21:9-14",
+      "label": "The bride shown: wall, gates and foundations"
+    },
+    {
+      "range": "21:15-17",
+      "label": "The city measured with a golden reed"
+    },
+    {
+      "range": "21:18-21",
+      "label": "Jasper, gold, twelve stones and gates of pearl"
+    },
+    {
+      "range": "21:22-27",
+      "label": "No temple, sun or night: who may enter"
+    },
+    {
+      "range": "22:1-5",
+      "label": "The river and the tree of life in the city",
+      "overflow": true
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; a short announcement (vv. 1–8) is followed by a guided tour of the city (vv. 9–27) that runs on to 22:5.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "21:1-8",
+        "text": "The new creation announced from the throne"
+      },
+      {
+        "label": "2",
+        "ref": "21:9-14",
+        "text": "The bride shown: wall, gates, foundations"
+      },
+      {
+        "label": "3",
+        "ref": "21:15-21",
+        "text": "The city measured; its gold, stones and pearls"
+      },
+      {
+        "label": "4",
+        "ref": "21:22-27",
+        "text": "What the city lacks; who may enter"
+      }
+    ],
+    "secondary": [
+      {
+        "type": "parallel-panels",
+        "title": "The harlot and the bride (17:1–3; 21:9–10)",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "17:1",
+              "text": "One of the seven angels with the vials: “Come hither”"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "21:9",
+              "text": "One of the seven angels with the vials: “Come hither”"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "17:1",
+              "text": "I will shew thee the great whore"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "21:9",
+              "text": "I will shew thee the bride, the Lamb's wife"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "17:3",
+              "text": "Carried away in the spirit into the wilderness"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "21:10",
+              "text": "Carried away in the spirit to a great and high mountain"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "17:18",
+              "text": "That great city"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "21:10",
+              "text": "The holy Jerusalem, descending out of heaven"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Two cities.** The second vision opens with the words that opened the vision of Babylon, so the bride is shown as the harlot's opposite.",
+      "**Twelve.** *Dōdeka* comes nine times in vv. 12–21 of the SBL text (gates, angels, tribes, foundations, names, apostles, the thousands of furlongs, pearls), with “twelfth” in v. 20 and a wall of 144 cubits, twelve times twelve (v. 17).",
+      "**New and no more.** *Kainos* comes four times in vv. 1–5, ending with “all things new.” *Ouk… eti*, “no more,” marks the sea (v. 1) and death and pain (v. 4); 22:3 and 22:5 add the curse and the night."
+    ]
+  },
+  "unit": {
+    "current": "new-jerusalem",
+    "notes": [
+      "The book's last section begins with “And I saw” after the judgment of the dead (20:11–15). Verse 9 starts a second vision, and the tour of the city does not end until 22:5, so the chapter break falls inside it.",
+      "**Looking back:** Isaiah 65:17 promised new heavens and a new earth (see Isaiah 65), and Ezekiel 40–48 a measured city with twelve named gates (see Ezekiel 48). **Looking forward:** 22:1–5 adds the river and the tree of life to the city."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 130; the edition's heading",
+      "date": "2 April 1843",
+      "text": "The Latter-day Saint edition's heading reads the chapter as the earth attaining its celestial glory, so the new earth is this earth changed. Its footnote on “new” in v. 5 points to D&C 130:5–9, where Joseph Smith taught at Ramus, Illinois, that the earth in its sanctified and immortal state “will be made like unto crystal” and will be Christ's. The city of gold like clear glass (vv. 18, 21) fits the image. For the same verse on the earth as a Urim and Thummim, see Exodus 28; for the sea of glass, Ezekiel 1.",
+      "cite": "D&C 130:9; Revelation 21 heading and 21:5 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Pearl of Great Price, Moses 7",
+      "date": "December 1830",
+      "text": "The footnote on “Jerusalem” in v. 10 points to Moses 7:63 and its context. In Enoch's vision the Lord promises to gather his elect to a holy city, Zion, a New Jerusalem, where “there shall be my tabernacle” (7:62), the word of v. 3. Enoch and his city, taken up long before, will then come to meet it, and the Lord's abode will be there (7:63–64). The footnote thus joins John's descending city to Enoch's Zion meeting a Zion gathered on earth (see D&C 45 for the two cities).",
+      "cite": "Moses 7:62–64; Revelation 21:10 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Ether 13; Doctrine and Covenants 84",
+      "date": "published 1830; 22–23 September 1832",
+      "text": "Moroni's abridgment says Ether saw this land as the place of the New Jerusalem, “which should come down out of heaven,” and of the Lord's holy sanctuary (Ether 13:3). A revelation of 1832 places that city in western Missouri, to be built beginning at a temple lot, with a house on which a cloud of the Lord's glory will rest (D&C 84:2–5). Both give the New Jerusalem a sanctuary, where John sees no temple in his city (v. 22). For the two Jerusalems of Ether 13, see D&C 45 and Isaiah 65; for D&C 84:2–4, Isaiah 2.",
+      "cite": "Ether 13:3; D&C 84:2–5"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 137",
+      "date": "21 January 1836",
+      "text": "In a vision in the Kirtland temple, during ordinances that prepared for its dedication, Joseph Smith saw the celestial kingdom and its streets, which “had the appearance of being paved with gold” (D&C 137:4). The edition footnotes the street of pure gold in v. 21 to this verse. Other parts of the same vision are used in Isaiah 33 and Matthew 19.",
+      "cite": "D&C 137:4; Revelation 21:21 footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Esdras (4 Ezra)",
+      "date": "c. AD 100",
+      "text": "Written after Rome destroyed the temple, this apocalypse has the angel promise Ezra that when the signs come “the bride shall appear,” now hidden from the earth (7:26, KJV Apocrypha). In chapter 10 a mourning woman is changed before Ezra's eyes into a built city (see Galatians 4). Like John, the writer pictures the coming Jerusalem as a bride kept out of sight until the end.",
+      "cite": "2 Esdras 7:26; 10:25–27"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Bava Batra",
+      "date": "compiled c. AD 500; Rabbi Yohanan, 3rd century",
+      "text": "Reading Isaiah 54:12, Rabbi Yohanan taught that God will bring precious stones and pearls thirty cubits square, hollow out openings ten by twenty, and set them as the gates of Jerusalem. A student scoffed until, at sea, he saw angels sawing such stones for that purpose. The picture is close to John's gates, “every several gate was of one pearl” (v. 21), though the Talmud never cites Revelation.",
+      "cite": "b. Bava Batra 75a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus closes his work on the new heaven and new earth. What passes away, he argues, is only the fashion of the world; neither the substance nor the essence of creation is annihilated. In the new heaven and earth “the new man shall remain,” renewed and incorruptible. For his earthly New Jerusalem before this one, see D&C 45 and Isaiah 65.",
+      "cite": "Against Heresies 5.36.1 (ANF 1)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "c. AD 426",
+      "text": "Augustine takes the passing of the first heaven and earth as a change by fire in which the qualities of corruptible things perish, so that the world suits bodies made incorruptible. On “no more sea” he will not lightly say whether the sea is dried up or turned into something better. He suggests it may also stand for the surging restlessness of human life, which will be no more.",
+      "cite": "City of God 20.16 (NPNF 1.2)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, City of God",
+      "date": "c. AD 426",
+      "text": "The city comes down from heaven, Augustine says, because the grace that forms it is from heaven; it has been descending since its beginning, as its citizens are born again in baptism. Yet the tears wiped away (v. 4) belong only to the age after the final judgment. Tertullian had read the descent literally, as a city let down for the thousand years (see Ezekiel 48).",
+      "cite": "City of God 20.17 (NPNF 1.2)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Victorinus of Pettau, Commentary on the Apocalypse",
+      "date": "c. AD 260; Latin text revised by Jerome",
+      "text": "In the oldest surviving Latin commentary on the book, in the form that has come down, the foursquare city is the united multitude of the saints, whose faith cannot waver. The twelve gates are the apostles, and the gates on four sides are the four virtues of prudence, fortitude, justice and temperance. The city has no sun because the Creator himself, as immaculate light, shines within it.",
+      "cite": "Victorinus, On the Apocalypse, from chs. 21–22 (ANF 7)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Urbs beata Jerusalem, hymn for the dedication of a church",
+      "date": "8th century (Neale); English 1851",
+      "text": "This Latin hymn praises the blessed city, the vision of peace, built of living stones and coming down from heaven as a bride with angels about her. Its stanzas were assigned to the offices for the dedication of a church, so that each new building was sung as the city of vv. 2 and 10–21. John Mason Neale translated it in 1851 as “Blessed City, heavenly Salem.” Its later stanzas, on Christ as the sure foundation, became a hymn of their own.",
+      "cite": "Urbs beata Jerusalem; J. M. Neale, Mediaeval Hymns and Sequences"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Revelation 21 heading and footnotes (churchofjesuschrist.org); D&C 84, 130, 137 and Moses 7 headings",
+      "Herodotus, Histories 1.178, trans. G. C. Macaulay (1890), Project Gutenberg 2707",
+      "Septuagint Exodus 28:17–20 (Rahlfs text, ellopos.net)",
+      "2 Esdras 7:26; 10:25–27 (KJV Apocrypha, ebible.org)",
+      "b. Bava Batra 75a (Sefaria, William Davidson ed., via the Sefaria API)",
+      "Irenaeus, Against Heresies 5.36.1 (ANF 1, newadvent 0103536)",
+      "Augustine, City of God 20.16–17 (NPNF 1.2, newadvent 120120)",
+      "Victorinus, Commentary on the Apocalypse, ‘From the Twenty-First and Twenty-Second Chapters’ (ANF 7, newadvent 0712)",
+      "J. M. Neale, Mediaeval Hymns and Sequences, ‘Urbs beata Jerusalem’ (Wikisource); Wikipedia ‘Urbs beata Jerusalem’; hymnary.org listings of ‘Blessed city, heavenly Salem’"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Rev show/find): 21:3 ἐκ τοῦ θρόνου (KJV ‘out of heaven’), no ‘and be their God’; 21:4 καὶ ἐξαλείψει with no ὁ θεός; 21:10 τὴν πόλιν τὴν ἁγίαν without ‘great’; 21:24 τὰ ἔθνη with no ‘of them which are saved’; 21:19–20 stone names ἴασπις, σάπφιρος, χαλκηδών, σμάραγδος, σαρδόνυξ, σάρδιον, χρυσόλιθος, βήρυλλος, τοπάζιον, χρυσόπρασος, ὑάκινθος, ἀμέθυστος; 21:9–10 Δεῦρο, δείξω σοι … ἀπήνεγκέν με … ἐν πνεύματι matching 17:1, 3. Counts in ch. 21: δώδεκα 9x in 4 verses (21:12 three, 21:14 three, 21:16 one, 21:21 two); καινός 4x (21:1 two, 21:2, 21:5); οὐκ … ἔτι in 21:1 and 21:4 (twice), and in 22:3, 22:5. 21:7 reads ταῦτα (KJV ‘all things’), not mentioned.",
+      "VERIFIED (KJV/LDS text, showv.py): Revelation 21:1–27; 17:1–3, 18; 19:7–9; 22:1–5; 1 Kings 6:20; Exodus 28:17–21; Isaiah 25:8; 54:11–12; 60:19; 65:17; Ezekiel 48:35; Galatians 4:26; Hebrews 11:10; D&C 84:2–4; 88:19–20; 130:9; 137:4; Moses 7:62–64; Ether 13:2–3, 10.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Revelation 21 heading ‘Those who overcome will be sons of God—The earth attains its celestial glory’; no JST notes; footnotes matched to letters by order (inferred): 5a ‘new’ → 2 Cor. 5:17; D&C 130:5–9; 10b ‘Jerusalem’ → Moses 7:63 (21, 62–64); 10a ‘mountain’ → Ezek. 40:2; Moses 1:1; 21a ‘gold’ → D&C 137:4 (2–4); 16b furlongs note (a stadium about 607 feet, 185.2 m). Headings: D&C 130 Ramus, 2 April 1843; D&C 137 Kirtland temple, 21 January 1836, ordinances before the dedication; D&C 84 Kirtland, 22–23 September 1832 (and v. 5 on the house and cloud); Moses 7 (December 1830).",
+      "VERIFIED (online primary texts, Dec 2026): Herodotus 1.178 Macaulay (each face 120 furlongs, square, circuit 480, wall 50 royal cubits thick and 200 high, ‘magnificence greater than all other cities of which we have knowledge’); LXX Exod 28:17–20 (σάρδιον, τοπάζιον, σμάραγδος, ἄνθραξ, σάπφειρος, ἴασπις, λιγύριον, ἀχάτης, ἀμέθυστος, χρυσόλιθος, βηρύλλιον, ὀνύχιον: eight names shared with Rev 21:19–20); 2 Esdras 7:26 KJV (‘the bride shall appear, and she coming forth shall be seen, that now is withdrawn from the earth’), 10:25–27 (woman no more, ‘there was a city builded’); b. Bava Batra 75a (R. Yohanan: stones and pearls 30 by 30 cubits, hollowed 10 by 20, set in the gates of Jerusalem; the scoffing student; angels sawing stones at sea); Irenaeus 5.36.1 (‘the fashion of the world passes away’; ‘neither is the substance nor the essence of the creation annihilated’; ‘the new man shall remain’); Augustine CG 20.16 (figure of this world passing by fire; qualities of corruptible elements perish; ‘I would not lightly say whether it is dried up … or is itself also turned into some better thing’; sea as the surgings and restlessness of human life), 20.17 (comes down because the grace that formed it is of heaven; ‘descended from heaven from its commencement’; citizens grow through baptism; tears wiped away only after the judgment); Victorinus ANF 7 on chs. 21–22 (square city = united multitude of the saints, faith could not waver; twelve gates = apostles; four sides = prudence, fortitude, justice, temperance; no sun = the Creator as immaculate light shines within); Neale's note (‘grand Hymn of the eighth century’, modernised under Urban VIII), Latin first line ‘Urbs beata Jerusalem dicta pacis visio’, stanzas assigned to the Office of the Dedication of a church, Neale's 1851 ‘Blessed City, heavenly Salem’, the second part becoming ‘Christ is made the sure foundation’ (Wikipedia and hymnary summaries).",
+      "SECONDARY (standard reference facts, not separately checked in a primary edition): the date of 2 Esdras (c. AD 100) and of the Babylonian Talmud's compilation (c. 500); Rabbi Yohanan's third-century date; Victorinus c. 260 and the ANF text as Jerome's revision (also noted in revelation-012 and -013); City of God book 20 dated c. 425–426; Irenaeus c. 180; Domitian/Nero dating as summarized from revelation-001. Conversions: 12,000 stadia × 185.2 m ≈ 2,222 km ≈ 1,380 miles (stated as about 1,400 miles or 2,200 km).",
+      "CLASH CHECK (grep content/, Dec 2026, including Revelation drafts 001–013, 017–019): isaiah-065 holds Isaiah 65 and Rev 21:1–5, Ether 13:9–10, Articles of Faith 10, Justin and Irenaeus 5.34–35; doctrine-and-covenants-045 holds Moses 7:21, 62–64 (two cities), Ether 13:3–10 and Irenaeus 5.32–35; ezekiel-048 holds JST Ezek 48:35, Ether 13:5–12, Bava Batra 122a and Tertullian, Against Marcion 3.24; ezekiel-040 holds the Qumran New Jerusalem text and Rev 21:10, 15; isaiah-054 holds Tobit 13:16–17; isaiah-060 holds Rev 21:23–26 and Bava Batra 75b; exodus-028 holds D&C 130:8–11 (Urim and Thummim), Philo and Josephus on the stones; ezekiel-001 holds D&C 130:9 for the sea of glass; isaiah-002 holds D&C 84:2–4 for Mount Zion; galatians-004 holds 2 Esdras 9–10; isaiah-004 uses another passage of Bava Batra 75a (canopies); psalms-107 uses Herodotus 1.179 (gates). All are pointed to; this file uses them only for different points (D&C 130:9 for the heading's celestial earth; Moses 7:62–63 via the v. 10 footnote and the ‘tabernacle’; Ether 13:3 and D&C 84:5 for a sanctuary against v. 22; 2 Esdras 7:26 for the bride). Not used elsewhere: Herodotus 1.178, 1 Kings 6:20 as the cube, LXX stone overlap, D&C 137:4, b. Bava Batra 75a on pearl gates, Irenaeus 5.36.1, City of God 20.16–17, Victorinus on ch. 21, Urbs beata. revelation-012 and -013 use Victorinus on chs. 12–13 only."
+    ]
+  }
+}

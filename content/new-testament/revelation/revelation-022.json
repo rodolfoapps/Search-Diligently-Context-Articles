@@ -1,0 +1,278 @@
+{
+  "book": "Revelation",
+  "chapter": 22,
+  "status": "draft",
+  "overview": "The angel shows John a river of the water of life flowing from the throne of God and of the Lamb, with the tree of life on either side, bearing fruit every month and leaves for the healing of the nations. There is no more curse; God's servants see his face and reign for ever. Then the book closes. The angel vouches for the sayings, refuses John's worship and tells him not to seal the prophecy. Jesus speaks in his own name as root of David and morning star, the Spirit and the bride say “Come,” a warning guards the book against adding or taking away, and John answers, “Even so, come, Lord Jesus.”\n\nNotice how the word *come* gathers at the end. Jesus says “I come quickly” three times (vv. 7, 12, 20), the Spirit, the bride and the hearer call “Come” (v. 17), and the book's last prayer asks him to come.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "John, who again names himself as the one who saw and heard (v. 8); for authorship see Revelation 1."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "The edition's notes show no Joseph Smith Translation change. D&C 20:35 (April 1830) echoes vv. 18–19, and two revelations of late 1830 repeat v. 20's “I come quickly” (D&C 33:18; 35:27)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Erasmus's only manuscript lacked vv. 16–21, which he translated from Latin (see Traditions). The SBL text reads “wash their robes” for “do his commandments” (v. 14) and “tree of life” for “book of life” (v. 19), and ends “with all” (v. 21)."
+    },
+    {
+      "label": "First audience",
+      "text": "“The churches” (v. 16), the seven of 1:4, who heard the book read aloud (1:3); the warning of v. 18 is addressed to “every man that heareth.”"
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Genesis 2:9; 3:22–24; Deuteronomy 4:2; 12:32; Ezekiel 47:1–12; Zechariah 14:8; Isaiah 11:10; Numbers 24:17; 1 Corinthians 16:22–23. Restoration: 1 Nephi 8:10–12; 11:25; 3 Nephi 11:39–40; D&C 20:35."
+    }
+  ],
+  "hermeneutics": "Jewish writers already kept angels apart from God. When the angel Raphael reveals himself, Tobit and his son fall on their faces, and he tells them to praise God, since he came by God's will and not by any favour of his own (Tobit 12:16–18). John falls before the angel a second time (v. 8; 19:10) and is again told to worship God, though the Lamb shares God's throne (v. 3). This time the angel calls himself a fellowservant of “thy brethren the prophets” (v. 9), setting angel and prophet side by side under God (for the Ascension of Isaiah and Colossians 2:18 on the same question, see Revelation 19).\n\nA curse on anyone who altered a sacred text was a known way to fix it. The Letter of Aristeas, a Jewish work of the second century BC, says that when the Greek translation of the law was read to the Jews of Alexandria, their leaders, as was their custom, pronounced a curse on anyone who changed it by adding, altering or omitting anything (310–311). Deuteronomy 4:2 had set the same guard on Moses' commandments (see Deuteronomy 4). John turns the form on “the words of the prophecy of this book” (vv. 18–19). In the SBL text all seven uses of *biblion*, “book,” in vv. 7–19 mean this scroll, read aloud to its hearers; the KJV's “book of life” (v. 19) is the exception.\n\nPaul's letters close with the grace of the Lord Jesus, and 1 Corinthians 16:22–23 sets the Aramaic *marana tha*, read as “our Lord, come,” just before it. Revelation ends in the same order: the prayer “come, Lord Jesus” in Greek (v. 20), then the grace (v. 21). A book that opened with a letter's greeting to seven churches (1:4) closes as a letter read in their assemblies (see 1 Corinthians 16; for the letter form, Revelation 2).",
+  "breakdown": [
+    {
+      "range": "21:22-27",
+      "label": "The city's light; the gates never shut",
+      "overflow": true
+    },
+    {
+      "range": "22:1-5",
+      "label": "River and tree of life: they shall see his face"
+    },
+    {
+      "range": "22:6-9",
+      "label": "Faithful and true sayings: John falls before the angel"
+    },
+    {
+      "range": "22:10-15",
+      "label": "Seal not the book: reward, the tree and the gates"
+    },
+    {
+      "range": "22:16-17",
+      "label": "I Jesus: the Spirit and the bride say Come"
+    },
+    {
+      "range": "22:18-19",
+      "label": "The warning: adding to or taking from the book"
+    },
+    {
+      "range": "22:20-21",
+      "label": "Surely I come quickly; the closing grace"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; the vision ends (vv. 1–5) and an epilogue of short sayings follows (vv. 6–21), answering the book's opening line by line.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "22:1-5",
+        "text": "The river, the tree and the throne: the vision ends"
+      },
+      {
+        "label": "2",
+        "ref": "22:6-15",
+        "text": "The angel's witness and Jesus' sayings"
+      },
+      {
+        "label": "3",
+        "ref": "22:16-21",
+        "text": "Jesus' testimony, the call to come, the warning, the grace"
+      }
+    ],
+    "secondary": [
+      {
+        "type": "parallel-panels",
+        "title": "The epilogue answers the prologue",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "1:1",
+              "text": "To shew unto his servants things which must shortly come to pass"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "22:6",
+              "text": "To shew unto his servants the things which must shortly be done"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "1:3",
+              "text": "Blessed… they that keep those things"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "22:7",
+              "text": "Blessed is he that keepeth the sayings"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "1:3",
+              "text": "The time is at hand"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "22:10",
+              "text": "The time is at hand"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "1:8",
+              "text": "I am Alpha and Omega"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "22:13",
+              "text": "I am Alpha and Omega"
+            }
+          },
+          {
+            "left": {
+              "label": "E",
+              "ref": "1:4",
+              "text": "Grace be unto you"
+            },
+            "right": {
+              "label": "E′",
+              "ref": "22:21",
+              "text": "The grace of our Lord Jesus Christ be with you"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Come.** *Erchomai* comes seven times in the SBL text of vv. 7–20: in “I come quickly” (vv. 7, 12, 20), three times in the call of v. 17, and once in the last prayer.",
+      "**Tree of life.** *Xylon zōēs* stands beside the river (v. 2), is the right of the blessed (v. 14), and in the SBL text is the part that can be lost (v. 19). Its only other use in the book is the promise of 2:7.",
+      "**Faithful and true.** Verse 6 repeats the “true and faithful” of 21:5, sealing both visions with the same words."
+    ]
+  },
+  "unit": {
+    "current": "river-life",
+    "notes": [
+      "Verses 1–5 finish the tour of the city that began at 21:9, so the river and the tree stand inside the New Jerusalem. From v. 6 the vision gives way to an epilogue that closes the whole book, and in the order of the King James Bible v. 21 is the last verse of the New Testament.",
+      "**Looking back:** Genesis 2:9 and 3:22–24 planted the tree of life and barred the way to it (see Genesis 2 and 3), and Ezekiel 47 had trees by the temple river with leaves for medicine (see Ezekiel 47). **Looking forward:** nothing follows; the last word is grace."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, 1 Nephi 8 and 15",
+      "date": "published 1830",
+      "text": "The footnote on the tree in v. 2 points to Lehi's dream, where a tree bears fruit desirable to make one happy, sweeter and whiter than anything he had known (1 Nephi 8:10–12). Nephi later names it the tree of life, whose fruit is “the greatest of all the gifts of God,” and says the wicked are kept from it (1 Nephi 15:36), as those outside the gates are in vv. 14–15. For the tree as the love of God (1 Nephi 11:25), see Proverbs 11.",
+      "cite": "1 Nephi 8:10–12; 15:36; Revelation 22:2 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 20; 3 Nephi 11",
+      "date": "April 1830; published 1830",
+      "text": "The footnote on “add” in v. 18 points to Deuteronomy 4:2, to the risen Jesus' warning that whoever declares more or less than his doctrine builds on sand (3 Nephi 11:40), and to D&C 20:35. That verse, in an 1830 revelation on church organization, says the restored record agrees with “the revelations of John,” neither adding to nor diminishing from the prophecy of his book or revelations still to come. It reads the warning as binding those who handle revelation (see Deuteronomy 12; for 3 Nephi 11:40, Romans 16).",
+      "cite": "D&C 20:35; 3 Nephi 11:39–40; Revelation 22:18 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Howard W. Hunter, general conference address",
+      "date": "5 April 1981",
+      "text": "Howard W. Hunter, then an apostle, answered the use of vv. 18–19 against new scripture. The warning, he argued, concerns the book of this prophecy alone, since the Bible was gathered into one volume long afterward, John in his view wrote his first epistle later still, and Deuteronomy 4:2 makes the same demand without ending scripture with Moses. Both passages, he concluded, forbid people to alter God's words and place no limit on God.",
+      "cite": "Hunter, “No Man Shall Add to or Take Away,” Ensign, May 1981, 64"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 33 and 35",
+      "date": "October and December 1830",
+      "text": "The footnote on “come” in v. 20 points to two revelations of late 1830 that end with the same words: “I come quickly. Even so. Amen” (D&C 33:18; compare 35:27), the first given to two men called to preach, the second to Joseph Smith and Sidney Rigdon soon after Rigdon's conversion. Each joins the promise and the response of v. 20 in a single line.",
+      "cite": "D&C 33:18; 35:27; Revelation 22:20 footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Ether 4",
+      "date": "published 1830",
+      "text": "After sealing up the brother of Jared's vision, Moroni records the Lord's promise that the revelations written by John will be “unfolded in the eyes of all the people” (Ether 4:16). When that happens, readers will know that the time is at hand, the phrase of v. 10. The angel forbids John to seal his book, and Moroni's record looks for a day when its meaning will be opened (for Nephi's vision of John, see Revelation 1).",
+      "cite": "Ether 4:5, 16"
+    },
+    {
+      "group": "jewish",
+      "source": "1 Enoch, Book of the Watchers",
+      "date": "3rd century BC",
+      "text": "Enoch is shown a fragrant tree by the mountain of God's throne that no mortal may touch until the great judgment. Then it will be given to the righteous, its fruit will be food for the elect, and it will be “transplanted to the holy place, to the temple of the Lord” (25:5, Charles). John's tree also stands where God's throne is, and the blessed have right to it (vv. 2–3, 14).",
+      "cite": "1 Enoch 24:4–25:6 (Charles)"
+    },
+    {
+      "group": "jewish",
+      "source": "2 Esdras (4 Ezra)",
+      "date": "c. AD 100",
+      "text": "The angel comforts Ezra with what is prepared for the righteous: “unto you is paradise opened, the tree of life is planted” (8:52, KJV Apocrypha), with a city built and rest allowed. The next verse seals up the root of evil and sends corruption away to be forgotten. Garden, tree and city stand together here as in vv. 1–5.",
+      "cite": "2 Esdras 8:52–53"
+    },
+    {
+      "group": "jewish",
+      "source": "1 Enoch, Epistle of Enoch",
+      "date": "2nd century BC",
+      "text": "Near its end the Epistle of Enoch foresees sinners who will alter and pervert the words of righteousness. It blesses copyists who write all Enoch's words truthfully in their languages and “do not change or minish ought from my words” (104:11, Charles). Like vv. 18–19, it rests a book's future on those who pass it on.",
+      "cite": "1 Enoch 104:10–11 (Charles)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Discussing copies of Revelation that gave the beast's number as 616, Irenaeus warns that whoever adds to or subtracts from Scripture will suffer no light punishment, and he applies v. 19 to such a person. Within a century of the book, its closing warning was already turned on the copyists of its own text (for the number, see Revelation 13).",
+      "cite": "Against Heresies 5.30.1 (ANF 1)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Victorinus of Pettau, Commentary on the Apocalypse",
+      "date": "c. AD 260; Latin text revised by Jerome",
+      "text": "In the surviving Latin text, the river of life is the grace of spiritual doctrine that flowed through the minds of the faithful. The tree of life on either bank is the advent of Christ in the flesh. The commentary reads the river and tree as images of what Christ has already given, as it reads the city in chapter 21.",
+      "cite": "Victorinus, On the Apocalypse, from chs. 21–22 (ANF 7)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Erasmus, first Greek New Testament (Novum Instrumentum)",
+      "date": "1516",
+      "text": "For his first printed Greek New Testament, Erasmus had a single manuscript of Revelation, a twelfth-century copy with the commentary of Andreas of Caesarea, borrowed from Johann Reuchlin. It lacked vv. 16–21, so he put them into Greek from the Latin Vulgate and said in his notes that he had supplied them. Some of his Greek, including “book of life” in v. 19, appears in no Greek manuscript, and it passed through the received text into the King James Version. The manuscript, lost for centuries, was found again by Franz Delitzsch in 1861.",
+      "cite": "Erasmus, Novum Instrumentum (Basel, 1516); minuscule 2814 (Augsburg University Library)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Martin Luther, Preface to the Revelation of St. John",
+      "date": "1522",
+      "text": "Among Luther's reasons for doubting the book in his first preface (see Revelation 1) was vv. 18–19. The author, he thought, went much too far in commending his own book above the other sacred books, which mattered more, and in threatening that God would take away the part of anyone who took from it.",
+      "cite": "Luther, Preface to the Revelation of St. John (1522), in Luther's Works 35 (paraphrased)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Matthew Henry's Commentary, completed by William Tong",
+      "date": "1721",
+      "text": "The volume on Revelation in Matthew Henry's commentary, finished after Henry's death by the Dissenting minister William Tong, reads the warning as protecting all of scripture. The sanction, it says, “is like a flaming sword, to guard the canon,” recalling the cherubim of Genesis 3:24. It joins the threat to Moses' fence around the law (Deuteronomy 4:2) and the close of the Old Testament (Malachi 4:4). This wider reading is the one Hunter answered (above).",
+      "cite": "Matthew Henry, Commentary on the Whole Bible, Revelation 22:18–19"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Revelation 22 heading and footnotes (churchofjesuschrist.org); D&C 20, 33, 35 headings",
+      "Tobit 12:16–18 and 2 Esdras 8:52–53 (KJV Apocrypha, ebible.org)",
+      "Letter of Aristeas 310–311, trans. H. T. Andrews in Charles (1913) (pseudepigrapha.com)",
+      "1 Enoch 25:3–6; 104:10–11, trans. R. H. Charles (pseudepigrapha.com)",
+      "Irenaeus, Against Heresies 5.30.1 (ANF 1, newadvent 0103530)",
+      "Victorinus, Commentary on the Apocalypse, on chs. 21–22 (ANF 7, newadvent 0712)",
+      "T. A. Wayment, ‘The Endings of Mark and Revelation,’ in The King James Bible and the Restoration (BYU Religious Studies Center, 2011); Wikipedia, ‘Minuscule 2814’; summaries of Metzger's Textual Commentary on 22:14, 19",
+      "Luther, Preface to the Revelation of St. John (1522), Luther's Works 35, as transcribed at bible-researcher.com",
+      "Matthew Henry's Commentary, Revelation (completed by William Tong), ccel.org",
+      "Howard W. Hunter, ‘No Man Shall Add to or Take Away,’ April 1981 general conference (churchofjesuschrist.org)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Rev show/find): 22:14 πλύνοντες τὰς στολὰς αὐτῶν (KJV ‘do his commandments’); 22:19 ἀπὸ τοῦ ξύλου τῆς ζωῆς (KJV ‘book of life’); 22:21 μετὰ πάντων, without Χριστοῦ, ὑμῶν or ἀμήν; 22:6 πιστοὶ καὶ ἀληθινοί as in 21:5; 22:6 ἃ δεῖ γενέσθαι ἐν τάχει as in 1:1; 22:10 ὁ καιρὸς γὰρ ἐγγύς as in 1:3. Counts: ἔρχομαι 7x in 4 verses (22:7, 12, 17 three, 20 two); ξύλον in Revelation 7x, of which ξύλον ζωῆς 2:7, 22:2, 14, 19 (18:12 is thyine wood); βιβλίον in ch. 22 7x (22:7, 9, 10, 18 two, 19 two), all ‘this book’; KJV ‘come’ also 7x (vv. 7, 12, 17 three, 20 two), checked with showv.py.",
+      "VERIFIED (KJV/LDS text, showv.py): Revelation 22:1–21; 1:1, 3, 4, 8; 19:10; 21:5; Genesis 2:9; 3:22–24; Deuteronomy 4:2; Colossians 2:18; Revelation 19:10; 1 Corinthians 16:22–23; Isaiah 11:10; Numbers 24:17; Zechariah 14:8; 1 Nephi 8:10–12; 11:25; 15:36; 14:20–27; Ether 4:16; 3 Nephi 11:39–40; D&C 20:35–36; 33:18; 35:27.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Revelation 22 heading; no JST notes; footnotes matched by order (inferred): 2a ‘tree’ → Gen. 2:9; Rev. 2:7; 1 Ne. 8:10 (1–11); 18a ‘add’ → Deut. 4:2 (2–3); 3 Ne. 11:40 (39–40); D&C 20:35 (35–36); 20a ‘come’ → D&C 33:18; 35:27; 21a grace → Rom. 16:24. Headings: D&C 20 (at or near Fayette, recorded soon after 6 April 1830); D&C 33 (Ezra Thayre and Northrop Sweet, Fayette, October 1830); D&C 35 (Joseph Smith and Sidney Rigdon, December 7, 1830).",
+      "VERIFIED (online primary texts, Dec 2026): Tobit 12:16–18 KJV (fell upon their faces; ‘praise God therefore’; ‘not of any favour of mine, but by the will of our God’); Aristeas 310–311 (curse ‘in accordance with their custom’ on any alteration by adding, changing or omitting); 1 Enoch 25:4–5 (no mortal may touch it till the great judgement; ‘transplanted to the holy place, to the temple of the Lord’), 104:10–11 (‘alter and pervert the words of righteousness’; ‘do not change or minish ought from my words’); 2 Esdras 8:52–53 (‘unto you is paradise opened, the tree of life is planted’; city builded; corruption fled into hell to be forgotten); Irenaeus 5.30.1 (‘no light punishment upon him who either adds or subtracts anything from the Scripture’); Victorinus on chs. 21–22 (river = grace of spiritual doctrine flowing through the minds of the faithful; tree on either bank = advent of Christ according to the flesh); Henry/Tong on 22:18–19 (‘This sanction is like a flaming sword, to guard the canon of the scripture from profane hands’; Deut 4:2; Mal 4:4); Hunter 1981 (restriction on men, not God; Deuteronomy 4:2; John wrote his first epistle after Revelation; the Bible compiled later; ‘man is not to add to or take from the words of God’); Luther 1522 per LW 35 (‘going much too far when he commends his own book so highly’; threatens that God will take away from anyone who takes away).",
+      "SECONDARY (Wayment 2011, Wikipedia ‘Minuscule 2814’ and summaries of Metzger, not read in Erasmus's own Annotations): Erasmus's single 12th-century manuscript of Revelation with Andreas's commentary, borrowed from Reuchlin; its missing leaf with 22:16–21; his translation of those verses from the Vulgate and his note that he supplied them; ‘book of life’ in 22:19 found in no Greek manuscript and kept in the received text and KJV; Delitzsch's rediscovery in 1861; Augsburg University Library; the Byzantine support for ‘do his commandments’ in 22:14 and Sinaiticus/Alexandrinus for ‘wash their robes’ (not stated in the file). Also secondary: Luther's replacement preface of 1530; William Tong as the author of the Revelation volume and its 1721 date; the dates of Aristeas (2nd century BC), the Book of the Watchers (3rd century BC), the Epistle of Enoch (2nd century BC), 2 Esdras (c. AD 100); the Hunter talk's Ensign page (64).",
+      "CLASH CHECK (grep content/, Dec 2026, including Revelation drafts 001–013, 017–019): ezekiel-047 holds Rev 22:1–2, b. Sanhedrin 100a, Barnabas 11 and Jerome on the river; genesis-002 and -003 hold the tree of life (Alma 42, Jubilees, Genesis Rabbah); proverbs-011 and psalms-036 hold 1 Nephi 11:25; deuteronomy-004 holds Rev 22:18–19 as a parallel, 2 Nephi 29 and Rashi on adding; deuteronomy-012 holds D&C 20:35 with 2 Nephi 29 as a thematic link to Deut 12:32; romans-016 holds 3 Nephi 11:40; 1-corinthians-016 holds maranatha, Didache 10:6 and Chrysostom; revelation-001 holds 1 Nephi 14:18–27 and Luther's 1522 preface (neither apostolic nor prophetic, self-praise in 1:3 and 22:7); john-021 holds 1 Nephi 14:25–27; revelation-013 holds Irenaeus 5.30.1 for 616 and copyists. revelation-019 holds Ascension of Isaiah 7:21 and Colossians 2:18 for angel worship (19:10; 22:8–9): Hermeneutics points there and uses Tobit 12:16–18 and v. 9's ‘brethren the prophets’ instead. All are pointed to. Here: D&C 20:35 as the footnoted main reading of 22:18 (pointer to Deuteronomy 12), Luther only on the 22:18–19 threat (pointer to Revelation 1), Irenaeus 5.30.1 only for his quotation of 22:19 (pointer to Revelation 13), Ether 4:16 instead of 1 Nephi 14. Not used elsewhere: 1 Nephi 8:10–12 and 15:36 as the footnote to 22:2, D&C 33:18 and 35:27, Hunter 1981, Tobit 12:16–18 (others use 12:12, 15, 19), Aristeas 310–311 (others use 128–154), 1 Enoch 25:4–5 (1-corinthians-002 uses 25:3 for the title), 1 Enoch 104, 2 Esdras 8:52, Victorinus on ch. 22, Erasmus on Revelation, Henry/Tong."
+    ]
+  }
+}
