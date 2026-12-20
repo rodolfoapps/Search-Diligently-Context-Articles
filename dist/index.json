@@ -769,10 +769,12 @@
           "slug": "jude",
           "unit": "chapter",
           "chapters": 1,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/jude.json",
+          "chaptersWithContent": 1,
+          "complete": true,
+          "status": {
+            "draft": 1
+          }
         },
         {
           "name": "Revelation",
