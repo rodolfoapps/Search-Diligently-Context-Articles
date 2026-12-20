@@ -1,0 +1,236 @@
+{
+  "book": "Acts",
+  "chapter": 8,
+  "status": "draft",
+  "overview": "Stephen is buried, and Saul makes havoc of the church. The scattered believers preach wherever they go. Philip, one of the Seven, preaches Christ in Samaria with signs, and many are baptized, among them Simon, a sorcerer the people called “the great power of God.” Peter and John come down, pray, and lay on hands, and the baptized receive the Holy Ghost. Simon offers money for the same power, and Peter rebukes him. An angel then sends Philip to the desert road to Gaza, where an Ethiopian treasurer is reading Isaiah in his chariot. Philip preaches Jesus from the passage and baptizes him, and the Spirit catches Philip away.\n\nNotice the timing of the Spirit. The Samaritans are baptized (v. 12) but receive the Holy Ghost only when the apostles arrive (vv. 15–17). On the road no apostle is present, and the eunuch asks, “what doth hinder me to be baptized?” (v. 36).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Unnamed; Irenaeus (Against Heresies 3.14.1) and Latter-day Saint readers name Luke, Paul's companion. Luke's later “we” stays many days in Philip's house at Caesarea (21:8), a likely source for these stories."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62, where Acts ends with Paul in Rome; most scholars date it about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "Right after Stephen's death and before Saul's conversion (9:1); estimates usually fall in the early to mid 30s AD."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. Verse 37, the eunuch's confession, is missing from the oldest manuscripts and the SBL Greek text; the KJV and the Latter-day Saint edition print it (see Hermeneutics)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Jerusalem; “the city of Samaria” (v. 5), probably Herod's Sebaste or a town of the region; the road from Jerusalem down to Gaza; Azotus (Ashdod) on the coast; and Caesarea, where Philip later lives (21:8)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "None in the New Testament. Verses 32–33 quote Isaiah 53:7–8 in Greek (see Isaiah 53). Restoration: D&C 20:41; 49:13–14; Moroni 2:1–3; 3 Nephi 18:36–37."
+    }
+  ],
+  "hermeneutics": "Acts survives in two forms. The “Western” text, led by the fifth-century Codex Bezae, runs roughly 7 to 10 percent longer than the text of the great uncials, depending on how it is counted. Its readings appear early: Irenaeus, about AD 180, already quotes the eunuch's confession of v. 37 (Against Heresies 3.12.8), and Cyprian quotes Philip's half. Yet the verse is absent from the earliest papyri, from Codices Sinaiticus, Vaticanus and Alexandrinus, and from most later Greek copies. Bezae itself has a gap from 8:29 to 10:14; the oldest Greek copy with v. 37 is Codex Laudianus, about AD 550. Erasmus printed it from Latin copies, and it passed into the KJV. Western witnesses also have Simon weeping without ceasing (v. 24) and the Spirit falling on the eunuch (v. 39).\n\nCandace was not a personal name. Pliny says Nero's explorers found a woman ruling at Meroë named Candace, a name “passed from queen to queen for many years” (Natural History 6.35). Strabo tells of an earlier one-eyed Candace whose army fought Rome about 22 BC (Geography 17.1.54). This Ethiopia is Kush, on the Nile south of Egypt (see Isaiah 18). A eunuch was barred from the assembly by Deuteronomy 23:1 but promised a name by Isaiah 56:3–5, a few chapters past the passage he reads (see Deuteronomy 23; Isaiah 56).\n\nSamaria's main city had been rebuilt by Herod as Sebaste, after the Greek for Augustus, with a large temple to Caesar (Josephus, Antiquities 15.8.5; War 1.21.2). Its people were mixed, and the Samaritans worshipped on Gerizim (see John 4). Jesus had once told the Twelve not to enter Samaritan towns (Matthew 10:5); now the commission of 1:8 reaches them.",
+  "breakdown": [
+    {
+      "range": "8:1-3",
+      "label": "Stephen buried; Saul makes havoc; the church scattered"
+    },
+    {
+      "range": "8:4-8",
+      "label": "Philip preaches Christ in Samaria: great joy"
+    },
+    {
+      "range": "8:9-13",
+      "label": "Simon the sorcerer believes and is baptized"
+    },
+    {
+      "range": "8:14-17",
+      "label": "Peter and John lay on hands: the Holy Ghost"
+    },
+    {
+      "range": "8:18-25",
+      "label": "Simon offers money: thy money perish with thee"
+    },
+    {
+      "range": "8:26-31",
+      "label": "The desert road: the Ethiopian reading Esaias"
+    },
+    {
+      "range": "8:32-35",
+      "label": "As a sheep to the slaughter: Philip preaches Jesus"
+    },
+    {
+      "range": "8:36-40",
+      "label": "What doth hinder me? Baptized; Philip caught away"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Two Philip stories run in the same order. In Samaria and on the road he preaches, baptism follows, the Spirit acts, and the gospel moves on. The Spirit comes through apostles' hands in the city but catches Philip away on the road.",
+    "rows": [
+      {
+        "left": {
+          "label": "Philip preaches Christ to the city",
+          "ref": "8:5",
+          "text": "Preaching"
+        },
+        "right": {
+          "label": "Philip preaches Jesus to one man",
+          "ref": "8:35",
+          "text": "Preaching"
+        }
+      },
+      {
+        "left": {
+          "label": "Men and women baptized, Simon also",
+          "ref": "8:12-13",
+          "text": "Baptism"
+        },
+        "right": {
+          "label": "Both go down into the water",
+          "ref": "8:36-38",
+          "text": "Baptism"
+        }
+      },
+      {
+        "left": {
+          "label": "Apostles lay on hands; the Holy Ghost",
+          "ref": "8:14-17",
+          "text": "The Spirit"
+        },
+        "right": {
+          "label": "The Spirit catches Philip away",
+          "ref": "8:39",
+          "text": "The Spirit"
+        }
+      },
+      {
+        "left": {
+          "label": "Preaching in many Samaritan villages",
+          "ref": "8:25",
+          "text": "Onward"
+        },
+        "right": {
+          "label": "Preaching in all the cities to Caesarea",
+          "ref": "8:40",
+          "text": "Onward"
+        }
+      }
+    ],
+    "notes": [
+      "**Good news:** the Greek verb for preaching the gospel (*euangelizomai*) comes five times (vv. 4, 12, 25, 35, 40) and frames both panels. Each panel ends in joy, the city's (v. 8) and the eunuch's (v. 39).",
+      "**Spirit:** the word *pneuma* comes seven times, from the unclean spirits that leave (v. 7) to the Spirit that speaks to Philip (v. 29) and catches him away (v. 39). Simon wants to buy what can only be given (vv. 18–20)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "seven-stephen",
+      "philip"
+    ],
+    "notes": [
+      "Verses 1–3 close the subsection on the Seven and Stephen (6:1–8:3), and v. 4 opens the next part of Acts, the word spreading to Samaria and beyond, which runs to 12:25. Philip is the second of the Seven (6:5), and the scattering of 8:1 fulfils the second step of 1:8.",
+      "**Looking forward:** Saul's havoc (v. 3) leads into his conversion (9:1–2). The eunuch's “what doth hinder me?” (v. 36) uses the verb Peter repeats for Cornelius (10:47; 11:17), and Acts ends with Paul preaching “no man forbidding him” (28:31)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 20 and 49",
+      "date": "1830; 1831",
+      "text": "The church's founding revelation directs elders to confirm the baptized “by the laying on of hands” for the Holy Ghost (D&C 20:41). A revelation of 1831 sets the same order: repentance, baptism, then the Holy Ghost by laying on of the elders' hands (D&C 49:13–14). Latter-day Saints read vv. 14–17 as this two-step pattern, and the Latter-day Saint edition's footnotes on vv. 17–18 point to the Topical Guide on laying on of hands and on priesthood authority.",
+      "cite": "D&C 20:41; 49:13–14; Acts 8:17a, 18a footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith, discourse of 9 July 1843",
+      "date": "1843",
+      "text": "Preaching in Nauvoo, Joseph Smith said that baptism without the Holy Ghost is like baptizing a bag of sand. Willard Richards recorded his words: “baptism by water is but 1/2 a baptism.” Latter-day Saints draw on teaching like this to read vv. 15–17 as the necessary completion of the Samaritans' baptism.",
+      "cite": "Discourse, 9 July 1843, as reported by Willard Richards, p. [304] (Joseph Smith Papers)"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon: 3 Nephi 18 and Moroni 2",
+      "date": "published 1830",
+      "text": "In 3 Nephi the risen Jesus touches his twelve disciples one by one and gives them power to give the Holy Ghost (3 Nephi 18:36–37). Moroni records the words he spoke as he laid his hands on them, and adds, “for thus do mine apostles.” Latter-day Saint readers set these beside Peter and John's journey to Samaria.",
+      "cite": "3 Nephi 18:36–37; Moroni 2:1–3"
+    },
+    {
+      "group": "jewish",
+      "source": "Ibn Ezra on Isaiah 52:13",
+      "date": "12th century",
+      "text": "The eunuch's question, whether the prophet speaks of himself or another (v. 34), was argued among Jewish interpreters too. Ibn Ezra reports that Saadia Gaon referred the whole passage to Jeremiah, comparing Jeremiah 11:19, “like a lamb or an ox that is brought to the slaughter.” Ibn Ezra calls that explanation beautiful but himself reads the servant as Israel in exile (see Isaiah 53 for other readings).",
+      "cite": "Abraham ibn Ezra, Commentary on Isaiah 52:13 (trans. Friedländer, 1873)"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Eruvin 54a",
+      "date": "compiled about AD 500",
+      "text": "The eunuch fills his journey by reading the prophet aloud. The Talmud gives the advice of Rabbi Yehoshua ben Levi that one who walks on the road alone and is afraid should occupy himself with Torah. It reads Proverbs 1:9, “a graceful wreath,” as Torah accompanying a traveller. Philip finds the eunuch doing just this and joins him in the chariot.",
+      "cite": "b. Eruvin 54a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies 3.12.8",
+      "date": "about AD 180",
+      "text": "Irenaeus is the first writer known to quote the eunuch's confession of v. 37: “I believe Jesus Christ to be the Son of God.” He gives the eunuch's words but not Philip's, and adds that the eunuch was sent into Ethiopia to preach what he had himself believed. His quotation shows the verse was read in Gaul or Asia Minor within about a century of Acts.",
+      "cite": "Irenaeus, Against Heresies 3.12.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Cyprian, Testimonies 3.43; John Chrysostom, Homilies on Acts 19",
+      "date": "about AD 250; about AD 400",
+      "text": "Cyprian quotes Philip's half of v. 37, “If you believe with all your heart, you may,” under the heading that a believer may obtain baptism at once. Chrysostom, preaching in Constantinople, goes from v. 36 straight to v. 38. He says the eunuch gave the order to stop the chariot before he even heard Philip's answer, and so read the story without the verse.",
+      "cite": "Cyprian, Testimonies 3.43; Chrysostom, Homilies on Acts 19 (on 8:26–40)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On Baptism 4 and 18",
+      "date": "about AD 200",
+      "text": "Tertullian uses the eunuch twice. Any water will do, he argues, since the eunuch was baptized in water met by chance on the road, no different from the Jordan or the Tiber. Later, urging delay for some candidates, he grants that Philip baptized so readily because the Lord had plainly shown the man worthy.",
+      "cite": "Tertullian, On Baptism 4, 18"
+    },
+    {
+      "group": "early-christian",
+      "source": "Eusebius, Church History 2.1",
+      "date": "about AD 325",
+      "text": "Eusebius calls the eunuch the first of the Gentiles to receive the faith, and says tradition made him the first preacher in his own land. He sees in him Psalm 68:31, “Ethiopia shall stretch out her hands unto God.” He also notes that Ethiopia was still ruled by a queen in his day. Acts itself treats Cornelius as the decisive opening to the Gentiles (Acts 10–11), so readers have long debated how to count the eunuch.",
+      "cite": "Eusebius, Church History 2.1.10–13"
+    },
+    {
+      "group": "early-christian",
+      "source": "Justin Martyr, First Apology 26; Irenaeus, Against Heresies 1.23",
+      "date": "about AD 155; about AD 180",
+      "text": "Justin, himself from Samaria, says Simon came from the village of Gitta, worked magic in Rome under the emperor Claudius, and was honoured there with a statue inscribed to Simon the holy god. Irenaeus calls him the one from whom all heresies take their origin. Later Christian law named the buying or selling of church office simony, after Simon's offer in vv. 18–19.",
+      "cite": "Justin, First Apology 26; Irenaeus, Against Heresies 1.23.1–2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Letter 53",
+      "date": "AD 394",
+      "text": "Writing to Paulinus on how to read scripture, Jerome holds up the eunuch, who read Isaiah even in his chariot. He says he is neither holier nor more diligent than this man from the ends of the world. Yet the eunuch did not know the one he worshipped in the book until Philip came and showed him Jesus.",
+      "cite": "Jerome, Letter 53.5"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py",
+      "Latter-day Saint edition, Acts 8 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Joseph Smith Papers: Discourse, 9 July 1843, as reported by Willard Richards in JS Journal, p. [304]",
+      "Pliny, Natural History 6.35 (trans. Bostock and Riley, Perseus); Strabo, Geography 17.1.54 (trans. Hamilton and Falconer, Perseus); Josephus, Antiquities 15.8.5 and Jewish War 1.21.2 (trans. Whiston)",
+      "Irenaeus, Against Heresies 1.23, 3.12.8; Justin, First Apology 26; Tertullian, On Baptism 4, 18; Cyprian, Testimonies 3.43; Chrysostom, Homilies on Acts 19; Eusebius, Church History 2.1; Jerome, Letter 53 (ANF/NPNF, newadvent.org)",
+      "Abraham ibn Ezra, Commentary on Isaiah 52:13 (trans. Friedländer 1873, sefaria.org); b. Eruvin 54a (William Davidson ed., sefaria.org)",
+      "Textual witnesses for 8:37 and Bezae: Wikipedia, “Confession of the Ethiopian Eunuch” and “Codex Bezae”; Metzger's ‘nearly one-tenth’ and Kenyon's 8.5% via secondary summaries; J. Rius-Camps and J. Read-Heimerdinger, Filología Neotestamentaria 15 (2002) for 8:24 and 8:39"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): 8:37 absent (show 8:36 runs to 8:38); εὐαγγελίζω 5x (8:4, 12, 25, 35, 40); πνεῦμα 7x (8:7, 15, 17, 18, 19, 29, 39); βαπτίζω 5x (8:12, 13, 16, 36, 38); χαρά 8:8, χαίρω 8:39; κωλύω 8:36, 10:47, 11:17; ἀκωλύτως 28:31.",
+      "VERIFIED (showv.py): Acts 8 KJV wording quoted; 21:8; 1:8; 6:5; 9:1; 10:47; 11:17; 28:31; D&C 20:41; 49:13–14; Moroni 2:1–3 (‘for thus do mine apostles’); 3 Nephi 18:36–37; Isaiah 53:7–8; 56:3–5; Deuteronomy 23:1; Psalm 68:31; Jeremiah 11:19; Matthew 10:5.",
+      "VERIFIED (churchofjesuschrist.org): Acts 8 footnotes 17a TG Hands, Laying on of; 18a TG Priesthood, Authority; no JST notes in the chapter.",
+      "VERIFIED (josephsmithpapers.org): Discourse, 9 July 1843, Richards, p. [304]: ‘a bag of sand’; ‘baptism by water is but 1/2 a baptism’.",
+      "VERIFIED (newadvent.org): Irenaeus AH 3.12.8 (confession; sent into Ethiopia to preach); AH 1.23.1–2 (Simon, from whom all heresies derive their origin); Justin 1 Apol. 26 (Gitto, Claudius, ‘Simoni Deo Sancto’); Tertullian Bapt. 4 (chance water; Jordan or Tiber), 18 (Philip so easily baptized; Lord deemed him worthy); Cyprian Test. 3.43 (heading and ‘If you believe with all your heart, you may’); Chrysostom Hom. 19 (36 straight to 38; gave the order before hearing); Eusebius HE 2.1.13 (first of the Gentiles; Ps 68:31; ruled by a woman); Jerome Ep. 53.5 (neither holier nor more diligent; chariot; Philip showed him Jesus).",
+      "VERIFIED (Perseus; Gutenberg Whiston): Pliny NH 6.35 (Candace, ‘passed from queen to queen for many years’); Strabo 17.1.54 (Candace, lost an eye; Petronius razes Napata); Ant. 15.8.5 and War 1.21.2 (Sebaste, temple to Caesar, named from Sebastus).",
+      "VERIFIED (sefaria.org): Ibn Ezra on Isa 52:13 (Saadia refers it to Jeremiah, ‘His explanation is beautiful’; Jer 11:19); b. Eruvin 54a (R. Yehoshua ben Levi; alone on the road and afraid; Prov 1:9 ‘graceful wreath’).",
+      "SECONDARY ONLY: manuscript witnesses for and against 8:37, Laudianus about 550, and Erasmus's source (Wikipedia, not checked in NA28 or Metzger); Bezae's lacuna 8:29–10:14 and the 7–10 percent length range (Wikipedia; Metzger and Kenyon figures via summaries; 6.6% from a raco.cat article); Western readings at 8:24 and 8:39 (Rius-Camps and Read-Heimerdinger 2002, not checked in an apparatus); the date 22 BC for Petronius's war (Bostock note); the origin of the word simony (standard reference knowledge, not checked in a dictionary); the identification of Justin's statue with the Semo Sancus inscription found in 1574 is not used.",
+      "CLASH CHECK (grep content/, Dec 2026): isaiah-053 holds ‘of whom speaketh the prophet’, Rashi and the Targum on Isaiah 53, Origen C. Cels. 1.55 and Mosiah 14; here only a pointer and Ibn Ezra/Saadia, used nowhere else. deuteronomy-023 (Deut 23:1, Josephus on eunuchs) and isaiah-056 (Rashi, Targum, Wisdom 3) and isaiah-018 (Kush, Ps 68:31 as Kush) get pointers. acts-016 uses Ant. 20.2.4 (Izates); not used. acts-009 uses Chrysostom Hom. 19 for 9:7; here the same homily on 8:36–38, a different point. mark-010 uses Tertullian Bapt. 18 for infants; here for Philip's quick baptism. acts-019 uses D&C 20:41 in one clause and points here. 1-chronicles-001 and amos-002 use Jerome Ep. 53.8; here 53.5 on the eunuch. proverbs-027 uses Eruvin 54a–b on figs; here a different saying. john-002 and matthew-016 use War 1.21.1 and 1.21.3; here 1.21.2. john-004 uses Ant. 18.4.1 for Samaritans; not used. Pliny 6.35, Strabo 17.1.54, Ant. 15.8.5, Justin 1 Apol. 26, AH 1.23, 3.12.8, Cyprian Test. 3.43, Eusebius HE 2.1, Bapt. 4 and the 9 July 1843 discourse appear in no other file. Other Acts drafts present (004–006, 009–012, 014–020, 023, 024, 026) checked."
+    ]
+  }
+}
