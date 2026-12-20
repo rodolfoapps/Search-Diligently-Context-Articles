@@ -31,40 +31,108 @@
   ],
   "hermeneutics": "“I delivered unto you… that which I also received” (v. 3) is the language of a school handing on its teaching. The Mishnah opens its Sayings of the Fathers the same way: Moses received the Torah at Sinai and handed it on to Joshua, and Joshua to the elders (m. Avot 1:1, compiled about AD 200), with the Hebrew pair *qibbel* and *masar*. Paul uses the Greek pair again for the Lord's supper (11:23). So vv. 3–7 read as something learned before Paul wrote: four clauses each opened by “that,” a list of witnesses, “the twelve” though Judas was gone. Women are absent from the list, though the Gospels make them the first witnesses (see Matthew 28).\n\nA Greek city had long been told that the dead do not rise. In Aeschylus's Eumenides, staged at Athens in 458 BC, Apollo argues before the court of the Areopagus that once the dust has drunk a man's blood there is “no return to life,” using the very word *anastasis* (lines 647–648). Hope of a soul's survival was common; a body raised from the grave was not, and at Athens Paul's hearers mocked (Acts 17:32). The Corinthian deniers may have heard the gospel through such ears, which is why Paul spends half the chapter on what kind of body rises (vv. 35–49).\n\nJewish hope already tied acts for the dead to the resurrection. In 2 Maccabees, Judas finds idols under the tunics of fallen soldiers, collects silver and sends it to Jerusalem for a sin offering, and the writer explains that if he had not hoped the slain would rise, “it had been superfluous and vain to pray for the dead” (2 Maccabees 12:39–45). Verse 29 makes the same kind of argument from a practice to a belief, though the practice it names is a baptism.",
   "breakdown": [
-    { "range": "15:1-2", "label": "The gospel they received and stand in" },
-    { "range": "15:3-8", "label": "Delivered and received: died, buried, rose, was seen" },
-    { "range": "15:9-11", "label": "The least of the apostles, by the grace of God" },
-    { "range": "15:12-19", "label": "If there is no resurrection, faith is vain" },
-    { "range": "15:20-28", "label": "Christ the firstfruits; death the last enemy" },
-    { "range": "15:29-34", "label": "Baptized for the dead; dying daily; awake to righteousness" },
-    { "range": "15:35-44", "label": "How are the dead raised: seed, bodies, glories" },
-    { "range": "15:45-49", "label": "The first Adam and the last Adam" },
-    { "range": "15:50-57", "label": "A mystery: all changed, death swallowed up" },
-    { "range": "15:58", "label": "Be steadfast: your labour is not in vain" }
+    {
+      "range": "15:1-2",
+      "label": "The gospel they received and stand in"
+    },
+    {
+      "range": "15:3-8",
+      "label": "Delivered and received: died, buried, rose, was seen"
+    },
+    {
+      "range": "15:9-11",
+      "label": "The least of the apostles, by the grace of God"
+    },
+    {
+      "range": "15:12-19",
+      "label": "If there is no resurrection, faith is vain"
+    },
+    {
+      "range": "15:20-28",
+      "label": "Christ the firstfruits; death the last enemy"
+    },
+    {
+      "range": "15:29-34",
+      "label": "Baptized for the dead; dying daily; awake to righteousness"
+    },
+    {
+      "range": "15:35-44",
+      "label": "How are the dead raised: seed, bodies, glories"
+    },
+    {
+      "range": "15:45-49",
+      "label": "The first Adam and the last Adam"
+    },
+    {
+      "range": "15:50-57",
+      "label": "A mystery: all changed, death swallowed up"
+    },
+    {
+      "range": "15:58",
+      "label": "Be steadfast: your labour is not in vain"
+    }
   ],
   "structure": {
     "type": "parallel-panels",
     "summary": "After the received gospel (vv. 3–11), two panels answer two questions, whether the dead rise (vv. 12–34) and how (vv. 35–57), inside a frame of “in vain.” Not a chiasm.",
     "frame": {
-      "open": { "ref": "15:1-2", "text": "The gospel by which you are saved, unless ye have believed in vain" },
-      "close": { "ref": "15:58", "text": "Your labour is not in vain in the Lord" }
+      "open": {
+        "ref": "15:1-2",
+        "text": "The gospel by which you are saved, unless ye have believed in vain"
+      },
+      "close": {
+        "ref": "15:58",
+        "text": "Your labour is not in vain in the Lord"
+      }
     },
     "rows": [
       {
-        "left": { "label": "A", "ref": "15:12", "text": "How say some… there is no resurrection?" },
-        "right": { "label": "A′", "ref": "15:35", "text": "How are the dead raised? With what body?" }
+        "left": {
+          "label": "A",
+          "ref": "15:12",
+          "text": "How say some… there is no resurrection?"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "15:35",
+          "text": "How are the dead raised? With what body?"
+        }
       },
       {
-        "left": { "label": "B", "ref": "15:13-19", "text": "The argument: if Christ is not raised" },
-        "right": { "label": "B′", "ref": "15:36-44", "text": "The analogy: seed, flesh, heavenly bodies" }
+        "left": {
+          "label": "B",
+          "ref": "15:13-19",
+          "text": "The argument: if Christ is not raised"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "15:36-44",
+          "text": "The analogy: seed, flesh, heavenly bodies"
+        }
       },
       {
-        "left": { "label": "C", "ref": "15:21-22", "text": "In Adam all die; in Christ all made alive" },
-        "right": { "label": "C′", "ref": "15:45-49", "text": "The first Adam, the last Adam" }
+        "left": {
+          "label": "C",
+          "ref": "15:21-22",
+          "text": "In Adam all die; in Christ all made alive"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "15:45-49",
+          "text": "The first Adam, the last Adam"
+        }
       },
       {
-        "left": { "label": "D", "ref": "15:24-28", "text": "Death the last enemy, under his feet (Psalms 110; 8)" },
-        "right": { "label": "D′", "ref": "15:54-57", "text": "Death swallowed up (Isaiah 25; Hosea 13)" }
+        "left": {
+          "label": "D",
+          "ref": "15:24-28",
+          "text": "Death the last enemy, under his feet (Psalms 110; 8)"
+        },
+        "right": {
+          "label": "D′",
+          "ref": "15:54-57",
+          "text": "Death swallowed up (Isaiah 25; Hosea 13)"
+        }
       }
     ],
     "notes": [
@@ -74,7 +142,10 @@
     ]
   },
   "unit": {
-    "current": ["witnesses-resurrection", "resurrection-body"],
+    "current": [
+      "witnesses-resurrection",
+      "resurrection-body"
+    ],
     "notes": [
       "The chapter is the letter's last argument and its one long one. It does not open with “now concerning,” the phrase that answers the Corinthians' letter (7:1; 8:1; 12:1; 16:1), but with “I declare unto you the gospel” (v. 1), and it closes on its own exhortation (v. 58) before 16:1 turns to the collection.",
       "**Looking back:** the Athenians who mocked the resurrection (Acts 17:32). **Looking forward:** the dead in Christ rising at the trump (1 Thessalonians 4:13–18), and the earthly house and the heavenly (2 Corinthians 5:1–10)."
@@ -106,8 +177,8 @@
       "group": "restoration",
       "source": "Doctrine and Covenants 128",
       "date": "7 September 1842",
-      "text": "In a letter on baptism for the dead, Joseph Smith quotes v. 29 in full as “another quotation of Paul” (128:16). He also uses vv. 46–48, the earthy and the heavenly, for the font: immersion is a likeness of rising from the grave, so the font is set beneath the place where the living assemble (128:12–14). Paul says the fathers without us cannot be made perfect, he adds, and neither can we without our dead (128:15; Hebrews 11:40).",
-      "cite": "D&C 128:12–16; 1 Corinthians 15:46a footnote"
+      "text": "In a letter on baptism for the dead, Joseph Smith quotes v. 29 in full as “another quotation of Paul” (128:16), the only verse of the Bible that names the practice. Just before it he takes Hebrews 11:40, the fathers without us not made perfect, and turns it around: their salvation is essential to ours, and neither can we without our dead be made perfect (128:15). He also reads vv. 46–48, the earthy and the heavenly, as records kept on earth and in heaven (128:13–14; see Romans 6 for the font as a likeness of the grave).",
+      "cite": "D&C 128:13–16; 1 Corinthians 15:46a footnote"
     },
     {
       "group": "restoration",
@@ -189,7 +260,7 @@
       "VERIFIED (Joseph Smith Papers, Dec 2026): Letter to the Twelve, 15 Dec. 1840, p. [6]: ‘I first mentioned the doctrine in public while preaching the funeral sermon of Bro [Seymour] Brunson’; ‘St Paul endeavors to prove the doctrine of the ressurrection from the same’; ‘The saints have the priviledge of being baptized for those of their relatives who are dead’. The funeral date (15 August 1840) is from secondary summaries (RSC, Wikipedia ‘Seymour Brunson’); the entry says only ‘August 1840’.",
       "VERIFIED (online primary texts, Dec 2026): m. Avot 1:1 (‘Moses received the Torah at Sinai and transmitted it to Joshua’; Hebrew קִבֵּל, מְסָרָהּ); Eumenides 647–648 (Smyth: ‘once he is dead, there is no return to life’; Greek line 648 οὔτις ἔστ᾽ ἀνάστασις); 2 Macc 12:43–44 (‘it had been superfluous and vain to pray for the dead’); 2 Baruch 49:2 (‘In what shape will those live’), 50:2 (no change in their form), 50:3–4 (recognized), 51:3, 10 (‘be made equal to the stars’; ‘from light into the splendor of glory’); Jerome, Vir. ill. 2 (James swore not to eat bread; ‘James the Just’; Lord blessed and broke bread); 1 Clement 24 (Christ ‘the first-fruits’; ‘dry and naked’; day and night), 25 (phoenix); Irenaeus AH 5.9.1 (‘adduced by all the heretics’; ‘Let the dead bury their dead’); Tertullian, Marc. 5.10 (‘Now, never mind that practice, (whatever it may have been.)’; ‘to be baptized for the dead therefore means, in fact, to be baptized for the body’), Res. 48 (‘the vicarious baptism … would be beneficial to the flesh of another in anticipation of the resurrection’); Chrysostom Hom. 40 on 1 Cor (Marcionites, ‘concealed the living man under the couch of the dead’; ‘I believe in the resurrection of the dead’; ‘i.e., the dead bodies’); Jerome, Letter 70.2 (‘In another epistle Paul quotes a line of Menander: Evil communications corrupt good manners’). The Irenaeus entry cites Luke 9:60 (NPNF prints ‘Luke 10:60’, a misprint).",
       "VERIFIED (secondary only): Epiphanius, Panarion 28.6.4–5 (Cerinthians; ‘in these countries’; baptized in their names; catechumens reading) from Williams's translation as quoted on a blog and in Wikipedia, paraphrased because the translation is post-1929; Panarion date c. 374–377; modern readings of 15:29 (proxy, symbolic and others; no consensus whether Paul endorsed it) from Wikipedia ‘Baptism for the dead’; Aeschylus's Eumenides date (458 BC) and the trial before the Areopagus (standard); 1 Corinthians written about AD 54–55 (standard; see acts-018/-019 for the chronology); Menander as author of the line (Jerome names him; the play Thais from reference works); dates of 2 Baruch (c. AD 100), 1 Clement (c. AD 96), Irenaeus (c. 180), Tertullian's two works (c. 207–212), Chrysostom's homilies at Antioch (c. 392), Jerome's Vir. ill. (c. 392–393); the scholarly view that vv. 3–7 are pre-Pauline tradition is stated only as how the passage reads (‘something learned before Paul wrote’). The JST date ‘early 1830s’ is the standard range for the Bible revision, not a dated manuscript page.",
-      "CLASH CHECK (grep content/, Dec 2026): D&C 128:17–24 is used in malachi-004, 1-chronicles-001, hosea-014, isaiah-052, -061, job-038, psalms-069, -085, -115, -148, proverbs-017, leviticus-002, nahum-001, ezekiel-024, zechariah-013; D&C 128:9–11 in matthew-016; so only 128:12–16 here. D&C 124:29–30 (the font on oxen) is in 1-kings-007; here only 124:29–33 as the command, one clause. D&C 127:6 in 1-kings-004 (recorder); not used. john-005 holds D&C 76's occasion (John 5:29); here a pointer. genesis-028 holds Joseph Smith's Jacob's ladder ‘telestial, terrestrial, celestial’; john-014 the ‘many kingdoms’ and TG Telestial Glory footnote on John 14:2; neither repeated. daniel-012 links D&C 76:70 to Daniel 12:3; here 76:70 as part of the three-light sequence. numbers-002 uses Origen on 15:41 (stars and souls); not used. isaiah-025 uses Tertullian Marc. 5.10 for Hosea's ‘where is thy victory’; here 5.10 on v. 29, a different point, with a pointer. hosea-013, isaiah-025 (vv. 54–55), isaiah-022 (v. 32), genesis-002 (v. 45), psalms-008 (v. 27), john-012 (b. Sanhedrin 90b on the seed; 15:36–38 footnote) and luke-010 (Eusebius on the five hundred) are not repeated. luke-020, job-014 and job-019 use Alma 11:43–45; here D&C 88:27–28, which no other file uses. matthew-028 holds women's testimony (Antiquities 4.8.15); here one clause and a pointer. matthew-007 uses m. Avot 1:1 for a scribe's chain of authority; here only the received/delivered verbs, a different point. leviticus-023 holds the sheaf and the ‘morrow after the sabbath’ dispute; not used. acts-017 uses Jerome Letter 70.2 for Aratus; here the Menander line from the same letter. No file uses 2 Baruch 49–51, Aeschylus's Eumenides, 2 Maccabees 12, 1 Clement 24, Jerome Vir. ill. 2 on James, Irenaeus AH 5.9, Tertullian Res. 48, Epiphanius Panarion 28, Chrysostom's homilies on 1 Corinthians 40, D&C 88:27–28 or D&C 128:12–16."
+      "CLASH CHECK (grep content/, Dec 2026): D&C 128:17–24 is used in malachi-004, 1-chronicles-001, hosea-014, isaiah-052, -061, job-038, psalms-069, -085, -115, -148, proverbs-017, leviticus-002, nahum-001, ezekiel-024, zechariah-013; D&C 128:9–11 in matthew-016; so only 128:13–16 here. romans-006 (drafted at the same time) is the home for 128:12–13 on the font as a likeness of the grave; here one clause and a pointer to Romans 6. D&C 124:29–30 (the font on oxen) is in 1-kings-007; here only 124:29–33 as the command, one clause. D&C 127:6 in 1-kings-004 (recorder); not used. john-005 holds D&C 76's occasion (John 5:29); here a pointer. genesis-028 holds Joseph Smith's Jacob's ladder ‘telestial, terrestrial, celestial’; john-014 the ‘many kingdoms’ and TG Telestial Glory footnote on John 14:2; neither repeated. daniel-012 links D&C 76:70 to Daniel 12:3; here 76:70 as part of the three-light sequence. numbers-002 uses Origen on 15:41 (stars and souls); not used. isaiah-025 uses Tertullian Marc. 5.10 for Hosea's ‘where is thy victory’; here 5.10 on v. 29, a different point, with a pointer. hosea-013, isaiah-025 (vv. 54–55), isaiah-022 (v. 32), genesis-002 (v. 45), psalms-008 (v. 27), john-012 (b. Sanhedrin 90b on the seed; 15:36–38 footnote) and luke-010 (Eusebius on the five hundred) are not repeated. luke-020, job-014 and job-019 use Alma 11:43–45; here D&C 88:27–28, which no other file uses. matthew-028 holds women's testimony (Antiquities 4.8.15); here one clause and a pointer. matthew-007 uses m. Avot 1:1 for a scribe's chain of authority; here only the received/delivered verbs, a different point. leviticus-023 holds the sheaf and the ‘morrow after the sabbath’ dispute; not used. acts-017 uses Jerome Letter 70.2 for Aratus; here the Menander line from the same letter. No file uses 2 Baruch 49–51, Aeschylus's Eumenides, 2 Maccabees 12, 1 Clement 24, Jerome Vir. ill. 2 on James, Irenaeus AH 5.9, Tertullian Res. 48, Epiphanius Panarion 28, Chrysostom's homilies on 1 Corinthians 40, D&C 88:27–28 or D&C 128:14–16."
     ]
   }
 }
