@@ -1,0 +1,193 @@
+{
+  "book": "Hebrews",
+  "chapter": 9,
+  "status": "draft",
+  "overview": "The first covenant had its own worship and an earthly sanctuary. The writer walks through the tent: the candlestick, table and shewbread in the first room; behind the second veil the golden censer and the ark, with its manna, Aaron's rod and the tablets. Priests went into the first room daily, but into the second only the high priest went, once a year and “not without blood.” While that first tent stood, the way into the holiest was not yet open.\n\nChrist came by a greater tent, not made with hands, and entered once with his own blood, having obtained eternal redemption. A covenant, like a will, takes force through a death, and Moses sprinkled the book and the people with blood. So Christ has appeared once to put away sin by sacrificing himself, and he will appear a second time to those who look for him.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Unnamed. The KJV title and much of tradition credit Paul, as Latter-day Saint usage generally does; most scholars leave the writer anonymous (see Hebrews 1)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's Bible revision (about 1831–1833) reads “covenant” for “testament” in vv. 15–20, “victim” for “testator” in vv. 16–17, and “in the meridian of time” in v. 26 (see Traditions)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. *Diathēkē* is “covenant” in v. 4 and “testament” in vv. 15–20 (KJV); the word meant both. The “figure” of v. 9 is *parabolē*, a comparison or parable. The SBL text reads “good things that have come” (v. 11)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The wilderness tabernacle of Exodus 25–40, not the Temple in Jerusalem, and the Day of Atonement of Leviticus 16. Verses 18–21 recall the covenant ceremony at Sinai (Exodus 24:3–8)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Leviticus 16 for the yearly entry; Numbers 19 for the heifer's ashes (v. 13); Exodus 24:8 and Jesus' “my blood of the new testament” (Matthew 26:28)."
+    }
+  ],
+  "hermeneutics": "Hebrews reads the wilderness tent rather than the Temple of its own day, and reads it through the Day of Atonement; Leviticus 16 and Exodus 25–40 set out the ritual and the furnishings themselves. One detail puzzles readers. Exodus puts the golden altar of incense in the first room, before the veil (Exodus 30:6), but v. 4 places a golden *thymiatērion* behind it. The word can mean either a censer or the incense altar, and the KJV chose “censer” (see Exodus 37 for the other contents of the ark).\n\nPhilo of Alexandria offers a close parallel to vv. 11 and 24. He calls the whole universe “the highest and truest temple of God,” with heaven as its holy of holies and angels as its priests, and sets beside it the temple “made with hands” (Special Laws 1.66–67). Hebrews' Christ enters “heaven itself” (v. 24). Philo also stresses the rule of v. 7: the high priest went into the inner sanctuary once a year, on the great fast, and if he went in on a second day, or more than once that day, he faced certain death (Embassy to Gaius 306–307).\n\nVerses 15–17 turn on a double meaning. In the Greek Bible *diathēkē* translates the Hebrew *berit*, covenant, but in everyday Greek it meant a will; papyrus wills from Egypt open “these things he disposed” and speak of dying with this *diathēkē* in force. A covenant was ratified with sacrificial blood (v. 20; Exodus 24:8), while a will takes force only when the one who made it dies (vv. 16–17). Hebrews lets one sense slide into the other, as Paul does with a man's *diathēkē* (see Galatians 3).",
+  "breakdown": [
+    {
+      "range": "9:1-5",
+      "label": "The first tabernacle and its furnishings"
+    },
+    {
+      "range": "9:6-10",
+      "label": "Daily priests, a yearly entry, a figure for that time"
+    },
+    {
+      "range": "9:11-14",
+      "label": "Christ's own blood and a purged conscience"
+    },
+    {
+      "range": "9:15-17",
+      "label": "Mediator of the new testament: a death required"
+    },
+    {
+      "range": "9:18-22",
+      "label": "Moses sprinkles the book and the people"
+    },
+    {
+      "range": "9:23-26",
+      "label": "Heaven itself: one sacrifice, not yearly offerings"
+    },
+    {
+      "range": "9:27-28",
+      "label": "Once to die, once offered, a second appearing"
+    }
+  ],
+  "structure": {
+    "type": "alternating",
+    "summary": "Earthly and heavenly alternate twice, with vv. 15–17 as the hinge that explains why a death was needed.",
+    "rows": [
+      {
+        "label": "A",
+        "ref": "9:1-10",
+        "text": "Earthly tent, yearly blood of animals"
+      },
+      {
+        "label": "B",
+        "ref": "9:11-14",
+        "text": "Greater tent, Christ's own blood"
+      },
+      {
+        "label": "Hinge",
+        "ref": "9:15-17",
+        "text": "A covenant needs a death"
+      },
+      {
+        "label": "A′",
+        "ref": "9:18-22",
+        "text": "Sinai covenant sprinkled with blood"
+      },
+      {
+        "label": "B′",
+        "ref": "9:23-28",
+        "text": "Heaven itself, one sacrifice"
+      }
+    ],
+    "notes": [
+      "**Once:** *hapax* and *ephapax* cluster here: once a year (v. 7), once into the holy place (v. 12), once at the end (v. 26), once to die and once offered (vv. 27–28).",
+      "**Copies:** “patterns” (*hypodeigmata*, v. 23) and “figures” (*antitypa*, v. 24) pick up the copy words of 8:5, so each earthly panel is a likeness of the heavenly one that follows.",
+      "**Blood:** the word comes in every panel, from the high priest's “not without blood” (v. 7) to “without shedding of blood is no remission” (v. 22)."
+    ]
+  },
+  "unit": {
+    "current": "tabernacle-blood",
+    "notes": [
+      "Chapter 8 called the earthly sanctuary a shadow; this chapter shows what the shadow contained and why it had to give way. The section closes at 10:18.",
+      "**Looking back and forward:** the furnishings are Exodus 25–30, the yearly entry is Leviticus 16 and the heifer's ashes (v. 13) are Numbers 19. The “once” of vv. 26–28 returns in 10:10–14, and the way not yet open (v. 8) becomes the “new and living way” of 10:20."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Hebrews 9:15–20",
+      "date": "about 1831–1833",
+      "text": "Joseph Smith's revision reads “covenant” every time the KJV has “testament” in vv. 15–20, and “victim” in place of “testator” in vv. 16–17. The change keeps the argument inside sacrifice rather than inheritance law: the death that puts a covenant in force is the death of the offering by which it is made. The Latter-day Saint edition's footnote then points to Christ as the one mediator who gave himself a ransom for all (1 Timothy 2:5–6).",
+      "cite": "Hebrews 9:15 footnote c; 9:16 footnote c (JST)"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 135",
+      "date": "1844",
+      "text": "The same footnote also points to the account of the deaths of Joseph and Hyrum Smith at Carthage. After quoting the passage of Ether that Hyrum read before leaving, it closes, “The testators are now dead, and their testament is in force.” There the KJV wording of v. 17 keeps its legal sense, a testimony made binding by its makers' deaths, so the older reading lives on in Latter-day Saint usage beside the revision's “covenant.”",
+      "cite": "D&C 135:4–5; Hebrews 9:16 footnote c"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Hebrews 9:26",
+      "date": "about 1831–1833",
+      "text": "Where the KJV says Christ appeared once in the end of the world, Joseph Smith's revision reads “in the meridian of time.” The phrase belongs to Restoration scripture, where Enoch learns that salvation comes through the blood of the Only Begotten, who shall come in the meridian of time (Moses 6:62), and where those before and after his coming alike have eternal life through him (D&C 20:26). The revision makes Christ's single appearing the midpoint of history, so that his one offering faces both ways.",
+      "cite": "Hebrews 9:26 footnotes a, b (JST; GR consummation of the ages); Moses 6:62; D&C 20:26"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Yoma 5a",
+      "date": "compiled about AD 500",
+      "text": "Discussing whether laying hands on an offering atones, the Talmud objects that atonement comes only through the sprinkling of the blood, and grounds the principle in Leviticus 17:11, the blood that makes atonement for the soul. The rabbis and Hebrews share the premise of v. 22, that “without shedding of blood is no remission.” They part over whose blood, and over the writer's claim that one better sacrifice has replaced the many (v. 23).",
+      "cite": "b. Yoma 5a (Sefaria); Leviticus 17:11"
+    },
+    {
+      "group": "jewish",
+      "source": "Babylonian Talmud, Keritot 9a",
+      "date": "compiled about AD 500",
+      "text": "Rabbi Judah the Prince taught that Israel's ancestors entered the covenant only through circumcision, immersion and the sprinkling of blood, and that converts must enter the same way. The sprinkling is the blood Moses threw on the people at Sinai, the scene vv. 18–21 recall. Rabbis and Hebrews alike treat that sprinkling as the way into the covenant; Hebrews turns it toward Christ's blood and joins sprinkling and washing again at 10:22.",
+      "cite": "b. Keritot 9a (Sefaria); Exodus 24:8"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Hebrews",
+      "date": "c. AD 403–404",
+      "text": "Chrysostom explains why v. 1 calls the first sanctuary “worldly”: since even Gentiles were permitted to tread it, it belonged in a sense to the world. He reads the “figure for the time then present” (v. 9) as a type that held good until Christ came and then came to an end. The high priest's single yearly entry was itself, for him, a type of the one entry still to come.",
+      "cite": "Homilies on Hebrews 15.1, 3"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Hebrews",
+      "date": "c. AD 403–404",
+      "text": "On vv. 16–17 Chrysostom says Paul brought in the illustration of a testament “deriving it from common custom.” A testament, he notes, makes some heirs and leaves others disinherited, and it needs witnesses. He finds all three in Jesus' last words in John, where Jesus wills his glory to those the Father gave him (John 17:24). On v. 19 he asks why hyssop and scarlet wool were used, and answers that both hold the blood so that it can be sprinkled.",
+      "cite": "Homilies on Hebrews 16.1"
+    },
+    {
+      "group": "early-christian",
+      "source": "B. F. Westcott, The Epistle to the Hebrews",
+      "date": "1889",
+      "text": "Westcott argued that *diathēkē* means covenant throughout the passage. On v. 16 he took the maker of a covenant to be, for its purposes, “identified with the victim” whose death ratifies it, so that his death is presented symbolically in the sacrifice. His reading leaves the KJV's will out of the passage altogether. Westcott reached by philology much the reading that Joseph Smith's revision gives by substituting “victim” for “testator.”",
+      "cite": "Westcott, Hebrews, on 9:16 and additional note"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Hebrews",
+      "date": "1549",
+      "text": "John Calvin found in v. 16 “a sufficient proof” that Hebrews was not first written in Hebrew. The Hebrew *berit*, he explains, means a covenant but not a testament, while the Greek *diathēkē* holds both senses, and only in Greek could the writer play on the second. He raises the obvious objection, that the covenant Moses made was a pact between the living and needed no death. His answer is that the Sinai covenant still bore some likeness to a testament because God ratified it with blood, and God never adopts a symbol without reason.",
+      "cite": "Commentary on Hebrews 9:16 (trans. Owen)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "Latter-day Saint edition, Hebrews 9 heading and footnotes (churchofjesuschrist.org study page, Dec 2026)",
+      "Philo, Special Laws 1.66–72 and Embassy to Gaius 306–307, trans. Yonge (earlyjewishwritings.com)",
+      "P.Wisc. I 13, an Oxyrhynchus will (Greek text, droitromain.univ-grenoble-alpes.fr)",
+      "b. Yoma 5a and b. Keritot 9a (Sefaria, English)",
+      "John Chrysostom, Homilies on Hebrews 15–16 (newadvent.org 240215, 240216)",
+      "B. F. Westcott, The Epistle to the Hebrews (1889), on 9:16 (PDF, gospelstudies.org.uk)",
+      "John Calvin, Commentary on Hebrews 9, trans. Owen (ccel.org calcom44)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text, showv.py): Hebrews 9:1–28; Exodus 24:3–8; 25:40; 30:6 (altar of incense ‘before the vail’); Leviticus 16; 17:11; Numbers 19; Matthew 26:28; 1 Timothy 2:5–6; Moses 6:62; D&C 20:26; D&C 135:4–5 (135:5 ends ‘The testators are now dead, and their testament is in force.’).",
+      "VERIFIED (SBLGNT, grk.py --book Heb): χρυσοῦν θυμιατήριον 9:4; παραβολή 9:9 (also 11:19); 9:11 γενομένων (KJV ‘to come’ follows μελλόντων); 9:14 ἡμῶν (KJV ‘your’); ὑποδείγματα 9:23; ἀντίτυπα 9:24; διαθήκη 17 times in Hebrews, in ch. 9 at vv. 4 (twice), 15 (twice), 16, 17, 20, rendered ‘covenant’ in v. 4 and ‘testament’ in vv. 15–20; ἅπαξ 9:7, 26, 27, 28; ἐφάπαξ 9:12.",
+      "VERIFIED (churchofjesuschrist.org Hebrews 9 study page, Dec 2026): 9a GR similitude, type, parable; 15c JST uses ‘covenant’ in place of ‘testament’ in every instance in vv. 15–18, 20; 16b Ex. 24:8; Matt. 26:28; TG Martyrdom; 16c JST ‘victim’ in place of ‘testator’ (also v. 17); 1 Tim. 2:5–6; D&C 135:5; 26a JST Heb. 9:26 ‘… in the meridian of time hath he …’; 26b GR consummation of the ages.",
+      "VERIFIED (Philo, Special Laws 1.66–67, Yonge, via WebFetch): ‘the highest and truest temple of God’, heaven as its most holy part, angels as priests; the other temple ‘made with hands’. Embassy to Gaius 306–307: the high priest enters once a year, on the great fast, and ‘on two days in the year, or three or four times on the same day’ incurs inevitable death.",
+      "VERIFIED (P.Wisc. I 13, Greek text, Grenoble Droit romain site): τάδε διέθετο and ἐὰν δὲ ἐπὶ ταύτῃ τῇ διαθήκῃ τελευτήσω. SECONDARY: its 2nd-century date and Oxyrhynchus provenance are from a search summary; the text says only ‘papyrus wills from Egypt’.",
+      "VERIFIED (Sefaria, b. Yoma 5a): does placing hands atone? Is atonement not only through the blood, citing Leviticus 17:11. b. Keritot 9a: Rabbi (Judah the Prince) says, just as your ancestors entered the covenant only through circumcision, immersion and sprinkling of blood, so converts enter only through the same.",
+      "VERIFIED (newadvent.org 240215, Homilies on Hebrews 15.1, 3): ‘Since, therefore even Gentiles were permitted to tread it, he calls it worldly’; the figure ‘became the Type’ for the time then present. 240216, Hom. 16.1: ‘deriving it from common custom’; a testament ‘makes some heirs, and some disinherited’; it ‘ought to have witnesses’; John 17:24 quoted; 16.3 asks why hyssop and why wool, both ‘that the blood might be retained’.",
+      "VERIFIED (Westcott, Hebrews, 1889, on 9:16, PDF text): the death of the covenant-maker must be ‘brought forward,’ ‘presented’; ‘He who makes the covenant… is, for the purposes of the covenant, identified with the victim by whose representative death the covenant is ordinarily ratified. In the death of the victim his death is presented symbolically.’",
+      "VERIFIED (ccel.org calcom44, Calvin on Hebrews 9:16, Owen): ‘Even this one passage is a sufficient proof, that this Epistle was not written in Hebrew; for ברית means in Hebrew a covenant, but not a testament; but in Greek, διαθήκη, includes both ideas.’ It goes on: berit ‘is a covenant made between those who are alive’, yet ‘that very covenant bore some likeness to a testament, for it was ratified by blood’, and ‘no symbols have ever been adopted by God unnecessarily or unsuitably.’",
+      "CLASH CHECK (grep content/, Dec 2026): the Day of Atonement ritual, m. Yoma, b. Yoma 39a, Alma 34 and Mosiah 13 are in leviticus-016 (and Mosiah 13:28–31 in romans-007 and galatians-003); the tabernacle as cosmos, Philo's Moses 2 and Wisdom 9:8 are in exodus-025; Hebrews 9:18–22, D&C 84 and Barnabas in exodus-024; the hidden ark and the extra contents of 9:4 in exodus-037 and numbers-017; the heifer in numbers-019; War 5.5.5 and m. Yoma 5:2 in 1-chronicles-016. Here only pointers. Galatians 3:15's man's diathēkē is in galatians-003; here a pointer. Philo Special Laws 1.66–67 and Embassy 306–307 (matthew-027 uses 301–302), P.Wisc. I 13, b. Yoma 5a, b. Keritot 9a, Chrysostom Hom. 15–16, Westcott and Calvin on 9:16 are unused elsewhere. D&C 135:5 appears in job-025 only for the Ether passage Hyrum read; here its testators sentence. ‘Meridian of time’, Moses 6:62 and D&C 20:26 are unused elsewhere (Moses 6:57 is widely used and is avoided). D&C 137:7, D&C 138:23 and Mosiah 13:29 (footnotes 15h, 12c, 10d) were left out because other files already use them. Talmage, House of the Lord, ch. 1 (which cites Hebrews 9 for the yearly entry) was read but not used, since it describes the ritual rather than reading it.",
+      "RE-GREP (Dec 2026) of the new drafts hebrews-001–007, 011–013, James 1–3, 1 Peter, 2 Peter 1, 1 John and Jude: none uses Philo Special Laws 1.66 or Embassy 306–307 (1-peter-001 uses Embassy 281–282), P.Wisc. I 13, b. Yoma 5a, b. Keritot 9a, D&C 135, ‘meridian of time’, Chrysostom Hom. 15–16, Westcott or Calvin on 9:16. hebrews-013 uses Calvin on 13:10 (altar and victim), a different passage."
+    ]
+  }
+}
