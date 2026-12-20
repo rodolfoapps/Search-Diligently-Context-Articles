@@ -1,0 +1,182 @@
+{
+  "book": "Titus",
+  "chapter": 3,
+  "status": "draft",
+  "overview": "Titus is to remind the believers to be subject to rulers, ready for every good work, gentle and meek toward everyone. The reason is their own past: they too were once foolish and hateful, until the kindness and love of God appeared and saved them, not by works they had done but by his mercy, through the washing of regeneration and the renewing of the Holy Ghost poured out through Jesus Christ, so that, justified by grace, they became heirs of eternal life. That is a faithful saying, and it should make them careful to do good works. Foolish questions and quarrels about the law are to be avoided, and a divisive man warned twice and then refused. The letter ends with travel plans and a winter at Nicopolis.\n\nNotice the turn at vv. 3–4: “we ourselves also were sometimes” and “but after that.” Gentleness toward outsiders is grounded in the memory that the believers were outsiders once.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Paul, as for the whole letter; many scholars assign it to a later follower (see Titus 1)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "The Latter-day Saint edition's heading reads the chapter as a baptismal one: “Saints must live righteously after baptism.” The edition records no Joseph Smith Translation change for Titus 3."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 63–65, before a winter at Nicopolis (v. 12); on a later dating, about AD 80–100."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. *Palingenesia*, “regeneration” (v. 5), appears elsewhere in the New Testament only at Matthew 19:28, and *loutron*, “washing,” only at Ephesians 5:26. The SBL text lacks the closing “Amen” (v. 15)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Titus in Crete, waiting for Artemas or Tychicus to relieve him (v. 12); Paul at or bound for Nicopolis on the west coast of Greece; Zenas and Apollos passing through Crete on a journey (v. 13)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Duty to rulers: Romans 13:1–7; 1 Peter 2:13–17 (see Romans 13). Washing and new birth: John 3:5; Ephesians 5:26. Other faithful sayings: 1 Timothy 1:15; 3:1; 4:9; 2 Timothy 2:11."
+    }
+  ],
+  "hermeneutics": "*Palingenesia*, “birth again,” was a word for renewal on a grand scale. Stoic philosophers used it for the rebirth of the world after the periodic conflagration, and Philo uses it of Noah's family, who after the Flood became the founders of a new generation and a second period of the world (Life of Moses 2.65). The Gospels use it once, of the renewed world when the Son of man sits on his throne (Matthew 19:28; see Matthew 19 for the Joseph Smith Translation's “resurrection”). Titus applies the cosmic word to persons and ties it to a *loutron*, a bath. Hearers who knew the word would hear a new world begun in each believer.\n\n“Kindness and love … toward man” (v. 4) is *chrēstotēs* and *philanthrōpia*, virtues Greek cities praised in kings and benefactors; under the Ptolemies royal decrees granting relief were themselves called *philanthrōpa*. Joined to “appeared” and “Saviour” (vv. 4, 6; see Titus 2 on these titles), the words cast God as a benefactor whose gift came unearned, which is the point of “not by works of righteousness which we have done” (v. 5). The only other use of *philanthrōpia* in the New Testament is the “no little kindness” of the islanders of Malta (Acts 28:2).\n\nNicopolis, “victory city,” was founded by Augustus on the coast of Epirus after his defeat of Antony and Cleopatra at Actium in 31 BC. It was a large new city on the sea route between Italy and the East, and a few decades later the Stoic Epictetus, banished from Rome under Domitian, ran his school there. Wintering in such a place made sense when shipping all but stopped for the season (see Acts 27). Zenas “the lawyer” (*nomikos*, v. 13) may have been a Roman legal expert or a teacher of the Jewish law; in the Gospels the word means a Torah scholar (Luke 10:25).",
+  "breakdown": [
+    { "range": "3:1-2", "label": "Subject to rulers, gentle toward all" },
+    { "range": "3:3", "label": "What we ourselves once were" },
+    { "range": "3:4-7", "label": "God's kindness appeared: washing, renewing, heirs" },
+    { "range": "3:8", "label": "A faithful saying: maintain good works" },
+    { "range": "3:9-11", "label": "Avoid disputes; reject a divisive man" },
+    { "range": "3:12-14", "label": "Artemas, Tychicus, Nicopolis, Zenas and Apollos" },
+    { "range": "3:15", "label": "Greetings and grace" }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels across the letter's two statements of what God has done (2:11–14 and 3:4–8), each grounding the duties before it (A–F / A′–F′). Not a chiasm.",
+    "rows": [
+      {
+        "left": { "label": "A", "ref": "2:11", "text": "The grace of God … hath appeared" },
+        "right": { "label": "A′", "ref": "3:4", "text": "The kindness and love of God our Saviour … appeared" }
+      },
+      {
+        "left": { "label": "B", "ref": "2:12", "text": "Teaching us, denying ungodliness" },
+        "right": { "label": "B′", "ref": "3:5", "text": "Not by works of righteousness which we have done" }
+      },
+      {
+        "left": { "label": "C", "ref": "2:14", "text": "Gave himself, that he might redeem us" },
+        "right": { "label": "C′", "ref": "3:5", "text": "According to his mercy he saved us" }
+      },
+      {
+        "left": { "label": "D", "ref": "2:14", "text": "Purify unto himself a peculiar people" },
+        "right": { "label": "D′", "ref": "3:5-6", "text": "The washing of regeneration; the Spirit shed on us" }
+      },
+      {
+        "left": { "label": "E", "ref": "2:13", "text": "Looking for that blessed hope" },
+        "right": { "label": "E′", "ref": "3:7", "text": "Heirs according to the hope of eternal life" }
+      },
+      {
+        "left": { "label": "F", "ref": "2:14", "text": "Zealous of good works" },
+        "right": { "label": "F′", "ref": "3:8", "text": "Careful to maintain good works" }
+      }
+    ],
+    "notes": [
+      "**Appeared:** the same verb, *epiphainō*, opens both panels (2:11; 3:4). Elsewhere in the New Testament it occurs only in Luke 1:79 and Acts 27:20.",
+      "**Good works:** chapter 3 frames grace with works: “every good work” (v. 1), “not by works” (v. 5), “maintain good works” (vv. 8, 14). Salvation does not come from works, and it is meant to produce them.",
+      "**Three names:** vv. 4–7 name God our Saviour, the Holy Ghost and Jesus Christ our Saviour in one Greek sentence, giving “Saviour” to both Father and Son as 1:3–4 does."
+    ]
+  },
+  "unit": {
+    "current": "sound-living",
+    "notes": [
+      "Chapter 3 continues the instructions begun at 2:1 and closes the letter. “Put them in mind” (v. 1) picks up the charge to speak and exhort in 2:15, and the travel notes and greetings (vv. 12–15) end it in the usual manner of Paul's letters.",
+      "**Looking back:** “the hope of eternal life” (v. 7) returns to the letter's opening (1:2) and frames the whole. **Looking forward:** Tychicus carries Paul's letters in Ephesians 6:21 and Colossians 4:7 and is sent to Ephesus in 2 Timothy 4:12; Apollos is the eloquent Alexandrian of Acts 18:24–28 and 1 Corinthians 3."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; Articles of Faith",
+      "date": "1979; 1842",
+      "text": "Latter-day Saints read the washing and the renewing of v. 5 as two steps: baptism, then the gift of the Holy Ghost. The heading says “Saints must live righteously after baptism,” and the footnotes point “washing” to the Topical Guide on baptism as essential and “renewing” to the gifts of the Holy Ghost. The same order is the fourth Article of Faith (see Acts 2), with the gift given by laying on of hands (see Acts 8).",
+      "cite": "Titus 3 heading; 3:5c, 5d footnotes; Articles of Faith 1:4"
+    },
+    {
+      "group": "restoration",
+      "source": "Mosiah 18",
+      "date": "published 1830",
+      "text": "At the waters of Mormon, Alma asks those who want to be baptized what they have against making that covenant, so that the Lord may “pour out his Spirit more abundantly upon you” (Mosiah 18:10). The wording is close to v. 6, where God sheds the Spirit on believers abundantly. Both passages join baptism to a generous gift of the Spirit; the edition's footnotes do not link them, so the pairing is a reader's comparison.",
+      "cite": "Mosiah 18:10"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 20 and 70",
+      "date": "1830; 1831",
+      "text": "The founding revelation on church government affirms that justification and sanctification “through the grace of our Lord and Savior Jesus Christ” are just and true (D&C 20:30–31), close to being justified by his grace in v. 7 (see Romans 3, which treats these verses with Romans 3:24). The footnote on “heirs” (v. 7) points to D&C 70:8, where those who share the consecrated benefits become heirs according to the laws of the kingdom.",
+      "cite": "D&C 20:30–31; Titus 3:7b footnote; D&C 70:8"
+    },
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition",
+      "date": "1979",
+      "text": "For the “heretick” of v. 10 the footnotes point to the Topical Guide's entry on the apostasy of individuals and to Matthew 18:17, where an offender who will not hear the church is treated as a heathen man. On meekness toward all men (v. 2) they add an 1831 revelation that asks for preaching “in mildness and in meekness” (D&C 38:41).",
+      "cite": "Titus 3:2c, 10a, 10b footnotes; D&C 38:41"
+    },
+    {
+      "group": "jewish",
+      "source": "Joseph and Aseneth",
+      "date": "1st century BC–2nd century AD (disputed)",
+      "text": "In this Jewish romance about Joseph's Egyptian bride (Genesis 41:45), Joseph prays over Aseneth as she begins to turn from her idols. He asks the God who called all things from darkness to light and from death to life to “renew her with thy holy spirit” and to number her with his chosen people. Later an angel tells her that from that day she will be made new, formed again and given life again (ch. 15). The story describes a convert's entry into God's people as new life and renewal by the Spirit, the language Titus 3:5 joins to the washing of regeneration.",
+      "cite": "Joseph and Aseneth 8, 15 (trans. Brooks, 1918)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus applies vv. 10–11 to the followers of the teacher Marcus, who found mysteries in letters and numbers: those who leave the church for such old wives' fables are self-condemned, and Paul commands that they be avoided after a first and second admonition. Elsewhere he sets the same verse beside the story of Polycarp, who met Marcion and called him “the first-born of Satan.” John 21 uses that passage for John and Cerinthus.",
+      "cite": "Against Heresies 1.16.3; 3.3.4"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Prescription against Heretics",
+      "date": "c. AD 200",
+      "text": "Tertullian builds his case against heretics on vv. 10–11. The Greek *hairesis*, he says, means choice, and the heretic is self-condemned because he has chosen for himself the thing that condemns him, while Christians may choose nothing by their own will but keep what the apostles delivered. Later he takes the command to admonish, not to argue, as a reason to refuse heretics any debate over the scriptures.",
+      "cite": "Prescription against Heretics 6; 16"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Titus",
+      "date": "late 4th century",
+      "text": "Chrysostom explains regeneration with a house in ruins. No one props up such a building or adds to it; it is pulled down to the foundations and built again, and “God has not repaired us, but has made us anew.” The renewing of the Holy Ghost is that rebuilding, and being justified “by grace” (v. 7) means, he says, not by debt, which leaves room only for humility and hope.",
+      "cite": "Homilies on Titus 5 (on 3:4–7)"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome, Commentary on Titus",
+      "date": "AD 387–388",
+      "text": "Jerome asks how Paul could count himself among the foolish, disobedient and deceived of v. 3. His answer is Paul's own past: he had zeal for God without knowledge, kept the clothes of those who stoned Stephen, and set out for Damascus with letters to bind believers. On this reading the washing of v. 5 marks the line in Paul's own life between what he once was and what grace made him.",
+      "cite": "Commentary on Titus, on 3:3–7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Martin Luther, Small Catechism",
+      "date": "1529",
+      "text": "In the section on baptism Luther asks how water can do such great things. Not the water, he answers, but the word of God in and with the water, and faith that trusts it; with the word it is “a washing of regeneration in the Holy Ghost,” and he quotes vv. 5–8 in full. The catechism's table of duties uses v. 1 for the duty of subjects toward rulers.",
+      "cite": "Small Catechism, Holy Baptism, part 3; Table of Duties (Bente translation, 1921)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Titus",
+      "date": "1549",
+      "text": "Calvin is sure the washing of regeneration alludes to baptism, but not because salvation lies in the water. Baptism, he says, is the sign and pledge of a mercy God gives, and God does not mock us with empty figures but does inwardly what the sign shows. He then turns at once to the renewing of the Spirit, so that readers will know they are washed by the Spirit's power and not by water, citing Ezekiel 36:25–27.",
+      "cite": "Commentary on Titus, on 3:5 (trans. Pringle, 1856)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book Titus",
+      "Latter-day Saint edition, Titus 3 heading and footnotes (churchofjesuschrist.org study page HTML, Dec 2026)",
+      "Philo, Life of Moses 2.65 (Yonge, earlyjewishwritings.com); Epictetus, Discourses, Long's introduction (Project Gutenberg 10661)",
+      "Irenaeus, Against Heresies 1.16.3, 3.3.4 (ANF 1, newadvent 0103116, 0103303); Tertullian, Prescription 6, 16 (ANF 3, newadvent 0311); Chrysostom, Homilies on Titus 5 (NPNF 1.13, newadvent 23085); Jerome, Commentary on Titus (English translation on sermonindex.net; paraphrased only); Luther, Small Catechism (Bente/Triglot 1921, bookofconcord.org); Calvin, Commentary on Titus (Pringle 1856, ccel calcom43)",
+      "Joseph and Asenath, trans. E. W. Brooks (SPCK 1918; archive.org cu31924079583955, djvu text)",
+      "Secondary: Stoic palingenesia (reference works); Philo's Greek palingenesia at Moses 2.65 (commentaries); Ptolemaic philanthrōpa decrees (reference works); Nicopolis's founding and site (reference works; Long's introduction); dates of D&C 38 (Jan 1831), D&C 70 (Nov 1831), Calvin's Titus commentary (1549)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py): παλιγγενεσία only Matt 19:28 and Titus 3:5; λουτρόν only Eph 5:26 and Titus 3:5; φιλανθρωπία only Acts 28:2 and Titus 3:4 (all 27 books looped); ἐπιφαίνω Luke 1:79, Acts 27:20, Titus 2:11, 3:4; αἱρετικός only Titus 3:10; ἐκχέω 3:6 (also Acts 2:17 ἐκχεῶ); χρηστότης and φιλανθρωπία 3:4; ἔργον in ch. 3 at 3:1, 5, 8, 14 (ἀγαθός 3:1, καλός 3:8, 14); ποτέ 3:3; νομικός 3:9, 13 (and Luke 10:25); πιστὸς ὁ λόγος 1 Tim 1:15; 3:1; 4:9; 2 Tim 2:11; Titus 3:8; SBL 3:15 lacks ἀμήν (variant mark on ὑμῶν).",
+      "VERIFIED (KJV/LDS text, showv.py): Titus 3:1–15; 1:2–4; 2:11–15; Matthew 19:28; 18:17 (footnote); Ephesians 5:26; 6:21; John 3:5; Romans 13:1, 7; 1 Peter 2:13, 17; 1 Timothy 1:15; 3:1; 4:9; 2 Timothy 2:11; 4:12; Acts 2:17; 18:24, 28; 20:4; 27:20; 28:2 (Greek); Luke 1:79; 10:25; Colossians 4:7; Mosiah 18:10; D&C 20:29–31; 38:41; 70:8; Articles of Faith 1:4.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Saints must live righteously after baptism.’; footnotes 2c D&C 38:41; 5c TG Baptism, Essential; 5d TG Holy Ghost, Gifts of; 7a TG Justification; 7b D&C 70:8; 10a TG Apostasy of Individuals; 10b Matt. 18:17; no JST footnote in the chapter. No footnote links Mosiah 18:10 (stated in the entry).",
+      "VERIFIED (online primary texts, Dec 2026): Philo Moses 2.65 (Yonge: Noah's family ‘became also the founders of a new generation, and the chiefs of a second period of the world’); Irenaeus AH 1.16.3 (Marcus; ‘old wives' fables’; ‘truly self-condemned’; Titus 3:10), 3.3.4 (Polycarp to Marcion ‘the first-born of Satan’; Titus 3:10); Tertullian Praescr. 6 (heresies, ‘that choice which a man makes’; ‘calls the heretic self-condemned, because he has himself chosen that for which he is condemned’; ‘not permitted to cherish any object after our own will’), 16 (heretic to be admonished, not after discussion; Titus 3:10); Chrysostom Hom. 5 (house in ruinous state pulled down to foundations; ‘God has not repaired us, but has made us anew’; ‘again by grace and not by debt’; humility and hope); Jerome on 3:3–7 (Paul foolish when zealous without knowledge, keeping clothes at Stephen's stoning, letters to Damascus) — modern English translation, paraphrased; Luther Small Catechism, Baptism Q. ‘How can water do such great things?’ (‘a gracious water of life and a washing of regeneration in the Holy Ghost’; quotes Titus 3:5–8), Table of Duties (Titus 3:1 for subjects); Calvin on 3:5 (‘I have no doubt that he alludes, at least, to baptism’; ‘not that salvation is contained in the outward symbol of water’; ‘God does not sport with us by unmeaning figures’; washed by the Spirit's power and not by water; Ezek 36:25, 27).",
+      "VERIFIED (secondary only): Stoic use of palingenesia for world renewal; that Philo's Greek at Moses 2.65 is palingenesia (Yonge's English does not show it); Ptolemaic philanthrōpa; Nicopolis founded by Augustus after Actium (31 BC) and Epictetus's school there after Domitian's expulsion of philosophers (Long's introduction, reference works); D&C 38 and 70 dates; Calvin's Titus commentary date (1549); Articles of Faith date (1842).",
+      "CLASH CHECK (grep content/, Dec 2026): john-003 holds born of water and Spirit (Moses 6, Mosiah 27/Alma 5, b. Yevamot 22a, 1QS 3–4, Justin First Apology 61, Tertullian On Baptism, Chrysostom and Augustine on John 3, Calvin on John 3:5); none reused here, and Calvin's Titus commentary is a different text. matthew-019 uses JST ‘resurrection’ for palingenesia; here a pointer. acts-002 (Articles of Faith 4) and acts-008 (confirmation, D&C 20:41) are pointed to, not repeated. romans-003 uses D&C 20:30–31 for Romans 3:24; here one clause with a pointer. romans-013 is the home for duty to rulers; pointed to. john-021 uses Irenaeus 3.3.4 for John and Cerinthus; here 1.16.3 as the main text and 3.3.4 only for Polycarp's words with Titus 3:10. acts-017 uses Tertullian Prescription 7; here chs. 6 and 16. 1-corinthians-011 uses Luther's Small Catechism on the Sacrament of the Altar; here the baptism part. acts-027 and 1-corinthians-016 use Vegetius on the sailing season; here a pointer to Acts 27 only. nehemiah-010 uses Mosiah 18 for covenant; here 18:10's wording beside v. 6. galatians-001 (G1 draft) uses Prescription 6 for Philumene and Apelles; here the same chapter for heresy as choice and Titus 3:10–11, a different point. No file uses Chrysostom's Titus homilies, Jerome on Titus 3, Calvin on Titus, Tertullian Praescr. 6, Irenaeus 1.16.3, Philo Moses 2.65 for palingenesia, D&C 70:8 or D&C 38:41.",
+      "VERIFIED (online primary text, Dec 2026, follow-up): Joseph and Asenath (Brooks 1918) ch. 8, Joseph's blessing: ‘who quickenedst all things and calledst from the darkness to the light … from death to life … quicken her, and renew her with thy holy spirit … number her with thy people’ (Brooks notes the B versions omit ‘spirit’); ch. 15, Michael: ‘from this day thou shalt be renewed and refashioned and re-quickened’. Date range follows 1-thessalonians-001 (disputed; reference works, secondary only). CLASH CHECK: 1-thessalonians-001 uses ch. 8 only for the refused kiss and ch. 11 for the living God; genesis-041 uses chs. 1, 10, 21; john-013 ch. 20; the renewal prayer and ch. 15 are not used elsewhere. john-003 holds b. Yevamot 22a/48b and 1QS 3–4; acts-015 b. Yevamot 46a; matthew-028 and romans-006 m. Pesachim 8:8, so no proselyte-immersion text was added."
+    ]
+  }
+}
