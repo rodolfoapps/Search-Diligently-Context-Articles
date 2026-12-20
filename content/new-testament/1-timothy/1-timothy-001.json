@@ -2,7 +2,7 @@
   "book": "1 Timothy",
   "chapter": 1,
   "status": "draft",
-  "overview": "Paul greets Timothy, his “own son in the faith,” and reminds him why he was left at Ephesus: to stop certain men from teaching other doctrine, fables and endless genealogies. These would-be teachers of the law do not understand it. The law is good, Paul says, but it is made for the lawless, and he lists the sinners it condemns. Then he turns to his own story. Once a blasphemer and a persecutor, he obtained mercy, and he names himself chief of the sinners Christ came to save. A doxology follows, then a charge to Timothy to war a good warfare, unlike Hymenaeus and Alexander, whom Paul has delivered to Satan.\n\nNotice where the two halves meet. The law is made for “sinners” (v. 9), and Christ came “to save sinners” (v. 15), the only two uses of the word in the chapter. Paul puts himself at the head of the second list, so that his own life becomes the “pattern” of mercy for all who believe after him (v. 16).",
+  "overview": "Paul reminds Timothy, his “own son in the faith,” why he was left at Ephesus: to stop certain men from teaching other doctrine, fables and endless genealogies. These would-be teachers do not understand the law. The law is good, Paul says, but it is made for the lawless, and he lists the sinners it condemns. Then he turns to his own story. Once a blasphemer and a persecutor, he obtained mercy, and he names himself chief of the sinners Christ came to save. A doxology follows, then a charge to war a good warfare, unlike Hymenaeus and Alexander, whom Paul has delivered to Satan.\n\nThe law is made for “sinners” (v. 9), and Christ came “to save sinners” (v. 15), the only two uses of the word in the chapter. Paul puts himself at the head of the second list, so that his own life becomes the “pattern” of mercy for all who believe after him (v. 16).",
   "historicalContext": [
     {
       "label": "Author",
@@ -31,26 +31,70 @@
   ],
   "hermeneutics": "Early Christians knew that letters could circulate under Paul's name. The Muratorian fragment, a list of accepted books usually dated to the late second century, counts two letters to Timothy and one to Titus as sacred for church discipline, and in the same breath rejects letters to the Laodiceans and Alexandrians as forged in Paul's name. The Pastorals' own record is mixed. Marcion's collection of Paul, about AD 140, did not include them, and the papyrus P46, about AD 200, breaks off in 1 Thessalonians with too few lost leaves, on most estimates, to have held them. Yet Polycarp, early in the second century, already echoes 1 Timothy 6:7 and 6:10 (Philippians 4.1). P. N. Harrison counted 175 words in the three letters found nowhere else in the New Testament (1921), and “godliness” (*eusebeia*), used ten times in them, never appears in Paul's other letters. Those who hold to Paul's authorship point to a secretary, a new subject and Paul's old age.\n\nThe sinners of vv. 9–10 follow the second half of the Ten Commandments. Smiting father or mother answers the fifth (Exodus 21:15), manslayers the sixth, whoremongers and those who “defile themselves with mankind” the seventh, liars and perjured persons the ninth. Between them stand the “menstealers,” slave-takers, where the eighth commandment belongs. Philo of Alexandria, Paul's older contemporary, treats kidnapping under that commandment: a kidnapper “also is a thief,” who steals the most excellent thing on earth (Special Laws 4.13). Paul answers the would-be teachers of the law (v. 7) with the law's own order.",
   "breakdown": [
-    { "range": "1:1-2", "label": "Greeting: Paul to Timothy, his son in the faith" },
-    { "range": "1:3-7", "label": "The charge at Ephesus: no fables or endless genealogies" },
-    { "range": "1:8-11", "label": "The law is good, made for the lawless" },
-    { "range": "1:12-14", "label": "Paul's thanks: a persecutor shown mercy" },
-    { "range": "1:15-17", "label": "The faithful saying: Christ came to save sinners" },
-    { "range": "1:18-20", "label": "The charge renewed; Hymenaeus and Alexander" }
+    {
+      "range": "1:1-2",
+      "label": "Greeting: Paul to Timothy, his son in the faith"
+    },
+    {
+      "range": "1:3-7",
+      "label": "The charge at Ephesus: no fables or endless genealogies"
+    },
+    {
+      "range": "1:8-11",
+      "label": "The law is good, made for the lawless"
+    },
+    {
+      "range": "1:12-14",
+      "label": "Paul's thanks: a persecutor shown mercy"
+    },
+    {
+      "range": "1:15-17",
+      "label": "The faithful saying: Christ came to save sinners"
+    },
+    {
+      "range": "1:18-20",
+      "label": "The charge renewed; Hymenaeus and Alexander"
+    }
   ],
   "structure": {
     "type": "inclusio",
     "summary": "An inclusio: the charge, with faith and a good conscience, opens and closes the chapter around Paul's own story.",
     "frame": {
-      "open": { "ref": "1:3-5", "text": "Charge some… the end of the commandment is charity, a good conscience, faith unfeigned" },
-      "close": { "ref": "1:18-19", "text": "This charge I commit unto thee… holding faith, and a good conscience" }
+      "open": {
+        "ref": "1:3-5",
+        "text": "Charge some… the end of the commandment is charity, a good conscience, faith unfeigned"
+      },
+      "close": {
+        "ref": "1:18-19",
+        "text": "This charge I commit unto thee… holding faith, and a good conscience"
+      }
     },
     "rows": [
-      { "label": "A", "ref": "1:6-7", "text": "Some have swerved: would-be teachers of the law" },
-      { "label": "B", "ref": "1:8-11", "text": "The law is for sinners" },
-      { "label": "C", "ref": "1:12-14", "text": "Paul, once a blasphemer, obtains mercy" },
-      { "label": "D", "ref": "1:15-16", "text": "Christ came to save sinners; Paul the chief, a pattern" },
-      { "label": "E", "ref": "1:17", "text": "Doxology to the King eternal" }
+      {
+        "label": "A",
+        "ref": "1:6-7",
+        "text": "Some have swerved: would-be teachers of the law"
+      },
+      {
+        "label": "B",
+        "ref": "1:8-11",
+        "text": "The law is for sinners"
+      },
+      {
+        "label": "C",
+        "ref": "1:12-14",
+        "text": "Paul, once a blasphemer, obtains mercy"
+      },
+      {
+        "label": "D",
+        "ref": "1:15-16",
+        "text": "Christ came to save sinners; Paul the chief, a pattern"
+      },
+      {
+        "label": "E",
+        "ref": "1:17",
+        "text": "Doxology to the King eternal"
+      }
     ],
     "notes": [
       "**The charge:** the noun *parangelia* comes only at v. 5 and v. 18, with the verb at v. 3, and “good conscience” only at vv. 5 and 19. Some have “swerved” from the goal (v. 6) and others have made “shipwreck” (v. 19), so the frame names both the goal and its loss.",
@@ -84,7 +128,7 @@
       "group": "jewish",
       "source": "Pseudo-Philo, Biblical Antiquities",
       "date": "late 1st century AD",
-      "text": "This Jewish retelling of the Bible from Adam to David opens with genealogies far fuller than Genesis. Adam begets a daughter named Noaba, then twelve sons and eight daughters after Seth, all named, and Seth's children are named too. Its translator M. R. James noted that almost all the names are imaginary and called them the author's “fabulous genealogies.” The book shows what genealogical lore could look like in Paul's century, though no one can say whether the teachers of v. 4 used anything like it.",
+      "text": "This Jewish retelling of the Bible from Adam to David opens with genealogies far fuller than Genesis. Adam begets a daughter named Noaba, then twelve sons and eight daughters after Seth, all of them named, and the lists run on through each generation. Its translator, Montague Rhodes James, judged almost all the names imaginary and called them the author's “fabulous genealogies.” The book shows what genealogical lore could look like in Paul's century, though no one can say whether the teachers of v. 4 used anything like it.",
       "cite": "Biblical Antiquities 1:1–6 (trans. M. R. James, 1917)"
     },
     {
@@ -118,6 +162,13 @@
     {
       "group": "early-christian",
       "source": "John Chrysostom, Homilies on 1 Timothy",
+      "date": "c. AD 397",
+      "text": "On vv. 12–14 Chrysostom notices how Paul holds two things together. Paul calls himself unworthy and gives all the credit for his calling to God's mercy, yet he also says he acted “ignorantly in unbelief,” so that his past was his own and his change was a gift. Chrysostom reads the passage as a lesson in humility for anyone placed in charge of others, as Timothy now was.",
+      "cite": "Homily 3 on 1 Timothy"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on 1 Timothy (continued)",
       "date": "c. AD 397",
       "text": "How could Paul, blameless in the law's righteousness (Philippians 3:6), be chief of sinners? Compared with God's righteousness, Chrysostom answers, even the righteous are sinners, as a rich man is poor beside a king's treasury. He explains v. 16 with a city of criminals: if the king pardons the very worst of them, no one else will doubt that pardon is real.",
       "cite": "Homily 4 on 1 Timothy"
