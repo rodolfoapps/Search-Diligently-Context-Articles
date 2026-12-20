@@ -795,10 +795,12 @@
           "slug": "revelation",
           "unit": "chapter",
           "chapters": 22,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/revelation.json",
+          "chaptersWithContent": 22,
+          "complete": true,
+          "status": {
+            "draft": 22
+          }
         }
       ]
     },
