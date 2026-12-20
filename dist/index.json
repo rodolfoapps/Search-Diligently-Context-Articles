@@ -699,10 +699,12 @@
           "slug": "hebrews",
           "unit": "chapter",
           "chapters": 13,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/hebrews.json",
+          "chaptersWithContent": 13,
+          "complete": true,
+          "status": {
+            "draft": 13
+          }
         },
         {
           "name": "James",
