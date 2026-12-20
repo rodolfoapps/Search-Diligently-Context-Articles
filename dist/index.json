@@ -567,10 +567,12 @@
           "slug": "2-corinthians",
           "unit": "chapter",
           "chapters": 13,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/2-corinthians.json",
+          "chaptersWithContent": 13,
+          "complete": true,
+          "status": {
+            "draft": 13
+          }
         },
         {
           "name": "Galatians",
