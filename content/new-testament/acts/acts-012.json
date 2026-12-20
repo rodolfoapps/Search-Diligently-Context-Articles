@@ -1,0 +1,198 @@
+{
+  "book": "Acts",
+  "chapter": 12,
+  "status": "draft",
+  "overview": "Herod the king kills James the brother of John with the sword, and because it pleases the Jews he seizes Peter in the days of unleavened bread, meaning to bring him out after the Passover. The church prays. On the last night, as Peter sleeps chained between two soldiers, an angel strikes him awake; the chains fall, the iron gate opens of its own accord, and Peter finds himself in the street. At the house of Mary, John Mark's mother, the girl Rhoda is too glad to open the gate, and those inside say it must be his angel. Herod has the guards put to death and goes down to Caesarea. There the people hail his oration as the voice of a god, an angel of the Lord strikes him, and he dies eaten of worms.\n\nNotice that the same angel strikes twice. The verb that wakes Peter in his cell (v. 7) kills Herod on his throne (v. 23), and a chapter that opened with Herod stretching out his hands (v. 1) closes with the word of God growing (v. 24).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Unnamed; tradition and Latter-day Saint readers name Luke, Paul's companion, and many scholars leave the author anonymous. The John Mark of vv. 12 and 25 is the Mark whom tradition credits with the second Gospel (see Mark 1)."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62, where Acts' story stops; most scholars place it about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "A Passover, probably of AD 44: Josephus has Agrippa I die after reigning three years over all Judea (Antiquities 19.8.2). James's death comes shortly before Peter's arrest."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. The KJV's “Easter” (v. 4) renders *pascha*, Passover, as the Latter-day Saint edition's footnote says. In v. 25 the SBL text has Barnabas and Saul return “to Jerusalem” where the KJV reads “from Jerusalem.”"
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Herod's prison in Jerusalem and the gated house of Mary, mother of John Mark; then Caesarea on the coast, where envoys of Tyre and Sidon seek peace through the king's chamberlain."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Josephus tells Agrippa's death at Caesarea (Antiquities 19.8.2). Jesus foretells James's cup (Mark 10:39; see Matthew 20). Restoration: Alma 14:26–28 and Helaman 5:21–50 (footnote to v. 4)."
+    }
+  ],
+  "hermeneutics": "The Herod of this chapter is Agrippa I, a grandson of Herod the Great, whom Claudius made king over his grandfather's realm in AD 41. Josephus draws him as the Herod Jerusalem liked. Where the old king lavished buildings on Greek cities, Agrippa loved to live in Jerusalem, kept the laws of his country carefully and let no day pass without its sacrifice (Antiquities 19.7.3). A king who courted the city had reason to strike at a sect its leaders opposed, and to do it at Passover, when the city was full (vv. 3–4).\n\nRoman custody chained a prisoner to his guard. Seneca makes it a figure for hope and fear: “the same chain fastens the prisoner and the soldier who guards him” (Moral Letters 5.7). Peter has two soldiers and two chains (v. 6), and four squads of four (v. 4) could keep him through the night's watches. Agrippa knew the system from the inside. Imprisoned under Tiberius, he stood in bonds outside the palace, and a German prisoner had to ask leave of the soldier he was chained to before he could come near and tell Agrippa that an owl perched over him meant his release (Antiquities 18.6.7).\n\nJosephus tells the death at length. In his third year as king of all Judea, Agrippa held games at Caesarea for Caesar's welfare. At dawn on the second day he entered the theatre in a robe made wholly of silver, which flashed in the sun, and flatterers cried out that he was a god. He did not rebuke them; he saw an owl on a rope above him, now a messenger of ill, and pains seized his belly; five days later he was dead (Antiquities 19.8.2). Place, flattery and sudden illness agree with vv. 21–23. Luke's worms recall the end of another king who thought himself more than mortal, Antiochus Epiphanes (2 Maccabees 9:9–12).",
+  "breakdown": [
+    {
+      "range": "12:1-4",
+      "label": "Herod kills James and imprisons Peter at Passover"
+    },
+    {
+      "range": "12:5-6",
+      "label": "The church prays; Peter sleeps between two soldiers"
+    },
+    {
+      "range": "12:7-11",
+      "label": "An angel frees Peter; the iron gate opens itself"
+    },
+    {
+      "range": "12:12-17",
+      "label": "Rhoda at the gate: “It is his angel”"
+    },
+    {
+      "range": "12:18-19",
+      "label": "The keepers examined and put to death"
+    },
+    {
+      "range": "12:20-23",
+      "label": "Herod's oration at Caesarea; struck down, eaten of worms"
+    },
+    {
+      "range": "12:24-25",
+      "label": "The word grows; Barnabas and Saul return with Mark"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "An inclusio across chapters: Barnabas and Saul's errand to Jerusalem (11:30; 12:25) frames the story of Herod and Peter.",
+    "frame": {
+      "open": {
+        "ref": "11:30",
+        "text": "Relief sent “by the hands of Barnabas and Saul”"
+      },
+      "close": {
+        "ref": "12:25",
+        "text": "Barnabas and Saul return, taking John Mark"
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "ref": "12:1-6",
+        "text": "Herod kills James and holds Peter"
+      },
+      {
+        "label": "B",
+        "ref": "12:7-17",
+        "text": "The angel frees Peter"
+      },
+      {
+        "label": "C",
+        "ref": "12:18-23",
+        "text": "Herod's rage and death"
+      },
+      {
+        "label": "D",
+        "ref": "12:24",
+        "text": "The word of God grows"
+      }
+    ],
+    "notes": [
+      "**Two strikes:** the angel of the Lord “smote” Peter on the side to wake him (v. 7) and “smote” Herod (v. 23), the same verb (*patassō*) and its only two uses in the chapter. “Angel” comes seven times (vv. 7, 8, 9, 10, 11, 15, 23).",
+      "**Hands:** Herod stretches out his hands to vex the church (v. 1); the chains fall from Peter's hands (v. 7); Peter is delivered “out of the hand of Herod” (v. 11) and beckons with his hand for silence (v. 17).",
+      "**The frame:** setting one story inside another is a habit of Mark's too (see Mark 5). The Jerusalem errand gives time for Peter's escape and Herod's death before the story returns to Antioch."
+    ]
+  },
+  "unit": {
+    "current": "antioch-herod",
+    "notes": [
+      "The Antioch and Herod unit runs from 11:19 to 12:25, and its close, Barnabas and Saul returning with John Mark, sets up their sending in 13:1–3. Peter leaves for “another place” (v. 17) and is named only once more, at the council (15:7).",
+      "**Looking back:** a night deliverance at Passover recalls the first Passover, eaten with loins girded and shoes on the feet (Exodus 12:11; compare v. 8), and Peter's earlier release by an angel (5:19). A crowd hailing a ruler as a god recalls the prince of Tyre, who said “I am a God” (Ezekiel 28:2)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Latter-day Saint edition; Alma 14 and Helaman 5",
+      "date": "current edition; about 81 and 30 BC by the record's dating",
+      "text": "The footnote on “prison” (v. 4) sends readers to two Book of Mormon prisons. Alma and Amulek break their cords and walk out as the walls fall on their accusers (see Acts 16 for that earthquake), and Nephi and Lehi stand encircled by fire that does not burn them (see Acts 10). Peter's rescue is quieter than either. No wall falls: the chains drop, the gate opens of its own accord, and the soldiers notice nothing until day (v. 18).",
+      "cite": "Acts 12:4 footnote a; Alma 14:26–28; Helaman 5:21–50"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 27 and 128",
+      "date": "1830; 1842",
+      "text": "Latter-day Saints believe that the James whom Herod killed (v. 2) came again with Peter and John. A revelation of 1830 speaks of Peter, James and John, by whom Joseph Smith and Oliver Cowdery were ordained and confirmed apostles, and an 1842 letter recalls their voice near the Susquehanna, declaring that they held the keys of the kingdom. In this reading the first of the Twelve to die keeps his place in the circle of three who went up the mount with Jesus (Matthew 17:1).",
+      "cite": "D&C 27:12; 128:20"
+    },
+    {
+      "group": "jewish",
+      "source": "Mishnah and Babylonian Talmud, Sotah",
+      "date": "c. AD 200; c. AD 500",
+      "text": "The Mishnah remembers King Agrippa reading Deuteronomy at the feast and weeping at the law that Israel's king must be one of its brethren, while the people called out, “You are our brother” (see Deuteronomy 17). The Talmud adds a hard judgment taught in Rabbi Natan's name: at that moment Israel deserved destruction for flattering Agrippa. Many identify this king with the Agrippa of Acts 12. If so, Jewish and Christian memory both fault praise given to him, the Talmud blaming the people who flattered, Luke the king who took it.",
+      "cite": "m. Sotah 7:8; b. Sotah 41b"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria, in Eusebius",
+      "date": "c. AD 200; Eusebius c. AD 325",
+      "text": "Eusebius preserves a story from the seventh book of Clement's lost Outlines (Hypotyposes). The man who brought James to trial was so moved by his witness that he confessed himself a Christian, and the two were led away together. On the way he begged James's forgiveness, and James, after a moment, said “Peace be with you,” kissed him, and both were beheaded.",
+      "cite": "Eusebius, Church History 2.9"
+    },
+    {
+      "group": "early-christian",
+      "source": "Eusebius, Church History; Whiston's Josephus",
+      "date": "c. AD 325; 1737",
+      "text": "Eusebius praises Josephus's account of Herod's death for its agreement with Scripture and quotes it, but in his text the bird over the king's head has become an angel. Translating Josephus in 1737, William Whiston noted that critics accused Eusebius of altering the passage to match Acts; Whiston defended him and suggested that the copies differed. Josephus himself calls the owl a messenger (*angelos*), the same Greek word that Luke uses for the angel of v. 23.",
+      "cite": "Church History 2.10; Whiston, Antiquities 19.8.2, note"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom takes the household's guess at the door (v. 15) as a truth: “each man has an Angel” (compare Matthew 18:10). He marvels at Peter asleep on the eve of execution, untroubled and unafraid, and says the guards slept with him and so saw nothing. James was allowed to die, he says, so that the apostles would be seen to prevail even when slain.",
+      "cite": "Homilies on Acts 26"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "In the next homily Chrysostom explains why Herod was struck. It was not the shout itself, he says, but that Herod accepted the acclamation and counted himself worthy of worship. The lesson falls hardest on those who flattered him so thoughtlessly, a reading close to the Talmud's on Agrippa's flatterers. When the word of God grew (v. 24), it was in consequence of this.",
+      "cite": "Homilies on Acts 27"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jerome; John Calvin",
+      "date": "c. AD 392; 1552",
+      "text": "Luke does not say where Peter went in v. 17. Jerome's Lives of Illustrious Men has Peter go to Rome in the second year of Claudius, about AD 42, and hold the bishop's chair there for twenty-five years, which would put his journey close to the time of this chapter. Calvin thought Peter only moved to a house less known than Mary's, to shield himself and his hosts.",
+      "cite": "Jerome, Lives of Illustrious Men 1; Calvin, Commentary on Acts, on 12:17"
+    },
+    {
+      "group": "early-christian",
+      "source": "Jacobus de Voragine, The Golden Legend",
+      "date": "c. 1260; trans. Caxton 1483",
+      "text": "The Golden Legend explains the feast of St. Peter in Chains, kept on 1 August. The angel loosed the chains Herod put on Peter; the empress Eudoxia brought those chains from Jerusalem to Rome; and when they touched the chain Peter wore under Nero, the story says, the pieces became one. The feast, it adds, was set to replace a pagan holiday kept that day for the emperor Augustus.",
+      "cite": "Golden Legend, ‘The Feast of St. Peter ad Vincula’"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Acts 12 heading and footnotes (churchofjesuschrist.org)",
+      "Josephus, Antiquities 18.6.7; 19.7.3; 19.8.2 with Whiston's note 21, trans. Whiston (Project Gutenberg 2848)",
+      "Seneca, Moral Letters to Lucilius 5, trans. Gummere (en.wikisource.org)",
+      "2 Maccabees 9, KJV Apocrypha (Project Gutenberg 124)",
+      "Mishnah Sotah 7:8; Babylonian Talmud Sotah 41b, Steinsaltz/Koren (sefaria.org)",
+      "Eusebius, Church History 2 (newadvent 250102); Chrysostom, Homilies 26 and 27 on Acts (newadvent 210126, 210127); Jerome, Lives of Illustrious Men (newadvent 2708)",
+      "Calvin, Commentary upon the Acts of the Apostles, vol. 1, trans. Fetherstone, ed. Beveridge (CCEL calcom36)",
+      "Jacobus de Voragine, The Golden Legend, trans. Caxton (christianiconography.info/goldenLegend/peterChains.htm)"
+    ],
+    "checks": [
+      "VERIFIED (KJV/LDS text, showv.py): Acts 12:1–25; 11:30; 13:1–3; 5:19; 15:7; Mark 10:39; Matthew 17:1; 18:10; Exodus 12:11; Ezekiel 28:2; Deuteronomy 17:15; Alma 14:26–28; Helaman 5:21–22, 44; D&C 27:12; 128:20.",
+      "VERIFIED (SBLGNT, grk.py --book Acts): 12:4 pascha, tessarsin tetradiois; 12:25 eis Ierousalēm (with variant mark); 12:22 Theou phōnē kai ouk anthrōpou; 12:23 skōlēkobrōtos; patassō 2x in ch. 12 (vv. 7, 23); angelos 7x (vv. 7, 8, 9, 10, 11, 15, 23); cheir 4x (vv. 1, 7, 11, 17); Hērōdēs 5x (vv. 1, 6, 11, 19, 21); 12:24 ho logos tou theou (variant kyriou marked).",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 12 heading (‘The martyrdom of James is described—An angel frees Peter from prison—The Lord slays Herod by disease—The Church grows’); footnotes 4a Alma 14:27 (22–29), Hel. 5:21 (21–50); 4b GR squads, detachments of four men each; 4c IE Passover; 7a Acts 5:19; 23a TG Angels. Footnote letters matched by order. No JST changes in ch. 12.",
+      "VERIFIED (online texts, Dec 2026): Ant. 19.7.3 (Agrippa unlike the former Herod, who favoured Greek cities; ‘he loved to live continually at Jerusalem, and was exactly careful in the observance of the laws of his country … nor did any day pass over his head without its appointed sacrifice’); Ant. 18.6.7 (Agrippa in bonds before the palace; owl on the tree; the German ‘asked leave of the soldier to whom he was bound’; foretells release); Ant. 19.8.2 (reigned three years over all Judea; shows at Caesarea for Caesar's safety; second day, garment wholly of silver; flatterers ‘that he was a god’; did not rebuke; owl on a rope, messenger of ill tidings; pain in belly; died after five days, 54th year, 7th of reign); Whiston note 21 (critics say Eusebius falsified the account to agree with Acts 12:23; Eusebius's copies lack ‘an owl—on a certain rope’ and have ‘angel’; Josephus calls the owl an angel or messenger; Whiston defends Eusebius); Seneca Ep. 5.7 (‘Just as the same chain fastens the prisoner and the soldier who guards him, so hope and fear … keep step’); 2 Macc 9:9 (worms rose out of the body), 9:12 (‘a man that is mortal should not proudly think of himself if he were God’); b. Sotah 41b (Agrippa wept at Deut 17:15; nation said ‘You are our brother’; in R. Natan's name, ‘sentenced to destruction for flattering Agrippa’); Eusebius HE 2.9 (Clement, Hypotyposes 7: accuser confessed himself a Christian; ‘Peace be with you’, kissed him; both beheaded), 2.10 (agreement of Josephus with the divine Scriptures; angel over his head); Chrysostom Hom. 26 (‘This is a truth, that each man has an Angel’; Peter sleeping, not in distress or fear; guards asleep with him and perceived nothing; James slain so that even when slain they prevail), Hom. 27 (covers 12:18–13:4; struck ‘because he accepted the acclamation, because he accounted himself to be worthy of the adoration’; ‘those most receive a lesson, who so thoughtlessly flattered him’; the word grew ‘in consequence of this’); Jerome, Vir. ill. 1 (Rome ‘in the second year of Claudius’; sacerdotal chair 25 years); Calvin on 12:17 (house well known; hid elsewhere with less danger, to save himself, his hostess and others); Golden Legend (feast of St Peter ad Vincula, 1 August; angel loosed his chains; Eudosia, daughter of Theodosius, given the two chains at Jerusalem; joined with the Nero chain into one; replaced the Romans' 1 August honour of Augustus).",
+      "SECONDARY: Agrippa I made king of Judea by Claudius in AD 41 and died AD 44 (standard chronology from Josephus Ant. 19.5.1 and 19.8.2); the identification of the Mishnah's Agrippa with Agrippa I is debated (some argue Agrippa II); Roman four night watches (compare Mark 6:48) and the quaternions as relays for the watches are standard commentary; Jerome's Lives dated c. AD 392; Eudoxia's name and the chains now at San Pietro in Vincoli from the Golden Legend and reference summaries; Alma 14 and Helaman 5 dates from the Latter-day Saint edition's page headers; D&C 27 (1830) and D&C 128 (6 September 1842) dates from the edition's section headings, not rechecked here. Bezae's ‘seven steps’ at 12:10 (Rius-Camps and Read-Heimerdinger 2005) was checked but not used, to keep the Western text in acts-008.",
+      "CLASH CHECK (grep content/, Dec 2026): deuteronomy-017 and deuteronomy-031 use m. Sotah 7:8 for the king's reading and ‘you are our brother’; here it gets a clause and a cross-link, and the new point is b. Sotah 41b's judgment on flattering Agrippa (job-036, jeremiah-037 and genesis-033 use other Sotah 41b sayings on flattery, not Agrippa). matthew-015 and mark-007 use 12:20 (Tyre and Sidon fed by the king's country), so it stays in the Breakdown and Setting. mark-001 and mark-014 hold John Mark and Mary's house; pointed to. acts-016 uses Alma 14:26–29 for its earthquake and acts-010 uses Helaman 5:43–50 for the Holy Ghost; here both appear only through the v. 4 footnote, pointed back, with the contrast as the new point. matthew-020 cites 12:2 only as a verse. mark-010 and luke-006 use other Seneca; acts-018 uses Seneca Ep. 104.1 and Natural Questions. No content file uses Ant. 18.6.7, 19.7.3 or 19.8.2, Whiston's note, 2 Maccabees 9, Eusebius HE 2.9–2.10, Chrysostom Hom. 26–27, Jerome Vir. ill. 1, Calvin on 12:17, the Golden Legend's Peter ad Vincula, D&C 27:12 or 128:20. Rechecked against the other Acts drafts present (009, 010, 014, 016, 018)."
+    ]
+  }
+}

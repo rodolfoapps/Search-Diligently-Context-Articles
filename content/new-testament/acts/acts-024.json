@@ -1,0 +1,220 @@
+{
+  "book": "Acts",
+  "chapter": 24,
+  "status": "draft",
+  "overview": "Five days later the high priest Ananias comes down to Caesarea with elders and a speaker named Tertullus. Tertullus thanks Felix for the peace he has given the nation, then accuses Paul: a pest who stirs up riots among Jews everywhere, a ringleader of the sect of the Nazarenes, a man who tried to profane the temple. Paul answers point by point. He came up twelve days ago to worship, raised no crowd, and serves the God of his fathers after “the way,” hoping for a resurrection of just and unjust. Felix adjourns the case. Later he and his Jewish wife Drusilla hear Paul, and when Paul reasons of righteousness, self-control and judgment, Felix trembles and sends him away, hoping for a bribe. Two years pass, and Paul is still bound when Festus arrives.\n\nNotice the names. Tertullus calls the believers Nazarenes (v. 5), the only time the New Testament gives Jesus' followers that name. Paul answers with their own word for the movement, “the way” (v. 14).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Luke, Paul's companion, by early tradition (Irenaeus, Against Heresies 3.14.1) and in Latter-day Saint reading; many scholars leave the author of Acts unnamed."
+    },
+    {
+      "label": "Date written",
+      "text": "Traditionally about AD 62, where Acts breaks off; most scholars prefer about AD 80–90."
+    },
+    {
+      "label": "Date of events",
+      "text": "Twelve days after Paul went up to Jerusalem (v. 11), usually dated AD 57. The “two years” of v. 27 bring Festus about AD 59 or 60, though the year governors changed is debated."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. With the oldest manuscripts, the SBL text lacks vv. 6b–8a (“and would have judged … to come unto thee”), so “by examining of whom” refers to Paul, not Lysias. It also lacks “that he might loose him” (v. 26)."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Caesarea: a formal hearing before the governor, then private audiences with Felix and Drusilla over two years of custody with some liberty (v. 23)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "The charges repeat the cry in the temple (21:28, footnoted at v. 6). The alms of v. 17 are the collection of 1 Corinthians 16:1–4 (footnoted) and Romans 15:25–28. The council hearing recalled in v. 21 is 23:6."
+    }
+  ],
+  "hermeneutics": "Tertullus's first charge borrows the language of imperial order. In AD 41 the emperor Claudius warned the Jews of Alexandria not to bring in fellow Jews from Syria or Egypt, on pain of being treated as men stirring up a common sickness of the whole world (London Papyrus 1912). Tertullus calls Paul a pest (*loimos*) who stirs riots among all the Jews “throughout the world” (v. 5), using the same word for the inhabited world. Put that way, the case is no longer a dispute about the Jewish law, which Gallio and Lysias declined to judge (18:15; 23:29), but sedition, which a governor had to hear.\n\nTertullus thanks Felix for “great quietness” (v. 2), and Felix had a record to praise. Josephus says he caught and killed brigands and impostors daily and sent the bandit chief Eleazar son of Dinaeus to Rome in chains. He also says Felix paid a friend of the former high priest Jonathan to bring in men with hidden daggers, who killed Jonathan in the city; the unpunished murder made such killers bolder at the feasts (Antiquities 20.8.5). When Felix was recalled, leading Jews of Caesarea went to Rome to accuse him, and only his brother Pallas's standing with Nero saved him (20.8.9). A governor facing Jewish accusers at home had reason to leave Paul bound “to shew the Jews a pleasure” (v. 27).\n\nDrusilla was a daughter of Herod Agrippa I, the king of 12:1–23. Her brother Agrippa II had married her to Azizus, king of Emesa, who agreed to be circumcised. Felix, taken with her beauty, sent a Cypriot Jew named Simon, who claimed to be a magician, to persuade her to leave her husband, and she married Felix in breach of “the laws of her forefathers” (Antiquities 20.7.1–2). Luke calls her only “a Jewess” (v. 24), but hearers who knew the story would feel the edge of “righteousness, temperance, and judgment to come” (v. 25).",
+  "breakdown": [
+    {
+      "range": "24:1-4",
+      "label": "Ananias and Tertullus come down; praise of Felix"
+    },
+    {
+      "range": "24:5-9",
+      "label": "The charges: sedition, the Nazarenes, the temple"
+    },
+    {
+      "range": "24:10-13",
+      "label": "Paul's answer: twelve days, no crowd raised"
+    },
+    {
+      "range": "24:14-16",
+      "label": "The way they call heresy; resurrection of just and unjust"
+    },
+    {
+      "range": "24:17-21",
+      "label": "Alms and offerings; purified in the temple"
+    },
+    {
+      "range": "24:22-23",
+      "label": "Felix defers the case; Paul kept with liberty"
+    },
+    {
+      "range": "24:24-26",
+      "label": "Felix and Drusilla hear Paul; Felix trembles"
+    },
+    {
+      "range": "24:27",
+      "label": "Two years; Festus comes; Paul left bound"
+    }
+  ],
+  "structure": {
+    "type": "parallel-panels",
+    "summary": "Parallel panels: Tertullus's three charges (vv. 5–6) and Paul's three answers in the same order (vv. 11–19). Not a chiasm.",
+    "rows": [
+      {
+        "left": {
+          "label": "A",
+          "ref": "24:5",
+          "text": "A pest, stirring riots among all the Jews"
+        },
+        "right": {
+          "label": "A′",
+          "ref": "24:11-13",
+          "text": "Twelve days; no disputing, no crowd raised"
+        }
+      },
+      {
+        "left": {
+          "label": "B",
+          "ref": "24:5",
+          "text": "Ringleader of the sect of the Nazarenes"
+        },
+        "right": {
+          "label": "B′",
+          "ref": "24:14-16",
+          "text": "The way which they call heresy"
+        }
+      },
+      {
+        "left": {
+          "label": "C",
+          "ref": "24:6",
+          "text": "Went about to profane the temple"
+        },
+        "right": {
+          "label": "C′",
+          "ref": "24:17-19",
+          "text": "Purified in the temple, with alms and offerings"
+        }
+      }
+    ],
+    "notes": [
+      "**One word, two senses:** the KJV's “sect” (v. 5) and “heresy” (v. 14) render one Greek word, *hairesis*, which Acts also uses for the Sadducees (5:17) and the Pharisees (15:5; 26:5). Paul accepts the label and says what his party believes.",
+      "**The way:** Paul names the movement “the way” (v. 14), and Luke adds that Felix knew “that way” well (v. 22), the name used since 9:2.",
+      "**Resurrection again:** Paul's hope (v. 15) and his one cry before the council (v. 21) bring back 23:6, so this hearing ends where the last one broke off."
+    ]
+  },
+  "unit": {
+    "current": "caesarea-trials",
+    "notes": [
+      "The Caesarea section opens here. Paul's accusers come down to Felix (v. 1), and hearings before Festus (25:6–12) and Agrippa (26:1–32) follow before Paul sails for Rome (27:1). The chapter closes on a gap of two years (v. 27).",
+      "**Looking back and forward:** Paul's “conscience void of offence” (v. 16) repeats his first words to the council (23:1). Felix hands the unfinished case to Festus, who hears the same accusers within days of arriving (25:1–7)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 76; Alma 11",
+      "date": "16 February 1832; about 82 BC",
+      "text": "Paul's hope of a resurrection “both of the just and unjust” (v. 15) has close counterparts in Restoration scripture. In the Vision given at Hiram, Ohio, those who have done good come forth in the resurrection of the just and those who have done evil in the resurrection of the unjust, wording drawn from John 5:29 (see John 5). Amulek, answering the accuser Zeezrom, says the restoration shall come to all, “both the wicked and the righteous,” to be arraigned before the bar of Christ. The edition's footnote here points to the Topical Guide on resurrection rather than to these verses.",
+      "cite": "D&C 76:17 and heading; Alma 10:31; 11:41–44; Acts 24:15a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Alma 34",
+      "date": "about 74 BC",
+      "text": "Felix answers a sermon on righteousness and judgment with “when I have a convenient season” (v. 25). Amulek warns the Zoramites not to procrastinate the day of their repentance, since this life is the time to prepare to meet God and the night of darkness follows it. The edition does not link the two passages; they share the theme of putting off the call.",
+      "cite": "Alma 34:32–35"
+    },
+    {
+      "group": "jewish",
+      "source": "Richard Gottheil and Samuel Krauss, Jewish Encyclopedia",
+      "date": "1903",
+      "text": "The encyclopedia's article on Drusilla adds details Josephus gives elsewhere: she was about six when her father died, and the soldiers of Caesarea carried portraits of her and her sisters into brothels in mockery. It notes that manuscripts name Felix's Cypriot go-between either Atomos or Simon, and that Acts' wording suggests she was present to hear Paul. It also records the view that Tacitus confused her with another wife of Felix named Drusilla.",
+      "cite": "Jewish Encyclopedia, “Drusilla”"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207–208",
+      "text": "Arguing that Jesus fulfilled the Creator's prophecies, Tertullian says Christ had to be called a Nazarene, “whence the Jews also designate us” by that name. His remark shows the label Tertullus uses in v. 5 still current among Jews a century and a half later.",
+      "cite": "Against Marcion 4.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Epiphanius, Panarion",
+      "date": "c. AD 375",
+      "text": "Describing a Jewish-Christian group called Nazoraeans, Epiphanius says that at first all Christians were called by that name, after the town of Nazareth. He cites the charge against Paul as proof, together with Paul's reply that he worships after the way they call heresy. For Epiphanius, v. 5 preserves the oldest outside name for the church.",
+      "cite": "Panarion 29.1.3; 29.6.2–5"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "Chrysostom hears flattery in Tertullus, who with his praises “seeks to gain the judge beforehand,” and none in Paul's mention of Felix's many years as judge (v. 10), which states a fact. Had Paul really stirred revolt everywhere, he says, his accusers would have hailed him as a savior of the nation. They used “Nazarenes” as a slur, he adds, because Nazareth was a mean place.",
+      "cite": "Homilies on Acts 50"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Acts",
+      "date": "c. AD 400",
+      "text": "On vv. 24–26 Chrysostom notes that Paul, reasoning with a ruler, said nothing to amuse him but spoke of righteousness and the coming judgment, and the governor was afraid. He calls Felix's hope of money “hardness of heart”: Felix heard about temperance and still hoped for a bribe from the man preaching it. He guesses that Drusilla herself wanted to hear Paul.",
+      "cite": "Homilies on Acts 51"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Acts",
+      "date": "1552–1554",
+      "text": "Calvin reminds readers that Drusilla was a daughter of the Agrippa whose death Luke told in chapter 12, and guesses that Felix sent for Paul for her sake. When Paul reasoned of righteousness and temperance, he says, Paul did “rub Felix sore upon the gall,” a man given to pleasure and riot. In Calvin's reading the gospel was offered to the couple so that they would be left without excuse.",
+      "cite": "Commentary on Acts, on 24:24–25"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Tacitus, Histories",
+      "date": "c. AD 105–110",
+      "text": "In his sketch of Judea's history Tacitus says Antonius Felix practiced every cruelty and lust, “wielding a king's authority with all the instincts of a slave” (Fyfe's 1912 translation). He names Felix's wife as Drusilla, a granddaughter of Antony and Cleopatra, which made Felix grandson-in-law to Antony while Claudius was Antony's grandson. That Drusilla is not the Jewish princess of v. 24, so Felix seems to have married two women of the same name.",
+      "cite": "Histories 5.9"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Tacitus, Annals",
+      "date": "c. AD 115–120",
+      "text": "Tacitus says Felix, brother of Claudius's powerful freedman Pallas, had long been placed over Judea and thought any crime safe with such backing. He has Felix ruling Samaria while Cumanus held Galilee, both taking spoil from feuding peoples, until the governor of Syria stepped in and Cumanus alone was condemned. Josephus instead brings Felix in after Cumanus, so how long Paul's “many years” (v. 10) had run depends on whom one follows.",
+      "cite": "Annals 12.54"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Suetonius, Life of Claudius",
+      "date": "c. AD 120",
+      "text": "Among the freedmen Claudius favored, Suetonius lists Felix, whom he put over infantry cohorts, cavalry squadrons and the province of Judea, and calls him the husband of three queens. Drusilla of v. 24, a king's daughter and a king's former wife, was one of them.",
+      "cite": "Claudius 28"
+    }
+  ],
+  "review": {
+    "sources": [
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py --book Acts",
+      "Latter-day Saint edition, Acts 24 heading and footnotes; D&C 76 heading; page dating of Alma 11 and 34 (churchofjesuschrist.org, Dec 2026)",
+      "Claudius, Letter to the Alexandrians (P.Lond. 6.1912): Greek from Oliver's edition at upo.es (Processions and Empire); English, Hunt and Edgar, Select Papyri 2.212 (attalus.org; csun.edu)",
+      "Josephus, Antiquities 20.7.1–3, 20.8.5, 20.8.9 (Whiston, Project Gutenberg 2848)",
+      "R. Gottheil and S. Krauss, ‘Drusilla’ (jewishencyclopedia.com/articles/5338-drusilla); ‘Felix’ (6067) for orientation",
+      "Tertullian, Against Marcion 4 (newadvent 03124); Epiphanius, Panarion 29, trans. Williams, as quoted at vridar.org (2011); Chrysostom, Homilies on Acts 50–51 (newadvent 210150, 210151); Calvin, Commentary on Acts, trans. Beveridge (ccel.org calcom37.xii.iii)",
+      "Tacitus, Histories 5.9 (Latin, thelatinlibrary.com; trans. Fyfe 1912, Project Gutenberg 16927); Annals 12.54 (Latin, thelatinlibrary.com); Suetonius, Claudius 28 (Latin, thelatinlibrary.com; trans. Thomson, Gutenberg 6400)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Acts): 24:6 ends at ekratēsamen; 24:7 absent; 24:8 opens ‘par’ hou dynēsē autos anakrinas’; 24:26 lacks ‘hopōs lysē auton’; loimos and oikoumenē in 24:5; hairesis in Acts 5:17; 15:5; 24:5, 14; 26:5; 28:22 (6x); hodos 24:14, 22; anastasis 24:15, 21; syneidēsis 24:16 (and 23:1 only in Acts); enkrateia 24:25 only in Acts; Nazōraios 13x in the NT (Matt 2:23; 26:71; Luke 18:37; John 18:5, 7; 19:19; Acts 2:22; 3:6; 4:10; 6:14; 22:8; 24:5; 26:9), plural of followers only at Acts 24:5.",
+      "VERIFIED (KJV/LDS text, showv.py): Acts 24:1–27; 5:17; 9:2; 12:1–2, 23; 15:5; 18:15; 21:28; 23:1, 6, 29; 25:1–7; 26:5; Romans 15:25–28; 1 Corinthians 16:1–4; John 5:29; D&C 76:17; Alma 10:31; 11:41–44; 34:32–35.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Acts 24 heading; footnotes 1a Acts 23:2; 6a Acts 21:28; 7a Acts 21:33; 14a Acts 28:23; 15a TG Resurrection; 16a TG Conscience; 17a 1 Cor 16:1, TG Almsgiving; 18a TG Purification; 21a Acts 23:6; 22a Acts 23:26; 25a GR self-control; 25b GR feared; 26a TG Bribe. No JST change in Acts 24. D&C 76 heading (Hiram, Ohio, 16 February 1832); Alma 11 ‘About 82 B.C.’; Alma 34 ‘About 74 B.C.’",
+      "VERIFIED (online texts, Dec 2026): Claudius letter lines 99–100 ‘kathaper koinēn teina tēs oikoumenēs noson exegeirontas’ (Oliver's text), dated year 2 of Claudius (AD 41), warning against bringing in Jews from Syria or Egypt; Ant. 20.7.1 (Drusilla given to Azizus of Emesa on his consent to be circumcised; Epiphanes refused), 20.7.2 (Felix ‘fell in love with her’; ‘Simon … a Jew … by birth a Cypriot … pretended to be a magician’; ‘to transgress the laws of her forefathers’; son Agrippa died at Vesuvius); 20.8.5 (Felix caught and put to death impostors and robbers every day; Eleazar son of Dineas sent bound to Rome; Doras bribed; robbers with daggers slew Jonathan; murder never avenged; killings at the festivals); 20.8.9 (principal Jews of Caesarea went to Rome to accuse Felix; saved by Pallas); JE ‘Drusilla’ (born 38; six at father's death; portraits carried into houses of ill-fame, Ant. 19.9.1; magician ‘Atomos’ or ‘Simon’; suggests she was present; Prosopographia note that Tacitus confounds two wives named Drusilla; signed G. S. Kr.); Tertullian Marc. 4.8 (‘whence the Jews also designate us, on that very account, Nazerenes’); Chrysostom Hom. 50 (‘with his praises seeks to gain the judge beforehand’; would have proclaimed him ‘a benefactor and saviour of the nation’; ‘Nazareth was a mean place’; ‘the adulation was rather in that speech of the orator’), Hom. 51 (nothing to amuse; righteousness and coming judgment; terrified the governor; ‘Observe his hardness of heart’; temperance vs. money; ‘she also longed for this’); Calvin on 24:24–25 (Drusilla daughter of Agrippa the elder, ch. 12; called for her sake; ‘rub Felix sore upon the gall’; given to filthy pleasure and riot; inexcusable); Tacitus Hist. 5.9 (‘per omnem saevitiam ac libidinem ius regium servili ingenio exercuit, Drusilla Cleopatrae et Antonii nepte’; Fyfe ‘wielding a king's authority with all the instincts of a slave’); Ann. 12.54 (‘iam pridem Iudaeae impositus et cuncta malefacta sibi impune ratus’; Cumanus Galilee, Felix Samaria; Quadratus; Cumanus condemned); Suetonius Claud. 28 (‘Felicem, quem cohortibus et alis provinciaeque Iudaeae praeposuit, trium reginarum maritum’).",
+      "SECONDARY ONLY: Epiphanius Panarion 29.1.3 and 29.6.2–5 read in F. Williams's translation as quoted on vridar.org, not in a full text; paraphrased, not quoted. The manuscript evidence for 24:6b–8a (absent from P74, Sinaiticus, Alexandrinus, Vaticanus; present in E, Ψ, many later witnesses and the Latin) is from standard apparatus summaries; the SBLGNT omission itself is verified. The dates AD 57 and AD 59/60 and the debate over Festus's arrival are standard reference datings. ‘London Papyrus 1912’ is P.Lond. 6.1912; the English rendering ‘a common sickness of the whole world’ is ours from the Greek, since the Loeb translation is post-1929. Tacitus's dates of composition and Suetonius's c. AD 120 are approximate standard dates. JE vol. 5 (1903) assumed for ‘Drusilla’ from the encyclopedia's alphabetical sequence.",
+      "CLASH CHECK (grep content/, Dec 2026): no content file uses Claudius's Letter to the Alexandrians, Ant. 20.7.1–2, 20.8.5 (Jonathan), 20.8.9, Tacitus Annals 12.54, Suetonius Claudius 28, Tertullian Marc. 4.8, Epiphanius Panarion 29 or Chrysostom Hom. 50–51 on Acts 24. 1-chronicles-016 uses Tacitus Histories 5.9 for Pompey in the temple; here the Felix sentence of the same chapter. matthew-007 and matthew-024 use Ant. 20.8.6 (the Egyptian), left to acts-021. john-009 uses Jerome Letter 112 and the Genizah ‘Nazarenes’ for the Birkat ha-minim, so neither is used here. john-005 is the main home for D&C 76:15–17 and John 5:29; here one clause and a cross-link, with Alma 11 as the new matter. luke-001 uses kratistos for Felix and Festus; not repeated. acts-008 is the main home for the Western text; here only the SBLGNT omission of 24:6b–8a in Historical Context."
+    ]
+  }
+}
