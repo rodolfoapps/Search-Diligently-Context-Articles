@@ -2,7 +2,7 @@
   "book": "2 Corinthians",
   "chapter": 1,
   "status": "draft",
-  "overview": "Paul and Timothy greet the church at Corinth and the saints of all Achaia. Paul then blesses God, the Father of mercies and God of all comfort, who comforts him in every trouble so that he can comfort others; his sufferings and his comfort both overflow to the Corinthians. He tells of a crisis in Asia so severe that he despaired of life and learned to trust the God who raises the dead. Then he turns to a sore point. He had planned to visit Corinth twice, on the way to Macedonia and back, and had not come. Was he fickle, saying yes and no at once? God's promises are yes in Christ, he answers; God has anointed and sealed his ministers, and Paul stayed away to spare the church.\n\nNotice how the defense of a travel plan turns into theology. The charge of saying “yea yea, and nay nay” (v. 17) leads Paul to the Son of God, in whom all God's promises are “yea” and to whom the church says “Amen” (vv. 19–20). His own reliability is made to rest on God's faithfulness.",
+  "overview": "Paul and Timothy greet the church at Corinth and the saints of Achaia. Paul blesses the Father of mercies and God of all comfort, who comforts him in every trouble so that he can comfort others. He tells of a crisis in Asia so severe that he despaired of life and learned to trust the God who raises the dead. Then a sore point: he had planned to visit Corinth twice, on the way to Macedonia and back, and had not come. Was he fickle? God's promises are yes in Christ, he answers; God has anointed and sealed his ministers, and Paul stayed away to spare the church.\n\nNotice how the defense of a travel plan turns into theology. The charge of saying “yea yea, and nay nay” (v. 17) leads Paul to the Son of God, in whom all God's promises are “yea” and to whom the church says “Amen” (vv. 19–20). His reliability rests on God's faithfulness.",
   "historicalContext": [
     {
       "label": "Author",
@@ -22,7 +22,7 @@
     },
     {
       "label": "First audience",
-      "text": "“The church of God which is at Corinth, with all the saints which are in all Achaia” (v. 1), the Roman province of southern Greece. Paul had founded the church with Silvanus (Silas) and Timothy (v. 19; Acts 18:5)."
+      "text": "The church at Corinth “with all the saints” of Achaia (v. 1), the Roman province of southern Greece. Paul had founded the church with Silvanus (Silas) and Timothy (v. 19; Acts 18:5)."
     },
     {
       "label": "Parallel accounts",
@@ -31,24 +31,69 @@
   ],
   "hermeneutics": "Paul's letters usually open with thanks: “I thank my God” (Romans 1:8; 1 Corinthians 1:4; Philippians 1:3). Here, as in Ephesians 1:3, he opens instead with a blessing, “Blessed be God” (v. 3), the Greek form of the Hebrew *barukh* that began Jewish prayers. The titles that follow have the same ring. “Father of mercies” is a Hebrew turn of phrase, and the God “which raiseth the dead” (v. 9) is the God of the second of the Eighteen Benedictions, said daily in the synagogue, which praises him as the one who revives the dead (see John 11). Paul tells a brush with death in the language of Jewish prayer.\n\nTwo words in vv. 21–22 come from commerce. In the Greek papyri of Egypt, *bebaioō*, “stablish,” is the seller's legal guarantee of a sale, and *arrabōn*, “earnest,” is the deposit that binds it. A woman selling a cow receives a thousand drachmas as earnest; a man pays a mouse-catcher eight drachmas in advance to catch mice while they are breeding. The word is Semitic, the same as Judah's “pledge” to Tamar (Genesis 38:17–20). A Corinthian would hear that God has paid the first instalment of what he promised, with the Spirit as the deposit.\n\nPaul's letters were read aloud to the gathered church, and the hearers answered “Amen” (1 Corinthians 14:16). Synagogues knew the custom well. The Talmud recalls the great synagogue of Alexandria, so large that an attendant stood on a wooden platform and waved a scarf at the end of each blessing so that the crowd would know when to answer “Amen” (b. Sukkah 51b). When Paul says the Amen to God's promises goes up “through him” (v. 20), he points to the Corinthians' own response in worship.",
   "breakdown": [
-    { "range": "1:1-2", "label": "Greeting from Paul and Timothy to Corinth and Achaia" },
-    { "range": "1:3-7", "label": "Blessed be the God of all comfort" },
-    { "range": "1:8-11", "label": "Trouble in Asia: the sentence of death, and deliverance" },
-    { "range": "1:12-14", "label": "A clear conscience and plain letters" },
-    { "range": "1:15-17", "label": "A double visit planned and given up" },
-    { "range": "1:18-22", "label": "Not yea and nay: God's promises sealed in Christ" },
-    { "range": "1:23-24", "label": "Staying away to spare them" },
-    { "range": "2:1-13", "label": "The sorrowful visit, the tearful letter, Troas", "overflow": true }
+    {
+      "range": "1:1-2",
+      "label": "Greeting from Paul and Timothy to Corinth and Achaia"
+    },
+    {
+      "range": "1:3-7",
+      "label": "Blessed be the God of all comfort"
+    },
+    {
+      "range": "1:8-11",
+      "label": "Trouble in Asia: the sentence of death, and deliverance"
+    },
+    {
+      "range": "1:12-14",
+      "label": "A clear conscience and plain letters"
+    },
+    {
+      "range": "1:15-17",
+      "label": "A double visit planned and given up"
+    },
+    {
+      "range": "1:18-22",
+      "label": "Not yea and nay: God's promises sealed in Christ"
+    },
+    {
+      "range": "1:23-24",
+      "label": "Staying away to spare them"
+    },
+    {
+      "range": "2:1-13",
+      "label": "The sorrowful visit, the tearful letter, Troas",
+      "overflow": true
+    }
   ],
   "structure": {
     "type": "sequence",
     "summary": "No strong pattern; the chapter moves in sequence, from a blessing for comfort to a defense of Paul's changed plans.",
     "rows": [
-      { "label": "1", "ref": "1:1-2", "text": "Greeting" },
-      { "label": "2", "ref": "1:3-11", "text": "Blessing: comfort in affliction, rescue in Asia" },
-      { "label": "3", "ref": "1:12-14", "text": "The theme: Paul's sincerity" },
-      { "label": "4", "ref": "1:15-22", "text": "The changed plan and God's yes" },
-      { "label": "5", "ref": "1:23-24", "text": "The real reason he stayed away" }
+      {
+        "label": "1",
+        "ref": "1:1-2",
+        "text": "Greeting"
+      },
+      {
+        "label": "2",
+        "ref": "1:3-11",
+        "text": "Blessing: comfort in affliction, rescue in Asia"
+      },
+      {
+        "label": "3",
+        "ref": "1:12-14",
+        "text": "The theme: Paul's sincerity"
+      },
+      {
+        "label": "4",
+        "ref": "1:15-22",
+        "text": "The changed plan and God's yes"
+      },
+      {
+        "label": "5",
+        "ref": "1:23-24",
+        "text": "The real reason he stayed away"
+      }
     ],
     "notes": [
       "**Comfort:** the noun *paraklēsis* comes six times and the verb four in vv. 3–7, ten in all; the KJV spreads them over “comfort” and “consolation.” Affliction (*thlipsis*) frames the passage (vv. 4, 8).",
@@ -75,14 +120,14 @@
       "group": "restoration",
       "source": "Book of Mormon, Alma 36 and 38",
       "date": "published 1830",
-      "text": "Alma's account to his son Helaman ends with rescue in three tenses, as in v. 10: God “has delivered me from prison, and from bonds, and from death,” Alma trusts in him, and “he will still deliver me.” To his son Shiblon he adds that as much as one trusts in God, so much will one be delivered out of trials and afflictions. Paul draws the same line from a past rescue to trust for the future.",
+      "text": "Alma's account to his son Helaman ends with rescue in three tenses, as in v. 10: God “has delivered me from prison, and from bonds, and from death,” Alma puts his trust in him, and God will deliver him still. To his son Shiblon he adds that as much as one trusts in God, so much will one be delivered out of trials and afflictions. Paul draws the same line from a past rescue to trust for the future.",
       "cite": "Alma 36:27; 38:5"
     },
     {
       "group": "restoration",
       "source": "Latter-day Saint edition",
       "date": "1979",
-      "text": "The chapter heading reads vv. 21–22 as “The Saints are sealed and given assurance by the Spirit in their hearts,” and the footnotes point to Topical Guide entries on anointing and sealing. In Latter-day Saint usage sealing by the Spirit calls up “the Holy Spirit of promise” (D&C 76:53), treated at Ephesians 1:13. On enduring the same sufferings (v. 6), the notes cite D&C 101:35, that those who suffer persecution and endure in faith will partake of glory.",
+      "text": "The chapter heading sums up vv. 21–22 as the Saints being sealed and given “assurance by the Spirit in their hearts,” and the footnotes point to Topical Guide entries on anointing and sealing. In Latter-day Saint usage, sealing by the Spirit calls up the Holy Spirit of promise (D&C 76:53), treated at Ephesians 1:13. On enduring the same sufferings (v. 6), the notes cite D&C 101:35: those who suffer persecution for Christ's name and endure in faith will partake of his glory.",
       "cite": "2 Corinthians 1 heading; 1:6b, 21a, 22a footnotes; D&C 63:20; 101:35; 76:53"
     },
     {
@@ -96,8 +141,15 @@
       "group": "jewish",
       "source": "Babylonian Talmud, Shabbat",
       "date": "c. AD 500 (compiled)",
-      "text": "Asked what “Amen” means, Rabbi Hanina answered that it stands for the words “God, faithful King” (*El Melekh ne'eman*). The same page rereads Isaiah 26:2, those “which keepeth the truth,” as those who say Amen. Paul makes the same link between God's faithfulness and the Amen: “as God is true” (v. 18; Greek “faithful”) leads to the Amen spoken through Christ (v. 20).",
+      "text": "Asked what “Amen” means, Rabbi Hanina answered that it stands for the words God, faithful King (*El Melekh ne'eman*). The same page rereads Isaiah 26:2, where the righteous keep faith, as those who answer Amen. Paul makes the same link between God's faithfulness and the Amen: “as God is true” (v. 18; Greek “faithful”) leads to the Amen spoken through Christ (v. 20).",
       "cite": "b. Shabbat 119b; also b. Sanhedrin 111a"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Against Marcion",
+      "date": "c. AD 207",
+      "text": "Marcion kept Paul's letters but taught that the God of Jesus was a higher god than the Creator of Israel. Tertullian answers with v. 3: the “Father of mercies” can only be the Creator, whom the prophets call gracious and plenteous in mercy. He points to the pardon of Nineveh, of Ahab and of David, and asks what mercy Marcion's god ever showed before his late appearance. The same chapter treats 4:4 (see Isaiah 14).",
+      "cite": "Against Marcion 5.11"
     },
     {
       "group": "early-christian",
@@ -110,8 +162,15 @@
       "group": "early-christian",
       "source": "John Chrysostom, Homily 3 on 2 Corinthians",
       "date": "c. AD 390s",
-      "text": "On vv. 18–19 he separates the two things Paul defends. The promise to visit was Paul's own and could change, but the preaching was God's and stays fixed, so the Corinthians need not fear for the gospel. On vv. 21–22 he says the Spirit anointed believers as “prophets and priests and kings,” the three offices anointed in old times, and that God gave an earnest so that they might have “a good hope of the whole as well.”",
+      "text": "On vv. 18–19 he separates the two things Paul defends. The promise to visit was Paul's own and could change, but the preaching was God's and stays fixed, so the Corinthians need not fear for the gospel. On vv. 21–22 he says the Spirit made believers at once “prophets and priests and kings,” the three offices anointed in old times, and that God named the Spirit an earnest so that they might hope for the whole of what was promised.",
       "cite": "Homilies on 2 Corinthians 3.4–5"
+    },
+    {
+      "group": "early-christian",
+      "source": "Ambrose, On the Mysteries",
+      "date": "c. AD 390",
+      "text": "Ambrose's instruction to the newly baptized at Milan reads vv. 21–22 as the rite that followed baptism. After the font, he reminds them, they received “the seal of the Spirit” with its sevenfold gifts from Isaiah 11:2. Then he paraphrases Paul in Trinitarian order: the Father sealed them, Christ the Lord strengthened them, and the earnest of the Spirit was given in their hearts, as they had heard in the reading from the Apostle.",
+      "cite": "On the Mysteries 7.42"
     },
     {
       "group": "early-christian",

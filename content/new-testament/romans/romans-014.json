@@ -25,29 +25,76 @@
       "text": "1 Corinthians 8–10 on food and a brother's conscience; Colossians 2:16 and Galatians 4:10 on days; Mark 7:19 on all foods made clean. Verse 11 quotes Isaiah 45:23 (see Isaiah 45). Restoration: JST Romans 14:15."
     }
   ],
-  "hermeneutics": "At Rome, a table without meat could be a sign of belonging. Josephus went to Rome about AD 64 to free some priests whom Felix had sent there in chains, and he praises them for keeping their piety by living on figs and nuts (Life 3). Seneca recalls that as a young man, early in Tiberius's reign, he gave up meat under the teaching of the Pythagorean Sotion. When foreign rites were being driven out of Rome, abstaining from certain meats was taken as proof of a strange cult, so his father had him stop (Letters 108.22; the expulsion of Egyptian and Jewish rites in AD 19 is in Tacitus, Annals 2.85). The one who “eateth herbs” (v. 2) need not hold that vegetables are holy. He may simply refuse meat he cannot trace, and his neighbours would notice.\n\nRomans also knew that some among them kept Jewish days. In a satire of about 35 BC Horace begs a friend to rescue him from a bore, and the friend refuses to talk business: today is the thirtieth sabbath, would Horace affront the circumcised Jews? When Horace says he has no such scruple, the friend answers that he is *paulo infirmior*, “a little weaker,” one of many (Satires 1.9.68–72). The scrupulous keeper of days could be called “weak” in a Roman street joke, the very word Paul uses (vv. 1–2).\n\nWine raised the same worry as meat. The Mishnah, compiled about AD 200, forbids Jews any benefit from Gentile wine because it may have been poured out to a god (m. Avodah Zarah 2:3), and Daniel refused the king's wine with his meat (Daniel 1:8). This explains why v. 21 adds wine to flesh.",
+  "hermeneutics": "At Rome, a table without meat could be a sign of belonging. Josephus went to Rome about AD 64 to free some priests whom Felix had sent there in chains, and he praises them for keeping their piety by living on figs and nuts (Life 3). Seneca recalls that as a young man, early in Tiberius's reign, he gave up meat under the teaching of the Pythagorean Sotion. When foreign rites were being driven out of Rome, abstaining from certain meats was taken as proof of a strange cult, so his father had him stop (Letters 108.22; the expulsion of Egyptian and Jewish rites in AD 19 is in Tacitus, Annals 2.85). The one who “eateth herbs” (v. 2) need not hold that vegetables are holy. He may simply refuse meat he cannot trace, and his neighbours would notice.\n\nRomans also knew that some among them kept Jewish days. In a satire of about 35 BC Horace begs a friend to rescue him from a bore, and the friend refuses to talk business: today is the thirtieth sabbath, would Horace affront the circumcised Jews? When Horace says he has no such scruple, the friend answers that he is *paulo infirmior*, “a little weaker,” one of many (Satires 1.9.68–72). The scrupulous keeper of days could be called “weak” in a Roman street joke, in the Latin counterpart of Paul's word (vv. 1–2).\n\nWine raised the same worry as meat. The Mishnah, compiled about AD 200, forbids Jews any benefit from Gentile wine because it may have been poured out to a god (m. Avodah Zarah 2:3), and Daniel refused the king's wine with his meat (Daniel 1:8). This explains why v. 21 adds wine to flesh.",
   "breakdown": [
-    { "range": "14:1-4", "label": "Receive the weak; judge not another's servant" },
-    { "range": "14:5-6", "label": "One day above another: each to the Lord" },
-    { "range": "14:7-9", "label": "Living or dying, we are the Lord's" },
-    { "range": "14:10-12", "label": "All before the judgment seat; every knee shall bow" },
-    { "range": "14:13-16", "label": "No stumblingblock: nothing unclean of itself" },
-    { "range": "14:17-21", "label": "The kingdom not meat and drink; things for peace" },
-    { "range": "14:22-23", "label": "Faith before God; whatever is not of faith is sin" }
+    {
+      "range": "14:1-4",
+      "label": "Receive the weak; judge not another's servant"
+    },
+    {
+      "range": "14:5-6",
+      "label": "One day above another: each to the Lord"
+    },
+    {
+      "range": "14:7-9",
+      "label": "Living or dying, we are the Lord's"
+    },
+    {
+      "range": "14:10-12",
+      "label": "All before the judgment seat; every knee shall bow"
+    },
+    {
+      "range": "14:13-16",
+      "label": "No stumblingblock: nothing unclean of itself"
+    },
+    {
+      "range": "14:17-21",
+      "label": "The kingdom not meat and drink; things for peace"
+    },
+    {
+      "range": "14:22-23",
+      "label": "Faith before God; whatever is not of faith is sin"
+    }
   ],
   "structure": {
     "type": "inclusio",
     "summary": "Inclusio: faith and the root *diakrin-* frame the chapter (vv. 1, 23); between them the argument moves in sequence.",
     "frame": {
-      "open": { "ref": "14:1", "text": "Weak in the faith; not for doubtful disputations (*diakriseis*)" },
-      "close": { "ref": "14:23", "text": "He that doubteth (*diakrinomenos*) eateth not of faith" }
+      "open": {
+        "ref": "14:1",
+        "text": "Weak in the faith; not for doubtful disputations (*diakriseis*)"
+      },
+      "close": {
+        "ref": "14:23",
+        "text": "He that doubteth (*diakrinomenos*) eateth not of faith"
+      }
     },
     "rows": [
-      { "label": "A", "ref": "14:2-4", "text": "Food: neither despise nor judge" },
-      { "label": "B", "ref": "14:5-9", "text": "Days: all done to the Lord" },
-      { "label": "C", "ref": "14:10-12", "text": "The judgment seat: each gives account" },
-      { "label": "D", "ref": "14:13-21", "text": "No stumblingblock: the kingdom is not food" },
-      { "label": "E", "ref": "14:22", "text": "Faith kept before God" }
+      {
+        "label": "A",
+        "ref": "14:2-4",
+        "text": "Food: neither despise nor judge"
+      },
+      {
+        "label": "B",
+        "ref": "14:5-9",
+        "text": "Days: all done to the Lord"
+      },
+      {
+        "label": "C",
+        "ref": "14:10-12",
+        "text": "The judgment seat: each gives account"
+      },
+      {
+        "label": "D",
+        "ref": "14:13-21",
+        "text": "No stumblingblock: the kingdom is not food"
+      },
+      {
+        "label": "E",
+        "ref": "14:22",
+        "text": "Faith kept before God"
+      }
     ],
     "notes": [
       "**Judging:** *krinō* comes eight times (vv. 3, 4, 5 twice, 10, 13 twice, 22). The KJV renders it “judge,” “esteemeth” (v. 5) and “condemneth” (v. 22), and v. 13 plays on it: judge one another no more, but judge this instead.",
@@ -142,6 +189,20 @@
     }
   ],
   "review": {
-    "sources": []
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book Rom",
+      "Latter-day Saint edition, Romans 14 heading and footnotes (churchofjesuschrist.org, Dec 2026)",
+      "Josephus, Life 3 (Whiston, Project Gutenberg 2846); Seneca, Moral Letters 108 (Gummere, Wikisource); Tacitus, Annals 2.85 (Wikisource); Horace, Satires 1.9 (Latin, thelatinlibrary.com); m. Avodah Zarah 2:3 (Sefaria)",
+      "2 Maccabees 5 (KJV Apocrypha, Project Gutenberg 124); Philo, On the Contemplative Life 73–74 (Yonge, earlyjewishwritings.com book34); M. D. Nanos, The Mystery of Romans (Fortress, 1996), via secondary summaries",
+      "Chrysostom, Homily 25 on Romans (newadvent 210225); Augustine, Confessions 8.12.30 (newadvent 110108); Tertullian, On Fasting 15 (ANF 4, newadvent 0408); Aquinas, Summa Theologiae I–II q. 19 a. 5 (newadvent 2019); Calvin, Institutes 3.19.11 (Beveridge, ccel institutes.v.xx)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Rom): κρίνω 8x (14:3, 4, 5 twice, 10, 13 twice, 22); κύριος 10x (14:4 twice, 6 three times, 8 three times, 11, 14), six in vv. 6–8; ἐσθίω 13x in 14:2–23 (incl. φαγεῖν, φάγῃ); ζάω 7x (14:7, 8 three times, 9 twice, 11); ἀποθνῄσκω 6x (14:7, 8 three times, 9, 15); πίστις 14:1, 22, 23 (2x); διάκρισις 14:1 and διακρίνω 14:23 (the frame); προσλαμβάνομαι 14:1, 3; 15:7 (2x); ἀσθενέω 14:1, 2, 21; SBL 14:6 lacks the KJV's ‘he that regardeth not the day…’ clause; 14:9 ἀπέθανεν καὶ ἔζησεν; 14:10 βήματι τοῦ θεοῦ; 14:4 SBL ὁ κύριος (KJV ‘God’).",
+      "VERIFIED (KJV/LDS text, showv.py): Romans 14:1–23; 13:10; 15:1, 7–9; 1 Corinthians 8:13; Colossians 2:16; Galatians 4:10; Mark 7:19; Isaiah 45:23; Daniel 1:8, 12; Luke 20:38; D&C 42:44–46; 89:2–3; Alma 39:11.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Avoid quarreling about opinions…—Every knee will bow to Christ—…’; footnotes 2a GR vegetables; 8a D&C 42:44 (44–47); 63:49; 9b Luke 20:38; TG Genealogy and Temple Work; Salvation for the Dead; 11a Isa 45:23; Philip 2:10; 13a Lev 19:14; 1 Cor 8:9…; Alma 39:11; 14a GR ceremonially unclean; 15a ‘JST Rom. 14:15 … thou walkest not charitably if thou eatest. Therefore destroy not him with thy meat …’. D&C 89 is not footnoted here; labelled a thematic link.",
+      "VERIFIED (online primary texts, Dec 2026): Josephus Life 3 (priests sent bound to Rome by Felix; ‘supported themselves with figs and nuts’; twenty-sixth year); Seneca Ep. 108.17–22 (Sotion, Pythagoras, Sextius; abstained a year; early reign of Tiberius; foreign rites; abstinence from certain animal food ‘set down as a proof of interest in the strange cult’; father's request); Annals 2.85 (Egyptian and Jewish worship expelled); Horace Sat. 1.9.68–72 (‘hodie tricensima sabbata: vin tu curtis Iudaeis oppedere?’; ‘nulla mihi religio est’; ‘sum paulo infirmior, unus multorum’; translation ours); m. Avodah Zarah 2:3 (gentiles' wine forbidden, including benefit); 2 Macc 5:27 (‘lest they should be partakers of the pollution’); Philo Contempl. 73–74 (no wine, ‘nothing which has blood’, bread, salt, hyssop; wine the medicine of folly); Chrysostom Hom. 25 (believing Jews abstained from all flesh so their avoiding swine's flesh would look like a fast; rebukes the strong while aiming at the weak); Confessions 8.12.30 (Alypius read on, ‘Him that is weak in the faith, receive’, applied it to himself); Tertullian Jejun. 15 (keys of the meat-market; kingdom not in the meat-market; Rom 14:20–21, 2–3, 6, 17); Aquinas ST I–II 19.5 sed contra (Rom 14:23 ‘All that is not of faith—i.e. all that is against conscience—is sin’; erring conscience binds); Calvin Inst. 3.19.11 (offense of the weak vs of Pharisees; quotes Rom 14:1, 13).",
+      "VERIFIED (secondary only): Nanos's thesis (weak = non-Christ-believing Jews in Roman synagogues; Gentile believers asked to keep Jewish custom) from reviews and summaries, not the book; Nanos as a Jewish scholar; Horace Satire 1.9 date (c. 35 BC); the doxology after 14:23 in many (mostly Byzantine) manuscripts (left to romans-016); Tertullian's date and Montanist context; Aquinas date; 2 Maccabees date; Philo's dates.",
+      "CLASH CHECK (grep content/, Dec 2026, re-run after other drafts appeared): 1-corinthians-008 (another writer) uses m. Avodah Zarah 2:3 for meat going into and out of an idol house; here only the same mishnah's ban on gentile wine, for v. 21. leviticus-011 uses D&C 49 and 89:12–13, 18–21, Aristeas, 2 Macc 6:18–20, Philo Spec. 4; daniel-001 uses D&C 89:14, 18–19; here only D&C 89:2–3 (the preface on the weak), 2 Macc 5:27 and Philo Contempl. 73–74, with pointers. numbers-019 uses Yohanan ben Zakkai's ‘the dead do not defile’ (Numbers Rabbah 19:8), so it is not used for v. 14. acts-025 uses Josephus Life 3 for Felix sending priests to Caesar; here only its figs-and-nuts detail. acts-010 and acts-015 use Juvenal 14 and Against Apion 2.40; not used. john-011 uses D&C 42:44 for a different point (footnote only here). isaiah-045 notes Romans 14:11; not repeated beyond the pointer. Alypius (Confessions 8.12.30) is used here and romans-013 has 8.12.29, the conversion itself, so the two entries do not repeat. No other file uses Seneca Ep. 108.22, Horace Sat. 1.9, Chrysostom Hom. 25, Tertullian Jejun. 15, Aquinas I–II 19.5, Calvin Inst. 3.19 or Nanos."
+    ]
   }
 }

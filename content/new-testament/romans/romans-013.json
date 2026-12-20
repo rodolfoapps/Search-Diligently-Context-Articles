@@ -27,20 +27,50 @@
   ],
   "hermeneutics": "Taxes were a live complaint in Rome when this letter arrived. Tacitus reports that in AD 58 the people protested so often against the greed of the tax companies that Nero thought of abolishing all indirect taxes. The senators talked him out of it, warning that the empire would fall apart, and he ordered the rules for each tax, until then kept secret, to be posted publicly (Annals 13.50–51). Paul names both kinds of levy: “tribute” (*phoros*), the direct tax on provincials and their land, and “custom” (*telos*), the duties and tolls the companies collected (v. 7). His counsel to pay both, “for conscience sake,” would not have sounded abstract in a city arguing about exactly these charges.\n\nThe language of a ruler chosen by heaven and bearing the sword was also the court's own. About AD 55–56 Nero's tutor Seneca wrote a treatise for the young emperor, On Clemency, and opened it with Nero speaking to himself: he has been chosen to do the office of a god on earth and is the arbiter of life and death, with thousands of swords drawn at his nod, while his own sword stays sheathed (1.1.2–4). Paul too calls the ruler God's servant who “beareth not the sword in vain” (v. 4). The difference lies in who stands above whom. For Seneca the emperor answers to his own clemency. For Paul the ruler is a *diakonos*, a servant of God for the good of the governed, and punishes evil as God's agent.",
   "breakdown": [
-    { "range": "13:1-2", "label": "Every soul subject: authority ordained of God" },
-    { "range": "13:3-5", "label": "The ruler as God's minister, bearing the sword" },
-    { "range": "13:6-7", "label": "Pay tribute and custom; render all their dues" },
-    { "range": "13:8-10", "label": "Owe nothing but love: the law fulfilled" },
-    { "range": "13:11-12", "label": "Wake up: the night far spent, the day at hand" },
-    { "range": "13:13-14", "label": "Walk honestly; put on the Lord Jesus Christ" }
+    {
+      "range": "13:1-2",
+      "label": "Every soul subject: authority ordained of God"
+    },
+    {
+      "range": "13:3-5",
+      "label": "The ruler as God's minister, bearing the sword"
+    },
+    {
+      "range": "13:6-7",
+      "label": "Pay tribute and custom; render all their dues"
+    },
+    {
+      "range": "13:8-10",
+      "label": "Owe nothing but love: the law fulfilled"
+    },
+    {
+      "range": "13:11-12",
+      "label": "Wake up: the night far spent, the day at hand"
+    },
+    {
+      "range": "13:13-14",
+      "label": "Walk honestly; put on the Lord Jesus Christ"
+    }
   ],
   "structure": {
     "type": "sequence",
     "summary": "No strong pattern; the chapter moves in sequence from the authorities to the debt of love and the coming day.",
     "rows": [
-      { "label": "1", "ref": "13:1-7", "text": "Subject to the authorities, paying what is due" },
-      { "label": "2", "ref": "13:8-10", "text": "Love, the debt that fulfils the law" },
-      { "label": "3", "ref": "13:11-14", "text": "The night far spent: dressing for the day" }
+      {
+        "label": "1",
+        "ref": "13:1-7",
+        "text": "Subject to the authorities, paying what is due"
+      },
+      {
+        "label": "2",
+        "ref": "13:8-10",
+        "text": "Love, the debt that fulfils the law"
+      },
+      {
+        "label": "3",
+        "ref": "13:11-14",
+        "text": "The night far spent: dressing for the day"
+      }
     ],
     "notes": [
       "**Order:** words built on *tass-*, “arrange,” come five times in vv. 1–5: be subject (vv. 1, 5), ordained (v. 1), resist and ordinance (v. 2). God (*theos*) appears six times in vv. 1–6 and nowhere else in the chapter.",
@@ -135,6 +165,21 @@
     }
   ],
   "review": {
-    "sources": []
+    "sources": [
+      "KJV and Latter-day Saint scripture via scripts/tools/showv.py; SBL Greek New Testament (MorphGNT) via scripts/tools/grk.py --book Rom",
+      "Latter-day Saint edition, Romans 13 heading, footnotes and JST Romans 13 appendix (churchofjesuschrist.org, Dec 2026); D&C 134 heading",
+      "Tacitus, Annals 13.50–51 and 2.85 (Church and Brodribb, Wikisource); Seneca, On Clemency 1.1.2–4 (Stewart 1889, Project Gutenberg 64576)",
+      "Wisdom of Solomon 6 (KJV Apocrypha, Project Gutenberg 124); Josephus, Jewish War 2.8.7 (Whiston, Project Gutenberg 2850); b. Bava Kamma 113a, b. Nedarim 28a (Sefaria, William Davidson ed.)",
+      "Irenaeus, Against Heresies 5.24 (ANF 1, newadvent 0103524); Chrysostom, Homily 23 on Romans (newadvent 210223); Augustine, Confessions 8.12 (NPNF 1.1, newadvent 110108)",
+      "Luther, Temporal Authority (1523) via university and LCMS/ELCA summaries; Calvin, Institutes 4.20.31 (Beveridge, ccel institutes.vi.xxi); Mayhew, Discourse (1750), teachingamericanhistory.org text"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Rom): θεός 6x in 13:1–6 (13:1 twice, 2, 4 twice, 6), none in 13:7–14; tass- words: ὑποτάσσω 13:1, 5; τάσσω 13:1; ἀντιτάσσομαι 13:2; διαταγή 13:2 (five); ἐξουσία 13:1 (2x), 2, 3; διάκονος 13:4 (2x); λειτουργός 13:6; φόρος 13:6, 7 (2x); τέλος 13:7 (2x); ὀφειλή 13:7, ὀφείλω 13:8; ἀγαπάω 13:8 (2x), 9; ἀγάπη 13:10 (2x); πληρόω 13:8, πλήρωμα 13:10; ἐνδύω 13:12, 14; SBL 13:9 lacks ‘Thou shalt not bear false witness’.",
+      "VERIFIED (KJV/LDS text, showv.py): Romans 13:1–14; 16:3, 22; Acts 18:2; 1 Peter 2:13–17; Titus 3:1; Matthew 22:21; Galatians 3:27; 5:14; Leviticus 19:18; 1 Thessalonians 5:5–8; Ephesians 6:11–17; D&C 134:5–6; 58:21–22; Articles of Faith 1:12.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): heading ‘Paul counsels, Be subject unto God’s ministers…’; footnotes 1a GR be submissive, render obedience; D&C 58:22; 1b GR authorities; 1c John 19:11; 1d ‘JST Rom. 13:1 … in the church but of God …’; 4a GR a servant; 6a JST Rom. 13:6–7 (Appendix); 7a D&C 134:6; 12a John 9:4; Alma 34:31; 12c Isa 59:17 … D&C 27:15; 14a Gal 3:27. JST appendix 13:6–7: ‘pay ye your consecrations also unto them… But first, render to all their dues… that your consecrations may be done in fear of him to whom fear belongs’. D&C 134 heading: adopted by unanimous vote at a general assembly at Kirtland, 17 August 1835, for the first edition.",
+      "VERIFIED (online primary texts, Dec 2026): Annals 13.50–51 (repeated demands against the revenue collectors; Nero considered repealing all indirect taxes; senators: dissolution of the empire; regulations hitherto kept secret to be published); Annals 2.85 (expelling Egyptian and Jewish worship; 4,000 freedmen to Sardinia); De Clementia 1.1.2–4 (‘chosen… to perform the office of a god upon earth’; ‘arbiter of life and death’; thousands of swords; ‘My sword is sheathed’); Wisdom 6:3 (‘power is given you of the Lord, and sovereignty from the Highest’), 6:4 ‘ministers of his kingdom’, 6:5; War 2.8.7 (‘ever show fidelity to all men, and especially to those in authority, because no one obtains the government without God's assistance’; not to abuse authority); b. Bava Kamma 113a and b. Nedarim 28a (Shmuel: the law of the kingdom is the law; limited to a collector without fixed limit/self-appointed); Irenaeus AH 5.24.1–2 (not angelical powers but human authorities, shown by ‘pay tribute’; fear of man imposed; dread of the sword); Chrysostom Hom. 23 (apostle, evangelist, prophet, priests and monks; ‘is every ruler then elected by God? This I do not say’; ‘the thing in itself’; people swaying like waves; ‘no ruler’ vs ‘no power’); Confessions 8.12.29–30 (fig tree; ‘Take up and read; take up and read’; Rom 13:13–14; ‘No further would I read’; Alypius and Rom 14:1); Calvin Inst. 4.20.31 (private men obey and suffer; ephors, tribunes, demarchs; ‘fraudulently betray the liberty of the people… by the ordinance of God… its appointed guardians’); Mayhew (‘conclude only in favor of submission to such rulers as he himself describes’; ‘Common tyrants, and public oppressors, are not entitled to obedience…’; hundredth anniversary of Charles I's execution).",
+      "VERIFIED (secondary only): AD 58 for Annals 13.50 (consular year of 13.34ff.); phoros as direct tribute and telos as indirect customs (standard lexica); De Clementia's date AD 55–56; Luther's Temporal Authority (opening with Romans 13 and 1 Peter 2; limit to outward things; no authority over souls) from summaries, not the Luther's Works text; Mayhew sermon's wide circulation before the Revolution; Samuel's 3rd-century date; Nero's persecution AD 64; Wentworth letter date (1842; standard, also in acts-002/-014).",
+      "CLASH CHECK (grep content/, Dec 2026, re-run after other Romans drafts appeared): matthew-022 already uses D&C 58:21–22 with the twelfth Article of Faith for the tribute question, so the Article is given here in one clause beside the unused D&C 134:5–6 (the edition's footnote to 13:7) and points to Matthew 22; acts-025, jeremiah-027, ezra-007 and micah-004 use D&C 134:1, 3, 4, 7, 10, not 134:5–6. jeremiah-029 uses m. Avot 3:2 (pray for the government), so it is only a pointer here. ecclesiastes-008 cites Romans 13:1 through Jerome on Ecclesiastes; acts-013 uses Confessions 8.4.9 (Paul's name), not 8.12. matthew-022 has the denarius and Caesar; not repeated. No other file uses Annals 13.50–51, De Clementia, Wisdom 6:3–5, War 2.8.7, Bava Kamma 113a / Nedarim 28a, Irenaeus AH 5.24, Chrysostom Hom. 23, Luther 1523, Calvin Inst. 4.20.31 or Mayhew. Suetonius, Claudius 25.4 is left to acts-018 (Historical Context points there)."
+    ]
   }
 }
