@@ -1,0 +1,834 @@
+{
+  "book": "Colossians",
+  "outline": {
+    "sections": [
+      {
+        "id": "supremacy",
+        "title": "The supremacy of Christ",
+        "range": "1:1-2:23",
+        "subsections": [
+          {
+            "id": "hymn",
+            "title": "Thanksgiving and the Christ hymn",
+            "range": "1:1-1:29"
+          },
+          {
+            "id": "fulness",
+            "title": "The fulness of God and false teaching",
+            "range": "2:1-2:23"
+          }
+        ]
+      },
+      {
+        "id": "new-life",
+        "title": "The new life",
+        "range": "3:1-4:18",
+        "subsections": [
+          {
+            "id": "things-above",
+            "title": "Things above; the household",
+            "range": "3:1-4:1"
+          },
+          {
+            "id": "closing",
+            "title": "Prayer, messengers and greetings",
+            "range": "4:2-4:18"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Paul and Timothy write to believers at Colosse whom Paul has never met. He gives thanks for the faith, love and hope they learned from Epaphras, and prays that they may be filled with the knowledge of God's will and walk worthy of the Lord. The prayer turns into praise of the Son: the image of the invisible God, firstborn of every creature, in whom all things were created and hold together; head of the church, firstborn from the dead, through whom God reconciles all things by the blood of his cross. Paul then turns to his readers, once enemies and now reconciled, and to his own sufferings and preaching of the mystery, “Christ in you, the hope of glory.”\n\nNotice the title “firstborn” used twice (vv. 15, 18). The same word names the Son's place over creation and his rising from the dead, so the passage moves from the making of the world to its remaking.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, with “Timotheus our brother” (v. 1). Tradition and Latter-day Saint readers take Paul as the author; many scholars think a follower wrote in his name (see Ephesians 1)."
+        },
+        {
+          "label": "Date written",
+          "text": "Paul writes in bonds (4:3, 18), traditionally from Rome about AD 60–62, as the Latter-day Saint Bible Dictionary also holds. Others propose Ephesus; scholars who doubt Paul's authorship date it after his death."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL Greek text lacks “and the Lord Jesus Christ” (v. 2) and “through his blood” (v. 14). The Joseph Smith Translation reads “as in all generations of the world” in v. 6."
+        },
+        {
+          "label": "First audience",
+          "text": "“Saints and faithful brethren” at Colosse in the Lycus valley of Phrygia, near Laodicea and Hierapolis (4:13). Paul had not visited them (2:1); Epaphras had taught them (v. 7)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Philippians 2:6–11, the other Christ hymn in Paul's letters (see Philippians 2); John 1:1–3 and Hebrews 1:2–3 on the Son as maker of all things. Restoration: D&C 93:21–22; 88:13; Moses 1:32–33."
+        }
+      ],
+      "hermeneutics": "Jewish teachers in the Greek world had already given titles like these to God's Wisdom and Word. Philo of Alexandria, a contemporary of Paul, says Moses called the heavenly wisdom by many names: “the beginning, and the image, and the sight of God” (Allegorical Interpretation 1.43). Elsewhere he calls the Word God's firstborn (see John 1). Two of the hymn's titles, image (v. 15) and beginning (v. 18), stand side by side in Philo's list. What no Wisdom text says is the hymn's second use of firstborn, “from the dead.”\n\nJewish writings of the period filled the heavens with ranks of unseen powers. The Testament of Levi places “thrones, dominions” in one of the upper heavens, where hymns are always offered to God (3:8), and 2 Enoch sees in the seventh heaven archangels, dominions, orders and governments, cherubim, seraphim and thrones (20:1); the dates of both books are debated. Readers who knew such lists would hear v. 16 naming the highest of them and saying they were created in the Son and for him. Chapter 2 builds on this when it calls Christ the head of all principality and power (2:10) and warns against worshipping angels (2:18).\n\nGreek philosophers named the causes of things with prepositions. Seneca, writing in Paul's lifetime, reports Plato's five causes in Latin phrases: that out of which, by which, in which, according to which and for the sake of which a thing is made, and applies them to the universe, whose maker is God (Moral Letters 65.8–10). The hymn gives the Son several of these roles: all things were created in him, through him and for him, and in him they hold together (vv. 16–17). Then it says the same one made peace “through the blood of his cross” (v. 20), something no account of causes could say. For the Stoic formula behind Romans 11:36, see Romans 11.",
+      "breakdown": [
+        {
+          "range": "1:1-2",
+          "label": "Greeting from Paul and Timothy to Colosse"
+        },
+        {
+          "range": "1:3-8",
+          "label": "Thanksgiving: faith, love, hope, and Epaphras"
+        },
+        {
+          "range": "1:9-14",
+          "label": "Prayer: knowledge, a worthy walk, the Son's kingdom"
+        },
+        {
+          "range": "1:15-17",
+          "label": "The Son: image of God, firstborn of creation"
+        },
+        {
+          "range": "1:18-20",
+          "label": "The Son: head, firstborn from the dead, reconciler"
+        },
+        {
+          "range": "1:21-23",
+          "label": "You, once alienated, now reconciled"
+        },
+        {
+          "range": "1:24-29",
+          "label": "Paul's sufferings and the mystery: Christ in you"
+        },
+        {
+          "range": "2:1-5",
+          "label": "Paul's conflict for Colosse and Laodicea",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: the two stanzas of the hymn (vv. 15–16 and 18b–20) answer each other line by line around a short bridge (vv. 17–18a). Not a chiasm.",
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "1:15",
+              "text": "Who is the image of the invisible God"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "1:18",
+              "text": "Who is the beginning"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "1:15",
+              "text": "Firstborn of every creature"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "1:18",
+              "text": "Firstborn from the dead"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "1:16",
+              "text": "For in him were all things created"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "1:19",
+              "text": "For in him all fulness should dwell"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "1:16",
+              "text": "Things in heaven and in earth"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "1:20",
+              "text": "Things in earth or in heaven"
+            }
+          },
+          {
+            "left": {
+              "label": "E",
+              "ref": "1:16",
+              "text": "All things through him and for him"
+            },
+            "right": {
+              "label": "E′",
+              "ref": "1:20",
+              "text": "Through him to reconcile all things to himself"
+            }
+          }
+        ],
+        "notes": [
+          "**The bridge:** “he is before all things” and “he is the head of the body” (vv. 17–18a) join creation to the church. Many scholars read vv. 15–20 as a hymn, though they divide its lines in different ways.",
+          "**All:** in the SBL Greek text *pas* comes eight times in vv. 15–20, and *ta panta*, “all things,” sits in both stanzas (vv. 16, 20). Heaven and earth in v. 16 become earth and heaven in v. 20.",
+          "**In him:** the first “by him” of v. 16 is *en autō*, “in him,” the phrase that opens the second stanza's C′ line (v. 19).",
+          "**Every man:** after the hymn's “all things,” Paul's own ministry is to “every man,” three times in v. 28."
+        ]
+      },
+      "unit": {
+        "current": "hymn",
+        "notes": [
+          "Chapter 1 is the letter's thanksgiving and its doctrinal ground. Paul's account of his labour (vv. 24–29) runs into 2:1–5, where his “conflict” for those who have not seen his face introduces the warnings of chapter 2. Two of the hymn's words return there: fulness (2:9) and head (2:10, 19).",
+          "**Looking back:** John 1:1–3 makes the Word the maker of all things (see John 1), and Philippians 2:6–11 is Paul's other Christ hymn (see Philippians 2). **Looking forward:** Ephesians 1:22–23 calls the church his body, “the fulness of him that filleth all in all.”"
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary; Doctrine and Covenants 93",
+          "date": "1979; revealed 1833",
+          "text": "The Latter-day Saint Bible Dictionary cites vv. 13–18 for the teaching that Jesus is the firstborn of the Father's spirit children, the Only Begotten in the flesh, and the first to rise from the dead. In D&C 93 the Lord says, “I was in the beginning with the Father, and am the Firstborn,” and those begotten through him form the church of the Firstborn (vv. 21–22). The revelation thus joins the hymn's two titles, firstborn of creation and head of the church. Psalm 89 uses D&C 93:21 for the psalm's firstborn king.",
+          "cite": "Bible Dictionary, “Firstborn”; D&C 93:21–22; Colossians 1 heading"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 88",
+          "date": "revealed 1832–33",
+          "text": "On v. 17, where all things consist by the Son, the Latter-day Saint edition's footnote points to D&C 88:13. There the light of Christ is in all things and gives life to all things, “the law by which all things are governed.” The revelation reads the hymn's holding-together as light that proceeds from God's presence to fill the immensity of space (88:12), so that sun, moon and stars and the understanding of human beings are lit by the same power (88:7–11).",
+          "cite": "Colossians 1:17, footnote a; D&C 88:6–13"
+        },
+        {
+          "group": "restoration",
+          "source": "Moses 1; Latter-day Saint edition",
+          "date": "revealed 1830; 1979",
+          "text": "Moses' vision says what v. 16 says, with a wider horizon. God has created worlds without number, and “by the Son I created them, which is mine Only Begotten” (Moses 1:33). The edition's footnotes on v. 16 point to the Topical Guide's entries on Creation and on Jesus Christ as Creator; D&C 76:24 uses prepositions of the same kind (see 1 Corinthians 8).",
+          "cite": "Moses 1:32–33; Colossians 1:16, footnotes b, d; D&C 76:24"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation; Moses 5",
+          "date": "early 1830s",
+          "text": "The Joseph Smith Translation of v. 6 adds that the gospel has come to the Colossians as it has come in all generations of the world. Latter-day Saints read the change beside Moses 5:58–59, where the gospel “began to be preached, from the beginning” by holy angels and by God's own voice. The hymn's claim that the Son stands before all things (v. 17) thus has a counterpart in a gospel that is as old as the world. For the footnotes that read the “form of God” as bodily, see Philippians 2.",
+          "cite": "Colossians 1:6, footnote a; JST Colossians 1:6; Moses 5:58–59"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Marcion kept Colossians in his collection of Paul's letters, and Tertullian answers him from it. Christ is the image of the invisible God, he says, because the Son was the one seen whenever God appeared to men in ancient times, while the Father remained unseen (Exodus 33:20). If Christ were not the first-begotten by whom all things were made, Paul could not have written v. 16, so the Creator and the Father of Christ are one God.",
+          "cite": "Against Marcion 5.19"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen, On First Principles",
+          "date": "c. AD 220–230",
+          "text": "Origen draws another conclusion from the same words. Paul does not say a God invisible to sinners, he argues, but simply “the invisible God,” so God is invisible by nature and has no body. The Son is his image as Seth was the image of Adam (Genesis 5:3), sharing his nature, and his begetting is as eternal as brightness from the sun. Tertullian, Origen and the Latter-day Saint footnotes take three different readings from the one word image.",
+          "cite": "On First Principles 1.1.8; 1.2.4, 6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Athanasius, Discourses Against the Arians",
+          "date": "c. AD 340",
+          "text": "In the Arian controversy v. 15 became a proof text. If he is firstborn of all creation, the Arians said, he is one of the creation. Athanasius answered that Paul did not write “first-born above the rest of the creatures” but of the whole creation, setting him apart from it, and that the reason follows in v. 16: all things were created in him. The Son is Only-begotten by nature and Firstborn because of his condescension to the creation (see Proverbs 8 for the same quarrel over “created me”).",
+          "cite": "Discourses Against the Arians 2.62–63"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Colossians",
+          "date": "c. AD 400",
+          "text": "Chrysostom answers the same objection more briefly: Paul said not first created but firstborn. On v. 18 he reads “the firstborn from the dead” as the firstfruits of the resurrection, the first to rise, which shows that the rest will rise also. As Christ is first of creation, he adds, so he is first of the church and of the human race.",
+          "cite": "Homilies on Colossians 3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Thomas Aquinas (Supplement); John Calvin",
+          "date": "after 1274; 1548",
+          "text": "Verse 24, where Paul fills up what is behind of Christ's afflictions, entered the debate over indulgences. The Supplement to Aquinas's Summa, compiled from his writings after his death, cites it to show that the saints suffered for the whole church, so that their merits are a common store from which remission may be granted. Calvin's commentary rejects this: Paul's sufferings help the church by confirming the gospel, and the blood of martyrs is never joined to Christ's as an expiation.",
+          "cite": "Summa Theologiae, Supplement q. 25 a. 1; Calvin, Commentary on Colossians 1:24"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Paul tells the Colossians and Laodiceans of his struggle for churches he has never seen, that they may know the mystery of God in Christ, in whom all treasures of wisdom are hid. He urges them to walk in Christ as they received him and warns against a philosophy built on human tradition and “the rudiments of the world.” In Christ the fulness of the Godhead dwells bodily; in him they were circumcised without hands and buried and raised in baptism, and God has forgiven them, nailing the handwriting against them to the cross. So no one should judge them over food, holy days or sabbaths, or rob them of their prize through angel worship and rules of “touch not; taste not; handle not.”\n\nWatch the word “shadow” (v. 17). Paul does not call the old observances false, only shadows whose body belongs to Christ.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, as the letter claims; see Ephesians 1 for the traditional, Latter-day Saint and scholarly views."
+        },
+        {
+          "label": "Date written",
+          "text": "In prison (4:3, 18), traditionally Rome about AD 60–62; see Colossians 1."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text reads “of God, Christ” in v. 2, lacks “of the sins” in v. 11, and reads “which he hath seen,” without “not,” in v. 18. The Joseph Smith Translation recasts vv. 2 and 21–22."
+        },
+        {
+          "label": "First audience",
+          "text": "Believers at Colosse and at Laodicea, about ten miles away, and others “as have not seen my face in the flesh” (v. 1). Most were Gentiles, once “dead in your sins and the uncircumcision of your flesh” (v. 13)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Galatians 4:3, 9–10 on “elements” and days; Romans 14:1–6 on food and days; Romans 6:3–5 on burial in baptism (see Romans 6); Ephesians 2:14–16 on the law's ordinances abolished at the cross; Matthew 15:9 on commandments of men."
+        }
+      ],
+      "hermeneutics": "The Lycus valley had a settled Jewish population. When the governor Lucius Flaccus seized gold that the Jews of Asia had gathered for the Jerusalem temple in 62 BC, Cicero's defence speech records “twenty pounds weight or a little more” taken at Laodicea (For Flaccus 28.68; see Romans 15 for the yearly collection). Gentile believers at Colosse lived beside neighbours who kept sabbaths, new moons and food laws (v. 16), and some among them may have been drawn to keep them too.\n\nSome Jews of the period sought to join the worship of angels. The Songs of the Sabbath Sacrifice, copies of which were found at Qumran and Masada, provide songs for thirteen sabbaths that describe angelic priests praising God in the heavenly temple. “Worshipping of angels” (v. 18) can mean worship offered to angels or the angels' own worship, which a visionary claimed to share. The SBL Greek text describes such a person as dwelling on “which he hath seen” in vision. Paul's reply is that he does not hold the Head (v. 19), the Christ who is head of all principality and power (v. 10).\n\n“The rudiments of the world” (vv. 8, 20) translates *stoicheia*, a word used for the letters of the alphabet, for first lessons and for the physical elements. Philo, writing in Paul's generation, mocks “those who honour the elements, earth, water, air, and fire,” and give them the names of gods (Contemplative Life 3–4). A Greek-speaking reader could hear in v. 8 a teaching that ranked elemental powers alongside God and attached to them rules about what to touch and taste (v. 21). Against these Paul sets one claim: in Christ dwells “all the fulness of the Godhead bodily” (v. 9).",
+      "breakdown": [
+        {
+          "range": "2:1-5",
+          "label": "Paul's conflict for churches he has not seen"
+        },
+        {
+          "range": "2:6-7",
+          "label": "Walk in him, rooted and built up"
+        },
+        {
+          "range": "2:8-10",
+          "label": "Philosophy and tradition against the fulness in Christ"
+        },
+        {
+          "range": "2:11-12",
+          "label": "Circumcision without hands, burial in baptism"
+        },
+        {
+          "range": "2:13-15",
+          "label": "Forgiven: the handwriting nailed to the cross"
+        },
+        {
+          "range": "2:16-17",
+          "label": "Meat, drink, holy days: a shadow"
+        },
+        {
+          "range": "2:18-19",
+          "label": "Angel worship and visions: not holding the Head"
+        },
+        {
+          "range": "2:20-23",
+          "label": "Dead to the rudiments: touch not, taste not"
+        },
+        {
+          "range": "3:1-4",
+          "label": "Risen with Christ, seek things above",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "alternating",
+        "summary": "Alternating: warnings about a rival teaching (A) take turns with the grounds Paul gives in Christ (B), so each warning is answered before the next begins.",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "2:4",
+            "text": "Lest any man beguile you with enticing words"
+          },
+          {
+            "label": "B",
+            "ref": "2:5-7",
+            "text": "Your faith in Christ: walk in him, rooted and built up"
+          },
+          {
+            "label": "A′",
+            "ref": "2:8",
+            "text": "Beware of philosophy after the rudiments of the world"
+          },
+          {
+            "label": "B′",
+            "ref": "2:9-15",
+            "text": "Fulness in him: circumcised, buried, raised, forgiven"
+          },
+          {
+            "label": "A″",
+            "ref": "2:16-18",
+            "text": "Let no man judge you or beguile you of your reward"
+          },
+          {
+            "label": "B″",
+            "ref": "2:19",
+            "text": "The Head, from which all the body increases"
+          },
+          {
+            "label": "A‴",
+            "ref": "2:20-23",
+            "text": "Why are ye subject to ordinances of men?"
+          }
+        ],
+        "notes": [
+          "**In him:** in the SBL Greek text *en* comes ten times in vv. 9–15, most often in “in him” or “in whom.” The answer to each warning is placed in Christ.",
+          "**Beguile:** two Greek verbs lie behind “beguile” in v. 4 and v. 18, but the KJV's repeated word pairs the first and third warnings.",
+          "**Body and flesh:** *sōma* comes four times (vv. 11, 17, 19, 23) and “flesh” six. The body of Christ is the reality behind the shadow (v. 17) and the church growing from the Head (v. 19); the rival rules end in “neglecting of the body” (v. 23).",
+          "**Rudiments:** the word of v. 8 returns in v. 20, framing the central answer and the last two warnings."
+        ]
+      },
+      "unit": {
+        "current": "fulness",
+        "notes": [
+          "Chapter 2 is the letter's argument, built on chapter 1's hymn: “fulness” and “head” (1:18–19) return in vv. 9–10 and 19. The chapter's last movement, “dead with Christ” (v. 20), turns at 3:1 into “risen with Christ,” which opens the second half of the letter.",
+          "**Looking back:** Galatians 4:3, 9–10 makes the same link between “elements” and calendars. **Looking forward:** Ephesians 2:14–16 has the law's ordinances abolished in Christ's flesh."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Colossians 2:21–22",
+          "date": "early 1830s",
+          "text": "The Joseph Smith Translation makes the rules of v. 21 the teaching of others, not something Paul seems to command. Those who forbid touching, tasting and handling teach “the doctrines and commandments of men,” and their show of wisdom in will worship and neglect of the body gives no honour to God. The edition's footnotes on v. 22 send readers to Matthew 15:9 and 2 Nephi 28:9 on precepts of men.",
+          "cite": "JST Colossians 2:21–22 (Appendix); Colossians 2:21a, 22a–b footnotes"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Colossians 2:2",
+          "date": "early 1830s",
+          "text": "Verse 2 is one of the most varied in the manuscripts; the SBL text reads simply the mystery of God, Christ. The Joseph Smith Translation reads “of God, and of Christ, who is of God, even the Father,” keeping the Son distinct from the Father he comes from. Latter-day Saints read the fulness of the Godhead dwelling in Christ (v. 9) in that light, as the Father's fulness given to the Son.",
+          "cite": "Colossians 2:2, footnote b; JST Colossians 2:2"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Pauline Epistles”",
+          "date": "1979",
+          "text": "The Latter-day Saint Bible Dictionary describes the Colossian error as careful observance of external ordinances (v. 16) and ascetic restrictions (v. 20), with special devotion to angelic mediators. The cure, it says, is a right view of the person of Christ. The edition's footnote on v. 8 points to D&C 123:12, on people “blinded by the subtle craftiness of men.”",
+          "cite": "Bible Dictionary, “Pauline Epistles”; Colossians 2:8, footnote b; D&C 123:12"
+        },
+        {
+          "group": "restoration",
+          "source": "Moroni 8; Doctrine and Covenants 74",
+          "date": "c. AD 400 (internal date); revealed 1830",
+          "text": "Mormon reports the Lord's word that “the law of circumcision is done away in me” (Moroni 8:8). D&C 74 explains a dispute about circumcising children as the cause of Paul's counsel in 1 Corinthians 7 (see 1 Corinthians 7), and Latter-day Saints read the circumcision made without hands (v. 11) beside both. For the covenant of Genesis 17, see Genesis 17.",
+          "cite": "Moroni 8:8; D&C 74:3, 6"
+        },
+        {
+          "group": "jewish",
+          "source": "Philo, On the Confusion of Tongues",
+          "date": "c. AD 40",
+          "text": "Philo uses the contrast of shadow and body for the way he reads scripture. Its plain words are “but shadows of bodies,” and the meanings beneath them are the realities (Confusion 190). Paul uses the same contrast differently in v. 17: sabbaths and festivals are the shadow, and the body is Christ's.",
+          "cite": "On the Confusion of Tongues 190 (Yonge)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Justin Martyr, Dialogue with Trypho",
+          "date": "c. AD 155–160",
+          "text": "Arguing with a Jewish teacher, Justin says Christians have received “not carnal, but spiritual circumcision,” which Enoch and those like him observed, and have received it through baptism. Justin does not cite Colossians, but his pairing of a spiritual circumcision with baptism is the pairing of vv. 11–12.",
+          "cite": "Dialogue with Trypho 43"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Marcion read Colossians as rejecting the Creator's law. Tertullian answers from v. 17 that a shadow belongs to the one whose body casts it, so the law is Christ's own. On v. 8 he takes “rudiments of the world” to mean worldly learning, not the frame of sky and earth, and he says the false teachers claimed visions of angels as authority for abstaining from meats.",
+          "cite": "Against Marcion 5.19"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Colossians",
+          "date": "c. AD 400",
+          "text": "Chrysostom offers several readings of the handwriting of v. 14: Israel's pledge at Sinai, “All the words which the LORD hath said will we do” (Exodus 24:3), the obedience every person owes, or God's sentence on Adam that the devil held. Christ did not merely scratch it out but tore it by nailing it to his cross. Baptism, he adds, is a new bond, when the candidate renounces Satan and enters a covenant with Christ.",
+          "cite": "Homilies on Colossians 6"
+        },
+        {
+          "group": "early-christian",
+          "source": "Council of Laodicea; Theodoret",
+          "date": "c. AD 363–364; c. AD 440",
+          "text": "A synod at Laodicea itself forbade Christians to leave the church to invoke angels, calling it covert idolatry (canon 35), and forbade resting on the sabbath as Jews do (canon 29). Theodoret, commenting on v. 18, says the disease long remained in Phrygia and Pisidia, where oratories of Michael could still be seen. Local legend at Chonae, near Colossae, told of Michael opening a chasm to save his shrine from a flood.",
+          "cite": "Council of Laodicea, canons 29, 35 (NPNF 2/14); Theodoret on Colossians 2:18, via Lightfoot"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Institutes of the Christian Religion",
+          "date": "1559",
+          "text": "Calvin uses vv. 11–12 in defending infant baptism. Because Paul calls baptism the Christian's circumcision, Calvin argues that baptism is the same thing to Christians that circumcision was to the Jews, and that children belong to the covenant as Israel's sons did. Baptists and Latter-day Saints, who baptize only those able to believe, read the same verses as describing a burial that the candidate chooses.",
+          "cite": "Institutes 4.16.11, 21"
+        },
+        {
+          "group": "early-christian",
+          "source": "J. B. Lightfoot and later scholars",
+          "date": "1875; 20th century",
+          "text": "Lightfoot found two strands in the Colossian teaching, a Jewish one of sabbaths, new moons and meats, and a mystical one absorbed in the unseen world, and named it an Essene “Gnostic Judaism.” Martin Dibelius read v. 18's “intruding” as language from pagan mystery initiation. Morna Hooker (1973) asked whether there were false teachers at all, suggesting Paul warns against the general pull of Jewish and pagan practice around the church.",
+          "cite": "Lightfoot, St Paul's Epistles to the Colossians and to Philemon (1875); Hooker, “Were There False Teachers in Colossae?” (1973)"
+        }
+      ]
+    },
+    "3": {
+      "overview": "Paul turns from argument to life. Since the Colossians are risen with Christ, they are to set their minds on things above, for their life is hid with Christ in God and will appear with him in glory. They must put to death sexual sin and the covetousness that is idolatry, and put off anger, malice, filthy speech and lying, having put off the old man and put on the new, in which there is neither Greek nor Jew, barbarian, Scythian, bond nor free. In their place they are to put on mercy, kindness, humility, meekness and patience, forgiving as Christ forgave, and above all charity. The word of Christ is to dwell in them richly, and all is to be done in the name of the Lord Jesus. Instructions follow for wives and husbands, children and fathers, servants and masters.\n\nWatch the clothing words. Putting off and putting on (vv. 8–14) turn ethics into a change of garments.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, as the letter claims; see Ephesians 1 for the traditional, Latter-day Saint and scholarly views."
+        },
+        {
+          "label": "Date written",
+          "text": "In prison (4:3, 18), traditionally Rome about AD 60–62; see Colossians 1."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text reads “your life” in v. 4, “the Lord forgave you” in v. 13, “the peace of Christ” in v. 15 and “singing … to God” in v. 16. It marks “on the children of disobedience” (v. 6) as uncertain."
+        },
+        {
+          "label": "First audience",
+          "text": "Gentile believers at Colosse who once “walked” in these vices (v. 7), in households that included wives, children and slaves (vv. 18–22). Onesimus, a slave who carried the letter with Tychicus (4:9), is treated in Philemon."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Ephesians 4:22–32 and 5:19–20 run closely parallel; Ephesians 5:21–6:9 has the fuller household code (see Ephesians 5). Galatians 3:27–28 and 1 Corinthians 12:13 also join baptism to the end of ethnic and social division."
+        }
+      ],
+      "hermeneutics": "Verse 11 adds two names to the pairs of Galatians 3:28. “Barbarian” was the Greek word for anyone who did not speak Greek; the Scythians, nomads north of the Black Sea, were the proverbial extreme of it. Josephus, defending Jewish law to Greek readers, says the Scythians take pleasure in killing men and “differ but little from brute beasts” (Against Apion 2.37). Paul puts the people at the bottom of the Greek scale of culture into the new humanity beside the Greek.\n\nInitiates in the mystery cults also changed their clothes. In Apuleius's novel of the 2nd century AD, the hero is dressed in a linen robe before being led into Isis's sanctuary, and at dawn he comes out “sanctified with xii. Stoles.” He is then robed in a garment the priests called a celestial stole and stood before the crowd “made in fashion of an Image” (Metamorphoses 11.23–24; for the same rite as a death, see Romans 6). Paul's readers put off the old man and put on the new, renewed “after the image of him that created him” (v. 10), and the clothing they put on is mercy, kindness and charity (vv. 12–14).\n\nJews of the period also sang new songs along with the psalms. Philo describes the Therapeutae of Egypt at their festal meals, where one man rises and sings a hymn to God, either an old one or one he has newly composed, in varied strophes (Contemplative Life 80; for their choirs, see Exodus 15). The “psalms and hymns and spiritual songs” of v. 16 likewise join the inherited psalter to new Christian songs, of which the hymn of 1:15–20 may be one.",
+      "breakdown": [
+        {
+          "range": "3:1-4",
+          "label": "Risen with Christ: seek things above"
+        },
+        {
+          "range": "3:5-7",
+          "label": "Mortify the earthly members: covetousness is idolatry"
+        },
+        {
+          "range": "3:8-11",
+          "label": "Put off the old man, put on the new"
+        },
+        {
+          "range": "3:12-14",
+          "label": "Put on mercy, kindness, forgiveness and charity"
+        },
+        {
+          "range": "3:15-17",
+          "label": "Peace, the word, songs, and thanks"
+        },
+        {
+          "range": "3:18-21",
+          "label": "Wives and husbands, children and fathers"
+        },
+        {
+          "range": "3:22-25",
+          "label": "Servants: serve the Lord Christ"
+        },
+        {
+          "range": "4:1",
+          "label": "Masters: you also have a Master",
+          "overflow": true
+        }
+      ],
+      "structure": {
+        "type": "parallel-panels",
+        "summary": "Parallel panels: what is put off (vv. 5–9) answers what is put on (vv. 10–16), framed by seeking things above (v. 1) and doing all in the name of the Lord Jesus (v. 17).",
+        "frame": {
+          "open": {
+            "ref": "3:1",
+            "text": "Seek those things which are above"
+          },
+          "close": {
+            "ref": "3:17",
+            "text": "Do all in the name of the Lord Jesus"
+          }
+        },
+        "rows": [
+          {
+            "left": {
+              "label": "A",
+              "ref": "3:5",
+              "text": "Mortify: fornication, uncleanness, affection, concupiscence, covetousness"
+            },
+            "right": {
+              "label": "A′",
+              "ref": "3:12",
+              "text": "Put on: mercies, kindness, humbleness, meekness, longsuffering"
+            }
+          },
+          {
+            "left": {
+              "label": "B",
+              "ref": "3:8",
+              "text": "Put off anger, wrath, malice"
+            },
+            "right": {
+              "label": "B′",
+              "ref": "3:13",
+              "text": "Forbearing and forgiving one another"
+            }
+          },
+          {
+            "left": {
+              "label": "C",
+              "ref": "3:9",
+              "text": "Put off the old man with his deeds"
+            },
+            "right": {
+              "label": "C′",
+              "ref": "3:10",
+              "text": "Put on the new man, after the image"
+            }
+          },
+          {
+            "left": {
+              "label": "D",
+              "ref": "3:9",
+              "text": "Lie not one to another"
+            },
+            "right": {
+              "label": "D′",
+              "ref": "3:16",
+              "text": "Teaching and admonishing one another"
+            }
+          }
+        ],
+        "notes": [
+          "**Three fives:** in the Greek each list has five items: the vices to put to death (v. 5), the vices to put away (v. 8) and the virtues to put on (v. 12).",
+          "**Clothing:** the verbs of vv. 8, 9, 10 and 12 are clothing verbs, and charity is the belt over all, “the bond of perfectness” (v. 14).",
+          "**Above:** *anō*, “above,” occurs twice (vv. 1–2) and nowhere else in the letter. Earthly things are named “upon the earth” in both v. 2 and v. 5.",
+          "**The Lord:** in the SBL text *kyrios* comes eleven times from v. 13 to 4:1, nine of them in the household instructions."
+        ]
+      },
+      "unit": {
+        "current": "things-above",
+        "notes": [
+          "Chapter 3 opens the letter's second half. “If ye then be risen with Christ” (v. 1) answers “if ye be dead with Christ” (2:20), and the burial and rising of 2:12 become a way of life. The household instructions (3:18–4:1) close the subsection.",
+          "**Looking back:** Galatians 3:27–28 joins putting on Christ to the end of division. **Looking forward:** Ephesians 4:22–5:20 expands the same teaching, and Ephesians 5:21–6:9 holds the fuller household code; 1 Peter 2:18–3:7 has another."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition; Ether 4",
+          "date": "1979; published 1830",
+          "text": "On “Christ, who is our life” (v. 4) the edition's footnotes point to Ether 4:12, where the Lord calls himself the light, the life and the truth of the world, and to 1 John 3:2, where believers will be like him when he appears. Latter-day Saints read the hidden life of v. 3 and the glory of v. 4 together: a life now concealed in Christ and later shared with him, as sons and daughters who will see him as he is.",
+          "cite": "Colossians 3:4, footnotes a, b; Ether 4:12; 1 John 3:2"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 88",
+          "date": "revealed 1832–33",
+          "text": "The revelation called the olive leaf takes up v. 14 in its counsel to the School of the Prophets. Above all things, it says, the Saints are to clothe themselves with the bond of charity as with a mantle, “which is the bond of perfectness and peace” (88:125). It keeps Paul's clothing image, widens his belt into a mantle, and joins to v. 14 the peace that rules the heart in v. 15.",
+          "cite": "D&C 88:125"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition; 2 Nephi 32",
+          "date": "1979; published 1830",
+          "text": "On v. 16, where the word of Christ is to dwell in the Saints richly, the footnote points to Nephi's counsel to “feast upon the words of Christ,” which will tell them all things they should do (2 Nephi 32:3). The pairing reads Paul's verse as describing both scripture and personal revelation, since Nephi joins the words of Christ to the Holy Ghost. For the Latter-day Saint reading of sacred song as prayer (D&C 25:12), see the Psalms files.",
+          "cite": "Colossians 3:16, footnote a; 2 Nephi 32:3; D&C 25:12"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition; Mosiah 26",
+          "date": "1979; published 1830",
+          "text": "On forgiving one another (v. 13) the footnote points to the Lord's word to Alma about members of the church at Zarahemla who had sinned. Whoever will not forgive a neighbour's trespasses when the neighbour repents “hath brought himself under condemnation” (Mosiah 26:31). The revelation makes the Saints' forgiveness of one another a condition of their own, as Paul grounds it in Christ's forgiveness.",
+          "cite": "Colossians 3:13, footnote b; Mosiah 26:31"
+        },
+        {
+          "group": "jewish",
+          "source": "Testament of Judah",
+          "date": "2nd century BC (?), with later Christian additions",
+          "text": "Judah warns his sons to beware “of fornication and the love of money,” which blind the soul and draw a man from God's law. He adds that the love of money leads to idols, because men led astray by money call upon gods that are none. Paul pairs the same two sins in v. 5 and names covetousness “idolatry.” The Testaments may have Christian additions, but this warning is of a piece with Jewish ethical teaching of the period.",
+          "cite": "Testament of Judah 18–19 (trans. Sinker, ANF 8)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria, The Instructor",
+          "date": "c. AD 190–200",
+          "text": "Clement quotes vv. 16–17 against the drunken music of pagan banquets. Psalms, hymns and thanksgiving in the Lord's name are the Christian's feast: “This is our thankful revelry.” He allows the harp and lyre, following David, but sets Paul's verses against the flutes and noise of the symposium.",
+          "cite": "The Instructor (Paedagogus) 2.4"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Colossians",
+          "date": "c. AD 400",
+          "text": "On v. 11 Chrysostom says the new man admits no difference of nation, rank or ancestry, since he needs nothing external; Christ is to the believer both rank and descent. He offers a second reading as well, that all have become one Christ. Galatians 3:28 names Jew and Greek, bond and free; Colossians adds the barbarian and the Scythian, the furthest outsiders of the Greek world.",
+          "cite": "Homilies on Colossians 8"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Colossians",
+          "date": "c. AD 400",
+          "text": "Preaching on v. 16, Chrysostom complains that children learn the songs of the stage and “no one knows any psalm.” He tells fathers to teach them the psalms first, which contain all moral teaching, and then the hymns, which are diviner still because the powers above sing hymns. Paul, he notes, sent his readers to psalms because singing lightens labour, as reading does not.",
+          "cite": "Homilies on Colossians 9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, Confessions",
+          "date": "c. AD 397–400",
+          "text": "Augustine recalls weeping at the church's hymns and canticles after his baptism at Milan in 387. He explains that hymns and psalms had lately been introduced there after the manner of the Eastern church, while the congregation kept guard in the church with Ambrose, persecuted by the empress Justina, so that the people would not pine away in sorrow. The custom, he says, spread to almost all congregations, an early witness to the congregational singing of v. 16.",
+          "cite": "Confessions 9.6.14–9.7.15"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentary on Colossians",
+          "date": "1548",
+          "text": "Calvin reads “your life is hid” (v. 3) as comfort for the suffering. A believer's life may be buried under the cross and look no different from death, yet it is kept with Christ in God, out of danger though unseen, with the very fountain of life. Christ's appearing (v. 4) will be the manifestation of that life, and until then believers wait in hope.",
+          "cite": "Calvin, Commentary on Colossians 3:3–4 (trans. Pringle)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "The chapter opens by finishing the household instructions: masters are to treat their servants justly, knowing they have a Master in heaven. Paul then asks for prayer that God will open a door for the mystery of Christ, for which he is in bonds, and tells the Colossians to walk wisely toward outsiders, their speech gracious and seasoned with salt. Tychicus and Onesimus will bring news. Greetings follow from Aristarchus, Mark and Jesus Justus, the only Jewish believers among his fellow workers, and from Epaphras, Luke the beloved physician and Demas. The Colossians are to greet Laodicea and Nymphas, exchange letters with the Laodiceans, and charge Archippus to fulfil his ministry. Paul signs with his own hand: “Remember my bonds.”\n\nNotice the letter “from Laodicea” (v. 16). It is a letter of Paul's that the Bible does not contain under that name.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, who signs in his own hand (v. 18; see Galatians 6 for his signatures); see Ephesians 1 for the traditional, Latter-day Saint and scholarly views of authorship."
+        },
+        {
+          "label": "Date written",
+          "text": "In bonds (vv. 3, 18), traditionally Rome about AD 60–62, sent with Philemon by Tychicus and Onesimus (vv. 7–9); see Colossians 1."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text reads “that ye might know our estate” (v. 8), “much labour” for “great zeal” (v. 13), and in v. 15 “Nympha” and “her house.” For women who hosted congregations, see Romans 16."
+        },
+        {
+          "label": "First audience",
+          "text": "The church at Colosse, with Laodicea and Hierapolis nearby (v. 13), the congregation in Nympha's house (v. 15), and Archippus, named also in Philemon 2 (v. 17)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Philemon 1–2, 10, 23–24 names the same companions (see Philemon for Onesimus); Ephesians 6:21–22 repeats the commission of Tychicus almost word for word. Acts 19:29 and 27:2 (Aristarchus); Acts 15:37–39 and 2 Timothy 4:10–11 (Mark, Luke and Demas)."
+        }
+      ],
+      "hermeneutics": "The Lycus valley lay in earthquake country. Tacitus records that Laodicea, “one of the famous cities of Asia,” was overthrown by an earthquake in AD 60 and “recovered itself by its own resources,” without help from Rome (Annals 14.27). Eusebius, as J. B. Lightfoot noted, places a quake that struck Laodicea, Hierapolis and Colossae a few years later. The letter says nothing of disaster, which is one reason Lightfoot dated it before the disaster struck Colossae, about AD 63. Scholars who place it later in the century must account for the same silence.\n\nLaodicea was a centre of medicine. Strabo, writing in Paul's lifetime, says that between Laodicea and Carura, at the temple of Mén Carus, there had been “a large Herophilian school of medicine,” though he adds that it had since ceased (Geography 12.8.20). A physician such as Luke (v. 14) had colleagues in this region, and Paul's readers would know what a trained doctor was. That Luke was a Gentile is inferred from v. 11, which names only three fellow workers “of the circumcision,” before Epaphras, Luke and Demas are named.\n\n“Seasoned with salt” (v. 6) was a phrase a Greek would understand. Plutarch's Table-Talk calls salt “the sauce of all sauces” and notes that some called it *charites*, “graces,” because it made food pleasant (5.10.3). Paul asks for speech “always with grace, seasoned with salt,” joining the two, words that please the hearer and also keep their savour, for answering “every man” (v. 6).",
+      "breakdown": [
+        {
+          "range": "3:18-25",
+          "label": "Wives, husbands, children, fathers, servants",
+          "overflow": true
+        },
+        {
+          "range": "4:1",
+          "label": "Masters: you also have a Master in heaven"
+        },
+        {
+          "range": "4:2-4",
+          "label": "Pray for an open door for the mystery"
+        },
+        {
+          "range": "4:5-6",
+          "label": "Wisdom toward outsiders; speech seasoned with salt"
+        },
+        {
+          "range": "4:7-9",
+          "label": "Tychicus and Onesimus bring news"
+        },
+        {
+          "range": "4:10-14",
+          "label": "Greetings from Jewish and Gentile fellow workers"
+        },
+        {
+          "range": "4:15-17",
+          "label": "Laodicea, Nympha, the exchanged letters, Archippus"
+        },
+        {
+          "range": "4:18",
+          "label": "Paul's own signature: remember my bonds"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the household code ends, and the letter closes in the usual Pauline order of requests, travel plans, greetings and signature.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1",
+            "text": "The household code concludes (from 3:18)"
+          },
+          {
+            "label": "2",
+            "ref": "4:2-6",
+            "text": "Prayer, wisdom and speech"
+          },
+          {
+            "label": "3",
+            "ref": "4:7-9",
+            "text": "The messengers"
+          },
+          {
+            "label": "4",
+            "ref": "4:10-14",
+            "text": "Greetings from Paul's companions"
+          },
+          {
+            "label": "5",
+            "ref": "4:15-17",
+            "text": "Greetings and instructions for Laodicea and Archippus"
+          },
+          {
+            "label": "6",
+            "ref": "4:18",
+            "text": "Signature and blessing"
+          }
+        ],
+        "notes": [
+          "**Bonds:** Paul is “in bonds” for the mystery (v. 3) and ends “Remember my bonds” (v. 18), so his imprisonment frames the closing.",
+          "**Two groups:** three companions “of the circumcision” (vv. 10–11) are followed by three others (vv. 12–14), with Epaphras, “one of you,” in the middle.",
+          "**Fulfil and perfect:** Epaphras prays that they stand “perfect and complete” (v. 12), and Archippus is to “fulfil” his ministry (v. 17), with words that chapters 1–2 use for Paul's own task and the believers' fulness (1:25, 28; 2:10).",
+          "**Striving:** Epaphras is “labouring fervently” in prayer (v. 12), with the verb Paul used of his own striving (1:29)."
+        ]
+      },
+      "unit": {
+        "current": [
+          "things-above",
+          "closing"
+        ],
+        "notes": [
+          "Verse 1 closes the household code and the subsection of things above (3:1–4:1); from v. 2 the letter's closing begins. The closing ties back to its opening: Epaphras (1:7; 4:12), the mystery (1:26–27; 4:3), Laodicea (2:1; 4:13–16) and Paul's sufferings (1:24; 4:18).",
+          "**Looking across:** Philemon, carried by the same messengers to the same town, names the same companions. Ephesians 6:21–22 repeats Tychicus's commission, one reason many identify Ephesians with the letter from Laodicea."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Topical Guide; Bible Dictionary, “Lost books”",
+          "date": "1979",
+          "text": "The Latter-day Saint edition footnotes v. 16 to the Topical Guide entry “Scriptures, Lost,” which lists the epistle from Laodicea with other writings the Bible names but does not contain, such as an earlier letter to Corinth (1 Corinthians 5:9) and the prophecy of Enoch quoted in Jude 1:14. The Bible Dictionary's entry on lost books likewise names an epistle to the church at Laodicea. Latter-day Saints, who hold that the canon is open, read the verse as one evidence that inspired writings can be lost and that more can be given; for the general point, see 1 Chronicles 29.",
+          "cite": "Colossians 4:16, footnote a; Topical Guide, “Scriptures, Lost”; Bible Dictionary, “Lost books”"
+        },
+        {
+          "group": "restoration",
+          "source": "Bible Dictionary, “Luke”",
+          "date": "1979",
+          "text": "The Bible Dictionary describes Luke as born of Gentile parents and a practising physician, inferences that rest on vv. 11 and 14. It traces him as Paul's fellow traveller from Troas onward and with him in Rome, and adds that tradition says he died a martyr. On this reading Luke, author of the Gospel and Acts, was the only Gentile writer of the New Testament, a view many other readers share. For the Joseph Smith Translation's new opening for Luke's Gospel, see Luke 1.",
+          "cite": "Bible Dictionary, “Luke”; Colossians 4:11, 14"
+        },
+        {
+          "group": "early-christian",
+          "source": "Anti-Marcionite prologue to Luke",
+          "date": "2nd–4th century (disputed)",
+          "text": "A short Latin preface found before Luke's Gospel in some manuscripts gives the fullest early life of him. It calls him a Syrian of Antioch and a physician, a disciple of the apostles who followed Paul until his martyrdom. It says he served the Lord without wife or children, wrote his Gospel in Achaia, and died in Boeotia at eighty-four. For Eusebius's similar note on Antioch, see Acts 11.",
+          "cite": "Anti-Marcionite prologue to Luke (paraphrased)"
+        },
+        {
+          "group": "early-christian",
+          "source": "W. K. Hobart; H. J. Cadbury",
+          "date": "1882; 1919–20",
+          "text": "Taking v. 14 as his starting point, the Irish scholar William Hobart published a study of Luke's medical language in 1882, listing some four hundred words in Luke and Acts that also occur in Greek medical writers such as Hippocrates and Galen, as proof that a physician wrote them. Henry Cadbury showed that most of these words occur just as often in non-medical writers such as Lucian and Josephus, so that vocabulary alone proves nothing about the author's profession. Many scholars since accept Luke the physician on the strength of this verse and tradition, not of his words.",
+          "cite": "Hobart, The Medical Language of St. Luke (Dublin, 1882); Cadbury, The Style and Literary Method of Luke (1919–20)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Colossians",
+          "date": "c. AD 400",
+          "text": "On v. 14 Chrysostom says simply, “This is the Evangelist,” and adds that to be beloved of Paul is great praise. On v. 16 he sees Paul knitting the churches together by exchanging his letters. He also records that some took the letter “from Laodicea” to be the Laodiceans' letter to Paul, since Paul did not say a letter to the Laodiceans.",
+          "cite": "Homilies on Colossians 12"
+        },
+        {
+          "group": "early-christian",
+          "source": "Archippus in early tradition and in Lightfoot",
+          "date": "4th century; 1875",
+          "text": "Chrysostom asks why Paul sends word to Archippus through the church instead of writing to him directly. The Apostolic Constitutions later name Archippus as a bishop of Laodicea, which Lightfoot thought might be only an inference from this verse. Lightfoot himself took Archippus to be Philemon's son serving at Laodicea (for Knox's view that he owned Onesimus, see Philemon), and noticed that the risen Christ later rebukes the Laodicean church for being lukewarm and calls it to be zealous (Revelation 3:15–19).",
+          "cite": "Chrysostom, Homilies on Colossians 12; Apostolic Constitutions 7.46, via Lightfoot; Lightfoot, Colossians and Philemon (1875)"
+        },
+        {
+          "group": "early-christian",
+          "source": "J. B. Lightfoot and the circular-letter view",
+          "date": "1875",
+          "text": "Lightfoot argued that the letter from Laodicea is our Ephesians, a circular letter to the churches of Asia that the Colossians would receive in turn after Laodicea. Some early manuscripts lack “at Ephesus” in Ephesians 1:1, and Marcion called that letter “to the Laodiceans” (see Ephesians 1). Other scholars think the Laodicean letter is lost; John Knox identified it with Philemon, whose owner he took to be Archippus (see Philemon).",
+          "cite": "Lightfoot, St Paul's Epistles to the Colossians and to Philemon (1875), on Colossians 4:16"
+        },
+        {
+          "group": "early-christian",
+          "source": "The Latin Epistle to the Laodiceans",
+          "date": "before AD 546",
+          "text": "A short Latin letter titled To the Laodiceans filled the gap. Lightfoot called it “a cento of Pauline phrases,” taken chiefly from Philippians. It stands between Colossians and 1 Timothy in the Codex Fuldensis, copied 546–547, and Jerome reports that some read it but that it is rejected by all (Illustrious Men 5). The Muratorian fragment's rejection of a forged letter to the Laodiceans may concern another work (see 1 Timothy 1).",
+          "cite": "Codex Fuldensis; Jerome, Illustrious Men 5; Lightfoot, Colossians (1875)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Gregory the Great and medieval Bibles",
+          "date": "c. AD 600–1500",
+          "text": "Gregory the Great held that Paul wrote fifteen letters though the church receives fourteen, and later writers took the fifteenth to be Laodiceans. Ælfric in England counted “fifteen in all,” and John of Salisbury said it was written by the apostle though rejected by all. The letter appears in English versions before 1450 and in fourteen German Bible editions before Luther, though Wycliffe and Purvey left it out. Its long life in the Latin West shows how strongly readers felt the absence that v. 16 implies.",
+          "cite": "Lightfoot, Colossians (1875), on the Epistle to the Laodiceans"
+        }
+      ]
+    }
+  }
+}

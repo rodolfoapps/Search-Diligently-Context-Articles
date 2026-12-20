@@ -613,10 +613,12 @@
           "slug": "colossians",
           "unit": "chapter",
           "chapters": 4,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/colossians.json",
+          "chaptersWithContent": 4,
+          "complete": true,
+          "status": {
+            "draft": 4
+          }
         },
         {
           "name": "1 Thessalonians",
