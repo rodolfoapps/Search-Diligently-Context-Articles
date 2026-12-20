@@ -1,0 +1,241 @@
+{
+  "book": "Hebrews",
+  "chapter": 11,
+  "status": "draft",
+  "overview": "Faith is “the substance of things hoped for, the evidence of things not seen,” and by it the elders were approved. A roll call follows, each entry opening “by faith”: Abel's offering, Enoch translated, Noah's ark, Abraham leaving home, Sarah's son, Isaac offered, the patriarchs blessing their heirs, Moses refusing Egypt, the Red Sea, Jericho's walls and Rahab. Then the writer runs out of time and races through judges, kings and prophets, victories and tortures, people stoned, sawn asunder and driven into caves, “of whom the world was not worthy.”\n\nNotice how the roll ends. It opens with the elders approved (v. 2) and closes with all of them approved (v. 39), yet they “received not the promise.” Twice the writer stops to say so (vv. 13, 39), and the last word goes to the readers: they without us should not be made perfect (v. 40).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Unnamed. The KJV title and much of tradition credit Paul, as Latter-day Saint usage generally does; most scholars leave the writer anonymous (see Hebrews 1)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith's Bible revision (about 1831–1833) reads “assurance” in v. 1 and “the first resurrection” in v. 35, and rewrites v. 40. Moroni's roll of faith in Ether 12:6–22 is the Book of Mormon's parallel (see Traditions)."
+    },
+    {
+      "label": "Date of events",
+      "text": "From creation and Abel through the patriarchs, the Exodus and the judges to David and the prophets; the sufferings of vv. 35–38 recall the martyrs of the Maccabean persecution (about 167 BC)."
+    },
+    {
+      "label": "Language",
+      "text": "Greek. *Pistis* comes 24 times, of 32 in the letter, and *pistei*, “by faith,” comes 18 times. The SBL text lacks “was delivered of a child” (v. 11), “and were persuaded of them” (v. 13) and “were tempted” (v. 37)."
+    },
+    {
+      "label": "First audience",
+      "text": "Believers who had already endured public abuse and the loss of their goods (10:32–34), and whom the writer urges not to draw back (10:38–39)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Stephen's survey of Israel's history (Acts 7:2–45). Restoration: Ether 12:6–22; Alma 32:21; D&C 45:11–14, the holy men who “confessed they were strangers and pilgrims.”"
+    }
+  ],
+  "hermeneutics": "Jewish teachers already told Israel's story as a roll of heroes. Sirach, about 180 BC, opens with “Let us now praise famous men” (44:1), starts with Enoch, who “pleased the Lord, and was translated” (44:16), the same Greek verbs as v. 5, and ends in the temple with Simon the high priest (50:1). The dying Mattathias tells his sons to “call to remembrance what acts our fathers did” (1 Maccabees 2:51; see Daniel 6). Hebrews keeps the form but changes the ending: its heroes die short of the promise, and the roll hands on to its hearers.\n\n“The time would fail me to tell” (v. 32) is an orator's device. Demosthenes, defending his career at Athens in 330 BC, says the day would fail him if he told the names of the traitors (On the Crown 296). The phrase lets a speaker hint at a list too long to finish. Hebrews calls itself a “word of exhortation” (13:22), and from v. 32 its pace changes: names without stories, then a string of clauses without names.\n\nThe sufferings of vv. 35–38 match the Maccabean martyr stories. The aged Eleazar went of his own accord to the *tympanon*, an instrument of torture, literally a drum (2 Maccabees 6:19, 28), the instrument behind “tortured” in v. 35. The seven brothers turned down the king's offers and died expecting to be raised to everlasting life, while the king would have “no resurrection to life” (7:9, 14, 24; see Daniel 12). Against that background a “better resurrection” is the reward of refusing release. “Sheepskins” (*mēlōtē*) is the Greek Bible's word for Elijah's mantle (1 Kings 19:13; 2 Kings 2:8), and “sawn asunder” was read of Isaiah (see 2 Kings 21).",
+  "breakdown": [
+    {
+      "range": "11:1-3",
+      "label": "Faith defined; the worlds framed by God's word"
+    },
+    {
+      "range": "11:4-7",
+      "label": "Before the Flood: Abel, Enoch, Noah"
+    },
+    {
+      "range": "11:8-12",
+      "label": "Abraham goes out; Sarah receives strength"
+    },
+    {
+      "range": "11:13-16",
+      "label": "Strangers and pilgrims seeking a better country"
+    },
+    {
+      "range": "11:17-22",
+      "label": "Isaac offered; the patriarchs bless and look ahead"
+    },
+    {
+      "range": "11:23-29",
+      "label": "Moses: hidden, choosing affliction, Passover, Red Sea"
+    },
+    {
+      "range": "11:30-31",
+      "label": "Jericho's walls fall; Rahab spared"
+    },
+    {
+      "range": "11:32-38",
+      "label": "Time would fail: victories and sufferings"
+    },
+    {
+      "range": "11:39-40",
+      "label": "Promise not received; not made perfect without us"
+    }
+  ],
+  "structure": {
+    "type": "inclusio",
+    "summary": "A roll call framed by the elders' good report (v. 2) and the good report of all (v. 39), paused twice by comment.",
+    "frame": {
+      "open": {
+        "ref": "11:1-2",
+        "text": "Faith defined; by it the elders obtained a good report"
+      },
+      "close": {
+        "ref": "11:39-40",
+        "text": "All obtained a good report, yet received not the promise"
+      }
+    },
+    "rows": [
+      {
+        "label": "1",
+        "ref": "11:3",
+        "text": "We understand the worlds were framed"
+      },
+      {
+        "label": "2",
+        "ref": "11:4-12",
+        "text": "Abel to Sarah"
+      },
+      {
+        "label": "3",
+        "ref": "11:13-16",
+        "text": "Pause: these all died in faith"
+      },
+      {
+        "label": "4",
+        "ref": "11:17-31",
+        "text": "Isaac offered to Rahab"
+      },
+      {
+        "label": "5",
+        "ref": "11:32-38",
+        "text": "Names and deeds without stories"
+      }
+    ],
+    "notes": [
+      "**By faith:** the dative *pistei* opens 18 clauses (vv. 3–31); the KJV renders it “by faith” fifteen times and “through faith” three times. From v. 33 the writer switches to *dia pisteōs*.",
+      "**Good report:** the verb *martyreō* comes five times (vv. 2, 4 twice, 5, 39), at the frame and in the first entries.",
+      "**These all:** the pause of v. 13 and the close of v. 39 both use “all” and both say the promise was not yet received, so the second comment answers the first."
+    ]
+  },
+  "unit": {
+    "current": "faith-roll",
+    "notes": [
+      "The chapter expands the last line of chapter 10, Habakkuk's “the just shall live by faith” and “them that believe” (10:38–39; see Habakkuk 2). Chapter 12 turns the roll into a race run before “so great a cloud of witnesses” (12:1).",
+      "**Looking back and forward:** each figure has its own Old Testament chapter (Genesis 4–6, 12, 21–22, 27, 47–50; Exodus 2, 12, 14; Joshua 2, 6; Judges 4, 11, 16; 1 Samuel 7; Daniel 3, 6; 2 Kings 4). The perfecting of v. 40 returns in “the spirits of just men made perfect” (Hebrews 12)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Hebrews 11:1",
+      "date": "about 1831–1833",
+      "text": "Joseph Smith's revision reads “the assurance of things hoped for” in place of “substance.” The Latter-day Saint edition's footnote glosses the Greek as assurance, basis or foundation, and “evidence” as proof. The KJV itself renders the same noun “confidence” at 3:14, so the change moves v. 1 toward a sense the letter already uses.",
+      "cite": "Hebrews 11:1 footnotes (JST; GR); Hebrews 3:14"
+    },
+    {
+      "group": "restoration",
+      "source": "Lectures on Faith, Lecture 1",
+      "date": "1834–1835; printed 1835",
+      "text": "Prepared for the elders' school at Kirtland and printed with the 1835 Doctrine and Covenants, the first lecture quotes v. 1 with “(assurance)” inserted after “substance.” It defines faith as assurance of unseen things and “the principle of action in all intelligent beings,” then reads v. 3 to make faith also the power by which God framed the worlds. It sets Moroni's examples from Ether 12 beside vv. 32–35, as one list of what faith has done.",
+      "cite": "Lectures on Faith 1:7–20"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Ether 12",
+      "date": "about AD 400–421 by the record's dating; published 1830",
+      "text": "Moroni, abridging the Jaredite record, pauses to write that “faith is things which are hoped for and not seen,” and the edition's footnotes on Ether 12:6 point to vv. 1 and 3. His roll is Nephite and Jaredite: Christ showing himself to the fathers, Alma and Amulek's prison falling, Nephi and Lehi, Ammon, the three disciples and the brother of Jared, who saw the Lord's finger. Like Hebrews he speaks of promises obtained by faith, but his refrain is “until after”: no witness comes until after the trial of faith. Hebrews' elders die without receiving the promise, while Moroni's receive it once their faith is tried.",
+      "cite": "Ether 12:6–22; Ether 12:6 footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Book of Mormon, Alma 32",
+      "date": "about 74 BC by the record's dating; published 1830",
+      "text": "Teaching the poor of the Zoramites, Alma says that “faith is not to have a perfect knowledge of things,” and those who have it hope for things not seen which are true. The footnote on his verse points to Hebrews 11 and to Ether 12:6. John 20 holds the same verse beside Jesus' blessing on those who have not seen; here its link is to the definition of v. 1.",
+      "cite": "Alma 32:21 and footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, Hebrews 11:35, 40",
+      "date": "about 1831–1833",
+      "text": "The revision makes the “better resurrection” of v. 35 “the first resurrection.” It recasts v. 40 so that God provided better things “for them through their sufferings,” without which they could not be made perfect. D&C 128:15 reads the KJV wording another way, of the dead and the living perfected together (see 1 Corinthians 15), so the two Restoration texts take the verse in different directions.",
+      "cite": "Hebrews 11:35, 40 footnotes (JST); D&C 128:15"
+    },
+    {
+      "group": "jewish",
+      "source": "Philo, On Abraham",
+      "date": "c. AD 40",
+      "text": "Philo of Alexandria closes his life of Abraham by praising his trust in God as the only true and lasting good, against trust in authority, glory, wealth and health. He calls this faith “the queen of all the virtues” and says such a man may justly be called an elder, the word Hebrews uses in v. 2. God, he adds, answered Abraham's faith with a pledge of his own, the oath he swore by himself (compare v. 11 and 6:13–17).",
+      "cite": "On Abraham 263–273 (Yonge)"
+    },
+    {
+      "group": "jewish",
+      "source": "4 Maccabees",
+      "date": "1st century AD (usual estimate)",
+      "text": "This Jewish sermon on the Maccabean martyrs gives a mother's roll of exemplars to her seven sons: Abraham offering Isaac, Daniel among the lions, the three in the furnace. She urges them to hold “the same faith towards God” (16:22), and their dead father had read them Abel, Isaac and Joseph (18:11). It calls the martyrs champions in a divine contest with the world as spectators, “looking unto God” (17:10–14), much as Hebrews 12:1–2 turns its roll into a race watched by witnesses.",
+      "cite": "4 Maccabees 16:20–22; 17:10–14; 18:11–13 (Brenton)"
+    },
+    {
+      "group": "early-christian",
+      "source": "1 Clement",
+      "date": "c. AD 96",
+      "text": "The Roman church's letter to Corinth, the earliest writing known to echo Hebrews, runs its own roll: Enoch translated, Noah found faithful, Abraham found faithful in obedience. It then bids readers imitate those who went about “in goatskins and sheepskins” and names them: Elijah, Elisha and Ezekiel. It is the earliest attempt to put names to v. 37 (for its Rahab, see Joshua 2).",
+      "cite": "1 Clement 9:3–10:1; 17:1 (Lightfoot)"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Hebrews",
+      "date": "c. AD 403–404",
+      "text": "On v. 1 Chrysostom argues that things hoped for seem to lack substance, and faith supplies it, or rather “is itself their substance.” His example is the resurrection, which has not yet happened but stands firm in the soul through hope. Evidence of things not seen means a person is more sure of the invisible than of what is plainly in view.",
+      "cite": "Homilies on Hebrews 21.4"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Chrysostom, Homilies on Hebrews",
+      "date": "c. AD 403–404",
+      "text": "On v. 40 he imagines Abel, who won his contest first, still “sitting uncrowned” and waiting for those who come after. God appointed one time of crowning for all, he says, so that the earliest victor is crowned with the latest. Since all are one body, the joy is greater when the whole body is crowned together.",
+      "cite": "Homilies on Hebrews 28.2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Enchiridion",
+      "date": "c. AD 421",
+      "text": "In his handbook on faith, hope and love Augustine says the one thing faith and hope share is that neither sees its object. He notes that defenders of the catholic faith treated “the evidence of things not seen” as a standard definition. Faith can concern past, present or future and evil as well as good, he adds, but hope looks only to good things to come for the one who hopes.",
+      "cite": "Enchiridion 8"
+    },
+    {
+      "group": "early-christian",
+      "source": "Thomas Aquinas, Summa Theologiae",
+      "date": "c. 1271",
+      "text": "Aquinas asks whether v. 1 is a fitting definition, since no quality is a substance. He answers that the words are not set out in the form of a definition yet leave nothing out. “Substance” here means a first beginning that holds the whole in seed, as first principles hold a science, so faith is the beginning in us of what we hope to possess.",
+      "cite": "Summa Theologiae II-II q. 4 a. 1"
+    },
+    {
+      "group": "early-christian",
+      "source": "John Calvin, Commentary on Hebrews",
+      "date": "1549",
+      "text": "Calvin takes *hypostasis* as “the prop, or the foundation on which we plant our foot,” close to the footnote's gloss on the JST reading above. For “evidence” he prefers demonstration, which makes unseen things appear, though he grants that Augustine's “conviction” fits the sense.",
+      "cite": "Commentary on Hebrews 11:1 (trans. Owen)"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, Hebrews 11 heading and footnotes; Ether 12 and Alma 32 headings and footnotes (churchofjesuschrist.org study pages, Dec 2026)",
+      "KJV Apocrypha: Sirach 44, 50; 1 Maccabees 2; 2 Maccabees 6–7 (ebible.org/kjv); Greek Septuagint and Brenton (1851) for Sirach 44, Genesis 5, 1–2 Kingdoms (Kings), 2 Maccabees 6–7, 4 Maccabees 16–18 (ebible.org grcbrent and eng-Brenton)",
+      "Demosthenes, On the Crown 296, Greek text (Perseus, Butcher)",
+      "Philo, On Abraham 263–273, trans. Yonge (earlyjewishwritings.com, book 22)",
+      "Lectures on Faith, Lecture First (Project Gutenberg 56684, text of the 1835 lectures)",
+      "1 Clement, trans. Lightfoot (earlychristianwritings.com)",
+      "John Chrysostom, Homilies on Hebrews 21 and 28 (newadvent.org 240221, 240228)",
+      "Augustine, Enchiridion 8 (newadvent.org 1302)",
+      "Thomas Aquinas, Summa Theologiae II-II q. 4 a. 1 (newadvent.org summa 3004)",
+      "John Calvin, Commentary on Hebrews 11:1, trans. Owen (ccel.org calcom44)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book Heb): πίστις 24 times in 23 verses of ch. 11 and 32 in the letter; dative πίστει 18 times (vv. 3, 4, 5, 7, 8, 9, 11, 17, 20, 21, 22, 23, 24, 27, 28, 29, 30, 31); διὰ πίστεως at vv. 33, 39; μαρτυρέω 5 times in ch. 11 (vv. 2, 4 twice, 5, 39); ἐπαγγελία 6 times in ch. 11; ὑπόστασις at 1:3, 3:14, 11:1 (and 2 Cor 9:4; 11:17 in the NT); ἔλεγχος, ἐπρίσθησαν (πρίζω), μηλωταῖς (μηλωτή) and ἐτυμπανίσθησαν (τυμπανίζω) only here in the NT; κρείττων at 11:16, 35, 40; τελειόω at 11:40 and 12:23; ἐπιλείψει in 11:32; ἀφορῶντες in 12:2. SBL lacks KJV ‘was delivered of a child’ (11:11, no ἔτεκεν), ‘and were persuaded of them’ (11:13, no πεισθέντες) and ‘were tempted’ (11:37, no ἐπειράσθησαν).",
+      "VERIFIED (KJV/LDS text, showv.py): Hebrews 11:1–40 (KJV ‘By faith’ 15 times, ‘Through faith’ 3 times, counted from showv output); Hebrews 1:3; 3:14 (‘confidence’); 6:12, 15; 10:32–39; 12:1–2, 23; 13:22; 2 Corinthians 9:4; 11:17; Genesis 5:24; 23:4; 1 Kings 19:13; Acts 7:2; Ether 12:6–22; Alma 32:21; D&C 45:11–14; 128:15.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): Hebrews 11 footnotes: JST Heb. 11:1 ‘… assurance of things hoped for …’; GR on ‘substance’ assurance, basis, foundation; GR on ‘evidence’ proof; JST Heb. 11:35 ‘… the first resurrection;’; JST Heb. 11:40 ‘God having provided some better things for them through their sufferings, for without sufferings they could not be made perfect.’; footnotes on vv. 13–16 include D&C 45:12–14. Ether 12:6 footnotes cite Heb. 11:1, 3 and Alma 32:21; Ether 12 heading undated. Alma 32 heading ‘About 74 B.C.’; Alma 32:21 footnotes John 20:29; Heb. 11:1 (1–40); Ether 12:6. (The page tool did not always tie footnote letters to words; pairing by order.)",
+      "VERIFIED (online primary texts, Dec 2026): Sirach 44:1 (‘Let us now praise famous men’), 44:16 (‘Enoch pleased the Lord, and was translated’; Greek εὐηρέστησε … μετετέθη), 50:1 (Simon the high priest), LXX Gen 5:24 (εὐηρέστησεν … μετέθηκεν); 1 Maccabees 2:51 (‘Call to remembrance what acts our fathers did’); 2 Maccabees 6:19, 28 (Greek ἐπὶ τὸ τύμπανον; KJV ‘came of his own accord to the torment’), 7:9, 14 (‘no resurrection to life’; Greek ἀνάστασις εἰς ζωὴν οὐκ ἔσται), 7:24 (king's oaths of riches); LXX 3 Kgdms 19:13, 19 and 4 Kgdms 2:8, 13–14 μηλωτή for Elijah's mantle; 4 Maccabees 16:20–22 (Abraham, Daniel, Ananias, Azarias, Misael; ‘having the same faith towards God’, Greek τὴν αὐτὴν πίστιν πρὸς τὸν Θεὸν), 17:10–16 (‘looking unto God’, εἰς Θεὸν ἀφορῶντες; contest; ‘the world and living men were the spectators’; ‘champions’), 18:11–13 (Abel, Isaac, Joseph, Phinehas, the three, Daniel) in Brenton; Demosthenes, On the Crown 296 (ἐπιλείψει με λέγονθ᾽ ἡ ἡμέρα τὰ τῶν προδοτῶν ὀνόματα); Philo, On Abraham 263 (authority, glory, wealth, health untrustworthy), 268 (‘the only real, and true, and lasting good is trust in God’), 270 (‘queen of all the virtues’), 271 (lover of faith called an elder), 273 (pledge in return; ‘By myself have I Sworn’); Lectures on Faith 1:7–9 (Heb 11:1 quoted with ‘(assurance)’; ‘the principle of action in all intelligent beings’), 1:13–17 (Heb 11:3, faith the principle of power by which the worlds were framed), 1:19–20 (Moroni on Alma and Amulek, Nephi and Lehi, mount Zerin; Heb 11:32–35); 1 Clement 9:3 (Enoch translated), 9:4 (Noah found faithful), 10:1 (Abraham found faithful), 17:1 (‘went about in goatskins and sheepskins’; Elijah, Elisha, Ezekiel; ‘those men also that obtained a good report’); Chrysostom Hom. 21.4 on Heb 11:1 (‘the objects of hope seem to be unsubstantial, Faith gives them substantiality, or rather … is itself their substance’; resurrection example; more fully assured of things invisible); Hom. 28.2 on 11:40 (Abel ‘sitting uncrowned’; ‘one time of crowning for all’; one body crowned together); Augustine Enchiridion 8 (faith and hope share only not seeing; ‘eminent defenders of the catholic faith have used the definition as a standard’; faith of past, present, future, evil and good; hope only good, future, one's own); Aquinas ST II-II q. 4 a. 1 (objection ‘no quality is a substance’; not arranged in the form of a definition but overlooks none of the points; substance as first beginning, like first principles of a science); Calvin on Heb 11:1 (‘the prop, or the foundation on which we plant our foot’; prefers ‘demonstration’; Augustine's ‘conviction’).",
+      "SECONDARY: dates are standard reference dates, not checked in a primary source: Sirach about 180 BC; 4 Maccabees 1st century AD; Philo's On Abraham c. AD 40; Demosthenes' speech 330 BC; 1 Clement c. AD 96 and its status as the earliest text to echo Hebrews (1 Clement 36); Chrysostom's Hebrews homilies delivered at Constantinople c. 403–404 and published after his death; Enchiridion c. 421; Summa II-II c. 1271; Calvin's Hebrews commentary 1549. The tympanon as an instrument of torture (LSJ; commentaries). The Lectures on Faith's setting (School of the Elders, Kirtland, winter 1834–35) and their printing in the 1835 D&C are from standard histories; authorship (Joseph Smith, Sidney Rigdon and others) is debated and is not stated in the entry. The JST date range (about 1831–1833) is the usual one for the New Testament revision. Moroni's abridgment of Ether dated about AD 400–421 from Mormon 8:6 and Moroni 10:1, not from a heading. That ‘sawn asunder’ was read of Isaiah rests on 2-kings-021's verified sources (Justin, Dialogue 120; Origen, Letter to Africanus 9; Ascension of Isaiah 5), pointed to, not reverified here.",
+      "CLASH CHECK (grep content/, Dec 2026): Ether 12:6 is used nowhere else (2-corinthians-004 reserves it for this chapter); other files use Ether 12:2, 11, 12, 23–28, 30, 37 for other points, so 12:6–22 as Moroni's roll is the main treatment here. Alma 32:21 is in john-020 (with John 20:29); here only the definition link and a pointer. Lectures on Faith 6 is in philippians-003 and 2-timothy-004; Lecture 1 is unused elsewhere; 2-thessalonians-002 does not use the Lectures. D&C 128:15 with Hebrews 11:40 is already made in 1-corinthians-015, so one clause and a pointer; D&C 128:17–18 (malachi-004, 1-chronicles-001, ephesians-001) not used. psalms-039 holds D&C 45:13 with 11:13; D&C 45:11–14 appears here only in Parallel accounts. Sirach 44:19–21 and 1 Maccabees 2:52 are in romans-004 for Abraham, 1 Macc 2:51–60 in daniel-006 and genesis-039, 2:58 in 2-kings-002, 2:59–60 in daniel-011; here Sirach 44:1, 16; 50:1 and 1 Macc 2:51 only for the form of a roll, with a pointer to Daniel 6. 2 Maccabees 7:9, 14 are in daniel-012 for resurrection; here 6:19, 28 (tympanon, unused elsewhere) and 7:9, 14, 24 only as the background of ‘better resurrection’, with a pointer. leviticus-011 and others use 2 Macc 6:18–28 for Eleazar's refusal of pork; not that point here. romans-003 and mark-010 use 4 Maccabees 6:29; 17:21–22 for atonement; 4 Macc 16:20–22, 17:10–16 and 18:11–13 are unused. 2-kings-021 and isaiah-006 hold the Isaiah martyrdom (Ascension of Isaiah, b. Yevamot 49b, Justin, Origen); here one clause and a pointer. job files use 1 Clement 17:3–4 for Job and joshua-002 uses 1 Clement 12 for Rahab; 9:3–10:1 and 17:1 are unused. genesis-047 uses Philo, Confusion 77–80 for 11:13; genesis-015/romans-004 use Philo, Heir 90–95 and Virtues 212–219; On Abraham 263–273 is unused (another file uses On Abraham 275–276). Enchiridion is cited elsewhere for chs. 2, 30, 31, 41, 42, 46, 103, 115, not 8. No file cites Chrysostom's Homilies on Hebrews, Aquinas II-II q. 4, Calvin on Hebrews or Demosthenes. The figures of the roll are pointed to their Old Testament files (genesis-004, -005, -006, -012, -021, -022, -027, -047 to -050; exodus-002, -012, -014; joshua-002, -006; judges-004, -011, -016; 1-samuel-007; daniel-003, -006; 2-kings-004 for 11:35a) without retelling. No other Hebrews, James, Peter, John or Jude drafts existed when checked; re-grep before finishing."
+    ]
+  }
+}
