@@ -1,0 +1,120 @@
+{
+  "book": "John",
+  "sections": [
+    {
+      "id": "prologue-witness",
+      "title": "Prologue and first witnesses",
+      "range": "1:1-1:51",
+      "subsections": [
+        {
+          "id": "prologue",
+          "title": "The Word made flesh",
+          "range": "1:1-1:18"
+        },
+        {
+          "id": "first-witnesses",
+          "title": "John's witness and the first disciples",
+          "range": "1:19-1:51"
+        }
+      ]
+    },
+    {
+      "id": "signs",
+      "title": "The book of signs",
+      "range": "2:1-12:50",
+      "subsections": [
+        {
+          "id": "cana-temple",
+          "title": "Cana and the temple",
+          "range": "2:1-2:25"
+        },
+        {
+          "id": "new-birth-living-water",
+          "title": "Nicodemus, the Samaritan woman and the official's son",
+          "range": "3:1-4:54"
+        },
+        {
+          "id": "sabbath-healing",
+          "title": "The Sabbath healing and the Son's authority",
+          "range": "5:1-5:47"
+        },
+        {
+          "id": "bread-of-life",
+          "title": "The bread of life",
+          "range": "6:1-6:71"
+        },
+        {
+          "id": "tabernacles",
+          "title": "At the feast of tabernacles",
+          "range": "7:1-8:59"
+        },
+        {
+          "id": "light-shepherd",
+          "title": "The man born blind and the good shepherd",
+          "range": "9:1-10:42"
+        },
+        {
+          "id": "lazarus-hour",
+          "title": "Lazarus, the anointing and the hour",
+          "range": "11:1-12:50"
+        }
+      ]
+    },
+    {
+      "id": "farewell",
+      "title": "The farewell",
+      "range": "13:1-17:26",
+      "subsections": [
+        {
+          "id": "footwashing",
+          "title": "The washing of feet",
+          "range": "13:1-13:38"
+        },
+        {
+          "id": "farewell-discourse",
+          "title": "The farewell discourse",
+          "range": "14:1-16:33"
+        },
+        {
+          "id": "prayer",
+          "title": "The prayer of Jesus",
+          "range": "17:1-17:26"
+        }
+      ]
+    },
+    {
+      "id": "passion",
+      "title": "The passion",
+      "range": "18:1-19:42",
+      "subsections": [
+        {
+          "id": "arrest-trial",
+          "title": "Arrest and trial",
+          "range": "18:1-19:16"
+        },
+        {
+          "id": "cross-burial",
+          "title": "The cross and burial",
+          "range": "19:17-19:42"
+        }
+      ]
+    },
+    {
+      "id": "resurrection",
+      "title": "Resurrection and epilogue",
+      "range": "20:1-21:25",
+      "subsections": [
+        {
+          "id": "empty-tomb-appearances",
+          "title": "The empty tomb and the appearances",
+          "range": "20:1-20:31"
+        },
+        {
+          "id": "epilogue",
+          "title": "By the sea of Tiberias",
+          "range": "21:1-21:25"
+        }
+      ]
+    }
+  ]
+}
