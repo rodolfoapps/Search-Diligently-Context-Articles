@@ -1,0 +1,241 @@
+{
+  "book": "Philippians",
+  "outline": {
+    "sections": [
+      {
+        "id": "partnership",
+        "title": "Partnership in the gospel",
+        "range": "1:1-2:30",
+        "subsections": [
+          {
+            "id": "chains-gospel",
+            "title": "Thanksgiving; Paul's chains",
+            "range": "1:1-1:30"
+          },
+          {
+            "id": "mind-of-christ",
+            "title": "The mind of Christ",
+            "range": "2:1-2:30"
+          }
+        ]
+      },
+      {
+        "id": "pressing-on",
+        "title": "Pressing toward the mark",
+        "range": "3:1-4:23",
+        "subsections": [
+          {
+            "id": "righteousness-faith",
+            "title": "Loss and gain; the upward call",
+            "range": "3:1-3:21"
+          },
+          {
+            "id": "rejoice",
+            "title": "Rejoice; whatsoever things are true; thanks",
+            "range": "4:1-4:23"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Paul and Timothy greet the saints at Philippi with their bishops and deacons. Paul thanks God for their partnership in the gospel from the first day and prays that their love will abound in knowledge. Then he gives his news. He is in bonds, yet his imprisonment has made Christ known through the whole praetorium and made other believers bold. Some preach Christ from envy, some from good will, and either way he rejoices. Facing a verdict that could mean death, he weighs the two: to live is Christ, to die is gain, but he expects to stay for their sake. He closes by urging them to live worthy of the gospel and stand together, since suffering for Christ has been given to them too.\n\nWatch the word “furtherance” (*prokopē*, vv. 12, 25). Paul uses it first for the gospel his bonds have advanced and then for the Philippians' own progress in faith, which is his reason for staying alive.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, with Timothy named beside him in the greeting (v. 1). Philippians is among the letters nearly all scholars accept as Paul's."
+        },
+        {
+          "label": "Date written",
+          "text": "From prison. The traditional view, held by many scholars, places it at Rome about AD 60–62 (Acts 28:30); others propose an earlier imprisonment at Ephesus (about AD 54–55) or Caesarea (about AD 57–59)."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL Greek text, with the oldest manuscripts, reverses vv. 16 and 17, naming those who preach from love before those who preach from contention. The Joseph Smith Translation rewords v. 28."
+        },
+        {
+          "label": "First audience",
+          "text": "The church at Philippi, a Roman colony in Macedonia, founded on Paul's second journey (see Acts 16). No other letter of Paul's greets “bishops and deacons” in its opening (v. 1; see 1 Timothy 3)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Paul is in bonds (vv. 7, 13) and awaits a verdict that could bring death (vv. 20–23). Epaphroditus has come from Philippi with their gift (2:25; 4:18)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Acts 16:11–40 (the church founded); Acts 28:16, 30–31 (Paul under guard at Rome). Other letters written in bonds: Ephesians 3:1; Colossians 4:3, 18; Philemon 1, 9."
+        }
+      ],
+      "hermeneutics": "The word behind “palace” in v. 13 is *praetorium*. It began as the Latin name for a general's headquarters and came to mean a governor's residence: the Gospels use it for Pilate's hall in Jerusalem (Mark 15:16), and Herod's palace at Caesarea, where Paul was held, was another (Acts 23:35, “judgment hall”). At Rome it could also name the emperor's Praetorian Guard. Chrysostom and Calvin read Nero's palace; J. B. Lightfoot (1868) argued that Paul means the guardsmen, who took turns watching him and carried his story through the regiment. A Roman setting fits “Cæsar's household” in 4:22, while those who place the letter at Ephesus or Caesarea note that governors' residences there were praetoria too.\n\nEducated hearers knew a famous argument that death is a gain. On trial for his life, Socrates told the Athenian jury that death is either a dreamless sleep, so that “to die is gain,” or a journey to meet the righteous dead (Plato, Apology 40c–e, trans. Jowett). Paul uses the same Greek word, *kerdos*, while he too awaits judgment. His reason is different, “to be with Christ” (v. 23), and he does not leave the choice an even wager, since staying is “more needful for you.”\n\nPaul's confidence in v. 19, “this shall turn to my salvation,” repeats word for word the Greek of Job 13:16, where Job, wanting to argue his case before God, insists he will be vindicated (13:15–18). Readers of the Greek Bible would hear a righteous man under accusation. “Salvation” in v. 19 is first of all deliverance and vindication, and Paul at once allows that it may come by death as well as by life (v. 20).",
+      "breakdown": [
+        {
+          "range": "1:1-2",
+          "label": "Greeting: servants, saints, bishops and deacons"
+        },
+        {
+          "range": "1:3-8",
+          "label": "Thanksgiving for partnership from the first day"
+        },
+        {
+          "range": "1:9-11",
+          "label": "Prayer: love abounding in knowledge and judgment"
+        },
+        {
+          "range": "1:12-14",
+          "label": "Bonds that further the gospel through the praetorium"
+        },
+        {
+          "range": "1:15-18",
+          "label": "Christ preached from envy and from good will"
+        },
+        {
+          "range": "1:19-26",
+          "label": "To live is Christ, to die is gain"
+        },
+        {
+          "range": "1:27-30",
+          "label": "Live worthy of the gospel; suffering given to you"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, and Paul's news from prison is framed by the word “furtherance.”",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1-11",
+            "text": "Letter opening: greeting, thanksgiving, prayer"
+          },
+          {
+            "label": "2",
+            "ref": "1:12-26",
+            "text": "News from prison: the gospel advances, life or death"
+          },
+          {
+            "label": "3",
+            "ref": "1:27-30",
+            "text": "Appeal: stand fast in one spirit"
+          }
+        ],
+        "secondary": [
+          {
+            "title": "Furtherance of the gospel / of your faith",
+            "type": "inclusio",
+            "frame": {
+              "open": {
+                "ref": "1:12",
+                "text": "“Unto the furtherance of the gospel”"
+              },
+              "close": {
+                "ref": "1:25",
+                "text": "“For your furtherance and joy of faith”"
+              }
+            },
+            "rows": [
+              {
+                "label": "A",
+                "ref": "1:13-14",
+                "text": "Bonds made known; brethren made bold"
+              },
+              {
+                "label": "B",
+                "ref": "1:18",
+                "text": "Christ is preached, and I rejoice"
+              },
+              {
+                "label": "C",
+                "ref": "1:21-24",
+                "text": "To depart is better; to abide is needful"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "**Furtherance:** *prokopē* comes only at vv. 12 and 25 in Philippians. The gospel's progress opens Paul's report and the Philippians' progress closes it.",
+          "**Christ and the gospel:** Christ is named eighteen times in thirty verses, and “gospel” six times (vv. 5, 7, 12, 17 in the KJV, and twice in v. 27), as many as any chapter of Paul's (1 Corinthians 9 also has six).",
+          "**Joy:** “joy” (vv. 4, 25) and “rejoice” (twice in v. 18) begin a thread that runs through the letter, sixteen uses of the word family in all."
+        ]
+      },
+      "unit": {
+        "current": "chains-gospel",
+        "notes": [
+          "The opening follows the letter form of the day, greeting, thanksgiving and prayer (vv. 1–11), and “I would ye should understand” (v. 12) turns to Paul's news. The appeal of v. 27 runs on into 2:1–18, where the example of Christ grounds it.",
+          "**Looking back:** the “first day” (v. 5) is the founding told in Acts 16, where Paul was beaten at Philippi, the conflict “which ye saw in me” (v. 30). **Looking ahead:** life or death returns in 2:17, and the verb of v. 27, *politeuesthe*, “live as citizens” (KJV “let your conversation be”), returns as heavenly citizenship in 3:20."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Philippians 1",
+          "date": "early 1830s",
+          "text": "The revision recasts v. 28. Where the KJV speaks of an “evident token” of perdition and of salvation, the Joseph Smith Translation names the two groups: those who reject the gospel, which brings destruction on them, and “you who receive the gospel, salvation.” A sign becomes a description of what each response to the gospel brings.",
+          "cite": "Philippians 1:28a footnote (JST Philippians 1:28)"
+        },
+        {
+          "group": "restoration",
+          "source": "3 Nephi 28; Doctrine and Covenants 7",
+          "date": "published 1830; April 1829",
+          "text": "The Latter-day Saint edition's footnote on “abide” (v. 24) points to disciples who chose to remain. Three Nephite disciples are promised no pain while they dwell in the flesh, because they desired to bring souls to Christ while the world stands, and in D&C 7 John's wish to tarry is called “a greater work yet among men” than Peter's wish to come quickly (see John 21). Paul faces the same choice from the other side: he desires to depart, yet expects to stay for others' sake.",
+          "cite": "Philippians 1:24a footnote; 3 Nephi 28:9; D&C 7:5"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 68",
+          "date": "1 November 1831",
+          "text": "On the brethren who grew bold to speak “without fear” (v. 14), the footnotes point to Zacharias's hope of serving God without fear (Luke 1:74), to perfect love casting out fear (1 John 4:18), and to a revelation given at Hiram, Ohio, for elders sent to preach. It tells them to “be of good cheer, and do not fear,” for the Lord will stand by them as they bear record of Christ. Latter-day Saint readers set Paul's emboldened brethren beside their own missionary charge.",
+          "cite": "Philippians 1:14a footnote; D&C 68:5–6"
+        },
+        {
+          "group": "jewish",
+          "source": "Josephus, Jewish War",
+          "date": "c. AD 75",
+          "text": "Trapped in a cave at Jotapata in AD 67, Josephus argued against companions who wanted to die by their own hands rather than surrender. The soul, he said, is a portion of the divinity lodged in our bodies, a deposit lent by God that only God may reclaim, and those who leave life when he asks it back receive a holy place in heaven. Paul's “what I shall choose I wot not” (v. 22) weighs life and death in a similar Jewish frame: departure is better, but its time belongs to God and to the work.",
+          "cite": "Jewish War 3.8.5 (Whiston)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Philippians",
+          "date": "c. AD 400",
+          "text": "In the discourse that opens his homilies, Chrysostom takes the praetorium of v. 13 to be “the palace of Nero.” From 2 Timothy 4:16 he argues that Paul was bound, released and bound again, and that Philippians comes from the first imprisonment, while Paul still hoped to visit them (v. 25; 2:24). He adds that Paul writes to Philippi without a word of reproof, a sign of that church's virtue.",
+          "cite": "Homilies on Philippians, introductory discourse"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Philippians",
+          "date": "c. AD 400",
+          "text": "On the greeting “with the bishops and deacons” (v. 1), Chrysostom asks whether one city had several bishops. He answers that Paul means the presbyters, since in those days the titles were still interchanged and even a bishop could be called a deacon. Jerome draws a like conclusion from Acts 20:28 (see Acts 20); 1 Timothy 3 treats the offices.",
+          "cite": "Homilies on Philippians 1"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Homilies on Philippians",
+          "date": "c. AD 400",
+          "text": "On v. 21 Chrysostom asks what Paul's life is and answers that it is Christ. Death is gain because Paul will be more clearly present with him, so that his killers will only “send me onward to my proper life.” From there he turns to his hearers' funerals: weep for those who die in sin, he says, but not for the faithful, and never by tearing hair or lacerating faces.",
+          "cite": "Homilies on Philippians 3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Cyprian, On Mortality",
+          "date": "c. AD 252",
+          "text": "Writing at Carthage while plague killed Christians and pagans alike, Cyprian quotes v. 21 to steady his flock. Paul counted it the greatest gain, he says, to be no longer held by the snares of the world or the sins of the flesh, and to go at Christ's call to eternal salvation. Death, in his reading, is a departure to welcome rather than a loss to fear.",
+          "cite": "On Mortality 7"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, Tractates on the Gospel of John",
+          "date": "c. AD 407–416",
+          "text": "Preaching on the hireling of John 10, Augustine turns to vv. 15–18. Those who preached Christ from envy were hirelings who disliked Paul and sought temporal pay, he says, yet Paul rejoiced, because Christ is the truth even when hirelings preach him. The church may hear that truth from them while it waits, as sons do, for the Father's inheritance (Matthew 23 uses the same passage for Moses' seat).",
+          "cite": "Tractate 46.6 on John"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Calvin, Commentary on Philippians",
+          "date": "1548",
+          "text": "Calvin breaks with earlier interpreters on v. 21. They made Christ Paul's life and death his gain; Calvin makes Christ the subject of both clauses, so that Christ is gain to Paul in life and in death alike. Without Christ, he says, it is hard to tell whether living or dying is better, but with him both are happy.",
+          "cite": "Commentary on Philippians 1:21 (trans. Pringle)"
+        }
+      ]
+    }
+  }
+}
