@@ -579,10 +579,12 @@
           "slug": "galatians",
           "unit": "chapter",
           "chapters": 6,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/galatians.json",
+          "chaptersWithContent": 6,
+          "complete": true,
+          "status": {
+            "draft": 6
+          }
         },
         {
           "name": "Ephesians",

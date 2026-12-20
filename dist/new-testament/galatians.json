@@ -1,0 +1,1121 @@
+{
+  "book": "Galatians",
+  "outline": {
+    "sections": [
+      {
+        "id": "gospel-origin",
+        "title": "Paul's gospel and its source",
+        "range": "1:1-2:21",
+        "subsections": [
+          {
+            "id": "no-other-gospel",
+            "title": "No other gospel; Paul's call",
+            "range": "1:1-1:24"
+          },
+          {
+            "id": "jerusalem-antioch",
+            "title": "Jerusalem and Antioch",
+            "range": "2:1-2:21"
+          }
+        ]
+      },
+      {
+        "id": "faith-law",
+        "title": "Faith and the law",
+        "range": "3:1-4:31",
+        "subsections": [
+          {
+            "id": "abraham-law",
+            "title": "Abraham, the curse and the promise",
+            "range": "3:1-3:29"
+          },
+          {
+            "id": "sons-heirs",
+            "title": "Sons and heirs; Hagar and Sarah",
+            "range": "4:1-4:31"
+          }
+        ]
+      },
+      {
+        "id": "freedom",
+        "title": "Freedom in the Spirit",
+        "range": "5:1-6:18",
+        "subsections": [
+          {
+            "id": "liberty-spirit",
+            "title": "Liberty and the fruit of the Spirit",
+            "range": "5:1-5:26"
+          },
+          {
+            "id": "burdens-closing",
+            "title": "Bearing burdens; the closing in Paul's hand",
+            "range": "6:1-6:18"
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": {
+    "1": {
+      "overview": "Paul greets the churches of Galatia as an apostle sent “not of men” but by Jesus Christ and the Father. At once he marvels that they are turning so soon to another gospel, which is no gospel, and twice he pronounces anyone accursed who preaches otherwise, even an angel. His gospel came by revelation, he says, and he proves it from his life: a zealous persecutor in the Jews' religion, called by God's grace, he went to Arabia, not Jerusalem. Three years later he spent fifteen days with Peter and saw James, then went to Syria and Cilicia while Judea's churches knew him only by report.\n\nNotice what is missing. Paul's other letters move from greeting to thanks or blessing for their readers (Romans 1:8; 1 Corinthians 1:4; 2 Corinthians 1:3; Philippians 1:3; 1 Thessalonians 1:2). Here the greeting ends in a doxology (v. 5), and the next word is “I marvel.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul (v. 1), with “all the brethren which are with me” (v. 2). Ancient and modern readers alike count Galatians among his undisputed letters."
+        },
+        {
+          "label": "When revealed (Restoration)",
+          "text": "Joseph Smith's revision of the Bible (about 1831–1833) changes one word in v. 10, reading “please” where the KJV has “persuade” (see Traditions)."
+        },
+        {
+          "label": "Date written",
+          "text": "Not stated. Written to the southern churches of Acts 13–14, it could date about AD 48–49, before the council; on the northern view, about AD 53–57, from Ephesus or Macedonia (see Hermeneutics)."
+        },
+        {
+          "label": "Date of events",
+          "text": "Paul's call is usually placed about AD 33–36. The “three years” of v. 18 run from that call to his first visit to Jerusalem, which Acts tells more briefly (Acts 9:26–30)."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text reads “Cephas” for “Peter” in v. 18 and, in v. 15, lacks the word “God”: “when he who separated me… was pleased.”"
+        },
+        {
+          "label": "First audience",
+          "text": "“The churches of Galatia” (v. 2), Gentile believers (4:8) whom Paul had converted (4:13–14) and whom others were now urging to be circumcised (5:2; 6:12)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Acts 9:1–30; 22:3–21; 26:9–20 (compared at Acts 9). The call echoes Jeremiah 1:5 and Isaiah 49:1 (see Jeremiah 1 and Isaiah 49). On James “the Lord's brother,” see Matthew 13."
+        }
+      ],
+      "hermeneutics": "Galatia took its name from Celts. Strabo, writing under Augustus and Tiberius, says these Gauls wandered long before taking the inland country from the kings of Pergamum and Bithynia, and settled as three tribes, the Trocmi, Tolistobogii and Tectosages, who spoke one language. Each tribe had four tetrarchs, and a council of three hundred met at a place called Drynemetum. After the last king, Amyntas, Rome made his lands one province (Geography 12.5.1). That province also reached south to Pisidian Antioch, Iconium, Lystra and Derbe, the cities of Acts 13–14. J. B. Lightfoot (1865) took “the churches of Galatia” (v. 2) to be in the old Celtic north, which Acts mentions only in passing (16:6; 18:23). W. M. Ramsay in the 1890s argued for the southern cities, which would make Paul's readers the converts Acts describes and Galatians one of his earliest letters. Scholars remain divided.\n\nPaul's word for his former life, *Ioudaismos* (vv. 13–14), appears nowhere else in the New Testament. It first appears in 2 Maccabees, about a century earlier, for the cause of those who resisted Antiochus IV: heaven helped those who fought “manfully to their honour for Judaism” (2:21; compare 8:1), and the elder Razis risked body and life “for the religion of the Jews” (14:38). In that book the word names loyalty under threat, kept by separation from Gentiles (14:38) and by force. When Paul says he advanced in Judaism, “more exceedingly zealous” and persecuting the church (vv. 13–14), he uses the vocabulary of that loyalty, the same zeal that the Maccabees traced to Phinehas (see Numbers 25).",
+      "breakdown": [
+        {
+          "range": "1:1-5",
+          "label": "Greeting: an apostle not from men"
+        },
+        {
+          "range": "1:6-9",
+          "label": "No other gospel: accursed, said twice"
+        },
+        {
+          "range": "1:10-12",
+          "label": "Not pleasing men; a gospel by revelation"
+        },
+        {
+          "range": "1:13-14",
+          "label": "His former life in the Jews' religion"
+        },
+        {
+          "range": "1:15-17",
+          "label": "Called by grace; to Arabia and Damascus"
+        },
+        {
+          "range": "1:18-20",
+          "label": "Fifteen days with Peter: “I lie not”"
+        },
+        {
+          "range": "1:21-24",
+          "label": "Syria and Cilicia; Judea glorifies God"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence from claim to proof, the proof told as a story.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "1:1-5",
+            "text": "Greeting and doxology"
+          },
+          {
+            "label": "2",
+            "ref": "1:6-10",
+            "text": "The charge: another gospel"
+          },
+          {
+            "label": "3",
+            "ref": "1:11-12",
+            "text": "The claim: not of man, by revelation"
+          },
+          {
+            "label": "4",
+            "ref": "1:13-24",
+            "text": "The proof: Paul's own story"
+          }
+        ],
+        "notes": [
+          "**Men:** *anthrōpos* comes seven times, all in vv. 1 and 10–12: not from men or through a man, not pleasing men, not after man, not received from man. Verses 11–12 restate v. 1 as the thesis the story then proves.",
+          "**Gospel:** the noun comes three times (vv. 6, 7, 11) and the verb “preach the gospel” six (vv. 8 twice, 9, 11, 16, 23), with *anathema* in vv. 8 and 9.",
+          "**Then:** *epeita* marks each step of the story (1:18, 21; 2:1), and v. 20 puts it under oath."
+        ]
+      },
+      "unit": {
+        "current": "no-other-gospel",
+        "notes": [
+          "The greeting and the charge (1:1–10) open the letter; vv. 11–12 state the thesis of the first section. The story begun in v. 13 does not stop at the chapter break: its third “then” (2:1) takes Paul back to Jerusalem, and it runs through Antioch to 2:21.",
+          "**Looking back and forward:** Acts gives its own account of the call and the first visit (Acts 9:19–30), and Acts 15 weighs Galatians 2 against the council. Paul repeats “I persecuted the church of God” in 1 Corinthians 15:9 and Philippians 3:6."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes; Joseph Smith Translation",
+          "date": "1979; revision about 1831–1833",
+          "text": "The footnote on “removed” in v. 6 points to the Topical Guide entry on the apostasy of the early Christian church, the reading Latter-day Saints give to warnings like this one (see Acts 20). The footnote on “accursed” in v. 9 cites Nephi's woe on those who preach false doctrines and “pervert the right way of the Lord,” Paul's verb in v. 7. For “persuade” in v. 10 Joseph Smith's revision reads “please,” so the verse asks twice whom Paul seeks to please.",
+          "cite": "Galatians 1:6a, 9b, 10a footnotes; 2 Nephi 28:15; JST Galatians 1:10"
+        },
+        {
+          "group": "restoration",
+          "source": "Parley P. Pratt, A Voice of Warning",
+          "date": "1837",
+          "text": "Pratt, an early apostle, wrote the most widely read Latter-day Saint tract of the nineteenth century. He sets Peter's Pentecost sermon beside the preaching of his own day: repent, be baptized for the remission of sins, receive the Holy Ghost with dreams, visions and tongues. Paul preached the same gospel as Peter, Pratt says, and cursed even an angel who preached another; so modern believers should not wonder that the signs fail to follow “some other gospel.” Pratt turns the verse into a test of the churches.",
+          "cite": "A Voice of Warning, ch. 3"
+        },
+        {
+          "group": "jewish",
+          "source": "Claude Montefiore, Judaism and St. Paul",
+          "date": "1914",
+          "text": "Montefiore, a founder of Liberal Judaism in England, asks why Paul, who claims to have outstripped his peers in Judaism (v. 14), sounds so little like the rabbis of his own or any later century. If Paul had always thought of the Law as a source of freedom and holiness, he writes, no amount of controversy “could ever have produced the Epistle to the Galatians.” His answer is a poorer Diaspora Judaism behind Paul (see Acts 22 for that thesis), and later Jewish scholars have taken up his question.",
+          "cite": "Judaism and St. Paul, pp. 19–20, 109–110"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Against Heresies",
+          "date": "c. AD 180",
+          "text": "Irenaeus describes the Ebionites, Jewish believers who used only Matthew's Gospel, practised circumcision and kept the customs of the law. They “repudiate the Apostle Paul,” he says, holding him an apostate from the law. Their verdict is the mirror of vv. 13–14, where Paul himself counts his zeal for the law as the life he left, and of v. 1, where he insists that no human authority made him an apostle. Pseudo-Clementine writings give a later form of the same Jewish-Christian complaint (see Galatians 2).",
+          "cite": "Against Heresies 1.26.2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Marcion's collection of Paul began with Galatians, and Tertullian answers him letter by letter in that order. He grants that it is the epistle most decisive against Judaism, but argues that “another gospel” (vv. 6–7) means another way of life, not another God. Paul names himself and an angel in v. 8 only as examples, he says: if neither may change the gospel, still less may anyone else.",
+          "cite": "Against Marcion 5.2"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Prescription against Heretics",
+          "date": "c. AD 200",
+          "text": "Tertullian reads v. 8 as a warning fulfilled in his own century. The Holy Ghost foresaw, he says, that a virgin named Philumene would be an angel of deceit transformed into an angel of light, by whose wonders Apelles, a former disciple of Marcion, was led into his new heresy. A curse on an angel's gospel thus becomes a rule for testing new revelations.",
+          "cite": "Prescription against Heretics 6; compare 30"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "Chrysostom asks why Paul went to Arabia (v. 17). Having nothing to learn from the apostles, he says, Paul longed to work ground not yet tilled and to teach “wild barbarians,” choosing a life of battle. Chrysostom also notices that Paul tells of no successes there, which he takes as a mark of humility.",
+          "cite": "Commentary on Galatians 1, on 1:17"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "On v. 18 Chrysostom weighs Paul's verb: Paul does not say he went to see Peter but to *historēsai* him, the word travelers use for touring great and splendid cities. He made the journey, Chrysostom says, not for instruction but to honor Peter by his presence, as Christians of his day visited holy men. Paul tells of this friendship first, he adds, so that no one hearing of the clash at Antioch (2:11) would suspect enmity between them. On v. 19 he notes that Paul gives James the honorable title “the Lord's brother” rather than calling him the son of Cleophas, though in Chrysostom's view James was only reputed to be Jesus' brother (see Matthew 13).",
+          "cite": "Commentary on Galatians 1, on 1:18"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther, Commentary on Galatians",
+          "date": "1535",
+          "text": "Luther's great commentary grew from lectures of 1531. On v. 14 he hears Paul claiming to be the most earnest defender of the law of his generation, a warning to the Galatians against teachers who made much of the law. Then he applies the verse to himself: before the gospel he was as zealous for papal laws and the traditions of the fathers as any man, fasting and watching beyond what his body could bear.",
+          "cite": "Commentary on Galatians, on 1:14"
+        }
+      ]
+    },
+    "2": {
+      "overview": "Fourteen years later Paul goes up to Jerusalem by revelation, with Barnabas and the Greek Titus, and lays his gospel privately before the leaders. False brethren try to have Titus circumcised, but Paul does not yield “for an hour.” James, Cephas and John, reputed pillars, add nothing, give Paul and Barnabas the right hands of fellowship, and ask only that they remember the poor. Later at Antioch Peter eats with Gentiles until men come from James; then he withdraws, the other Jews follow, even Barnabas. Paul rebukes him before them all: a man is justified by the faith of Christ, not by works of the law.\n\nNotice that the Greek has no quotation marks. Paul's words to Peter begin at v. 14, but no one can say where they end. Verses 15–21 may still be addressed to Peter at Antioch, or Paul may have turned, without saying so, to the Galatians.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul (1:1)."
+        },
+        {
+          "label": "When revealed (Restoration)",
+          "text": "Joseph Smith's revision of the Bible (about 1831–1833) rewords v. 4: “there were some brought in by false brethren unawares.”"
+        },
+        {
+          "label": "Date written",
+          "text": "About AD 48–57, depending on where the Galatian churches were (see Galatians 1)."
+        },
+        {
+          "label": "Date of events",
+          "text": "The fourteen years (v. 1) are counted from Paul's call or from his first visit, putting this visit about AD 46–51; the clash at Antioch follows it."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text reads “Cephas” where the KJV has “Peter” in vv. 11 and 14, so Peter's name appears only in vv. 7–8. Whether “faith of Jesus Christ” (v. 16) means faith in Christ or Christ's own faithfulness is debated (see Romans 3)."
+        },
+        {
+          "label": "Setting (events)",
+          "text": "Jerusalem (vv. 1–10), then Antioch in Syria, where Jewish and Gentile believers ate together (vv. 11–14)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Acts 15:1–35 or Acts 11:27–30 for the Jerusalem visit (compared at Acts 15); Peter and Cornelius, Acts 10:28 and 11:3. The collection for the poor: Romans 15:25–27; 1 Corinthians 16:1–4."
+        }
+      ],
+      "hermeneutics": "Antioch's Jews had kept their food laws inside a Greek city for generations. Josephus says the Seleucid kings made them citizens of Antioch with privileges equal to the Greeks, and offers proof: since Jews would not use oil prepared by foreigners, the officials of the gymnasium paid them its value in money instead, a right the city tried in vain to take away during the war of 66–70 and after it (Antiquities 12.3.1). A Jewish community that received cash in place of Gentile oil had settled ways of living among Gentiles without sharing their food. Peter's eating “with the Gentiles” (v. 12) broke with ways like these.\n\nYet Jews did sit at Gentile tables. Judith dines in Holofernes' tent but refuses his food and wine, eating only what her maid had brought (Judith 12:1–4, 19). A rabbinic teaching recorded in the Babylonian Talmud describes Jews outside the land invited by a Gentile to his son's wedding feast, eating their own food and drinking their own drink with their own attendant serving them; the rabbis still counted it as eating from idol sacrifices (b. Avodah Zarah 8a). Practice and strictness varied. The men from James (v. 12) may have objected to Gentile food, or to the meal itself.\n\nA right hand given was a formal pledge. Josephus tells how the Parthian king Artabanus gave his right hand to two Jewish brothers in Babylonia, and adds that among those peoples it was “of the greatest force,” so that no one who had given it would deceive (Antiquities 18.9.3). The pillars' “right hands of fellowship” (v. 9) are such a pledge, and the agreement they seal, Gentiles for Paul and circumcision for them, is the one Antioch then tested.",
+      "breakdown": [
+        {
+          "range": "2:1-2",
+          "label": "Up to Jerusalem by revelation, after fourteen years"
+        },
+        {
+          "range": "2:3-5",
+          "label": "Titus not compelled; false brethren resisted"
+        },
+        {
+          "range": "2:6-10",
+          "label": "The pillars add nothing; right hands; the poor"
+        },
+        {
+          "range": "2:11-13",
+          "label": "Antioch: Peter withdraws from the Gentiles' table"
+        },
+        {
+          "range": "2:14",
+          "label": "Paul rebukes Peter before them all"
+        },
+        {
+          "range": "2:15-16",
+          "label": "Jews by nature, justified by the faith of Christ"
+        },
+        {
+          "range": "2:17-21",
+          "label": "Crucified with Christ: Christ lives in me"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; two scenes in sequence, Jerusalem and Antioch, followed by the argument that closes the first section of the letter.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "2:1-10",
+            "text": "Jerusalem: agreement on the gospel to the Gentiles"
+          },
+          {
+            "label": "2",
+            "ref": "2:11-14",
+            "text": "Antioch: the agreement tested at table"
+          },
+          {
+            "label": "3",
+            "ref": "2:15-21",
+            "text": "The argument: justified by faith, living by faith"
+          }
+        ],
+        "notes": [
+          "**Gentiles:** *ethnē* comes six times (vv. 2, 8, 9, 12, 14, 15) and circumcision four (vv. 7, 8, 9, 12), the two groups the Jerusalem agreement divides and the Antioch table brings together.",
+          "**Law and life:** *nomos* comes six times in vv. 16–21 and “justify” four times in vv. 16–17, three in v. 16 alone. Then the verb “live” comes five times in vv. 19–20 as Paul turns from “we” to “I.”",
+          "**Two names:** Paul says “Peter” only where he speaks of Peter's apostleship to the circumcision (vv. 7–8) and “Cephas” elsewhere (1:18; 2:9, 11, 14)."
+        ]
+      },
+      "unit": {
+        "current": "jerusalem-antioch",
+        "notes": [
+          "The chapter finishes the story begun at 1:13, and v. 21, “Christ is dead in vain,” closes the first section of the letter. Chapter 3 opens with a new address to the readers, “O foolish Galatians.”",
+          "**Looking back and forward:** Acts 15 sets out the main ways of matching vv. 1–10 to Acts. The claim of vv. 15–16, here argued at a shared table, Romans 3 develops into its fuller account of justification; Galatians 3 takes it up through Abraham."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Galatians 2:4",
+          "date": "about 1831–1833",
+          "text": "The KJV's v. 4 has no main verb, and the Joseph Smith Translation supplies one: “Notwithstanding, there were some brought in by false brethren unawares.” The change turns a broken sentence into a plain statement that outsiders were brought into the meeting. Modern translations meet the same break in the Greek with a dash. The SBL text opens v. 4 with “but because of,” which leaves the clause hanging, and readers have long disputed whether Titus was finally circumcised as a concession or held out against the pressure.",
+          "cite": "Galatians 2:4a footnote (JST Galatians 2:4)"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "1979",
+          "text": "On “revelation” in v. 2 the footnotes cite Nephite prophets sent back to preach by an angel's command or the Lord's voice. On v. 16 they cite a revelation of April 1830 telling converts that no one enters the strait gate “by the law of Moses, neither by your dead works,” along with Abinadi's teaching that salvation does not come by the law alone. Romans 3 takes up the footnote to Lehi on the same verse; Acts 19 gives the setting of the 1830 revelation.",
+          "cite": "Galatians 2:2a, 16b, 16d footnotes; Alma 8:16; Helaman 13:3; D&C 22:2; Mosiah 13:28"
+        },
+        {
+          "group": "jewish",
+          "source": "Jacob Emden, letter in his Seder Olam",
+          "date": "1757",
+          "text": "Emden, an eighteenth-century rabbi of Altona and a fierce critic of Sabbatean heresy, read the apostles as dividing the law between peoples. Jews born to the covenant, he wrote, remained bound to every commandment of the Torah, and Paul warned them not to leave it; Gentiles were never commanded to keep it, so the apostles forbade them circumcision and asked only the laws given to Noah's sons. He does not discuss Antioch, but his reading matches the division of v. 9, the circumcision for some and the Gentiles for others.",
+          "cite": "Emden, Seder Olam Rabbah ve-Zuta (Hamburg, 1757), appendix; trans. H. Falk, Journal of Ecumenical Studies 19 (1982), paraphrased"
+        },
+        {
+          "group": "early-christian",
+          "source": "Irenaeus, Against Heresies",
+          "date": "c. AD 180",
+          "text": "Against Marcion's followers, who claimed that only Paul knew the truth, Irenaeus quotes v. 8: the same God worked in Peter for the circumcision and in Paul for the Gentiles. He reads the visit of vv. 1–2 as Paul's going up to the apostles so that the liberty of the Gentiles might be confirmed by them. His text of v. 5 says “For an hour we did give place to subjection,” without the “not” of the KJV and the SBL text, a reading also known to some Latin writers.",
+          "cite": "Against Heresies 3.13.1, 3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Prescription against Heretics",
+          "date": "c. AD 200",
+          "text": "Some heretics used Paul's rebuke of Peter to argue that the first apostles were imperfect and that fuller knowledge came later. Tertullian answers that the pillars gave Paul the right hand as a sign of agreement and divided the work, not the gospel. Peter withdrew from the Gentiles out of respect for persons, so “the fault surely was one of conversation, not of preaching,” a lapse of conduct, not of doctrine.",
+          "cite": "Prescription against Heretics 23"
+        },
+        {
+          "group": "early-christian",
+          "source": "Pseudo-Clementine Homilies",
+          "date": "4th century, from earlier Jewish-Christian sources",
+          "text": "In this romance Peter debates Simon Magus, who claims to know Jesus through a vision, and Peter complains that Simon has set himself against him and accused him as one condemned. The words echo v. 11, where Paul withstood Cephas because he “was to be blamed,” so many scholars read Simon here as a mask for Paul and a vision-based apostleship like the one Paul claims in Galatians 1. A prefatory letter of Peter likewise complains that some Gentiles have rejected his preaching for the lawless teaching of a hostile man. Irenaeus's Ebionites (see Galatians 1) held a similar view of Paul, and the Homilies show how long Antioch's quarrel was remembered from the other side.",
+          "cite": "Clementine Homilies 17.19; Epistle of Peter to James 2"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "Chrysostom reads the rebuke as a planned scene, as Jerome did (see Acts 15), but on v. 20 he stops at a pronoun. Why does Paul make his own what was done for the whole world, saying not “us” but “who loved me”? Because, Chrysostom answers, each person owes Christ thanks as if he had come for that one alone, since his love toward each is as great as toward the whole world. The change from the plural of v. 16, “we have believed,” to the singular of vv. 19–21 is the turn he marks.",
+          "cite": "Commentary on Galatians 2, on 2:11–13, 20"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther, Commentary on Galatians",
+          "date": "1535",
+          "text": "Luther also lingers on “me” in v. 20. Christ began the work, not we: he loved a sinner who had no right mind or good will, and gave himself when no other price was enough. Readers should take “me” and “for me” with great emphasis, Luther urges, writing the word in capital letters on the heart and never doubting that they belong among those it means. Like Chrysostom he hears personal love, but he sets it against any merit before grace.",
+          "cite": "Commentary on Galatians, on 2:20"
+        }
+      ]
+    },
+    "3": {
+      "overview": "Paul turns on his readers, “O foolish Galatians,” and asks whether they received the Spirit by the works of the law or by the hearing of faith. He then argues from Abraham, who believed God and was counted righteous, so that those of faith are Abraham's children. The law brings a curse, which Christ took on himself by hanging on a tree; a covenant confirmed 430 years earlier cannot be cancelled by a later law; and the law, added because of transgressions, served as a guardian until Christ came. All who are baptized into Christ have put him on.\n\nNotice the word “one.” The promise names a seed, not seeds, “as of one,” which is Christ (v. 16); God is one (v. 20); and at the end Jew and Greek, bond and free, male and female are “all one in Christ Jesus” (v. 28), and so that one seed of Abraham (v. 29).",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul (1:1)."
+        },
+        {
+          "label": "When revealed (Restoration)",
+          "text": "Joseph Smith's revision of the Bible (about 1831–1833) rewrites vv. 19–20, naming Moses mediator of the first covenant and Christ of the new, and makes the law a schoolmaster “until Christ” (v. 24)."
+        },
+        {
+          "label": "Date written",
+          "text": "About AD 48–57, depending on where the Galatian churches were (see Galatians 1)."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text lacks “that ye should not obey the truth” and “among you” in v. 1, and “in Christ” in v. 17. In v. 28 the last pair reads “male and female,” the wording of Genesis 1:27, not “neither … nor.”"
+        },
+        {
+          "label": "First audience",
+          "text": "Gentile converts who had received the Spirit and seen miracles among them (vv. 2–5) and were now being urged to be circumcised (5:2; 6:12)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Romans 4 argues from Abraham's faith in the same way (Genesis 15:6). Paul's texts: Genesis 12:3; 22:18; Deuteronomy 27:26; Habakkuk 2:4; Leviticus 18:5; Deuteronomy 21:23; for the 430 years, Exodus 12:40."
+        }
+      ],
+      "hermeneutics": "Paul's “who hath bewitched you” (v. 1) uses *ebaskanen*, the verb of the evil eye. Plutarch records a dinner debate on the belief and offers an explanation: envy fixed in the soul streams out through the eyes like poisoned darts and harms whoever is looked upon, which is why people wear amulets against it (Table Talk 5.7). Paul sets one look against another. Someone has cast a hostile glance on the Galatians, yet before their own eyes Christ crucified had been “evidently set forth,” a verb also used of notices posted in public.\n\nThe schoolmaster of v. 24 is the *paidagōgos*, not a teacher. Xenophon describes the custom of the Greek cities: as soon as boys could understand speech they were put in the charge of paidagogoi, attendants who took them to the teachers of letters, music and wrestling, and each father appointed a slave to the task. When a boy became a youth, the cities freed him from the tutor and the schoolmaster (Constitution of the Lacedaemonians 2.1–2; 3.1). The office had an end built into it, which is Paul's point in “till” and “until” (vv. 19, 23–24) and “no longer” (v. 25). 1 Corinthians 4 gives Plato's picture of the same household slave.\n\nPaul's proof that Christ bore the curse (v. 13) quotes Deuteronomy 21:23 without its words “of God”; Deuteronomy 21 shows how the Temple Scroll had already applied that verse to men hanged alive. The argument of v. 15 draws on ordinary law: once even a man's covenant or testament (*diathēkē*) is confirmed, no one annuls it or adds to it. So the law, coming 430 years later, cannot cancel the promise (v. 17; Exodus 12:40).",
+      "breakdown": [
+        {
+          "range": "3:1-5",
+          "label": "O foolish Galatians: the Spirit by the hearing of faith"
+        },
+        {
+          "range": "3:6-9",
+          "label": "Abraham believed; the gospel preached before to him"
+        },
+        {
+          "range": "3:10-14",
+          "label": "The curse of the law: Christ made a curse for us"
+        },
+        {
+          "range": "3:15-18",
+          "label": "A confirmed covenant: the promise to one seed"
+        },
+        {
+          "range": "3:19-22",
+          "label": "Why the law: added because of transgressions"
+        },
+        {
+          "range": "3:23-25",
+          "label": "Kept under the law: the schoolmaster until Christ"
+        },
+        {
+          "range": "3:26-29",
+          "label": "Baptized into Christ: all one, Abraham's seed"
+        }
+      ],
+      "structure": {
+        "type": "inclusio",
+        "summary": "An inclusio: the argument from scripture opens with the children of Abraham (v. 7) and closes with Abraham's seed (v. 29); between them come the curse, the covenant and the law's purpose.",
+        "frame": {
+          "open": {
+            "ref": "3:7",
+            "text": "“They which are of faith, the same are the children of Abraham”"
+          },
+          "close": {
+            "ref": "3:29",
+            "text": "“If ye be Christ's, then are ye Abraham's seed”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "3:1-9",
+            "text": "The Spirit by faith; Abraham's children by faith"
+          },
+          {
+            "label": "B",
+            "ref": "3:10-14",
+            "text": "The curse of the law and the blessing of Abraham"
+          },
+          {
+            "label": "C",
+            "ref": "3:15-18",
+            "text": "The promise to the seed, before the law"
+          },
+          {
+            "label": "D",
+            "ref": "3:19-25",
+            "text": "The law added, a guardian until faith came"
+          },
+          {
+            "label": "A′",
+            "ref": "3:26-29",
+            "text": "Sons of God, one in Christ, Abraham's seed"
+          }
+        ],
+        "notes": [
+          "**Abraham eight times:** in the SBL Greek text his name comes in vv. 6, 7, 8, 9, 14, 16, 18 and 29, and elsewhere in the letter only at 4:22. *Nomos* (law) comes fifteen times, *pistis* (faith) fourteen.",
+          "**Promise:** *epangelia* comes eight times in seven verses (vv. 14, 16, 17, 18, 21, 22, 29), with the verb in v. 19.",
+          "**Curse and blessing:** the curse words of vv. 10–13 (*katara* three times, *epikataratos* twice) sit between the blessing of the nations in Abraham (vv. 8–9) and its coming on the Gentiles (v. 14).",
+          "**One:** *heis* comes in v. 16, twice in v. 20 and in v. 28."
+        ]
+      },
+      "unit": {
+        "current": "abraham-law",
+        "notes": [
+          "The new address “O foolish Galatians” (v. 1) opens the letter's argument from scripture, which runs to the end of chapter 4. The chapter closes on “heirs according to the promise,” and 4:1 takes up the heir at once, a child under “tutors and governors until the time appointed of the father,” so the guardian of v. 24 becomes chapter 4's guardians.",
+          "**Looking back and forward:** Romans 4 gives the fuller argument from Abraham, and Romans 3 the doctrine of justification behind vv. 11 and 24. Genesis 15, Deuteronomy 27, Habakkuk 2 and Deuteronomy 21 treat the texts Paul quotes; 1 Corinthians 7 and 12 return to the pairs of v. 28."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Galatians 3:19–20",
+          "date": "about 1831–1833",
+          "text": "Where the KJV leaves the mediator of v. 19 unnamed, the revision names him: Moses, ordained by the hand of angels to be mediator of the first covenant, the law. It then rewrites the puzzling v. 20 so that Moses is not the mediator of the new covenant, but Christ, who is “the mediator of life.” The edition's appendix sums up the change in two sentences, one for each mediator.",
+          "cite": "JST Galatians 3:19–20 (appendix); Galatians 3:19a footnote"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith, letter to the Church",
+          "date": "c. March 1834",
+          "text": "In a letter printed in the church's newspaper, Joseph Smith argued from v. 8 that the gospel was preached to Abraham and from v. 19 that the law of Moses came later. What, he asked, was that law added to, if not to the gospel? “It must be plain that it was added to the gospel,” he concluded, since those of old had the gospel preached to them. Genesis 4 uses another part of the same letter, on Abel's offering.",
+          "cite": "Letter to the Church, c. March 1834, as published in The Evening and the Morning Star (Joseph Smith Papers)"
+        },
+        {
+          "group": "restoration",
+          "source": "Joseph Smith Translation, Galatians 3:24; Mosiah 13",
+          "date": "about 1831–1833; Book of Mormon, 1830",
+          "text": "The revision changes v. 24 to read that the law was a schoolmaster “until Christ,” which turns a guide to Christ into a guardian with a term. The footnote on the Greek word explains it as pedagogue, director, supervisor of children. Abinadi had made the same kind of claim about the law's limits: its performances and ordinances were all “types of things to come” (Mosiah 13:31). Romans 7 discusses the strict law of Mosiah 13:28–30.",
+          "cite": "JST Galatians 3:24; Galatians 3:24b footnote; Mosiah 13:29–31"
+        },
+        {
+          "group": "restoration",
+          "source": "2 Nephi 26:33",
+          "date": "Book of Mormon, 1830",
+          "text": "Nephi's list runs close to Paul's three pairs and adds a fourth: the Lord denies none who come to him, “black and white, bond and free, male and female.” He remembers the heathen too, and all are alike unto God, both Jew and Gentile. Where Paul speaks of those baptized into Christ, Nephi speaks of the Lord's invitation to all, so the two passages are read together as the call and its result.",
+          "cite": "2 Nephi 26:33"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "1979",
+          "text": "On “bewitched” (v. 1) the footnotes point to Sherem, who had preached against Christ and confessed at his death that he had been deceived by the power of the devil (Jacob 7:18). On “put on Christ” (v. 27) they point to Nephi's teaching that those baptized take upon them the name of Christ, and to King Benjamin's people, who took that name by covenant (2 Nephi 31:13; Mosiah 5:8).",
+          "cite": "Galatians 3:1a, 27a footnotes; Jacob 7:18; 2 Nephi 31:13; Mosiah 5:8"
+        },
+        {
+          "group": "jewish",
+          "source": "Tosefta, Berakhot",
+          "date": "c. AD 200–300",
+          "text": "Rabbi Judah taught that a man should say three blessings every day: for not making him a gentile, a woman, or a boor. He gave a reason for each: the nations are as nothing before God (Isaiah 40:17), women are not obligated in the commandments, and a boor does not fear sin. Paul's three pairs in v. 28 run so close to this list, Jew and Greek, bond and free, male and female, that many readers hear Paul answering a prayer of this kind.",
+          "cite": "t. Berakhot 6:18 (6:23 in some editions)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Menachot",
+          "date": "c. AD 500",
+          "text": "The Talmud gives the same three blessings in the name of Rabbi Meir. When Rav Aha bar Yaakov heard his son bless God for not making him a boor, he objected, and the son asked whether he should say slave instead. That would be the same as a woman, the son reasoned, but his father answered that a slave is lower still, so the blessing for not being made a slave was fit to say.",
+          "cite": "b. Menachot 43b–44a"
+        },
+        {
+          "group": "jewish",
+          "source": "Daniel Boyarin, A Radical Jew",
+          "date": "1994",
+          "text": "Boyarin, a Talmud scholar, reads Paul as a Jewish cultural critic and v. 28 as the heart of his thought: a longing for one humanity in which the differences of Jew and Greek, male and female are overcome. He honors the generosity of that dream but argues that it can erase the particular, and he sets against it the rabbinic insistence that a people's difference and the body itself have value. His reading has drawn wide response from both Jewish and Christian scholars.",
+          "cite": "A Radical Jew: Paul and the Politics of Identity (University of California Press, 1994), paraphrased"
+        },
+        {
+          "group": "early-christian",
+          "source": "Clement of Alexandria, Stromata",
+          "date": "c. AD 200",
+          "text": "Clement borrows v. 24 for the Greeks. Philosophy, he says, was given to them until the Lord should call them, and it was “a schoolmaster to bring the Hellenic mind” to Christ, as the law brought the Hebrews. Paul's guardian becomes two guardians, one for each people, both preparing the way. Genesis 16 treats Clement's allegory of Hagar from the same chapter.",
+          "cite": "Stromata 1.5"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Marcion's edition of Paul cut out the passage on Abraham (vv. 6–9), since he would not allow that Paul's gospel had roots in the God of the Old Testament. Tertullian catches the cut at v. 26, where the words “children of faith” still assume the father of the faithful. What Marcion erased, he writes, “was the mention of Abraham's name.” Galatians 4 takes up the next trace he finds, in the allegory of Abraham's two sons.",
+          "cite": "Against Marcion 5.3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Jerome, Commentary on Galatians",
+          "date": "c. AD 387",
+          "text": "Jerome connects the “foolish Galatians” of v. 1 to the people he knew. He reports that the Galatians of his day still spoke a language almost the same as that of the Treviri, a Gallic people living around Trier. He adds that the Gauls are slow of understanding and still keep the character Paul rebuked, an ethnic jibe that shows how literally the address was read.",
+          "cite": "Commentary on Galatians, preface to book 2 (NPNF II.6)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "On vv. 24–25 Chrysostom calls the law not the adversary but the fellow-worker of grace, so long as it stays in its time. If a candle that gave light by night kept us from the sun by day, it would harm us, and so does the law if it stands between us and greater benefits. Those who still keep it are the worst traducers of the law, he argues, as a tutor makes a youth ridiculous by keeping him past his time.",
+          "cite": "Commentary on Galatians 3, on 3:24–25"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "On v. 28 Chrysostom says Paul was not content with saying that the baptized had put on Christ and pressed further toward union. To be one in Christ is to have one form and one mould, Christ's. The man who was a Greek, a Jew or a slave yesterday now carries the form “not of an Angel or Archangel, but of the Lord of all.”",
+          "cite": "Commentary on Galatians 3, on 3:27–28"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, Exposition of Galatians",
+          "date": "c. AD 394",
+          "text": "Augustine holds both halves together. The differences of race, condition and sex are taken away by the unity of faith, he writes, yet they remain in this mortal life, and the apostles themselves give rules for how each should live. For him v. 28 describes standing before God, not the end of household order.",
+          "cite": "Exposition of the Epistle to the Galatians 28, on 3:28"
+        },
+        {
+          "group": "other-ancient",
+          "source": "Diogenes Laertius, Lives of the Philosophers",
+          "date": "3rd century AD",
+          "text": "Diogenes reports a saying credited to Thales, or by others to Socrates: he thanked Fortune for three things, that he was born a human being and not a beast, a man and not a woman, and “a Greek and not a barbarian.” The Greek list runs parallel to the rabbinic blessings. Paul's three pairs answer a habit of thought shared by both cultures, not only one.",
+          "cite": "Lives of Eminent Philosophers 1.33 (Hicks, 1925)"
+        }
+      ]
+    },
+    "4": {
+      "overview": "Paul compares believers before Christ to an heir who is still a child: lord of the estate in name, no different from a slave, kept under guardians until the date his father set. In the fulness of time God sent his Son, born of a woman and under the law, to make them sons, and sent the Spirit crying “Abba, Father.” Why, then, turn back to weak and beggarly elements and keep days and months? Paul recalls how they welcomed him in his illness, calls them children he is in labour with again, and reads Abraham's two sons as an allegory of two covenants.\n\nNotice the birth language. Paul travails until Christ is formed in them (v. 19), and Isaiah's barren woman, who never travailed, has more children than the married wife (v. 27). The Greek verb is the same in both verses.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul (1:1), writing with “all the brethren which are with me” (1:2). His authorship of Galatians is not disputed."
+        },
+        {
+          "label": "Date written",
+          "text": "About AD 48–49 if Paul wrote to the churches of the first journey before the Jerusalem council, or about AD 53–57 if to the Galatian people of the interior; scholars remain divided (see Acts 15)."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text reads “our hearts” (v. 6), “an heir through God” (v. 7), “your temptation” (v. 14), and “our mother” without “all” (v. 26). “Allegory” is Paul's own verb, *allēgoroumena* (v. 24)."
+        },
+        {
+          "label": "First audience",
+          "text": "Gentile believers who had once served gods “which by nature are no gods” (v. 8) and were now being urged to keep the Jewish calendar and the law (vv. 10, 21)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Romans 8:14–17 (adoption, “Abba, Father,” heirs); Mark 14:36 (Jesus' own “Abba”); Genesis 16 and 21 (Hagar, Ishmael and Isaac; v. 30 quotes 21:10); Isaiah 54:1 (v. 27)."
+        }
+      ],
+      "hermeneutics": "Roman law had a set place for the heir of vv. 1–2. A father could name guardians (*tutores*) for his under-age children in his will, and a boy stayed under guardianship until puberty, which one school of jurists fixed at fourteen years (Gaius, Institutes 1.144, 196). Paul's heir is owner of everything in law and has no more say than a slave. His one change is the end date. Roman law fixed it, but Paul says the father appointed it (v. 2), so that “the fulness of the time” in v. 4 becomes God's own decision.\n\nHagar's name pointed toward Arabia. Josephus says Ishmael's twelve sons filled the land from the Euphrates to the Red Sea and called it Nabatene, an Arabian nation (Antiquities 1.12.4; Genesis 25:13). The Aramaic Targum Onkelos renders Shur and Bered, where the angel found Hagar, as *Ḥagra* (Genesis 16:7, 14), and a Nabataean city called Hegra stood in northwest Arabia. Paul had spent time in Arabia himself (1:17). When he writes that “this Agar is mount Sinai in Arabia” (v. 25), many interpreters hear a link of name and place his hearers could have caught.\n\nIn v. 14 the Galatians did not despise Paul's weakness “nor rejected” it, and the Greek verb means “spat out.” Pliny the Elder writes that people spat to protect themselves from epilepsy and to repel the evil eye (Natural History 28.7). A visibly sick preacher was the kind of sight people spat at. The Galatians instead received him “as an angel of God” and would have given him their own eyes (v. 15).",
+      "breakdown": [
+        {
+          "range": "4:1-3",
+          "label": "The child heir is no better than a slave"
+        },
+        {
+          "range": "4:4-7",
+          "label": "God sends his Son and the Spirit: sons and heirs"
+        },
+        {
+          "range": "4:8-11",
+          "label": "Why turn back to weak and beggarly elements?"
+        },
+        {
+          "range": "4:12-20",
+          "label": "Paul's appeal: their welcome, his labour pains"
+        },
+        {
+          "range": "4:21-27",
+          "label": "Two women, two covenants, two Jerusalems"
+        },
+        {
+          "range": "4:28-31",
+          "label": "Children of promise: cast out the bondwoman"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves in sequence, and the allegory lines its terms up in two columns.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "4:1-11",
+            "text": "Heirs: from slaves to sons, and the danger of going back"
+          },
+          {
+            "label": "2",
+            "ref": "4:12-20",
+            "text": "A personal appeal"
+          },
+          {
+            "label": "3",
+            "ref": "4:21-31",
+            "text": "The allegory of Hagar and the free woman"
+          }
+        ],
+        "secondary": [
+          {
+            "title": "Paul's two columns (vv. 22–29)",
+            "type": "parallel-panels",
+            "rows": [
+              {
+                "left": {
+                  "label": "A",
+                  "ref": "4:22",
+                  "text": "A son by a bondmaid"
+                },
+                "right": {
+                  "label": "A′",
+                  "ref": "4:22",
+                  "text": "A son by a freewoman"
+                }
+              },
+              {
+                "left": {
+                  "label": "B",
+                  "ref": "4:23",
+                  "text": "Born after the flesh"
+                },
+                "right": {
+                  "label": "B′",
+                  "ref": "4:23",
+                  "text": "Born by promise"
+                }
+              },
+              {
+                "left": {
+                  "label": "C",
+                  "ref": "4:24-25",
+                  "text": "Sinai, Agar, Jerusalem which now is: bondage"
+                },
+                "right": {
+                  "label": "C′",
+                  "ref": "4:26",
+                  "text": "Jerusalem which is above: free, our mother"
+                }
+              },
+              {
+                "left": {
+                  "label": "D",
+                  "ref": "4:29",
+                  "text": "He that was born after the flesh persecuted"
+                },
+                "right": {
+                  "label": "D′",
+                  "ref": "4:29",
+                  "text": "Him that was born after the Spirit"
+                }
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "**Columns:** “answereth to” in v. 25 is *systoichei*, “stands in the same row.” Only one side is fully named. Hagar appears twice (vv. 24–25) but Sarah never in the letter, and the second covenant is left unstated.",
+          "**Labour:** *ōdinō* comes only at v. 19 (Paul in travail) and v. 27 (the barren woman who “travailest not”).",
+          "**Sons and heirs:** *huios* comes five times in vv. 4–7. “Heir” and “servant” stand in both v. 1 and v. 7, and the allegory ends on the same question of who “shall not be heir” (v. 30)."
+        ]
+      },
+      "unit": {
+        "current": "sons-heirs",
+        "notes": [
+          "“Now I say” (v. 1) picks up the last words of chapter 3, “heirs according to the promise” (3:29), and the chapter closes the letter's argument from Scripture. “Stand fast therefore” (5:1) draws the conclusion, and some editions print 5:1 with chapter 4.",
+          "**Looking back and forward:** v. 30 quotes Sarah's demand in Genesis 21:10, and v. 27 quotes Isaiah 54:1 (see Isaiah 54). Romans 8:14–17 repeats the Spirit's cry of “Abba, Father,” and Hebrews 12:22 names the heavenly Jerusalem."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "2 Nephi 2",
+          "date": "published 1830",
+          "text": "Lehi, blessing his son Jacob, says “the Messiah cometh in the fulness of time” to redeem the children of men from the fall. The words run close to vv. 4–5, where God sends his Son when the fulness of the time had come, to redeem those under the law. Lehi draws a conclusion like Paul's as well: the redeemed are free to act for themselves and to choose liberty (2 Nephi 2:27; see Romans 5 for Lehi on the fall).",
+          "cite": "2 Nephi 2:26–27"
+        },
+        {
+          "group": "restoration",
+          "source": "Latter-day Saint edition footnotes",
+          "date": "1979",
+          "text": "The footnotes on “heir of God” (v. 7) point to Topical Guide entries on sons and daughters of God and on man's potential to become like the Father, reading Paul's inheritance as exaltation (Romans 8 gives D&C 76 and 84 on joint-heirs). On “bondage” in v. 9 the note cites a revelation of 1832: “whoso cometh not unto me is under the bondage of sin.” The Galatians' slavery to the elements is read there as slavery to sin.",
+          "cite": "Galatians 4:7b–c, 9a footnotes; D&C 84:49–51"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 132; Abraham 2",
+          "date": "recorded 1843; published 1842",
+          "text": "The footnote on Abraham's two sons (v. 22) sends readers to D&C 132:30–34 and Abraham 2:9–11. There Abraham's promises are extended to Joseph Smith and the Saints, “because ye are of Abraham,” and all who receive the gospel are counted his seed. Latter-day Saints therefore hear the “children of promise” of v. 28 as a covenant renewed with them, while Genesis 16 and 21 take up what D&C 132 says about Hagar herself.",
+          "cite": "Galatians 4:22a footnote; D&C 132:30–32; Abraham 2:9–11"
+        },
+        {
+          "group": "jewish",
+          "source": "2 Esdras (4 Ezra)",
+          "date": "c. AD 100",
+          "text": "A Jewish apocalypse written after Rome destroyed the temple. Ezra meets a woman who was barren thirty years and now mourns her only son, and as he comforts her she turns into a city being built; the angel explains, “This woman, whom thou sawest, is Sion.” Like Paul, the writer pictures Jerusalem as a once-barren mother, but the city he is shown is Zion itself restored (Genesis 15 gives 2 Baruch's heavenly Jerusalem).",
+          "cite": "2 Esdras 9:43–45; 10:25–27, 44–46 (KJV Apocrypha)"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Taanit",
+          "date": "baraita of the 2nd century; compiled c. AD 500",
+          "text": "In a drought Rabbi Eliezer led the fast-day prayer and was not answered. His pupil Rabbi Akiva then addressed God as Father and King, saying Israel had no king but him, and rain fell; a heavenly voice explained that Akiva was answered because he was forgiving. Calling on God as Father was at home in Jewish prayer, and Paul keeps the Aramaic word for it in v. 6 (see Mark 14 for *Abba*).",
+          "cite": "b. Taanit 25b"
+        },
+        {
+          "group": "early-christian",
+          "source": "Origen, On First Principles",
+          "date": "c. AD 220–230",
+          "text": "Origen cites vv. 21–24 as Paul's own warrant for reading the Old Testament spiritually. Paul rebukes those who read the law without seeing that “allegories are contained under what is written,” and Origen weighs his wording: those who desire to be under the law, not those who are, and a call to hear that means to understand. Through Origen these verses became a charter for allegorical reading of the whole law.",
+          "cite": "On First Principles 4.1.13 (ANF numbering; 4.2.6 in modern editions)"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "Trained in Antioch's more literal school, Chrysostom corrects the term: “Contrary to usage, he calls a type an allegory.” The story really happened, he says, and also announced what was to come. He reads the barren woman of v. 27 as the church of the Gentiles and the married wife as the synagogue, a contrast between church and synagogue that runs through most early Christian readings of the passage.",
+          "cite": "Commentary on Galatians 4.24–27 (NPNF 1.13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 418–420",
+          "text": "Augustine quotes vv. 21–31 in full as he traces his two cities, calling Paul's reading an interpretation “handed down to us with apostolic authority.” The earthly Jerusalem was an image of the heavenly city, he says, and Hagar and her son were an image of that image. Isaac, born when nature could give no child, stands for the citizens of the free city, born by grace (Genesis 4 has the two cities' beginnings).",
+          "cite": "City of God 15.2–3"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Marcion cut Abraham out of Galatians 3, Tertullian complains, but like a thief who drops some of the loot he left the allegory of the two sons untouched. Tertullian turns vv. 4–9 against Marcion's unknown god: the God who sent his Son in the fulness of time is the one who made the times and seasons, and the Father the Spirit cries to is the Creator. “Who is (our) Father, but He who is also our Maker?”",
+          "cite": "Against Marcion 5.4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther, Commentary on Galatians",
+          "date": "1535",
+          "text": "Luther warns that allegories are dangerous unless one knows Christian doctrine well, and that they prove little; Paul paints this one only after winning his argument. He notes a report that the Arabians call Sinai Hagar, and suggests the likeness of names gave Paul the idea. He admits he would have made Jerusalem stand for Sarah, and says Paul's choice shows that the gift of allegory is not given to everyone.",
+          "cite": "Commentary on Galatians, on 4:21–25 (trans. Graebner)"
+        }
+      ]
+    },
+    "5": {
+      "overview": "“Stand fast therefore in the liberty wherewith Christ hath made us free.” Paul warns that a Gentile who accepts circumcision as a requirement becomes a debtor to keep the whole law, and has fallen from grace; in Christ only faith working by love counts. A little leaven has got into the lump, and Paul wishes the agitators would go further and cut themselves off. Freedom is not licence: by love serve one another, for one command, to love your neighbour, fulfils the law. Then he sets the works of the flesh against the fruit of the Spirit and calls the Galatians to walk by the Spirit.\n\nNotice how often “law” comes up in a chapter about freedom: five times (vv. 3, 4, 14, 18, 23). It moves from a debt one must pay in full, to a command that love fulfils, to a rule that has nothing to say against the Spirit's fruit.",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, who names himself in the middle of the argument: “Behold, I Paul say unto you” (v. 2). His authorship is not disputed."
+        },
+        {
+          "label": "Date written",
+          "text": "About AD 48–49 or about AD 53–57, depending on which Galatians Paul addressed (see Galatians 1 and Acts 15)."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. The SBL text lacks “adultery” (v. 19) and “murders” (v. 21), so its list has fifteen works to the KJV's seventeen. “Works” is plural and “fruit” singular. Many editions join v. 1 differently: “For freedom Christ set us free; stand fast therefore.”"
+        },
+        {
+          "label": "First audience",
+          "text": "Gentile believers in Galatia who were being pressed to be circumcised (vv. 2–3) by teachers Paul does not name (vv. 7–12)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Romans 13:8–10 (love fulfils the law); Romans 8:4–13 (flesh and Spirit); 1 Corinthians 5:6 (a little leaven); Leviticus 19:18, quoted in v. 14 (see Leviticus 19). Galatians 6:15 repeats v. 6."
+        }
+      ],
+      "hermeneutics": "Paul's wish in v. 12, that the troublers would “cut themselves off,” uses a verb for castration (*apokoptō*). The Galatians could hardly miss it. Pessinus, in Galatian territory, held the great temple of the Mother of the gods, whom the locals called Agdistis (Strabo, Geography 12.5.3). Her priests, the *galli*, castrated themselves in imitation of Attis, who in Ovid's telling cut his body with a sharp stone (Fasti 4.241–246, 361–366). The Greek Deuteronomy 23:2 uses the same verb for the man barred from the Lord's assembly. Paul's taunt sets circumcision beside a pagan cut his readers knew.\n\nLists of vices and virtues were common in ancient moral writing. The closest Jewish parallel is in the Dead Sea Scrolls, where the spirit of truth brings humility, patience, abundant compassion, goodness, understanding, love and purity, and the spirit of perversity brings greed, falsehood, pride, deceit, impatience and lewdness, each list followed by its reward or punishment (1QS 4:2–14; see John 3 for the two spirits). Paul shares the form and the warning (v. 21), but his good list is a single fruit, grown and not achieved.\n\n“Against such there is no law” (v. 23) may echo a commonplace. Aristotle said there could be no law for people of outstanding virtue, since they are a law to themselves (Politics 3.13). The last item in Paul's fruit, *enkrateia*, “temperance” or self-control, was a cardinal theme of Greek ethics. Paul makes it a gift of the Spirit and not a discipline of the wise.",
+      "breakdown": [
+        {
+          "range": "5:1-6",
+          "label": "Stand fast: circumcision obliges the whole law"
+        },
+        {
+          "range": "5:7-12",
+          "label": "Who hindered you? A little leaven"
+        },
+        {
+          "range": "5:13-15",
+          "label": "Freedom to serve: love fulfils the law"
+        },
+        {
+          "range": "5:16-18",
+          "label": "Walk in the Spirit: flesh and Spirit at war"
+        },
+        {
+          "range": "5:19-21",
+          "label": "The works of the flesh"
+        },
+        {
+          "range": "5:22-26",
+          "label": "The fruit of the Spirit"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "No strong pattern; the chapter moves from warning to freedom's right use, then sets flesh and Spirit side by side.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "5:1-12",
+            "text": "Stand fast: do not submit to circumcision"
+          },
+          {
+            "label": "2",
+            "ref": "5:13-15",
+            "text": "Freedom used for love"
+          },
+          {
+            "label": "3",
+            "ref": "5:16-26",
+            "text": "Flesh and Spirit: works and fruit"
+          }
+        ],
+        "notes": [
+          "**Two counts:** “Spirit” comes eight times and “flesh” six, all in vv. 5–25.",
+          "**Works and fruit:** fifteen works in the SBL text fall into groups (three sexual, two cultic, eight of strife, two of drink), against nine fruit, from love to temperance.",
+          "**Two walks:** v. 16 uses the ordinary verb for walking; v. 25 uses *stoicheō*, “keep in line,” the word Paul will use again in 6:16."
+        ]
+      },
+      "unit": {
+        "current": "liberty-spirit",
+        "notes": [
+          "Chapter 5 opens the letter's last section. “Stand fast therefore” draws the conclusion of the allegory of 4:21–31, and the freedom of v. 1 is the freewoman's. Verses 13–26 turn from what freedom rejects to how it is lived, and that runs straight on into the burden-bearing of 6:1–10.",
+          "**Looking back and forward:** “faith which worketh by love” (v. 6) returns as “a new creature” in 6:15. Romans 8 develops the walk after the Spirit at length."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Alma 61 (Pahoran's epistle)",
+          "date": "published 1830",
+          "text": "In a letter to the captain Moroni during a rebellion, the chief judge Pahoran writes that his soul stands fast “in that liberty in the which God hath made us free,” and he urges his people to stand fast in that same liberty (Alma 61:21). The Latter-day Saint edition footnotes v. 1 to both verses. In Pahoran's mouth Paul's words describe political as well as spiritual freedom, defended by a government against those who would bring the people into bondage.",
+          "cite": "Alma 61:9, 21; Galatians 5:1c footnote"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 88; 2 Nephi 2",
+          "date": "revealed 1832–1833; published 1830",
+          "text": "The other footnotes on v. 1 tie gospel liberty to agency. A revelation of December 1832 tells the Saints to abide in the liberty wherewith they are made free and not entangle themselves in sin (D&C 88:86). Lehi teaches that people are free to choose liberty and eternal life through the great Mediator (2 Nephi 2:27), and King Benjamin's people are made free under the name of Christ (Mosiah 5:8). Latter-day Saint readers thus hear the “yoke of bondage” as sin as well as ritual law.",
+          "cite": "Galatians 5:1c–d footnotes; D&C 88:86; 2 Nephi 2:27; Mosiah 5:8"
+        },
+        {
+          "group": "restoration",
+          "source": "Mosiah 16; Doctrine and Covenants 67",
+          "date": "published 1830; revealed 1831",
+          "text": "The footnote on the works of the flesh (v. 19) points to Abinadi, who says that all mankind became carnal, sensual and devilish, and to a revelation that no natural man can abide the presence of God. The flesh of Galatians is read there as the natural man of Mosiah 3:19 and 16:3, a fallen condition that Christ overcomes, and not only a list of separate acts. Mosiah 3:19 even gives its own fruit: submissive, meek, humble, patient, full of love.",
+          "cite": "Galatians 5:19a footnote; Mosiah 16:3–5; D&C 67:10–12"
+        },
+        {
+          "group": "jewish",
+          "source": "Babylonian Talmud, Bekhorot; Tosefta Demai",
+          "date": "compiled c. AD 300–500",
+          "text": "A baraita rules that a Gentile who comes to accept the Torah except for one thing is not accepted, and one sage adds that this holds even for a single fine point of the scribes. The Tosefta treats a convert suspected on one matter like an apostate. Jewish law, too, held that taking on the covenant meant taking on all of it, the premise behind Paul's warning that the circumcised are debtors to the whole law (v. 3).",
+          "cite": "b. Bekhorot 30b; t. Demai 2:5"
+        },
+        {
+          "group": "jewish",
+          "source": "Claude Montefiore, Judaism and St. Paul",
+          "date": "1914",
+          "text": "The Liberal Jewish scholar Montefiore argued that the rabbis did not set flesh and spirit against each other as Paul did; their teaching on the good and evil impulse “admitted more shades and degrees.” Yet he judged that Paul's contrasts between the higher and lower self could still be read with profit and edification. His reading is an early Jewish voice that took Galatians 5 seriously as ethics while doubting Paul's picture of Judaism.",
+          "cite": "Judaism and St. Paul, pp. 79–80, 167–168"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "Chrysostom stops on Paul's wording in v. 22: “He says not, the work of the Spirit, but, the fruit.” Evil works, he explains, come from ourselves alone, while good works need God's loving kindness as well as our effort. He reads the flesh and Spirit of v. 17 as two inclinations, with the soul placed between them and choosing which to follow. The body itself is not evil, he insists against those who would blame the flesh as a created thing.",
+          "cite": "Commentary on Galatians 5.17–22 (NPNF 1.13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Augustine, City of God",
+          "date": "c. AD 418–420",
+          "text": "Augustine uses vv. 19–21 to show what Paul means by flesh. The list includes idolatry, hatred, heresies and envy, vices of the soul and not the body, so “flesh” stands for the human being living by human standards. A person can abstain from bodily pleasures and still live after the flesh, he argues, as the devil does, who has no flesh at all.",
+          "cite": "City of God 14.2–3"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Cassian, Conferences",
+          "date": "c. AD 426–429",
+          "text": "In the conference of Abbot Daniel, Cassian reads v. 17 for monks. The flesh is the carnal will and the Spirit the desire for virtue, and between them stands a free will that wants virtue without its cost. The struggle itself is useful, Daniel says, because the delay it brings gives room for second thoughts before sin or before careless spiritual pride.",
+          "cite": "Conferences 4.11–13"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Marcion taught that the law came from a lesser god whom Christ had overthrown. Tertullian answers from this chapter: Paul's freedom is release from a yoke, not from the Creator, and when v. 14 says the whole law is fulfilled in love of neighbour, Paul is approving the Creator's own command from Leviticus. The Spirit's fruit and the law are not rivals, since there is no law against them.",
+          "cite": "Against Marcion 5.4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Thomas Aquinas, Summa Theologiae; Latin Vulgate",
+          "date": "c. AD 1271; text c. AD 400",
+          "text": "The Latin Vulgate's list in vv. 22–23 has twelve fruits, adding patience, modesty and chastity to the nine of the Greek. Aquinas linked the twelve to the tree of life bearing twelve manner of fruits (Revelation 22:2) and sorted them by how the Spirit orders the mind toward itself, toward others and toward what is beneath it. He quotes Augustine that Paul did not mean to teach how many there are, and the medieval catechisms kept the twelve.",
+          "cite": "Summa Theologiae I-II q.70 a.3; Vulgate Galatians 5:22–23"
+        }
+      ]
+    },
+    "6": {
+      "overview": "Paul turns the Spirit's fruit into practice. Restore a fallen brother in meekness, bear one another's burdens and so fulfil the law of Christ, yet let each one carry his own load. Share good things with those who teach you. God is not mocked: whatever a person sows, that he will reap, so do not be weary in well doing. Then Paul takes the pen himself and sums up the letter: the circumcisers want to boast in your flesh, but he will boast only in the cross. Circumcision and uncircumcision mean nothing; a new creation means everything. He bears on his body the marks of Jesus.\n\nNotice the change of hand at v. 11. The postscript is short, but it repeats the whole letter in brief, and it ends without greetings to anyone by name. The last word before the “Amen” is “brethren.”",
+      "historicalContext": [
+        {
+          "label": "Author",
+          "text": "Paul, who takes the pen from his secretary at v. 11 and writes the closing in his own hand. His authorship is not disputed."
+        },
+        {
+          "label": "Date written",
+          "text": "About AD 48–49 or about AD 53–57, depending on which Galatians Paul addressed (see Galatians 1 and Acts 15)."
+        },
+        {
+          "label": "Language",
+          "text": "Greek. Verse 11 says “with what large letters I have written,” describing the handwriting; the KJV's “how large a letter” reads it as length. The SBL text lacks “in Christ Jesus” (v. 15) and has “of Jesus,” not “of the Lord Jesus” (v. 17)."
+        },
+        {
+          "label": "First audience",
+          "text": "The Galatian churches, including those spiritually mature enough to restore others (v. 1) and those who taught the word and depended on support (v. 6)."
+        },
+        {
+          "label": "Parallel accounts",
+          "text": "Paul's own-hand closings: 1 Corinthians 16:21; Colossians 4:18; 2 Thessalonians 3:17; Philemon 19; his secretary Tertius in Romans 16:22. Hosea 8:7 and Job 4:8 (sowing and reaping); Psalm 125:5 (peace upon Israel, v. 16)."
+        }
+      ],
+      "hermeneutics": "Most ancient letters were dictated. Cicero tells his friend Atticus that this letter is dictated, written while walking, and that Atticus had never before read one of his letters not in his own hand (To Atticus 2.23.1); elsewhere he notes a passage written in his own hand (13.28.4). Papyri from Egypt show the usual practice. A letter of AD 50 from an olive planter named Mystarion is written by a scribe, and its closing farewell is in a second, rougher hand, his own, with no note that he is taking over (BGU 37, published by Deissmann). Paul does say so. His “large letters” were probably a plain hand beside a trained secretary's script, written large to be seen when the letter was read aloud (see Romans 16 for Tertius).\n\nIn v. 17 Paul says he bears in his body the *stigmata* of Jesus. The word was used for the brands and tattoos put on slaves, runaways and prisoners, and also for marks of dedication to a god. Herodotus describes a temple in Egypt where a runaway servant who received sacred marks gave himself to the god, and no one might touch him (Histories 2.113). Paul's scars from beatings and stoning (2 Corinthians 11:24–25; Acts 14:19) mark him as Christ's own, and so he asks that no one trouble him further.",
+      "breakdown": [
+        {
+          "range": "6:1-5",
+          "label": "Restore the fallen and bear one another's burdens"
+        },
+        {
+          "range": "6:6-10",
+          "label": "Sowing and reaping: be not weary in well doing"
+        },
+        {
+          "range": "6:11-13",
+          "label": "In Paul's own hand: the circumcisers' motives"
+        },
+        {
+          "range": "6:14-16",
+          "label": "Boasting in the cross: a new creature"
+        },
+        {
+          "range": "6:17-18",
+          "label": "The marks of Jesus and the closing blessing"
+        }
+      ],
+      "structure": {
+        "type": "sequence",
+        "summary": "Two parts: practical counsel, then a postscript in Paul's own hand that sums up the letter.",
+        "rows": [
+          {
+            "label": "1",
+            "ref": "6:1-10",
+            "text": "Burdens, sowing and reaping, doing good"
+          },
+          {
+            "label": "2",
+            "ref": "6:11-18",
+            "text": "The handwritten postscript"
+          }
+        ],
+        "notes": [
+          "**Bearing:** *bastazō* comes three times: one another's burdens (*barē*, v. 2), each his own load (*phortion*, v. 5), and the marks of Jesus Paul bears (v. 17).",
+          "**Sowing:** “sow” comes three times in vv. 7–8 and “reap” four times in vv. 7–9 (see 2 Corinthians 9 for the proverb).",
+          "**Brethren:** the counsel opens with “Brethren” (v. 1) and the letter ends with it (v. 18), a warm close for a letter that opened with no thanksgiving."
+        ]
+      },
+      "unit": {
+        "current": "burdens-closing",
+        "notes": [
+          "Verses 1–10 finish the walk by the Spirit of 5:16–26. Restoring others “in the spirit of meekness” uses the fruit just named, and the law of Christ (v. 2) answers the love that fulfils the law (5:14). Verses 11–18 close the whole letter, repeating its themes of circumcision, the cross, boasting and new creation (6:15 restates 5:6).",
+          "**Looking back:** the letter opened with a curse on any other gospel (1:8–9) and closes with peace and mercy on all who walk by this rule (v. 16)."
+        ]
+      },
+      "traditions": [
+        {
+          "group": "restoration",
+          "source": "Mosiah 18",
+          "date": "published 1830",
+          "text": "At the waters of Mormon, Alma asks those who want to be baptized whether they are willing “to bear one another's burdens, that they may be light,” to mourn with those who mourn and to comfort those who stand in need of comfort. The words of v. 2 become part of a baptismal covenant made in the wilderness, generations before Paul in the Book of Mormon's own chronology. Latter-day Saints often quote the two passages together when speaking of ministering and of what baptism promises.",
+          "cite": "Mosiah 18:8–9"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 64",
+          "date": "revealed 1831",
+          "text": "A revelation given in Kirtland in September 1831, as Saints prepared to gather to Missouri, takes up v. 9: be not weary “in well-doing, for ye are laying the foundation of a great work.” The Latter-day Saint edition footnotes v. 9 to this verse. Paul's harvest “in due season” becomes the building of Zion, a work whose results the laborers would not see at once, and the next verse asks only a willing heart.",
+          "cite": "D&C 64:33–34; Galatians 6:9a footnote"
+        },
+        {
+          "group": "restoration",
+          "source": "Doctrine and Covenants 20",
+          "date": "1830",
+          "text": "The Articles and Covenants of the Church of Christ, read at its first conference, direct that a member overtaken in a fault be dealt with as the scriptures direct. The Latter-day Saint edition footnotes v. 1 to this verse. Paul's restoring “in the spirit of meekness” is thus read as a guide for church discipline, which aims at restoration and not only at judgment.",
+          "cite": "D&C 20:80; Galatians 6:1a footnote"
+        },
+        {
+          "group": "jewish",
+          "source": "Mishnah, Avot",
+          "date": "appended chapter, after c. AD 200",
+          "text": "Among the forty-eight ways by which Torah is acquired, the sixth chapter of Avot lists sharing the burden with one's fellow and judging him favourably. The image matches v. 2 closely, though the chapter is a later addition to the Mishnah and cannot have shaped Paul. In both, bearing another's load belongs to the life of those who study and keep God's teaching, and in both it stands beside gentleness toward a fellow's faults.",
+          "cite": "m. Avot 6:6"
+        },
+        {
+          "group": "jewish",
+          "source": "The Amidah (Sim Shalom)",
+          "date": "prayer of the early centuries AD; wording in medieval prayer books",
+          "text": "The last blessing of the daily Amidah asks God to grant peace, goodness and blessing, grace, kindness and mercy upon us and upon all Israel. The Talmud explains that peace comes last because the priestly blessing ends with peace. Many scholars hear this prayer, or Psalm 125:5 and 128:6, behind Paul's “peace be on them, and mercy, and upon the Israel of God” (v. 16).",
+          "cite": "Siddur, Sim Shalom; b. Megillah 18a"
+        },
+        {
+          "group": "early-christian",
+          "source": "Ignatius of Antioch, To Polycarp",
+          "date": "c. AD 110",
+          "text": "On his way to martyrdom in Rome, Ignatius writes to the young bishop of Smyrna: “Bear with all, even as the Lord does with you.” He goes on to tell Polycarp to bear the infirmities of all, as a perfect athlete who takes blows and still wins. The counsel of v. 2, written to whole congregations, had become within two generations the particular charge of a bishop toward his flock.",
+          "cite": "To Polycarp 1"
+        },
+        {
+          "group": "early-christian",
+          "source": "John Chrysostom, Commentary on Galatians",
+          "date": "c. AD 395",
+          "text": "Chrysostom takes v. 11 to mean Paul wrote the whole letter himself, unlike Romans, which Tertius wrote, so that no one could claim it was forged. By “large letters” he thinks Paul means the letters were misshapen, being one not well skilled in writing. He reads v. 17 as the scars of a soldier, displayed like trophies.",
+          "cite": "Commentary on Galatians 6.11, 17 (NPNF 1.13)"
+        },
+        {
+          "group": "early-christian",
+          "source": "Tertullian, Against Marcion",
+          "date": "c. AD 207–208",
+          "text": "Tertullian turns the chapter against Marcion's good god who never judges. The law of Christ in v. 2 is love of neighbour, he argues, which is the Creator's own law. If a god never grows angry he can be mocked, but Paul says God is not mocked, so the reaper of v. 7 is a judge. The marks of v. 17 are scars, he adds, and scars belong to a real body; so Christ's suffering in the flesh was real too.",
+          "cite": "Against Marcion 5.4"
+        },
+        {
+          "group": "early-christian",
+          "source": "Bonaventure, Life of St. Francis",
+          "date": "c. AD 1260–1263",
+          "text": "Bonaventure tells how Francis of Assisi, two years before his death, saw a seraph on Mount La Verna and received wounds like Christ's in his hands, feet and side. He closes the account with v. 17: “let no man trouble thee,” since Francis bore in his body the marks of the Lord Jesus. Paul's word stigmata gave its name to a whole tradition of devotion, in which bodily wounds signal belonging to the crucified Christ.",
+          "cite": "Legenda Maior 13.9"
+        },
+        {
+          "group": "early-christian",
+          "source": "Martin Luther, Commentary on Galatians",
+          "date": "1535",
+          "text": "Luther read v. 11 as the length of the letter, not the size of the script. Paul's other letters, he says, were dictated and only signed, but this long one he wrote out entirely with his own hand as an exception to his usual practice. The KJV's “how large a letter” keeps the same reading.",
+          "cite": "Commentary on Galatians, on 6:11 (trans. Graebner)"
+        }
+      ]
+    }
+  }
+}
