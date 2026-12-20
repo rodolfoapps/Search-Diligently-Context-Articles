@@ -6,7 +6,7 @@ House rule: **Latter-day Saint readings are one tradition among others.** Never 
 
 ## Substitutions
 
-- **Output:** `content/new-testament/revelation/revelation-NNN.json`, `"book": "revelation"`, `"status": "draft"`. Outline: `content/new-testament/revelation/_book-outline.json` (do not edit; report concerns). `unit.current` is the subsection id for your chapter.
+- **Output:** `content/new-testament/revelation/revelation-NNN.json`, `"book": "Revelation"`, `"status": "draft"`. Outline: `content/new-testament/revelation/_book-outline.json` (do not edit; report concerns). `unit.current` is the subsection id for your chapter.
 - **House style:** read `hebrews-007.json`, `1-john-005.json`, `2-peter-001.json` and `daniel-007.json` first.
 - **Greek:** `python3 -I scripts/tools/grk.py --book Rev show 1:1`. Revelation's KJV rests on Erasmus's Greek, which for this book came from one incomplete late manuscript (he back-translated the last verses from the Latin). Known or likely differences from the SBL text include 1:8 ("the beginning and the ending"), 1:11 ("I am Alpha and Omega, the first and the last"), 5:14, 11:17 ("and art to come"), 13:18 (616 as a known ancient variant, Irenaeus and P115), 22:14 ("do his commandments" vs "wash their robes") and 22:19 ("book of life" vs "tree of life"). **Verify each with grk.py** before mentioning it, and state it plainly in Language without taking sides. Erasmus's manuscript and back-translation: revelation-022 main; elsewhere one clause.
 - **Helpers:** `/tmp/claude-0/s/941062253094/scratchpad/revelation-<chapters>/`. Don't commit; don't run fetch_sources.sh; never overwrite another writer's file. Run `python3 scripts/build.py --check` until your files have no errors or warnings.
