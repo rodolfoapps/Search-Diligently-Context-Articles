@@ -733,10 +733,12 @@
           "slug": "2-peter",
           "unit": "chapter",
           "chapters": 3,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/2-peter.json",
+          "chaptersWithContent": 3,
+          "complete": true,
+          "status": {
+            "draft": 3
+          }
         },
         {
           "name": "1 John",
