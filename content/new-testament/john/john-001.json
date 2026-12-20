@@ -1,0 +1,285 @@
+{
+  "book": "John",
+  "chapter": 1,
+  "status": "draft",
+  "overview": "The Gospel opens before creation. In the beginning was the Word, who was with God and was God; all things were made by him, and his life was the light of men. A man named John comes to bear witness of that light. His own do not receive the Word, but those who do become sons of God, and the Word is made flesh and dwells among us. John tells priests from Jerusalem he is not the Christ and points to Jesus as the Lamb of God. Two of his disciples follow Jesus, Andrew brings his brother Simon, and Philip brings Nathanael.\n\nCount the names Jesus is given: the Word, the Lamb of God, the Son of God, Rabbi, the Messias, the one Moses wrote of, the King of Israel. Each witness adds a title and brings someone else to “come and see.” Jesus answers with a name of his own, the Son of man (v. 51).",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "The Gospel rests on the witness of “the disciple whom Jesus loved” (21:20–24), whom Irenaeus (Against Heresies 3.1.1) and Latter-day Saint readers name as John son of Zebedee; many scholars see a Johannine circle. Some see him in v. 35."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "Joseph Smith revised John 1 by early 1832, when his work had reached John 5 (D&C 76 heading). D&C 93 (6 May 1833) promises “the fulness of John's record” and gives part of it (93:6–18)."
+    },
+    {
+      "label": "Date written",
+      "text": "By tradition late in John's life, at Ephesus; most scholars date the Gospel about AD 90–100."
+    },
+    {
+      "label": "Date of events",
+      "text": "Vv. 1–18 begin before creation. The narrative covers four days of John's baptizing and the first calls (vv. 19, 29, 35, 43), about AD 27–30."
+    },
+    {
+      "label": "Language",
+      "text": "Greek with a small vocabulary. John translates three Aramaic words: Rabbi, Messias and Cephas (vv. 38, 41, 42). The SBL Greek text reads “the only begotten God” in v. 18 and Bethany for Bethabara in v. 28, and lacks “hereafter” in v. 51."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "Bethabara beyond Jordan, where Lehi also places the baptism (1 Nephi 10:9); then the road into Galilee. Andrew, Peter and Philip come from Bethsaida (v. 44)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Matthew 3:1–17; 4:18–22 (see Matthew 3–4); Mark 1:1–20; Luke 3:1–22. Simon's new name: Matthew 16:18. Restoration: JST John 1:1–34, 42; D&C 93:6–18; 1 Nephi 10:7–10; 11:27."
+    }
+  ],
+  "hermeneutics": "Greek thinkers had long spoken of a *logos*, a reason ordering the world: for Heraclitus the principle all things follow, for the Stoics the divine reason running through nature. Philo of Alexandria, a Jewish contemporary of Jesus, joined that language to Scripture. He calls the Logos God's first-born, the eldest of the angels, an archangel of many names, among them the name of God, the man made after God's image, and Israel, “he who sees” (On the Confusion of Tongues 146). An educated hearer of v. 1 knew the word; v. 14, the Word made flesh, was the surprise. The chapter also ends with a true Israelite promised that he will see heaven opened (vv. 47–51).\n\nIn the synagogue the Scriptures were explained in Aramaic, and the Targums often put “the Word (*Memra*) of the LORD” where the Hebrew has God act or speak. Onkelos has Moses bring the people out of the camp at Sinai to meet the Memra of the LORD (Exodus 19:17), and Targum Pseudo-Jonathan has Adam and Eve hear “the voice of the Word of the Lord God” in the garden (Genesis 3:8). How early these renderings are, and whether Memra means more than a reverent way to speak of God, is debated. Either way, a Jewish hearer had heard of God's Word coming to meet his people.\n\nSome Jews expected the Messiah to stay hidden until he was revealed. In Justin Martyr's Dialogue (c. AD 155), the Jewish Trypho says the Christ, if he has been born, is unknown, even to himself, and has no power until Elijah comes to anoint him and make him manifest to all (Dialogue 8; compare 7:27). The questions of vv. 19–25 fit that hope. John denies being Elijah, says the Christ already stands among them unknown (v. 26), and gives his baptism as the way he is “made manifest to Israel” (v. 31).",
+  "breakdown": [
+    {
+      "range": "1:1-5",
+      "label": "The Word in the beginning: life and light"
+    },
+    {
+      "range": "1:6-8",
+      "label": "A man sent from God, whose name was John"
+    },
+    {
+      "range": "1:9-13",
+      "label": "The light comes to his own"
+    },
+    {
+      "range": "1:14-18",
+      "label": "The Word made flesh, full of grace and truth"
+    },
+    {
+      "range": "1:19-28",
+      "label": "Priests and Levites question John"
+    },
+    {
+      "range": "1:29-34",
+      "label": "The next day: Behold the Lamb of God"
+    },
+    {
+      "range": "1:35-42",
+      "label": "Two disciples follow; Simon named Cephas"
+    },
+    {
+      "range": "1:43-51",
+      "label": "Philip and Nathanael; heaven opened"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "A prologue (vv. 1–18), then a sequence of days. Many scholars read the prologue as a ring.",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "1:1-18",
+        "text": "Prologue: the Word, the light, John's witness"
+      },
+      {
+        "label": "2",
+        "ref": "1:19-28",
+        "text": "First day: John questioned"
+      },
+      {
+        "label": "3",
+        "ref": "1:29-34",
+        "text": "The next day: the Lamb of God"
+      },
+      {
+        "label": "4",
+        "ref": "1:35-42",
+        "text": "The next day: two follow, Simon brought"
+      },
+      {
+        "label": "5",
+        "ref": "1:43-51",
+        "text": "The day following: Philip and Nathanael"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "The prologue as Boismard arranges it",
+        "type": "chiasm",
+        "rows": [
+          {
+            "label": "A",
+            "ref": "1:1-2",
+            "text": "The Word with God"
+          },
+          {
+            "label": "B",
+            "ref": "1:3",
+            "text": "All things made by him"
+          },
+          {
+            "label": "C",
+            "ref": "1:4-5",
+            "text": "Gift to men: life and light"
+          },
+          {
+            "label": "D",
+            "ref": "1:6-8",
+            "text": "John's witness"
+          },
+          {
+            "label": "E",
+            "ref": "1:9-11",
+            "text": "The light comes into the world"
+          },
+          {
+            "label": "F",
+            "ref": "1:12-13",
+            "text": "Power to become the sons of God"
+          },
+          {
+            "label": "E′",
+            "ref": "1:14",
+            "text": "The Word made flesh"
+          },
+          {
+            "label": "D′",
+            "ref": "1:15",
+            "text": "John's witness"
+          },
+          {
+            "label": "C′",
+            "ref": "1:16",
+            "text": "Gift to men: grace for grace"
+          },
+          {
+            "label": "B′",
+            "ref": "1:17",
+            "text": "Grace and truth by Jesus Christ"
+          },
+          {
+            "label": "A′",
+            "ref": "1:18",
+            "text": "The Son in the bosom of the Father"
+          }
+        ],
+        "center": "F"
+      }
+    ],
+    "notes": [
+      "**Center:** M.-E. Boismard puts the turn at vv. 12–13, where those who receive the Word become sons of God; R. Alan Culpepper narrows it to v. 12b. Others read the prologue as three waves instead of a ring.",
+      "**Days:** “the next day” comes three times (vv. 29, 35, 43), and 2:1 goes on to “the third day.”",
+      "**Witness and finding:** the verb “bear witness” or “bare record” comes five times (vv. 7, 8, 15, 32, 34) and the noun twice (vv. 7, 19). In vv. 41–45 “find” comes five times, and “come and see” twice (vv. 39, 46)."
+    ]
+  },
+  "unit": {
+    "current": [
+      "prologue",
+      "first-witnesses"
+    ],
+    "notes": [
+      "The prologue opens the book and introduces words the Gospel keeps using: life, light, glory, truth, witness. The title “the Word” does not return after v. 14. At v. 19, “this is the record of John” starts the narrative, which counts its days on to the wedding at Cana (2:1).",
+      "**Links:** “In the beginning” takes up Genesis 1:1, and 1 John 1:1–2 opens the same way. The Son “in the bosom of the Father” (v. 18) returns in the disciple leaning on Jesus' bosom at supper (13:23), and v. 51 recalls Jacob's ladder (Genesis 28:12; see Genesis 28)."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, John 1:1–16",
+      "date": "1831–1832",
+      "text": "Joseph Smith's revision makes the opening about the gospel: “In the beginning was the gospel preached through the Son,” and that gospel was the word, which was with the Son. In v. 4 the gospel is the life that is the light of men. Verse 16 adds that the Word is the Son, sent by the Father's will, and that all who believe on his name receive of his fulness, even immortality and eternal life, through his grace.",
+      "cite": "JST John 1:1–16 (Appendix); John 1:1a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, John 1:17–19",
+      "date": "1831–1832",
+      "text": "The revision sets the law against the gospel. The law came after “a carnal commandment, to the administration of death,” while the gospel came by the power of an endless life, wording close to Hebrews 7:16. Verse 18's denial that anyone has seen God gains a condition: except he has borne record of the Son. The edition's footnote on v. 18 adds D&C 67:11, no one has seen God in the flesh unless quickened by the Spirit, and D&C 84:22 (see Exodus 33).",
+      "cite": "JST John 1:17–19 (Appendix); John 1:18a, c footnotes; D&C 67:11; 84:22"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, John 1:21–28",
+      "date": "1831–1832",
+      "text": "In the KJV John denies he is Elias (v. 21). In the revision he admits it, saying he is “not that Elias who was to restore all things.” He then calls the one coming after him that prophet, even Elias, who will baptize with fire and the Holy Ghost as well as water. The appendix heading sums up: John is the Elias who prepares the way, and Christ the Elias who restores all things (for Malachi's Elijah, see Malachi 4).",
+      "cite": "JST John 1:21–28 (Appendix); John 1:27a footnote"
+    },
+    {
+      "group": "restoration",
+      "source": "Joseph Smith Translation, John 1:42",
+      "date": "1831–1832",
+      "text": "The footnote glosses Cephas as the Greek does, stone or pebble, and then gives the revision: Cephas, “which is, by interpretation, a seer, or a stone.” The revision also adds that the brothers were fishermen who straightway left all and followed Jesus, much as in the call by the sea (Matthew 4:20; Mark 1:18). The footnote points on to Peter and the rock in Matthew 16:18.",
+      "cite": "John 1:42a footnote; JST John 1:42"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 93",
+      "date": "6 May 1833",
+      "text": "The revelation says John saw and bore record of the fulness of Christ's glory, and that the fulness of John's record is to be revealed later. The verses it gives follow the prologue's order: the Word in the beginning, the worlds made by him, the light and life of men, the glory of the Only Begotten, full of grace and truth. The footnote on “grace for grace” (v. 16) points to D&C 93:12, where the phrase describes Christ himself, who did not receive the fulness at first (see Luke 2). The revelation also places the dove of the baptism in John's record (93:15).",
+      "cite": "D&C 93:6–18; John 1:14c, 16b, 32a footnotes"
+    },
+    {
+      "group": "restoration",
+      "source": "1 Nephi 10–14",
+      "date": "c. 600–590 BC; published 1830",
+      "text": "In the Bible only John calls Jesus “the Lamb of God” (vv. 29, 36). In the Book of Mormon the title belongs above all to Nephi's vision, where it comes 28 times in 1 Nephi 10–14. Lehi foresees the prophet who will baptize the Messiah and bear record that he baptized the Lamb of God, who should take away the sins of the world (1 Nephi 10:10). Nephi then sees the Lamb baptized and the Holy Ghost abide on him in the form of a dove (11:27).",
+      "cite": "1 Nephi 10:7–10; 11:21, 27; John 1:6a footnote"
+    },
+    {
+      "group": "jewish",
+      "source": "Genesis Rabbah",
+      "date": "c. AD 400–450",
+      "text": "The rabbis asked what the angels of Jacob's dream went up and down on, since the Hebrew of Genesis 28:12 can mean “on it” or “on him.” Rabbi Hiyya and Rabbi Yannai disagreed: one said the ladder, the other said Jacob. On the second reading the angels went up and saw Jacob's likeness on high, then came down and found him asleep. John's “upon the Son of man” (v. 51) takes the same grammar another way.",
+      "cite": "Genesis Rabbah 68:12"
+    },
+    {
+      "group": "early-christian",
+      "source": "Clement of Alexandria, in Eusebius's Church History",
+      "date": "c. AD 200; Eusebius c. AD 325",
+      "text": "Clement passed on what the earliest presbyters said about the order of the Gospels. Those with genealogies came first, then Mark. Last of all John, seeing that the outward facts had been made plain, and urged by friends and moved by the Spirit, “composed a spiritual Gospel.”",
+      "cite": "Eusebius, Church History 6.14.5–7"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus, Against Heresies",
+      "date": "c. AD 180",
+      "text": "Irenaeus says John wrote to remove the error that Cerinthus, and the Nicolaitans before him, had spread, and so began with one God who made all things by his Word. He also reports how Ptolemy, a Valentinian teacher, found in the prologue eight divine powers in pairs: Father and Grace, Only-begotten and Truth, Word and Life, Man and Church. Irenaeus answers that John speaks of one and the same Word, who became flesh.",
+      "cite": "Against Heresies 3.11.1; 1.8.5; 1.9.2–3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Origen, Commentary on John",
+      "date": "c. AD 230s",
+      "text": "Origen grants that almost all copies of v. 28 read Bethany, and so did Heracleon, the earliest known commentator on John. Having visited the places, he chose Bethabara. Bethany, the town of Lazarus, lies fifteen stadia from Jerusalem and far from the Jordan, while Bethabara was pointed out on the river's bank, and its name, he says, means house of preparation. The KJV follows his reading; the SBL text keeps Bethany.",
+      "cite": "Commentary on John 6.24"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Confessions",
+      "date": "c. AD 397–400",
+      "text": "Before his conversion Augustine read books of the Platonists in Latin and found in them, in other words, the sense of vv. 1–5 and 9: the Word with God, all things made by him, the true light. He did not find that the Word came to his own and was not received, or that “the Word was made flesh, and dwelt among us.” Amelius, below, read the prologue from the philosophers' side.",
+      "cite": "Confessions 7.9.13–14"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on John",
+      "date": "c. AD 406–420",
+      "text": "Augustine asks what the fig tree of v. 48 means. Adam and Eve girded themselves with fig leaves after they sinned, and Jesus cursed a fig tree that had leaves and no fruit, so to be under the fig tree is to sit in the shadow of death. Christ saw Nathanael there before Philip called him, as he sees his people before his apostles call them.",
+      "cite": "Tractates on John 7.21–22"
+    },
+    {
+      "group": "early-christian",
+      "source": "The Roman Mass, the Last Gospel",
+      "date": "medieval devotion; universal from 1570",
+      "text": "Through the Middle Ages vv. 1–14 were a favourite private devotion, read at some baptisms and over the dying, and even written on charms. Priests began to say them after Mass, and Pius V's Missal of 1570 made this “last Gospel” the close of every Roman Mass, with a genuflection at “And the Word was made flesh.” The reforms of the 1960s dropped it.",
+      "cite": "Catholic Encyclopedia (1909), ‘Gospel in the Liturgy’"
+    },
+    {
+      "group": "other-ancient",
+      "source": "Amelius, in Eusebius's Preparation for the Gospel",
+      "date": "3rd century AD; Eusebius c. AD 315",
+      "text": "Amelius, a pupil of Plotinus, quoted the prologue without naming John, whom he calls only “the Barbarian.” This, he wrote, was the Logos on whom all things that came to be depended, as Heraclitus too would maintain, the one the Barbarian says was with God and was God. He went on to say that the Logos came down into bodies, put on flesh and appeared as man, and after death returned to deity.",
+      "cite": "Eusebius, Preparation for the Gospel 11.19"
+    }
+  ],
+  "review": {
+    "sources": [],
+    "checks": []
+  }
+}

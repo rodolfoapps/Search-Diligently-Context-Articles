@@ -1,0 +1,228 @@
+{
+  "book": "John",
+  "chapter": 21,
+  "status": "draft",
+  "overview": "By the sea of Tiberias, Peter and six other disciples fish all night and catch nothing. At dawn a stranger on the shore tells them to cast the net on the right side, and the net fills. The beloved disciple says, “It is the Lord,” and Peter throws himself into the sea. On the shore a fire of coals is burning, with fish and bread, and the net holds 153 great fishes without breaking. After the meal Jesus asks Peter three times whether he loves him, tells him to feed his sheep, and foretells his death. When Peter asks about the beloved disciple, Jesus answers, “If I will that he tarry till I come, what is that to thee?”\n\nNotice that the Gospel ends twice. Chapter 20 closed with a statement of purpose (20:30–31), and this chapter closes again in another voice: “we know that his testimony is true” (v. 24). Someone besides the beloved disciple is speaking for him.",
+  "historicalContext": [
+    {
+      "label": "Author",
+      "text": "Verse 24 names the beloved disciple as the one who “wrote these things,” and a “we” vouches for him. Irenaeus and Latter-day Saint readers identify him as John; many scholars think disciples added this chapter after his death (v. 23)."
+    },
+    {
+      "label": "When revealed (Restoration)",
+      "text": "D&C 7 (Harmony, Pennsylvania, April 1829), presented as the translation of a parchment written and hidden by John, answers the question of v. 23. 3 Nephi 28:6 (published 1830) refers to John's wish."
+    },
+    {
+      "label": "Date written",
+      "text": "About AD 90–100 for most scholars, perhaps a little after chapters 1–20; tradition places John at Ephesus until Trajan's reign (from AD 98)."
+    },
+    {
+      "label": "Date of events",
+      "text": "After the two appearances in Jerusalem (v. 14), within the forty days of Acts 1:3; about AD 30 or 33."
+    },
+    {
+      "label": "Setting (events)",
+      "text": "The sea of Tiberias, John's name for the sea of Galilee (6:1), at dawn, about two hundred cubits (some 100 yards) from shore (v. 8)."
+    },
+    {
+      "label": "Parallel accounts",
+      "text": "Luke 5:1–11, a catch at Peter's call (see Luke 5); Matthew 28:16–20 and Mark 16:7 on meeting in Galilee; 1 Corinthians 15:5. Restoration: D&C 7; 3 Nephi 28:1–12."
+    }
+  ],
+  "hermeneutics": "Romans could describe crucifixion by its posture. Epictetus, the Stoic teacher of the early 2nd century, mocks the man who fears losing his slaves: who will rub him at the baths, when he has “stretched himself out like those who are crucified” (Discourses 3.26)? Jesus tells Peter that in old age “thou shalt stretch forth thy hands, and another shall gird thee” (v. 18), and the narrator adds that he spoke “signifying by what death” Peter would glorify God (v. 19). John uses that phrase twice before, both times of Jesus' own death on the cross (12:33; 18:32). Readers who knew how Peter died, as Christians of the late 1st century did, would hear in it a crucifixion.\n\nAncient historians backed their books with witnesses. Josephus, ending his Life in the 90s, says Titus signed his history of the war and ordered its publication, and that King Agrippa wrote him sixty-two letters confirming its truth (Life 65). The close of John has a similar seal in plural voice: “we know that his testimony is true” (v. 24). The phrase echoes the Gospel's earlier claim at the cross, “his record is true” (19:35), and the language of 3 John 12, “ye know that our record is true.”\n\nJewish teachers measured learning against the size of the world. The tractate Soferim, a post-Talmudic work, gives a saying of Yohanan ben Zakkai, the 1st-century sage: if all the heavens were sheets, all the trees quills and all the seas ink, they could not record the wisdom he had received from his teachers (16:8). The last verse uses the same kind of hyperbole: the world itself could not contain the books (v. 25).",
+  "breakdown": [
+    {
+      "range": "21:1-3",
+      "label": "Seven disciples go fishing and catch nothing"
+    },
+    {
+      "range": "21:4-8",
+      "label": "The stranger on the shore; the net on the right side"
+    },
+    {
+      "range": "21:9-14",
+      "label": "Breakfast by the fire of coals; 153 fishes"
+    },
+    {
+      "range": "21:15-17",
+      "label": "Three times: lovest thou me? Feed my sheep"
+    },
+    {
+      "range": "21:18-19",
+      "label": "Peter's death foretold: follow me"
+    },
+    {
+      "range": "21:20-23",
+      "label": "The beloved disciple: if he tarry till I come"
+    },
+    {
+      "range": "21:24-25",
+      "label": "The witness, and books the world could not contain"
+    }
+  ],
+  "structure": {
+    "type": "sequence",
+    "summary": "No strong pattern; a sign by the sea (vv. 1–14), then two sayings about two disciples (vv. 15–23), then a closing testimony (vv. 24–25).",
+    "rows": [
+      {
+        "label": "1",
+        "ref": "21:1-14",
+        "text": "The catch and the meal"
+      },
+      {
+        "label": "2",
+        "ref": "21:15-19",
+        "text": "Peter: feed my sheep, follow me"
+      },
+      {
+        "label": "3",
+        "ref": "21:20-23",
+        "text": "The beloved disciple: if he tarry"
+      },
+      {
+        "label": "4",
+        "ref": "21:24-25",
+        "text": "This is the disciple which testifieth"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "Jesus shewed himself",
+        "type": "inclusio",
+        "frame": {
+          "open": {
+            "ref": "21:1",
+            "text": "“Jesus shewed himself again to the disciples”"
+          },
+          "close": {
+            "ref": "21:14",
+            "text": "“the third time that Jesus shewed himself”"
+          }
+        },
+        "rows": [
+          {
+            "label": "A",
+            "ref": "21:2-8",
+            "text": "A night of nothing, then a net too full to draw"
+          },
+          {
+            "label": "B",
+            "ref": "21:9-13",
+            "text": "Bread and fish given on the shore"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "**Shewed himself:** the verb *phaneroō* comes twice in v. 1 and again in v. 14; John first used it for Cana, where Jesus “manifested forth his glory” (2:11).",
+      "**Fire of coals:** the word for it, *anthrakia*, appears only twice in the New Testament: at the fire where Peter denied Jesus three times (18:18) and here, before he is asked three times whether he loves him.",
+      "**Love and feeding:** Jesus asks twice with *agapaō* and the third time with Peter's own verb, *phileō*; the charge moves from lambs to sheep. “Follow” closes both sayings to Peter (vv. 19, 22)."
+    ]
+  },
+  "unit": {
+    "current": "epilogue",
+    "notes": [
+      "The epilogue begins with “After these things” (v. 1), following the first ending at 20:30–31, and moves the scene from Jerusalem to Galilee. Its own close (vv. 24–25) names the beloved disciple as witness and writer and ends the book.",
+      "**Looking back:** Nathanael of Cana (v. 2) was called in 1:45–51, Jesus fed a crowd with bread and fish by the same sea (6:1–11), and Peter had said he would lay down his life (13:37). **Looking forward:** 2 Peter 1:14 recalls the Lord showing Peter his death."
+    ]
+  },
+  "traditions": [
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 7",
+      "date": "April 1829",
+      "text": "While translating the Book of Mormon at Harmony, Joseph Smith and Oliver Cowdery disagreed over whether John had died, the question v. 23 leaves open, and agreed to ask through the Urim and Thummim. The answer came as the translated text of a parchment written and hidden by John himself, which Joseph Smith never claimed to possess. John asks for power to bring souls to the Lord and is told he will tarry until the Lord comes in glory and prophesy before nations, words from Revelation 10:11. The earliest copy, in Revelation Book 1, lacks the printed text's “power over death, that I may live.”",
+      "cite": "D&C 7:1–3 and heading; Revelation Book 1, p. 13 (Joseph Smith Papers); John 21:22, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 7; 3 Nephi 28",
+      "date": "April 1829; AD 34–35, published 1830",
+      "text": "The revelation reads v. 22 as Jesus' answer to two wishes. Peter desired to come speedily to the Lord in his kingdom, John to bring souls, and both desires were good, but John's was “a greater work yet among men.” He will be made as flaming fire and a ministering angel to the heirs of salvation, and both disciples will have what they asked. In 3 Nephi three Nephite disciples ask for what John desired and are promised they will never taste of death (see Luke 9 and Matthew 16).",
+      "cite": "D&C 7:4–8; 3 Nephi 28:6–8"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 77",
+      "date": "about March 1832",
+      "text": "The footnote on “tarry” (v. 22) sends readers to Revelation 10:11, where John is told he must prophesy again before many peoples, nations and kings. In answers on the book of Revelation given at Hiram, Ohio, Joseph Smith explains the little book John ate as a mission and an ordinance for him to gather the tribes of Israel, adding, “this is Elias, who, as it is written, must come.” Latter-day Saints have read John's tarrying as that continuing work.",
+      "cite": "D&C 77:14; Revelation 10:9–11; John 21:22, footnote a"
+    },
+    {
+      "group": "restoration",
+      "source": "Doctrine and Covenants 112",
+      "date": "July 23, 1837",
+      "text": "The footnote on “Feed” (v. 16) points to 1 Peter 5:2, where Peter tells elders to feed the flock, and to a revelation for Thomas B. Marsh, president of the Quorum of the Twelve, given at Kirtland. Its charge to all the Twelve gathers the words of this chapter: “gird up your loins, take up your cross, follow me,” and feed my sheep. Peter's commission becomes, in Latter-day Saint reading, the standing charge of a modern quorum of apostles.",
+      "cite": "John 21:16, footnote a; 1 Peter 5:2; D&C 112:14"
+    },
+    {
+      "group": "restoration",
+      "source": "1 Nephi 14; 3 Nephi 26",
+      "date": "c. 600–570 BC and AD 34 (internal dates); published 1830",
+      "text": "The footnotes on v. 25 point to two Book of Mormon passages about unwritten things. An angel tells Nephi that the apostle of the Lamb, named John, is ordained to write what Nephi saw but may not record. Mormon writes that his book cannot hold “even a hundredth part” of what Jesus taught the Nephites.",
+      "cite": "John 21:25, footnotes a, b; 1 Nephi 14:25–27; 3 Nephi 26:6"
+    },
+    {
+      "group": "jewish",
+      "source": "Exodus Rabbah",
+      "date": "medieval compilation of older traditions",
+      "text": "A midrash on Moses keeping Jethro's flock says God tests leaders with sheep. David let the small ones out first to graze on the soft grass, and God said that one who could shepherd each according to its strength should shepherd his people. When Moses carried a runaway, thirsty kid back on his shoulder, God told him that with such compassion he would shepherd Israel. Jesus' charge moves the same way, from lambs (v. 15) to sheep, and its test is love.",
+      "cite": "Exodus Rabbah 2:2; Psalm 78:70–71"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, Scorpiace; Origen in Eusebius",
+      "date": "c. AD 203–213; Eusebius c. AD 325",
+      "text": "Defending martyrdom, Tertullian reads v. 18 as fulfilled at Rome under Nero: “Then is Peter girt by another, when he is made fast to the cross.” Eusebius reports, from Origen's Commentary on Genesis, that Peter was crucified head downward at his own request. The Gospel itself says only “by what death” (v. 19).",
+      "cite": "Scorpiace 15; Eusebius, Church History 3.1.2"
+    },
+    {
+      "group": "early-christian",
+      "source": "Irenaeus; Polycrates of Ephesus",
+      "date": "c. AD 180; c. AD 190",
+      "text": "Irenaeus says the church at Ephesus had John “remaining among them permanently until the times of Trajan,” and tells how John ran from a bathhouse on seeing the heretic Cerinthus inside. Polycrates, bishop of Ephesus, writing to Victor of Rome, names John, who reclined on the Lord's bosom (v. 20), and says he sleeps at Ephesus. Both treat John as having died in old age, a long life that would explain the saying of v. 23 (Leviticus 23 uses Polycrates's letter for the date of Easter).",
+      "cite": "Against Heresies 3.3.4; Eusebius, Church History 3.23.3; 3.31.3"
+    },
+    {
+      "group": "early-christian",
+      "source": "Tertullian, On the Soul",
+      "date": "c. AD 210",
+      "text": "Against the heretic Menander, who promised his baptized followers they would never die, Tertullian grants that Enoch and Elijah were translated but holds that their death is only postponed. “Even John underwent death,” he writes, though an ungrounded expectation had held that he would live until the Lord came. For Tertullian v. 23 corrects a rumor; D&C 7 and 3 Nephi 28 read the same words as a promise kept.",
+      "cite": "On the Soul 50"
+    },
+    {
+      "group": "early-christian",
+      "source": "Augustine, Tractates on the Gospel of John",
+      "date": "c. AD 406–420",
+      "text": "Augustine knew a report that John lay sleeping, not dead, in his tomb at Ephesus, the ground heaving with his breath, and thought it superfluous to argue against. His own reading made the two disciples figures of two lives: Peter the active life of labor that follows Christ through suffering, John the life of contemplation that remains until he comes. Both, he insists, share one faith. Elsewhere he builds the 153 fishes from seventeen, the ten commandments with the sevenfold Spirit, since the numbers from 1 to 17 add to 153 (Luke 5 and Ezekiel 47 note other readings of the catch).",
+      "cite": "Tractates on John 124.2–7; 122.8"
+    },
+    {
+      "group": "early-christian",
+      "source": "First Vatican Council, Pastor aeternus",
+      "date": "18 July 1870",
+      "text": "The council cited “Feed my lambs, feed my sheep” for the moment when Jesus gave Peter alone the jurisdiction of supreme shepherd and ruler of his whole fold. It anathematized anyone who said Peter's primacy was of honor only. Augustine, centuries earlier, had stressed a different side of vv. 15–17: to the threefold denial was appended a threefold confession (18:17, 25–27).",
+      "cite": "Pastor aeternus 1; Augustine, Tractates on John 123.5"
+    }
+  ],
+  "review": {
+    "sources": [
+      "SBL Greek New Testament (MorphGNT), via scripts/tools/grk.py",
+      "KJV and Latter-day Saint scripture text, via scripts/tools/showv.py",
+      "Latter-day Saint edition, John 21 heading and footnotes; D&C 7, 77, 112 headings (churchofjesuschrist.org); Joseph Smith Papers, ‘Account of John, April 1829–C [D&C 7]’, Revelation Book 1, p. 13",
+      "Epictetus, Discourses 3.26, trans. G. Long (Standard Ebooks)",
+      "Josephus, Life 65 (Niese 361–367), trans. Whiston (lexundria.com)",
+      "Tractate Soferim 16:8 (Sefaria, Soncino translation)",
+      "Exodus Rabbah 2:2 (Sefaria API, English)",
+      "Tertullian, Scorpiace 15 (newadvent 0318); On the Soul 50 (newadvent 0310); Irenaeus, Against Heresies 3.3.4 (0103303); Eusebius, Church History 3 (250103); Augustine, Tractates on John 122–124 (1701122–1701124); Pastor aeternus (papalencyclicals.net/councils/ecum20.htm)"
+    ],
+    "checks": [
+      "VERIFIED (SBLGNT, grk.py --book John): phaneroō 21:1 twice, 21:14 (also 2:11); anthrakia John 18:18; 21:9, and 0x in every other NT book (each book searched); agapaō 21:15, 16 (Jesus' questions) and 21:7, 20 (ēgapa); phileō 21:15, 16, 17 (Peter's answers, and Jesus' third question, twice in v. 17); boskō 21:15, 17; poimainō 21:16; arnion 21:15 only in John; probaton 21:16, 17; akoloutheō 21:19, 20, 22; menō 21:22, 23; sēmainō 12:33; 18:32; 21:19 only in John; ichthys 21:6, 8, 11 (hekaton pentēkonta triōn); opsarion 21:9, 10, 13 (also 6:9, 11); thalassa tēs Tiberiados 21:1 (also 6:1); 21:15–17 Simōn Iōannou (KJV ‘son of Jonas’); 21:24 oidamen.",
+      "VERIFIED (KJV/LDS text, showv.py): John 21:1–25; 1:42, 45–51; 2:11; 6:1–11; 12:33; 13:36–38; 18:17–18, 25–27, 32; 19:35; 20:30–31; Luke 5:1–11; 9:27; Acts 1:3; 1 Corinthians 15:5; 2 Peter 1:14; 1 Peter 5:2; 3 John 12; Revelation 10:11; D&C 7:1–8; 77:14; 112:14; 3 Nephi 26:6; 28:6–8; 1 Nephi 14:25–27.",
+      "VERIFIED (churchofjesuschrist.org, Dec 2026): John 21 footnotes, matched by order of the 18 markers to the unlabeled list: 16a 1 Pet. 5:2; D&C 112:14; 19a 2 Pet. 1:14; 22a Rev. 10:11; D&C 7:3 (3–4); TG Translated Beings; 23a Luke 9:27; 25a John 20:30; 1 Ne. 14:25; 25b 3 Ne. 26:6. D&C 7 heading (Harmony, April 1829; Urim and Thummim; parchment written and hidden by John); D&C 77 Hiram, about March 1832; D&C 112 Thomas B. Marsh, Kirtland, July 23, 1837. Joseph Smith Papers, Account of John: disagreement between JS and Cowdery, ‘mutually agreed to settle it’ by Urim and Thummim, no account that JS possessed the parchment; Revelation Book 1 p. 13 reads ‘give unto me power that I may bring souls unto thee’ (no ‘over death, that I may live’).",
+      "VERIFIED (online texts, Dec 2026): Epictetus 3.26 (‘To those who fear want’; Long: ‘stretched yourself out like those who are crucified’; quoted here in third person, ‘stretched himself out’, adapting the pronoun); Josephus Life 65/361–367 (Titus ‘affixed his signature’, ordered publication; Agrippa ‘wrote me sixty-two letters’ attesting truth); Soferim 16:8 (Yohanan b. Zakkai: heavens sheets, trees quills, seas ink, would not suffice for recording his wisdom); Exodus Rabbah 2:2 (David held back large sheep for small ones, soft grass; ‘One who knows how to herd the flocks, each according to its ability’; Moses, kid, pool of water, carried on shoulder, ‘you will herd My flock, Israel’); Tertullian Scorp. 15 (‘Then is Peter girt by another, when he is made fast to the cross’; Nero at Rome); Eusebius HE 3.1.2 (Peter ‘crucified head-downwards’ at his request, from Origen on Genesis), 3.23.3 (Irenaeus: until Trajan), 3.31.3 (Polycrates: John ‘who reclined upon the bosom of the Lord… He also sleeps at Ephesus’); Irenaeus AH 3.3.4 (‘John remaining among them permanently until the times of Trajan’; Cerinthus in the bath-house); Tertullian De anima 50 (Menander; Enoch and Elijah's death postponed; ‘Even John underwent death, although… an ungrounded expectation that he would remain alive until the coming of the Lord’); Augustine Tract. 124.2 (sleeping in the tomb at Ephesus; ground heaving; ‘quite superfluous to contend’), 124.5–7 (two lives, Peter and John; one faith), 122.8 (10 + 7 = 17; sum 1–17 = 153), 123.5 (‘To the threefold denial there is now appended a threefold confession’); Pastor aeternus ch. 1 (‘Feed my lambs, feed my sheep’, Jn 21:15–17; jurisdiction of supreme pastor and ruler of his whole fold; anathema on primacy of honour only).",
+      "SECONDARY OR STANDARD: Epictetus's dates (c. AD 50–135) and the 3.26 section numbering (22 in Oldfather) are standard; Soferim's post-Talmudic date (often 8th century) is standard; Exodus Rabbah's medieval compilation date is standard; Trajan's accession in 98, Scorpiace c. 203–213, De anima c. 210, Polycrates c. 190 are standard reference dates. The 1 Nephi and 3 Nephi dates follow the Book of Mormon's internal chronology. Whether ‘over death’ first appeared in the 1833 Book of Commandments or the 1835 Doctrine and Covenants was not checked, so the entry says only ‘the printed text’.",
+      "CLASH CHECK (grep content/, Dec 2026): matthew-016 uses D&C 7:1–3, 7 for ‘not taste of death’ and the keys; luke-009 uses 3 Nephi 28:4–8 with D&C 7 as a cross-reference for Luke 9:27; here D&C 7's setting, parchment, early manuscript and vv. 4–8 (Peter and John's desires) are the main point, keys left to matthew-016, 3 Nephi 28 one clause. luke-005 uses Josephus War 3.10 and 2.21 on the lake, Montefiore on John 21 and Augustine Tract. 122.7 (the two catches); here Tract. 122.8 (153) only. ezekiel-047 uses Jerome on Ezekiel 47 for 153 kinds of fish; pointed to, not reused. leviticus-023 uses Polycrates (HE 5.23–24) for the Easter date; here HE 3.31.3 for John's burial. matthew-010 uses Eusebius HE 3.1 for the apostles' fields; here 3.1.2 for Peter's crucifixion. 2-chronicles-007 uses Exodus Rabbah 2:2 for the Presence at the Western Wall; here the shepherd test. Soferim 16:8, Josephus Life 65, Epictetus 3.26, Scorpiace 15, De anima 50, Irenaeus AH 3.3.4, Augustine Tract. 123–124, D&C 77:14, D&C 112:14, 3 Nephi 26:6 and Pastor aeternus appear in no other file. Regrepped against the John files present at finish (see report)."
+    ]
+  }
+}
