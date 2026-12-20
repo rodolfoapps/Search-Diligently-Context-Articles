@@ -661,10 +661,12 @@
           "slug": "titus",
           "unit": "chapter",
           "chapters": 3,
-          "file": null,
-          "chaptersWithContent": 0,
-          "complete": false,
-          "status": {}
+          "file": "new-testament/titus.json",
+          "chaptersWithContent": 3,
+          "complete": true,
+          "status": {
+            "draft": 3
+          }
         },
         {
           "name": "Philemon",
